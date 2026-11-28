@@ -115,7 +115,7 @@ Therefore:
 - official direct routes for representative issues: CLOSED;
 - canonical local receipt for `Христианин` 1906 №1: OPEN;
 - SHA256 for received canonical 1906 `Христианин`: OPEN;
-- page visual/quote gate: OPEN.
+- selected external page visual: VERIFIED (W31, digital pp. 1–2); full-issue reading, canonical byte/hash receipt, quotation and publication controls: OPEN.
 
 ### W31 — selected first-issue visual reading
 
@@ -312,12 +312,18 @@ Original representative issue images, SHA256, exact underlying article pages, or
 
 This means Chapter 8 is **closer to the minimum 2-object media gate than originally assessed**. It is still not BOOK-READY because rights, provenance, causal attribution of the blank area and derivatives/media-ledger publication fields remain open.
 
-### External-but-not-local priority
+### External-but-not-local priority — current closure boundaries (W42)
 
-- `Христианин` 1906 №1;
-- `Баптист` 1907 №1;
-- `Утренняя звезда` 1910 №4;
-- representative `Беседа`.
+| Target | Current evidence | Remaining action |
+|---|---|---|
+| `Христианин` 1906 №1 | Official route; two external page images read W31, 1905 imprint distinguished from January 1906 issue | Controlled receipt/hash; full issue and rights as needed for selected claims |
+| `Баптист` 1907 №1 | Official 22-page PDF; indices 0–4 and 21 visually read W30 | Controlled receipt/hash; remaining pages if cited; rights |
+| `Утренняя звезда` 1910 №4 | Ledger 80 route; not visually inspected | Controlled receipt/hash and exact page control |
+| `Утренняя звезда` 1910 №41 | External first-page reading W32, separate from №4 | Controlled receipt/hash if selected for illustration; do not transfer its evidence to №4 |
+| `Утренняя звезда` 1909 №1 | RNB entry 5219, Газ.1-П/1-217; date 19 December 1909, memoir 1 January 1910 | Original masthead and calendar convention; no duplicate first issue inferred |
+| `Беседа` | Contemporary reception W33 and participant memoir W34; original issues not acquired | Representative early and foreign-phase original, controlled receipt/hash, masthead and rights |
+
+These are distinct source-control tasks, not six new workstreams. Existing external page checks need not be repeated solely because local receipt is still open. Neither an accessible URL nor an OCR passage satisfies the media gate.
 
 ---
 
@@ -326,9 +332,9 @@ This means Chapter 8 is **closer to the minimum 2-object media gate than origina
 1. MASTER row75: page 1 / printed parent and page 10 / editorial signature verified by the attributed PR #547 reviewer. Select any further illustration only against its exact visual locator; rights and provenance remain open.
 2. MASTER row97: binary/hash and all page images checked W23; use pp. 1, 5, 7, 8 for the bounded observations above. Do not infer censor removal from the blank column; pursue an independent causal witness only if the caption requires it.
 3. Resolve rights/provenance for both local objects.
-4. Receive/hash official `Христианин` 1906 №1.
-5. Receive/hash `Баптист` 1907 №1.
-6. Receive/hash `Утренняя звезда` 1910 №4.
-7. Continue hardest acquisition: `Беседа`.
+4. Receive/hash official `Христианин` 1906 №1 and `Баптист` 1907 №1; preserve the already completed selected external page controls in §§3–4. Compare the received objects to the cited pages before approving captions.
+5. For `Утренняя звезда`, distinguish the original first issue (RNB Газ.1-П/1-217), the planned №4 receipt and the externally inspected №41. Use the first issue only to resolve the date question; do not reopen already read №41 without a new claim or byte comparison.
+6. For `Беседа`, continue only on a materially new original-issue route; W33–W34 already support a cautious narrative of circulation and reception. Do not count those witnesses as acquired issues.
+7. Editorial acceptance of the bounded evidence in §§3–7 is independent of the media/publication gate. The existing literary manuscript #547 is the integration destination; no competing manuscript or extra registry.
 
 Current verdict: **NARRATIVE DRAFT-READY / TWO STRONG LOCAL MEDIA RECEIPTS WITH PAGE CONTROL / RIGHTS + PROVENANCE + DERIVATIVES OPEN / NOT BOOK-READY**.
