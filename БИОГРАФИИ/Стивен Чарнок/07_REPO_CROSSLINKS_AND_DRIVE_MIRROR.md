@@ -1,5 +1,9 @@
 # Чарнок — связка с материалом, уже имеющимся в Research, и Drive-зеркало
 
+> **CURRENT RESEARCH CROSS-REPO SNAPSHOT — 18.11.2026 (научная навигация, не новая root authority).** Действующие точные исследования Lingendes и 12 переводов индексированы в [supplemental-audits/README](supplemental-audits/README.md). **ED-03 = DONE_BOUNDED** (14 строк, четыре контекстные карточки, том 16 §21.8); старый ED-03 OPEN в историческом чек-листе не действует. **ED-02** — подтверждены факсимиле и две параллели, но не издание, принадлежность сноски и независимая рецензия. **ED-06** — пакет 12/12 EN/RU проверен по хешам; независимых заключений 0/12. **№13** остаётся под редакционно-публикационным HOLD: [LordChrist Issue #997](https://github.com/FedorMilovanov/video-channel-manager/issues/997). `Research DONE != Product approval`.
+>
+> **Раздельные Drive-объекты.** Три исторические копии из §6 были сделаны через `copy_file` без независимого байтового readback; их `TRANSFER_PENDING_VERIFICATION` **не отменён**. Другой объект — новый **15-файловый Charnock custody v3** — подтверждён SHA-256 после загрузки и скачивания с Drive ([первая квитанция](../../data/charnock-custody-receipt-v3-20261117.json), [последующая r2](../../data/charnock-custody-receipt-v3-20261117-r2.json)). Он хранит только перечисленные в квитанциях исходные файлы/коммиты; это не пересмотр прав, не копии из таблицы §6 и не полный архив всех приложений. Следующие новые дополнения ED-02/ED-06 находятся в Git и вне границы v3.
+
 > **CHARNOCK-HANDOFF-V1 · wave40 · 2026-10-26**
 > Роль: CROSSLINK_NAVIGATION. Текущий объём/пределы —[00](00_README_AND_NAVIGATION.md)
 > и[16§20](16_SERIES_ARCHITECTURE_AND_PERSONS_CHAIN.md);статус доставки —
@@ -212,16 +216,16 @@
 | Gill Rippon 1838 PDF (копия) | `14bfNjtyOgIh7MQV-7yK8I6K2p3AG6dNY` | `01 — ДЖОН ГИЛЛ` | копия `1q4IFETrDu9bH8mGMIPQO38qQTVwxjxMu` |
 | Gill mobile reference .txt (копия) | `1uXU3sR6yn8VEUhQWQ_z_ctwtD300-Pwi` | `01 — ДЖОН ГИЛЛ` | копия `1tQ6MLcTuslMxH3jTecVOjWC-Ju-LqE1m` |
 
-**Custody:** все три копии созданы через Drive `copy_file`; оригиналы на месте; **SHA-256 readback
-не выполнялся** → `TRANSFER_PENDING_VERIFICATION`. Не заявлять forensic acquisition.
+**Custody именно трёх строк-копий в §6:** созданы через Drive `copy_file`; оригиналы на месте; **SHA-256 readback этих трёх копий не выполнялся** → `TRANSFER_PENDING_VERIFICATION`. Отдельные независимые v3/r2 ZIP-архивы 15 исходных файлов выше **проверены**, но не служат квитанцией этих трёх копий. Не заявлять forensic acquisition там, где его нет.
+**UPDATE 2026-11-18:** readback **выполнен** — каждая копия и её источник скачаны заново, локальный SHA-256 совпал, байты идентичны; `TRANSFER_PENDING_VERIFICATION` этих трёх копий закрыт, custody переведён в `ACQUIRED_DURABLE` относительно пары копия/источник ([08 §27.1](../08_DRIVE_LIBRARY_AND_RIGHTS_LEDGER.md), `HCR-2026-11-18-01` в [`data/hold-closure-registry-v1.json`](../../data/hold-closure-registry-v1.json)). Предыдущее утверждение сохранено как история волны 1. Локаторы Works 3–5, права и публикационный гейт **не затронуты**.
 Подробный ledger — в [`../08_DRIVE_LIBRARY_AND_RIGHTS_LEDGER.md`](../08_DRIVE_LIBRARY_AND_RIGHTS_LEDGER.md).
 
 ---
 
 ## 7. Права, архив и публикационные HOLD
 
-- Все Charnock-локаторы корпусов: `B1`, `locatorState = digital`. `LOCATOR_HOLD` сохраняется.
-- Копии на Drive: `TRANSFER_PENDING_VERIFICATION` custody.
+- **SUPERSEDED (после Research PR #552/#553):** старое обобщение «все Charnock-локаторы = `B1`/digital» не соответствует evidence-policy v2. Класс источника определяется происхождением конкретного свидетельства, не цифровым носителем. Непроверенные цифровые зеркала CCEL/Digital Puritan/Monergism — `C`/поисковые свидетельства с адресным `LOCATOR_HOLD` и `PUBLICATION_HOLD`; независимо проверенный первичный текст учитывается отдельно по собственному локатору и контексту. Нельзя автоматически повышать все ссылки до `B1` или снимать права/публикационный HOLD.
+- Исторические три копии §6: `TRANSFER_PENDING_VERIFICATION` (без SHA-256 readback) — **закрыто 2026-11-18** обратным readback, см. §6 UPDATE и [08 §27.1](../08_DRIVE_LIBRARY_AND_RIGHTS_LEDGER.md); прочие HOLD отдела не сняты. Новые отдельно созданные v3/r2 архивы ED-08: `ACQUIRED_DURABLE_SOURCE_SNAPSHOT` **только для своих 15 файлов и pinned source commits**; не переводить статус на всё содержимое Drive.
 - Перенос в Product: `PUBLICATION_HOLD` по всему отделу.
 
 ---
@@ -246,7 +250,7 @@
 | Объект | Где находится | Функция |
 |---|---|---|
 | Корпус Чарнока | Этот отдел: [00](00_README_AND_NAVIGATION.md), [01](01_BIOGRAPHICAL_WITNESSES_AND_EVIDENCE_HIERARCHY.md), [02](02_LIFE_CHRONOLOGY_AND_DATE_CONFLICTS.md), [03](03_WORKS_EDITIONS_AND_PUBLICATION_CHRONOLOGY.md), [09](09_JOHNSON_FUNERAL_SERMON_1680_PRIMARY_TRANSCRIPTION.md), [12](12_THE_SAYINGS_1680_BROADSIDE_PRIMARY_TRANSCRIPTION.md), [13](13_NEW_POEMS_1680_ELEGY_ACROSTICS_EPITAPH_PRIMARY_TRANSCRIPTION.md), [16](16_SERIES_ARCHITECTURE_AND_PERSONS_CHAIN.md) | Источниковая authority по биографическим утверждениям |
-| Рабочая историческая статья № 2 | [video-channel-manager, PR #971](https://github.com/FedorMilovanov/video-channel-manager/pull/971) → [редакция](https://github.com/FedorMilovanov/video-channel-manager/blob/research/charnock-biography-original-images-20261116/content/research/charnock-biography-02-working.md) | Отдельный читательский исторический очерк; Draft, не опубликован |
+| Рабочая историческая статья № 2 | [video-channel-manager, PR #971 (MERGED 16.11.2026)](https://github.com/FedorMilovanov/video-channel-manager/pull/971) → [текущая исследовательская редакция](https://github.com/FedorMilovanov/video-channel-manager/blob/main/content/research/charnock-biography-02-working.md) | Отдельный исторический **черновик в main**, не доказательство публикации и не редакционное одобрение |
 | Реестр ссылок и свидетельств статьи | [video-channel-manager / sources-needed](https://github.com/FedorMilovanov/video-channel-manager/blob/research/charnock-biography-original-images-20261116/content/research/charnock-biography-sources-needed-20261116.md) | Навигация по **71 URL** и локальным HOLD; URL-count не означает 71 независимый или прочитанный первоисточник |
 | Будущая серия для gb-is-my-strength | [16 §21](16_SERIES_ARCHITECTURE_AND_PERSONS_CHAIN.md) → [публичный раздел «Биографии»](https://gospod-bog.ru/biografii/) | Согласованный исследовательский план: введение, 8 частей, справочник. Это **10 будущих материалов, а не 10 готовых статей** |
 | Архив исходников | [Drive: Стивен Чарнок](https://drive.google.com/drive/folders/15iNGKO8rN3vJKPbJuXfPVx4rXHER5Xq2) | Существующее хранилище, не новое зеркало. Размещение на Drive не создаёт прав на публикацию |
@@ -256,7 +260,7 @@
 1. **John Johnson, 1680** — исходный файл статьи трактовал funeral sermon как ещё не полученную. В Research **полная транскрипция уже есть**: том 09, EEBO-TCP **A46911.0001.001**, с локаторами. FULL_TEXT_AVAILABLE; факсимиле страниц и лицензия изображений — отдельный вопрос. Не запрашивать текст повторно лишь потому, что видеорепозиторий устарел.
 2. **Редакторы Adams/Veal** — текст предисловия присутствует в томе 08 и в TCP-объекте **A32726**; вторичное воспроизведение у McCosh необходимо отличать от прочитанного оригинала.
 3. **Дата смерти** — ранние печатные голоса нельзя заменить одной цифрой: B02133 говорит 28 июля; A52960 и A39134 сообщают 27 июля. Дополнительные Wood, приходский реестр и поздние биографии не делают конфликт исчезнувшим без корректной датировки и чтения оригинальной записи.
-4. **Похороны** — broadside говорит о 30 июля; отдельные данные приходского регистра требуют сверки конкретной строки и календарной системы, прежде чем объявлять дату полностью разрешённой.
+4. **Похороны** — изображения печатного регистра Chester (1882), с. 265, уже проверены в Research: **30 июля 1680 — Stephen Charnock**, а следующая строка **7 августа — James Kelke**. Прежняя приписка 7 августа Чарноку — ошибка (`SUPERSEDED`, см. том 16 §21.155 и вступление тома 00). Это проверка **печатной передачи 1882**, не рукописного оригинала 1680; для утверждения о рукописи остаётся `ARCHIVE_HOLD` по The London Archives `P69/MIC2`. Отдельный конфликт **даты смерти 27/28 июля** сохраняется.
 5. **Библиотека** — Bibliotheca Charnockiana 1680 подтверждена [Folger](https://catalog.folger.edu/record/533300), но это *посмертная* библиотека, не инвентарь книг, утраченных во время пожара 1666. До чтения полного каталога сведения о составе/аукционных цифрах не превращаются в непосредственные первичные выводы.
 6. **Здоровье и медицина** — не переносить в статью неподтверждённую формулу «Джонсон лично утверждал, что Чарнок лечил больных». В томе 09 слово physick может описывать пользу проповеди, а не врачевание; проверять дословно, кто и что сказал. Медицинский интерес из предисловия Adams/Veal — отдельное свидетельство.
 7. **Портрет/издания** — гравюра Роберта Уайта 1684 (NPG/NGS) и титульный лист первого издания 1682 требуют отдельного изображения с установленной лицензией и проверки конкретного экземпляра. Изображения в PR #971 сами по себе не повышают источник до quote-safe.
