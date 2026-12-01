@@ -314,7 +314,7 @@ def validate_actions_preservation(data: dict, receipts: list[object], errors: li
         if (receipt_set.get("artifactCount") != 8
                 or receipt_set.get("totalDestinationBytes") != 2807235
                 or receipt_set.get("sourceManifestSha256") != source_digest
-                or receipt_set.get("receiptRepositoryPath") != str(PRESERVATION_RECEIPT.relative_to(REPO))):
+                or receipt_set.get("receiptRepositoryPath") != PRESERVATION_RECEIPT.relative_to(REPO).as_posix()):
             errors.append("supplemental G3 Actions receipt-set register fields drift")
 
     validate_actions_assessment(set(receipt_by_id), errors)

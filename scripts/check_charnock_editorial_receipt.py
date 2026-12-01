@@ -193,10 +193,12 @@ def build_archive(manifest: dict, rows: dict[str, bytes]) -> bytes:
         for path, raw in rows.items():
             info = zipfile.ZipInfo(path, date_time=(1980, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
+            info.create_system = 3  # Canonical Unix ZIP metadata on every host.
             info.external_attr = 0o644 << 16
             archive.writestr(info, raw, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
         info = zipfile.ZipInfo("SOURCE_MANIFEST.json", date_time=(1980, 1, 1, 0, 0, 0))
         info.compress_type = zipfile.ZIP_DEFLATED
+        info.create_system = 3
         info.external_attr = 0o644 << 16
         archive.writestr(
             info,

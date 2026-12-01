@@ -11,6 +11,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 import unittest
+from unittest import mock
 import zipfile
 
 import check_charnock_editorial_receipt as receipt
@@ -64,7 +65,17 @@ class ReceiptTests(unittest.TestCase):
         first = receipt.build_archive(manifest, rows)
         second = receipt.build_archive(manifest, rows)
         self.assertEqual(first, second)
+
+        class WindowsZipInfo(zipfile.ZipInfo):
+            def __init__(self, *args, **kwargs):
+                super().__init__(*args, **kwargs)
+                self.create_system = 0
+
+        with mock.patch.object(receipt.zipfile, 'ZipInfo', WindowsZipInfo):
+            windows = receipt.build_archive(manifest, rows)
+        self.assertEqual(first, windows)
         with zipfile.ZipFile(io.BytesIO(first)) as archive:
+            self.assertTrue(all(info.create_system == 3 for info in archive.infolist()))
             self.assertEqual(archive.namelist(), ["a.txt", "b.txt", "SOURCE_MANIFEST.json"])
             self.assertEqual(json.loads(archive.read("SOURCE_MANIFEST.json")), manifest)
             self.assertEqual(archive.read("a.txt"), rows["a.txt"])

@@ -33,7 +33,7 @@ class Fixture:
     def write(self, rel: str, text: str) -> Path:
         path = self.root / rel
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(text, encoding="utf-8")
+        path.write_bytes(text.encode("utf-8"))  # Preserve exact fixture bytes on every OS.
         return path
 
     def audit(self, blobs: dict[str, str] | None = None) -> dict:

@@ -76,13 +76,13 @@
     ]
   },
   "totals": {
-    "filesScanned": 3156,
-    "filesWithMentions": 933,
+    "filesScanned": 3167,
+    "filesWithMentions": 939,
     "mentions": {
       "ARCHIVE_HOLD": 1429,
       "BLOCKING-HOLD": 16,
       "BOOK-FULLTEXT-HOLD": 15,
-      "EVIDENCE_HOLD": 1315,
+      "EVIDENCE_HOLD": 1317,
       "HOLD-APPARATUS": 1,
       "HOLD-AS": 3,
       "HOLD-GLOSS": 1,
@@ -98,18 +98,18 @@
       "HOLD_MAJOR": 11,
       "HOLD_RETAINED": 1,
       "LIVE-READBACK-HOLD": 4,
-      "LOCATOR_HOLD": 1992,
+      "LOCATOR_HOLD": 2067,
       "PAGE-IMAGE-HOLD": 14,
-      "PUBLICATION_HOLD": 2693,
-      "RIGHTS_HOLD": 1502,
+      "PUBLICATION_HOLD": 2710,
+      "RIGHTS_HOLD": 1518,
       "VERSION-HOLD": 23
     },
     "mentionsByStatus": {
-      "closed": 824,
-      "open": 2377,
-      "unmarked": 6136
+      "closed": 831,
+      "open": 2398,
+      "unmarked": 6222
     },
-    "canonicalFlagLineStatesRecordedAsBothOpenAndClosed": 406,
+    "canonicalFlagLineStatesRecordedAsBothOpenAndClosed": 410,
     "filesWithJsonHolds": 44,
     "jsonHoldsValues": {
       "APPARATUS_FALSE_FRIEND": 1,
@@ -243,18 +243,18 @@
       }
     },
     "G3_HISTORY": {
-      "files": 94,
+      "files": 97,
       "mentions": {
         "ARCHIVE_HOLD": 22,
         "EVIDENCE_HOLD": 18,
         "LOCATOR_HOLD": 3,
-        "PUBLICATION_HOLD": 156,
-        "RIGHTS_HOLD": 19
+        "PUBLICATION_HOLD": 168,
+        "RIGHTS_HOLD": 26
       },
       "status": {
         "closed": 4,
-        "open": 5,
-        "unmarked": 209
+        "open": 8,
+        "unmarked": 225
       }
     },
     "LE_CANON_SUCRE": {
@@ -271,16 +271,16 @@
       }
     },
     "SOURCE_LIBRARY": {
-      "files": 2,
+      "files": 3,
       "mentions": {
         "ARCHIVE_HOLD": 1,
-        "EVIDENCE_HOLD": 1,
-        "LOCATOR_HOLD": 3,
+        "EVIDENCE_HOLD": 2,
+        "LOCATOR_HOLD": 4,
         "PUBLICATION_HOLD": 1,
-        "RIGHTS_HOLD": 2
+        "RIGHTS_HOLD": 3
       },
       "status": {
-        "unmarked": 8
+        "unmarked": 11
       }
     },
     "STEVE_LAWSON": {
@@ -375,15 +375,15 @@
       "files": 101,
       "mentions": {
         "ARCHIVE_HOLD": 542,
-        "EVIDENCE_HOLD": 438,
-        "LOCATOR_HOLD": 333,
-        "PUBLICATION_HOLD": 1045,
-        "RIGHTS_HOLD": 569
+        "EVIDENCE_HOLD": 439,
+        "LOCATOR_HOLD": 360,
+        "PUBLICATION_HOLD": 1046,
+        "RIGHTS_HOLD": 572
       },
       "status": {
-        "closed": 247,
-        "open": 1113,
-        "unmarked": 1713
+        "closed": 253,
+        "open": 1123,
+        "unmarked": 1733
       }
     },
     "scripts": {
@@ -450,19 +450,19 @@
       }
     },
     "ИСКУПЛЕНИЕ": {
-      "files": 153,
+      "files": 155,
       "mentions": {
         "ARCHIVE_HOLD": 226,
         "EVIDENCE_HOLD": 506,
         "HOLD-STUB": 5,
-        "LOCATOR_HOLD": 849,
-        "PUBLICATION_HOLD": 581,
-        "RIGHTS_HOLD": 355
+        "LOCATOR_HOLD": 896,
+        "PUBLICATION_HOLD": 585,
+        "RIGHTS_HOLD": 360
       },
       "status": {
-        "closed": 321,
-        "open": 688,
-        "unmarked": 1688
+        "closed": 322,
+        "open": 696,
+        "unmarked": 1735
       }
     },
     "ОБРАТНАЯ СТОРОНА КАФЕДРЫ СЕРИЯ": {
@@ -22575,6 +22575,17 @@
       }
     },
     {
+      "path": "G3_HISTORY/AV_SESSION_INVENTORY_2026-11-24.md",
+      "corpus": "G3_HISTORY",
+      "mentions": {
+        "PUBLICATION_HOLD": 1,
+        "RIGHTS_HOLD": 3
+      },
+      "status": {
+        "unmarked": 4
+      }
+    },
+    {
       "path": "G3_HISTORY/BUCK_2026.md",
       "corpus": "G3_HISTORY",
       "mentions": {
@@ -23325,6 +23336,27 @@
       }
     },
     {
+      "path": "G3_HISTORY/PRODUCT_HANDOFF_G3_EXPANSION_BOUNDED_2026-11-24.md",
+      "corpus": "G3_HISTORY",
+      "mentions": {
+        "PUBLICATION_HOLD": 1
+      },
+      "status": {
+        "unmarked": 1
+      }
+    },
+    {
+      "path": "G3_HISTORY/PRODUCT_HANDOFF_G3_EXPANSION_PROPOSAL_2026-11-24.md",
+      "corpus": "G3_HISTORY",
+      "mentions": {
+        "PUBLICATION_HOLD": 6
+      },
+      "status": {
+        "open": 3,
+        "unmarked": 3
+      }
+    },
+    {
       "path": "G3_HISTORY/PRODUCT_HANDOFF_G3_HISTORY_BOUNDED_2026-11-22.md",
       "corpus": "G3_HISTORY",
       "mentions": {
@@ -23426,12 +23458,12 @@
       "corpus": "G3_HISTORY",
       "mentions": {
         "LOCATOR_HOLD": 2,
-        "PUBLICATION_HOLD": 16,
-        "RIGHTS_HOLD": 8
+        "PUBLICATION_HOLD": 20,
+        "RIGHTS_HOLD": 12
       },
       "status": {
         "open": 2,
-        "unmarked": 24
+        "unmarked": 32
       }
     },
     {
@@ -23704,6 +23736,18 @@
       "corpus": "SOURCE_LIBRARY",
       "mentions": {
         "LOCATOR_HOLD": 2,
+        "RIGHTS_HOLD": 1
+      },
+      "status": {
+        "unmarked": 3
+      }
+    },
+    {
+      "path": "SOURCE_LIBRARY/processed/FET_SIYALA_NOCH_CASE_DOSSIER_2026-12-01.md",
+      "corpus": "SOURCE_LIBRARY",
+      "mentions": {
+        "EVIDENCE_HOLD": 1,
+        "LOCATOR_HOLD": 1,
         "RIGHTS_HOLD": 1
       },
       "status": {
@@ -26343,12 +26387,12 @@
       "mentions": {
         "EVIDENCE_HOLD": 16,
         "LOCATOR_HOLD": 1,
-        "RIGHTS_HOLD": 3
+        "RIGHTS_HOLD": 4
       },
       "status": {
         "closed": 11,
         "open": 12,
-        "unmarked": 8
+        "unmarked": 9
       }
     },
     {
@@ -26421,11 +26465,11 @@
       "corpus": "docs",
       "mentions": {
         "EVIDENCE_HOLD": 1,
-        "LOCATOR_HOLD": 2
+        "LOCATOR_HOLD": 3
       },
       "status": {
         "open": 1,
-        "unmarked": 2
+        "unmarked": 3
       }
     },
     {
@@ -26548,11 +26592,12 @@
       "corpus": "docs",
       "mentions": {
         "EVIDENCE_HOLD": 8,
-        "LOCATOR_HOLD": 1,
+        "LOCATOR_HOLD": 2,
         "PUBLICATION_HOLD": 2
       },
       "status": {
-        "open": 3,
+        "closed": 1,
+        "open": 4,
         "unmarked": 8
       }
     },
@@ -26562,12 +26607,12 @@
       "mentions": {
         "ARCHIVE_HOLD": 4,
         "EVIDENCE_HOLD": 8,
-        "LOCATOR_HOLD": 17
+        "LOCATOR_HOLD": 24
       },
       "status": {
         "closed": 4,
         "open": 7,
-        "unmarked": 22
+        "unmarked": 29
       }
     },
     {
@@ -26704,15 +26749,15 @@
       "corpus": "docs",
       "mentions": {
         "ARCHIVE_HOLD": 13,
-        "EVIDENCE_HOLD": 85,
-        "LOCATOR_HOLD": 118,
-        "PUBLICATION_HOLD": 13,
-        "RIGHTS_HOLD": 37
+        "EVIDENCE_HOLD": 86,
+        "LOCATOR_HOLD": 136,
+        "PUBLICATION_HOLD": 14,
+        "RIGHTS_HOLD": 39
       },
       "status": {
-        "closed": 66,
-        "open": 74,
-        "unmarked": 154
+        "closed": 71,
+        "open": 83,
+        "unmarked": 165
       }
     },
     {
@@ -29340,6 +29385,31 @@
       }
     },
     {
+      "path": "ИСКУПЛЕНИЕ/evidence/AGENT2_PROKOPENKO_CITED_VS_HELD_REPASS_2026-11-17.md",
+      "corpus": "ИСКУПЛЕНИЕ",
+      "mentions": {
+        "PUBLICATION_HOLD": 1,
+        "RIGHTS_HOLD": 2
+      },
+      "status": {
+        "unmarked": 3
+      }
+    },
+    {
+      "path": "ИСКУПЛЕНИЕ/evidence/AGENT2_STRICT_DEFINITE_ATONEMENT_ARGUMENT_AUDIT_2026-11-17.md",
+      "corpus": "ИСКУПЛЕНИЕ",
+      "mentions": {
+        "LOCATOR_HOLD": 43,
+        "PUBLICATION_HOLD": 3,
+        "RIGHTS_HOLD": 3
+      },
+      "status": {
+        "closed": 1,
+        "open": 6,
+        "unmarked": 42
+      }
+    },
+    {
       "path": "ИСКУПЛЕНИЕ/evidence/AGENT3_UNIVERSAL_TEXTS_APOSTATES_COVENANT_BLOOD_COSMIC_MATRIX_2026-11-15.md",
       "corpus": "ИСКУПЛЕНИЕ",
       "mentions": {
@@ -29359,12 +29429,12 @@
       "corpus": "ИСКУПЛЕНИЕ",
       "mentions": {
         "EVIDENCE_HOLD": 1,
-        "LOCATOR_HOLD": 6,
+        "LOCATOR_HOLD": 8,
         "PUBLICATION_HOLD": 1,
         "RIGHTS_HOLD": 1
       },
       "status": {
-        "open": 7,
+        "open": 9,
         "unmarked": 2
       }
     },
@@ -29843,13 +29913,13 @@
       "corpus": "ИСКУПЛЕНИЕ",
       "mentions": {
         "ARCHIVE_HOLD": 2,
-        "LOCATOR_HOLD": 10,
+        "LOCATOR_HOLD": 12,
         "PUBLICATION_HOLD": 3
       },
       "status": {
         "closed": 1,
         "open": 3,
-        "unmarked": 12
+        "unmarked": 14
       }
     },
     {

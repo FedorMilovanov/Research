@@ -3,31 +3,31 @@
   "authorityId": "RESEARCH-RELATIVE-LINKS-INVENTORY-V1",
   "root": ".",
   "scope": {
-    "markdownFiles": 2430
+    "markdownFiles": 2441
   },
   "totals": {
     "byState": {
-      "resolves": 3252,
+      "resolves": 3264,
       "missing": 58,
       "outside": 0,
       "unqualified": 0,
-      "external": 6621,
+      "external": 6737,
       "missing-anchor": 0,
-      "fragment": 28,
+      "fragment": 29,
       "missing-fragment": 0
     },
     "byKind": {
-      "external": 6621,
-      "fragment": 28,
+      "external": 6737,
+      "fragment": 29,
       "missing": 58,
-      "resolves": 3252
+      "resolves": 3264
     },
     "defects": 58,
     "fragments": {
-      "total": 48,
-      "inPage": 28,
+      "total": 49,
+      "inPage": 29,
       "crossFile": 20,
-      "resolved": 48,
+      "resolved": 49,
       "unresolved": 0,
       "note": "Links whose target carries a #fragment; in-page anchors are reported, not counted as defects."
     },

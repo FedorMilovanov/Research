@@ -31,6 +31,13 @@ class ActionsAssessmentTests(unittest.TestCase):
         self.assertEqual(count, 30)
         self.assertEqual(len(self.receipt_ids), 8)
 
+    def test_committed_preservation_receipt_passes(self) -> None:
+        data = json.loads(validator.MANIFEST.read_text(encoding='utf-8'))
+        errors = []
+        count = validator.validate_actions_preservation(data, data['receipts'], errors)
+        self.assertEqual(errors, [])
+        self.assertEqual(count, 8)
+
     def test_missing_unpreserved_row_is_rejected(self) -> None:
         rows = [
             line for line in self.text.splitlines()
