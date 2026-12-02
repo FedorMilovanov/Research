@@ -95,8 +95,13 @@ def preserved_g3_artifact_reference(url: str, example_paths: str, repo_root: Pat
         manifest = json.loads(manifest_bytes)
         receipt = json.loads(receipt_bytes)
 
+        if not all(isinstance(value, dict) for value in (durable, manifest, receipt)):
+            return False
+        receipt_sets = durable.get("supplementalCustodyReceiptSets", [])
+        if not isinstance(receipt_sets, list) or not all(isinstance(item, dict) for item in receipt_sets):
+            return False
         supplemental = [
-            item for item in durable.get("supplementalCustodyReceiptSets", [])
+            item for item in receipt_sets
             if item.get("id") == G3_ACTIONS_RECEIPT_ID
         ]
         if len(supplemental) != 1:
@@ -106,11 +111,16 @@ def preserved_g3_artifact_reference(url: str, example_paths: str, repo_root: Pat
         receipt_sha = hashlib.sha256(receipt_bytes).hexdigest()
         source_manifest_binding = receipt.get("sourceManifest") or {}
         destination = receipt.get("destination") or {}
-        custody_owner = destination.get("custodyOwner") or {}
         publication_boundary = receipt.get("publicationAndLegalBoundary") or {}
-        if not isinstance(source_manifest_binding, dict) or not isinstance(destination, dict):
+        if not all(isinstance(value, dict) for value in (
+            source_manifest_binding, destination, publication_boundary
+        )):
             return False
-        if not isinstance(custody_owner, dict) or not isinstance(publication_boundary, dict):
+        custody_owner = destination.get("custodyOwner") or {}
+        if not isinstance(custody_owner, dict):
+            return False
+        boundary_holds = publication_boundary.get("holds")
+        if not isinstance(boundary_holds, list):
             return False
 
         if (durable.get("status") != "RESEARCH_ONLY_PUBLICATION_HOLD"
@@ -132,12 +142,14 @@ def preserved_g3_artifact_reference(url: str, example_paths: str, repo_root: Pat
                 or publication_boundary.get("publicationState") != "BLOCKED"
                 or publication_boundary.get("rightsState") != "PRIVATE_STUDY_ONLY"
                 or not {"PUBLICATION_HOLD", "RIGHTS_HOLD", "EVIDENCE_HOLD"}
-                    <= set(publication_boundary.get("holds", []))):
+                    <= set(boundary_holds)):
             return False
 
         manifest_items = manifest.get("artifacts", [])
         receipt_items = receipt.get("artifacts", [])
-        if len(manifest_items) != 8 or len(receipt_items) != 8:
+        if (not isinstance(manifest_items, list) or not isinstance(receipt_items, list)
+                or len(manifest_items) != 8 or len(receipt_items) != 8
+                or not all(isinstance(item, dict) for item in manifest_items + receipt_items)):
             return False
         manifest_by_id = {int(item["githubActionsArtifactId"]): item for item in manifest_items}
         receipt_by_id = {int(item["githubActionsArtifactId"]): item for item in receipt_items}
@@ -160,7 +172,11 @@ def preserved_g3_artifact_reference(url: str, example_paths: str, repo_root: Pat
                 return False
             permission = archived.get("directPermissionCheck") or {}
             zip_integrity = archived.get("zipIntegrity") or {}
+            if not isinstance(permission, dict) or not isinstance(zip_integrity, dict):
+                return False
             active_permission = permission.get("activePermission") or {}
+            if not isinstance(active_permission, dict):
+                return False
             if (archived.get("sourceRepository") != "FedorMilovanov/Research"
                     or archived.get("sourceArtifactApiDigest") != f"sha256:{digest}"
                     or archived.get("destinationProvider") != "Google Drive"

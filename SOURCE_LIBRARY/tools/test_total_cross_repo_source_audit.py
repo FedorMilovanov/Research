@@ -492,6 +492,31 @@ class URLTemplateAndCustodyTests(unittest.TestCase):
             url, "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json", self.root
         ))
 
+    def test_g3_source_repository_binding_is_exact(self):
+        ids = self.write_custody_fixture()
+        url = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[0]}"
+        manifest_path = self.root / "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
+        receipt_path = self.root / "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
+        durable_path = self.root / "G3_HISTORY/DURABLE_CUSTODY_MANIFEST.json"
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        manifest["repository"] = "FedorMilovanov/Other"
+        manifest_bytes = json.dumps(manifest, separators=(",", ":")).encode()
+        manifest_path.write_bytes(manifest_bytes)
+        manifest_sha = hashlib.sha256(manifest_bytes).hexdigest()
+        receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
+        receipt["sourceManifestSha256"] = manifest_sha
+        receipt["sourceManifest"]["sha256"] = manifest_sha
+        receipt_bytes = json.dumps(receipt, separators=(",", ":")).encode()
+        receipt_path.write_bytes(receipt_bytes)
+        durable = json.loads(durable_path.read_text(encoding="utf-8"))
+        supplemental = durable["supplementalCustodyReceiptSets"][0]
+        supplemental["sourceManifestSha256"] = manifest_sha
+        supplemental["receiptSha256"] = hashlib.sha256(receipt_bytes).hexdigest()
+        durable_path.write_text(json.dumps(durable, separators=(",", ":")), encoding="utf-8")
+        self.assertFalse(preserved_g3_artifact_reference(
+            url, "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json", self.root
+        ))
+
     def test_g3_publication_and_rights_holds_are_mandatory(self):
         ids = self.write_custody_fixture()
         url = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[0]}"
