@@ -3,7 +3,7 @@
 **As of:** 2026-10-26, publication pass (branch `arena/0bdf988d-research`, PR #237)  
 **Scope:** continue the SUNO and historical-research workstream without inventing missing assets or disturbing Research root authority.
 
-**First message for a fresh agent:** `SUNO_HYMNS/AGENT_PROMPT.md` — a subject template, reading order, gates and historical dead ends. PR #237/its Arena ref above are historical, not a launch assignment. Start only with a fresh owner-authorized bounded mission, actual ref/allowed paths and current corpus authority. Keep the template current without rewriting historical receipts.
+**Fresh Arena launch:** use the single [ARENA_CORE_PROMPT.md](https://github.com/FedorMilovanov/AuditRepo/blob/main/references/ARENA_CORE_PROMPT.md) unchanged and fill its MISSION ASSIGNMENT. `SUNO_HYMNS/AGENT_PROMPT.md` is only the subject-specific assignment brief, reading order, gates and historical dead ends; it is not a standalone prompt. This pointer becomes active after AuditRepo #630 is merged. PR #237/its Arena ref above are historical, not a launch assignment. Start only with a fresh owner-authorized bounded mission, actual ref/allowed paths and current corpus authority. Never rewrite historical receipts.
 
 ## Mandatory preflight
 
