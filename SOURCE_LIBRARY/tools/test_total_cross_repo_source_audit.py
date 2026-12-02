@@ -199,7 +199,7 @@ class EmbeddedLocatorTests(unittest.TestCase):
         self.assertEqual(contexts["gone.md"], ("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
         self.assertEqual(contexts["also-gone.md"], ("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
 
-    def test_generated_doc_map_template_link_is_not_a_live_script_relative_link(self):
+    def test_generated_verified_readme_link_is_not_a_live_script_relative_link(self):
         text = 'VERIFIED_README = """See [`../DOC_MAP.md`](../DOC_MAP.md)."""\n'
         path = self.file("scripts/scaffold_project.py", text)
         contexts = embedded_locator_contexts(path, text, self.root)

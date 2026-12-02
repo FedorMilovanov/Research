@@ -250,8 +250,8 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
     targets remain in the original missing-link queue.
     """
     is_test = source.suffix == ".py" and source.name.startswith("test_")
-    generated_template = source.suffix == ".py" and source.name == "scaffold_project.py"
     relative = source.relative_to(root).as_posix()
+    generated_template = source.suffix == ".py" and relative == "scripts/scaffold_project.py"
     sync = relative == "ИСКУПЛЕНИЕ/evidence/synchronization_2026-11-02.json"
     fathers_registry = relative == "ИСКУПЛЕНИЕ/fathers/data/fathers-corpus-v1.json"
     state_stamps_registry = relative == "data/state-stamps-2026-11-18.json"
