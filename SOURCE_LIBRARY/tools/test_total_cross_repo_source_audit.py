@@ -14,7 +14,9 @@ from total_cross_repo_source_audit import snapshot_research, git_head, embedded_
 with tempfile.TemporaryDirectory() as output:
     with patch.dict(os.environ, {"AUDIT_OUT": output}):
         from refine_total_cross_repo_audit import documented_root_locators, refine_missing
-        from classify_dead_source_urls import (\n            documented_failed_route_reference, is_template_url, preserved_g3_artifact_reference\n        )
+        from classify_dead_source_urls import (
+            documented_failed_route_reference, is_template_url, preserved_g3_artifact_reference
+        )
 
 
 class HistoricalLocatorTests(unittest.TestCase):
