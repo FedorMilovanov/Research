@@ -155,6 +155,9 @@ def markdown_targets(text: str) -> list[str]:
 
 
 def committed_file(root: Path, relative: str) -> Path | None:
+    if (not relative or relative.startswith(("/", "\\")) or "\\" in relative
+            or ":" in relative or ".." in relative.split("/")):
+        return None
     candidate = (root / relative).resolve()
     if not candidate.is_relative_to(root.resolve()) or not candidate.is_file():
         return None
@@ -168,7 +171,15 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
     the typed context. Unknown schemas, mixed contexts, and missing real
     targets remain in the original missing-link queue.
     """
+    is_test = source.suffix == ".py" and source.name.startswith("test_")
+    relative = source.relative_to(root).as_posix()
+    sync = relative == "ИСКУПЛЕНИЕ/evidence/synchronization_2026-11-02.json"
+    fathers_registry = relative == "ИСКУПЛЕНИЕ/fathers/data/fathers-corpus-v1.json"
+    if not (is_test or sync or fathers_registry):
+        return {}
     raw_counts = Counter(markdown_targets(text))
+    if not raw_counts:
+        return {}
     attr_targets = {m.group(1).strip() for m in ATTR_RE.finditer(text)}
     found: dict[str, list[tuple[str, str] | None]] = defaultdict(list)
 
@@ -189,7 +200,7 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
             else:
                 found[target].append(None)
 
-    if source.suffix == ".py" and source.name.startswith("test_"):
+    if is_test:
         try:
             syntax = ast.parse(text)
         except SyntaxError:
@@ -215,9 +226,7 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
             return {}
         if not isinstance(data, dict) or data.get("schemaVersion") != 1:
             return {}
-        relative = source.relative_to(root).as_posix()
-        sync = relative == "ИСКУПЛЕНИЕ/evidence/synchronization_2026-11-02.json"
-        fathers = (relative == "ИСКУПЛЕНИЕ/fathers/data/fathers-corpus-v1.json"
+        fathers = (fathers_registry
                    and data.get("authorityId") == "FATHERS-CORPUS-AUTHORITY-2026-10-07"
                    and data.get("corpusPath") == "ИСКУПЛЕНИЕ/fathers")
         entry = committed_file(root, str(data.get("stableEntrypoint", ""))) if fathers else None
