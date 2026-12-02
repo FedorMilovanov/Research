@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
@@ -11,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REG = ROOT / "data/source-url-replacements-2026-08-02.json"
 DOC = ROOT / "SOURCE_LIBRARY/CURRENT_SOURCE_URL_AUTHORITY_2026-08-02.md"
 BASELINE_IDS = {f"URLR-{i:03d}" for i in range(1, 9)}
+BASELINE_ROWS_SHA256 = "8e50950aebf0813b5b7ac6a34a8bde0583aa57d7bd9c424d54ac96b496b335b8"
 STATUSES = {"REPLACE", "REPLACE_WITH_RIGHTS_HOLD", "REPLACE_WITH_VERSION_PIN", "ADD_VERSION_HISTORY"}
 
 
@@ -67,6 +69,11 @@ def validate(data: dict, text: str) -> list[str]:
             req(new_url in text, f"{rid}: replacement target missing from authority document")
         req(f"| {rid} |" in text, f"{rid}: missing authority document row")
     req(BASELINE_IDS.issubset(ids), "original eight decision IDs must be preserved")
+    baseline = sorted((row for row in rows if isinstance(row, dict) and row.get("id") in BASELINE_IDS),
+                      key=lambda row: row["id"])
+    canonical = json.dumps(baseline, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    req(hashlib.sha256(canonical).hexdigest() == BASELINE_ROWS_SHA256,
+        "original eight decision records must remain unchanged")
     req(len(ids) == len(set(ids)), "duplicate IDs")
     req(len(old) == len(set(old)), "duplicate old URLs")
     req(len(new) == len(set(new)), "duplicate new URLs")

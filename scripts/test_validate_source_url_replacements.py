@@ -1,5 +1,4 @@
 """Offline regression tests for the existing source URL authority."""
-import copy
 import json
 import unittest
 
@@ -18,6 +17,11 @@ class ReplacementTests(unittest.TestCase):
         self.data["records"].pop(0)
         self.data["counts"]["confirmedReplacements"] -= 1
         self.assertIn("original eight decision IDs must be preserved", authority.validate(self.data, self.text))
+
+    def test_original_decision_cannot_be_rewritten(self):
+        self.data["records"][0]["newUrl"] = "https://example.invalid/replacement"
+        self.assertIn("original eight decision records must remain unchanged",
+                      authority.validate(self.data, self.text))
 
     def test_duplicate_original_url(self):
         self.data["records"][-1]["oldUrl"] = self.data["records"][0]["oldUrl"]
