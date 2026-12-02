@@ -1,522 +1,745 @@
-"""Offline regression tests for exact checkout and documented historical locators."""
+#!/usr/bin/env python3
+"""Classify refined DEAD URLs into actionable source failures vs parser/ledger noise."""
+from __future__ import annotations
+
+import csv
+import html
 import hashlib
 import json
 import os
-import subprocess
-import tempfile
-import unittest
+import re
+import time
+from collections import Counter
 from pathlib import Path
-from unittest.mock import patch
+from urllib.parse import unquote, urljoin, urlsplit, urlunsplit
 
-from total_cross_repo_source_audit import snapshot_research, git_head, embedded_locator_contexts, markdown_targets, extract_local_targets, extract_external_urls
+import requests
 
-# The legacy refiner creates its output directory on import; isolate that side effect.
-with tempfile.TemporaryDirectory() as output:
-    with patch.dict(os.environ, {"AUDIT_OUT": output}):
-        from refine_total_cross_repo_audit import documented_root_locators, refine_missing
-        from classify_dead_source_urls import (
-            documented_failed_route_reference, is_template_url, preserved_g3_artifact_reference
-        )
+ROOT = Path(os.environ.get("AUDIT_OUT", "total-audit-output"))
+SRC = ROOT / "refined" / "refined_source_url_audit.csv"
+OUT = ROOT / "dead-url-classification"
+OUT.mkdir(parents=True, exist_ok=True)
+
+UA = "TheLegendaryPoet-DeadSourceClassifier/2026-07-30"
+BROWSER_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/148.0.0.0 Safari/537.36"
+)
+REPLACEMENT_REGISTRY = Path(
+    os.environ.get(
+        "SOURCE_URL_REPLACEMENT_REGISTRY",
+        "data/source-url-replacements-2026-08-02.json",
+    )
+)
+
+TECH_PATH_RE = re.compile(
+    r"(^|/)(scripts?|tests?|fixtures?|audit|incoming|archive|stale-incoming|_build-tools|docs/design-references)(/|$)",
+    re.I,
+)
+SOURCE_PATH_RE = re.compile(
+    r"source|sources|research|bibliograph|ledger|primary|manuscript|rights|"
+    r"источник|литератур|библиограф|рукопис|архив",
+    re.I,
+)
+TEMPLATE_RE = re.compile(r"\$\{?|\{\{|\{[A-Za-z_][A-Za-z0-9_]*|%[A-Z_]+%|<[^>]+>|\*\.")
+CSV_METADATA_SUFFIX_RE = re.compile(
+    r",(?:Official|Contemporary|physical|reproduced|Complete|\d{1,5})$",
+    re.I,
+)
+METADATA_DOMAINS = {
+    "samizdat.library.utoronto.ca",
+    "almanah.bogomysliye.com",
+    "repository.up.ac.za",
+}
+LEGACY_PROJECT_DOMAINS = {"raw.githubusercontent.com", "github.com"}
+
+G3_ACTIONS_MANIFEST_PATH = "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
+G3_ACTIONS_RECEIPT_PATH = "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
+G3_DURABLE_MANIFEST_PATH = "G3_HISTORY/DURABLE_CUSTODY_MANIFEST.json"
+G3_ACTIONS_RECEIPT_ID = "G3-ACTIONS-PRESERVATION-CUSTODY-RECEIPT-2026-11-21"
+G3_ACTIONS_RECEIPT_STATUS = "ACQUIRED_DURABLE_8_OF_8_PRIVATE_DRIVE_READBACK_VERIFIED"
+GITHUB_PLACEHOLDER_RE = re.compile(
+    r"^(?:владелец|owner|username)/(?:проект|project|repo)(?:\.git)?$",
+    re.I,
+)
 
 
-class HistoricalLocatorTests(unittest.TestCase):
-    def fixture(self, target="data/exists.json", repo="Research", include=True):
-        source = "history/README.md"
-        ledger = {"schemaVersion": 1, "authorityId": "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1",
-                  "exceptions": [{"file": source, "target": target, "reason": "Historical root copy"}]}
-        raw = json.dumps(ledger).encode("utf-8")
-        rows = [{"repo": "Research", "path": "data/relative-link-exceptions-v1.json",
-                 "sha256": hashlib.sha256(raw).hexdigest()},
-                {"repo": "Research", "path": source, "sha256": "source"}]
-        if include:
-            rows.append({"repo": "Research", "path": "data/exists.json", "sha256": "target"})
-        row = {"repo": repo, "source_path": source, "target": target,
-               "resolved_candidate": "history/" + target}
-        return rows, raw, row
+def is_template_url(url: str) -> bool:
+    if TEMPLATE_RE.search(url):
+        return True
+    try:
+        parts = urlsplit(url)
+        path = unquote(parts.path).strip("/")
+    except ValueError:
+        return False
+    return (parts.netloc.lower().removeprefix("www.") == "github.com"
+            and bool(GITHUB_PLACEHOLDER_RE.fullmatch(path)))
 
-    def test_exact_documented_root_target(self):
-        rows, raw, row = self.fixture()
-        result = refine_missing(row, documented_root_locators(rows, raw))
-        self.assertEqual(result["classification"], "DOCUMENTED_HISTORICAL_ROOT_LOCATOR")
-        self.assertEqual(result["historical_root_target"], "data/exists.json")
-        self.assertEqual(result["resolved_candidate"], "history/data/exists.json")
 
-    def test_undeclared_target_stays_actionable(self):
-        rows, raw, row = self.fixture()
-        row["target"] = "data/other.json"
-        self.assertEqual(refine_missing(row, documented_root_locators(rows, raw))["classification"],
-                         "LIKELY_MISSING_FILE_REFERENCE")
+def preserved_g3_artifact_reference(url: str, example_paths: str, repo_root: Path) -> bool:
+    """Recognize only the eight expired artifact URLs whose exact ZIP bytes have a pinned custody receipt."""
+    if example_paths.strip() != G3_ACTIONS_MANIFEST_PATH:
+        return False
+    try:
+        parts = urlsplit(url)
+        match = re.fullmatch(r"/repos/FedorMilovanov/Research/actions/artifacts/(\d+)", parts.path)
+        if (parts.scheme != "https" or parts.netloc.lower() != "api.github.com" or not match
+                or parts.query or parts.fragment):
+            return False
+        artifact_id = int(match.group(1))
 
-    def test_missing_root_target_stays_actionable(self):
-        rows, raw, row = self.fixture(include=False)
-        self.assertEqual(refine_missing(row, documented_root_locators(rows, raw))["classification"],
-                         "LIKELY_MISSING_FILE_REFERENCE")
+        manifest_bytes = (repo_root / G3_ACTIONS_MANIFEST_PATH).read_bytes()
+        receipt_bytes = (repo_root / G3_ACTIONS_RECEIPT_PATH).read_bytes()
+        durable = json.loads((repo_root / G3_DURABLE_MANIFEST_PATH).read_text(encoding="utf-8"))
+        manifest = json.loads(manifest_bytes)
+        receipt = json.loads(receipt_bytes)
 
-    def test_other_repository_not_exempted(self):
-        rows, raw, row = self.fixture(repo="AuditRepo")
-        self.assertEqual(refine_missing(row, documented_root_locators(rows, raw))["classification"],
-                         "LIKELY_MISSING_FILE_REFERENCE")
-
-    def test_exact_documented_root_target_can_be_scoped_to_another_repository(self):
-        source = "docs/history/README.md"
-        target = "docs/WORK_MODES.md"
-        ledger = {"schemaVersion": 1, "authorityId": "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1",
-                  "exceptions": [{"repo": "gb-is-my-strength", "file": source, "target": target,
-                                  "reason": "Historical pre-split snapshot; authored from repository root"}]}
-        raw = json.dumps(ledger).encode("utf-8")
-        rows = [
-            {"repo": "Research", "path": "data/relative-link-exceptions-v1.json",
-             "sha256": hashlib.sha256(raw).hexdigest()},
-            {"repo": "gb-is-my-strength", "path": source, "sha256": "source"},
-            {"repo": "gb-is-my-strength", "path": target, "sha256": "root-target"},
+        supplemental = [
+            item for item in durable.get("supplementalCustodyReceiptSets", [])
+            if item.get("id") == G3_ACTIONS_RECEIPT_ID
         ]
-        row = {"repo": "gb-is-my-strength", "source_path": source, "target": target,
-               "resolved_candidate": "docs/history/docs/WORK_MODES.md"}
-        result = refine_missing(row, documented_root_locators(rows, raw))
-        self.assertEqual(result["classification"], "DOCUMENTED_HISTORICAL_ROOT_LOCATOR")
-        self.assertEqual(result["historical_root_target"], target)
-
-    def test_wrong_ledger_hash_fails_closed(self):
-        rows, raw, _ = self.fixture()
-        with self.assertRaisesRegex(ValueError, "does not match"):
-            documented_root_locators(rows, raw + b" ")
-
-    def test_encoded_traversal_not_accepted(self):
-        rows, raw, row = self.fixture(target="%2e%2e/data/exists.json")
-        self.assertFalse(documented_root_locators(rows, raw))
-
-
-class EmbeddedLocatorTests(unittest.TestCase):
-    def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
-        self.addCleanup(self.tmp.cleanup)
-        self.root = Path(self.tmp.name).resolve()
-
-    def file(self, path, text=""):
-        target = self.root / path
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(text, encoding="utf-8")
-        return target
-
-    def sync(self, target="../source.md", extra=None, exists=True):
-        self.file("ИСКУПЛЕНИЕ/drafts/owner.md")
-        if exists:
-            self.file("ИСКУПЛЕНИЕ/source.md")
-        data = {"schemaVersion": 1, "repairs": [
-            {"file": "ИСКУПЛЕНИЕ/drafts/owner.md", "required": "[witness](" + target + ")"}]}
-        if extra is not None:
-            data["unknown"] = extra
-        text = json.dumps(data, ensure_ascii=False)
-        return self.file("ИСКУПЛЕНИЕ/evidence/synchronization_2026-11-02.json", text), text
-
-    def test_declared_manuscript_base(self):
-        path, text = self.sync()
-        self.assertEqual(embedded_locator_contexts(path, text, self.root)["../source.md"],
-                         ("SCHEMA_CONTEXT_RESOLVES", "ИСКУПЛЕНИЕ/source.md"))
-
-    def test_absent_target_and_unknown_context_stay_actionable(self):
-        path, text = self.sync(exists=False)
-        self.assertEqual(embedded_locator_contexts(path, text, self.root), {})
-        path, text = self.sync(extra="[unknown](../source.md)")
-        self.assertEqual(embedded_locator_contexts(path, text, self.root), {})
-
-    def test_outside_root_does_not_resolve(self):
-        path, text = self.sync(target="../../../../outside.md")
-        self.assertEqual(embedded_locator_contexts(path, text, self.root), {})
-
-    def test_test_fixture_and_mixed_production_literal(self):
-        text = "import unittest\nclass TestX(unittest.TestCase):\n def test_bad(self):\n  x = '[bad](../absent.md)'\n"
-        path = self.file("scripts/test_x.py", text)
-        self.assertEqual(embedded_locator_contexts(path, text, self.root)["../absent.md"],
-                         ("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
-        self.assertEqual(embedded_locator_contexts(path, text + "value = '[other](../absent.md)'\n", self.root), {})
-
-    def test_test_fixture_with_escaped_runtime_fence_is_not_live(self):
-        text = (
-            "import unittest\n"
-            "class TestX(unittest.TestCase):\n"
-            " def test_bad(self):\n"
-            "  x = \"\\x60\\x60\\x60md\\n[bad](../no_such_file.md)\\n\\x60\\x60\\x60\\n\"\n"
-        )
-        path = self.file("scripts/test_x.py", text)
-        self.assertEqual(embedded_locator_contexts(path, text, self.root)["../no_such_file.md"],
-                         ("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
-
-    def test_fathers_corpus_base(self):
-        base = "ИСКУПЛЕНИЕ/fathers"
-        self.file(base + "/00.md")
-        self.file(base + "/source.md")
-        data = {"schemaVersion": 1, "authorityId": "FATHERS-CORPUS-AUTHORITY-2026-10-07",
-                "corpusPath": base, "stableEntrypoint": base + "/00.md",
-                "falseFriendRegister": [{"tag": "FALSE_LOCATOR` (note [`source`](source.md))"}]}
-        text = json.dumps(data, ensure_ascii=False)
-        path = self.file(base + "/data/fathers-corpus-v1.json", text)
-        self.assertEqual(embedded_locator_contexts(path, text, self.root)["source.md"],
-                         ("SCHEMA_CONTEXT_RESOLVES", base + "/source.md"))
-
-    def test_refiner_preserves_unresolved_diagnostic(self):
-        row = {"repo": "Research", "source_path": "scripts/test_x.py", "target": "../absent.md",
-               "resolved_candidate": "absent.md", "locator_kind": "TEST_FIXTURE_NOT_LIVE_LOCATOR",
-               "locator_context": "unittest literal"}
-        self.assertEqual(refine_missing(row, {})["classification"], "TEST_FIXTURE_NOT_LIVE_LOCATOR")
-        row["locator_context"] = ""
-        self.assertEqual(refine_missing(row, {})["classification"], "LIKELY_MISSING_FILE_REFERENCE")
-
-
-    def test_double_backtick_and_fenced_code_are_not_live_links(self):
-        text = (
-            "[real](exists.md)\\n"
-            "`[inline](missing-inline.md)`\\n"
-            "``## См. [`X`](x.md)``\\n"
-            "```md\\n[block](missing-block.md)\\n```\\n"
-            "[`code label`](code-label.md)\\n"
-        )
-        self.assertEqual(markdown_targets(text), ["exists.md", "code-label.md"])
-
-    def test_shell_variable_is_not_html_src_attribute(self):
-        shell = Path("apply.sh")
-        self.assertEqual(extract_local_targets(shell, 'SRC="$HERE/.github/workflows/secret-scan.yml"'), [])
-        html_path = Path("page.html")
-        self.assertEqual(extract_local_targets(html_path, '<img SRC="missing.png">'), ["missing.png"])
-
-    def test_markdown_html_attributes_inside_code_are_not_live_targets(self):
-        text = (
-            "```html\n<link href=\"fenced.json\">\n```\n"
-            "`<link href=\"inline.json\">`\n"
-            "<link href=\"live.json\">\n"
-        )
-        self.assertEqual(extract_local_targets(Path("contract.md"), text), ["live.json"])
-
-    def test_actual_relative_link_test_fixture_is_classified(self):
-        text = (
-            "import unittest\n"
-            "class QuotedSyntaxTests(unittest.TestCase):\n"
-            " def test_inline_code_is_not_a_locator(self):\n"
-            "  self.fx.write('docs/page.md', 'В статьях `[…](…)` ноль, а `[x](gone.md)` — пример.\\n')\n"
-            "class ExceptionTests(unittest.TestCase):\n"
-            " def setUp(self):\n"
-            "  self.fx.write('docs/page.md', '[a](gone.md)\\n[b](also-gone.md)\\n')\n"
-        )
-        path = self.file("scripts/test_audit_relative_links.py", text)
-        contexts = embedded_locator_contexts(path, text, self.root)
-        self.assertEqual(contexts["gone.md"], ("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
-        self.assertEqual(contexts["also-gone.md"], ("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
-
-    def test_generated_verified_readme_link_is_not_a_live_script_relative_link(self):
-        text = 'VERIFIED_README = """See [`../DOC_MAP.md`](../DOC_MAP.md)."""\n'
-        path = self.file("scripts/scaffold_project.py", text)
-        contexts = embedded_locator_contexts(path, text, self.root)
-        self.assertEqual(contexts["../DOC_MAP.md"],
-                         ("GENERATED_TEMPLATE_RELATIVE_LINK", "VERIFIED_README generated project-root link"))
-        row = {"repo": "AuditRepo", "source_path": "scripts/scaffold_project.py", "target": "../DOC_MAP.md",
-               "resolved_candidate": "DOC_MAP.md", "locator_kind": contexts["../DOC_MAP.md"][0],
-               "locator_context": contexts["../DOC_MAP.md"][1]}
-        self.assertEqual(refine_missing(row, {})["classification"], "TEMPLATE_OR_PATTERN_FALSE_POSITIVE")
-
-    def test_generated_verified_readme_link_is_classified_from_auditrepo_root(self):
-        repo_root = self.root / "AuditRepo"
-        source = repo_root / "scripts" / "scaffold_project.py"
-        source.parent.mkdir(parents=True, exist_ok=True)
-        text = 'VERIFIED_README = """See [`../DOC_MAP.md`](../DOC_MAP.md)."""\n'
-        source.write_text(text, encoding="utf-8")
-        contexts = embedded_locator_contexts(source, text, repo_root)
-        self.assertEqual(
-            contexts["../DOC_MAP.md"],
-            ("GENERATED_TEMPLATE_RELATIVE_LINK", "VERIFIED_README generated project-root link"),
-        )
-        row = {
-            "repo": "AuditRepo",
-            "source_path": "scripts/scaffold_project.py",
-            "target": "../DOC_MAP.md",
-            "resolved_candidate": "DOC_MAP.md",
-            "locator_kind": contexts["../DOC_MAP.md"][0],
-            "locator_context": contexts["../DOC_MAP.md"][1],
-        }
-        self.assertEqual(refine_missing(row, {})["classification"], "TEMPLATE_OR_PATTERN_FALSE_POSITIVE")
-
-        unrelated = repo_root / "scripts" / "unrelated.py"
-        unrelated.write_text(text, encoding="utf-8")
-        self.assertEqual(embedded_locator_contexts(unrelated, text, repo_root), {})
-
-    def test_state_stamp_markdown_resolves_from_stamped_file(self):
-        owner = "ИСКУПЛЕНИЕ/fathers/06_METAPHOR_AND_MODEL_MAP.md"
-        target = "ИСКУПЛЕНИЕ/fathers/10_ORIGINAL_LANGUAGE_VERIFICATION.md"
-        self.file(owner)
-        self.file(target)
-        data = {"schemaVersion": "state-stamps/1", "authorityId": "STATE-STAMPS-2026-11-18",
-                "root": ".", "findings": [{"file": owner, "text": "See [10_](10_ORIGINAL_LANGUAGE_VERIFICATION.md)."}]}
-        text = json.dumps(data, ensure_ascii=False)
-        path = self.file("data/state-stamps-2026-11-18.json", text)
-        self.assertEqual(embedded_locator_contexts(path, text, self.root)["10_ORIGINAL_LANGUAGE_VERIFICATION.md"],
-                         ("SCHEMA_CONTEXT_RESOLVES", target))
-
-    def test_state_stamp_unknown_authority_and_missing_owner_fail_closed(self):
-        data = {"schemaVersion": "state-stamps/1", "authorityId": "OTHER",
-                "root": ".", "findings": [{"file": "missing.md", "text": "[x](target.md)"}]}
-        text = json.dumps(data)
-        path = self.file("data/state-stamps-2026-11-18.json", text)
-        self.assertEqual(embedded_locator_contexts(path, text, self.root), {})
-
-    def test_documented_external_checkout_requires_exact_ledger_and_source_marker(self):
-        source = "БИОГРАФИИ/Джон Гилл/01_SERIES_GAPS_AND_PRIMARY_SOURCES.md"
-        targets = [
-            "../AUDIT_gb-main_e044908e_2026-07-05.md",
-            "./AUDIT_gb-main_14a49be8_2026-07-06_cycle2.md",
-            "./AUDIT_gb-main_14a49be8_2026-07-06_cycle3.md",
-            "../verified/MASTER_BUG_MATRIX.md",
-        ]
-        section = (
-            "## 7. Перекрёстные ссылки\n"
-            + "\n".join(f"[archive]({target})" for target in targets)
-            + "\n- `HISTORICAL` — **пять ссылок выше ведут на объекты, которых нет в этом репозитории.** "
-              "`AUDIT_gb-main_*` и `verified/MASTER_BUG_MATRIX.md` принадлежали параллельному "
-              "аудиторскому checkout; они не были перемещены вместе с отделом.\n"
-        )
-        self.file(source, section)
-        entries = [{"file": source, "target": target, "kind": "DOCUMENTED_EXTERNAL_CHECKOUT",
-                    "reason": "HISTORICAL: parallel audit checkout not migrated"} for target in targets]
-        ledger = {"schemaVersion": 1, "authorityId": "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1",
-                  "exceptions": entries}
-        self.file("data/relative-link-exceptions-v1.json", json.dumps(ledger, ensure_ascii=False))
-        contexts = embedded_locator_contexts(self.root / source, section, self.root)
-        self.assertEqual(set(contexts), set(targets))
-        self.assertTrue(all(value[0] == "DOCUMENTED_EXTERNAL_CHECKOUT" for value in contexts.values()))
-
-    def test_external_checkout_reference_without_marker_stays_actionable(self):
-        source = "БИОГРАФИИ/Джон Гилл/01_SERIES_GAPS_AND_PRIMARY_SOURCES.md"
-        target = "../AUDIT_gb-main_e044908e_2026-07-05.md"
-        section = f"## 7. Перекрёстные ссылки\n[archive]({target})\n"
-        self.file(source, section)
-        ledger = {"schemaVersion": 1, "authorityId": "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1",
-                  "exceptions": [{"file": source, "target": target, "kind": "DOCUMENTED_EXTERNAL_CHECKOUT",
-                                  "reason": "HISTORICAL"}]}
-        self.file("data/relative-link-exceptions-v1.json", json.dumps(ledger))
-        self.assertEqual(embedded_locator_contexts(self.root / source, section, self.root), {})
-
-class SnapshotTests(unittest.TestCase):
-    def test_exact_detached_head_and_no_dirty_bytes(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            source, shallow, destination = root / "source", root / "shallow", root / "snapshot"
-            subprocess.run(["git", "init", "-q", str(source)], check=True)
-            file = source / "marker.txt"
-            def git(*args):
-                subprocess.run(["git", "-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
-                                *args], cwd=source, check=True, stdout=subprocess.DEVNULL)
-            file.write_text("first", encoding="utf-8")
-            git("add", "marker.txt")
-            git("commit", "-m", "first")
-            file.write_text("second", encoding="utf-8")
-            git("add", "marker.txt")
-            git("commit", "-m", "second")
-            subprocess.run(["git", "clone", "--depth", "1", source.as_uri(), str(shallow)], check=True,
-                           stdout=subprocess.DEVNULL)
-            subprocess.run(["git", "checkout", "--detach", "HEAD"], cwd=shallow, check=True,
-                           stdout=subprocess.DEVNULL)
-            head = git_head(shallow)
-            (shallow / "marker.txt").write_text("dirty", encoding="utf-8")
-            self.assertEqual(snapshot_research(shallow, destination), head)
-            self.assertEqual(git_head(destination), head)
-            self.assertEqual((destination / "marker.txt").read_text(encoding="utf-8"), "second")
-            self.assertEqual((shallow / "marker.txt").read_text(encoding="utf-8"), "dirty")
-
-
-class ExternalUrlExtractionTests(unittest.TestCase):
-    def test_markdown_destinations_preserve_apostrophes_and_balanced_parentheses(self):
-        spurgeon = "https://commons.wikimedia.org/wiki/File:Spurgeon's_Sermons_-_Vol._7_-_Metropolitan_Tabernacle_Pulpit_(IA_SpurgeonMetropolitanPt07).pdf"
-        folger = "https://folgerpedia.folger.edu/Historicizing_Shakespeare's_Language:_Social_Discourse_and_Cultural_Production_(seminar)"
-        text = f"[Spurgeon]({spurgeon}) and [Folger]({folger})"
-        self.assertEqual(extract_external_urls(text), [spurgeon, folger])
-
-    def test_bare_url_preserves_apostrophe_and_balanced_parentheses(self):
-        url = "https://example.org/a_(b)/O'Reilly?edition=2"
-        self.assertEqual(extract_external_urls(f"See ({url})."), [url])
-
-    def test_single_quoted_html_attribute_drops_only_the_closing_quote(self):
-        url = "https://example.org/a's-path"
-        self.assertEqual(extract_external_urls(f"<a href='{url}'>source</a>"), [url])
-
-    def test_relative_markdown_links_are_not_external_urls(self):
-        self.assertEqual(extract_external_urls("[local](../DOC_MAP.md)"), [])
-
-
-
-
-class URLTemplateAndCustodyTests(unittest.TestCase):
-    def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
-        self.addCleanup(self.tmp.cleanup)
-        self.root = Path(self.tmp.name).resolve()
-
-    def test_dynamic_api_templates_are_not_truncated_to_live_endpoints(self):
-        text = (
-            'api = f"https://api.github.com/repos/{owner}/{repo}"\n'
-            '`https://api.github.com/repos/<owner>/<repo>/contents/<path>`\n'
-            '[template](https://api.github.com/repos/{owner}/{repo})\n'
-            '[real](https://api.github.com/repos/FedorMilovanov/Research)\n'
-        )
-        self.assertEqual(
-            extract_external_urls(text),
-            ["https://api.github.com/repos/FedorMilovanov/Research"],
-        )
-
-    def test_generic_github_owner_project_example_is_a_template(self):
-        self.assertTrue(is_template_url("https://github.com/ВЛАДЕЛЕЦ/проект.git"))
-        self.assertTrue(is_template_url("https://github.com/OWNER/REPO.git"))
-        self.assertFalse(is_template_url("https://github.com/FedorMilovanov/Research"))
-
-    def write_custody_fixture(self):
-        ids = list(range(14304199942, 14304200000))
-        ids = ids[:8]
-        manifest_items = []
-        receipt_items = []
-        total_bytes = 0
-        for artifact_id in ids:
-            digest = hashlib.sha256(f"artifact-{artifact_id}".encode()).hexdigest()
-            size = 1000 + (artifact_id % 100)
-            total_bytes += size
-            manifest_items.append({
-                "githubActionsArtifactId": artifact_id,
-                "sourceArtifactApiLocator": (
-                    f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{artifact_id}"
-                ),
-                "sourceArchiveBytes": size,
-                "sourceArchiveSha256ProviderMetadata": digest,
-            })
-            receipt_items.append({
-                "githubActionsArtifactId": artifact_id,
-                "sourceArtifactApiDigest": f"sha256:{digest}",
-                "destinationProvider": "Google Drive",
-                "destinationBytes": size,
-                "destinationSha256DriveMetadata": digest,
-                "destinationSha256Readback": digest,
-                "sourceProviderDigestEqualsDestinationReadback": True,
-                "driveMetadataSha256EqualsDestinationReadback": True,
-                "directPermissionCheck": {
-                    "method": "Google Drive list_permissions",
-                    "activePermissionCount": 1,
-                    "publicOrDomainPermissionObserved": False,
-                },
-                "zipIntegrity": {
-                    "passed": True,
-                    "extractedToFilesystem": False,
-                    "repacked": False,
-                },
-            })
-        manifest_bytes = json.dumps({"artifacts": manifest_items}, separators=(",", ":")).encode()
+        if len(supplemental) != 1:
+            return False
+        supplemental = supplemental[0]
         manifest_sha = hashlib.sha256(manifest_bytes).hexdigest()
-        receipt = {
-            "status": "ACQUIRED_DURABLE_8_OF_8_PRIVATE_DRIVE_READBACK_VERIFIED",
-            "custodyState": "ACQUIRED_DURABLE",
-            "sourceManifestSha256": manifest_sha,
-            "sourceRepository": "FedorMilovanov/Research",
-            "artifacts": receipt_items,
-            "publicationAndLegalBoundary": (
-                "This receipt does not obtain publication authorization or rights clearance."
-            ),
+        receipt_sha = hashlib.sha256(receipt_bytes).hexdigest()
+        source_manifest_binding = receipt.get("sourceManifest") or {}
+        destination = receipt.get("destination") or {}
+        custody_owner = destination.get("custodyOwner") or {}
+        publication_boundary = receipt.get("publicationAndLegalBoundary") or {}
+        if not isinstance(source_manifest_binding, dict) or not isinstance(destination, dict):
+            return False
+        if not isinstance(custody_owner, dict) or not isinstance(publication_boundary, dict):
+            return False
+
+        if (durable.get("status") != "RESEARCH_ONLY_PUBLICATION_HOLD"
+                or supplemental.get("sourceManifestRepositoryPath") != G3_ACTIONS_MANIFEST_PATH
+                or supplemental.get("receiptRepositoryPath") != G3_ACTIONS_RECEIPT_PATH
+                or supplemental.get("status") != G3_ACTIONS_RECEIPT_STATUS
+                or supplemental.get("artifactCount") != 8
+                or supplemental.get("sourceManifestSha256") != manifest_sha
+                or supplemental.get("receiptSha256") != receipt_sha
+                or manifest.get("repository") != "FedorMilovanov/Research"
+                or receipt.get("status") != G3_ACTIONS_RECEIPT_STATUS
+                or receipt.get("custodyState") != "ACQUIRED_DURABLE"
+                or receipt.get("sourceManifestSha256") != manifest_sha
+                or source_manifest_binding.get("repositoryPath") != G3_ACTIONS_MANIFEST_PATH
+                or source_manifest_binding.get("sha256") != manifest_sha
+                or source_manifest_binding.get("driveRawReadbackVerified") is not True
+                or destination.get("provider") != "Google Drive"
+                or custody_owner.get("githubLoginAuthorityObserved") != "FedorMilovanov"
+                or publication_boundary.get("publicationState") != "BLOCKED"
+                or publication_boundary.get("rightsState") != "PRIVATE_STUDY_ONLY"
+                or not {"PUBLICATION_HOLD", "RIGHTS_HOLD", "EVIDENCE_HOLD"}
+                    <= set(publication_boundary.get("holds", []))):
+            return False
+
+        manifest_items = manifest.get("artifacts", [])
+        receipt_items = receipt.get("artifacts", [])
+        if len(manifest_items) != 8 or len(receipt_items) != 8:
+            return False
+        manifest_by_id = {int(item["githubActionsArtifactId"]): item for item in manifest_items}
+        receipt_by_id = {int(item["githubActionsArtifactId"]): item for item in receipt_items}
+        if len(manifest_by_id) != 8 or set(manifest_by_id) != set(receipt_by_id):
+            return False
+        if artifact_id not in manifest_by_id:
+            return False
+
+        total_bytes = 0
+        for current_id, item in manifest_by_id.items():
+            current_url = (
+                f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{current_id}"
+            )
+            if (item.get("sourceArtifactApiLocator") != current_url
+                    or item.get("sourceRepository") != "FedorMilovanov/Research"):
+                return False
+            archived = receipt_by_id[current_id]
+            digest = str(item.get("sourceArchiveSha256ProviderMetadata") or "").lower()
+            if not re.fullmatch(r"[0-9a-f]{64}", digest):
+                return False
+            permission = archived.get("directPermissionCheck") or {}
+            zip_integrity = archived.get("zipIntegrity") or {}
+            active_permission = permission.get("activePermission") or {}
+            if (archived.get("sourceRepository") != "FedorMilovanov/Research"
+                    or archived.get("sourceArtifactApiDigest") != f"sha256:{digest}"
+                    or archived.get("destinationProvider") != "Google Drive"
+                    or archived.get("destinationSha256DriveMetadata") != digest
+                    or archived.get("destinationSha256Readback") != digest
+                    or archived.get("sourceProviderDigestEqualsDestinationReadback") is not True
+                    or archived.get("driveMetadataSha256EqualsDestinationReadback") is not True
+                    or archived.get("destinationBytes") != item.get("sourceArchiveBytes")
+                    or permission.get("method") != "Google Drive list_permissions"
+                    or permission.get("activePermissionCount") != 1
+                    or permission.get("publicOrDomainPermissionObserved") is not False
+                    or active_permission.get("type") != "user"
+                    or active_permission.get("role") != "owner"
+                    or active_permission.get("emailAddress") != custody_owner.get("emailAddress")
+                    or zip_integrity.get("passed") is not True
+                    or zip_integrity.get("extractedToFilesystem") is not False
+                    or zip_integrity.get("repacked") is not False):
+                return False
+            total_bytes += int(archived.get("destinationBytes", 0))
+        if total_bytes != supplemental.get("totalDestinationBytes"):
+            return False
+        boundary_statement = str(publication_boundary.get("statement") or "").lower()
+        return "rights clearance" in boundary_statement and "publication authorization" in boundary_statement
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
+
+
+BAPTIST_COLLECTIONS = (
+    (
+        re.compile(
+            r"(?:utren(?:nyaya|niaia)[-_]?zvezda|(?:^|[/_-])uz(?:18|19|20)\d{2}(?:[_-]|\.))",
+            re.I,
+        ),
+        "https://baptist.org.ru/izdaniya/utrennyaya-zvezda/",
+    ),
+    (
+        re.compile(r"bratsk(?:iy|ii)[-_]?vestnik", re.I),
+        "https://baptist.org.ru/izdaniya/bratskij-vestnik/",
+    ),
+    (
+        re.compile(r"khristianin|hristianin", re.I),
+        "https://baptist.org.ru/izdaniya/hristianin/",
+    ),
+    (
+        re.compile(r"(?:^|[/_-])baptist[-_]?(?:18|19|20)\d{2}", re.I),
+        "https://baptist.org.ru/izdaniya/baptist/",
+    ),
+)
+
+_COLLECTION_CACHE: dict[str, dict] = {}
+
+
+def read_rows() -> list[dict[str, str]]:
+    with SRC.open(encoding="utf-8-sig", newline="") as f:
+        return [r for r in csv.DictReader(f) if r["status"] == "DEAD"]
+
+
+def write_csv(name: str, rows: list[dict]) -> None:
+    fields = [
+        "classification",
+        "original_url",
+        "cleaned_url",
+        "recheck_status",
+        "recheck_code",
+        "final_url",
+        "domain",
+        "priority",
+        "occurrences",
+        "repos",
+        "example_paths",
+        "reason",
+        "error",
+    ]
+    with (OUT / name).open("w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def load_replacements() -> dict[str, dict]:
+    if not REPLACEMENT_REGISTRY.is_file():
+        return {}
+    try:
+        payload = json.loads(REPLACEMENT_REGISTRY.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    replacements: dict[str, dict] = {}
+    for record in payload.get("records", []):
+        old = str(record.get("oldUrl") or "").strip()
+        new = str(record.get("newUrl") or "").strip()
+        if old and new:
+            replacements[old] = record
+    return replacements
+
+
+
+HISTORICAL_FAILED_ROUTE_LEDGER = (
+    "БИОГРАФИИ/Стивен Чарнок/supplemental-audits/"
+    "BLOCK1_ENGLAND_IRELAND_1628_1680_CONTEXT_LEDGER_2026-10-28.md"
+)
+
+
+def documented_failed_route_reference(url: str, example_paths: str, repo_root: Path) -> bool:
+    """A dated route probe with an exact F-record and failure result is evidence of a failed test, not a source URL."""
+    if example_paths.strip() != HISTORICAL_FAILED_ROUTE_LEDGER:
+        return False
+    try:
+        lines = (repo_root / HISTORICAL_FAILED_ROUTE_LEDGER).read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return False
+    for line in lines:
+        if (url in line
+                and re.search(r"\bF-\d{4}-\d{2}-\d{2}-\d+\b", line)
+                and re.search(r"(?:HTTP\s*500|\b404\b|PAGE NOT FOUND)", line, re.I)):
+            return True
+    return False
+
+
+def unbalanced(url: str) -> bool:
+    return url.count("(") != url.count(")") or url.count("[") != url.count("]")
+
+
+def clean_metadata_suffix(url: str, domain: str) -> tuple[str, str]:
+    value = html.unescape(url).strip()
+    metadata_match = CSV_METADATA_SUFFIX_RE.search(value)
+    if metadata_match:
+        return value[: metadata_match.start()], "comma-separated ledger metadata removed"
+    if domain in METADATA_DOMAINS and "," in value:
+        return value.split(",", 1)[0], "comma-separated ledger metadata removed"
+    if ";Telegram" in value:
+        return value.split(";", 1)[0], "semicolon label removed"
+    return value, ""
+
+
+def technical_only(paths: str) -> bool:
+    items = [p.strip() for p in paths.split("|") if p.strip()]
+    return bool(items) and all(TECH_PATH_RE.search(p) for p in items)
+
+
+def root_only(url: str) -> bool:
+    try:
+        path = urlsplit(url).path
+        return path in {"", "/"}
+    except Exception:
+        return False
+
+
+def known_non_item_endpoint(url: str, domain: str) -> bool:
+    try:
+        path = urlsplit(url).path.rstrip("/") or "/"
+    except Exception:
+        return False
+    return (domain, path.lower()) in {
+        ("upload.wikimedia.org", "/wikipedia/commons"),
+    }
+
+
+def known_linewrap_fragment(url: str, domain: str) -> bool:
+    try:
+        path = urlsplit(url).path.rstrip("/") or "/"
+    except Exception:
+        return False
+    return (domain, path.lower()) in {
+        ("dhi.ac.uk", "/protestantizm/section/do"),
+        ("dhi.ac.uk", "/protestantizm/section/doc"),
+        ("pravenc.ru", "/text"),
+    }
+
+
+def https_upgrade(url: str) -> str:
+    try:
+        parts = urlsplit(url)
+        if parts.scheme == "http":
+            return urlunsplit(("https", parts.netloc, parts.path, parts.query, parts.fragment))
+    except Exception:
+        pass
+    return url
+
+
+def classify_http(code: int) -> str:
+    if 200 <= code < 400:
+        return "OK"
+    if code in {401, 403, 429, 451}:
+        return "RESTRICTED"
+    if code in {404, 410}:
+        return "DEAD"
+    if 500 <= code < 600:
+        return "SERVER_ERROR"
+    return "HTTP_ERROR"
+
+
+def check(url: str, *, browser_fallback: bool = False) -> dict:
+    attempts = [url]
+    upgraded = https_upgrade(url)
+    if upgraded != url:
+        attempts.append(upgraded)
+
+    user_agents = [UA]
+    if browser_fallback:
+        user_agents.append(BROWSER_UA)
+
+    last = {
+        "status": "REQUEST_ERROR",
+        "code": 0,
+        "final_url": "",
+        "error": "not attempted",
+    }
+    for attempt in attempts:
+        for user_agent in user_agents:
+            started = time.monotonic()
+            try:
+                response = requests.get(
+                    attempt,
+                    headers={
+                        "User-Agent": user_agent,
+                        "Accept": "text/html,application/pdf,*/*;q=0.8",
+                    },
+                    timeout=(7, 18),
+                    allow_redirects=True,
+                    stream=True,
+                )
+                code = int(response.status_code)
+                final = response.url
+                response.close()
+                status = classify_http(code)
+                last = {
+                    "status": status,
+                    "code": code,
+                    "final_url": final,
+                    "error": "",
+                    "seconds": round(time.monotonic() - started, 3),
+                }
+                if status in {"OK", "RESTRICTED"}:
+                    return last
+            except requests.RequestException as exc:
+                last = {
+                    "status": "REQUEST_ERROR",
+                    "code": 0,
+                    "final_url": "",
+                    "error": f"{type(exc).__name__}: {exc}"[:300],
+                    "seconds": round(time.monotonic() - started, 3),
+                }
+    return last
+
+
+def baptist_issue_identity(path: str) -> tuple[str, str] | None:
+    filename = path.rsplit("/", 1)[-1]
+    match = re.search(r"(?P<year>(?:18|19|20)\d{2})[_-](?P<issue>\d{1,2}(?:-\d{1,2})?)", filename)
+    if match:
+        return match.group("year"), str(int(match.group("issue").split("-", 1)[0]))
+    match = re.search(r"(?P<issue>\d{1,2}(?:-\d{1,2})?)[_-](?P<year>(?:18|19|20)\d{2})", filename)
+    if match:
+        return match.group("year"), str(int(match.group("issue").split("-", 1)[0]))
+    return None
+
+
+def fetch_collection_page(collection_url: str) -> dict:
+    cached = _COLLECTION_CACHE.get(collection_url)
+    if cached is not None:
+        return cached
+
+    started = time.monotonic()
+    try:
+        response = requests.get(
+            collection_url,
+            headers={
+                "User-Agent": BROWSER_UA,
+                "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
+            },
+            timeout=(7, 20),
+            allow_redirects=True,
+        )
+        code = int(response.status_code)
+        final = response.url
+        body = response.text if 200 <= code < 400 else ""
+        response.close()
+        result = {
+            "status": classify_http(code),
+            "code": code,
+            "final_url": final,
+            "error": "",
+            "seconds": round(time.monotonic() - started, 3),
+            "body": body,
         }
-        receipt_bytes = json.dumps(receipt, separators=(",", ":")).encode()
-        durable = {
-            "status": "RESEARCH_ONLY_PUBLICATION_HOLD",
-            "supplementalCustodyReceiptSets": [{
-                "id": "G3-ACTIONS-PRESERVATION-CUSTODY-RECEIPT-2026-11-21",
-                "status": receipt["status"],
-                "artifactCount": 8,
-                "totalDestinationBytes": total_bytes,
-                "sourceManifestRepositoryPath": "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json",
-                "receiptRepositoryPath": "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json",
-                "sourceManifestSha256": manifest_sha,
-                "receiptSha256": hashlib.sha256(receipt_bytes).hexdigest(),
-            }],
+    except requests.RequestException as exc:
+        result = {
+            "status": "REQUEST_ERROR",
+            "code": 0,
+            "final_url": "",
+            "error": f"{type(exc).__name__}: {exc}"[:300],
+            "seconds": round(time.monotonic() - started, 3),
+            "body": "",
         }
-        files = {
-            "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json": manifest_bytes,
-            "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json": receipt_bytes,
-            "G3_HISTORY/DURABLE_CUSTODY_MANIFEST.json": json.dumps(durable, separators=(",", ":")).encode(),
+    _COLLECTION_CACHE[collection_url] = result
+    return result
+
+
+def collection_confirms_issue(body: str, page_url: str, target_url: str, identity: tuple[str, str] | None) -> bool:
+    if not body:
+        return False
+
+    try:
+        target_path = unquote(urlsplit(target_url).path)
+    except Exception:
+        target_path = ""
+
+    for raw_href in re.findall(r'''href\s*=\s*["']([^"']+)["']''', body, flags=re.I):
+        absolute = urljoin(page_url, html.unescape(raw_href))
+        try:
+            href_path = unquote(urlsplit(absolute).path)
+        except Exception:
+            continue
+        if target_path and href_path == target_path:
+            return True
+
+    if identity:
+        year, issue = identity
+        plain = html.unescape(re.sub(r"<[^>]+>", " ", body))
+        plain = re.sub(r"\s+", " ", plain)
+        issue_patterns = (
+            rf"{re.escape(year)}\s*(?:№|N[oº]?\.?)\s*0*{re.escape(issue)}(?:\D|$)",
+            rf"{re.escape(year)}[^0-9]{{0,20}}0*{re.escape(issue)}(?:\D|$)",
+        )
+        if any(re.search(pattern, plain, re.I) for pattern in issue_patterns):
+            return True
+    return False
+
+
+def recover_baptist_collection(url: str, domain: str) -> tuple[str, dict | None, bool]:
+    if domain != "baptist.org.ru":
+        return "", None, False
+    try:
+        path = unquote(urlsplit(url).path)
+    except Exception:
+        return "", None, False
+    if "/_service/" not in path.lower():
+        return "", None, False
+
+    for pattern, collection_url in BAPTIST_COLLECTIONS:
+        if not pattern.search(path):
+            continue
+        result = fetch_collection_page(collection_url)
+        confirmed = False
+        if result["status"] in {"OK", "RESTRICTED"}:
+            confirmed = collection_confirms_issue(
+                result.get("body", ""),
+                result.get("final_url") or collection_url,
+                url,
+                baptist_issue_identity(path),
+            )
+        return collection_url, result, confirmed
+    return "", None, False
+
+
+def main() -> int:
+    replacements = load_replacements()
+    classified: list[dict] = []
+
+    for row in read_rows():
+        original = row["url"]
+        domain = row["domain"]
+        base = {
+            "original_url": original,
+            "cleaned_url": original,
+            "domain": domain,
+            "priority": row["priority"],
+            "occurrences": row["occurrences"],
+            "repos": row["repos"],
+            "example_paths": row["example_paths"],
+            "recheck_status": "NOT_RECHECKED",
+            "recheck_code": 0,
+            "final_url": "",
+            "error": "",
         }
-        for relative, raw in files.items():
-            path = self.root / relative
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(raw)
-        return ids
 
-    def test_expired_g3_artifact_url_requires_full_pinned_custody_chain(self):
-        ids = self.write_custody_fixture()
-        url = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[0]}"
-        source_path = "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
-        self.assertTrue(preserved_g3_artifact_reference(url, source_path, self.root))
+        if is_template_url(original):
+            classified.append(
+                {
+                    **base,
+                    "classification": "TEMPLATE_FALSE_POSITIVE",
+                    "reason": "template/variable URL",
+                }
+            )
+            continue
+        if documented_failed_route_reference(
+            original, row["example_paths"], Path(__file__).resolve().parents[2]
+        ):
+            classified.append(
+                {
+                    **base,
+                    "classification": "TECHNICAL_OR_ARCHIVED_REFERENCE",
+                    "recheck_status": "HISTORICAL_FAILED_ROUTE_TEST",
+                    "reason": (
+                        "the exact URL is recorded with an F-series test ID and an explicit HTTP 500/404 result "
+                        "in the dated Charnock route ledger; it documents a failed probe, not an active source locator"
+                    ),
+                }
+            )
+            continue
+        if preserved_g3_artifact_reference(
+            original, row["example_paths"], Path(__file__).resolve().parents[2]
+        ):
+            classified.append(
+                {
+                    **base,
+                    "classification": "TECHNICAL_OR_ARCHIVED_REFERENCE",
+                    "recheck_status": "CUSTODY_RECEIPT_VERIFIED",
+                    "reason": (
+                        "the expired Actions artifact URL is retained as historical provenance; "
+                        "the exact original ZIP is covered by the pinned 8/8 private Drive readback receipt. "
+                        "This is not a current public source URL or rights/publication clearance."
+                    ),
+                }
+            )
+            continue
+        if unbalanced(original):
+            classified.append(
+                {
+                    **base,
+                    "classification": "TRUNCATED_URL_FALSE_POSITIVE",
+                    "reason": "unbalanced brackets/parentheses from Markdown or CSV extraction",
+                }
+            )
+            continue
+        if known_linewrap_fragment(original, domain):
+            classified.append(
+                {
+                    **base,
+                    "classification": "TRUNCATED_URL_FALSE_POSITIVE",
+                    "reason": "known line-wrapped source extraction fragment; the URL continues on the following source-text line",
+                }
+            )
+            continue
+        if technical_only(row["example_paths"]):
+            classified.append(
+                {
+                    **base,
+                    "classification": "TECHNICAL_OR_ARCHIVED_REFERENCE",
+                    "reason": "all occurrences are scripts/audit/incoming/archive/design references",
+                }
+            )
+            continue
+        if root_only(original) or known_non_item_endpoint(original, domain):
+            classified.append(
+                {
+                    **base,
+                    "classification": "ROOT_OR_SERVICE_ENDPOINT_NOT_SOURCE_ITEM",
+                    "reason": "domain root/service endpoint is not an item citation",
+                }
+            )
+            continue
+        if domain in LEGACY_PROJECT_DOMAINS and "FedorMilovanov/gospod-bog" in original:
+            classified.append(
+                {
+                    **base,
+                    "classification": "LEGACY_PROJECT_REFERENCE",
+                    "reason": "old project/repository architecture reference, not external research source",
+                }
+            )
+            continue
 
-        receipt_path = self.root / "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
-        receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
-        receipt["artifacts"][0]["destinationSha256Readback"] = "0" * 64
-        receipt_path.write_text(json.dumps(receipt, separators=(",", ":")), encoding="utf-8")
-        self.assertFalse(preserved_g3_artifact_reference(url, source_path, self.root))
+        cleaned, clean_reason = clean_metadata_suffix(original, domain)
 
-    def test_g3_receipt_source_manifest_path_is_exact(self):
-        ids = self.write_custody_fixture()
-        url = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[0]}"
-        receipt_path = self.root / "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
-        receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
-        receipt["sourceManifest"]["repositoryPath"] = "G3_HISTORY/other-manifest.json"
-        receipt_bytes = json.dumps(receipt, separators=(",", ":")).encode()
-        receipt_path.write_bytes(receipt_bytes)
-        durable_path = self.root / "G3_HISTORY/DURABLE_CUSTODY_MANIFEST.json"
-        durable = json.loads(durable_path.read_text(encoding="utf-8"))
-        durable["supplementalCustodyReceiptSets"][0]["receiptSha256"] = hashlib.sha256(receipt_bytes).hexdigest()
-        durable_path.write_text(json.dumps(durable, separators=(",", ":")), encoding="utf-8")
-        self.assertFalse(preserved_g3_artifact_reference(
-            url, "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json", self.root
-        ))
+        replacement = replacements.get(cleaned) or replacements.get(original)
+        if replacement:
+            classified.append(
+                {
+                    **base,
+                    "classification": "SUPERSEDED_BY_CURRENT_URL_AUTHORITY",
+                    "cleaned_url": cleaned,
+                    "recheck_status": "AUTHORITY_REPLACEMENT",
+                    "final_url": str(replacement.get("newUrl") or ""),
+                    "reason": (
+                        f"{replacement.get('id', 'replacement')}: "
+                        f"{replacement.get('status', 'REPLACE')}; "
+                        "historical URL preserved as evidence, active consumers use current replacement authority"
+                    ),
+                }
+            )
+            continue
 
-    def test_g3_publication_and_rights_holds_are_mandatory(self):
-        ids = self.write_custody_fixture()
-        url = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[0]}"
-        receipt_path = self.root / "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
-        receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
-        receipt["publicationAndLegalBoundary"]["holds"].remove("PUBLICATION_HOLD")
-        receipt_bytes = json.dumps(receipt, separators=(",", ":")).encode()
-        receipt_path.write_bytes(receipt_bytes)
-        durable_path = self.root / "G3_HISTORY/DURABLE_CUSTODY_MANIFEST.json"
-        durable = json.loads(durable_path.read_text(encoding="utf-8"))
-        durable["supplementalCustodyReceiptSets"][0]["receiptSha256"] = hashlib.sha256(receipt_bytes).hexdigest()
-        durable_path.write_text(json.dumps(durable, separators=(",", ":")), encoding="utf-8")
-        self.assertFalse(preserved_g3_artifact_reference(
-            url, "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json", self.root
-        ))
+        result = check(cleaned)
+        if result["status"] == "OK":
+            classification = "RECOVERED_AFTER_CLEAN_OR_HTTPS"
+        elif result["status"] == "RESTRICTED":
+            classification = "LIVE_BUT_RESTRICTED"
+        elif result["status"] in {"SERVER_ERROR", "REQUEST_ERROR"}:
+            classification = "TEMPORARY_OR_NETWORK_RETRY"
+        elif result["status"] == "DEAD":
+            collection_url, collection_result, confirmed = recover_baptist_collection(cleaned, domain)
+            if collection_result and collection_result["status"] in {"OK", "RESTRICTED"} and confirmed:
+                classification = "RECOVERABLE_OFFICIAL_COLLECTION_MIGRATION"
+                clean_reason = (
+                    "direct PDF transport returned DEAD to the runner, but the live official Union "
+                    f"collection confirms this issue: {collection_result.get('final_url') or collection_url}"
+                )
+                result = {
+                    **result,
+                    "final_url": collection_result.get("final_url") or collection_url,
+                }
+            elif SOURCE_PATH_RE.search(row["example_paths"]):
+                classification = "TRUE_DEAD_SOURCE_REPAIR"
+            else:
+                classification = "DEAD_NON_SOURCE_REFERENCE_REVIEW"
+        else:
+            classification = "OTHER_HTTP_REVIEW"
 
-    def test_documented_failed_archive_route_is_historical_probe_not_source(self):
-        url = (
-            "https://dn720002.ca.archive.org/0/items/sim_great-britain-public-record-1625-1649-"
-            "domestic-series_1628-1629/sim_great-britain-public-record-1625-1649-domestic-series_"
-            "1628-1629_0338.jp2"
+        classified.append(
+            {
+                **base,
+                "classification": classification,
+                "cleaned_url": cleaned,
+                "recheck_status": result["status"],
+                "recheck_code": result["code"],
+                "final_url": result["final_url"],
+                "reason": clean_reason or "rechecked after noise classification",
+                "error": result["error"],
+            }
         )
-        source_path = (
-            "БИОГРАФИИ/Стивен Чарнок/supplemental-audits/"
-            "BLOCK1_ENGLAND_IRELAND_1628_1680_CONTEXT_LEDGER_2026-10-28.md"
-        )
-        ledger = self.root / source_path
-        ledger.parent.mkdir(parents=True, exist_ok=True)
-        ledger.write_text(
-            f"F-2026-10-29-283 — candidate route {url} — HTTP 500; not an image response.\n",
-            encoding="utf-8",
-        )
-        self.assertTrue(documented_failed_route_reference(url, source_path, self.root))
-        self.assertFalse(documented_failed_route_reference(url, "docs/other.md", self.root))
+        time.sleep(0.15)
 
-        ledger.write_text(
-            f"F-2026-10-29-283 — candidate route {url} — SUCCESS; image returned.\n",
-            encoding="utf-8",
+    classified.sort(
+        key=lambda row: (
+            row["classification"],
+            -int(row["priority"]),
+            row["domain"],
+            row["original_url"],
         )
-        self.assertFalse(documented_failed_route_reference(url, source_path, self.root))
+    )
+    write_csv("dead_url_classification.csv", classified)
+    true_dead = [r for r in classified if r["classification"] == "TRUE_DEAD_SOURCE_REPAIR"]
+    write_csv("true_dead_source_repair_queue.csv", true_dead)
 
-    def test_artifact_outside_receipt_or_wrong_source_path_stays_actionable(self):
-        ids = self.write_custody_fixture()
-        source_path = "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
-        outside = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[-1] + 1}"
-        self.assertFalse(preserved_g3_artifact_reference(outside, source_path, self.root))
-        inside = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[0]}"
-        self.assertFalse(preserved_g3_artifact_reference(inside, "G3_HISTORY/other.json", self.root))
+    counts = Counter(r["classification"] for r in classified)
+    report = [
+        "# DEAD URL classification",
+        "",
+        f"- raw refined-DEAD rows: **{len(classified)}**",
+        f"- true dead source repair candidates after recheck: **{len(true_dead)}**",
+        f"- recoverable official collection migrations: **{counts['RECOVERABLE_OFFICIAL_COLLECTION_MIGRATION']}**",
+        f"- superseded URLs preserved by current authority: **{counts['SUPERSEDED_BY_CURRENT_URL_AUTHORITY']}**",
+        "",
+        "| Classification | Count |",
+        "|---|---:|",
+    ]
+    for key, value in counts.most_common():
+        report.append(f"| `{key}` | {value} |")
+    report += [
+        "",
+        "`TRUE_DEAD_SOURCE_REPAIR` is still a repair queue, not proof that the cited claim is false. "
+        "Replace with a current institutional landing page, archived copy, DOI, catalog record or a "
+        "different primary witness; do not silently delete evidence.",
+        "",
+        "`RECOVERABLE_OFFICIAL_COLLECTION_MIGRATION` means the runner could not retrieve the old deep "
+        "PDF endpoint but a live official institutional issue index confirmed that exact issue during "
+        "this run. The old URL remains recorded for eventual deep-link normalization.",
+        "",
+        "`SUPERSEDED_BY_CURRENT_URL_AUTHORITY` means a committed current replacement registry explicitly "
+        "supersedes the historical transport while preserving the old URL as audit evidence.",
+    ]
+    (OUT / "DEAD_URL_CLASSIFICATION.md").write_text(
+        "\n".join(report) + "\n",
+        encoding="utf-8",
+    )
+    (OUT / "summary.json").write_text(
+        json.dumps(
+            {"total": len(classified), "counts": dict(counts)},
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+    print(
+        "DEAD_URL_CLASSIFICATION_COMPLETE",
+        json.dumps(dict(counts), ensure_ascii=False),
+        flush=True,
+    )
+    return 0
 
 
 if __name__ == "__main__":
-    unittest.main()
+    raise SystemExit(main())
