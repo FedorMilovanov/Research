@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Deterministic cross-repository source/archive audit.
 
-The program scans fresh shallow clones of the four public project repositories,
+The program scans the exact committed Research checkout and fresh shallow clones of the other three project repositories,
 creates machine-readable queues, and never modifies tracked source files. URL
 parsing is fail-closed: malformed text is classified, not allowed to crash or be
 silently rewritten by a workflow step.
@@ -61,6 +61,23 @@ class Thresholds:
 def run(cmd: list[str], cwd: Path | None = None) -> None:
     print("+", " ".join(cmd), flush=True)
     subprocess.run(cmd, cwd=cwd, check=True)
+
+
+def git_head(root: Path) -> str:
+    return subprocess.check_output(
+        ["git", "rev-parse", "HEAD"], cwd=root, text=True
+    ).strip()
+
+
+def snapshot_research(source: Path, destination: Path) -> str:
+    """Audit the executing commit, not a possibly unrelated remote main."""
+    head = git_head(source)
+    run(["git", "init", "--quiet", str(destination)])
+    run(["git", "fetch", "--no-tags", "--depth", "1", str(source), head], destination)
+    run(["git", "checkout", "--detach", "FETCH_HEAD"], destination)
+    if git_head(destination) != head:
+        raise RuntimeError("Research audit snapshot HEAD mismatch")
+    return head
 
 
 def sha256_file(path: Path) -> str:
@@ -216,8 +233,19 @@ def main() -> int:
     work.mkdir(parents=True)
     out.mkdir(parents=True)
 
+    repo_commits = {}
     for repo in REPOS:
-        run(["git", "clone", "--depth", "1", f"https://github.com/{OWNER}/{repo}.git", str(work / repo)])
+        destination = work / repo
+        if repo == "Research":
+            repo_commits[repo] = snapshot_research(Path(__file__).resolve().parents[2], destination)
+        else:
+            run(["git", "clone", "--depth", "1", f"https://github.com/{OWNER}/{repo}.git", str(destination)])
+            repo_commits[repo] = git_head(destination)
+    (out / "repo_commits.json").write_text(json.dumps(repo_commits, indent=2) + "\n", encoding="utf-8")
+    # Carry the canonical exception ledger from the exact scanned snapshot.
+    # Refiner checks its byte identity against inventory.csv before using it.
+    shutil.copyfile(work / "Research/data/relative-link-exceptions-v1.json",
+                    out / "relative-link-exceptions-v1.json")
 
     inventory: list[dict] = []
     url_occurrences: list[dict] = []
@@ -367,7 +395,7 @@ def main() -> int:
     lines = [
         "# Total cross-repository source/archive audit",
         "",
-        "Generated from committed audit code and fresh shallow clones. The validator did not rewrite its own source.",
+        "Generated from the exact committed Research checkout and fresh shallow clones of the other repositories; see repo_commits.json. The validator did not rewrite its own source.",
         "",
         "## Executive summary",
         "",
