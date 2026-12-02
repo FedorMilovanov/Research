@@ -239,7 +239,8 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
     sync = relative == "ИСКУПЛЕНИЕ/evidence/synchronization_2026-11-02.json"
     fathers_registry = relative == "ИСКУПЛЕНИЕ/fathers/data/fathers-corpus-v1.json"
     state_stamps_registry = relative == "data/state-stamps-2026-11-18.json"
-    if not (is_test or sync or fathers_registry or state_stamps_registry):
+    gill_historical_doc = relative == "БИОГРАФИИ/Джон Гилл/01_SERIES_GAPS_AND_PRIMARY_SOURCES.md"
+    if not (is_test or sync or fathers_registry or state_stamps_registry or gill_historical_doc):
         return {}
     raw_counts = Counter(markdown_targets(text))
     if not raw_counts:
@@ -332,6 +333,36 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
                 owner = committed_file(root, str(finding.get("file", "")))
                 if owner is not None:
                     record(finding["text"], "SCHEMA_CONTEXT_RESOLVES", owner.parent)
+
+    elif gill_historical_doc:
+        try:
+            ledger = json.loads((root / "data/relative-link-exceptions-v1.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            ledger = {}
+        expected = {
+            "../AUDIT_gb-main_e044908e_2026-07-05.md",
+            "./AUDIT_gb-main_14a49be8_2026-07-06_cycle2.md",
+            "./AUDIT_gb-main_14a49be8_2026-07-06_cycle3.md",
+            "../verified/MASTER_BUG_MATRIX.md",
+        }
+        entries = [entry for entry in ledger.get("exceptions", [])
+                   if entry.get("file") == relative and entry.get("kind") == "DOCUMENTED_EXTERNAL_CHECKOUT"]
+        section = re.search(r"(?ms)^## 7\\. Перекрёстные ссылки\\s*\\n(.*?)(?=^## |\\Z)", text)
+        if (ledger.get("schemaVersion") == 1
+                and ledger.get("authorityId") == "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1"
+                and len(entries) == 4 and {entry.get("target") for entry in entries} == expected
+                and all("HISTORICAL" in entry.get("reason", "") for entry in entries)
+                and section is not None
+                and "**пять ссылок выше ведут на объекты, которых нет в этом репозитории.**" in section.group(1)
+                and "`HISTORICAL`" in section.group(1)
+                and "`AUDIT_gb-main_*`" in section.group(1)
+                and "`verified/MASTER_BUG_MATRIX.md`" in section.group(1)
+                and "не были перемещены вместе с отделом" in section.group(1)):
+            section_counts = Counter(markdown_targets(section.group(1)))
+            for target in expected:
+                if raw_counts[target] == 1 and section_counts[target] == 1:
+                    found[target].append(("DOCUMENTED_EXTERNAL_CHECKOUT",
+                                          "§7 HISTORICAL; parallel audit checkout not migrated"))
 
     result = {}
     for target, entries in found.items():

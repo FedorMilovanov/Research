@@ -163,6 +163,10 @@ def documented_root_locators(inventory: list[dict], ledger_bytes: bytes) -> dict
             raise ValueError("Duplicate or unexplained relative-link exception")
         seen.add(key)
         source, target = key
+        if entry.get("kind") == "DOCUMENTED_EXTERNAL_CHECKOUT":
+            if source in files and "HISTORICAL" in reason:
+                result[key] = ("", reason)
+            continue
         path = unquote(target.split("#", 1)[0].split("?", 1)[0])
         if (not path or path.startswith("/") or "\\" in path
                 or ":" in path or ".." in path.split("/")):
@@ -179,8 +183,13 @@ def documented_root_locators(inventory: list[dict], ledger_bytes: bytes) -> dict
 def refine_missing(row: dict, documented: dict) -> dict:
     match = documented.get((row["source_path"], row["target"])) if row["repo"] == "Research" else None
     if match is not None:
-        return {**row, "classification": "DOCUMENTED_HISTORICAL_ROOT_LOCATOR",
-                "historical_root_target": match[0], "historical_reason": match[1]}
+        if (match[0] == "" and row.get("locator_kind") == "DOCUMENTED_EXTERNAL_CHECKOUT"
+                and row.get("locator_context")):
+            return {**row, "classification": "DOCUMENTED_EXTERNAL_HISTORICAL_REFERENCE",
+                    "historical_root_target": "", "historical_reason": match[1]}
+        if match[0] != "":
+            return {**row, "classification": "DOCUMENTED_HISTORICAL_ROOT_LOCATOR",
+                    "historical_root_target": match[0], "historical_reason": match[1]}
     kind = row.get("locator_kind", "")
     if (row["repo"] == "Research" and kind in {"SCHEMA_CONTEXT_RESOLVES", "TEST_FIXTURE_NOT_LIVE_LOCATOR"}
             and row.get("locator_context")):

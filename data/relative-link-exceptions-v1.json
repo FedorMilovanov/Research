@@ -277,22 +277,26 @@
     {
       "file": "БИОГРАФИИ/Джон Гилл/01_SERIES_GAPS_AND_PRIMARY_SOURCES.md",
       "target": "../AUDIT_gb-main_e044908e_2026-07-05.md",
-      "reason": "Корпус сам пометил эти строки как HISTORICAL (§7 файла): AUDIT_gb-main_* и verified/MASTER_BUG_MATRIX.md принадлежали параллельному аудиторскому checkout и в Research не переносились. Строки не удаляются и не переписываются."
+      "reason": "Корпус сам пометил эти строки как HISTORICAL (§7 файла): AUDIT_gb-main_* и verified/MASTER_BUG_MATRIX.md принадлежали параллельному аудиторскому checkout и в Research не переносились. Строки не удаляются и не переписываются.",
+      "kind": "DOCUMENTED_EXTERNAL_CHECKOUT"
     },
     {
       "file": "БИОГРАФИИ/Джон Гилл/01_SERIES_GAPS_AND_PRIMARY_SOURCES.md",
       "target": "../verified/MASTER_BUG_MATRIX.md",
-      "reason": "Корпус сам пометил эти строки как HISTORICAL (§7 файла): AUDIT_gb-main_* и verified/MASTER_BUG_MATRIX.md принадлежали параллельному аудиторскому checkout и в Research не переносились. Строки не удаляются и не переписываются."
+      "reason": "Корпус сам пометил эти строки как HISTORICAL (§7 файла): AUDIT_gb-main_* и verified/MASTER_BUG_MATRIX.md принадлежали параллельному аудиторскому checkout и в Research не переносились. Строки не удаляются и не переписываются.",
+      "kind": "DOCUMENTED_EXTERNAL_CHECKOUT"
     },
     {
       "file": "БИОГРАФИИ/Джон Гилл/01_SERIES_GAPS_AND_PRIMARY_SOURCES.md",
       "target": "./AUDIT_gb-main_14a49be8_2026-07-06_cycle2.md",
-      "reason": "Корпус сам пометил эти строки как HISTORICAL (§7 файла): AUDIT_gb-main_* и verified/MASTER_BUG_MATRIX.md принадлежали параллельному аудиторскому checkout и в Research не переносились. Строки не удаляются и не переписываются."
+      "reason": "Корпус сам пометил эти строки как HISTORICAL (§7 файла): AUDIT_gb-main_* и verified/MASTER_BUG_MATRIX.md принадлежали параллельному аудиторскому checkout и в Research не переносились. Строки не удаляются и не переписываются.",
+      "kind": "DOCUMENTED_EXTERNAL_CHECKOUT"
     },
     {
       "file": "БИОГРАФИИ/Джон Гилл/01_SERIES_GAPS_AND_PRIMARY_SOURCES.md",
       "target": "./AUDIT_gb-main_14a49be8_2026-07-06_cycle3.md",
-      "reason": "Корпус сам пометил эти строки как HISTORICAL (§7 файла): AUDIT_gb-main_* и verified/MASTER_BUG_MATRIX.md принадлежали параллельному аудиторскому checkout и в Research не переносились. Строки не удаляются и не переписываются."
+      "reason": "Корпус сам пометил эти строки как HISTORICAL (§7 файла): AUDIT_gb-main_* и verified/MASTER_BUG_MATRIX.md принадлежали параллельному аудиторскому checkout и в Research не переносились. Строки не удаляются и не переписываются.",
+      "kind": "DOCUMENTED_EXTERNAL_CHECKOUT"
     }
   ]
 }

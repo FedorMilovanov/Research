@@ -164,6 +164,42 @@ class EmbeddedLocatorTests(unittest.TestCase):
         path = self.file("data/state-stamps-2026-11-18.json", text)
         self.assertEqual(embedded_locator_contexts(path, text, self.root), {})
 
+    def test_documented_external_checkout_requires_exact_ledger_and_source_marker(self):
+        source = "БИОГРАФИИ/Джон Гилл/01_SERIES_GAPS_AND_PRIMARY_SOURCES.md"
+        targets = [
+            "../AUDIT_gb-main_e044908e_2026-07-05.md",
+            "./AUDIT_gb-main_14a49be8_2026-07-06_cycle2.md",
+            "./AUDIT_gb-main_14a49be8_2026-07-06_cycle3.md",
+            "../verified/MASTER_BUG_MATRIX.md",
+        ]
+        section = (
+            "## 7. Перекрёстные ссылки\n"
+            + "\n".join(f"[archive]({target})" for target in targets)
+            + "\n- `HISTORICAL` — **пять ссылок выше ведут на объекты, которых нет в этом репозитории.** "
+              "`AUDIT_gb-main_*` и `verified/MASTER_BUG_MATRIX.md` принадлежали параллельному "
+              "аудиторскому checkout; они не были перемещены вместе с отделом.\n"
+        )
+        self.file(source, section)
+        entries = [{"file": source, "target": target, "kind": "DOCUMENTED_EXTERNAL_CHECKOUT",
+                    "reason": "HISTORICAL: parallel audit checkout not migrated"} for target in targets]
+        ledger = {"schemaVersion": 1, "authorityId": "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1",
+                  "exceptions": entries}
+        self.file("data/relative-link-exceptions-v1.json", json.dumps(ledger, ensure_ascii=False))
+        contexts = embedded_locator_contexts(self.root / source, section, self.root)
+        self.assertEqual(set(contexts), set(targets))
+        self.assertTrue(all(value[0] == "DOCUMENTED_EXTERNAL_CHECKOUT" for value in contexts.values()))
+
+    def test_external_checkout_reference_without_marker_stays_actionable(self):
+        source = "БИОГРАФИИ/Джон Гилл/01_SERIES_GAPS_AND_PRIMARY_SOURCES.md"
+        target = "../AUDIT_gb-main_e044908e_2026-07-05.md"
+        section = f"## 7. Перекрёстные ссылки\n[archive]({target})\n"
+        self.file(source, section)
+        ledger = {"schemaVersion": 1, "authorityId": "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1",
+                  "exceptions": [{"file": source, "target": target, "kind": "DOCUMENTED_EXTERNAL_CHECKOUT",
+                                  "reason": "HISTORICAL"}]}
+        self.file("data/relative-link-exceptions-v1.json", json.dumps(ledger))
+        self.assertEqual(embedded_locator_contexts(self.root / source, section, self.root), {})
+
 class SnapshotTests(unittest.TestCase):
     def test_exact_detached_head_and_no_dirty_bytes(self):
         with tempfile.TemporaryDirectory() as tmp:
