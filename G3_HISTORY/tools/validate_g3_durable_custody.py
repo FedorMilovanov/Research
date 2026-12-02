@@ -14,6 +14,7 @@ G3 = REPO / "G3_HISTORY"
 MANIFEST = G3 / "DURABLE_CUSTODY_MANIFEST.json"
 SOURCE_LEDGER = G3 / "SOURCE_LEDGER.md"
 CUSTODY_POLICY = REPO / "data" / "artifact-custody-policy-v2.json"
+HOLD_CLOSURE_REGISTRY = REPO / "data" / "hold-closure-registry-v1.json"
 PRESERVATION_SOURCE_MANIFEST = G3 / "G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
 PRESERVATION_RECEIPT = G3 / "G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
 EXPIRY_COHORT_ASSESSMENT = G3 / "G3_ACTIONS_2026-11-24_EXPIRY_COHORT_ASSESSMENT_2026-11-21.md"
@@ -185,23 +186,62 @@ def validate_actions_assessment(receipt_ids: set[int], errors: list[str]) -> int
     return validate_actions_assessment_text(text, receipt_ids, errors)
 
 
-def validate_actions_preservation(data: dict, receipts: list[object], errors: list[str]) -> int:
+def validate_actions_preservation(
+    data: dict,
+    receipts: list[object],
+    errors: list[str],
+    *,
+    source_manifest_raw: bytes | None = None,
+    receipt_raw: bytes | None = None,
+) -> int:
     """Validate the bounded 8/8 private-Drive receipt without contacting Drive.
 
     This validates the repository's immutable statement of the observed remote
     readback. It intentionally cannot claim that a live Drive object still
     exists at CI time; a fresh connected-app readback is a separate operation.
     """
-    source = load_json(PRESERVATION_SOURCE_MANIFEST, "G3 Actions source manifest", errors)
-    receipt = load_json(PRESERVATION_RECEIPT, "G3 Actions custody receipt", errors)
+    try:
+        source_raw = source_manifest_raw if source_manifest_raw is not None else PRESERVATION_SOURCE_MANIFEST.read_bytes()
+        source = json.loads(source_raw.decode("utf-8"))
+    except Exception as exc:
+        errors.append(f"unreadable G3 Actions source manifest: {exc}")
+        return 0
+    try:
+        receipt_raw = receipt_raw if receipt_raw is not None else PRESERVATION_RECEIPT.read_bytes()
+        receipt = json.loads(receipt_raw.decode("utf-8"))
+    except Exception as exc:
+        errors.append(f"unreadable G3 Actions custody receipt: {exc}")
+        return 0
     policy = load_json(CUSTODY_POLICY, "artifact custody policy", errors)
-    if not isinstance(source, dict) or not isinstance(receipt, dict) or not isinstance(policy, dict):
+    closure_registry = load_json(HOLD_CLOSURE_REGISTRY, "hold closure registry", errors)
+    if (not isinstance(source, dict) or not isinstance(receipt, dict)
+            or not isinstance(policy, dict) or not isinstance(closure_registry, dict)):
         return 0
 
-    source_raw = PRESERVATION_SOURCE_MANIFEST.read_bytes()
     source_digest = hashlib.sha256(source_raw).hexdigest()
+    receipt_digest = hashlib.sha256(receipt_raw).hexdigest()
+    if receipt_raw != canonical_bytes(receipt):
+        errors.append("G3 Actions custody receipt is not in its declared canonical JSON form")
     if source_raw != canonical_bytes(source):
         errors.append("G3 Actions source manifest is not in its declared canonical JSON form")
+
+    hcr36 = [
+        row for row in closure_registry.get("closures", [])
+        if isinstance(row, dict) and row.get("id") == "HCR-2026-11-18-36"
+    ]
+    if len(hcr36) != 1:
+        errors.append("hold closure registry must contain exactly one HCR-2026-11-18-36 anchor")
+    else:
+        hcr_objects = hcr36[0].get("objects")
+        if not isinstance(hcr_objects, list) or len(hcr_objects) != 1 or not isinstance(hcr_objects[0], dict):
+            errors.append("HCR-2026-11-18-36 must contain exactly one custody evidence object")
+        else:
+            hcr_object = hcr_objects[0]
+            if hcr_object.get("sourceManifestSha256") != source_digest:
+                errors.append("HCR-2026-11-18-36 sourceManifestSha256 does not match exact source-manifest bytes")
+            if hcr_object.get("custodyReceiptSha256") != receipt_digest:
+                errors.append("HCR-2026-11-18-36 custodyReceiptSha256 does not match exact receipt bytes")
+
     if source.get("schema") != "g3-actions-preservation-source-manifest-v1":
         errors.append("G3 Actions source manifest has an unexpected schema")
     if source.get("manifestId") != "G3-ACTIONS-PRESERVATION-SOURCE-MANIFEST-2026-11-21":
@@ -368,6 +408,8 @@ def validate_actions_preservation(data: dict, receipts: list[object], errors: li
                 or receipt_set.get("sourceManifestSha256") != source_digest
                 or receipt_set.get("receiptRepositoryPath") != PRESERVATION_RECEIPT.relative_to(REPO).as_posix()):
             errors.append("supplemental G3 Actions receipt-set register fields drift")
+        if receipt_set.get("receiptSha256") != receipt_digest:
+            errors.append("supplemental G3 Actions receipt-set receiptSha256 does not match exact receipt bytes")
 
     validate_actions_assessment(set(receipt_by_id), errors)
     return len(receipt_by_id)
