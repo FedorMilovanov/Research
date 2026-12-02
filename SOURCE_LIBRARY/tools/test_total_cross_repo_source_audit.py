@@ -126,7 +126,7 @@ class EmbeddedLocatorTests(unittest.TestCase):
         self.file(base + "/source.md")
         data = {"schemaVersion": 1, "authorityId": "FATHERS-CORPUS-AUTHORITY-2026-10-07",
                 "corpusPath": base, "stableEntrypoint": base + "/00.md",
-                "falseFriendRegister": [{"tag": "[`source`](source.md)"}]}
+                "falseFriendRegister": [{"tag": "FALSE_LOCATOR` (note [`source`](source.md))"}]}
         text = json.dumps(data, ensure_ascii=False)
         path = self.file(base + "/data/fathers-corpus-v1.json", text)
         self.assertEqual(embedded_locator_contexts(path, text, self.root)["source.md"],

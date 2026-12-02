@@ -262,8 +262,8 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
                     if source.suffix.lower() in MARKUP_EXTS else set())
     found: dict[str, list[tuple[str, str] | None]] = defaultdict(list)
 
-    def record(value: str, kind: str | None = None, origin: Path | None = None) -> None:
-        for target in markdown_targets(value):
+    def record_targets(targets: list[str], kind: str | None = None, origin: Path | None = None) -> None:
+        for target in targets:
             if kind == "TEST_FIXTURE_NOT_LIVE_LOCATOR":
                 found[target].append((kind, "unittest literal"))
             elif kind == "SCHEMA_CONTEXT_RESOLVES" and origin is not None:
@@ -278,6 +278,12 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
                     found[target].append(None)
             else:
                 found[target].append(None)
+
+    def record(value: str, kind: str | None = None, origin: Path | None = None) -> None:
+        record_targets(markdown_targets(value), kind, origin)
+
+    def record_raw(value: str, kind: str | None = None, origin: Path | None = None) -> None:
+        record_targets(raw_markdown_targets(value), kind, origin)
 
     if is_test:
         try:
@@ -333,6 +339,8 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
                     walk(child, (*keys, i), parent)
             elif isinstance(value, str):
                 origin = None
+                raw_schema_locator = (fathers and len(keys) == 3
+                                      and keys[0] == "falseFriendRegister" and keys[2] == "tag")
                 if sync and len(keys) == 3 and keys[0] == "repairs" and keys[2] in {"required", "removed"}:
                     owner = committed_file(root, str((parent or {}).get("file", "")))
                     if owner is not None:
@@ -343,7 +351,13 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
                     or (len(keys) == 4 and keys[:2] == ("claimRegister20261026", "строки")
                         and keys[3] == "срез")):
                     origin = corpus
-                record(value, "SCHEMA_CONTEXT_RESOLVES" if origin is not None else None, origin)
+                if raw_schema_locator and origin is not None:
+                    # This machine tag has a known legacy stray backtick before
+                    # its inline-code link label. Its declared target is still
+                    # resolved only against the pinned fathers corpus root.
+                    record_raw(value, "SCHEMA_CONTEXT_RESOLVES", origin)
+                else:
+                    record(value, "SCHEMA_CONTEXT_RESOLVES" if origin is not None else None, origin)
 
         if not state_stamps:
             walk(data)
