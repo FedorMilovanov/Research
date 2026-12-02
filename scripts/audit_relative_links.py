@@ -188,6 +188,8 @@ def load_exceptions(path: Path | None) -> dict[tuple[str, str], str]:
     data = json.loads(path.read_text(encoding="utf-8"))
     out: dict[tuple[str, str], str] = {}
     for item in data.get("exceptions", []):
+        if item.get("repo", "Research") != "Research":
+            continue
         reason = str(item.get("reason", "")).strip()
         if not reason:
             raise ValueError(f"exception without reason: {item}")

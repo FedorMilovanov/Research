@@ -54,6 +54,25 @@ class HistoricalLocatorTests(unittest.TestCase):
         self.assertEqual(refine_missing(row, documented_root_locators(rows, raw))["classification"],
                          "LIKELY_MISSING_FILE_REFERENCE")
 
+    def test_exact_documented_root_target_can_be_scoped_to_another_repository(self):
+        source = "docs/history/README.md"
+        target = "docs/WORK_MODES.md"
+        ledger = {"schemaVersion": 1, "authorityId": "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1",
+                  "exceptions": [{"repo": "gb-is-my-strength", "file": source, "target": target,
+                                  "reason": "Historical pre-split snapshot; authored from repository root"}]}
+        raw = json.dumps(ledger).encode("utf-8")
+        rows = [
+            {"repo": "Research", "path": "data/relative-link-exceptions-v1.json",
+             "sha256": hashlib.sha256(raw).hexdigest()},
+            {"repo": "gb-is-my-strength", "path": source, "sha256": "source"},
+            {"repo": "gb-is-my-strength", "path": target, "sha256": "root-target"},
+        ]
+        row = {"repo": "gb-is-my-strength", "source_path": source, "target": target,
+               "resolved_candidate": "docs/history/docs/WORK_MODES.md"}
+        result = refine_missing(row, documented_root_locators(rows, raw))
+        self.assertEqual(result["classification"], "DOCUMENTED_HISTORICAL_ROOT_LOCATOR")
+        self.assertEqual(result["historical_root_target"], target)
+
     def test_wrong_ledger_hash_fails_closed(self):
         rows, raw, _ = self.fixture()
         with self.assertRaisesRegex(ValueError, "does not match"):
@@ -156,6 +175,40 @@ class EmbeddedLocatorTests(unittest.TestCase):
         self.assertEqual(extract_local_targets(shell, 'SRC="$HERE/.github/workflows/secret-scan.yml"'), [])
         html_path = Path("page.html")
         self.assertEqual(extract_local_targets(html_path, '<img SRC="missing.png">'), ["missing.png"])
+
+    def test_markdown_html_attributes_inside_code_are_not_live_targets(self):
+        text = (
+            "```html\n<link href=\"fenced.json\">\n```\n"
+            "`<link href=\"inline.json\">`\n"
+            "<link href=\"live.json\">\n"
+        )
+        self.assertEqual(extract_local_targets(Path("contract.md"), text), ["live.json"])
+
+    def test_actual_relative_link_test_fixture_is_classified(self):
+        text = (
+            "import unittest\n"
+            "class QuotedSyntaxTests(unittest.TestCase):\n"
+            " def test_inline_code_is_not_a_locator(self):\n"
+            "  self.fx.write('docs/page.md', 'В статьях `[…](…)` ноль, а `[x](gone.md)` — пример.\\n')\n"
+            "class ExceptionTests(unittest.TestCase):\n"
+            " def setUp(self):\n"
+            "  self.fx.write('docs/page.md', '[a](gone.md)\\n[b](also-gone.md)\\n')\n"
+        )
+        path = self.file("scripts/test_audit_relative_links.py", text)
+        contexts = embedded_locator_contexts(path, text, self.root)
+        self.assertEqual(contexts["gone.md"], ("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
+        self.assertEqual(contexts["also-gone.md"], ("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
+
+    def test_generated_doc_map_template_link_is_not_a_live_script_relative_link(self):
+        text = 'DOC_MAP_TEMPLATE = """See [`../DOC_MAP.md`](../DOC_MAP.md)."""\n'
+        path = self.file("scripts/scaffold_project.py", text)
+        contexts = embedded_locator_contexts(path, text, self.root)
+        self.assertEqual(contexts["../DOC_MAP.md"],
+                         ("GENERATED_TEMPLATE_RELATIVE_LINK", "DOC_MAP_TEMPLATE generated project-root link"))
+        row = {"repo": "AuditRepo", "source_path": "scripts/scaffold_project.py", "target": "../DOC_MAP.md",
+               "resolved_candidate": "DOC_MAP.md", "locator_kind": contexts["../DOC_MAP.md"][0],
+               "locator_context": contexts["../DOC_MAP.md"][1]}
+        self.assertEqual(refine_missing(row, {})["classification"], "TEMPLATE_OR_PATTERN_FALSE_POSITIVE")
 
     def test_state_stamp_markdown_resolves_from_stamped_file(self):
         owner = "ИСКУПЛЕНИЕ/fathers/06_METAPHOR_AND_MODEL_MAP.md"

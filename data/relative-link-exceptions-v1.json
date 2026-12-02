@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "authorityId": "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1",
   "date": "2026-11-18",
-  "note": "Обоснованные исключения для scripts/audit_relative_links.py --strict. Исключение — не починка: мёртвый локатор остаётся мёртвым, но с записанной причиной. Ключ — точная пара (file, target), поэтому новая битая ссылка в том же файле исключением не покрывается.",
+  "note": "Обоснованные исключения для scripts/audit_relative_links.py --strict. Исключение — не починка: мёртвый локатор остаётся мёртвым, но с записанной причиной. Ключ — точная пара (file, target), поэтому новая битая ссылка в том же файле исключением не покрывается. Exact repo-scoped root locators may be added only when both the archived source and root target are present in that repository inventory; the source-relative candidate must be absent.",
   "exceptions": [
     {
       "file": "history/README_CORPUS_INDEX_2026-08-17.md",
@@ -297,6 +297,96 @@
       "target": "./AUDIT_gb-main_14a49be8_2026-07-06_cycle3.md",
       "reason": "Корпус сам пометил эти строки как HISTORICAL (§7 файла): AUDIT_gb-main_* и verified/MASTER_BUG_MATRIX.md принадлежали параллельному аудиторскому checkout и в Research не переносились. Строки не удаляются и не переписываются.",
       "kind": "DOCUMENTED_EXTERNAL_CHECKOUT"
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/AGENTS-REFERENCE-2026-09-07-pre-split.md",
+      "target": "docs/WORK_MODES.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/AGENTS-REFERENCE-2026-09-07-pre-split.md",
+      "target": "docs/LANE_LOCK_POLICY.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/AGENTS-REFERENCE-2026-09-07-pre-split.md",
+      "target": "docs/OWNER-INVARIANTS.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/AGENTS-REFERENCE-2026-09-07-pre-split.md",
+      "target": "docs/refactor-2026/lanes/README.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/AGENTS-REFERENCE-2026-09-07-pre-split.md",
+      "target": "docs/CONTENT-QUALITY-STANDARD.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/AGENTS-REFERENCE-2026-09-07-pre-split.md",
+      "target": "README.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/README-2026-09-07-pre-document-authority.md",
+      "target": "AGENTS.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/README-2026-09-07-pre-document-authority.md",
+      "target": "docs/WORK_MODES.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/README-2026-09-07-pre-document-authority.md",
+      "target": "docs/LANE_LOCK_POLICY.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/README-2026-09-07-pre-document-authority.md",
+      "target": "docs/EDITORIAL-SOURCE-POLICY.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/README-2026-09-07-pre-document-authority.md",
+      "target": "docs/CONTENT-QUALITY-STANDARD.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/README-2026-09-07-pre-document-authority.md",
+      "target": "docs/OWNER-INVARIANTS.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/README-2026-09-07-pre-document-authority.md",
+      "target": "docs/refactor-2026/lanes/README.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/README-2026-09-07-pre-document-authority.md",
+      "target": "docs/refactor-2026/REFRACTOR_AUDIT_LIVING.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
+    },
+    {
+      "repo": "gb-is-my-strength",
+      "file": "docs/history/README-2026-09-07-pre-document-authority.md",
+      "target": "AUDIT_HISTORY.md",
+      "reason": "HISTORICAL: preserved pre-split document stores repository-root-relative links; the exact target exists at the scanned GB repository root, not relative to docs/history."
     }
   ]
 }

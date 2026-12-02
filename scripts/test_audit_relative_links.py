@@ -159,6 +159,14 @@ class ExceptionTests(unittest.TestCase):
         self.assertEqual(report["totals"]["explained"], 1)
         self.assertEqual(report["totals"]["unexplained"], 1)
 
+    def test_cross_repository_exception_is_not_applied_to_research(self) -> None:
+        path = self.fx.root / "exceptions.json"
+        path.write_text(json.dumps({"exceptions": [{
+            "repo": "gb-is-my-strength", "file": "docs/page.md", "target": "gone.md",
+            "reason": "historical root locator in another repository",
+        }]}), encoding="utf-8")
+        self.assertEqual(arl.load_exceptions(path), {})
+
     def test_exception_requires_reason(self) -> None:
         path = self.fx.root / "exc.json"
         path.write_text(json.dumps({"exceptions": [{"file": "docs/page.md", "target": "gone.md"}]}),

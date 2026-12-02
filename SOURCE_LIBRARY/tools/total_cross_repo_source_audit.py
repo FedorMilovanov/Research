@@ -224,9 +224,11 @@ def markdown_targets(text: str) -> list[str]:
 
 
 def extract_local_targets(source: Path, text: str) -> list[str]:
+    suffix = source.suffix.lower()
     links = markdown_targets(text)
-    if source.suffix.lower() in MARKUP_EXTS:
-        links.extend(m.group(1).strip() for m in ATTR_RE.finditer(text))
+    if suffix in MARKUP_EXTS:
+        attribute_text = strip_markdown_code(text) if suffix in {".md", ".mdx"} else text
+        links.extend(m.group(1).strip() for m in ATTR_RE.finditer(attribute_text))
     return list(dict.fromkeys(links))
 
 
@@ -248,18 +250,21 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
     targets remain in the original missing-link queue.
     """
     is_test = source.suffix == ".py" and source.name.startswith("test_")
+    generated_template = source.suffix == ".py" and source.name == "scaffold_project.py"
     relative = source.relative_to(root).as_posix()
     sync = relative == "ИСКУПЛЕНИЕ/evidence/synchronization_2026-11-02.json"
     fathers_registry = relative == "ИСКУПЛЕНИЕ/fathers/data/fathers-corpus-v1.json"
     state_stamps_registry = relative == "data/state-stamps-2026-11-18.json"
     gill_historical_doc = relative == "БИОГРАФИИ/Джон Гилл/01_SERIES_GAPS_AND_PRIMARY_SOURCES.md"
-    if not (is_test or sync or fathers_registry or state_stamps_registry or gill_historical_doc):
+    if not (is_test or generated_template or sync or fathers_registry or state_stamps_registry or gill_historical_doc):
         return {}
-    raw_counts = Counter(markdown_targets(text))
+    raw_counts = Counter(raw_markdown_targets(text) if (is_test or generated_template) else markdown_targets(text))
     if not raw_counts:
         return {}
-    attr_targets = ({m.group(1).strip() for m in ATTR_RE.finditer(text)}
-                    if source.suffix.lower() in MARKUP_EXTS else set())
+    suffix = source.suffix.lower()
+    attribute_text = strip_markdown_code(text) if suffix in {".md", ".mdx"} else text
+    attr_targets = ({m.group(1).strip() for m in ATTR_RE.finditer(attribute_text)}
+                    if suffix in MARKUP_EXTS else set())
     found: dict[str, list[tuple[str, str] | None]] = defaultdict(list)
 
     def record_targets(targets: list[str], kind: str | None = None, origin: Path | None = None) -> None:
@@ -310,6 +315,23 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
                     found[target].append(("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
             else:
                 record(node.value, None)
+
+    elif generated_template:
+        try:
+            syntax = ast.parse(text)
+        except SyntaxError:
+            return {}
+        for node in ast.walk(syntax):
+            if not isinstance(node, ast.Assign):
+                continue
+            if not any(isinstance(target, ast.Name) and target.id == "DOC_MAP_TEMPLATE"
+                       for target in node.targets):
+                continue
+            for value in ast.walk(node.value):
+                if isinstance(value, ast.Constant) and isinstance(value.value, str):
+                    for target in raw_markdown_targets(value.value):
+                        found[target].append(("GENERATED_TEMPLATE_RELATIVE_LINK",
+                                              "DOC_MAP_TEMPLATE generated project-root link"))
 
     elif source.suffix == ".json":
         try:

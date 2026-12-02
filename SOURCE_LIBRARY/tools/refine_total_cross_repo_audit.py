@@ -148,8 +148,11 @@ def audit_url(url: str) -> dict:
 
 def documented_root_locators(inventory: list[dict], ledger_bytes: bytes) -> dict:
     """Resolve exact canonical exceptions from the scanned inventory, not a folder allowlist."""
-    files = {row["path"]: row["sha256"] for row in inventory if row["repo"] == "Research"}
-    if hashlib.sha256(ledger_bytes).hexdigest() != files.get("data/relative-link-exceptions-v1.json"):
+    files_by_repo: dict[str, dict[str, str]] = {}
+    for row in inventory:
+        files_by_repo.setdefault(row["repo"], {})[row["path"]] = row["sha256"]
+    research_files = files_by_repo.get("Research", {})
+    if hashlib.sha256(ledger_bytes).hexdigest() != research_files.get("data/relative-link-exceptions-v1.json"):
         raise ValueError("Relative-link exception ledger does not match scanned inventory")
     ledger = json.loads(ledger_bytes)
     if ledger.get("schemaVersion") != 1 or ledger.get("authorityId") != "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1":
@@ -157,14 +160,18 @@ def documented_root_locators(inventory: list[dict], ledger_bytes: bytes) -> dict
     result = {}
     seen = set()
     for entry in ledger["exceptions"]:
-        key = (entry["file"], entry["target"])
+        repo = entry.get("repo", "Research")
+        if not isinstance(repo, str) or not repo.strip() or repo not in files_by_repo:
+            raise ValueError("Relative-link exception names an unscanned repository")
+        key = (repo, entry["file"], entry["target"])
         reason = entry["reason"].strip()
         if key in seen or not reason:
             raise ValueError("Duplicate or unexplained relative-link exception")
         seen.add(key)
-        source, target = key
+        source, target = entry["file"], entry["target"]
+        files = files_by_repo[repo]
         if entry.get("kind") == "DOCUMENTED_EXTERNAL_CHECKOUT":
-            if source in files and "HISTORICAL" in reason:
+            if repo == "Research" and source in files and "HISTORICAL" in reason:
                 result[key] = ("", reason)
             continue
         path = unquote(target.split("#", 1)[0].split("?", 1)[0])
@@ -181,7 +188,7 @@ def documented_root_locators(inventory: list[dict], ledger_bytes: bytes) -> dict
 
 
 def refine_missing(row: dict, documented: dict) -> dict:
-    match = documented.get((row["source_path"], row["target"])) if row["repo"] == "Research" else None
+    match = documented.get((row["repo"], row["source_path"], row["target"]))
     if match is not None:
         if (match[0] == "" and row.get("locator_kind") == "DOCUMENTED_EXTERNAL_CHECKOUT"
                 and row.get("locator_context")):
@@ -194,6 +201,9 @@ def refine_missing(row: dict, documented: dict) -> dict:
     if (row["repo"] == "Research" and kind in {"SCHEMA_CONTEXT_RESOLVES", "TEST_FIXTURE_NOT_LIVE_LOCATOR"}
             and row.get("locator_context")):
         return {**row, "classification": kind,
+                "historical_root_target": "", "historical_reason": ""}
+    if kind == "GENERATED_TEMPLATE_RELATIVE_LINK" and row.get("locator_context"):
+        return {**row, "classification": "TEMPLATE_OR_PATTERN_FALSE_POSITIVE",
                 "historical_root_target": "", "historical_reason": ""}
     return {**row, "classification": classify_missing(row),
             "historical_root_target": "", "historical_reason": ""}
