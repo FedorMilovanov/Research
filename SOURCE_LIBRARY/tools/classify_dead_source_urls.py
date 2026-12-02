@@ -60,7 +60,7 @@ G3_DURABLE_MANIFEST_PATH = "G3_HISTORY/DURABLE_CUSTODY_MANIFEST.json"
 G3_ACTIONS_RECEIPT_ID = "G3-ACTIONS-PRESERVATION-CUSTODY-RECEIPT-2026-11-21"
 G3_ACTIONS_RECEIPT_STATUS = "ACQUIRED_DURABLE_8_OF_8_PRIVATE_DRIVE_READBACK_VERIFIED"
 GITHUB_PLACEHOLDER_RE = re.compile(
-    r"^(?:владелец|owner|username)/(?:проект|project|repo)(?:\\.git)?$",
+    r"^(?:владелец|owner|username)/(?:проект|project|repo)(?:\.git)?$",
     re.I,
 )
 
@@ -83,8 +83,8 @@ def preserved_g3_artifact_reference(url: str, example_paths: str, repo_root: Pat
         return False
     try:
         parts = urlsplit(url)
-        match = re.fullmatch(r"/repos/FedorMilovanov/Research/actions/artifacts/(\\d+)", parts.path)
-        if (parts.netloc.lower() != "api.github.com" or not match
+        match = re.fullmatch(r"/repos/FedorMilovanov/Research/actions/artifacts/(\d+)", parts.path)
+        if (parts.scheme != "https" or parts.netloc.lower() != "api.github.com" or not match
                 or parts.query or parts.fragment):
             return False
         artifact_id = int(match.group(1))
