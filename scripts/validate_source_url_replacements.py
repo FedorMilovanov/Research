@@ -5,6 +5,7 @@ import hashlib
 import json
 import re
 import sys
+from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -13,6 +14,7 @@ REG = ROOT / "data/source-url-replacements-2026-08-02.json"
 DOC = ROOT / "SOURCE_LIBRARY/CURRENT_SOURCE_URL_AUTHORITY_2026-08-02.md"
 BASELINE_IDS = {f"URLR-{i:03d}" for i in range(1, 9)}
 BASELINE_ROWS_SHA256 = "8e50950aebf0813b5b7ac6a34a8bde0583aa57d7bd9c424d54ac96b496b335b8"
+BASELINE_RIGHTS_SHA256 = "9a025a71ec83f5c7c90613bf99fc944a6c59238af2ed5a83a2cbe1daa2aa5b05"
 STATUSES = {"REPLACE", "REPLACE_WITH_RIGHTS_HOLD", "REPLACE_WITH_VERSION_PIN", "ADD_VERSION_HISTORY"}
 
 
@@ -64,9 +66,18 @@ def validate(data: dict, text: str) -> list[str]:
             counts["versionPins"] += 1
             req(bool(row.get("version")) and str(row["version"]) in new_url, f"{rid}: version pin missing")
         if rid not in BASELINE_IDS:
-            req(bool(re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", str(row.get("verifiedOn", "")))),
-                f"{rid}: new replacement requires verification date")
-            req(new_url in text, f"{rid}: replacement target missing from authority document")
+            verified = row.get("verifiedOn")
+            try:
+                valid_date = isinstance(verified, str) and date.fromisoformat(verified).isoformat() == verified
+            except ValueError:
+                valid_date = False
+            req(valid_date, f"{rid}: new replacement requires verification date")
+            matching = [line for line in text.splitlines() if line.startswith(f"| {rid} |")]
+            cells = matching[0].split("|") if len(matching) == 1 else []
+            req(len(cells) == 6 and f"]({new_url})" in cells[3],
+                f"{rid}: replacement target missing from matching authority document row")
+            if status in {"REPLACE", "ADD_VERSION_HISTORY"}:
+                req(row.get("rightsEffect") == "NONE", f"{rid}: transport-only rights effect required")
         req(f"| {rid} |" in text, f"{rid}: missing authority document row")
     req(BASELINE_IDS.issubset(ids), "original eight decision IDs must be preserved")
     baseline = sorted((row for row in rows if isinstance(row, dict) and row.get("id") in BASELINE_IDS),
@@ -79,8 +90,9 @@ def validate(data: dict, text: str) -> list[str]:
     req(len(new) == len(set(new)), "duplicate new URLs")
     req(data.get("counts") == counts, "count drift")
     rights = data.get("rightsBoundaries", {})
-    for key in ["duncan", "qumran", "feb", "ccel"]:
-        req(bool(str(rights.get(key, ""))), f"rights boundary missing: {key}")
+    rights_bytes = json.dumps(rights, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    req(hashlib.sha256(rights_bytes).hexdigest() == BASELINE_RIGHTS_SHA256,
+        "original rights boundaries must remain unchanged")
     for marker in ["SOURCE-URL-REPLACEMENTS-2026-08-02", "RIGHTS UNCHANGED",
                    "ITEM_LEVEL_RIGHTS_REVIEW_REQUIRED", "НЕ ФАКСИМИЛЕ",
                    "REMAINING TRUE-DEAD QUEUE = ACTIVE ITEM-BY-ITEM RESEARCH"]:

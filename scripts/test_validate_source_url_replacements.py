@@ -49,5 +49,35 @@ class ReplacementTests(unittest.TestCase):
         self.assertTrue(any("must not replace" in e for e in authority.validate(self.data, self.text)))
 
 
+    def test_rights_boundaries_cannot_be_rewritten_or_null(self):
+        for value in ("All archive images may be republished.", None):
+            with self.subTest(value=value):
+                self.data["rightsBoundaries"]["duncan"] = value
+                self.assertIn("original rights boundaries must remain unchanged", authority.validate(self.data, self.text))
+
+    def test_invalid_calendar_date_is_rejected(self):
+        self.data["records"][-1]["verifiedOn"] = "2026-99-99"
+        self.assertTrue(any("verification date" in e for e in authority.validate(self.data, self.text)))
+
+    def test_transport_cannot_upgrade_rights(self):
+        self.data["records"][-1]["rightsEffect"] = "PUBLICATION_ELIGIBLE"
+        self.assertTrue(any("transport-only rights effect" in e for e in authority.validate(self.data, self.text)))
+
+    def test_document_urls_must_match_their_own_ids(self):
+        a,b = [row["newUrl"] for row in self.data["records"][-2:]]
+        mutated = self.text.replace(a,"SWAP_TEMP").replace(b,a).replace("SWAP_TEMP",b)
+        self.assertTrue(any("matching authority document row" in e for e in authority.validate(self.data,mutated)))
+
+    def test_malformed_document_row_fails_closed(self):
+        rid = self.data["records"][-1]["id"]
+        row = next(line for line in self.text.splitlines() if line.startswith(f"| {rid} |"))
+        self.assertTrue(any("matching authority document row" in e for e in authority.validate(self.data,self.text.replace(row,f"| {rid} |"))))
+
+    def test_duplicate_document_row_fails_closed(self):
+        rid = self.data["records"][-1]["id"]
+        row = next(line for line in self.text.splitlines() if line.startswith(f"| {rid} |"))
+        self.assertTrue(any("matching authority document row" in e for e in authority.validate(self.data,self.text+"\n"+row)))
+
+
 if __name__ == "__main__":
     unittest.main()

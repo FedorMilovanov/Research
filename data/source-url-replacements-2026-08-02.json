@@ -107,6 +107,56 @@
       "rightsEffect": "NONE",
       "verifiedOn": "2026-12-02",
       "note": "Official Edinburgh University Press bibliographic record on Oxford Academic, Elena Dugan, The Apocalypse of the Birds, 30 June 2023, DOI 10.3366/edinburgh/9781399508650.001.0001. METADATA / NEED-FULL-B unchanged; no full-text or scholarly claim upgrade."
+    },
+    {
+      "id": "URLR-012",
+      "oldUrl": "https://ccel.org/ccel/calvin/christian_life",
+      "newUrl": "https://www.ccel.org/ccel/calvin/chr_life",
+      "status": "REPLACE",
+      "sourceClass": "A2",
+      "rightsEffect": "NONE",
+      "verifiedOn": "2026-12-02",
+      "note": "CCEL work landing for Calvin On the Christian Life, HTTP 200; no reading or publication upgrade."
+    },
+    {
+      "id": "URLR-013",
+      "oldUrl": "https://commons.wikimedia.org/wiki/File:My_Life_(IA_mylife00dunc).pdf",
+      "newUrl": "https://archive.org/details/mylife00dunc",
+      "status": "REPLACE",
+      "sourceClass": "A2",
+      "rightsEffect": "NONE",
+      "verifiedOn": "2026-12-02",
+      "note": "Exact IA identifier mylife00dunc, Isadora Duncan, My life, Boni and Liveright, 1928; item landing and metadata HTTP 200. No rights upgrade."
+    },
+    {
+      "id": "URLR-014",
+      "oldUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/file/My_Life_(IA_mylife00dunc).pdf",
+      "newUrl": "https://archive.org/download/mylife00dunc/mylife00dunc.pdf",
+      "status": "REPLACE",
+      "sourceClass": "A1",
+      "rightsEffect": "NONE",
+      "verifiedOn": "2026-12-02",
+      "note": "Exact IA PDF fetched twice; 26935343 bytes, SHA1 718eed53c275a257dd10f461a02ee63d96639af1 matches provider file manifest; SHA256 36cff978a28095334911e1342159d0527c75f49cb3b8e6f452d7baa5f050f61b. No publication or reading-status upgrade."
+    },
+    {
+      "id": "URLR-015",
+      "oldUrl": "https://guides.library.yale.edu/about/policies/spaces",
+      "newUrl": "https://library.yale.edu/about-us/about/library-policies/policies-governing-use-library-spaces",
+      "status": "REPLACE",
+      "sourceClass": "A2",
+      "rightsEffect": "NONE",
+      "verifiedOn": "2026-12-02",
+      "note": "Official Yale Library Policies Governing Use of Library Spaces, HTTP 200; no grant of rights to reproduce archival objects."
+    },
+    {
+      "id": "URLR-016",
+      "oldUrl": "https://www.csce.gov/wp-content/uploads/2016/02/19862D072D1020hearing20religious20persecution20in20USSR20part202_0.pdf",
+      "newUrl": "https://www.csce.gov/sites/evo-subsites/csce.house.gov/files/migrated/uploads/2016/02/19862D072D1020hearing20religious20persecution20in20USSR20part202_0.pdf",
+      "status": "REPLACE",
+      "sourceClass": "A1",
+      "rightsEffect": "NONE",
+      "verifiedOn": "2026-12-02",
+      "note": "Official CSCE PDF; HTTP 200 twice, 8211051 bytes, SHA256 d374cec5bf4641e1cdcaaf98bd6532b4f3a688378ed4be450b43606b43a3a5. Poppler title page confirms Religious Persecution in the Soviet Union (Part II), House hearing July 30 1986, GPO 1986, 191 physical pages. Not full transcript reading or publication approval."
     }
   ],
   "rightsBoundaries": {
@@ -116,7 +166,7 @@
     "ccel": "Historical confession text is source access; edition/quotation context remains required."
   },
   "counts": {
-    "confirmedReplacements": 10,
+    "confirmedReplacements": 15,
     "addedVersionHistory": 1,
     "rightsHoldsPreserved": 3,
     "versionPins": 1
