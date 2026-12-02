@@ -109,7 +109,7 @@ def write_csv(path: Path, fields: list[str], rows: list[dict]) -> None:
 
 
 def normalize_url(raw: str) -> str:
-    return html.unescape(raw).rstrip(".,;:!?\")'»”")
+    return html.unescape(raw).rstrip(".,;:!?\"'»”")
 
 
 def extract_external_urls(text: str) -> list[str]:
