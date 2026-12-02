@@ -390,7 +390,7 @@
       "teiPages": [
         null
       ],
-      "claimBoundary": "Нет постоянного призвания к прежней работе, не полное молчание15лет",
+      "claimBoundary": "Нет постоянного призвания к прежней работе, не полное молчание 15 лет",
       "seriesPart": "I",
       "evidenceClass": "A1",
       "accessState": "FULL_OBJECT_VERIFIED",
@@ -426,7 +426,7 @@
       "teiPages": [
         null
       ],
-      "claimBoundary": "Приблизительно5последних лет регулярной проповеди, не точный акт назначения",
+      "claimBoundary": "Приблизительно 5 последних лет регулярной проповеди, не точный акт назначения",
       "seriesPart": "I",
       "evidenceClass": "A1",
       "accessState": "FULL_OBJECT_VERIFIED",
@@ -480,7 +480,7 @@
       "teiPages": [
         "491"
       ],
-      "claimBoundary": "27июля1680/около52лет — утверждение Wood, не приходской регистр",
+      "claimBoundary": "27июля1680/около 52 лет — утверждение Wood, не приходской регистр",
       "seriesPart": "I",
       "evidenceClass": "A1",
       "accessState": "FULL_OBJECT_VERIFIED",
@@ -498,7 +498,7 @@
       "teiPages": [
         "492"
       ],
-      "claimBoundary": "Погребение30июля — по Wood; регистр не получен",
+      "claimBoundary": "Погребение 30 июля — по Wood; регистр не получен",
       "seriesPart": "I",
       "evidenceClass": "A1",
       "accessState": "FULL_OBJECT_VERIFIED",
@@ -1555,7 +1555,7 @@
       "teiPages": [
         null
       ],
-      "claimBoundary": "Титул листка сообщает28июля; CONFLICT с Wood27июля; не выбирать один день без оговорки.",
+      "claimBoundary": "Титул листка сообщает 28 июля; CONFLICT с Wood27июля; не выбирать один день без оговорки.",
       "seriesPart": "I",
       "evidenceClass": "A1",
       "accessState": "FULL_OBJECT_VERIFIED",
@@ -1645,7 +1645,7 @@
       "teiPages": [
         null
       ],
-      "claimBoundary": "Текст о богатых/бедных есть;TEI-лист ненумерован между356и358. Не переносить Hoek1:532 в этот экземпляр.",
+      "claimBoundary": "Текст о богатых/бедных есть;TEI-лист ненумерован между 356 и358. Не переносить Hoek1:532 в этот экземпляр.",
       "seriesPart": "VIII",
       "evidenceClass": "A1",
       "accessState": "FULL_OBJECT_VERIFIED",
@@ -1904,7 +1904,7 @@
       "source": "CONVENTICLES1670",
       "locator": "I;Persons of the Age of16Years",
       "observedText": "five persons or more assembled together over and besides those of the same Household",
-      "claimBoundary": "Порог пять или более сверх домашнего хозяйства; субъект16лет и старше,в пределах обозначенных территорий; не «более пяти» и не всякое частное общение",
+      "claimBoundary": "Порог пять или более сверх домашнего хозяйства; субъект 16 лет и старше,в пределах обозначенных территорий; не «более пяти» и не всякое частное общение",
       "seriesPart": "Введение",
       "verificationMethod": "manual reading of fetched extracted sections; NOT covered by TCP lexical auditor",
       "evidenceClass": "A1",
@@ -1923,7 +1923,7 @@
       "source": "CONVENTICLES1670",
       "locator": "I–IV;Penalties",
       "observedText": "Twenty pounds",
-      "claimBoundary": "Слушатель5шиллингов первый/10повтор;проповедник£20/£40;хозяин£20;не смешивать фунты и шиллинги;этим актом не доказан смертный приговор за посещение",
+      "claimBoundary": "Слушатель 5 шиллингов первый/10повтор;проповедник£20/£40;хозяин£20;не смешивать фунты и шиллинги;этим актом не доказан смертный приговор за посещение",
       "seriesPart": "Введение",
       "verificationMethod": "manual reading of fetched extracted sections; NOT covered by TCP lexical auditor",
       "evidenceClass": "A1",
@@ -1942,7 +1942,7 @@
       "source": "CONVENTICLES1670",
       "locator": "VI–VII;Appeals",
       "observedText": "within one weeke",
-      "claimBoundary": "Апелляция при взыскании свыше10шиллингов:неделя после уплаты/взыскания,Quarter Sessions,recognizance;есть jury,риск тройных costs;не всеобщий простой доступ к пересмотру",
+      "claimBoundary": "Апелляция при взыскании свыше 10 шиллингов:неделя после уплаты/взыскания,Quarter Sessions,recognizance;есть jury,риск тройных costs;не всеобщий простой доступ к пересмотру",
       "seriesPart": "Введение",
       "verificationMethod": "manual reading of fetched extracted sections; NOT covered by TCP lexical auditor",
       "evidenceClass": "A1",
@@ -1980,7 +1980,7 @@
       "source": "CONVENTICLES1670",
       "locator": "II,XII–XIII;Informer/construction/limitation",
       "observedText": "for the justification and encouragement",
-      "claimBoundary": "Часть штрафа информатору,расширительное толкование в пользу подавления,но3месяца на преследование и запрет двойного наказания за тот же эпизод;не диагноз всем судьям эпохи",
+      "claimBoundary": "Часть штрафа информатору,расширительное толкование в пользу подавления,но 3 месяца на преследование и запрет двойного наказания за тот же эпизод;не диагноз всем судьям эпохи",
       "seriesPart": "Введение",
       "verificationMethod": "manual reading of fetched extracted sections; NOT covered by TCP lexical auditor",
       "evidenceClass": "A1",
@@ -2065,7 +2065,7 @@
       "source": "SPURGEONPS103",
       "locator": "Explanatory Notes and Quaint Sayings;v19,Condensed from Charnock",
       "observedText": "Duration of it. The heavens are incorruptible",
-      "claimBoundary": "Сокращённый6частный разбор прямо помечен Condensed;финальный пункт сопоставлен A32723,p702;не выдавать всю компиляцию за дословную цитату",
+      "claimBoundary": "Сокращённый 6 частный разбор прямо помечен Condensed;финальный пункт сопоставлен A32723,p702;не выдавать всю компиляцию за дословную цитату",
       "seriesPart": "VIII",
       "verificationMethod": "manual reading of fetched extracted sections; NOT covered by TCP lexical auditor",
       "evidenceClass": "A1",
@@ -3025,7 +3025,7 @@
         "refs": [
           "BIO-17"
         ],
-        "safeFormulation": "Wood даёт возраст52года «или около того» в1680;1628 — приблизительная/традиционная датировка.",
+        "safeFormulation": "Wood даёт возраст 52 года «или около того» в1680;1628 — приблизительная/традиционная датировка.",
         "excludedClaim": null,
         "boundary": "Не превращать вычитание возраста в точную дату рождения.",
         "evidenceClass": "A1",
@@ -3103,7 +3103,7 @@
           "BIO-03",
           "BIO-04"
         ],
-        "safeFormulation": "Johnson в1680 вспоминает знакомство36лет назад и считает Чарнока уже обращённым к тому времени.",
+        "safeFormulation": "Johnson в1680 вспоминает знакомство 36 лет назад и считает Чарнока уже обращённым к тому времени.",
         "excludedClaim": null,
         "boundary": "Около1644 — расчёт знакомства, не точная дата обращения; Josiah, не Jonah.",
         "evidenceClass": "A1",
@@ -3354,7 +3354,7 @@
         ],
         "safeFormulation": "Редакторы говорят о длительном отсутствии settled call после возвращения.",
         "excludedClaim": null,
-        "boundary": "Не утверждать абсолютное молчание и отсутствие всякого проповедования15лет.",
+        "boundary": "Не утверждать абсолютное молчание и отсутствие всякого проповедования 15 лет.",
         "evidenceClass": "A1",
         "accessState": "FULL_OBJECT_VERIFIED",
         "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -3711,9 +3711,9 @@
           "BIO-17",
           "CORE-06"
         ],
-        "safeFormulation": "Wood указывает27июля1680; титул The Sayings — среду28июля1680. День смерти остаётся конфликтным.",
+        "safeFormulation": "Wood указывает 27 июля1680; титул The Sayings — среду 28 июля1680. День смерти остаётся конфликтным.",
         "excludedClaim": null,
-        "boundary": "Обе версии сохранять; не выбирать27или28 без оговорки и не объявлять независимость свидетелей установленной.",
+        "boundary": "Обе версии сохранять; не выбирать 27 или28 без оговорки и не объявлять независимость свидетелей установленной.",
         "evidenceClass": "A1",
         "accessState": "FULL_OBJECT_VERIFIED",
         "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -3731,7 +3731,7 @@
           "BIO-18",
           "CORE-06"
         ],
-        "safeFormulation": "Wood и титул The Sayings сообщают о погребении30июля1680.",
+        "safeFormulation": "Wood и титул The Sayings сообщают о погребении 30 июля1680.",
         "excludedClaim": null,
         "boundary": "Совпадение не равно получению приходского реестра или доказанной независимости; локатор CORE-06 — весь титул листка.",
         "evidenceClass": "A1",
@@ -4509,7 +4509,7 @@
             "refs": [
               "BIB-06"
             ],
-            "safeUse": "Редактор различает утраченный первый разбор и сохранившееся продолжение1Тим1:15;история передачи не заменяется общим названием книги."
+            "safeUse": "Редактор различает утраченный первый разбор и сохранившееся продолжение 1 Тим1:15;история передачи не заменяется общим названием книги."
           }
         ],
         "exclusions": [
@@ -4621,7 +4621,7 @@
           ],
           "section": "Exact lexical locus in pinned TCP object"
         },
-        "boundary": "27июля1680/около52лет — утверждение Wood, не приходской регистр",
+        "boundary": "27июля1680/около 52 лет — утверждение Wood, не приходской регистр",
         "archive": {
           "kind": "PINNED_TCP_XML",
           "source": "A71277",
@@ -4657,7 +4657,7 @@
           ],
           "section": "Exact lexical locus in pinned TCP object"
         },
-        "boundary": "Титул листка сообщает28июля; CONFLICT с Wood27июля; не выбирать один день без оговорки.",
+        "boundary": "Титул листка сообщает 28 июля; CONFLICT с Wood27июля; не выбирать один день без оговорки.",
         "archive": {
           "kind": "PINNED_TCP_XML",
           "source": "B02133",
@@ -5193,7 +5193,7 @@
         "locator": {
           "description": "I–IV;Penalties"
         },
-        "boundary": "Слушатель5шиллингов первый/10повтор;проповедник£20/£40;хозяин£20;не смешивать фунты и шиллинги;этим актом не доказан смертный приговор за посещение",
+        "boundary": "Слушатель 5 шиллингов первый/10повтор;проповедник£20/£40;хозяин£20;не смешивать фунты и шиллинги;этим актом не доказан смертный приговор за посещение",
         "archive": {
           "kind": "REGISTRY_OBSERVATION_ONLY",
           "source": "CONVENTICLES1670",
@@ -5451,7 +5451,7 @@
       {
         "path": "БИОГРАФИИ/Стивен Чарнок/02_LIFE_CHRONOLOGY_AND_DATE_CONFLICTS.md",
         "role": "BIOGRAPHY_OWNER",
-        "boundary": "Текущая таблица40решений —§10;день смерти CONFLICT. Старые §§1–6 не конкурируют с ней;университетские/приходские акты не получены."
+        "boundary": "Текущая таблица 40 решений —§10;день смерти CONFLICT. Старые §§1–6 не конкурируют с ней;университетские/приходские акты не получены."
       },
       {
         "path": "БИОГРАФИИ/Стивен Чарнок/03_WORKS_EDITIONS_AND_PUBLICATION_CHRONOLOGY.md",
@@ -5466,7 +5466,7 @@
       {
         "path": "БИОГРАФИИ/Стивен Чарнок/05_CONTROVERSIES_AND_CLAIM_AUDIT.md",
         "role": "HISTORICAL_CLAIM_AUDIT",
-        "boundary": "Текущие решения —02§10/BCD. Участие1663не доказано;категорическое «опровергнуто» и полученный регистр/ордер из раннего пересказа не действующие результаты."
+        "boundary": "Текущие решения —02§10/BCD. Участие 1663 не доказано;категорическое «опровергнуто» и полученный регистр/ордер из раннего пересказа не действующие результаты."
       },
       {
         "path": "БИОГРАФИИ/Стивен Чарнок/06_CORPUS_ACCESS_MATRIX_AND_LOCATORS.md",
@@ -5481,7 +5481,7 @@
       {
         "path": "БИОГРАФИИ/Стивен Чарнок/08_ADAMS_AND_VEAL_TO_THE_READER_PRIMARY_EPISTLE.md",
         "role": "SOURCE_TRANSCRIPTION_APPENDIX",
-        "boundary": "A79420 —Providence1684,не основной фолиант WorksVolII. Общие формулы предисловия с1680не становятся независимыми свидетельствами."
+        "boundary": "A79420 —Providence1684,не основной фолиант WorksVolII. Общие формулы предисловия с 1680 не становятся независимыми свидетельствами."
       },
       {
         "path": "БИОГРАФИИ/Стивен Чарнок/09_JOHNSON_FUNERAL_SERMON_1680_PRIMARY_TRANSCRIPTION.md",
@@ -5496,7 +5496,7 @@
       {
         "path": "БИОГРАФИИ/Стивен Чарнок/11_WOOD_ATHENAE_OXONIENSES_1691_PRIMARY_TRANSCRIPTION.md",
         "role": "SOURCE_TRANSCRIPTION_APPENDIX",
-        "boundary": "Wood —печатное сообщение,не университетский регистр. Fasti и Athenae одного автора не независимы;27июля не устраняет свидетельство28июля."
+        "boundary": "Wood —печатное сообщение,не университетский регистр. Fasti и Athenae одного автора не независимы;27июля не устраняет свидетельство 28 июля."
       },
       {
         "path": "БИОГРАФИИ/Стивен Чарнок/12_THE_SAYINGS_1680_BROADSIDE_PRIMARY_TRANSCRIPTION.md",
@@ -5521,7 +5521,7 @@
       {
         "path": "БИОГРАФИИ/Стивен Чарнок/16_SERIES_ARCHITECTURE_AND_PERSONS_CHAIN.md",
         "role": "SERIES_SCOPE_OWNER",
-        "boundary": "Архитектура10будущих документов,а не18написанных глав. Текущий handoff —§20 и отдельная проверяемая квитанция;публикационный этап не открыт."
+        "boundary": "Архитектура 10 будущих документов,а не 18 написанных глав. Текущий handoff —§20 и отдельная проверяемая квитанция;публикационный этап не открыт."
       },
       {
         "path": "БИОГРАФИИ/Стивен Чарнок/17_PROMPT_PARALLEL_AGENT_HISTORICAL_CONTEXT.md",
