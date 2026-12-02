@@ -178,8 +178,18 @@ def strip_inline_code(line: str) -> str:
         if closing_end is None:
             i = end
             continue
-        for position in range(i, closing_end):
-            chars[position] = " "
+        # A code span inside a Markdown link label is still part of the link
+        # syntax. Remove its delimiters but preserve its visible label text.
+        prefix = line[:i]
+        inside_link_label = prefix.rfind("[") > prefix.rfind("]") and line.find("](", closing_end) >= 0
+        if inside_link_label:
+            for position in range(i, end):
+                chars[position] = " "
+            for position in range(close, closing_end):
+                chars[position] = " "
+        else:
+            for position in range(i, closing_end):
+                chars[position] = " "
         i = closing_end
     return "".join(chars)
 
@@ -204,10 +214,13 @@ def strip_markdown_code(text: str) -> str:
     return "\n".join(output)
 
 
-def markdown_targets(text: str) -> list[str]:
-    cleaned = strip_markdown_code(text)
-    return [parts[0] for m in MD_LINK_RE.finditer(cleaned)
+def raw_markdown_targets(text: str) -> list[str]:
+    return [parts[0] for m in MD_LINK_RE.finditer(text)
             if (parts := m.group(1).strip().split())]
+
+
+def markdown_targets(text: str) -> list[str]:
+    return raw_markdown_targets(strip_markdown_code(text))
 
 
 def extract_local_targets(source: Path, text: str) -> list[str]:
@@ -282,8 +295,15 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
                 if isinstance(method, ast.FunctionDef) and (method.name.startswith("test_") or method.name == "setUp"):
                     fixture_nodes.update(id(node) for node in ast.walk(method))
         for node in ast.walk(syntax):
-            if isinstance(node, ast.Constant) and isinstance(node.value, str):
-                record(node.value, "TEST_FIXTURE_NOT_LIVE_LOCATOR" if id(node) in fixture_nodes else None)
+            if not isinstance(node, ast.Constant) or not isinstance(node.value, str):
+                continue
+            if id(node) in fixture_nodes:
+                # The AST value decodes escaped delimiters (e.g. \\x60) used
+                # by tests to construct Markdown code fences at runtime.
+                for target in raw_markdown_targets(node.value):
+                    found[target].append(("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
+            else:
+                record(node.value, None)
 
     elif source.suffix == ".json":
         try:

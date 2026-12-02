@@ -109,13 +109,24 @@ class EmbeddedLocatorTests(unittest.TestCase):
                          ("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
         self.assertEqual(embedded_locator_contexts(path, text + "value = '[other](../absent.md)'\n", self.root), {})
 
+    def test_test_fixture_with_escaped_runtime_fence_is_not_live(self):
+        text = (
+            "import unittest\n"
+            "class TestX(unittest.TestCase):\n"
+            " def test_bad(self):\n"
+            "  x = \"\\x60\\x60\\x60md\\n[bad](../no_such_file.md)\\n\\x60\\x60\\x60\\n\"\n"
+        )
+        path = self.file("scripts/test_x.py", text)
+        self.assertEqual(embedded_locator_contexts(path, text, self.root)["../no_such_file.md"],
+                         ("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
+
     def test_fathers_corpus_base(self):
         base = "ИСКУПЛЕНИЕ/fathers"
         self.file(base + "/00.md")
         self.file(base + "/source.md")
         data = {"schemaVersion": 1, "authorityId": "FATHERS-CORPUS-AUTHORITY-2026-10-07",
                 "corpusPath": base, "stableEntrypoint": base + "/00.md",
-                "falseFriendRegister": [{"tag": "[source](source.md)"}]}
+                "falseFriendRegister": [{"tag": "[`source`](source.md)}]}
         text = json.dumps(data, ensure_ascii=False)
         path = self.file(base + "/data/fathers-corpus-v1.json", text)
         self.assertEqual(embedded_locator_contexts(path, text, self.root)["source.md"],
@@ -132,12 +143,13 @@ class EmbeddedLocatorTests(unittest.TestCase):
 
     def test_double_backtick_and_fenced_code_are_not_live_links(self):
         text = (
-            "[real](exists.md)\n"
-            "`[inline](missing-inline.md)`\n"
-            "``## См. [`X`](x.md)``\n"
-            "```md\n[block](missing-block.md)\n```\n"
+            "[real](exists.md)\\n"
+            "`[inline](missing-inline.md)`\\n"
+            "``## См. [`X`](x.md)``\\n"
+            "```md\\n[block](missing-block.md)\\n```\\n"
+            "[`code label`](code-label.md)\\n"
         )
-        self.assertEqual(markdown_targets(text), ["exists.md"])
+        self.assertEqual(markdown_targets(text), ["exists.md", "code-label.md"])
 
     def test_shell_variable_is_not_html_src_attribute(self):
         shell = Path("apply.sh")
