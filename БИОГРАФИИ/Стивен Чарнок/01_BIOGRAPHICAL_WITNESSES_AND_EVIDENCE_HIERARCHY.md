@@ -336,7 +336,7 @@ Epistle.» Это ранняя форма заявления о правах н�
 `locatorState = checked` (лист ненумерованный; узлы `1:1`, `1:2`). **Wing-номер не определён.**
 
 **Ограничение.** Поэт **не упоминает Crosby Hall и не упоминает Thomas Watson вообще**, хотя его
-последняя должность по нему — «Fowler's place». Это расходится с narrativом о Crosby Hall и
+последняя должность по нему — «Fowler's place». Это расходится с нарративом о Crosby Hall и
 зафиксировано отдельно как `CONFLICT-14` в томе 02. Гипотеза идентификации Fowler'а с Christopher
 Fowler'ом (1610–1678), изгнанным саутуаркским проповедником и соавтором того же *Morning Exercise
 at Cripplegate* 1674–6, где напечатан sermon 19 Чарнока, — **`B1`, не подтверждена**.
@@ -432,8 +432,15 @@ Discourse of Divine Providence.*»
 5. **Calamy не упоминает Crosby Hall, Thomas Watson, Richard Tymms, Whitechapel и St Michael's
    Cornhill.** Все эти эксклюзивы принадлежат Wood 1691.
 
-#### 2.9E. *A Continuation of the Account* (1727), стр. 81 — приписка к статье о Чарноке
-(**прочитана 2026-10-25; главная находка отдела по Calamy**)
+#### 2.9E. *A Continuation of the Account* (1727), **том I**, стр. 81 — приписка к статье о Чарноке
+(**прочитана 2026-10-25; сверена по скану 2026-11-16; главная находка отдела по Calamy**)
+
+> **УТОЧНЕНИЕ ЛОКАТОРА 2026-11-16.** Приписка стоит в **томе I**, а не в томе III: издание
+> пагинировано как два тома, и дополнения 1727 г. идут подряд за текстом 1713 г.
+> Проверено по IA `continuationofac01cala`, скан с. 159, колонтитул «in London, Westminster
+> and Southwark. 81». Тем же проходом: в цитате стоит **Cawton**, а не Gataker (см. §9.4);
+> оборот «not large» в томе I **отсутствует** — он принадлежит Палмеру 1775, т. I, с. 161
+> ([аудит книжного наследия](supplemental-audits/BOOK_HISTORY_AND_LIBRARY_AUDIT_AGENT5_2026-11-16.md), § 1.3).
 
 **Источник:** Edmund Calamy, *A Continuation of the Account of the Ministers, Lecturers, Masters
 and Fellows of Colleges, and Schoolmasters, who were Ejected and Silenced after the Restoration in
@@ -445,7 +452,7 @@ and Fellows of Colleges, and Schoolmasters, who were Ejected and Silenced after 
 > xiii. 43**. He (who had been acquainted with him **thirty-six Years**) gave him an excellent
 > Character; and among other Things said, that **he never knew a Man in all his Life, that had
 > attaind near unto that Skill that Mr. Charnock had, in the Originals of the Old and New
-> Testament**, except Mr. **Thomas Gataker**.
+> Testament**, except Mr. **Thomas Cawton**.
 >
 > **His Library was burnt in the Fire of London.** It was only in his **latter Years, when his
 > Memory began to fail him, that he penn'd and read his Sermons verbatim: But in his younger Days,
@@ -457,7 +464,7 @@ and Fellows of Colleges, and Schoolmasters, who were Ejected and Silenced after 
 |---|---|---|
 | 1 | Funeral sermon Johnson — на **Мф. 13:43** | **независимо подтверждено** самим sermon'ом (том 09); Calamy даёт второй источник |
 | 2 | Johnson знал Чарнока **36 лет** | согласуется с томом 02 (1644) и с припиской о Johnson 1644 |
-| 3 | **Чарнок был одним из величайших знатоков еврейского и греческого оригинала в Англии** — по словам Джонсона, близок к нему по skill только **Thomas Gataker** (1574–1654), величайший английский гебраист своего века | **ЭКСКЛЮЗИВ Calamy 1727**; ни Wood, ни Adams & Veal, ни элегии, ни modern biographies этого не дают |
+| 3 | **Чарнок был одним из величайших знатоков еврейского и греческого оригинала в Англии** — по словам Джонсона, близок к нему по skill только **Thomas Cawton** (ум. 1677) | **ЭКСКЛЮЗИВ Calamy 1727**; ни Wood, ни Adams & Veal, ни элегии, ни modern biographies этого не дают. **ИСПРАВЛЕНО 2026-11-16:** прежнее чтение «Gataker» — ошибка распознавания; сверка по скану (IA `continuationofac01cala`, скан с. 159) даёт **Cawton**, что совпадает с Johnson, p. 39 (том 09) |
 | 4 | **Библиотека Чарнока сгорела в Великом лондонском пожаре** | **ЭКСКЛЮЗИВ Calamy 1727** (пожар 1666) |
 | 5 | **«Только в последние годы, когда память начала его изменять, он выписывал и читал свои sermon'ы дословно; в молодости же он не употреблял в кафедре никаких заметок»** | **ГЛАВНАЯ НАХОДКА**; см. ниже |
 
@@ -723,7 +730,7 @@ Blue Letter Bible. Это A1-свидетельство **редакторско
 |---|---|---|
 | REC-01 | [SPURGEONPS103](https://www.blueletterbible.org/comm/spurgeon_charles/tod/ps103.cfm);Explanatory Notes and Quaint Sayings;v12 | Подписанная атрибуция StephenCharnock;точный исходный locus в проверенных TCP ещё не найден:не объявлять сверенным оригиналом |
 | REC-02 | [SPURGEONPS103](https://www.blueletterbible.org/comm/spurgeon_charles/tod/ps103.cfm);Explanatory Notes and Quaint Sayings;v18 | Подписанная выдержка;совпадение с A32723,p699,различие comma/semicolon и оформления не скрывать |
-| REC-03 | [SPURGEONPS103](https://www.blueletterbible.org/comm/spurgeon_charles/tod/ps103.cfm);Explanatory Notes and Quaint Sayings;v19,Condensed from Charnock | Сокращённый6частный разбор прямо помечен Condensed;финальный пункт сопоставлен A32723,p702;не выдавать всю компиляцию за дословную цитату |
+| REC-03 | [SPURGEONPS103](https://www.blueletterbible.org/comm/spurgeon_charles/tod/ps103.cfm);Explanatory Notes and Quaint Sayings;v19,Condensed from Charnock | Сокращённый 6 частный разбор прямо помечен Condensed;финальный пункт сопоставлен A32723,p702;не выдавать всю компиляцию за дословную цитату |
 | REC-04 | [SPURGEONPS103](https://www.blueletterbible.org/comm/spurgeon_charles/tod/ps103.cfm);Hints to the Village Preacher;v19 | Прямая рекомендация дискурса с адресом в Nichol/Nicol;указанный диапазон не проверен по скану этого издания;не переносить его на1682 |
 
 ### 9.2. Сопоставление с Чарноком
@@ -738,12 +745,12 @@ v.18 — та же мысль и подпись Stephen Charnock, но посл�
 **REC-03:** на стороне *Treasury*,v.19,шесть пунктов завершаются пометой
 **Condensed from Charnock**. Последний пункт соответствует A32723,p.702:
 «The Heavens are incorruptible, his Throne is placed there in an incorruptible
-state.» В1682между этим и «The Throne of God outlives the dissolution of the
+state.» В 1682 между этим и «The Throne of God outlives the dissolution of the
 World» есть фраза «Earthly Empires have their decayes and dissolutions»,
 которую сокращённая передача опускает. Получена конкретная демонстрация отбора,
 не основание печатать сокращение как непрерывную дословную цитату1682.
 
-**REC-01:** подпись и выдержка приv.12 прочитаны. В проверенном TCP supplement
+**REC-01:** подпись и выдержка при v. 12 прочитаны. В проверенном TCP supplement
 исходный locus этой формулы не установлен. Отрицательный поиск одного
 пагинационного семейства не доказывает ложность атрибуции: она может относиться
 к другому дискурсу/редакции. После двух узких безрезультатных поисков в одном TCP-свидетеле locus
@@ -778,10 +785,13 @@ World» есть фраза «Earthly Empires have their decayes and dissolution
 остаётся **объяснением Calamy**, не доказанной причинностью и не статистикой
 посещаемости Crosby Hall.
 
-В ранее внесённой транскрипции Calamy1727 стоит **Gataker**, тогда как полученный
-Johnson,p.39 даёт **Cawton**. До сверки изображения Calamy сохраняется CONFLICT/
-LOCATOR_HOLD; запрещено молча считать их одним лицом, приписывать Johnson
-«Gataker» или объявлять установленную ошибку автора, когда возможен OCR/переписчик.
+**РАЗРЕШЕНО 2026-11-16.** В ранее внесённой транскрипции Calamy1727 стояло **Gataker**,
+тогда как Johnson,p.39 даёт **Cawton**. Сверка по скану IA `continuationofac01cala`
+(скан с. 159 = печатная с. 81) показывает в оригинале **Cawton**. «Gataker» — ошибка
+распознавания прежнего прохода, а не расхождение источников. `CONFLICT` снят;
+`LOCATOR_HOLD` на изображение снят. **Запрет остаётся в силе** в общем виде: имя,
+различающееся одной-двумя буквами, не «исправляется» по догадке — только по образу.
+Ср. [аудит книжного наследия](supplemental-audits/BOOK_HISTORY_AND_LIBRARY_AUDIT_AGENT5_2026-11-16.md), § 1.4.
 «ЭКСКЛЮЗИВ Calamy» о пожаре также SUPERSEDED как абсолютное утверждение:
 Johnson1680,p.33 уже говорит о books in Londons flames, с оговоркой о бумаге.
 

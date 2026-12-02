@@ -19,6 +19,10 @@
 
 Зафиксированный исследовательский проход содержал 40 PDF, 12 434 страницы и SHA-256 для каждого объекта. Эти цифры описывают конкретный evidence package. GitHub Actions artifact с семидневным retention остаётся `EPHEMERAL_ACTION_ARTIFACT`, пока не создан durable receipt с destination object ID и SHA-256 readback.
 
+## Тематические досье
+
+- [Фет — «Сияла ночь»: текстология и музыкальная рецепция](processed/FET_SIYALA_NOCH_CASE_DOSSIER_2026-12-01.md) — единое evidence-bounded досье: автографы, дата и биографический контекст, метр/композиция, музыкальные издания и записи, точные локаторы и HOLD.
+
 ## Независимые статусы
 
 Старые значения `DOWNLOAD-OK`, `LINK-ONLY`, `PRIVATE-STUDY`, `HOLD`, `CATALOG-ONLY` были смешанными shorthand. Для новых и обновляемых записей используются отдельные оси:
