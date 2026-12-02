@@ -190,7 +190,7 @@ def strip_markdown_code(text: str) -> str:
     fence = None
     for line in text.splitlines():
         opening = re.match(r"^ {0,3}(`{3,}|~{3,})", line)
-        closing = re.match(r"^ {0,3}(`{3,}|~{3,})\\s*$", line)
+        closing = re.match(r"^ {0,3}(\`{3,}|~{3,})\s*$", line)
         if fence is None and opening:
             fence = (opening.group(1)[0], len(opening.group(1)))
             output.append("")
@@ -201,7 +201,7 @@ def strip_markdown_code(text: str) -> str:
             output.append("")
             continue
         output.append(strip_inline_code(line))
-    return "\\n".join(output)
+    return "\n".join(output)
 
 
 def markdown_targets(text: str) -> list[str]:
