@@ -324,14 +324,18 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
         for node in ast.walk(syntax):
             if not isinstance(node, ast.Assign):
                 continue
-            if not any(isinstance(target, ast.Name) and target.id == "DOC_MAP_TEMPLATE"
-                       for target in node.targets):
+            template_names = {
+                target.id for target in node.targets
+                if isinstance(target, ast.Name) and target.id in {"DOC_MAP_TEMPLATE", "VERIFIED_README"}
+            }
+            if not template_names:
                 continue
+            template_name = sorted(template_names)[0]
             for value in ast.walk(node.value):
                 if isinstance(value, ast.Constant) and isinstance(value.value, str):
                     for target in raw_markdown_targets(value.value):
                         found[target].append(("GENERATED_TEMPLATE_RELATIVE_LINK",
-                                              "DOC_MAP_TEMPLATE generated project-root link"))
+                                              f"{template_name} generated project-root link"))
 
     elif source.suffix == ".json":
         try:
