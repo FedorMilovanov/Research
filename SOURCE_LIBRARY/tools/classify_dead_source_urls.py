@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import html
+import hashlib
 import json
 import os
 import re
@@ -52,6 +53,117 @@ METADATA_DOMAINS = {
     "repository.up.ac.za",
 }
 LEGACY_PROJECT_DOMAINS = {"raw.githubusercontent.com", "github.com"}
+
+G3_ACTIONS_MANIFEST_PATH = "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
+G3_ACTIONS_RECEIPT_PATH = "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
+G3_DURABLE_MANIFEST_PATH = "G3_HISTORY/DURABLE_CUSTODY_MANIFEST.json"
+G3_ACTIONS_RECEIPT_ID = "G3-ACTIONS-PRESERVATION-CUSTODY-RECEIPT-2026-11-21"
+G3_ACTIONS_RECEIPT_STATUS = "ACQUIRED_DURABLE_8_OF_8_PRIVATE_DRIVE_READBACK_VERIFIED"
+GITHUB_PLACEHOLDER_RE = re.compile(
+    r"^(?:владелец|owner|username)/(?:проект|project|repo)(?:\\.git)?$",
+    re.I,
+)
+
+
+def is_template_url(url: str) -> bool:
+    if TEMPLATE_RE.search(url):
+        return True
+    try:
+        parts = urlsplit(url)
+        path = unquote(parts.path).strip("/")
+    except ValueError:
+        return False
+    return (parts.netloc.lower().removeprefix("www.") == "github.com"
+            and bool(GITHUB_PLACEHOLDER_RE.fullmatch(path)))
+
+
+def preserved_g3_artifact_reference(url: str, example_paths: str, repo_root: Path) -> bool:
+    """Recognize only the eight expired artifact URLs whose exact ZIP bytes have a pinned custody receipt."""
+    if example_paths.strip() != G3_ACTIONS_MANIFEST_PATH:
+        return False
+    try:
+        parts = urlsplit(url)
+        match = re.fullmatch(r"/repos/FedorMilovanov/Research/actions/artifacts/(\\d+)", parts.path)
+        if (parts.netloc.lower() != "api.github.com" or not match
+                or parts.query or parts.fragment):
+            return False
+        artifact_id = int(match.group(1))
+
+        manifest_bytes = (repo_root / G3_ACTIONS_MANIFEST_PATH).read_bytes()
+        receipt_bytes = (repo_root / G3_ACTIONS_RECEIPT_PATH).read_bytes()
+        durable = json.loads((repo_root / G3_DURABLE_MANIFEST_PATH).read_text(encoding="utf-8"))
+        manifest = json.loads(manifest_bytes)
+        receipt = json.loads(receipt_bytes)
+
+        supplemental = [
+            item for item in durable.get("supplementalCustodyReceiptSets", [])
+            if item.get("id") == G3_ACTIONS_RECEIPT_ID
+        ]
+        if len(supplemental) != 1:
+            return False
+        supplemental = supplemental[0]
+        manifest_sha = hashlib.sha256(manifest_bytes).hexdigest()
+        receipt_sha = hashlib.sha256(receipt_bytes).hexdigest()
+
+        if (durable.get("status") != "RESEARCH_ONLY_PUBLICATION_HOLD"
+                or supplemental.get("sourceManifestRepositoryPath") != G3_ACTIONS_MANIFEST_PATH
+                or supplemental.get("receiptRepositoryPath") != G3_ACTIONS_RECEIPT_PATH
+                or supplemental.get("status") != G3_ACTIONS_RECEIPT_STATUS
+                or supplemental.get("artifactCount") != 8
+                or supplemental.get("sourceManifestSha256") != manifest_sha
+                or supplemental.get("receiptSha256") != receipt_sha
+                or receipt.get("status") != G3_ACTIONS_RECEIPT_STATUS
+                or receipt.get("custodyState") != "ACQUIRED_DURABLE"
+                or receipt.get("sourceManifestSha256") != manifest_sha
+                or receipt.get("sourceRepository") != "FedorMilovanov/Research"):
+            return False
+
+        manifest_items = manifest.get("artifacts", [])
+        receipt_items = receipt.get("artifacts", [])
+        if len(manifest_items) != 8 or len(receipt_items) != 8:
+            return False
+        manifest_by_id = {int(item["githubActionsArtifactId"]): item for item in manifest_items}
+        receipt_by_id = {int(item["githubActionsArtifactId"]): item for item in receipt_items}
+        if len(manifest_by_id) != 8 or set(manifest_by_id) != set(receipt_by_id):
+            return False
+        if artifact_id not in manifest_by_id:
+            return False
+
+        total_bytes = 0
+        for current_id, item in manifest_by_id.items():
+            current_url = (
+                f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{current_id}"
+            )
+            if item.get("sourceArtifactApiLocator") != current_url:
+                return False
+            archived = receipt_by_id[current_id]
+            digest = str(item.get("sourceArchiveSha256ProviderMetadata") or "").lower()
+            if not re.fullmatch(r"[0-9a-f]{64}", digest):
+                return False
+            permission = archived.get("directPermissionCheck") or {}
+            zip_integrity = archived.get("zipIntegrity") or {}
+            if (archived.get("sourceArtifactApiDigest") != f"sha256:{digest}"
+                    or archived.get("destinationProvider") != "Google Drive"
+                    or archived.get("destinationSha256DriveMetadata") != digest
+                    or archived.get("destinationSha256Readback") != digest
+                    or archived.get("sourceProviderDigestEqualsDestinationReadback") is not True
+                    or archived.get("driveMetadataSha256EqualsDestinationReadback") is not True
+                    or archived.get("destinationBytes") != item.get("sourceArchiveBytes")
+                    or permission.get("method") != "Google Drive list_permissions"
+                    or permission.get("activePermissionCount") != 1
+                    or permission.get("publicOrDomainPermissionObserved") is not False
+                    or zip_integrity.get("passed") is not True
+                    or zip_integrity.get("extractedToFilesystem") is not False
+                    or zip_integrity.get("repacked") is not False):
+                return False
+            total_bytes += int(archived.get("destinationBytes", 0))
+        if total_bytes != supplemental.get("totalDestinationBytes"):
+            return False
+        boundary = str(receipt.get("publicationAndLegalBoundary") or "").lower()
+        return "rights clearance" in boundary and "publication authorization" in boundary
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
+
 
 BAPTIST_COLLECTIONS = (
     (
@@ -378,12 +490,28 @@ def main() -> int:
             "error": "",
         }
 
-        if TEMPLATE_RE.search(original):
+        if is_template_url(original):
             classified.append(
                 {
                     **base,
                     "classification": "TEMPLATE_FALSE_POSITIVE",
                     "reason": "template/variable URL",
+                }
+            )
+            continue
+        if preserved_g3_artifact_reference(
+            original, row["example_paths"], Path(__file__).resolve().parents[2]
+        ):
+            classified.append(
+                {
+                    **base,
+                    "classification": "TECHNICAL_OR_ARCHIVED_REFERENCE",
+                    "recheck_status": "CUSTODY_RECEIPT_VERIFIED",
+                    "reason": (
+                        "the expired Actions artifact URL is retained as historical provenance; "
+                        "the exact original ZIP is covered by the pinned 8/8 private Drive readback receipt. "
+                        "This is not a current public source URL or rights/publication clearance."
+                    ),
                 }
             )
             continue
