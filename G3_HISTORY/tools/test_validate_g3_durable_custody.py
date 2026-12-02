@@ -63,6 +63,29 @@ class ActionsAssessmentTests(unittest.TestCase):
         _, errors = self.validate(mutated)
         self.assertTrue(any("marks receipt-covered IDs unpreserved" in error for error in errors))
 
+    def test_foreign_unpreserved_id_with_same_count_is_rejected(self) -> None:
+        mutated = self.text.replace("`14304194657`", "`99999999999`", 1)
+        self.assertNotEqual(mutated, self.text)
+        count, errors = self.validate(mutated)
+        self.assertEqual(count, 30)
+        self.assertTrue(any("ID/category membership" in error for error in errors))
+
+    def test_cross_category_id_swap_with_same_counts_is_rejected(self) -> None:
+        mutated = self.text.replace("`14304194657`", "`TEMP_ID`", 1)
+        mutated = mutated.replace("`14304184814`", "`14304194657`", 1)
+        mutated = mutated.replace("`TEMP_ID`", "`14304184814`", 1)
+        self.assertNotEqual(mutated, self.text)
+        count, errors = self.validate(mutated)
+        self.assertEqual(count, 30)
+        self.assertTrue(any("ID/category membership" in error for error in errors))
+
+    def test_duplicate_covered_id_is_rejected(self) -> None:
+        covered = str(min(self.receipt_ids))
+        mutated = self.text.replace("IDs `" + covered, "IDs `" + covered + ", " + covered, 1)
+        self.assertNotEqual(mutated, self.text)
+        _, errors = self.validate(mutated)
+        self.assertTrue(any("eight receipt-covered IDs exactly once" in error for error in errors))
+
     def test_mandatory_boundary_hold_cannot_disappear(self) -> None:
         boundary = self.text.index("## Boundary retained")
         mutated = self.text[:boundary] + self.text[boundary:].replace("`PUBLICATION_HOLD`, ", "", 1)

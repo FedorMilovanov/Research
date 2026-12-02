@@ -33,6 +33,50 @@ REQUIRED_ACTION_ARTIFACT_IDS = {
     14305021388,
 }
 
+# Exact unpreserved ID/category membership of the dated 2026-11-21 assessment.
+# These are metadata-only objects, not additional custody receipts. Keep the
+# historical cohort fixed; a later observation requires a separate snapshot.
+REQUIRED_UNPRESERVED_ACTION_IDS_BY_CATEGORY = {
+    "Buck individual-media output": {
+        14304194657,
+        14304569662,
+        14305028783,
+        14305055930,
+        14305197011,
+        14305436142,
+        14305587000,
+        14305653553,
+        14305847291,
+        14305873841,
+        14306025656,
+        14306096389,
+        14306366064,
+        14306610165,
+    },
+    "Buck supporting-media output": {
+        14304184814,
+        14304577624,
+        14304877099,
+        14305095550,
+    },
+    "IRS raw-acquisition output": {
+        14304399916,
+        14304634317,
+        14304634340,
+        14305107904,
+        14305593507,
+        14305682843,
+        14305975444,
+        14306300352,
+    },
+    "Wayback board output": {
+        14303579786,
+        14304114428,
+        14304373650,
+        14305418221,
+    },
+}
+
 REQUIRED_RECEIPTS = {
     "IRS-FY2022-AMENDED",
     "IRS-FY2023",
@@ -81,7 +125,10 @@ def validate_actions_assessment_text(text: str, receipt_ids: set[int], errors: l
         errors.append("G3 Actions expiry assessment does not enumerate the eight receipt-covered IDs")
         covered_ids: set[int] = set()
     else:
-        covered_ids = {int(value.strip()) for value in covered_match.group(1).split(",")}
+        covered_values = [int(value.strip()) for value in covered_match.group(1).split(",")]
+        covered_ids = set(covered_values)
+        if len(covered_values) != 8 or len(covered_ids) != 8:
+            errors.append("G3 Actions expiry assessment must enumerate eight receipt-covered IDs exactly once")
     if covered_ids != receipt_ids:
         errors.append("G3 Actions expiry assessment covered IDs differ from the exact custody receipt")
 
@@ -112,6 +159,11 @@ def validate_actions_assessment_text(text: str, receipt_ids: set[int], errors: l
     categories = Counter(category.strip() for category, _, _ in rows)
     if categories != expected_categories:
         errors.append(f"G3 Actions unpreserved category counts drift: {dict(categories)!r}")
+    actual_ids_by_category: dict[str, set[int]] = {}
+    for category, artifact_id, _ in rows:
+        actual_ids_by_category.setdefault(category.strip(), set()).add(int(artifact_id))
+    if actual_ids_by_category != REQUIRED_UNPRESERVED_ACTION_IDS_BY_CATEGORY:
+        errors.append("G3 Actions unpreserved artifact ID/category membership differs from the dated cohort")
 
     if "remaining `30`" not in result or "not thereby preserved" not in result:
         errors.append("G3 Actions expiry assessment lost its explicit 30-item non-preservation statement")
