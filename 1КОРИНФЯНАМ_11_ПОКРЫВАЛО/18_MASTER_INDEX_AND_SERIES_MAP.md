@@ -40,7 +40,7 @@
 | 21 | `21_SOURCE_WEIGHT_AND_ACQUISITION_PLAN_2026-08-09.md` | Вес источников и план приобретения | FOUNDATION | Правила веса и дедупликации. |
 | 22 | `22_COMMENTATOR_LANDSCAPE_2026-08-09.md` | Ландшафт комментаторов | PASS-1 | Консервативный/либеральный/эгалитарный ряд. |
 | 23 | `23_QUESTION_MATRIX_AND_CLAIM_LEDGER_2026-08-09.md` | Матрица Q1–Q10 и claim-ledger | LEDGER | Вопросы и баланс доказательств. |
-| 24 | `24_ADVERSARIAL_AND_LIBERAL_READINGS_2026-08-09.md` | Адверсариал/либеральные прочтения | PASS-1 | Сильные контраргументы (Walker, Cope, Wire). |
+| 24 | `24_ADVERSARIAL_AND_LIBERAL_READINGS_2026-08-09.md` | Точтный дубл `13_ADVERSARIAL_AND_LIBERAL_READINGS_DOSSIER.md` | SUPPLEMENT | Побайтно совпадает; сохранён ради совместимости старых ссылок. |
 | 25 | `25_PATRISTIC_PRIMARY_SOURCES_2026-08-09.md` | Святоотеческие первоисточники | PASS-1 | Ссылки на полные ANF и NPNF. |
 | 26 | `26_APPLICATION_DEBATE_2026-08-09.md` | Применение сегодня — дебаты | PASS-1 | Три основные позиции. |
 | 27 | `27_LOGIC_AND_RHETORIC_2026-08-09.md` | Логика и риторика (дубль файла 08) | SUPPLEMENT | Сохранён как supplement. |
