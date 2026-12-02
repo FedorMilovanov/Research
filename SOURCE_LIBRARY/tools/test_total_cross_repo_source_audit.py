@@ -381,13 +381,19 @@ class URLTemplateAndCustodyTests(unittest.TestCase):
                 "sourceArtifactApiLocator": (
                     f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{artifact_id}"
                 ),
+                "sourceArchiveDownloadLocator": (
+                    f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{artifact_id}/zip"
+                ),
+                "sourceArtifactExpiredAtMetadataRevalidation": False,
                 "sourceArchiveBytes": size,
-                "sourceArchiveSha256ProviderMetadata": digest,
+                "sourceArchiveSha256": digest,
+                "sourceArtifactApiDigest": f"sha256:{digest}",
             })
             receipt_items.append({
                 "githubActionsArtifactId": artifact_id,
                 "sourceRepository": "FedorMilovanov/Research",
                 "sourceArtifactApiDigest": f"sha256:{digest}",
+                "sourceArchiveSha256ProviderMetadata": digest,
                 "destinationProvider": "Google Drive",
                 "destinationBytes": size,
                 "destinationSha256DriveMetadata": digest,
@@ -488,9 +494,7 @@ class URLTemplateAndCustodyTests(unittest.TestCase):
         durable = json.loads(durable_path.read_text(encoding="utf-8"))
         durable["supplementalCustodyReceiptSets"][0]["receiptSha256"] = hashlib.sha256(receipt_bytes).hexdigest()
         durable_path.write_text(json.dumps(durable, separators=(",", ":")), encoding="utf-8")
-        self.assertFalse(preserved_g3_artifact_reference(
-            url, "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json", self.root
-        ))
+        self.assertFalse(preserved_g3_artifact_reference(url, source_path, self.root))
 
     def test_g3_source_repository_binding_is_exact(self):
         ids = self.write_custody_fixture()
@@ -513,9 +517,7 @@ class URLTemplateAndCustodyTests(unittest.TestCase):
         supplemental["sourceManifestSha256"] = manifest_sha
         supplemental["receiptSha256"] = hashlib.sha256(receipt_bytes).hexdigest()
         durable_path.write_text(json.dumps(durable, separators=(",", ":")), encoding="utf-8")
-        self.assertFalse(preserved_g3_artifact_reference(
-            url, "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json", self.root
-        ))
+        self.assertFalse(preserved_g3_artifact_reference(url, source_path, self.root))
 
     def test_g3_publication_and_rights_holds_are_mandatory(self):
         ids = self.write_custody_fixture()
@@ -529,9 +531,7 @@ class URLTemplateAndCustodyTests(unittest.TestCase):
         durable = json.loads(durable_path.read_text(encoding="utf-8"))
         durable["supplementalCustodyReceiptSets"][0]["receiptSha256"] = hashlib.sha256(receipt_bytes).hexdigest()
         durable_path.write_text(json.dumps(durable, separators=(",", ":")), encoding="utf-8")
-        self.assertFalse(preserved_g3_artifact_reference(
-            url, "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json", self.root
-        ))
+        self.assertFalse(preserved_g3_artifact_reference(url, source_path, self.root))
 
     def test_documented_failed_archive_route_is_historical_probe_not_source(self):
         url = (
