@@ -9,7 +9,8 @@ Exact source reconstruction (fetch the receipt's sourceGitSha first when needed)
     python3 -B scripts/check_charnock_editorial_receipt.py --git-source
 
 The checker proves carrier/source accounting only. It does not approve translations,
-rights, publication, or independent review.
+rights, publication, or independent review. The dated ED-09 receipt is immutable;
+its canonical JSON digest pins the recorded metadata, not current Drive bytes.
 """
 
 from __future__ import annotations
@@ -58,6 +59,10 @@ SOURCE_PATHS = tuple(
 EXPECTED_HOLDS = ["EVIDENCE_HOLD", "LOCATOR_HOLD", "RIGHTS_HOLD", "PUBLICATION_HOLD"]
 SHA40 = re.compile(r"[0-9a-f]{40}\Z")
 SHA64 = re.compile(r"[0-9a-f]{64}\Z")
+# Canonical JSON digest of the immutable ED-09 receipt already on main
+# (Git blob 478ca52047b08c059e231d904266a83da75d3a0f). Canonicalization
+# avoids platform-dependent line endings; a new observation needs a new receipt.
+EXPECTED_RECEIPT_CANONICAL_SHA256 = "981d4048c821c9ce70c518a370e20690cf38a634acceda51c3e6cace6161726f"
 
 
 def display_path(path: Path) -> str:
@@ -79,6 +84,8 @@ def load_receipt(path: Path) -> tuple[dict | None, list[str]]:
 
 def validate_receipt(data: dict, root: Path = ROOT) -> list[str]:
     errors: list[str] = []
+    if hashlib.sha256(canonical_json(data)).hexdigest() != EXPECTED_RECEIPT_CANONICAL_SHA256:
+        errors.append("ED-09 canonical receipt digest differs from immutable historical metadata")
 
     exact = {
         "schemaVersion": 1,

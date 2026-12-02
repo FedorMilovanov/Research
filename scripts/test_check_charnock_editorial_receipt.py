@@ -50,6 +50,32 @@ class ReceiptTests(unittest.TestCase):
         self.assertTrue(any("publicationState" in error for error in errors))
         self.assertTrue(any("independentTranslationReview" in error for error in errors))
 
+    def test_historical_receipt_metadata_is_immutable(self) -> None:
+        for field, value in (
+            ("destinationObjectId", "not-the-received-object"),
+            ("destinationProvider", "Other"),
+            ("sourceWorkflowArtifactId", 1),
+            ("verificationMethod", "NOT_VERIFIED"),
+        ):
+            with self.subTest(field=field):
+                drift = copy.deepcopy(self.data)
+                drift[field] = value
+                self.assertTrue(any("canonical receipt digest" in error for error in receipt.validate_receipt(drift)))
+
+    def test_removing_member_identity_is_rejected(self) -> None:
+        drift = copy.deepcopy(self.data)
+        drift["sourceMemberIdentity"].pop(next(iter(drift["sourceMemberIdentity"])))
+        self.assertTrue(any("canonical receipt digest" in error for error in receipt.validate_receipt(drift)))
+
+    def test_coherent_but_different_archive_hash_is_rejected(self) -> None:
+        drift = copy.deepcopy(self.data)
+        drift["archiveSha256"] = drift["destinationSha256Readback"] = "0" * 64
+        self.assertTrue(any("canonical receipt digest" in error for error in receipt.validate_receipt(drift)))
+
+    def test_canonical_pin_is_independent_of_json_formatting(self) -> None:
+        reformatted = json.loads(json.dumps(self.data, ensure_ascii=True, separators=(",", ":")))
+        self.assertEqual(receipt.validate_receipt(reformatted), [])
+
     def test_malformed_json_is_reported_without_traceback(self) -> None:
         with tempfile.TemporaryDirectory() as raw:
             path = Path(raw) / "receipt.json"
