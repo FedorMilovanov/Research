@@ -14,6 +14,7 @@ from total_cross_repo_source_audit import snapshot_research, git_head, embedded_
 with tempfile.TemporaryDirectory() as output:
     with patch.dict(os.environ, {"AUDIT_OUT": output}):
         from refine_total_cross_repo_audit import documented_root_locators, refine_missing
+        from classify_dead_source_urls import is_template_url, preserved_g3_artifact_reference
 
 
 class HistoricalLocatorTests(unittest.TestCase):
@@ -336,6 +337,126 @@ class ExternalUrlExtractionTests(unittest.TestCase):
     def test_relative_markdown_links_are_not_external_urls(self):
         self.assertEqual(extract_external_urls("[local](../DOC_MAP.md)"), [])
 
+
+
+
+class URLTemplateAndCustodyTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name).resolve()
+
+    def test_dynamic_api_templates_are_not_truncated_to_live_endpoints(self):
+        text = (
+            'api = f"https://api.github.com/repos/{owner}/{repo}"\\n'
+            '`https://api.github.com/repos/<owner>/<repo>/contents/<path>`\\n'
+            '[template](https://api.github.com/repos/{owner}/{repo})\\n'
+            '[real](https://api.github.com/repos/FedorMilovanov/Research)\\n'
+        )
+        self.assertEqual(
+            extract_external_urls(text),
+            ["https://api.github.com/repos/FedorMilovanov/Research"],
+        )
+
+    def test_generic_github_owner_project_example_is_a_template(self):
+        self.assertTrue(is_template_url("https://github.com/ВЛАДЕЛЕЦ/проект.git"))
+        self.assertTrue(is_template_url("https://github.com/OWNER/REPO.git"))
+        self.assertFalse(is_template_url("https://github.com/FedorMilovanov/Research"))
+
+    def write_custody_fixture(self):
+        ids = list(range(14304199942, 14304200000))
+        ids = ids[:8]
+        manifest_items = []
+        receipt_items = []
+        total_bytes = 0
+        for artifact_id in ids:
+            digest = hashlib.sha256(f"artifact-{artifact_id}".encode()).hexdigest()
+            size = 1000 + (artifact_id % 100)
+            total_bytes += size
+            manifest_items.append({
+                "githubActionsArtifactId": artifact_id,
+                "sourceArtifactApiLocator": (
+                    f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{artifact_id}"
+                ),
+                "sourceArchiveBytes": size,
+                "sourceArchiveSha256ProviderMetadata": digest,
+            })
+            receipt_items.append({
+                "githubActionsArtifactId": artifact_id,
+                "sourceArtifactApiDigest": f"sha256:{digest}",
+                "destinationProvider": "Google Drive",
+                "destinationBytes": size,
+                "destinationSha256DriveMetadata": digest,
+                "destinationSha256Readback": digest,
+                "sourceProviderDigestEqualsDestinationReadback": True,
+                "driveMetadataSha256EqualsDestinationReadback": True,
+                "directPermissionCheck": {
+                    "method": "Google Drive list_permissions",
+                    "activePermissionCount": 1,
+                    "publicOrDomainPermissionObserved": False,
+                },
+                "zipIntegrity": {
+                    "passed": True,
+                    "extractedToFilesystem": False,
+                    "repacked": False,
+                },
+            })
+        manifest_bytes = json.dumps({"artifacts": manifest_items}, separators=(",", ":")).encode()
+        manifest_sha = hashlib.sha256(manifest_bytes).hexdigest()
+        receipt = {
+            "status": "ACQUIRED_DURABLE_8_OF_8_PRIVATE_DRIVE_READBACK_VERIFIED",
+            "custodyState": "ACQUIRED_DURABLE",
+            "sourceManifestSha256": manifest_sha,
+            "sourceRepository": "FedorMilovanov/Research",
+            "artifacts": receipt_items,
+            "publicationAndLegalBoundary": (
+                "This receipt does not obtain publication authorization or rights clearance."
+            ),
+        }
+        receipt_bytes = json.dumps(receipt, separators=(",", ":")).encode()
+        durable = {
+            "status": "RESEARCH_ONLY_PUBLICATION_HOLD",
+            "supplementalCustodyReceiptSets": [{
+                "id": "G3-ACTIONS-PRESERVATION-CUSTODY-RECEIPT-2026-11-21",
+                "status": receipt["status"],
+                "artifactCount": 8,
+                "totalDestinationBytes": total_bytes,
+                "sourceManifestRepositoryPath": "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json",
+                "receiptRepositoryPath": "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json",
+                "sourceManifestSha256": manifest_sha,
+                "receiptSha256": hashlib.sha256(receipt_bytes).hexdigest(),
+            }],
+        }
+        files = {
+            "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json": manifest_bytes,
+            "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json": receipt_bytes,
+            "G3_HISTORY/DURABLE_CUSTODY_MANIFEST.json": json.dumps(durable, separators=(",", ":")).encode(),
+        }
+        for relative, raw in files.items():
+            path = self.root / relative
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(raw)
+        return ids
+
+    def test_expired_g3_artifact_url_requires_full_pinned_custody_chain(self):
+        ids = self.write_custody_fixture()
+        url = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[0]}"
+        source_path = "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
+        self.assertTrue(preserved_g3_artifact_reference(url, source_path, self.root))
+
+        receipt_path = self.root / "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
+        receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
+        receipt["artifacts"][0]["destinationSha256Readback"] = "0" * 64
+        receipt_path.write_text(json.dumps(receipt, separators=(",", ":")), encoding="utf-8")
+        self.assertFalse(preserved_g3_artifact_reference(url, source_path, self.root))
+
+    def test_artifact_outside_receipt_or_wrong_source_path_stays_actionable(self):
+        ids = self.write_custody_fixture()
+        source_path = "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
+        outside = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[-1] + 1}"
+        self.assertFalse(preserved_g3_artifact_reference(outside, source_path, self.root))
+        inside = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[0]}"
+        self.assertFalse(preserved_g3_artifact_reference(inside, "G3_HISTORY/other.json", self.root))
 
 
 if __name__ == "__main__":
