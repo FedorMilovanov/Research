@@ -325,7 +325,8 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
                     origin = corpus
                 record(value, "SCHEMA_CONTEXT_RESOLVES" if origin is not None else None, origin)
 
-        walk(data)
+        if not state_stamps:
+            walk(data)
         if state_stamps and isinstance(data.get("findings"), list):
             for finding in data["findings"]:
                 if not isinstance(finding, dict) or not isinstance(finding.get("text"), str):
