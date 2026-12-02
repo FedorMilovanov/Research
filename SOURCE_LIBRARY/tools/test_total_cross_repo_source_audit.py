@@ -463,14 +463,14 @@ class URLTemplateAndCustodyTests(unittest.TestCase):
         ledger = self.root / source_path
         ledger.parent.mkdir(parents=True, exist_ok=True)
         ledger.write_text(
-            f"F-2026-10-29-283 — candidate route {url} — HTTP 500; not an image response.\\n",
+            f"F-2026-10-29-283 — candidate route {url} — HTTP 500; not an image response.\n",
             encoding="utf-8",
         )
         self.assertTrue(documented_failed_route_reference(url, source_path, self.root))
         self.assertFalse(documented_failed_route_reference(url, "docs/other.md", self.root))
 
         ledger.write_text(
-            f"F-2026-10-29-283 — candidate route {url} — SUCCESS; image returned.\\n",
+            f"F-2026-10-29-283 — candidate route {url} — SUCCESS; image returned.\n",
             encoding="utf-8",
         )
         self.assertFalse(documented_failed_route_reference(url, source_path, self.root))
