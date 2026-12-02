@@ -485,6 +485,7 @@ class URLTemplateAndCustodyTests(unittest.TestCase):
     def test_g3_receipt_source_manifest_path_is_exact(self):
         ids = self.write_custody_fixture()
         url = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[0]}"
+        source_path = "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
         receipt_path = self.root / "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
         receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
         receipt["sourceManifest"]["repositoryPath"] = "G3_HISTORY/other-manifest.json"
@@ -499,6 +500,7 @@ class URLTemplateAndCustodyTests(unittest.TestCase):
     def test_g3_source_repository_binding_is_exact(self):
         ids = self.write_custody_fixture()
         url = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[0]}"
+        source_path = "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
         manifest_path = self.root / "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
         receipt_path = self.root / "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
         durable_path = self.root / "G3_HISTORY/DURABLE_CUSTODY_MANIFEST.json"
@@ -522,6 +524,7 @@ class URLTemplateAndCustodyTests(unittest.TestCase):
     def test_g3_publication_and_rights_holds_are_mandatory(self):
         ids = self.write_custody_fixture()
         url = f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{ids[0]}"
+        source_path = "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
         receipt_path = self.root / "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
         receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
         receipt["publicationAndLegalBoundary"]["holds"].remove("PUBLICATION_HOLD")
