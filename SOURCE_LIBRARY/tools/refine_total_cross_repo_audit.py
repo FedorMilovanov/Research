@@ -181,6 +181,11 @@ def refine_missing(row: dict, documented: dict) -> dict:
     if match is not None:
         return {**row, "classification": "DOCUMENTED_HISTORICAL_ROOT_LOCATOR",
                 "historical_root_target": match[0], "historical_reason": match[1]}
+    kind = row.get("locator_kind", "")
+    if (row["repo"] == "Research" and kind in {"SCHEMA_CONTEXT_RESOLVES", "TEST_FIXTURE_NOT_LIVE_LOCATOR"}
+            and row.get("locator_context")):
+        return {**row, "classification": kind,
+                "historical_root_target": "", "historical_reason": ""}
     return {**row, "classification": classify_missing(row),
             "historical_root_target": "", "historical_reason": ""}
 
@@ -319,7 +324,7 @@ def main() -> int:
     ])
     write_csv("classified_missing_local_links.csv", missing_rows, [
         "repo", "source_path", "target", "resolved_candidate", "classification",
-        "historical_root_target", "historical_reason",
+        "historical_root_target", "historical_reason", "locator_kind", "locator_context",
     ])
     write_csv("classified_editorial_source_gaps.csv", editorial_rows, [
         "repo", "path", "size_bytes", "reason", "classification",

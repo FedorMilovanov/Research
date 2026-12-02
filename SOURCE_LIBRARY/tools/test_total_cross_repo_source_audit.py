@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from total_cross_repo_source_audit import snapshot_research, git_head
+from total_cross_repo_source_audit import snapshot_research, git_head, embedded_locator_contexts
 
 # The legacy refiner creates its output directory on import; isolate that side effect.
 with tempfile.TemporaryDirectory() as output:
@@ -62,6 +62,72 @@ class HistoricalLocatorTests(unittest.TestCase):
     def test_encoded_traversal_not_accepted(self):
         rows, raw, row = self.fixture(target="%2e%2e/data/exists.json")
         self.assertFalse(documented_root_locators(rows, raw))
+
+
+class EmbeddedLocatorTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name).resolve()
+
+    def file(self, path, text=""):
+        target = self.root / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(text, encoding="utf-8")
+        return target
+
+    def sync(self, target="../source.md", extra=None, exists=True):
+        self.file("ИСКУПЛЕНИЕ/drafts/owner.md")
+        if exists:
+            self.file("ИСКУПЛЕНИЕ/source.md")
+        data = {"schemaVersion": 1, "repairs": [
+            {"file": "ИСКУПЛЕНИЕ/drafts/owner.md", "required": "[witness](" + target + ")"}]}
+        if extra is not None:
+            data["unknown"] = extra
+        text = json.dumps(data, ensure_ascii=False)
+        return self.file("ИСКУПЛЕНИЕ/evidence/synchronization_2026-11-02.json", text), text
+
+    def test_declared_manuscript_base(self):
+        path, text = self.sync()
+        self.assertEqual(embedded_locator_contexts(path, text, self.root)["../source.md"],
+                         ("SCHEMA_CONTEXT_RESOLVES", "ИСКУПЛЕНИЕ/source.md"))
+
+    def test_absent_target_and_unknown_context_stay_actionable(self):
+        path, text = self.sync(exists=False)
+        self.assertEqual(embedded_locator_contexts(path, text, self.root), {})
+        path, text = self.sync(extra="[unknown](../source.md)")
+        self.assertEqual(embedded_locator_contexts(path, text, self.root), {})
+
+    def test_outside_root_does_not_resolve(self):
+        path, text = self.sync(target="../../../../outside.md")
+        self.assertEqual(embedded_locator_contexts(path, text, self.root), {})
+
+    def test_test_fixture_and_mixed_production_literal(self):
+        text = "import unittest\nclass TestX(unittest.TestCase):\n def test_bad(self):\n  x = '[bad](../absent.md)'\n"
+        path = self.file("scripts/test_x.py", text)
+        self.assertEqual(embedded_locator_contexts(path, text, self.root)["../absent.md"],
+                         ("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
+        self.assertEqual(embedded_locator_contexts(path, text + "value = '[other](../absent.md)'\n", self.root), {})
+
+    def test_fathers_corpus_base(self):
+        base = "ИСКУПЛЕНИЕ/fathers"
+        self.file(base + "/00.md")
+        self.file(base + "/source.md")
+        data = {"schemaVersion": 1, "authorityId": "FATHERS-CORPUS-AUTHORITY-2026-10-07",
+                "corpusPath": base, "stableEntrypoint": base + "/00.md",
+                "falseFriendRegister": [{"tag": "[source](source.md)"}]}
+        text = json.dumps(data, ensure_ascii=False)
+        path = self.file(base + "/data/fathers-corpus-v1.json", text)
+        self.assertEqual(embedded_locator_contexts(path, text, self.root)["source.md"],
+                         ("SCHEMA_CONTEXT_RESOLVES", base + "/source.md"))
+
+    def test_refiner_preserves_unresolved_diagnostic(self):
+        row = {"repo": "Research", "source_path": "scripts/test_x.py", "target": "../absent.md",
+               "resolved_candidate": "absent.md", "locator_kind": "TEST_FIXTURE_NOT_LIVE_LOCATOR",
+               "locator_context": "unittest literal"}
+        self.assertEqual(refine_missing(row, {})["classification"], "TEST_FIXTURE_NOT_LIVE_LOCATOR")
+        row["locator_context"] = ""
+        self.assertEqual(refine_missing(row, {})["classification"], "LIKELY_MISSING_FILE_REFERENCE")
 
 
 class SnapshotTests(unittest.TestCase):

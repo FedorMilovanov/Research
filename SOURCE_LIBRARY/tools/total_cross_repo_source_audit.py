@@ -8,6 +8,7 @@ silently rewritten by a workflow step.
 """
 from __future__ import annotations
 
+import ast
 import csv
 import hashlib
 import html
@@ -146,6 +147,115 @@ def local_target_exists(source: Path, target: str, repo_root: Path) -> tuple[boo
         if item.exists():
             return True, item.relative_to(repo_root).as_posix()
     return False, candidate.relative_to(repo_root).as_posix()
+
+
+def markdown_targets(text: str) -> list[str]:
+    return [parts[0] for m in MD_LINK_RE.finditer(text)
+            if (parts := m.group(1).strip().split())]
+
+
+def committed_file(root: Path, relative: str) -> Path | None:
+    candidate = (root / relative).resolve()
+    if not candidate.is_relative_to(root.resolve()) or not candidate.is_file():
+        return None
+    return candidate
+
+
+def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, tuple[str, str]]:
+    """Distinguish literal test fixtures and schema-declared Markdown bases.
+
+    A target is classified only if every raw occurrence is accounted for in
+    the typed context. Unknown schemas, mixed contexts, and missing real
+    targets remain in the original missing-link queue.
+    """
+    raw_counts = Counter(markdown_targets(text))
+    attr_targets = {m.group(1).strip() for m in ATTR_RE.finditer(text)}
+    found: dict[str, list[tuple[str, str] | None]] = defaultdict(list)
+
+    def record(value: str, kind: str | None = None, origin: Path | None = None) -> None:
+        for target in markdown_targets(value):
+            if kind == "TEST_FIXTURE_NOT_LIVE_LOCATOR":
+                found[target].append((kind, "unittest literal"))
+            elif kind == "SCHEMA_CONTEXT_RESOLVES" and origin is not None:
+                decoded = unquote(html.unescape(target).split("#", 1)[0].split("?", 1)[0])
+                # Only actual in-repository files count, not route fallbacks.
+                candidate = (origin / decoded).resolve()
+                if (decoded and not decoded.startswith(("/", "\\")) and "\\" not in decoded
+                        and ":" not in decoded and candidate.is_relative_to(root.resolve())
+                        and candidate.is_file()):
+                    found[target].append((kind, candidate.relative_to(root.resolve()).as_posix()))
+                else:
+                    found[target].append(None)
+            else:
+                found[target].append(None)
+
+    if source.suffix == ".py" and source.name.startswith("test_"):
+        try:
+            syntax = ast.parse(text)
+        except SyntaxError:
+            return {}
+        fixture_nodes = set()
+        for cls in ast.walk(syntax):
+            if not isinstance(cls, ast.ClassDef):
+                continue
+            if not any(isinstance(base, ast.Attribute) and isinstance(base.value, ast.Name)
+                       and base.value.id == "unittest" and base.attr == "TestCase" for base in cls.bases):
+                continue
+            for method in cls.body:
+                if isinstance(method, ast.FunctionDef) and (method.name.startswith("test_") or method.name == "setUp"):
+                    fixture_nodes.update(id(node) for node in ast.walk(method))
+        for node in ast.walk(syntax):
+            if isinstance(node, ast.Constant) and isinstance(node.value, str):
+                record(node.value, "TEST_FIXTURE_NOT_LIVE_LOCATOR" if id(node) in fixture_nodes else None)
+
+    elif source.suffix == ".json":
+        try:
+            data = json.loads(text)
+        except ValueError:
+            return {}
+        if not isinstance(data, dict) or data.get("schemaVersion") != 1:
+            return {}
+        relative = source.relative_to(root).as_posix()
+        sync = relative == "ИСКУПЛЕНИЕ/evidence/synchronization_2026-11-02.json"
+        fathers = (relative == "ИСКУПЛЕНИЕ/fathers/data/fathers-corpus-v1.json"
+                   and data.get("authorityId") == "FATHERS-CORPUS-AUTHORITY-2026-10-07"
+                   and data.get("corpusPath") == "ИСКУПЛЕНИЕ/fathers")
+        entry = committed_file(root, str(data.get("stableEntrypoint", ""))) if fathers else None
+        corpus = root / data["corpusPath"] if fathers else None
+        if entry is None or corpus is None or entry.parent != corpus.resolve():
+            corpus = None
+
+        def walk(value, keys=(), parent=None):
+            if isinstance(value, dict):
+                for key, child in value.items():
+                    walk(child, (*keys, key), value)
+            elif isinstance(value, list):
+                for i, child in enumerate(value):
+                    walk(child, (*keys, i), parent)
+            elif isinstance(value, str):
+                origin = None
+                if sync and len(keys) == 3 and keys[0] == "repairs" and keys[2] in {"required", "removed"}:
+                    owner = committed_file(root, str((parent or {}).get("file", "")))
+                    if owner is not None:
+                        origin = owner.parent
+                elif corpus is not None and keys and (
+                    (len(keys) == 3 and (keys[0], keys[2]) in {
+                        ("falseFriendRegister", "tag"), ("silences", "result")})
+                    or (len(keys) == 4 and keys[:2] == ("claimRegister20261026", "строки")
+                        and keys[3] == "срез")):
+                    origin = corpus
+                record(value, "SCHEMA_CONTEXT_RESOLVES" if origin is not None else None, origin)
+
+        walk(data)
+
+    result = {}
+    for target, entries in found.items():
+        if target in attr_targets or raw_counts[target] != len(entries) or not entries or None in entries:
+            continue
+        kinds = {item[0] for item in entries}
+        if len(kinds) == 1:
+            result[target] = (next(iter(kinds)), " | ".join(sorted({item[1] for item in entries})))
+    return result
 
 
 def provenance_nearby(path: Path, repo_root: Path) -> bool:
@@ -314,12 +424,16 @@ def main() -> int:
                 url_occurrences.append({"repo": repo, "path": rel, "url": url, "domain": domain})
             stats["url_occurrences"] += len(urls_here)
 
-            links = [match.group(1).strip().split()[0] for match in MD_LINK_RE.finditer(text)]
+            links = markdown_targets(text)
             links += [match.group(1).strip() for match in ATTR_RE.finditer(text)]
+            contexts = embedded_locator_contexts(path, text, root) if repo == "Research" else {}
             for target in dict.fromkeys(links):
                 exists, resolved = local_target_exists(path, target, root)
                 if not exists:
-                    missing_local.append({"repo": repo, "source_path": rel, "target": target, "resolved_candidate": resolved})
+                    kind, context = contexts.get(target, ("", ""))
+                    missing_local.append({"repo": repo, "source_path": rel, "target": target,
+                                          "resolved_candidate": resolved, "locator_kind": kind,
+                                          "locator_context": context})
 
             if EDITORIAL_RE.search(rel) and suffix in {".md", ".mdx", ".html", ".astro"}:
                 if not urls_here and not SOURCE_MARKER_RE.search(text):
@@ -364,7 +478,8 @@ def main() -> int:
     write_csv(out / "url_occurrences.csv", ["repo", "path", "url", "domain"], url_occurrences)
     write_csv(out / "malformed_url_occurrences.csv", ["repo", "path", "url", "error"], malformed_urls)
     write_csv(out / "url_audit.csv", ["url", "status", "code", "final_url", "content_type", "seconds", "error"], url_results)
-    write_csv(out / "missing_local_links.csv", ["repo", "source_path", "target", "resolved_candidate"], missing_local)
+    write_csv(out / "missing_local_links.csv", ["repo", "source_path", "target", "resolved_candidate",
+                                                  "locator_kind", "locator_context"], missing_local)
     write_csv(out / "duplicate_files.csv", ["sha256", "group_size", "item_index", "repo", "path", "size"], duplicate_rows)
     write_csv(out / "assets_without_provenance.csv", ["repo", "path", "size_bytes", "kind", "reason"], assets_without_provenance)
     write_csv(out / "source_related_files.csv", ["repo", "path", "size_bytes", "reason"], source_related)
