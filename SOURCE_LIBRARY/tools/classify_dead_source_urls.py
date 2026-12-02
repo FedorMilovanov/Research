@@ -233,6 +233,29 @@ def load_replacements() -> dict[str, dict]:
     return replacements
 
 
+
+HISTORICAL_FAILED_ROUTE_LEDGER = (
+    "БИОГРАФИИ/Стивен Чарнок/supplemental-audits/"
+    "BLOCK1_ENGLAND_IRELAND_1628_1680_CONTEXT_LEDGER_2026-10-28.md"
+)
+
+
+def documented_failed_route_reference(url: str, example_paths: str, repo_root: Path) -> bool:
+    """A dated route probe with an exact F-record and failure result is evidence of a failed test, not a source URL."""
+    if example_paths.strip() != HISTORICAL_FAILED_ROUTE_LEDGER:
+        return False
+    try:
+        lines = (repo_root / HISTORICAL_FAILED_ROUTE_LEDGER).read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return False
+    for line in lines:
+        if (url in line
+                and re.search(r"\\bF-\\d{4}-\\d{2}-\\d{2}-\\d+\\b", line)
+                and re.search(r"(?:HTTP\\s*500|\\b404\\b|PAGE NOT FOUND)", line, re.I)):
+            return True
+    return False
+
+
 def unbalanced(url: str) -> bool:
     return url.count("(") != url.count(")") or url.count("[") != url.count("]")
 
@@ -496,6 +519,21 @@ def main() -> int:
                     **base,
                     "classification": "TEMPLATE_FALSE_POSITIVE",
                     "reason": "template/variable URL",
+                }
+            )
+            continue
+        if documented_failed_route_reference(
+            original, row["example_paths"], Path(__file__).resolve().parents[2]
+        ):
+            classified.append(
+                {
+                    **base,
+                    "classification": "TECHNICAL_OR_ARCHIVED_REFERENCE",
+                    "recheck_status": "HISTORICAL_FAILED_ROUTE_TEST",
+                    "reason": (
+                        "the exact URL is recorded with an F-series test ID and an explicit HTTP 500/404 result "
+                        "in the dated Charnock route ledger; it documents a failed probe, not an active source locator"
+                    ),
                 }
             )
             continue
