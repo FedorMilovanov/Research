@@ -570,5 +570,32 @@ class URLTemplateAndCustodyTests(unittest.TestCase):
         self.assertFalse(preserved_g3_artifact_reference(inside, "G3_HISTORY/other.json", self.root))
 
 
+
+class WorkflowReplacementAuthorityTests(unittest.TestCase):
+    def setUp(self):
+        self.text = (Path(__file__).resolve().parents[2] /
+                     ".github/workflows/total-cross-repo-source-audit.yml").read_text(encoding="utf-8")
+        self.paths = ("data/source-url-replacements-2026-08-02.json",
+                      "SOURCE_LIBRARY/CURRENT_SOURCE_URL_AUTHORITY_2026-08-02.md",
+                      "scripts/validate_source_url_replacements.py")
+
+    def test_replacement_authority_triggers_both_events(self):
+        pr = self.text.split("  pull_request:\n", 1)[1].split("  push:\n", 1)[0]
+        push = self.text.split("  push:\n", 1)[1].split("  schedule:\n", 1)[0]
+        for path in self.paths:
+            for event in (pr, push):
+                self.assertEqual(event.count("      - '" + path + "'"), 1, path)
+
+    def test_replacement_validation_precedes_classification(self):
+        self.assertLess(self.text.index("run: python -B scripts/validate_source_url_replacements.py"),
+                        self.text.index("run: python SOURCE_LIBRARY/tools/classify_dead_source_urls.py"))
+
+    def test_replacement_inputs_in_reproducibility_package(self):
+        for path in self.paths:
+            copy = "cp " + path + " total-audit-output/"
+            self.assertLess(self.text.index(copy), self.text.index("PACKAGE_MANIFEST.json"))
+
+
+
 if __name__ == "__main__":
     unittest.main()

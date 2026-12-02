@@ -7,6 +7,9 @@ on:
       - 'SOURCE_LIBRARY/tools/refine_total_cross_repo_audit.py'
       - 'SOURCE_LIBRARY/tools/test_total_cross_repo_source_audit.py'
       - 'data/relative-link-exceptions-v1.json'
+      - 'data/source-url-replacements-2026-08-02.json'
+      - 'SOURCE_LIBRARY/CURRENT_SOURCE_URL_AUTHORITY_2026-08-02.md'
+      - 'scripts/validate_source_url_replacements.py'
       - 'SOURCE_LIBRARY/tools/classify_dead_source_urls.py'
       - 'SOURCE_LIBRARY/audit-baseline.json'
       - 'requirements/source-audit.lock'
@@ -18,6 +21,9 @@ on:
       - 'SOURCE_LIBRARY/tools/refine_total_cross_repo_audit.py'
       - 'SOURCE_LIBRARY/tools/test_total_cross_repo_source_audit.py'
       - 'data/relative-link-exceptions-v1.json'
+      - 'data/source-url-replacements-2026-08-02.json'
+      - 'SOURCE_LIBRARY/CURRENT_SOURCE_URL_AUTHORITY_2026-08-02.md'
+      - 'scripts/validate_source_url_replacements.py'
       - 'SOURCE_LIBRARY/tools/classify_dead_source_urls.py'
       - 'SOURCE_LIBRARY/audit-baseline.json'
       - 'requirements/source-audit.lock'
@@ -94,6 +100,9 @@ jobs:
           REFINED_URL_AUDIT_CAP: '2500'
           REFINED_URL_AUDIT_WORKERS: '36'
         run: python SOURCE_LIBRARY/tools/refine_total_cross_repo_audit.py
+
+      - name: Validate source URL replacement authority
+        run: python -B scripts/validate_source_url_replacements.py
 
       - name: Classify true dead sources
         run: python SOURCE_LIBRARY/tools/classify_dead_source_urls.py
@@ -187,6 +196,9 @@ jobs:
           cp SOURCE_LIBRARY/tools/classify_dead_source_urls.py total-audit-output/
           cp requirements/source-audit.lock total-audit-output/
           cp SOURCE_LIBRARY/audit-baseline.json total-audit-output/
+          cp data/source-url-replacements-2026-08-02.json total-audit-output/
+          cp SOURCE_LIBRARY/CURRENT_SOURCE_URL_AUTHORITY_2026-08-02.md total-audit-output/
+          cp scripts/validate_source_url_replacements.py total-audit-output/
           git rev-parse HEAD > total-audit-output/RESEARCH_COMMIT.txt
           python -m pip freeze > total-audit-output/PIP_FREEZE.txt
           sha256sum requirements/source-audit.lock > total-audit-output/DEPENDENCY_LOCK_SHA256.txt
