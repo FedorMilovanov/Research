@@ -210,6 +210,31 @@ class EmbeddedLocatorTests(unittest.TestCase):
                "locator_context": contexts["../DOC_MAP.md"][1]}
         self.assertEqual(refine_missing(row, {})["classification"], "TEMPLATE_OR_PATTERN_FALSE_POSITIVE")
 
+    def test_generated_verified_readme_link_is_classified_from_auditrepo_root(self):
+        repo_root = self.root / "AuditRepo"
+        source = repo_root / "scripts" / "scaffold_project.py"
+        source.parent.mkdir(parents=True, exist_ok=True)
+        text = 'VERIFIED_README = """See [`../DOC_MAP.md`](../DOC_MAP.md)."""\n'
+        source.write_text(text, encoding="utf-8")
+        contexts = embedded_locator_contexts(source, text, repo_root)
+        self.assertEqual(
+            contexts["../DOC_MAP.md"],
+            ("GENERATED_TEMPLATE_RELATIVE_LINK", "VERIFIED_README generated project-root link"),
+        )
+        row = {
+            "repo": "AuditRepo",
+            "source_path": "scripts/scaffold_project.py",
+            "target": "../DOC_MAP.md",
+            "resolved_candidate": "DOC_MAP.md",
+            "locator_kind": contexts["../DOC_MAP.md"][0],
+            "locator_context": contexts["../DOC_MAP.md"][1],
+        }
+        self.assertEqual(refine_missing(row, {})["classification"], "TEMPLATE_OR_PATTERN_FALSE_POSITIVE")
+
+        unrelated = repo_root / "scripts" / "unrelated.py"
+        unrelated.write_text(text, encoding="utf-8")
+        self.assertEqual(embedded_locator_contexts(unrelated, text, repo_root), {})
+
     def test_state_stamp_markdown_resolves_from_stamped_file(self):
         owner = "ИСКУПЛЕНИЕ/fathers/06_METAPHOR_AND_MODEL_MAP.md"
         target = "ИСКУПЛЕНИЕ/fathers/10_ORIGINAL_LANGUAGE_VERIFICATION.md"

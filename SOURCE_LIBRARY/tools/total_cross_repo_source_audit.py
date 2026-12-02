@@ -243,7 +243,7 @@ def committed_file(root: Path, relative: str) -> Path | None:
 
 
 def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, tuple[str, str]]:
-    """Distinguish literal test fixtures and schema-declared Markdown bases.
+    """Distinguish literal test fixtures, generated templates and schema-declared Markdown bases.
 
     A target is classified only if every raw occurrence is accounted for in
     the typed context. Unknown schemas, mixed contexts, and missing real
@@ -602,7 +602,7 @@ def main() -> int:
             stats["url_occurrences"] += len(urls_here)
 
             links = extract_local_targets(path, text)
-            contexts = embedded_locator_contexts(path, text, root) if repo == "Research" else {}
+            contexts = embedded_locator_contexts(path, text, root)
             for target in dict.fromkeys(links):
                 exists, resolved = local_target_exists(path, target, root)
                 if not exists:
