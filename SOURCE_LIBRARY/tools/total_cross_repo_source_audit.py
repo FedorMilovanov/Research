@@ -147,7 +147,8 @@ def extract_external_urls(text: str) -> list[str]:
                 index += 1
             raw, dest_end = text[start:index], index
 
-        if raw.startswith(("http://", "https://")):
+        if (raw.startswith(("http://", "https://"))
+                and not (dest_end < len(text) and text[dest_end] in "{<")):
             urls.append(normalize_url(raw))
         for index in range(start, dest_end):
             masked[index] = " "
@@ -168,6 +169,10 @@ def extract_external_urls(text: str) -> list[str]:
                     break
                 depth -= 1
             index += 1
+        # A URL cut immediately before a dynamic f-string/angle-bracket
+        # placeholder is a template, not a live service endpoint.
+        if index < len(remaining) and remaining[index] in "{<":
+            continue
         raw = normalize_url(remaining[start:index])
         if raw:
             urls.append(raw)
