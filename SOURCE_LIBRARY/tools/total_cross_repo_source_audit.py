@@ -41,6 +41,7 @@ ARCHIVE_EXTS = {".zip", ".7z", ".rar", ".tar", ".gz", ".bz2", ".xz"}
 SKIP_DIRS = {".git", "node_modules", ".next", ".astro", ".cache", ".venv", "venv", "dist", "build", "coverage"}
 URL_RE = re.compile(r"https?://[^\s<>'\"`\])}]+", re.I)
 ATTR_RE = re.compile(r"(?:href|src)\s*=\s*[\"']([^\"']+)[\"']", re.I)
+MARKUP_EXTS = {".md", ".mdx", ".html", ".htm", ".astro", ".jsx", ".tsx", ".vue", ".svelte", ".svg"}
 MD_LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 SOURCE_WORDS = re.compile(
     r"source|reference|bibliograph|provenance|rights|license|licence|research|archive|"
@@ -149,9 +150,71 @@ def local_target_exists(source: Path, target: str, repo_root: Path) -> tuple[boo
     return False, candidate.relative_to(repo_root).as_posix()
 
 
+def strip_inline_code(line: str) -> str:
+    """Blank matching inline-code spans, including double-backtick spans."""
+    chars = list(line)
+    i = 0
+    while i < len(line):
+        if line[i] != "`":
+            i += 1
+            continue
+        end = i
+        while end < len(line) and line[end] == "`":
+            end += 1
+        width = end - i
+        close = end
+        closing_end = None
+        while close < len(line):
+            if line[close] != "`":
+                close += 1
+                continue
+            run_end = close
+            while run_end < len(line) and line[run_end] == "`":
+                run_end += 1
+            if run_end - close == width:
+                closing_end = run_end
+                break
+            close = run_end
+        if closing_end is None:
+            i = end
+            continue
+        for position in range(i, closing_end):
+            chars[position] = " "
+        i = closing_end
+    return "".join(chars)
+
+
+def strip_markdown_code(text: str) -> str:
+    """Remove fenced and inline code before interpreting Markdown locators."""
+    output = []
+    fence = None
+    for line in text.splitlines():
+        opening = re.match(r"^ {0,3}(`{3,}|~{3,})", line)
+        closing = re.match(r"^ {0,3}(`{3,}|~{3,})\\s*$", line)
+        if fence is None and opening:
+            fence = (opening.group(1)[0], len(opening.group(1)))
+            output.append("")
+            continue
+        if fence is not None:
+            if closing and closing.group(1)[0] == fence[0] and len(closing.group(1)) >= fence[1]:
+                fence = None
+            output.append("")
+            continue
+        output.append(strip_inline_code(line))
+    return "\\n".join(output)
+
+
 def markdown_targets(text: str) -> list[str]:
-    return [parts[0] for m in MD_LINK_RE.finditer(text)
+    cleaned = strip_markdown_code(text)
+    return [parts[0] for m in MD_LINK_RE.finditer(cleaned)
             if (parts := m.group(1).strip().split())]
+
+
+def extract_local_targets(source: Path, text: str) -> list[str]:
+    links = markdown_targets(text)
+    if source.suffix.lower() in MARKUP_EXTS:
+        links.extend(m.group(1).strip() for m in ATTR_RE.finditer(text))
+    return list(dict.fromkeys(links))
 
 
 def committed_file(root: Path, relative: str) -> Path | None:
@@ -175,12 +238,14 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
     relative = source.relative_to(root).as_posix()
     sync = relative == "ИСКУПЛЕНИЕ/evidence/synchronization_2026-11-02.json"
     fathers_registry = relative == "ИСКУПЛЕНИЕ/fathers/data/fathers-corpus-v1.json"
-    if not (is_test or sync or fathers_registry):
+    state_stamps_registry = relative == "data/state-stamps-2026-11-18.json"
+    if not (is_test or sync or fathers_registry or state_stamps_registry):
         return {}
     raw_counts = Counter(markdown_targets(text))
     if not raw_counts:
         return {}
-    attr_targets = {m.group(1).strip() for m in ATTR_RE.finditer(text)}
+    attr_targets = ({m.group(1).strip() for m in ATTR_RE.finditer(text)}
+                    if source.suffix.lower() in MARKUP_EXTS else set())
     found: dict[str, list[tuple[str, str] | None]] = defaultdict(list)
 
     def record(value: str, kind: str | None = None, origin: Path | None = None) -> None:
@@ -224,8 +289,12 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
             data = json.loads(text)
         except ValueError:
             return {}
-        if not isinstance(data, dict) or data.get("schemaVersion") != 1:
+        expected_schema = "state-stamps/1" if state_stamps_registry else 1
+        if not isinstance(data, dict) or data.get("schemaVersion") != expected_schema:
             return {}
+        state_stamps = (state_stamps_registry
+                        and data.get("authorityId") == "STATE-STAMPS-2026-11-18"
+                        and data.get("root") == ".")
         fathers = (fathers_registry
                    and data.get("authorityId") == "FATHERS-CORPUS-AUTHORITY-2026-10-07"
                    and data.get("corpusPath") == "ИСКУПЛЕНИЕ/fathers")
@@ -256,6 +325,13 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
                 record(value, "SCHEMA_CONTEXT_RESOLVES" if origin is not None else None, origin)
 
         walk(data)
+        if state_stamps and isinstance(data.get("findings"), list):
+            for finding in data["findings"]:
+                if not isinstance(finding, dict) or not isinstance(finding.get("text"), str):
+                    continue
+                owner = committed_file(root, str(finding.get("file", "")))
+                if owner is not None:
+                    record(finding["text"], "SCHEMA_CONTEXT_RESOLVES", owner.parent)
 
     result = {}
     for target, entries in found.items():
@@ -433,8 +509,7 @@ def main() -> int:
                 url_occurrences.append({"repo": repo, "path": rel, "url": url, "domain": domain})
             stats["url_occurrences"] += len(urls_here)
 
-            links = markdown_targets(text)
-            links += [match.group(1).strip() for match in ATTR_RE.finditer(text)]
+            links = extract_local_targets(path, text)
             contexts = embedded_locator_contexts(path, text, root) if repo == "Research" else {}
             for target in dict.fromkeys(links):
                 exists, resolved = local_target_exists(path, target, root)

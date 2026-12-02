@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from total_cross_repo_source_audit import snapshot_research, git_head, embedded_locator_contexts
+from total_cross_repo_source_audit import snapshot_research, git_head, embedded_locator_contexts, markdown_targets, extract_local_targets
 
 # The legacy refiner creates its output directory on import; isolate that side effect.
 with tempfile.TemporaryDirectory() as output:
@@ -129,6 +129,40 @@ class EmbeddedLocatorTests(unittest.TestCase):
         row["locator_context"] = ""
         self.assertEqual(refine_missing(row, {})["classification"], "LIKELY_MISSING_FILE_REFERENCE")
 
+
+    def test_double_backtick_and_fenced_code_are_not_live_links(self):
+        text = (
+            "[real](exists.md)\n"
+            "`[inline](missing-inline.md)`\n"
+            "``## См. [`X`](x.md)``\n"
+            "```md\n[block](missing-block.md)\n```\n"
+        )
+        self.assertEqual(markdown_targets(text), ["exists.md"])
+
+    def test_shell_variable_is_not_html_src_attribute(self):
+        shell = Path("apply.sh")
+        self.assertEqual(extract_local_targets(shell, 'SRC="$HERE/.github/workflows/secret-scan.yml"'), [])
+        html_path = Path("page.html")
+        self.assertEqual(extract_local_targets(html_path, '<img SRC="missing.png">'), ["missing.png"])
+
+    def test_state_stamp_markdown_resolves_from_stamped_file(self):
+        owner = "ИСКУПЛЕНИЕ/fathers/06_METAPHOR_AND_MODEL_MAP.md"
+        target = "ИСКУПЛЕНИЕ/fathers/10_ORIGINAL_LANGUAGE_VERIFICATION.md"
+        self.file(owner)
+        self.file(target)
+        data = {"schemaVersion": "state-stamps/1", "authorityId": "STATE-STAMPS-2026-11-18",
+                "root": ".", "findings": [{"file": owner, "text": "See [10_](10_ORIGINAL_LANGUAGE_VERIFICATION.md)."}]}
+        text = json.dumps(data, ensure_ascii=False)
+        path = self.file("data/state-stamps-2026-11-18.json", text)
+        self.assertEqual(embedded_locator_contexts(path, text, self.root)["10_ORIGINAL_LANGUAGE_VERIFICATION.md"],
+                         ("SCHEMA_CONTEXT_RESOLVES", target))
+
+    def test_state_stamp_unknown_authority_and_missing_owner_fail_closed(self):
+        data = {"schemaVersion": "state-stamps/1", "authorityId": "OTHER",
+                "root": ".", "findings": [{"file": "missing.md", "text": "[x](target.md)"}]}
+        text = json.dumps(data)
+        path = self.file("data/state-stamps-2026-11-18.json", text)
+        self.assertEqual(embedded_locator_contexts(path, text, self.root), {})
 
 class SnapshotTests(unittest.TestCase):
     def test_exact_detached_head_and_no_dirty_bytes(self):
