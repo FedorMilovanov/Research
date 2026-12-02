@@ -3,7 +3,7 @@
   "authorityId": "STATE-STAMPS-2026-11-18",
   "root": ".",
   "scope": {
-    "markdownFiles": 2416,
+    "markdownFiles": 2430,
     "headLines": 15,
     "today": "2026-11-18"
   },
@@ -143,8 +143,8 @@
       "stamp": "2026-10-08",
       "state": "edited-after-stamp",
       "text": "**Дата:** 2026-10-07 (обновлено 2026-10-08: карточки `11_`, приёмка PD-каналов)",
-      "lastCommit": "2026-11-16",
-      "lastSubject": "research(atonement): consolidate Agent 5 verified historical primary sources (#526)",
+      "lastCommit": "2026-11-17",
+      "lastSubject": "research(atonement): round 64 — close 34_ item 46 (Strong III.778 pastiche = Calvin on Rom 5:18 + Mt 26:28 + Jn 3:16; Watts→Richards→Strong), CO 47:64→64–65, AGENT6 Rej. II.6 overreach marked INVALID; dated notes, no deletions",
       "addedCommit": "2026-10-12"
     },
     {
@@ -153,8 +153,8 @@
       "stamp": "2026-10-08",
       "state": "edited-after-stamp",
       "text": "**Дата:** 2026-10-07 (обновлено 2026-10-08 — §11, §12)",
-      "lastCommit": "2026-11-16",
-      "lastSubject": "research(atonement): consolidate Agent 5 verified historical primary sources (#526)",
+      "lastCommit": "2026-11-19",
+      "lastSubject": "research(atonement): round 131 — Formula Consensus can. XIII Latin checked in Niemeyer 1840 and Augusti 1846 (diram, not duram); Niemeyer scan gap; locator fixes",
       "addedCommit": "2026-10-12"
     },
     {
