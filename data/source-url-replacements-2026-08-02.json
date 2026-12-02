@@ -77,6 +77,36 @@
       "sourceClass": "A1",
       "rightsEffect": "NONE",
       "note": "Store alongside the pinned transcription as version history."
+    },
+    {
+      "id": "URLR-009",
+      "oldUrl": "https://ccel.org/ccel/calvin/calcom45/calcom45.html",
+      "newUrl": "https://ccel.org/ccel/calvin/calcom45.toc.html",
+      "status": "REPLACE",
+      "sourceClass": "A2",
+      "rightsEffect": "NONE",
+      "verifiedOn": "2026-12-02",
+      "note": "Same CCEL Calvin Catholic Epistles work; table of contents includes the First Peter commentary. Navigation only; partial_text_inspected / PARTIAL_OBJECT unchanged."
+    },
+    {
+      "id": "URLR-010",
+      "oldUrl": "https://blog.tms.edu/handling-hard-passages-part-2",
+      "newUrl": "https://blog.tms.edu/handling-the-hard-passages-2",
+      "status": "REPLACE",
+      "sourceClass": "A2",
+      "rightsEffect": "NONE",
+      "verifiedOn": "2026-12-02",
+      "note": "Original institutional article by Abner Chou, Handling the Hard Passages, Part 2, 1 July 2025. Transport repair only; historical reading status and copyright restrictions unchanged."
+    },
+    {
+      "id": "URLR-011",
+      "oldUrl": "https://press.uchicago.edu/ucp/books/book/chicago/A/bo235773680.html",
+      "newUrl": "https://academic.oup.com/edinburgh-scholarship-online/book/55613",
+      "status": "REPLACE",
+      "sourceClass": "A2",
+      "rightsEffect": "NONE",
+      "verifiedOn": "2026-12-02",
+      "note": "Official Edinburgh University Press bibliographic record on Oxford Academic, Elena Dugan, The Apocalypse of the Birds, 30 June 2023, DOI 10.3366/edinburgh/9781399508650.001.0001. METADATA / NEED-FULL-B unchanged; no full-text or scholarly claim upgrade."
     }
   ],
   "rightsBoundaries": {
@@ -86,9 +116,10 @@
     "ccel": "Historical confession text is source access; edition/quotation context remains required."
   },
   "counts": {
-    "confirmedReplacements": 7,
+    "confirmedReplacements": 10,
     "addedVersionHistory": 1,
     "rightsHoldsPreserved": 3,
     "versionPins": 1
-  }
+  },
+  "updatedAt": "2026-12-02"
 }
