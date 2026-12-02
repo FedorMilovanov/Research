@@ -14,7 +14,7 @@ from total_cross_repo_source_audit import snapshot_research, git_head, embedded_
 with tempfile.TemporaryDirectory() as output:
     with patch.dict(os.environ, {"AUDIT_OUT": output}):
         from refine_total_cross_repo_audit import documented_root_locators, refine_missing
-        from classify_dead_source_urls import is_template_url, preserved_g3_artifact_reference
+        from classify_dead_source_urls import (\n            documented_failed_route_reference, is_template_url, preserved_g3_artifact_reference\n        )
 
 
 class HistoricalLocatorTests(unittest.TestCase):
@@ -449,6 +449,31 @@ class URLTemplateAndCustodyTests(unittest.TestCase):
         receipt["artifacts"][0]["destinationSha256Readback"] = "0" * 64
         receipt_path.write_text(json.dumps(receipt, separators=(",", ":")), encoding="utf-8")
         self.assertFalse(preserved_g3_artifact_reference(url, source_path, self.root))
+
+    def test_documented_failed_archive_route_is_historical_probe_not_source(self):
+        url = (
+            "https://dn720002.ca.archive.org/0/items/sim_great-britain-public-record-1625-1649-"
+            "domestic-series_1628-1629/sim_great-britain-public-record-1625-1649-domestic-series_"
+            "1628-1629_0338.jp2"
+        )
+        source_path = (
+            "БИОГРАФИИ/Стивен Чарнок/supplemental-audits/"
+            "BLOCK1_ENGLAND_IRELAND_1628_1680_CONTEXT_LEDGER_2026-10-28.md"
+        )
+        ledger = self.root / source_path
+        ledger.parent.mkdir(parents=True, exist_ok=True)
+        ledger.write_text(
+            f"F-2026-10-29-283 — candidate route {url} — HTTP 500; not an image response.\\n",
+            encoding="utf-8",
+        )
+        self.assertTrue(documented_failed_route_reference(url, source_path, self.root))
+        self.assertFalse(documented_failed_route_reference(url, "docs/other.md", self.root))
+
+        ledger.write_text(
+            f"F-2026-10-29-283 — candidate route {url} — SUCCESS; image returned.\\n",
+            encoding="utf-8",
+        )
+        self.assertFalse(documented_failed_route_reference(url, source_path, self.root))
 
     def test_artifact_outside_receipt_or_wrong_source_path_stays_actionable(self):
         ids = self.write_custody_fixture()
