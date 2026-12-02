@@ -348,10 +348,10 @@ class URLTemplateAndCustodyTests(unittest.TestCase):
 
     def test_dynamic_api_templates_are_not_truncated_to_live_endpoints(self):
         text = (
-            'api = f"https://api.github.com/repos/{owner}/{repo}"\\n'
-            '`https://api.github.com/repos/<owner>/<repo>/contents/<path>`\\n'
-            '[template](https://api.github.com/repos/{owner}/{repo})\\n'
-            '[real](https://api.github.com/repos/FedorMilovanov/Research)\\n'
+            'api = f"https://api.github.com/repos/{owner}/{repo}"\n'
+            '`https://api.github.com/repos/<owner>/<repo>/contents/<path>`\n'
+            '[template](https://api.github.com/repos/{owner}/{repo})\n'
+            '[real](https://api.github.com/repos/FedorMilovanov/Research)\n'
         )
         self.assertEqual(
             extract_external_urls(text),
