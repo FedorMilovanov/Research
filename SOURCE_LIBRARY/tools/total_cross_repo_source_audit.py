@@ -39,7 +39,8 @@ IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".tif", ".tiff", ".bmp",
 DOC_EXTS = {".pdf", ".doc", ".docx", ".odt", ".epub", ".djvu", ".mobi"}
 ARCHIVE_EXTS = {".zip", ".7z", ".rar", ".tar", ".gz", ".bz2", ".xz"}
 SKIP_DIRS = {".git", "node_modules", ".next", ".astro", ".cache", ".venv", "venv", "dist", "build", "coverage"}
-URL_RE = re.compile(r"https?://[^\s<>'\"`\])}]+", re.I)
+URL_START_RE = re.compile(r"https?://", re.I)
+MARKDOWN_LINK_START_RE = re.compile(r"!?\[[^\]]*\]\(", re.I)
 ATTR_RE = re.compile(r"(?:href|src)\s*=\s*[\"']([^\"']+)[\"']", re.I)
 MARKUP_EXTS = {".md", ".mdx", ".html", ".htm", ".astro", ".jsx", ".tsx", ".vue", ".svelte", ".svg"}
 MD_LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
@@ -109,6 +110,69 @@ def write_csv(path: Path, fields: list[str], rows: list[dict]) -> None:
 
 def normalize_url(raw: str) -> str:
     return html.unescape(raw).rstrip(".,;:!?\")'»”")
+
+
+def extract_external_urls(text: str) -> list[str]:
+    """Extract full URLs from Markdown destinations and ordinary text.
+
+    Markdown destinations need balanced-parenthesis parsing: valid slugs may
+    contain apostrophes and parentheses (for example Wikimedia/Folger titles).
+    The generic scanner then handles bare URLs, HTML attributes and quoted
+    examples without double-counting Markdown destinations.
+    """
+    masked = list(text)
+    urls: list[str] = []
+
+    for match in MARKDOWN_LINK_START_RE.finditer(text):
+        start = match.end()
+        if start < len(text) and text[start] == "<":
+            end = text.find(">", start + 1)
+            if end < 0:
+                raw, dest_end = "", start
+            else:
+                raw, dest_end = text[start + 1:end], end + 1
+        else:
+            index = start
+            depth = 0
+            while index < len(text):
+                char = text[index]
+                if char.isspace() or char in '<>"{}[]' or char == chr(96):
+                    break
+                if char == "(":
+                    depth += 1
+                elif char == ")":
+                    if depth == 0:
+                        break
+                    depth -= 1
+                index += 1
+            raw, dest_end = text[start:index], index
+
+        if raw.startswith(("http://", "https://")):
+            urls.append(normalize_url(raw))
+        for index in range(start, dest_end):
+            masked[index] = " "
+
+    remaining = "".join(masked)
+    for match in URL_START_RE.finditer(remaining):
+        start = match.start()
+        index = start
+        depth = 0
+        while index < len(remaining):
+            char = remaining[index]
+            if char.isspace() or char in '<>"{}[]' or char == chr(96):
+                break
+            if char == "(":
+                depth += 1
+            elif char == ")":
+                if depth == 0:
+                    break
+                depth -= 1
+            index += 1
+        raw = normalize_url(remaining[start:index])
+        if raw:
+            urls.append(raw)
+
+    return list(dict.fromkeys(url for url in urls if url))
 
 
 def parse_domain(url: str) -> tuple[str, str]:
@@ -590,7 +654,7 @@ def main() -> int:
                 continue
             stats["text_files"] += 1
             urls_here: list[str] = []
-            for raw in URL_RE.findall(text):
+            for raw in extract_external_urls(text):
                 url = normalize_url(raw)
                 domain, parse_error = parse_domain(url)
                 if parse_error:

@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from total_cross_repo_source_audit import snapshot_research, git_head, embedded_locator_contexts, markdown_targets, extract_local_targets
+from total_cross_repo_source_audit import snapshot_research, git_head, embedded_locator_contexts, markdown_targets, extract_local_targets, extract_external_urls
 
 # The legacy refiner creates its output directory on import; isolate that side effect.
 with tempfile.TemporaryDirectory() as output:
@@ -316,6 +316,26 @@ class SnapshotTests(unittest.TestCase):
             self.assertEqual(git_head(destination), head)
             self.assertEqual((destination / "marker.txt").read_text(encoding="utf-8"), "second")
             self.assertEqual((shallow / "marker.txt").read_text(encoding="utf-8"), "dirty")
+
+
+class ExternalUrlExtractionTests(unittest.TestCase):
+    def test_markdown_destinations_preserve_apostrophes_and_balanced_parentheses(self):
+        spurgeon = "https://commons.wikimedia.org/wiki/File:Spurgeon's_Sermons_-_Vol._7_-_Metropolitan_Tabernacle_Pulpit_(IA_SpurgeonMetropolitanPt07).pdf"
+        folger = "https://folgerpedia.folger.edu/Historicizing_Shakespeare's_Language:_Social_Discourse_and_Cultural_Production_(seminar)"
+        text = f"[Spurgeon]({spurgeon}) and [Folger]({folger})"
+        self.assertEqual(extract_external_urls(text), [spurgeon, folger])
+
+    def test_bare_url_preserves_apostrophe_and_balanced_parentheses(self):
+        url = "https://example.org/a_(b)/O'Reilly?edition=2"
+        self.assertEqual(extract_external_urls(f"See ({url})."), [url])
+
+    def test_single_quoted_html_attribute_drops_only_the_closing_quote(self):
+        url = "https://example.org/a's-path"
+        self.assertEqual(extract_external_urls(f"<a href='{url}'>source</a>"), [url])
+
+    def test_relative_markdown_links_are_not_external_urls(self):
+        self.assertEqual(extract_external_urls("[local](../DOC_MAP.md)"), [])
+
 
 
 if __name__ == "__main__":
