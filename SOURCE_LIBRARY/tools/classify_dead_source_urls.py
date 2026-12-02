@@ -250,8 +250,8 @@ def documented_failed_route_reference(url: str, example_paths: str, repo_root: P
         return False
     for line in lines:
         if (url in line
-                and re.search(r"\\bF-\\d{4}-\\d{2}-\\d{2}-\\d+\\b", line)
-                and re.search(r"(?:HTTP\\s*500|\\b404\\b|PAGE NOT FOUND)", line, re.I)):
+                and re.search(r"\bF-\d{4}-\d{2}-\d{2}-\d+\b", line)
+                and re.search(r"(?:HTTP\s*500|\b404\b|PAGE NOT FOUND)", line, re.I)):
             return True
     return False
 
