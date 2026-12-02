@@ -347,7 +347,7 @@ def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, 
         }
         entries = [entry for entry in ledger.get("exceptions", [])
                    if entry.get("file") == relative and entry.get("kind") == "DOCUMENTED_EXTERNAL_CHECKOUT"]
-        section = re.search(r"(?ms)^## 7\\. Перекрёстные ссылки\\s*\\n(.*?)(?=^## |\\Z)", text)
+        section = re.search(r"(?ms)^## 7\. Перекрёстные ссылки\s*\n(.*?)(?=^## |\Z)", text)
         if (ledger.get("schemaVersion") == 1
                 and ledger.get("authorityId") == "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1"
                 and len(entries) == 4 and {entry.get("target") for entry in entries} == expected

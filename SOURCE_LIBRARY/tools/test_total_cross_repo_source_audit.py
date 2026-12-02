@@ -64,6 +64,28 @@ class HistoricalLocatorTests(unittest.TestCase):
         self.assertFalse(documented_root_locators(rows, raw))
 
 
+    def test_external_checkout_classification_requires_audited_source_context(self):
+        source = "БИОГРАФИИ/Джон Гилл/01_SERIES_GAPS_AND_PRIMARY_SOURCES.md"
+        target = "../AUDIT_gb-main_e044908e_2026-07-05.md"
+        entry = {"file": source, "target": target, "kind": "DOCUMENTED_EXTERNAL_CHECKOUT",
+                 "reason": "HISTORICAL: parallel audit checkout not migrated"}
+        raw = json.dumps({"schemaVersion": 1, "authorityId": "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1",
+                          "exceptions": [entry]}, ensure_ascii=False).encode("utf-8")
+        inventory = [
+            {"repo": "Research", "path": "data/relative-link-exceptions-v1.json",
+             "sha256": hashlib.sha256(raw).hexdigest()},
+            {"repo": "Research", "path": source, "sha256": "source-sha"},
+        ]
+        documented = documented_root_locators(inventory, raw)
+        row = {"repo": "Research", "source_path": source, "target": target,
+               "resolved_candidate": "БИОГРАФИИ/AUDIT_gb-main_e044908e_2026-07-05.md",
+               "locator_kind": "DOCUMENTED_EXTERNAL_CHECKOUT", "locator_context": "§7 HISTORICAL"}
+        self.assertEqual(refine_missing(row, documented)["classification"],
+                         "DOCUMENTED_EXTERNAL_HISTORICAL_REFERENCE")
+        row["locator_context"] = ""
+        self.assertEqual(refine_missing(row, documented)["classification"],
+                         "LIKELY_MISSING_FILE_REFERENCE")
+
 class EmbeddedLocatorTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -136,8 +158,9 @@ class EmbeddedLocatorTests(unittest.TestCase):
             "`[inline](missing-inline.md)`\n"
             "``## См. [`X`](x.md)``\n"
             "```md\n[block](missing-block.md)\n```\n"
+            "[after](after.md)\n"
         )
-        self.assertEqual(markdown_targets(text), ["exists.md"])
+        self.assertEqual(markdown_targets(text), ["exists.md", "after.md"])
 
     def test_shell_variable_is_not_html_src_attribute(self):
         shell = Path("apply.sh")
