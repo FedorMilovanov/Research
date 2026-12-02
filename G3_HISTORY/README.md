@@ -10,9 +10,13 @@
 **Research cutoff:** 2026-09-08  
 **Scope:** history, theology, governance, finances, institutional development, crises, operational wind-down and unresolved legacy/asset questions involving G3 Ministries / G3 Church Network.
 
+## Координация MAX 0
+
+[Единый регламент MAX 0 для NEWS и G3](MAX_AGENT_PROTOCOL.md) — восстановление роли в новом чате, распределение работы, качество редакции и визуала, приёмка. Не заменяет corpus authority и publication gates.
+
 ## Purpose
 
-This is a source-controlled reconstruction of G3 Ministries from public planning in 2011 through the 2025–2026 crises and aftermath. It is evidence infrastructure for later journalism/documentary work, not a polemical brief and not publication authorization.
+This is a source-controlled reconstruction of G3 Ministries from planning for the first conference through the 2025–2026 crises and aftermath. It is evidence infrastructure for later journalism/documentary work, not a polemical brief and not publication authorization.
 
 Repository evidence authority:
 
@@ -21,6 +25,9 @@ Repository evidence authority:
 - [`ENGINEERING_HARDENING_2026-09-08.md`](ENGINEERING_HARDENING_2026-09-08.md)
 - [`DURABLE_CUSTODY_POLICY.md`](DURABLE_CUSTODY_POLICY.md)
 - [`DURABLE_CUSTODY_MANIFEST.json`](DURABLE_CUSTODY_MANIFEST.json)
+- [`G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json`](G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json) — exact eight-ZIP source provenance
+- [`G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json`](G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json) — private durable custody and bounded raw-byte readback
+- [`G3_ACTIONS_2026-11-24_EXPIRY_COHORT_ASSESSMENT_2026-11-21.md`](G3_ACTIONS_2026-11-24_EXPIRY_COHORT_ASSESSMENT_2026-11-21.md) — metadata-only wider-expiry cohort, not preserved by eight-object receipt
 
 ## Non-negotiable research rules
 
@@ -76,7 +83,7 @@ Current analytical authority:
 
 ### Institutional history / finances
 
-- Public G3 planning is pinned to an official Aug. 10, 2011 announcement; the first conference occurred in 2013; Georgia nonprofit incorporation occurred in 2019.
+- G3’s [feed captured in September 2011](https://web.archive.org/web/20110927042330id_/http://www.g3conference.com:80/?feed=rss2) dates Buice’s invitation to Aug. 10, 2011; the first conference occurred in 2013; Georgia nonprofit incorporation occurred in 2019.
 - G3 deliberately expanded from conference ministry into publishing, streaming/media, a journal and a church network.
 - The financial reversal begins in FY2023, before the 2025/2026 scandals. Raw IRS Part IX reconciles the FY2022→FY2023 expense increase of **$1,061,800**, dominated by conferences/meetings **+$817,283** and advertising **+$246,511**.
 - FY2024/FY2025 Schedule L directly disclose salary to `KARIS L BUICE`, relationship `Daughter of Board Member`, at **$30,409** and **$31,880**. This is a disclosure fact, not a fraud/self-dealing finding; the filings do not name the parent.
@@ -95,6 +102,7 @@ Current analytical authority:
 - The visible email itself does not establish G3 Press as part of the same transaction. Press inclusion remains a weaker recipient/secondary layer pending a Press-specific transaction/recipient object.
 - `Living Heritage = successor` and `Treefort = successor` are blocked. Living Heritage bundling and Treefort/app infrastructure are service/vendor evidence, not beneficial-ownership proof.
 - Apple/Google G3 seller/developer metadata and the live G3+/Press surfaces are dated platform state only; they cannot prove either that a transfer closed or that it did not.
+- **Nov. 15, 2026 delta:** G3's own root notice says G3 Plus and G3 Press `are continuing in a new form, under new leadership`, details to follow once the transition is complete. Transferee, closing and terms remain an external-document hold; the registry name `Lumena Ministries, Inc.` is the renamed G3 corporation and must not be reported as the acquirer.
 
 Canonical Q006 controls:
 
@@ -102,10 +110,12 @@ Canonical Q006 controls:
 - [`PRIMARY_SOURCE_G3PLUS_SUBSCRIBER_EMAIL_2026-08-27.md`](PRIMARY_SOURCE_G3PLUS_SUBSCRIBER_EMAIL_2026-08-27.md)
 - [`ASSET_TRANSFER_TREEFORT_VENDOR_GUARDRAIL.md`](ASSET_TRANSFER_TREEFORT_VENDOR_GUARDRAIL.md)
 - [`EVIDENCE_BATCH_2026-09-08_PASS23.md`](EVIDENCE_BATCH_2026-09-08_PASS23.md)
+- [`Q005_Q006_GEORGIA_FILING_DELTA_2026-11-15.md`](Q005_Q006_GEORGIA_FILING_DELTA_2026-11-15.md) — dated Q005/Q006 overlay
 
 ### Governance / legal status
 
 - Georgia Secretary of State listed `G3 Ministries for the Church, Inc.` as **Active/Compliance** on Sep. 8, 2026. Operational wind-down therefore must not be called completed Georgia corporate dissolution at that cutoff.
+- **Nov. 15, 2026 delta:** Georgia filing history shows the same corporation renamed **`Lumena Ministries, Inc.`**, effective Oct. 28, 2026, followed by two amended annual registrations, and no dissolution filing. The current status field and the filing bodies were not acquired. See [`Q005_Q006_GEORGIA_FILING_DELTA_2026-11-15.md`](Q005_Q006_GEORGIA_FILING_DELTA_2026-11-15.md).
 - Official archived G3 `Who We Are` capture `20260721102641` primary-verifies a July 21, 2026 Board of Directors consisting of Buck Braswell, Matt Broome, Jon Norton, Matt Sikes, Dylan Joyner and Ron Mooney.
 - Exact-head late-board CDX acquisition for Jul. 21–Aug. 31 returned only that capture. The exact target-page Wayback route is exhausted; absence of a later capture does **not** prove the roster stayed unchanged.
 - Exact 2025 director transition mechanics remain a new-primary-evidence/document hold: both known G3 roster archive paths are exhausted for the critical window, while Georgia detail/history access is 403 unauthenticated.
@@ -134,6 +144,10 @@ The remaining P0 uncertainty is no longer ordinary search debt. It requires genu
 4. **Crisis-day board:** another dated primary object after July 21.
 5. **2025 director transitions:** resignation/minutes/appointment instruments or authorized filing history.
 
+### Bounded Actions-artifact preservation (Research-only, 2026-11-21)
+
+The exact eight original GitHub Actions ZIP byte streams (2,807,235 bytes in total) have a separately verified private custody receipt. The SHA-256 of all eight local original ZIP bytes was independently recalculated and matched to each recorded source-manifest digest, and non-extracting ZIP integrity checks passed 8/8. The receipt's separate Google Drive readback and owner-only permission checks remain attributed to their recorded attestation; repository CI does not claim to have reread Drive live. This preserves these eight byte streams only — **not the entire G3 evidence corpus**, publication rights, legal title, Q005 or Q006. Evidence/rights/publication HOLD and the unchanged 9 September Product handoff remain in force.
+
 See [`OPEN_QUESTIONS.md`](OPEN_QUESTIONS.md) and [`P0_CLOSURE_CHECKPOINT_2026-09-08.md`](P0_CLOSURE_CHECKPOINT_2026-09-08.md) for the route-exhaustion state machine.
 
 ## Corpus map
@@ -149,6 +163,9 @@ See [`OPEN_QUESTIONS.md`](OPEN_QUESTIONS.md) and [`P0_CLOSURE_CHECKPOINT_2026-09
 - [`ENGINEERING_HARDENING_2026-09-08.md`](ENGINEERING_HARDENING_2026-09-08.md)
 - [`DURABLE_CUSTODY_POLICY.md`](DURABLE_CUSTODY_POLICY.md)
 - [`DURABLE_CUSTODY_MANIFEST.json`](DURABLE_CUSTODY_MANIFEST.json)
+- [`G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json`](G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json) — exact eight-ZIP source provenance
+- [`G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json`](G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json) — private durable custody and bounded raw-byte readback
+- [`G3_ACTIONS_2026-11-24_EXPIRY_COHORT_ASSESSMENT_2026-11-21.md`](G3_ACTIONS_2026-11-24_EXPIRY_COHORT_ASSESSMENT_2026-11-21.md) — metadata-only wider-expiry cohort, not preserved by eight-object receipt
 
 ### Finance / governance / assets
 
