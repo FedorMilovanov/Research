@@ -1,7 +1,8 @@
 # Assignment brief: исторический контекст биографии Стивена Чарнока
 
 > **CHARNOCK-HANDOFF-V1 · wave40 · 2026-10-26**
-> Предметная миссия: отдельный bounded research lane по историческому контексту. Это не постоянная роль/класс агента. Текущий объём/пределы —[00](00_README_AND_NAVIGATION.md)
+> Роль: PARALLEL_PROMPT (legacy custody marker for this historical dossier; not a permanent Arena class or current MISSION FUNCTION).
+> Предметная миссия: отдельный bounded research lane по историческому контексту. Текущий объём/пределы —[00](00_README_AND_NAVIGATION.md)
 > и[16§20](16_SERIES_ARCHITECTURE_AND_PERSONS_CHAIN.md);статус доставки —
 > `data/charnock-handoff-receipt-v1.json` после независимой проверки. Без квитанции закрытие не утверждается.
 > Промпт не означает выполненную работу другого агента. Новое расширение исследования/авторинг —только по отдельному заданию;не автоматический новый цикл поиска.
