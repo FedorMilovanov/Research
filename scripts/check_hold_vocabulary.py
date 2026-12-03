@@ -13,7 +13,7 @@ anywhere else. This script is the guard rail around it:
 
 * coverage - every non-canonical spelling in the inventory is mapped, and no
   mapping is stale;
-* counts - proposed counts equal measured counts;
+* counts - total and per-class occurrence counts equal measured counts;
 * vocabulary - every axis proposal names an existing axis and an existing value
   of that axis in policy v2;
 * class - every entry is one of ``canonical`` | ``axis`` | ``split`` |
@@ -177,8 +177,30 @@ def check(inventory: dict, policy: dict, proposal: dict) -> list[str]:
 
     if proposal.get("status") != "PROPOSAL_ONLY":
         problems.append("proposal must stay PROPOSAL_ONLY: nothing here rewrites registries")
-    if proposal.get("counts", {}).get("spellings") != len(measured):
+    counts = proposal.get("counts", {})
+    if type(counts.get("spellings")) is not int or counts.get("spellings") != len(measured):
         problems.append("counts.spellings does not match the inventory")
+
+    # These are occurrence totals, not counts of distinct spelling rows.
+    measured_values = sum(slot["count"] for slot in measured.values())
+    if type(counts.get("values")) is not int or counts.get("values") != measured_values:
+        problems.append("counts.values does not match the inventory")
+
+    actual_by_class = {cls: 0 for cls in CLASSES}
+    for spelling, entry in proposed_by_value.items():
+        cls = entry.get("class")
+        if cls in actual_by_class:
+            actual_by_class[cls] += measured.get(spelling, {}).get("count", 0)
+    reported_by_class = counts.get("byClass")
+    if not isinstance(reported_by_class, dict):
+        problems.append("counts.byClass is required and must be an object")
+    else:
+        if set(reported_by_class) != set(CLASSES):
+            problems.append("counts.byClass must contain exactly the five proposal classes")
+        for cls in CLASSES:
+            value = reported_by_class.get(cls)
+            if type(value) is not int or value != actual_by_class[cls]:
+                problems.append(f"counts.byClass.{cls} does not match the inventory")
     return problems
 
 

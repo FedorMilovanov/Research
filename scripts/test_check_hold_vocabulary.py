@@ -40,9 +40,17 @@ def entry(value: str, cls: str, target: str, count: int = 1) -> dict:
 
 
 def proposal(*entries: dict, status: str = "PROPOSAL_ONLY") -> dict:
+    by_class = {
+        cls: sum(entry.get("count", 0) for entry in entries if entry.get("class") == cls)
+        for cls in chv.CLASSES
+    }
     return {
         "status": status,
-        "counts": {"spellings": len(entries), "byClass": {}},
+        "counts": {
+            "values": sum(entry.get("count", 0) for entry in entries),
+            "spellings": len(entries),
+            "byClass": by_class,
+        },
         "values": list(entries),
     }
 
@@ -166,6 +174,27 @@ class CountTests(unittest.TestCase):
         prop["counts"]["spellings"] = 7
         problems = chv.check(inv, POLICY, prop)
         self.assertTrue(any("counts.spellings" in p for p in problems), problems)
+
+    def test_total_value_count_drift_fails(self) -> None:
+        inv = inventory("QUOTE_RISK", "QUOTE_RISK")
+        prop = proposal(entry("QUOTE_RISK", "canonical", "PUBLICATION_HOLD", count=2))
+        prop["counts"]["values"] = 1
+        problems = chv.check(inv, POLICY, prop)
+        self.assertTrue(any("counts.values" in p for p in problems), problems)
+
+    def test_by_class_occurrence_count_drift_fails(self) -> None:
+        inv = inventory("QUOTE_RISK", "QUOTE_RISK")
+        prop = proposal(entry("QUOTE_RISK", "canonical", "PUBLICATION_HOLD", count=2))
+        prop["counts"]["byClass"]["canonical"] = 1
+        problems = chv.check(inv, POLICY, prop)
+        self.assertTrue(any("counts.byClass.canonical" in p for p in problems), problems)
+
+    def test_by_class_requires_exact_class_set(self) -> None:
+        inv = inventory("QUOTE_RISK")
+        prop = proposal(entry("QUOTE_RISK", "canonical", "PUBLICATION_HOLD"))
+        prop["counts"]["byClass"].pop("manual")
+        problems = chv.check(inv, POLICY, prop)
+        self.assertTrue(any("counts.byClass must contain exactly" in p for p in problems), problems)
 
 
 class DisciplineTests(unittest.TestCase):
