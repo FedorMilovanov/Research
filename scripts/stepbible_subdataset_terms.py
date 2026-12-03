@@ -328,7 +328,7 @@ def check() -> int:
     if not isinstance(tagged, dict) or tagged.get("specialFiles") != EXPECTED_SPECIAL_FILES:
         errors.append("Tagged-Bibles: TTESV CC-BY-NC file identity or rights note drifted")
     if data.get("nestedSubdatasets") != EXPECTED_NESTED_SUBDATASETS:
-        errors.append("nested Tagged-Bibles license terms or share-alike note drifted")
+        errors.append("nested Tagged-Bibles/Arabic Bibles license terms or share-alike note drifted")
     if totals.get("topLevelEntries") != len(EXPECTED_SUBDATASET_TERMS):
         errors.append("topLevelEntries differs from the pinned archive")
 
