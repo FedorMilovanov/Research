@@ -79,5 +79,34 @@ class ReplacementTests(unittest.TestCase):
         self.assertTrue(any("matching authority document row" in e for e in authority.validate(self.data,self.text+"\n"+row)))
 
 
+    def _append_new_version_pin(self, rights_effect):
+        new_url = "https://example.org/source/2026-12-03"
+        self.data["records"].append({
+            "id": "URLR-017",
+            "oldUrl": "https://example.org/legacy/source",
+            "newUrl": new_url,
+            "status": "REPLACE_WITH_VERSION_PIN",
+            "sourceClass": "A1",
+            "rightsEffect": rights_effect,
+            "version": "2026-12-03",
+            "verifiedOn": "2026-12-03",
+            "note": "Synthetic regression fixture: a version pin must not grant rights."
+        })
+        self.data["counts"]["confirmedReplacements"] += 1
+        self.data["counts"]["versionPins"] += 1
+        self.text += chr(10) + (
+            f"| URLR-017 | legacy source | [versioned source]({new_url}) | version pin |"
+        )
+
+    def test_new_version_pin_cannot_upgrade_rights(self):
+        self._append_new_version_pin("PUBLICATION_ELIGIBLE")
+        errors = authority.validate(self.data, self.text)
+        self.assertIn("URLR-017: transport-only rights effect required", errors)
+
+    def test_new_version_pin_with_none_remains_valid(self):
+        self._append_new_version_pin("NONE")
+        self.assertEqual([], authority.validate(self.data, self.text))
+
+
 if __name__ == "__main__":
     unittest.main()

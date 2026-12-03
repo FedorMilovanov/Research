@@ -76,7 +76,7 @@ def validate(data: dict, text: str) -> list[str]:
             cells = matching[0].split("|") if len(matching) == 1 else []
             req(len(cells) == 6 and f"]({new_url})" in cells[3],
                 f"{rid}: replacement target missing from matching authority document row")
-            if status in {"REPLACE", "ADD_VERSION_HISTORY"}:
+            if status in {"REPLACE", "REPLACE_WITH_VERSION_PIN", "ADD_VERSION_HISTORY"}:
                 req(row.get("rightsEffect") == "NONE", f"{rid}: transport-only rights effect required")
         req(f"| {rid} |" in text, f"{rid}: missing authority document row")
     req(BASELINE_IDS.issubset(ids), "original eight decision IDs must be preserved")
