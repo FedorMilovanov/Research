@@ -100,14 +100,14 @@
       "LIVE-READBACK-HOLD": 4,
       "LOCATOR_HOLD": 2067,
       "PAGE-IMAGE-HOLD": 14,
-      "PUBLICATION_HOLD": 2710,
+      "PUBLICATION_HOLD": 2713,
       "RIGHTS_HOLD": 1518,
       "VERSION-HOLD": 23
     },
     "mentionsByStatus": {
       "closed": 831,
       "open": 2398,
-      "unmarked": 6222
+      "unmarked": 6225
     },
     "canonicalFlagLineStatesRecordedAsBothOpenAndClosed": 410,
     "filesWithJsonHolds": 44,
@@ -410,14 +410,14 @@
         "LIVE-READBACK-HOLD": 1,
         "LOCATOR_HOLD": 25,
         "PAGE-IMAGE-HOLD": 2,
-        "PUBLICATION_HOLD": 126,
+        "PUBLICATION_HOLD": 129,
         "RIGHTS_HOLD": 59,
         "VERSION-HOLD": 4
       },
       "status": {
         "closed": 7,
         "open": 14,
-        "unmarked": 301
+        "unmarked": 304
       }
     },
     "БАПТИСТЫ РОССИИ": {
@@ -28083,11 +28083,11 @@
         "ARCHIVE_HOLD": 1,
         "EVIDENCE_HOLD": 6,
         "LOCATOR_HOLD": 1,
-        "PUBLICATION_HOLD": 7,
+        "PUBLICATION_HOLD": 10,
         "RIGHTS_HOLD": 1
       },
       "status": {
-        "unmarked": 16
+        "unmarked": 19
       }
     },
     {
