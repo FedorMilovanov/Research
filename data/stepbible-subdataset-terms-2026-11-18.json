@@ -119,6 +119,20 @@
           "path": "Tagged-Bibles/Arabic Bibles",
           "note": "CC BY-SA: share-alike. Производные разметки обязаны распространяться на тех же условиях — единственный share-alike подкаталог в архиве."
         }
+      ],
+      "specialFiles": [
+        {
+          "path": "Tagged-Bibles/TTESV - Tyndale Translation tags for ESV - TyndaleHouse.com STEPBible.org CC BY-NC.txt",
+          "bytes": 4434578,
+          "gitBlobSha1": "f0f21439e1c0f3c305689295071ed46931875abd",
+          "declaredTerms": [
+            {
+              "token": "CC-BY-NC",
+              "files": 1
+            }
+          ],
+          "note": "CC BY-NC: некоммерческая лицензия на разметку ESV. Сам текст ESV — © Crossway, и разметка не даёт прав на текст; для проекта это ограничение на использование, а не на хранение."
+        }
       ]
     },
     {

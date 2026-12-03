@@ -74,6 +74,19 @@ class ReceiptTests(unittest.TestCase):
         self.assertTrue(any("полным lowercase Git SHA" in error for error in errors))
         self.assertTrue(any("полным lowercase SHA-256" in error for error in errors))
 
+    def test_full_length_but_wrong_carrier_pins_are_rejected(self) -> None:
+        for repository in ("openscriptures/morphhb", "Faithlife/SBLGNT"):
+            for field, value in (("commit", "0" * 40), ("sha256", "0" * 64)):
+                with self.subTest(repository=repository, field=field):
+                    changed = copy.deepcopy(self.receipt)
+                    item = next(row for row in changed["items"] if row["repository"] == repository)
+                    item[field] = value
+                    errors = core.validate(changed, self.step_terms)
+                    self.assertTrue(
+                        any(f"{field} differs from pinned carrier {repository}" in error for error in errors),
+                        errors,
+                    )
+
     def test_stepbible_receipts_must_agree(self) -> None:
         changed = copy.deepcopy(self.step_terms)
         changed["pin"]["bytes"] -= 1

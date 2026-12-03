@@ -58,6 +58,35 @@ class SnapshotTests(unittest.TestCase):
         )
         self.assertIn("Ни один HOLD этим не снимается", self.snapshot["limits"][-1])
 
+    def test_snapshot_pins_special_license_terms(self) -> None:
+        tagged = next(entry for entry in self.snapshot["subdatasets"] if entry["path"] == "Tagged-Bibles")
+        self.assertEqual(tagged["declaredTerms"], step.EXPECTED_SUBDATASET_TERMS["Tagged-Bibles"])
+        self.assertEqual(tagged["specialFiles"], step.EXPECTED_SPECIAL_FILES)
+        self.assertEqual(self.snapshot["nestedSubdatasets"], step.EXPECTED_NESTED_SUBDATASETS)
+
+    def test_ttesv_noncommercial_boundary_cannot_disappear(self) -> None:
+        changed = copy.deepcopy(self.snapshot)
+        tagged = next(entry for entry in changed["subdatasets"] if entry["path"] == "Tagged-Bibles")
+        tagged["specialFiles"][0]["note"] = "CC BY 4.0"
+        status, error = self.run_check(changed)
+        self.assertEqual(status, 1)
+        self.assertIn("TTESV", error)
+
+    def test_tagged_bible_license_counts_cannot_drift(self) -> None:
+        changed = copy.deepcopy(self.snapshot)
+        tagged = next(entry for entry in changed["subdatasets"] if entry["path"] == "Tagged-Bibles")
+        tagged["declaredTerms"][0]["files"] += 1
+        status, error = self.run_check(changed)
+        self.assertEqual(status, 1)
+        self.assertIn("Tagged-Bibles", error)
+
+    def test_arabic_share_alike_boundary_cannot_disappear(self) -> None:
+        changed = copy.deepcopy(self.snapshot)
+        changed["nestedSubdatasets"][0]["note"] = ""
+        status, error = self.run_check(changed)
+        self.assertEqual(status, 1)
+        self.assertIn("Arabic Bibles", error)
+
     def test_wrong_pin_fails(self) -> None:
         changed = copy.deepcopy(self.snapshot)
         changed["pin"]["sha256"] = "0" * 64

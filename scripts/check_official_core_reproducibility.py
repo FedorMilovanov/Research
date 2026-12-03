@@ -46,6 +46,23 @@ EXPECTED_REPOSITORIES = {
     "openscriptures/morphhb",
     "Faithlife/SBLGNT",
 }
+EXPECTED_CARRIERS = {
+    "STEPBible/STEPBible-Data": {
+        "commit": "b86d26cdb1f51729e73b5b4eb7f7ccadc5dfba39",
+        "bytes": 100920275,
+        "sha256": "6845fa9660c62301a0eec38c009ca34ef82647a9737529d8c56ac45d35182df0",
+    },
+    "openscriptures/morphhb": {
+        "commit": "3d15126fb1ef74867fc1434be1942e837932691f",
+        "bytes": 20870584,
+        "sha256": "f56c150708b5d74719ecb709c712c31eae9855bca7b111fd82ec91b5d177b4c7",
+    },
+    "Faithlife/SBLGNT": {
+        "commit": "c4d241a9c1c479a55b989ba35a4976c1d0b8052c",
+        "bytes": 1414688,
+        "sha256": "4fc2659ce10ec6f57552f22e039de927ed3e417c7b5a757f34f05dae530e4c0f",
+    },
+}
 
 
 def display_path(path: pathlib.Path) -> str:
@@ -124,6 +141,11 @@ def validate(receipt: dict, step_terms: dict | None = None) -> list[str]:
             errors.append(f"{prefix}: bytes не совпадает с recordedBytes")
         if not isinstance(digest, str) or not SHA256_RE.fullmatch(digest):
             errors.append(f"{prefix}.sha256 должен быть полным lowercase SHA-256")
+        expected_carrier = EXPECTED_CARRIERS.get(repository) if isinstance(repository, str) else None
+        if expected_carrier is not None:
+            for field in ("commit", "bytes", "sha256"):
+                if item.get(field) != expected_carrier[field]:
+                    errors.append(f"{prefix}.{field} differs from pinned carrier {repository}")
 
     if len(repositories) != len(set(repositories)):
         errors.append("repository повторяется в items")
