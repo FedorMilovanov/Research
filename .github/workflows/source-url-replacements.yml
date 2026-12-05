@@ -8,6 +8,7 @@ on:
       - '.github/workflows/source-url-replacements.yml'
       - 'data/source-url-replacements-2026-08-02.json'
       - 'scripts/validate_source_url_replacements.py'
+      - 'scripts/test_validate_source_url_replacements.py'
       - 'SOURCE_LIBRARY/CURRENT_SOURCE_URL_AUTHORITY_2026-08-02.md'
   push:
     branches: [main]
@@ -15,6 +16,7 @@ on:
       - '.github/workflows/source-url-replacements.yml'
       - 'data/source-url-replacements-2026-08-02.json'
       - 'scripts/validate_source_url_replacements.py'
+      - 'scripts/test_validate_source_url_replacements.py'
       - 'SOURCE_LIBRARY/CURRENT_SOURCE_URL_AUTHORITY_2026-08-02.md'
 
 permissions:
@@ -28,7 +30,8 @@ jobs:
       - name: Validate source replacement syntax without writing bytecode
         run: >-
           python3 -c 'from pathlib import Path; p=Path("scripts/validate_source_url_replacements.py"); compile(p.read_text(encoding="utf-8"), str(p), "exec")'
-      - run: python3 scripts/validate_source_url_replacements.py
+      - run: python3 -B -m unittest discover -s scripts -p 'test_validate_source_url_replacements.py' -v
+      - run: python3 -B scripts/validate_source_url_replacements.py
       - run: |
           git diff --exit-code
           test -z "$(git status --porcelain)"

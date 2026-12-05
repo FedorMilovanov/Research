@@ -1,13 +1,13 @@
 # Source Library — current URL repair authority
 
-**Дата:** 2026-08-02  
+**Дата:** 2026-08-02 · обновлено 2026-12-02  
 **Authority ID:** `SOURCE-URL-REPLACEMENTS-2026-08-02`  
 **Статус:** `CURRENT / CONFIRMED TRANSPORT REPAIRS / RIGHTS UNCHANGED`  
 **Machine registry:** `data/source-url-replacements-2026-08-02.json`
 
 ## 1. Назначение
 
-Этот файл supersedes семь подтверждённых мёртвых/перемещённых URL и добавляет один version-history endpoint. Исторические audit reports сохраняют старые адреса как evidence того, что проверялось; активные consumers должны применять replacement registry.
+Этот файл supersedes пятнадцать подтверждённых мёртвых/перемещённых URL (семь исходных и восемь проверенных 2026-12-02) и добавляет один version-history endpoint. Исторические audit reports сохраняют старые адреса как evidence того, что проверялось; активные consumers должны применять replacement registry.
 
 ## 2. Подтверждённые решения
 
@@ -21,6 +21,18 @@
 | URLR-006 | Duncan `works/` | `reference/isadora` | bibliography access, не image permission |
 | URLR-007 | Qumran generic transcription index | pinned 4Q204 version `2025-11-11` | CC BY-SA transcription, не рукописная фотография |
 | URLR-008 | — | 4Q204 changelog | version-history companion |
+| URLR-009 | CCEL Calvin `calcom45/calcom45.html` | [оглавление того же труда](https://ccel.org/ccel/calvin/calcom45.toc.html) | `partial_text_inspected / PARTIAL_OBJECT` без повышения |
+| URLR-010 | TMS `handling-hard-passages-part-2` | [Abner Chou, 2025-07-01](https://blog.tms.edu/handling-the-hard-passages-2) | исходная статья; без изменения статуса чтения и прав |
+| URLR-011 | Chicago `bo235773680.html` | [Elena Dugan, EUP / Oxford Academic](https://academic.oup.com/edinburgh-scholarship-online/book/55613) | `METADATA / NEED-FULL-B`; DOI 10.3366/edinburgh/9781399508650.001.0001 |
+| URLR-012 | CCEL Calvin christian_life | [On the Christian Life](https://www.ccel.org/ccel/calvin/chr_life) | navigation only |
+| URLR-013 | Commons Duncan file page | [IA item mylife00dunc](https://archive.org/details/mylife00dunc) | bibliographic identity; rights unchanged |
+| URLR-014 | Commons Duncan PDF redirect | [Exact IA PDF](https://archive.org/download/mylife00dunc/mylife00dunc.pdf) | 26 935 343 bytes; provider SHA-1 match; rights unchanged |
+| URLR-015 | Yale library-space policy | [Yale Library policy](https://library.yale.edu/about-us/about/library-policies/policies-governing-use-library-spaces) | not permission to reproduce images |
+| URLR-016 | CSCE 1986 hearing PDF | [Official migrated PDF](https://www.csce.gov/sites/evo-subsites/csce.house.gov/files/migrated/uploads/2016/02/19862D072D1020hearing20religious20persecution20in20USSR20part202_0.pdf) | 191 physical pages; title page checked; reading status unchanged |
+
+Для первых трёх новых замен проверены совпадение автора и заглавия на самом сайте, а для книги Dugan — издательство, дата и DOI. Это подтверждает идентичность библиографического объекта, не новый доступ к полному тексту. Исходные адреса в исторических досье не переписаны.
+
+Дополнительно 2026-12-02 на Windows проверены пять прямых transport replacements. Для двух PDF получены и повторно сверены байты; это не подтверждает чтение всего текста, долговременное хранение или разрешение на публикацию. 1979 CSCE event page остаётся отдельной нерешённой строкой: найдено печатное Volume XI (Google Books), но оно не тождественно исчезнувшему event page. DTS review также остаётся в очереди; доступен поисковый индекс, прямой endpoint возвращает 404.
 
 ## 3. Правило композиции
 
@@ -79,4 +91,4 @@ HISTORICAL URL PRESERVATION = CLOSED
 REMAINING TRUE-DEAD QUEUE = ACTIVE ITEM-BY-ITEM RESEARCH
 ```
 
-Этот authority закрывает только подтверждённые восемь решений, а не объявляет всю историческую очередь из 45 строк автоматически исправленной.
+Этот authority закрывает только подтверждённые шестнадцать решений, а не объявляет всю историческую очередь из 45 строк автоматически исправленной.

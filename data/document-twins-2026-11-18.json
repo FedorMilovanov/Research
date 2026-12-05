@@ -17,15 +17,9 @@
       "shared-text": 6,
       "superset": 2
     },
-    "identicalTextUndeclared": 1,
-    "declared": 8,
-    "undeclaredIdenticalPairs": [
-      {
-        "a": "1КОРИНФЯНАМ_11_ПОКРЫВАЛО/13_ADVERSARIAL_AND_LIBERAL_READINGS_DOSSIER.md",
-        "b": "1КОРИНФЯНАМ_11_ПОКРЫВАЛО/24_ADVERSARIAL_AND_LIBERAL_READINGS_2026-08-09.md",
-        "overlap": 1.0
-      }
-    ]
+    "identicalTextUndeclared": 0,
+    "declared": 9,
+    "undeclaredIdenticalPairs": []
   },
   "findings": [
     {
@@ -69,8 +63,12 @@
       ],
       "supersetOf": null,
       "state": "identical-text",
-      "declared": false,
-      "declaration": null
+      "declared": true,
+      "declaration": {
+        "kind": "index-line",
+        "file": "1КОРИНФЯНАМ_11_ПОКРЫВАЛО/18_MASTER_INDEX_AND_SERIES_MAP.md",
+        "line": "| 24 | `24_ADVERSARIAL_AND_LIBERAL_READINGS_2026-08-09.md` | Точный дубль `13_ADVERSARIAL_AND_LIBERAL_READINGS_DOSSIER.md` | SUPPLEMENT | Побайтно совпадает; сохранён ради совместимости старых ссылок. |"
+      }
     },
     {
       "a": "1КОРИНФЯНАМ_11_ПОКРЫВАЛО/14_VERSE_BY_VERSE_SYNOPSIS_AND_STATUS.md",

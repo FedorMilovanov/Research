@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Deterministic cross-repository source/archive audit.
 
-The program scans fresh shallow clones of the four public project repositories,
+The program scans the exact committed Research checkout and fresh shallow clones of the other three project repositories,
 creates machine-readable queues, and never modifies tracked source files. URL
 parsing is fail-closed: malformed text is classified, not allowed to crash or be
 silently rewritten by a workflow step.
 """
 from __future__ import annotations
 
+import ast
 import csv
 import hashlib
 import html
@@ -38,8 +39,10 @@ IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".tif", ".tiff", ".bmp",
 DOC_EXTS = {".pdf", ".doc", ".docx", ".odt", ".epub", ".djvu", ".mobi"}
 ARCHIVE_EXTS = {".zip", ".7z", ".rar", ".tar", ".gz", ".bz2", ".xz"}
 SKIP_DIRS = {".git", "node_modules", ".next", ".astro", ".cache", ".venv", "venv", "dist", "build", "coverage"}
-URL_RE = re.compile(r"https?://[^\s<>'\"`\])}]+", re.I)
+URL_START_RE = re.compile(r"https?://", re.I)
+MARKDOWN_LINK_START_RE = re.compile(r"!?\[[^\]]*\]\(", re.I)
 ATTR_RE = re.compile(r"(?:href|src)\s*=\s*[\"']([^\"']+)[\"']", re.I)
+MARKUP_EXTS = {".md", ".mdx", ".html", ".htm", ".astro", ".jsx", ".tsx", ".vue", ".svelte", ".svg"}
 MD_LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 SOURCE_WORDS = re.compile(
     r"source|reference|bibliograph|provenance|rights|license|licence|research|archive|"
@@ -61,6 +64,23 @@ class Thresholds:
 def run(cmd: list[str], cwd: Path | None = None) -> None:
     print("+", " ".join(cmd), flush=True)
     subprocess.run(cmd, cwd=cwd, check=True)
+
+
+def git_head(root: Path) -> str:
+    return subprocess.check_output(
+        ["git", "rev-parse", "HEAD"], cwd=root, text=True
+    ).strip()
+
+
+def snapshot_research(source: Path, destination: Path) -> str:
+    """Audit the executing commit, not a possibly unrelated remote main."""
+    head = git_head(source)
+    run(["git", "init", "--quiet", str(destination)])
+    run(["git", "fetch", "--no-tags", "--depth", "1", str(source), head], destination)
+    run(["git", "checkout", "--detach", "FETCH_HEAD"], destination)
+    if git_head(destination) != head:
+        raise RuntimeError("Research audit snapshot HEAD mismatch")
+    return head
 
 
 def sha256_file(path: Path) -> str:
@@ -89,7 +109,75 @@ def write_csv(path: Path, fields: list[str], rows: list[dict]) -> None:
 
 
 def normalize_url(raw: str) -> str:
-    return html.unescape(raw).rstrip(".,;:!?\")'»”")
+    return html.unescape(raw).rstrip(".,;:!?\"'»”")
+
+
+def extract_external_urls(text: str) -> list[str]:
+    """Extract full URLs from Markdown destinations and ordinary text.
+
+    Markdown destinations need balanced-parenthesis parsing: valid slugs may
+    contain apostrophes and parentheses (for example Wikimedia/Folger titles).
+    The generic scanner then handles bare URLs, HTML attributes and quoted
+    examples without double-counting Markdown destinations.
+    """
+    masked = list(text)
+    urls: list[str] = []
+
+    for match in MARKDOWN_LINK_START_RE.finditer(text):
+        start = match.end()
+        if start < len(text) and text[start] == "<":
+            end = text.find(">", start + 1)
+            if end < 0:
+                raw, dest_end = "", start
+            else:
+                raw, dest_end = text[start + 1:end], end + 1
+        else:
+            index = start
+            depth = 0
+            while index < len(text):
+                char = text[index]
+                if char.isspace() or char in '<>"{}[]' or char == chr(96):
+                    break
+                if char == "(":
+                    depth += 1
+                elif char == ")":
+                    if depth == 0:
+                        break
+                    depth -= 1
+                index += 1
+            raw, dest_end = text[start:index], index
+
+        if (raw.startswith(("http://", "https://"))
+                and not (dest_end < len(text) and text[dest_end] in "{<")):
+            urls.append(normalize_url(raw))
+        for index in range(start, dest_end):
+            masked[index] = " "
+
+    remaining = "".join(masked)
+    for match in URL_START_RE.finditer(remaining):
+        start = match.start()
+        index = start
+        depth = 0
+        while index < len(remaining):
+            char = remaining[index]
+            if char.isspace() or char in '<>"{}[]' or char == chr(96):
+                break
+            if char == "(":
+                depth += 1
+            elif char == ")":
+                if depth == 0:
+                    break
+                depth -= 1
+            index += 1
+        # A URL cut immediately before a dynamic f-string/angle-bracket
+        # placeholder is a template, not a live service endpoint.
+        if index < len(remaining) and remaining[index] in "{<":
+            continue
+        raw = normalize_url(remaining[start:index])
+        if raw:
+            urls.append(raw)
+
+    return list(dict.fromkeys(url for url in urls if url))
 
 
 def parse_domain(url: str) -> tuple[str, str]:
@@ -129,6 +217,291 @@ def local_target_exists(source: Path, target: str, repo_root: Path) -> tuple[boo
         if item.exists():
             return True, item.relative_to(repo_root).as_posix()
     return False, candidate.relative_to(repo_root).as_posix()
+
+
+def strip_inline_code(line: str) -> str:
+    """Blank matching inline-code spans, including double-backtick spans."""
+    chars = list(line)
+    i = 0
+    while i < len(line):
+        if line[i] != "`":
+            i += 1
+            continue
+        end = i
+        while end < len(line) and line[end] == "`":
+            end += 1
+        width = end - i
+        close = end
+        closing_end = None
+        while close < len(line):
+            if line[close] != "`":
+                close += 1
+                continue
+            run_end = close
+            while run_end < len(line) and line[run_end] == "`":
+                run_end += 1
+            if run_end - close == width:
+                closing_end = run_end
+                break
+            close = run_end
+        if closing_end is None:
+            i = end
+            continue
+        # A code span inside a Markdown link label is still part of the link
+        # syntax. Remove its delimiters but preserve its visible label text.
+        prefix = line[:i]
+        inside_link_label = prefix.rfind("[") > prefix.rfind("]") and line.find("](", closing_end) >= 0
+        if inside_link_label:
+            for position in range(i, end):
+                chars[position] = " "
+            for position in range(close, closing_end):
+                chars[position] = " "
+        else:
+            for position in range(i, closing_end):
+                chars[position] = " "
+        i = closing_end
+    return "".join(chars)
+
+
+def strip_markdown_code(text: str) -> str:
+    """Remove fenced and inline code before interpreting Markdown locators."""
+    output = []
+    fence = None
+    for line in text.splitlines():
+        opening = re.match(r"^ {0,3}(`{3,}|~{3,})", line)
+        closing = re.match(r"^ {0,3}(\`{3,}|~{3,})\s*$", line)
+        if fence is None and opening:
+            fence = (opening.group(1)[0], len(opening.group(1)))
+            output.append("")
+            continue
+        if fence is not None:
+            if closing and closing.group(1)[0] == fence[0] and len(closing.group(1)) >= fence[1]:
+                fence = None
+            output.append("")
+            continue
+        output.append(strip_inline_code(line))
+    return "\n".join(output)
+
+
+def raw_markdown_targets(text: str) -> list[str]:
+    return [parts[0] for m in MD_LINK_RE.finditer(text)
+            if (parts := m.group(1).strip().split())]
+
+
+def markdown_targets(text: str) -> list[str]:
+    return raw_markdown_targets(strip_markdown_code(text))
+
+
+def extract_local_targets(source: Path, text: str) -> list[str]:
+    suffix = source.suffix.lower()
+    links = markdown_targets(text)
+    if suffix in MARKUP_EXTS:
+        attribute_text = strip_markdown_code(text) if suffix in {".md", ".mdx"} else text
+        links.extend(m.group(1).strip() for m in ATTR_RE.finditer(attribute_text))
+    return list(dict.fromkeys(links))
+
+
+def committed_file(root: Path, relative: str) -> Path | None:
+    if (not relative or relative.startswith(("/", "\\")) or "\\" in relative
+            or ":" in relative or ".." in relative.split("/")):
+        return None
+    candidate = (root / relative).resolve()
+    if not candidate.is_relative_to(root.resolve()) or not candidate.is_file():
+        return None
+    return candidate
+
+
+def embedded_locator_contexts(source: Path, text: str, root: Path) -> dict[str, tuple[str, str]]:
+    """Distinguish literal test fixtures, generated templates and schema-declared Markdown bases.
+
+    A target is classified only if every raw occurrence is accounted for in
+    the typed context. Unknown schemas, mixed contexts, and missing real
+    targets remain in the original missing-link queue.
+    """
+    is_test = source.suffix == ".py" and source.name.startswith("test_")
+    relative = source.relative_to(root).as_posix()
+    generated_template = source.suffix == ".py" and relative == "scripts/scaffold_project.py"
+    sync = relative == "ИСКУПЛЕНИЕ/evidence/synchronization_2026-11-02.json"
+    fathers_registry = relative == "ИСКУПЛЕНИЕ/fathers/data/fathers-corpus-v1.json"
+    state_stamps_registry = relative == "data/state-stamps-2026-11-18.json"
+    gill_historical_doc = relative == "БИОГРАФИИ/Джон Гилл/01_SERIES_GAPS_AND_PRIMARY_SOURCES.md"
+    if not (is_test or generated_template or sync or fathers_registry or state_stamps_registry or gill_historical_doc):
+        return {}
+    raw_counts = Counter(raw_markdown_targets(text) if (is_test or generated_template) else markdown_targets(text))
+    if not raw_counts:
+        return {}
+    suffix = source.suffix.lower()
+    attribute_text = strip_markdown_code(text) if suffix in {".md", ".mdx"} else text
+    attr_targets = ({m.group(1).strip() for m in ATTR_RE.finditer(attribute_text)}
+                    if suffix in MARKUP_EXTS else set())
+    found: dict[str, list[tuple[str, str] | None]] = defaultdict(list)
+
+    def record_targets(targets: list[str], kind: str | None = None, origin: Path | None = None) -> None:
+        for target in targets:
+            if kind == "TEST_FIXTURE_NOT_LIVE_LOCATOR":
+                found[target].append((kind, "unittest literal"))
+            elif kind == "SCHEMA_CONTEXT_RESOLVES" and origin is not None:
+                decoded = unquote(html.unescape(target).split("#", 1)[0].split("?", 1)[0])
+                # Only actual in-repository files count, not route fallbacks.
+                candidate = (origin / decoded).resolve()
+                if (decoded and not decoded.startswith(("/", "\\")) and "\\" not in decoded
+                        and ":" not in decoded and candidate.is_relative_to(root.resolve())
+                        and candidate.is_file()):
+                    found[target].append((kind, candidate.relative_to(root.resolve()).as_posix()))
+                else:
+                    found[target].append(None)
+            else:
+                found[target].append(None)
+
+    def record(value: str, kind: str | None = None, origin: Path | None = None) -> None:
+        record_targets(markdown_targets(value), kind, origin)
+
+    def record_raw(value: str, kind: str | None = None, origin: Path | None = None) -> None:
+        record_targets(raw_markdown_targets(value), kind, origin)
+
+    if is_test:
+        try:
+            syntax = ast.parse(text)
+        except SyntaxError:
+            return {}
+        fixture_nodes = set()
+        for cls in ast.walk(syntax):
+            if not isinstance(cls, ast.ClassDef):
+                continue
+            if not any(isinstance(base, ast.Attribute) and isinstance(base.value, ast.Name)
+                       and base.value.id == "unittest" and base.attr == "TestCase" for base in cls.bases):
+                continue
+            for method in cls.body:
+                if isinstance(method, ast.FunctionDef) and (method.name.startswith("test_") or method.name == "setUp"):
+                    fixture_nodes.update(id(node) for node in ast.walk(method))
+        for node in ast.walk(syntax):
+            if not isinstance(node, ast.Constant) or not isinstance(node.value, str):
+                continue
+            if id(node) in fixture_nodes:
+                # The AST value decodes escaped delimiters (e.g. \\x60) used
+                # by tests to construct Markdown code fences at runtime.
+                for target in raw_markdown_targets(node.value):
+                    found[target].append(("TEST_FIXTURE_NOT_LIVE_LOCATOR", "unittest literal"))
+            else:
+                record(node.value, None)
+
+    elif generated_template:
+        try:
+            syntax = ast.parse(text)
+        except SyntaxError:
+            return {}
+        for node in ast.walk(syntax):
+            if not isinstance(node, ast.Assign):
+                continue
+            template_names = {
+                target.id for target in node.targets
+                if isinstance(target, ast.Name) and target.id in {"DOC_MAP_TEMPLATE", "VERIFIED_README"}
+            }
+            if not template_names:
+                continue
+            template_name = sorted(template_names)[0]
+            for value in ast.walk(node.value):
+                if isinstance(value, ast.Constant) and isinstance(value.value, str):
+                    for target in raw_markdown_targets(value.value):
+                        found[target].append(("GENERATED_TEMPLATE_RELATIVE_LINK",
+                                              f"{template_name} generated project-root link"))
+
+    elif source.suffix == ".json":
+        try:
+            data = json.loads(text)
+        except ValueError:
+            return {}
+        expected_schema = "state-stamps/1" if state_stamps_registry else 1
+        if not isinstance(data, dict) or data.get("schemaVersion") != expected_schema:
+            return {}
+        state_stamps = (state_stamps_registry
+                        and data.get("authorityId") == "STATE-STAMPS-2026-11-18"
+                        and data.get("root") == ".")
+        fathers = (fathers_registry
+                   and data.get("authorityId") == "FATHERS-CORPUS-AUTHORITY-2026-10-07"
+                   and data.get("corpusPath") == "ИСКУПЛЕНИЕ/fathers")
+        entry = committed_file(root, str(data.get("stableEntrypoint", ""))) if fathers else None
+        corpus = root / data["corpusPath"] if fathers else None
+        if entry is None or corpus is None or entry.parent != corpus.resolve():
+            corpus = None
+
+        def walk(value, keys=(), parent=None):
+            if isinstance(value, dict):
+                for key, child in value.items():
+                    walk(child, (*keys, key), value)
+            elif isinstance(value, list):
+                for i, child in enumerate(value):
+                    walk(child, (*keys, i), parent)
+            elif isinstance(value, str):
+                origin = None
+                raw_schema_locator = (fathers and len(keys) == 3
+                                      and keys[0] == "falseFriendRegister" and keys[2] == "tag")
+                if sync and len(keys) == 3 and keys[0] == "repairs" and keys[2] in {"required", "removed"}:
+                    owner = committed_file(root, str((parent or {}).get("file", "")))
+                    if owner is not None:
+                        origin = owner.parent
+                elif corpus is not None and keys and (
+                    (len(keys) == 3 and (keys[0], keys[2]) in {
+                        ("falseFriendRegister", "tag"), ("silences", "result")})
+                    or (len(keys) == 4 and keys[:2] == ("claimRegister20261026", "строки")
+                        and keys[3] == "срез")):
+                    origin = corpus
+                if raw_schema_locator and origin is not None:
+                    # This machine tag has a known legacy stray backtick before
+                    # its inline-code link label. Its declared target is still
+                    # resolved only against the pinned fathers corpus root.
+                    record_raw(value, "SCHEMA_CONTEXT_RESOLVES", origin)
+                else:
+                    record(value, "SCHEMA_CONTEXT_RESOLVES" if origin is not None else None, origin)
+
+        if not state_stamps:
+            walk(data)
+        if state_stamps and isinstance(data.get("findings"), list):
+            for finding in data["findings"]:
+                if not isinstance(finding, dict) or not isinstance(finding.get("text"), str):
+                    continue
+                owner = committed_file(root, str(finding.get("file", "")))
+                if owner is not None:
+                    record(finding["text"], "SCHEMA_CONTEXT_RESOLVES", owner.parent)
+
+    elif gill_historical_doc:
+        try:
+            ledger = json.loads((root / "data/relative-link-exceptions-v1.json").read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            ledger = {}
+        expected = {
+            "../AUDIT_gb-main_e044908e_2026-07-05.md",
+            "./AUDIT_gb-main_14a49be8_2026-07-06_cycle2.md",
+            "./AUDIT_gb-main_14a49be8_2026-07-06_cycle3.md",
+            "../verified/MASTER_BUG_MATRIX.md",
+        }
+        entries = [entry for entry in ledger.get("exceptions", [])
+                   if entry.get("file") == relative and entry.get("kind") == "DOCUMENTED_EXTERNAL_CHECKOUT"]
+        section = re.search(r"(?ms)^## 7\. Перекрёстные ссылки\s*\n(.*?)(?=^## |\Z)", text)
+        if (ledger.get("schemaVersion") == 1
+                and ledger.get("authorityId") == "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1"
+                and len(entries) == 4 and {entry.get("target") for entry in entries} == expected
+                and all("HISTORICAL" in entry.get("reason", "") for entry in entries)
+                and section is not None
+                and "**пять ссылок выше ведут на объекты, которых нет в этом репозитории.**" in section.group(1)
+                and "`HISTORICAL`" in section.group(1)
+                and "`AUDIT_gb-main_*`" in section.group(1)
+                and "`verified/MASTER_BUG_MATRIX.md`" in section.group(1)
+                and "не были перемещены вместе с отделом" in section.group(1)):
+            section_counts = Counter(markdown_targets(section.group(1)))
+            for target in expected:
+                if raw_counts[target] == 1 and section_counts[target] == 1:
+                    found[target].append(("DOCUMENTED_EXTERNAL_CHECKOUT",
+                                          "§7 HISTORICAL; parallel audit checkout not migrated"))
+
+    result = {}
+    for target, entries in found.items():
+        if target in attr_targets or raw_counts[target] != len(entries) or not entries or None in entries:
+            continue
+        kinds = {item[0] for item in entries}
+        if len(kinds) == 1:
+            result[target] = (next(iter(kinds)), " | ".join(sorted({item[1] for item in entries})))
+    return result
 
 
 def provenance_nearby(path: Path, repo_root: Path) -> bool:
@@ -216,8 +589,19 @@ def main() -> int:
     work.mkdir(parents=True)
     out.mkdir(parents=True)
 
+    repo_commits = {}
     for repo in REPOS:
-        run(["git", "clone", "--depth", "1", f"https://github.com/{OWNER}/{repo}.git", str(work / repo)])
+        destination = work / repo
+        if repo == "Research":
+            repo_commits[repo] = snapshot_research(Path(__file__).resolve().parents[2], destination)
+        else:
+            run(["git", "clone", "--depth", "1", f"https://github.com/{OWNER}/{repo}.git", str(destination)])
+            repo_commits[repo] = git_head(destination)
+    (out / "repo_commits.json").write_text(json.dumps(repo_commits, indent=2) + "\n", encoding="utf-8")
+    # Carry the canonical exception ledger from the exact scanned snapshot.
+    # Refiner checks its byte identity against inventory.csv before using it.
+    shutil.copyfile(work / "Research/data/relative-link-exceptions-v1.json",
+                    out / "relative-link-exceptions-v1.json")
 
     inventory: list[dict] = []
     url_occurrences: list[dict] = []
@@ -275,7 +659,7 @@ def main() -> int:
                 continue
             stats["text_files"] += 1
             urls_here: list[str] = []
-            for raw in URL_RE.findall(text):
+            for raw in extract_external_urls(text):
                 url = normalize_url(raw)
                 domain, parse_error = parse_domain(url)
                 if parse_error:
@@ -286,12 +670,15 @@ def main() -> int:
                 url_occurrences.append({"repo": repo, "path": rel, "url": url, "domain": domain})
             stats["url_occurrences"] += len(urls_here)
 
-            links = [match.group(1).strip().split()[0] for match in MD_LINK_RE.finditer(text)]
-            links += [match.group(1).strip() for match in ATTR_RE.finditer(text)]
+            links = extract_local_targets(path, text)
+            contexts = embedded_locator_contexts(path, text, root)
             for target in dict.fromkeys(links):
                 exists, resolved = local_target_exists(path, target, root)
                 if not exists:
-                    missing_local.append({"repo": repo, "source_path": rel, "target": target, "resolved_candidate": resolved})
+                    kind, context = contexts.get(target, ("", ""))
+                    missing_local.append({"repo": repo, "source_path": rel, "target": target,
+                                          "resolved_candidate": resolved, "locator_kind": kind,
+                                          "locator_context": context})
 
             if EDITORIAL_RE.search(rel) and suffix in {".md", ".mdx", ".html", ".astro"}:
                 if not urls_here and not SOURCE_MARKER_RE.search(text):
@@ -336,7 +723,8 @@ def main() -> int:
     write_csv(out / "url_occurrences.csv", ["repo", "path", "url", "domain"], url_occurrences)
     write_csv(out / "malformed_url_occurrences.csv", ["repo", "path", "url", "error"], malformed_urls)
     write_csv(out / "url_audit.csv", ["url", "status", "code", "final_url", "content_type", "seconds", "error"], url_results)
-    write_csv(out / "missing_local_links.csv", ["repo", "source_path", "target", "resolved_candidate"], missing_local)
+    write_csv(out / "missing_local_links.csv", ["repo", "source_path", "target", "resolved_candidate",
+                                                  "locator_kind", "locator_context"], missing_local)
     write_csv(out / "duplicate_files.csv", ["sha256", "group_size", "item_index", "repo", "path", "size"], duplicate_rows)
     write_csv(out / "assets_without_provenance.csv", ["repo", "path", "size_bytes", "kind", "reason"], assets_without_provenance)
     write_csv(out / "source_related_files.csv", ["repo", "path", "size_bytes", "reason"], source_related)
@@ -367,7 +755,7 @@ def main() -> int:
     lines = [
         "# Total cross-repository source/archive audit",
         "",
-        "Generated from committed audit code and fresh shallow clones. The validator did not rewrite its own source.",
+        "Generated from the exact committed Research checkout and fresh shallow clones of the other repositories; see repo_commits.json. The validator did not rewrite its own source.",
         "",
         "## Executive summary",
         "",

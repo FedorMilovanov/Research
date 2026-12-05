@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import html
+import hashlib
 import json
 import os
 import re
@@ -52,6 +53,160 @@ METADATA_DOMAINS = {
     "repository.up.ac.za",
 }
 LEGACY_PROJECT_DOMAINS = {"raw.githubusercontent.com", "github.com"}
+
+G3_ACTIONS_MANIFEST_PATH = "G3_HISTORY/G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
+G3_ACTIONS_RECEIPT_PATH = "G3_HISTORY/G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
+G3_DURABLE_MANIFEST_PATH = "G3_HISTORY/DURABLE_CUSTODY_MANIFEST.json"
+G3_ACTIONS_RECEIPT_ID = "G3-ACTIONS-PRESERVATION-CUSTODY-RECEIPT-2026-11-21"
+G3_ACTIONS_RECEIPT_STATUS = "ACQUIRED_DURABLE_8_OF_8_PRIVATE_DRIVE_READBACK_VERIFIED"
+GITHUB_PLACEHOLDER_RE = re.compile(
+    r"^(?:владелец|owner|username)/(?:проект|project|repo)(?:\.git)?$",
+    re.I,
+)
+
+
+def is_template_url(url: str) -> bool:
+    if TEMPLATE_RE.search(url):
+        return True
+    try:
+        parts = urlsplit(url)
+        path = unquote(parts.path).strip("/")
+    except ValueError:
+        return False
+    return (parts.netloc.lower().removeprefix("www.") == "github.com"
+            and bool(GITHUB_PLACEHOLDER_RE.fullmatch(path)))
+
+
+def preserved_g3_artifact_reference(url: str, example_paths: str, repo_root: Path) -> bool:
+    """Recognize only the eight expired artifact URLs whose exact ZIP bytes have a pinned custody receipt."""
+    if example_paths.strip() != G3_ACTIONS_MANIFEST_PATH:
+        return False
+    try:
+        parts = urlsplit(url)
+        match = re.fullmatch(r"/repos/FedorMilovanov/Research/actions/artifacts/(\d+)", parts.path)
+        if (parts.scheme != "https" or parts.netloc.lower() != "api.github.com" or not match
+                or parts.query or parts.fragment):
+            return False
+        artifact_id = int(match.group(1))
+
+        manifest_bytes = (repo_root / G3_ACTIONS_MANIFEST_PATH).read_bytes()
+        receipt_bytes = (repo_root / G3_ACTIONS_RECEIPT_PATH).read_bytes()
+        durable = json.loads((repo_root / G3_DURABLE_MANIFEST_PATH).read_text(encoding="utf-8"))
+        manifest = json.loads(manifest_bytes)
+        receipt = json.loads(receipt_bytes)
+
+        if not all(isinstance(value, dict) for value in (durable, manifest, receipt)):
+            return False
+        receipt_sets = durable.get("supplementalCustodyReceiptSets", [])
+        if not isinstance(receipt_sets, list) or not all(isinstance(item, dict) for item in receipt_sets):
+            return False
+        supplemental = [
+            item for item in receipt_sets
+            if item.get("id") == G3_ACTIONS_RECEIPT_ID
+        ]
+        if len(supplemental) != 1:
+            return False
+        supplemental = supplemental[0]
+        manifest_sha = hashlib.sha256(manifest_bytes).hexdigest()
+        receipt_sha = hashlib.sha256(receipt_bytes).hexdigest()
+        source_manifest_binding = receipt.get("sourceManifest") or {}
+        destination = receipt.get("destination") or {}
+        publication_boundary = receipt.get("publicationAndLegalBoundary") or {}
+        if not all(isinstance(value, dict) for value in (
+            source_manifest_binding, destination, publication_boundary
+        )):
+            return False
+        custody_owner = destination.get("custodyOwner") or {}
+        if not isinstance(custody_owner, dict):
+            return False
+        boundary_holds = publication_boundary.get("holds")
+        if not isinstance(boundary_holds, list):
+            return False
+
+        if (durable.get("status") != "RESEARCH_ONLY_PUBLICATION_HOLD"
+                or supplemental.get("sourceManifestRepositoryPath") != G3_ACTIONS_MANIFEST_PATH
+                or supplemental.get("receiptRepositoryPath") != G3_ACTIONS_RECEIPT_PATH
+                or supplemental.get("status") != G3_ACTIONS_RECEIPT_STATUS
+                or supplemental.get("artifactCount") != 8
+                or supplemental.get("sourceManifestSha256") != manifest_sha
+                or supplemental.get("receiptSha256") != receipt_sha
+                or manifest.get("repository") != "FedorMilovanov/Research"
+                or receipt.get("status") != G3_ACTIONS_RECEIPT_STATUS
+                or receipt.get("custodyState") != "ACQUIRED_DURABLE"
+                or receipt.get("sourceManifestSha256") != manifest_sha
+                or source_manifest_binding.get("repositoryPath") != G3_ACTIONS_MANIFEST_PATH
+                or source_manifest_binding.get("sha256") != manifest_sha
+                or source_manifest_binding.get("driveRawReadbackVerified") is not True
+                or destination.get("provider") != "Google Drive"
+                or custody_owner.get("githubLoginAuthorityObserved") != "FedorMilovanov"
+                or publication_boundary.get("publicationState") != "BLOCKED"
+                or publication_boundary.get("rightsState") != "PRIVATE_STUDY_ONLY"
+                or not {"PUBLICATION_HOLD", "RIGHTS_HOLD", "EVIDENCE_HOLD"}
+                    <= set(boundary_holds)):
+            return False
+
+        manifest_items = manifest.get("artifacts", [])
+        receipt_items = receipt.get("artifacts", [])
+        if (not isinstance(manifest_items, list) or not isinstance(receipt_items, list)
+                or len(manifest_items) != 8 or len(receipt_items) != 8
+                or not all(isinstance(item, dict) for item in manifest_items + receipt_items)):
+            return False
+        manifest_by_id = {int(item["githubActionsArtifactId"]): item for item in manifest_items}
+        receipt_by_id = {int(item["githubActionsArtifactId"]): item for item in receipt_items}
+        if len(manifest_by_id) != 8 or set(manifest_by_id) != set(receipt_by_id):
+            return False
+        if artifact_id not in manifest_by_id:
+            return False
+
+        total_bytes = 0
+        for current_id, item in manifest_by_id.items():
+            current_url = (
+                f"https://api.github.com/repos/FedorMilovanov/Research/actions/artifacts/{current_id}"
+            )
+            if (item.get("sourceArtifactApiLocator") != current_url
+                    or item.get("sourceArchiveDownloadLocator") != f"{current_url}/zip"
+                    or item.get("sourceRepository") != "FedorMilovanov/Research"
+                    or item.get("sourceArtifactExpiredAtMetadataRevalidation") is not False):
+                return False
+            archived = receipt_by_id[current_id]
+            digest = str(item.get("sourceArchiveSha256") or "").lower()
+            if not re.fullmatch(r"[0-9a-f]{64}", digest):
+                return False
+            permission = archived.get("directPermissionCheck") or {}
+            zip_integrity = archived.get("zipIntegrity") or {}
+            if not isinstance(permission, dict) or not isinstance(zip_integrity, dict):
+                return False
+            active_permission = permission.get("activePermission") or {}
+            if not isinstance(active_permission, dict):
+                return False
+            if (archived.get("sourceRepository") != "FedorMilovanov/Research"
+                    or item.get("sourceArtifactApiDigest") != f"sha256:{digest}"
+                    or archived.get("sourceArtifactApiDigest") != f"sha256:{digest}"
+                    or archived.get("sourceArchiveSha256ProviderMetadata") != digest
+                    or archived.get("destinationProvider") != "Google Drive"
+                    or archived.get("destinationSha256DriveMetadata") != digest
+                    or archived.get("destinationSha256Readback") != digest
+                    or archived.get("sourceProviderDigestEqualsDestinationReadback") is not True
+                    or archived.get("driveMetadataSha256EqualsDestinationReadback") is not True
+                    or archived.get("destinationBytes") != item.get("sourceArchiveBytes")
+                    or permission.get("method") != "Google Drive list_permissions"
+                    or permission.get("activePermissionCount") != 1
+                    or permission.get("publicOrDomainPermissionObserved") is not False
+                    or active_permission.get("type") != "user"
+                    or active_permission.get("role") != "owner"
+                    or active_permission.get("emailAddress") != custody_owner.get("emailAddress")
+                    or zip_integrity.get("passed") is not True
+                    or zip_integrity.get("extractedToFilesystem") is not False
+                    or zip_integrity.get("repacked") is not False):
+                return False
+            total_bytes += int(archived.get("destinationBytes", 0))
+        if total_bytes != supplemental.get("totalDestinationBytes"):
+            return False
+        boundary_statement = str(publication_boundary.get("statement") or "").lower()
+        return "rights clearance" in boundary_statement and "publication authorization" in boundary_statement
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
+
 
 BAPTIST_COLLECTIONS = (
     (
@@ -119,6 +274,29 @@ def load_replacements() -> dict[str, dict]:
         if old and new:
             replacements[old] = record
     return replacements
+
+
+
+HISTORICAL_FAILED_ROUTE_LEDGER = (
+    "БИОГРАФИИ/Стивен Чарнок/supplemental-audits/"
+    "BLOCK1_ENGLAND_IRELAND_1628_1680_CONTEXT_LEDGER_2026-10-28.md"
+)
+
+
+def documented_failed_route_reference(url: str, example_paths: str, repo_root: Path) -> bool:
+    """A dated route probe with an exact F-record and failure result is evidence of a failed test, not a source URL."""
+    if example_paths.strip() != HISTORICAL_FAILED_ROUTE_LEDGER:
+        return False
+    try:
+        lines = (repo_root / HISTORICAL_FAILED_ROUTE_LEDGER).read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return False
+    for line in lines:
+        if (url in line
+                and re.search(r"\bF-\d{4}-\d{2}-\d{2}-\d+\b", line)
+                and re.search(r"(?:HTTP\s*500|\b404\b|PAGE NOT FOUND)", line, re.I)):
+            return True
+    return False
 
 
 def unbalanced(url: str) -> bool:
@@ -378,12 +556,43 @@ def main() -> int:
             "error": "",
         }
 
-        if TEMPLATE_RE.search(original):
+        if is_template_url(original):
             classified.append(
                 {
                     **base,
                     "classification": "TEMPLATE_FALSE_POSITIVE",
                     "reason": "template/variable URL",
+                }
+            )
+            continue
+        if documented_failed_route_reference(
+            original, row["example_paths"], Path(__file__).resolve().parents[2]
+        ):
+            classified.append(
+                {
+                    **base,
+                    "classification": "TECHNICAL_OR_ARCHIVED_REFERENCE",
+                    "recheck_status": "HISTORICAL_FAILED_ROUTE_TEST",
+                    "reason": (
+                        "the exact URL is recorded with an F-series test ID and an explicit HTTP 500/404 result "
+                        "in the dated Charnock route ledger; it documents a failed probe, not an active source locator"
+                    ),
+                }
+            )
+            continue
+        if preserved_g3_artifact_reference(
+            original, row["example_paths"], Path(__file__).resolve().parents[2]
+        ):
+            classified.append(
+                {
+                    **base,
+                    "classification": "TECHNICAL_OR_ARCHIVED_REFERENCE",
+                    "recheck_status": "CUSTODY_RECEIPT_VERIFIED",
+                    "reason": (
+                        "the expired Actions artifact URL is retained as historical provenance; "
+                        "the exact original ZIP is covered by the pinned 8/8 private Drive readback receipt. "
+                        "This is not a current public source URL or rights/publication clearance."
+                    ),
                 }
             )
             continue

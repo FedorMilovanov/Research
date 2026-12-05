@@ -76,13 +76,13 @@
     ]
   },
   "totals": {
-    "filesScanned": 3167,
-    "filesWithMentions": 939,
+    "filesScanned": 3169,
+    "filesWithMentions": 941,
     "mentions": {
       "ARCHIVE_HOLD": 1429,
       "BLOCKING-HOLD": 16,
       "BOOK-FULLTEXT-HOLD": 15,
-      "EVIDENCE_HOLD": 1317,
+      "EVIDENCE_HOLD": 1319,
       "HOLD-APPARATUS": 1,
       "HOLD-AS": 3,
       "HOLD-GLOSS": 1,
@@ -100,14 +100,14 @@
       "LIVE-READBACK-HOLD": 4,
       "LOCATOR_HOLD": 2067,
       "PAGE-IMAGE-HOLD": 14,
-      "PUBLICATION_HOLD": 2714,
-      "RIGHTS_HOLD": 1518,
+      "PUBLICATION_HOLD": 2717,
+      "RIGHTS_HOLD": 1520,
       "VERSION-HOLD": 23
     },
     "mentionsByStatus": {
       "closed": 832,
       "open": 2398,
-      "unmarked": 6225
+      "unmarked": 6232
     },
     "canonicalFlagLineStatesRecordedAsBothOpenAndClosed": 410,
     "filesWithJsonHolds": 44,
@@ -271,16 +271,16 @@
       }
     },
     "SOURCE_LIBRARY": {
-      "files": 3,
+      "files": 5,
       "mentions": {
         "ARCHIVE_HOLD": 1,
-        "EVIDENCE_HOLD": 2,
+        "EVIDENCE_HOLD": 4,
         "LOCATOR_HOLD": 4,
-        "PUBLICATION_HOLD": 1,
-        "RIGHTS_HOLD": 3
+        "PUBLICATION_HOLD": 4,
+        "RIGHTS_HOLD": 5
       },
       "status": {
-        "unmarked": 11
+        "unmarked": 18
       }
     },
     "STEVE_LAWSON": {
@@ -23753,6 +23753,30 @@
       },
       "status": {
         "unmarked": 3
+      }
+    },
+    {
+      "path": "SOURCE_LIBRARY/tools/classify_dead_source_urls.py",
+      "corpus": "SOURCE_LIBRARY",
+      "mentions": {
+        "EVIDENCE_HOLD": 1,
+        "PUBLICATION_HOLD": 1,
+        "RIGHTS_HOLD": 1
+      },
+      "status": {
+        "unmarked": 3
+      }
+    },
+    {
+      "path": "SOURCE_LIBRARY/tools/test_total_cross_repo_source_audit.py",
+      "corpus": "SOURCE_LIBRARY",
+      "mentions": {
+        "EVIDENCE_HOLD": 1,
+        "PUBLICATION_HOLD": 2,
+        "RIGHTS_HOLD": 1
+      },
+      "status": {
+        "unmarked": 4
       }
     },
     {

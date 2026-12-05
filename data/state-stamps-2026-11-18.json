@@ -8,13 +8,14 @@
     "today": "2026-11-18"
   },
   "totals": {
-    "stamped": 17,
+    "stamped": 18,
     "byState": {
       "current": 9,
       "edited-after-stamp": 7,
+      "stamp-in-future": 1,
       "stamp-ahead-of-history": 1
     },
-    "impossible": 0
+    "impossible": 1
   },
   "findings": [
     {
@@ -186,6 +187,16 @@
       "lastCommit": "2026-11-02",
       "lastSubject": "Repair OT, patristic and John 11 sources; distinguish labels from reading",
       "addedCommit": "2026-10-12"
+    },
+    {
+      "file": "SOURCE_LIBRARY/CURRENT_SOURCE_URL_AUTHORITY_2026-08-02.md",
+      "line": 3,
+      "stamp": "2026-12-02",
+      "state": "stamp-in-future",
+      "text": "**Дата:** 2026-08-02 · обновлено 2026-12-02",
+      "lastCommit": "2026-12-02",
+      "lastSubject": "fix(source-urls): guard transport boundaries and recover five verified locators",
+      "addedCommit": "2026-08-02"
     }
   ]
 }

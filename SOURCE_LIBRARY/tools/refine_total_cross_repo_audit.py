@@ -4,14 +4,16 @@ from __future__ import annotations
 
 import csv
 import html
+import hashlib
 import json
 import os
+import posixpath
 import re
 import time
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 import requests
 
@@ -144,6 +146,69 @@ def audit_url(url: str) -> dict:
         }
 
 
+def documented_root_locators(inventory: list[dict], ledger_bytes: bytes) -> dict:
+    """Resolve exact canonical exceptions from the scanned inventory, not a folder allowlist."""
+    files_by_repo: dict[str, dict[str, str]] = {}
+    for row in inventory:
+        files_by_repo.setdefault(row["repo"], {})[row["path"]] = row["sha256"]
+    research_files = files_by_repo.get("Research", {})
+    if hashlib.sha256(ledger_bytes).hexdigest() != research_files.get("data/relative-link-exceptions-v1.json"):
+        raise ValueError("Relative-link exception ledger does not match scanned inventory")
+    ledger = json.loads(ledger_bytes)
+    if ledger.get("schemaVersion") != 1 or ledger.get("authorityId") != "RESEARCH-RELATIVE-LINK-EXCEPTIONS-V1":
+        raise ValueError("Unexpected relative-link exception authority")
+    result = {}
+    seen = set()
+    for entry in ledger["exceptions"]:
+        repo = entry.get("repo", "Research")
+        if not isinstance(repo, str) or not repo.strip() or repo not in files_by_repo:
+            raise ValueError("Relative-link exception names an unscanned repository")
+        key = (repo, entry["file"], entry["target"])
+        reason = entry["reason"].strip()
+        if key in seen or not reason:
+            raise ValueError("Duplicate or unexplained relative-link exception")
+        seen.add(key)
+        source, target = entry["file"], entry["target"]
+        files = files_by_repo[repo]
+        if entry.get("kind") == "DOCUMENTED_EXTERNAL_CHECKOUT":
+            if repo == "Research" and source in files and "HISTORICAL" in reason:
+                result[key] = ("", reason)
+            continue
+        path = unquote(target.split("#", 1)[0].split("?", 1)[0])
+        if (not path or path.startswith("/") or "\\" in path
+                or ":" in path or ".." in path.split("/")):
+            continue
+        root_target = posixpath.normpath(path)
+        # Keep the actual broken location visible. Only a declared pair with
+        # an existing root-relative file can leave the actionable repair queue.
+        if (source in files and root_target in files
+                and posixpath.normpath(posixpath.join(posixpath.dirname(source), path)) not in files):
+            result[key] = (root_target, reason)
+    return result
+
+
+def refine_missing(row: dict, documented: dict) -> dict:
+    match = documented.get((row["repo"], row["source_path"], row["target"]))
+    if match is not None:
+        if (match[0] == "" and row.get("locator_kind") == "DOCUMENTED_EXTERNAL_CHECKOUT"
+                and row.get("locator_context")):
+            return {**row, "classification": "DOCUMENTED_EXTERNAL_HISTORICAL_REFERENCE",
+                    "historical_root_target": "", "historical_reason": match[1]}
+        if match[0] != "":
+            return {**row, "classification": "DOCUMENTED_HISTORICAL_ROOT_LOCATOR",
+                    "historical_root_target": match[0], "historical_reason": match[1]}
+    kind = row.get("locator_kind", "")
+    if (row["repo"] == "Research" and kind in {"SCHEMA_CONTEXT_RESOLVES", "TEST_FIXTURE_NOT_LIVE_LOCATOR"}
+            and row.get("locator_context")):
+        return {**row, "classification": kind,
+                "historical_root_target": "", "historical_reason": ""}
+    if kind == "GENERATED_TEMPLATE_RELATIVE_LINK" and row.get("locator_context"):
+        return {**row, "classification": "TEMPLATE_OR_PATTERN_FALSE_POSITIVE",
+                "historical_root_target": "", "historical_reason": ""}
+    return {**row, "classification": classify_missing(row),
+            "historical_root_target": "", "historical_reason": ""}
+
+
 def classify_missing(row: dict) -> str:
     path = row["source_path"]
     target = row["target"]
@@ -242,7 +307,10 @@ def main() -> int:
         url_rows.append({**item, **result_by_url[item["url"]]})
     url_rows.sort(key=lambda r: (r["status"] != "DEAD", r["status"], -int(r["priority"]), -int(r["occurrences"]), r["url"]))
 
-    missing_rows = [{**row, "classification": classify_missing(row)} for row in missing]
+    documented = documented_root_locators(
+        read_csv("inventory.csv"), (RAW / "relative-link-exceptions-v1.json").read_bytes()
+    )
+    missing_rows = [refine_missing(row, documented) for row in missing]
     editorial_rows = [{**row, "classification": classify_editorial(row)} for row in editorial]
     asset_rows = [{**row, "classification": classify_asset(row)} for row in assets]
 
@@ -275,6 +343,7 @@ def main() -> int:
     ])
     write_csv("classified_missing_local_links.csv", missing_rows, [
         "repo", "source_path", "target", "resolved_candidate", "classification",
+        "historical_root_target", "historical_reason", "locator_kind", "locator_context",
     ])
     write_csv("classified_editorial_source_gaps.csv", editorial_rows, [
         "repo", "path", "size_bytes", "reason", "classification",
