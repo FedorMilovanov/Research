@@ -115,7 +115,7 @@ def window_of(text: str, start: int, token: str) -> str:
 
 
 def file_history_text(path: Path, root: Path, limit: int = HISTORY_LIMIT) -> str:
-    """Every previous version of the file, concatenated; empty outside a repo."""
+    """Readable Git versions, separated so a witness cannot span two blobs."""
     rel = path.relative_to(root).as_posix()
     try:
         shas = subprocess.run(
@@ -132,13 +132,31 @@ def file_history_text(path: Path, root: Path, limit: int = HISTORY_LIMIT) -> str
         )
         if blob.returncode == 0:
             chunks.append(blob.stdout)
-    return "\n".join(chunks)
+    return "\x00".join(chunks)
 
 
-def has_evidence(window: str, history: str) -> bool:
+def has_evidence(window: str, history: str, token_offset: int | None = None) -> bool:
+    """Require actual whitespace on both sides of the target number.
+
+    Other number boundaries in the context may differ. The exact target
+    must be spaced in the same historical blob, not merely present there
+    in the damaged spelling (including the current Git version).
+    """
     if not history:
         return False
-    return re.search(flexible_pattern(window), history) is not None
+    if token_offset is None:
+        candidates = list(TOKEN_RE.finditer(window))
+        if len(candidates) != 1:
+            return False
+        match = candidates[0]
+    else:
+        match = TOKEN_RE.match(window, token_offset)
+        if match is None:
+            return False
+    before = flexible_pattern(window[:match.start(2)])
+    after = flexible_pattern(window[match.end(2):])
+    pattern = before + r"[ \t]+" + re.escape(match.group(2)) + r"[ \t]+" + after
+    return re.search(pattern, history) is not None
 
 
 HEX64_RE = re.compile(r"\b[0-9a-f]{64}\b")
@@ -197,7 +215,7 @@ def audit(root: Path, history_provider=None, ignore_receipts: bool = False) -> d
                 state = state_for_all
             elif not history:
                 state = "not-checked"
-            elif has_evidence(window, history):
+            elif has_evidence(window, history, min(start, CONTEXT)):
                 state = "evidence"
             else:
                 state = "no-evidence"
@@ -261,7 +279,7 @@ def repair(root: Path, history_provider=None, passes: int = 5,
             applied = 0
             for start, token in reversed(tokens):
                 window = window_of(text, start, token)
-                if not has_evidence(window, history):
+                if not has_evidence(window, history, min(start, CONTEXT)):
                     continue
                 end = start + len(token)
                 new_text = new_text[:start] + spaced(token) + new_text[end:]
@@ -293,6 +311,9 @@ def summary(report: dict) -> str:
     ]
     for name, data in list(report["files"].items())[:10]:
         lines.append(f"  {data['tokens']:5d} tokens ({data['withEvidence']} with evidence)  {name}")
+    for item in report["findings"]:
+        if item["state"] in {"evidence", "no-evidence"}:
+            lines.append(f'  {item["state"]}: {item["file"]}: {item["token"]}')
     return "\n".join(lines)
 
 

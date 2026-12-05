@@ -76,13 +76,13 @@
     ]
   },
   "totals": {
-    "filesScanned": 3151,
-    "filesWithMentions": 931,
+    "filesScanned": 3167,
+    "filesWithMentions": 939,
     "mentions": {
-      "ARCHIVE_HOLD": 1424,
+      "ARCHIVE_HOLD": 1429,
       "BLOCKING-HOLD": 16,
       "BOOK-FULLTEXT-HOLD": 15,
-      "EVIDENCE_HOLD": 1309,
+      "EVIDENCE_HOLD": 1317,
       "HOLD-APPARATUS": 1,
       "HOLD-AS": 3,
       "HOLD-GLOSS": 1,
@@ -98,16 +98,16 @@
       "HOLD_MAJOR": 11,
       "HOLD_RETAINED": 1,
       "LIVE-READBACK-HOLD": 4,
-      "LOCATOR_HOLD": 2064,
+      "LOCATOR_HOLD": 2067,
       "PAGE-IMAGE-HOLD": 14,
-      "PUBLICATION_HOLD": 2693,
-      "RIGHTS_HOLD": 1504,
+      "PUBLICATION_HOLD": 2714,
+      "RIGHTS_HOLD": 1518,
       "VERSION-HOLD": 23
     },
     "mentionsByStatus": {
-      "closed": 831,
-      "open": 2392,
-      "unmarked": 6181
+      "closed": 832,
+      "open": 2398,
+      "unmarked": 6225
     },
     "canonicalFlagLineStatesRecordedAsBothOpenAndClosed": 410,
     "filesWithJsonHolds": 44,
@@ -243,18 +243,18 @@
       }
     },
     "G3_HISTORY": {
-      "files": 96,
+      "files": 97,
       "mentions": {
-        "ARCHIVE_HOLD": 21,
-        "EVIDENCE_HOLD": 15,
+        "ARCHIVE_HOLD": 22,
+        "EVIDENCE_HOLD": 18,
         "LOCATOR_HOLD": 3,
-        "PUBLICATION_HOLD": 163,
-        "RIGHTS_HOLD": 23
+        "PUBLICATION_HOLD": 168,
+        "RIGHTS_HOLD": 26
       },
       "status": {
         "closed": 4,
         "open": 8,
-        "unmarked": 213
+        "unmarked": 225
       }
     },
     "LE_CANON_SUCRE": {
@@ -271,16 +271,16 @@
       }
     },
     "SOURCE_LIBRARY": {
-      "files": 5,
+      "files": 3,
       "mentions": {
         "ARCHIVE_HOLD": 1,
-        "EVIDENCE_HOLD": 4,
+        "EVIDENCE_HOLD": 2,
         "LOCATOR_HOLD": 4,
-        "PUBLICATION_HOLD": 4,
-        "RIGHTS_HOLD": 5
+        "PUBLICATION_HOLD": 1,
+        "RIGHTS_HOLD": 3
       },
       "status": {
-        "unmarked": 18
+        "unmarked": 11
       }
     },
     "STEVE_LAWSON": {
@@ -333,11 +333,11 @@
         "ARCHIVE_HOLD": 3,
         "EVIDENCE_HOLD": 3,
         "LOCATOR_HOLD": 2,
-        "PUBLICATION_HOLD": 11,
+        "PUBLICATION_HOLD": 12,
         "RIGHTS_HOLD": 2
       },
       "status": {
-        "closed": 1,
+        "closed": 2,
         "unmarked": 20
       }
     },
@@ -356,43 +356,43 @@
       }
     },
     "data": {
-      "files": 24,
+      "files": 25,
       "mentions": {
         "ARCHIVE_HOLD": 8,
         "EVIDENCE_HOLD": 11,
         "HOLD_MAJOR": 3,
         "LOCATOR_HOLD": 27,
-        "PUBLICATION_HOLD": 30,
-        "RIGHTS_HOLD": 14
+        "PUBLICATION_HOLD": 31,
+        "RIGHTS_HOLD": 15
       },
       "status": {
         "closed": 10,
         "open": 11,
-        "unmarked": 75
+        "unmarked": 77
       }
     },
     "docs": {
-      "files": 98,
+      "files": 101,
       "mentions": {
-        "ARCHIVE_HOLD": 541,
-        "EVIDENCE_HOLD": 436,
-        "LOCATOR_HOLD": 359,
-        "PUBLICATION_HOLD": 1039,
-        "RIGHTS_HOLD": 567
+        "ARCHIVE_HOLD": 542,
+        "EVIDENCE_HOLD": 439,
+        "LOCATOR_HOLD": 360,
+        "PUBLICATION_HOLD": 1046,
+        "RIGHTS_HOLD": 572
       },
       "status": {
         "closed": 253,
-        "open": 1117,
-        "unmarked": 1722
+        "open": 1123,
+        "unmarked": 1733
       }
     },
     "scripts": {
-      "files": 49,
+      "files": 54,
       "mentions": {
-        "ARCHIVE_HOLD": 49,
+        "ARCHIVE_HOLD": 52,
         "BLOCKING-HOLD": 4,
         "BOOK-FULLTEXT-HOLD": 1,
-        "EVIDENCE_HOLD": 54,
+        "EVIDENCE_HOLD": 58,
         "HOLD-APPARATUS": 1,
         "HOLD-AS": 1,
         "HOLD-GLOSS": 1,
@@ -408,16 +408,16 @@
         "HOLD_MAJOR": 1,
         "HOLD_RETAINED": 1,
         "LIVE-READBACK-HOLD": 1,
-        "LOCATOR_HOLD": 23,
+        "LOCATOR_HOLD": 25,
         "PAGE-IMAGE-HOLD": 2,
-        "PUBLICATION_HOLD": 119,
-        "RIGHTS_HOLD": 52,
+        "PUBLICATION_HOLD": 129,
+        "RIGHTS_HOLD": 59,
         "VERSION-HOLD": 4
       },
       "status": {
         "closed": 7,
         "open": 14,
-        "unmarked": 278
+        "unmarked": 304
       }
     },
     "БАПТИСТЫ РОССИИ": {
@@ -22479,10 +22479,11 @@
         "ARCHIVE_HOLD": 1,
         "EVIDENCE_HOLD": 1,
         "LOCATOR_HOLD": 1,
-        "PUBLICATION_HOLD": 1,
+        "PUBLICATION_HOLD": 2,
         "RIGHTS_HOLD": 1
       },
       "status": {
+        "closed": 1,
         "unmarked": 5
       }
     },
@@ -23498,25 +23499,40 @@
       }
     },
     {
+      "path": "G3_HISTORY/tools/test_validate_g3_durable_custody.py",
+      "corpus": "G3_HISTORY",
+      "mentions": {
+        "ARCHIVE_HOLD": 1,
+        "EVIDENCE_HOLD": 1,
+        "PUBLICATION_HOLD": 3,
+        "RIGHTS_HOLD": 1
+      },
+      "status": {
+        "unmarked": 6
+      }
+    },
+    {
       "path": "G3_HISTORY/tools/validate_g3_corpus_integrity.py",
       "corpus": "G3_HISTORY",
       "mentions": {
-        "PUBLICATION_HOLD": 3
+        "EVIDENCE_HOLD": 1,
+        "PUBLICATION_HOLD": 4,
+        "RIGHTS_HOLD": 1
       },
       "status": {
-        "unmarked": 3
+        "unmarked": 6
       }
     },
     {
       "path": "G3_HISTORY/tools/validate_g3_durable_custody.py",
       "corpus": "G3_HISTORY",
       "mentions": {
-        "EVIDENCE_HOLD": 1,
-        "PUBLICATION_HOLD": 3,
-        "RIGHTS_HOLD": 1
+        "EVIDENCE_HOLD": 2,
+        "PUBLICATION_HOLD": 4,
+        "RIGHTS_HOLD": 2
       },
       "status": {
-        "unmarked": 5
+        "unmarked": 8
       }
     },
     {
@@ -23737,30 +23753,6 @@
       },
       "status": {
         "unmarked": 3
-      }
-    },
-    {
-      "path": "SOURCE_LIBRARY/tools/classify_dead_source_urls.py",
-      "corpus": "SOURCE_LIBRARY",
-      "mentions": {
-        "EVIDENCE_HOLD": 1,
-        "PUBLICATION_HOLD": 1,
-        "RIGHTS_HOLD": 1
-      },
-      "status": {
-        "unmarked": 3
-      }
-    },
-    {
-      "path": "SOURCE_LIBRARY/tools/test_total_cross_repo_source_audit.py",
-      "corpus": "SOURCE_LIBRARY",
-      "mentions": {
-        "EVIDENCE_HOLD": 1,
-        "PUBLICATION_HOLD": 2,
-        "RIGHTS_HOLD": 1
-      },
-      "status": {
-        "unmarked": 4
       }
     },
     {
@@ -26294,14 +26286,41 @@
       }
     },
     {
-      "path": "docs/research/PR621_SELECTIVE_INTEGRATION_CROSSWALK_2026-11-18.md",
-      "corpus": "docs",
+      "path": "data/rights-determination-matrix-2026-11-18.json",
+      "corpus": "data",
       "mentions": {
         "PUBLICATION_HOLD": 1,
         "RIGHTS_HOLD": 1
       },
       "status": {
         "unmarked": 2
+      }
+    },
+    {
+      "path": "docs/research/HOLD_ACTIONABILITY_SWEEP_2026-11-18.md",
+      "corpus": "docs",
+      "mentions": {
+        "EVIDENCE_HOLD": 1,
+        "LOCATOR_HOLD": 1,
+        "PUBLICATION_HOLD": 4,
+        "RIGHTS_HOLD": 2
+      },
+      "status": {
+        "open": 4,
+        "unmarked": 4
+      }
+    },
+    {
+      "path": "docs/research/PR621_SELECTIVE_INTEGRATION_CROSSWALK_2026-11-18.md",
+      "corpus": "docs",
+      "mentions": {
+        "EVIDENCE_HOLD": 1,
+        "PUBLICATION_HOLD": 2,
+        "RIGHTS_HOLD": 2
+      },
+      "status": {
+        "open": 2,
+        "unmarked": 3
       }
     },
     {
@@ -26790,6 +26809,30 @@
       "status": {
         "open": 7,
         "unmarked": 10
+      }
+    },
+    {
+      "path": "docs/research/holds/OFFICIAL_CORE_DATASETS_REPRODUCIBILITY_2026-11-18.md",
+      "corpus": "docs",
+      "mentions": {
+        "ARCHIVE_HOLD": 1,
+        "EVIDENCE_HOLD": 1,
+        "PUBLICATION_HOLD": 1,
+        "RIGHTS_HOLD": 1
+      },
+      "status": {
+        "unmarked": 4
+      }
+    },
+    {
+      "path": "docs/research/holds/RIGHTS_DETERMINATION_MATRIX_2026-11-18.md",
+      "corpus": "docs",
+      "mentions": {
+        "PUBLICATION_HOLD": 1,
+        "RIGHTS_HOLD": 1
+      },
+      "status": {
+        "unmarked": 2
       }
     },
     {
@@ -27889,6 +27932,46 @@
       }
     },
     {
+      "path": "scripts/check_charnock_editorial_receipt.py",
+      "corpus": "scripts",
+      "mentions": {
+        "EVIDENCE_HOLD": 1,
+        "LOCATOR_HOLD": 1,
+        "PUBLICATION_HOLD": 1,
+        "RIGHTS_HOLD": 1
+      },
+      "status": {
+        "unmarked": 4
+      }
+    },
+    {
+      "path": "scripts/check_official_core_reproducibility.py",
+      "corpus": "scripts",
+      "mentions": {
+        "ARCHIVE_HOLD": 1,
+        "EVIDENCE_HOLD": 1,
+        "PUBLICATION_HOLD": 1,
+        "RIGHTS_HOLD": 1
+      },
+      "status": {
+        "unmarked": 4
+      }
+    },
+    {
+      "path": "scripts/render_rights_matrix.py",
+      "corpus": "scripts",
+      "mentions": {
+        "ARCHIVE_HOLD": 1,
+        "EVIDENCE_HOLD": 1,
+        "LOCATOR_HOLD": 1,
+        "PUBLICATION_HOLD": 3,
+        "RIGHTS_HOLD": 3
+      },
+      "status": {
+        "unmarked": 9
+      }
+    },
+    {
       "path": "scripts/run_atonement_mutation_battery.py",
       "corpus": "scripts",
       "mentions": {
@@ -28001,11 +28084,24 @@
         "ARCHIVE_HOLD": 1,
         "EVIDENCE_HOLD": 6,
         "LOCATOR_HOLD": 1,
-        "PUBLICATION_HOLD": 7,
+        "PUBLICATION_HOLD": 10,
         "RIGHTS_HOLD": 1
       },
       "status": {
-        "unmarked": 16
+        "unmarked": 19
+      }
+    },
+    {
+      "path": "scripts/test_check_official_core_reproducibility.py",
+      "corpus": "scripts",
+      "mentions": {
+        "ARCHIVE_HOLD": 1,
+        "EVIDENCE_HOLD": 1,
+        "PUBLICATION_HOLD": 1,
+        "RIGHTS_HOLD": 1
+      },
+      "status": {
+        "unmarked": 4
       }
     },
     {
@@ -28028,6 +28124,17 @@
       },
       "status": {
         "unmarked": 10
+      }
+    },
+    {
+      "path": "scripts/test_render_rights_matrix.py",
+      "corpus": "scripts",
+      "mentions": {
+        "PUBLICATION_HOLD": 1,
+        "RIGHTS_HOLD": 1
+      },
+      "status": {
+        "unmarked": 2
       }
     },
     {

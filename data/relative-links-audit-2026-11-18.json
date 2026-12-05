@@ -3,24 +3,24 @@
   "authorityId": "RESEARCH-RELATIVE-LINKS-INVENTORY-V1",
   "root": ".",
   "scope": {
-    "markdownFiles": 2437
+    "markdownFiles": 2441
   },
   "totals": {
     "byState": {
-      "resolves": 3219,
+      "resolves": 3264,
       "missing": 58,
       "outside": 0,
       "unqualified": 0,
-      "external": 6737,
+      "external": 6779,
       "missing-anchor": 0,
       "fragment": 29,
       "missing-fragment": 0
     },
     "byKind": {
-      "external": 6737,
+      "external": 6779,
       "fragment": 29,
       "missing": 58,
-      "resolves": 3219
+      "resolves": 3264
     },
     "defects": 58,
     "fragments": {

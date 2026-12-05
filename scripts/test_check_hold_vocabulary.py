@@ -40,9 +40,17 @@ def entry(value: str, cls: str, target: str, count: int = 1) -> dict:
 
 
 def proposal(*entries: dict, status: str = "PROPOSAL_ONLY") -> dict:
+    by_class = {
+        cls: sum(entry.get("count", 0) for entry in entries if entry.get("class") == cls)
+        for cls in chv.CLASSES
+    }
     return {
         "status": status,
-        "counts": {"spellings": len(entries), "byClass": {}},
+        "counts": {
+            "values": sum(entry.get("count", 0) for entry in entries),
+            "spellings": len(entries),
+            "byClass": by_class,
+        },
         "values": list(entries),
     }
 
@@ -104,6 +112,48 @@ class VocabularyTests(unittest.TestCase):
         self.assertTrue(any("missing justification" in p for p in problems), problems)
 
 
+class ManualResolutionTests(unittest.TestCase):
+    def manual_proposal(self, *resolutions: dict) -> dict:
+        prop = proposal(entry("HOLD", "manual", "requires per-record reading"))
+        prop["manualResolutions"] = list(resolutions)
+        prop["counts"]["manualReview"] = {
+            "occurrences": 1,
+            "resolvedByRecordContext": len(resolutions),
+            "unresolved": 1 - len(resolutions),
+        }
+        return prop
+
+    def resolution(self, *, pointer: str = "/a/0/holds") -> dict:
+        return {
+            "value": "HOLD",
+            "path": "corpus/data/x.json",
+            "pointer": pointer,
+            "classification": "status",
+            "proposedRepresentation": "legacy marker; no additional hold",
+            "sourceLocator": "corpus/source.md:10",
+            "justification": "record context was read",
+        }
+
+    def test_manual_occurrence_requires_record_resolution(self) -> None:
+        problems = chv.check(inventory("HOLD"), POLICY, self.manual_proposal())
+        self.assertTrue(any("has no record resolution" in p for p in problems), problems)
+
+    def test_exact_record_resolution_passes(self) -> None:
+        prop = self.manual_proposal(self.resolution())
+        self.assertEqual(chv.check(inventory("HOLD"), POLICY, prop), [])
+
+    def test_stale_record_resolution_fails(self) -> None:
+        prop = self.manual_proposal(self.resolution(pointer="/wrong/holds"))
+        problems = chv.check(inventory("HOLD"), POLICY, prop)
+        self.assertTrue(any("stale manual resolution" in p for p in problems), problems)
+
+    def test_manual_resolution_needs_source_and_reason(self) -> None:
+        bad = self.resolution()
+        bad["sourceLocator"] = ""
+        problems = chv.check(inventory("HOLD"), POLICY, self.manual_proposal(bad))
+        self.assertTrue(any("missing sourceLocator" in p for p in problems), problems)
+
+
 class CountTests(unittest.TestCase):
     def test_count_drift_fails(self) -> None:
         inv = inventory("QUOTE_RISK", "QUOTE_RISK")
@@ -124,6 +174,27 @@ class CountTests(unittest.TestCase):
         prop["counts"]["spellings"] = 7
         problems = chv.check(inv, POLICY, prop)
         self.assertTrue(any("counts.spellings" in p for p in problems), problems)
+
+    def test_total_value_count_drift_fails(self) -> None:
+        inv = inventory("QUOTE_RISK", "QUOTE_RISK")
+        prop = proposal(entry("QUOTE_RISK", "canonical", "PUBLICATION_HOLD", count=2))
+        prop["counts"]["values"] = 1
+        problems = chv.check(inv, POLICY, prop)
+        self.assertTrue(any("counts.values" in p for p in problems), problems)
+
+    def test_by_class_occurrence_count_drift_fails(self) -> None:
+        inv = inventory("QUOTE_RISK", "QUOTE_RISK")
+        prop = proposal(entry("QUOTE_RISK", "canonical", "PUBLICATION_HOLD", count=2))
+        prop["counts"]["byClass"]["canonical"] = 1
+        problems = chv.check(inv, POLICY, prop)
+        self.assertTrue(any("counts.byClass.canonical" in p for p in problems), problems)
+
+    def test_by_class_requires_exact_class_set(self) -> None:
+        inv = inventory("QUOTE_RISK")
+        prop = proposal(entry("QUOTE_RISK", "canonical", "PUBLICATION_HOLD"))
+        prop["counts"]["byClass"].pop("manual")
+        problems = chv.check(inv, POLICY, prop)
+        self.assertTrue(any("counts.byClass must contain exactly" in p for p in problems), problems)
 
 
 class DisciplineTests(unittest.TestCase):

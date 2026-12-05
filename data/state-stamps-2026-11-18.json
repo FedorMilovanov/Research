@@ -3,7 +3,7 @@
   "authorityId": "STATE-STAMPS-2026-11-18",
   "root": ".",
   "scope": {
-    "markdownFiles": 2430,
+    "markdownFiles": 2434,
     "headLines": 15,
     "today": "2026-11-18"
   },
@@ -11,8 +11,8 @@
     "stamped": 17,
     "byState": {
       "current": 9,
-      "edited-after-stamp": 6,
-      "stamp-ahead-of-history": 2
+      "edited-after-stamp": 7,
+      "stamp-ahead-of-history": 1
     },
     "impossible": 0
   },
@@ -128,6 +128,16 @@
       "addedCommit": "2026-09-30"
     },
     {
+      "file": "SUNO_HYMNS/HANDOFF_FOR_NEXT_AGENT.md",
+      "line": 3,
+      "stamp": "2026-10-26",
+      "state": "edited-after-stamp",
+      "text": "**As of:** 2026-10-26, publication pass (branch `arena/0bdf988d-research`, PR #237)",
+      "lastCommit": "2026-12-03",
+      "lastSubject": "docs(research): resolve core dependency and separate evidence tiers",
+      "addedCommit": "2026-10-25"
+    },
+    {
       "file": "БИОГРАФИИ/Джон Гилл/31_GILL_DEPT_MASTER_MAP.md",
       "line": 4,
       "stamp": "2026-07-07",
@@ -166,16 +176,6 @@
       "lastCommit": "2026-08-01",
       "lastSubject": "Close heart-series source verification gaps (#77)",
       "addedCommit": "2026-07-14"
-    },
-    {
-      "file": "SUNO_HYMNS/HANDOFF_FOR_NEXT_AGENT.md",
-      "line": 3,
-      "stamp": "2026-10-26",
-      "state": "stamp-ahead-of-history",
-      "text": "**As of:** 2026-10-26, publication pass (branch `arena/0bdf988d-research`, PR #237)",
-      "lastCommit": "2026-10-25",
-      "lastSubject": "research: read the 2005 melody register, close the two-tune-names puzzle, dossier candidate 006; record the owner's release report",
-      "addedCommit": "2026-10-25"
     },
     {
       "file": "ИСКУПЛЕНИЕ/fathers/06_METAPHOR_AND_MODEL_MAP.md",
