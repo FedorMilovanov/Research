@@ -100,12 +100,12 @@
       "LIVE-READBACK-HOLD": 4,
       "LOCATOR_HOLD": 2067,
       "PAGE-IMAGE-HOLD": 14,
-      "PUBLICATION_HOLD": 2713,
+      "PUBLICATION_HOLD": 2714,
       "RIGHTS_HOLD": 1518,
       "VERSION-HOLD": 23
     },
     "mentionsByStatus": {
-      "closed": 831,
+      "closed": 832,
       "open": 2398,
       "unmarked": 6225
     },
@@ -333,11 +333,11 @@
         "ARCHIVE_HOLD": 3,
         "EVIDENCE_HOLD": 3,
         "LOCATOR_HOLD": 2,
-        "PUBLICATION_HOLD": 11,
+        "PUBLICATION_HOLD": 12,
         "RIGHTS_HOLD": 2
       },
       "status": {
-        "closed": 1,
+        "closed": 2,
         "unmarked": 20
       }
     },
@@ -22479,10 +22479,11 @@
         "ARCHIVE_HOLD": 1,
         "EVIDENCE_HOLD": 1,
         "LOCATOR_HOLD": 1,
-        "PUBLICATION_HOLD": 1,
+        "PUBLICATION_HOLD": 2,
         "RIGHTS_HOLD": 1
       },
       "status": {
+        "closed": 1,
         "unmarked": 5
       }
     },

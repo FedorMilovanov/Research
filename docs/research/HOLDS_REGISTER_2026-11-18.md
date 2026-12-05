@@ -99,13 +99,13 @@
 |---|---:|
 | просканировано текстовых файлов | 3 167 |
 | файлов хотя бы с одним маркером | 939 |
-| канонические упоминания `PUBLICATION_HOLD` | 2 713 |
+| канонические упоминания `PUBLICATION_HOLD` | 2 714 |
 | канонические упоминания `LOCATOR_HOLD` | 2 067 |
 | канонические упоминания `RIGHTS_HOLD` | 1 518 |
 | канонические упоминания `ARCHIVE_HOLD` | 1 429 |
 | канонические упоминания `EVIDENCE_HOLD` | 1 317 |
 | строки, где флаг зафиксирован как действующий (`open`) | 2 398 |
-| строки, где флаг зафиксирован как снятый (`closed`) | 831 |
+| строки, где флаг зафиксирован как снятый (`closed`) | 832 |
 | строки без явного состояния (`unmarked`) | 6 225 |
 | строки, где одновременно записаны и снятие, и сохранение (`mixed`) | 410 |
 | JSON-файлов с массивом `holds` | 44 |
@@ -146,7 +146,7 @@
 | `STEVE_LAWSON/` | 14 | 34 |
 | `ОТСТУПНИЧЕСТВО/` | 16 | 31 |
 | `1_КОРИНФЯНАМ_11/` | 17 | 25 |
-| корневые файлы | 6 | 21 |
+| корневые файлы | 6 | 22 |
 | `ОБРАТНАЯ СТОРОНА КАФЕДРЫ СЕРИЯ/` | 8 | 15 |
 | `BIBLE_CORPUS/` | 1 | 15 |
 | `СЕРИЯ ЖЕНЩИНЫ В СЛУЖЕНИИ/` | 5 | 14 |
@@ -297,7 +297,7 @@ HOLD-флаги считались, а мёртвые относительные
 |---|---:|
 | Markdown-файлов | 2 441 |
 | ссылок `resolves` | 3 264 |
-| ссылок `external` | 6 737 |
+| ссылок `external` | 6 747 |
 | ссылок `missing` | 58 |
 | ссылок `outside` | 0 |
 | ссылок `unqualified` | 0 |
@@ -727,7 +727,7 @@ Markdown-документах (§14).
 <!-- twins-states:begin -->
 | Показатель | Значение |
 |---|---:|
-| сравнено документов | 2 409 |
+| сравнено документов | 2 410 |
 | документов в корпусе | 2 434 |
 
 | Состояние | Пар | Что это |
@@ -796,8 +796,8 @@ STEVE_LAWSON). Скрытого дублирования между корпус
 | Состояние | Документов |
 |---|---:|
 | `current` — последний коммит в тот же день | 9 |
-| `edited-after-stamp` — файл менялся после своей даты | 6 |
-| `stamp-ahead-of-history` — дата позже любого коммита | 2 |
+| `edited-after-stamp` — файл менялся после своей даты | 7 |
+| `stamp-ahead-of-history` — дата позже любого коммита | 1 |
 | `stamp-in-future` — дата позже сегодняшней (невозможна) | 0 |
 
 **Отредактированы после своей даты** (с темой последнего коммита как уликой):
@@ -806,6 +806,7 @@ STEVE_LAWSON). Скрытого дублирования между корпус
 |---|---|---|---|
 | `PORTFOLIO/PORTFOLIO_EN.md` | 2026-11-03 | 2026-11-05 | *docs(portfolio): align visual direction with published cases (EN)* |
 | `STEVE_LAWSON/_START_HERE.md` | 2026-11-13 | 2026-11-15 | *research(lawson): reconcile November 2026 elders' letter evidence* |
+| `SUNO_HYMNS/HANDOFF_FOR_NEXT_AGENT.md` | 2026-10-26 | 2026-12-03 | *docs(research): resolve core dependency and separate evidence tiers* |
 | `БИОГРАФИИ/Джон Гилл/31_GILL_DEPT_MASTER_MAP.md` | 2026-07-07 | 2026-10-26 | *research: organize biographies and preserve audited Charnock research* |
 | `ИСКУПЛЕНИЕ/fathers/00_FATHERS_AUTHORITY_2026-10-07.md` | 2026-10-08 | 2026-11-17 | *research(atonement): round 64 — close 34_ item 46 (Strong III.778 pastiche = Calvin on Rom 5:18 + Mt 26:28 + Jn 3:16; Watts→Richards→Strong), CO 47:64→64–65, AGENT6 Rej. II.6 overreach marked INVALID; dated notes, no deletions* |
 | `ИСКУПЛЕНИЕ/fathers/10_ORIGINAL_LANGUAGE_VERIFICATION.md` | 2026-10-08 | 2026-11-19 | *research(atonement): round 131 — Formula Consensus can. XIII Latin checked in Niemeyer 1840 and Augusti 1846 (diram, not duram); Niemeyer scan gap; locator fixes* |

@@ -11,13 +11,13 @@
       "missing": 58,
       "outside": 0,
       "unqualified": 0,
-      "external": 6737,
+      "external": 6747,
       "missing-anchor": 0,
       "fragment": 29,
       "missing-fragment": 0
     },
     "byKind": {
-      "external": 6737,
+      "external": 6747,
       "fragment": 29,
       "missing": 58,
       "resolves": 3264
