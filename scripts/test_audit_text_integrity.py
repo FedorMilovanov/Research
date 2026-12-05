@@ -33,7 +33,7 @@ class Fixture:
     def write(self, rel: str, text: str) -> Path:
         path = self.root / rel
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(text, encoding="utf-8")
+        path.write_bytes(text.encode("utf-8"))  # Preserve exact fixture bytes on every OS.
         return path
 
     def audit(self, blobs: dict[str, str] | None = None) -> dict:
@@ -81,6 +81,27 @@ class EvidenceTests(unittest.TestCase):
         window = "Архитектура10будущих документов"
         self.assertTrue(ati.has_evidence(window, "… Архитектура 10 будущих документов …"))
 
+    def test_current_damaged_blob_is_not_evidence(self) -> None:
+        window = "Архитектура10будущих документов"
+        self.assertFalse(ati.has_evidence(window, window))
+
+    def test_only_one_space_is_not_evidence(self) -> None:
+        window = "Архитектура10будущих документов"
+        for version in ("Архитектура 10будущих документов",
+                        "Архитектура10 будущих документов"):
+            self.assertFalse(ati.has_evidence(window, version))
+
+    def test_neighboring_spaced_token_does_not_prove_target(self) -> None:
+        window = "Все23выбранных и год1628приблизителен"
+        history = "Все 23 выбранных и год1628приблизителен"
+        self.assertTrue(ati.has_evidence(window, history, 0))
+        self.assertFalse(ati.has_evidence(window, history, window.index("год")))
+        self.assertFalse(ati.has_evidence(window, history))
+
+    def test_witness_cannot_span_git_blobs(self) -> None:
+        window = "Все23выбранных"
+        self.assertFalse(ati.has_evidence(window, "Все 23\x00 выбранных"))
+
     def test_missing_history_is_no_evidence(self) -> None:
         self.assertFalse(ati.has_evidence("Архитектура10будущих", ""))
 
@@ -100,6 +121,15 @@ class RepairTests(unittest.TestCase):
         result = self.fx.repair({"docs/a.md": "Итого 44 строки текста.\n"})
         self.assertEqual(result["repairedTokens"], 1)
         self.assertEqual(path.read_text(encoding="utf-8"), "Итого 44 строки текста.\n")
+
+    def test_repair_does_not_use_damaged_history_as_proof(self) -> None:
+        original = "Все23выбранных и год1628приблизителен.\n"
+        path = self.fx.write("docs/a.md", original)
+        result = self.fx.repair({"docs/a.md": original})
+        self.assertEqual(result["repairedTokens"], 0)
+        self.assertEqual(path.read_bytes(), original.encode("utf-8"))
+        self.assertEqual(self.fx.audit({"docs/a.md": original})["totals"]["byState"],
+                         {"no-evidence": 2})
 
     def test_repair_leaves_unproven_tokens_alone(self) -> None:
         path = self.fx.write("docs/a.md", "Итого44строки текста.\n")

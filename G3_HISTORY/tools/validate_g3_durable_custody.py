@@ -6,6 +6,7 @@ import hashlib
 import json
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -13,8 +14,10 @@ G3 = REPO / "G3_HISTORY"
 MANIFEST = G3 / "DURABLE_CUSTODY_MANIFEST.json"
 SOURCE_LEDGER = G3 / "SOURCE_LEDGER.md"
 CUSTODY_POLICY = REPO / "data" / "artifact-custody-policy-v2.json"
+HOLD_CLOSURE_REGISTRY = REPO / "data" / "hold-closure-registry-v1.json"
 PRESERVATION_SOURCE_MANIFEST = G3 / "G3_ACTIONS_PRESERVATION_SOURCE_MANIFEST_2026-11-21.json"
 PRESERVATION_RECEIPT = G3 / "G3_ACTIONS_PRESERVATION_CUSTODY_RECEIPT_2026-11-21.json"
+EXPIRY_COHORT_ASSESSMENT = G3 / "G3_ACTIONS_2026-11-24_EXPIRY_COHORT_ASSESSMENT_2026-11-21.md"
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 SOURCE_ID_RE = re.compile(r"^G3-S\d{3}$")
 
@@ -29,6 +32,50 @@ REQUIRED_ACTION_ARTIFACT_IDS = {
     14305250133,
     14304199942,
     14305021388,
+}
+
+# Exact unpreserved ID/category membership of the dated 2026-11-21 assessment.
+# These are metadata-only objects, not additional custody receipts. Keep the
+# historical cohort fixed; a later observation requires a separate snapshot.
+REQUIRED_UNPRESERVED_ACTION_IDS_BY_CATEGORY = {
+    "Buck individual-media output": {
+        14304194657,
+        14304569662,
+        14305028783,
+        14305055930,
+        14305197011,
+        14305436142,
+        14305587000,
+        14305653553,
+        14305847291,
+        14305873841,
+        14306025656,
+        14306096389,
+        14306366064,
+        14306610165,
+    },
+    "Buck supporting-media output": {
+        14304184814,
+        14304577624,
+        14304877099,
+        14305095550,
+    },
+    "IRS raw-acquisition output": {
+        14304399916,
+        14304634317,
+        14304634340,
+        14305107904,
+        14305593507,
+        14305682843,
+        14305975444,
+        14306300352,
+    },
+    "Wayback board output": {
+        14303579786,
+        14304114428,
+        14304373650,
+        14305418221,
+    },
 }
 
 REQUIRED_RECEIPTS = {
@@ -55,23 +102,146 @@ def load_json(path: Path, label: str, errors: list[str]) -> object | None:
         return None
 
 
-def validate_actions_preservation(data: dict, receipts: list[object], errors: list[str]) -> int:
+def validate_actions_assessment_text(text: str, receipt_ids: set[int], errors: list[str]) -> int:
+    """Validate the bounded 38-item assessment against the exact receipt scope.
+
+    The Markdown is a dated metadata record, not a live API response. This gate
+    protects its internal boundary: exactly eight IDs are covered by the byte
+    receipt and exactly thirty separately enumerated IDs remain unpreserved.
+    """
+    result_match = re.search(r"^## Result\s*$([\s\S]*?)^## Separate disposition", text, flags=re.M)
+    table_match = re.search(
+        r"^## Unpreserved G3 entries in the bounded cohort\s*$([\s\S]*?)^## Boundary retained",
+        text,
+        flags=re.M,
+    )
+    boundary_match = re.search(r"^## Boundary retained\s*$([\s\S]*)", text, flags=re.M)
+    if not result_match or not table_match or not boundary_match:
+        errors.append("G3 Actions expiry assessment lost a required bounded-assessment section")
+        return 0
+
+    result = result_match.group(1)
+    covered_match = re.search(r"covers exactly `8`[\s\S]*?IDs `([0-9, ]+)`", result)
+    if not covered_match:
+        errors.append("G3 Actions expiry assessment does not enumerate the eight receipt-covered IDs")
+        covered_ids: set[int] = set()
+    else:
+        covered_values = [int(value.strip()) for value in covered_match.group(1).split(",")]
+        covered_ids = set(covered_values)
+        if len(covered_values) != 8 or len(covered_ids) != 8:
+            errors.append("G3 Actions expiry assessment must enumerate eight receipt-covered IDs exactly once")
+    if covered_ids != receipt_ids:
+        errors.append("G3 Actions expiry assessment covered IDs differ from the exact custody receipt")
+
+    row_re = re.compile(
+        r"^\|\s*([^|]+?)\s*\|\s*`(\d+)`\s*\|\s*`(g3-[^`]+)`\s*\|",
+        flags=re.M,
+    )
+    rows = row_re.findall(table_match.group(1))
+    unpreserved_ids = [int(artifact_id) for _, artifact_id, _ in rows]
+    unique_unpreserved_ids = set(unpreserved_ids)
+    if len(rows) != 30 or len(unique_unpreserved_ids) != 30:
+        errors.append("G3 Actions expiry assessment must enumerate exactly 30 unique unpreserved artifacts")
+    overlap = receipt_ids & unique_unpreserved_ids
+    if overlap:
+        errors.append(
+            "G3 Actions expiry assessment marks receipt-covered IDs unpreserved: "
+            + ", ".join(str(value) for value in sorted(overlap))
+        )
+    if len(receipt_ids | unique_unpreserved_ids) != 38:
+        errors.append("G3 Actions expiry assessment no longer partitions the exact 38-item bounded cohort")
+
+    expected_categories = {
+        "IRS raw-acquisition output": 8,
+        "Wayback board output": 4,
+        "Buck supporting-media output": 4,
+        "Buck individual-media output": 14,
+    }
+    categories = Counter(category.strip() for category, _, _ in rows)
+    if categories != expected_categories:
+        errors.append(f"G3 Actions unpreserved category counts drift: {dict(categories)!r}")
+    actual_ids_by_category: dict[str, set[int]] = {}
+    for category, artifact_id, _ in rows:
+        actual_ids_by_category.setdefault(category.strip(), set()).add(int(artifact_id))
+    if actual_ids_by_category != REQUIRED_UNPRESERVED_ACTION_IDS_BY_CATEGORY:
+        errors.append("G3 Actions unpreserved artifact ID/category membership differs from the dated cohort")
+
+    if "remaining `30`" not in result or "not thereby preserved" not in result:
+        errors.append("G3 Actions expiry assessment lost its explicit 30-item non-preservation statement")
+    if "NOT_PRESERVED_BY_8_OF_8_RECEIPT" not in text:
+        errors.append("G3 Actions expiry assessment lost its non-preservation status")
+    boundary = boundary_match.group(1)
+    for required in ("PUBLICATION_HOLD", "RIGHTS_HOLD", "EVIDENCE_HOLD", "CATALOG_ONLY"):
+        if required not in boundary:
+            errors.append(f"G3 Actions expiry assessment boundary lost {required}")
+    return len(unique_unpreserved_ids)
+
+
+def validate_actions_assessment(receipt_ids: set[int], errors: list[str]) -> int:
+    try:
+        text = EXPIRY_COHORT_ASSESSMENT.read_text(encoding="utf-8")
+    except Exception as exc:
+        errors.append(f"unreadable G3 Actions expiry assessment: {exc}")
+        return 0
+    return validate_actions_assessment_text(text, receipt_ids, errors)
+
+
+def validate_actions_preservation(
+    data: dict,
+    receipts: list[object],
+    errors: list[str],
+    *,
+    source_manifest_raw: bytes | None = None,
+    receipt_raw: bytes | None = None,
+) -> int:
     """Validate the bounded 8/8 private-Drive receipt without contacting Drive.
 
     This validates the repository's immutable statement of the observed remote
     readback. It intentionally cannot claim that a live Drive object still
     exists at CI time; a fresh connected-app readback is a separate operation.
     """
-    source = load_json(PRESERVATION_SOURCE_MANIFEST, "G3 Actions source manifest", errors)
-    receipt = load_json(PRESERVATION_RECEIPT, "G3 Actions custody receipt", errors)
+    try:
+        source_raw = source_manifest_raw if source_manifest_raw is not None else PRESERVATION_SOURCE_MANIFEST.read_bytes()
+        source = json.loads(source_raw.decode("utf-8"))
+    except Exception as exc:
+        errors.append(f"unreadable G3 Actions source manifest: {exc}")
+        return 0
+    try:
+        receipt_raw = receipt_raw if receipt_raw is not None else PRESERVATION_RECEIPT.read_bytes()
+        receipt = json.loads(receipt_raw.decode("utf-8"))
+    except Exception as exc:
+        errors.append(f"unreadable G3 Actions custody receipt: {exc}")
+        return 0
     policy = load_json(CUSTODY_POLICY, "artifact custody policy", errors)
-    if not isinstance(source, dict) or not isinstance(receipt, dict) or not isinstance(policy, dict):
+    closure_registry = load_json(HOLD_CLOSURE_REGISTRY, "hold closure registry", errors)
+    if (not isinstance(source, dict) or not isinstance(receipt, dict)
+            or not isinstance(policy, dict) or not isinstance(closure_registry, dict)):
         return 0
 
-    source_raw = PRESERVATION_SOURCE_MANIFEST.read_bytes()
     source_digest = hashlib.sha256(source_raw).hexdigest()
+    receipt_digest = hashlib.sha256(receipt_raw).hexdigest()
+    if receipt_raw != canonical_bytes(receipt):
+        errors.append("G3 Actions custody receipt is not in its declared canonical JSON form")
     if source_raw != canonical_bytes(source):
         errors.append("G3 Actions source manifest is not in its declared canonical JSON form")
+
+    hcr36 = [
+        row for row in closure_registry.get("closures", [])
+        if isinstance(row, dict) and row.get("id") == "HCR-2026-11-18-36"
+    ]
+    if len(hcr36) != 1:
+        errors.append("hold closure registry must contain exactly one HCR-2026-11-18-36 anchor")
+    else:
+        hcr_objects = hcr36[0].get("objects")
+        if not isinstance(hcr_objects, list) or len(hcr_objects) != 1 or not isinstance(hcr_objects[0], dict):
+            errors.append("HCR-2026-11-18-36 must contain exactly one custody evidence object")
+        else:
+            hcr_object = hcr_objects[0]
+            if hcr_object.get("sourceManifestSha256") != source_digest:
+                errors.append("HCR-2026-11-18-36 sourceManifestSha256 does not match exact source-manifest bytes")
+            if hcr_object.get("custodyReceiptSha256") != receipt_digest:
+                errors.append("HCR-2026-11-18-36 custodyReceiptSha256 does not match exact receipt bytes")
+
     if source.get("schema") != "g3-actions-preservation-source-manifest-v1":
         errors.append("G3 Actions source manifest has an unexpected schema")
     if source.get("manifestId") != "G3-ACTIONS-PRESERVATION-SOURCE-MANIFEST-2026-11-21":
@@ -236,8 +406,12 @@ def validate_actions_preservation(data: dict, receipts: list[object], errors: li
         if (receipt_set.get("artifactCount") != 8
                 or receipt_set.get("totalDestinationBytes") != 2807235
                 or receipt_set.get("sourceManifestSha256") != source_digest
-                or receipt_set.get("receiptRepositoryPath") != str(PRESERVATION_RECEIPT.relative_to(REPO))):
+                or receipt_set.get("receiptRepositoryPath") != PRESERVATION_RECEIPT.relative_to(REPO).as_posix()):
             errors.append("supplemental G3 Actions receipt-set register fields drift")
+        if receipt_set.get("receiptSha256") != receipt_digest:
+            errors.append("supplemental G3 Actions receipt-set receiptSha256 does not match exact receipt bytes")
+
+    validate_actions_assessment(set(receipt_by_id), errors)
     return len(receipt_by_id)
 
 
