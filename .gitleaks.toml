@@ -13,17 +13,11 @@ useDefault = true
 
 [allowlist]
 description = "Проверенные вручную заглушки. Каждая строка должна быть объяснена."
-# Сопоставлять с полной строкой, а не только с извлечённым фрагментом `Secret`:
-# HCR-30 разрешён именно в своём контексте, а не как голое `unresolved=0`.
-regexTarget = "line"
 
 # Заглушки basic-auth в шаблоне конфигурации и в тестах маскирования.
 regexes = [
   '''https?://user:pass@(?:127\.0\.0\.1|localhost|10\.0\.0\.1)(?::\d+)?''',
   '''bot123456:AAH''',
-  # Точная историческая фраза HCR-30: `key` внутри record-keyed + двоеточие JSON
-  # ошибочно сработали как generic-api-key. Это описание состояния, не credential.
-  '''record-keyed resolution, unresolved=0''',
 ]
 
 # Примеры ниже — заполнить под репозиторий и удалить неиспользуемое:
@@ -34,3 +28,15 @@ regexes = [
 # Проверка после изменения этого файла:
 #   gitleaks detect --source . --config .gitleaks.toml --redact -v
 # И обязательно: убедиться, что добавленная строка не является настоящим секретом.
+
+# Исключение только для исторической строки HCR-30, уже исправленной в реестре.
+# Не менять область двух исходных глобальных исключений.
+[[rules]]
+id = "generic-api-key"
+
+  [[rules.allowlists]]
+  description = "Exact historical HCR-30 prose false positive"
+  condition = "AND"
+  regexTarget = "line"
+  paths = ['''^data/hold-closure-registry-v1\.json$''']
+  regexes = ['''^[ \t]*"proposal": "data/hold-value-mapping-proposal-v1\.json \(status PROPOSAL_ONLY\): все неканонические написания покрыты; manual-употребления имеют record-keyed resolution, unresolved=0\. Проверка соответствия: python3 -B scripts/check_hold_vocabulary\.py --check",[ \t]*$''']
