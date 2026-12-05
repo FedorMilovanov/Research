@@ -279,3 +279,52 @@ jobs:
         run: |
           python3 scripts/audit_repository_holds.py --summary
           python3 scripts/audit_relative_links.py --summary
+
+  snapshot-regeneration-candidate:
+    if: github.event_name == 'pull_request' && github.event.pull_request.number == 625
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout pinned pre-diagnostic tree
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 11b733aa76b7cb63d629e7c15d724ab9bcbad60e
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Produce bounded canonical snapshot delta
+        run: |
+          python3 -B - <<'PY'
+          import json, pathlib, subprocess, sys
+          sys.path.insert(0, "scripts")
+          import check_snapshot_freshness as freshness
+          root = pathlib.Path.cwd()
+          paths = [s.relative_path for s in freshness.SNAPSHOTS] + ["docs/research/HOLDS_REGISTER_2026-11-18.md"]
+          for iteration in range(3):
+              for spec in freshness.SNAPSHOTS:
+                  path = root / spec.relative_path
+                  previous = json.loads(path.read_text(encoding="utf-8"))
+                  fresh = spec.build(root, previous)
+                  path.write_text(json.dumps(fresh, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+              subprocess.run([sys.executable, "-B", "scripts/render_closures_summary.py", "--write"], check=True)
+              subprocess.run([sys.executable, "-B", "scripts/audit_register_claims.py", "--write-all"], check=True)
+              problems = freshness.check(root)
+              if not problems:
+                  break
+          print("SNAPSHOT_SOURCE " + subprocess.check_output(["git","rev-parse","HEAD"], text=True).strip())
+          print("SNAPSHOT_FRESHNESS " + json.dumps(problems, ensure_ascii=True))
+          for path in paths:
+              before = subprocess.check_output(["git","rev-parse","HEAD:"+path], text=True).strip()
+              after = subprocess.check_output(["git","hash-object",path], text=True).strip()
+              print("SNAPSHOT_HASH " + json.dumps([path,before,after], ensure_ascii=True))
+          patch = subprocess.check_output(["git","-c","core.quotepath=false","diff","--no-color","--no-ext-diff","--unified=0","--"]+paths, text=True)
+          if len(patch.encode("utf-8")) > 250000:
+              raise RuntimeError("Generated delta exceeds bounded log transfer; do not truncate")
+          for line in patch.splitlines(keepends=True):
+              print("SNAPSHOT_DIFF " + json.dumps(line, ensure_ascii=True))
+          print("SNAPSHOT_DIFF_COMPLETE")
+          subprocess.run([sys.executable, "-B", "scripts/check_snapshot_freshness.py", "--check"], check=True)
+          subprocess.run([sys.executable, "-B", "scripts/render_closures_summary.py", "--check"], check=True)
+          subprocess.run([sys.executable, "-B", "scripts/audit_register_claims.py", "--check"], check=True)
+          PY
