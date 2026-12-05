@@ -245,7 +245,7 @@ Each transition needs issue-level confirmation before final production prose.
 
 ### 7.1 Start
 
-Official Baptist Union retrospective fixes **1 January 1910** as start of the weekly newspaper. Official `baptist.org.ru` index currently exposes 1910 issues broadly across the year.
+Official Baptist Union retrospective gives **1 January 1910** as the start of the weekly newspaper; the original first masthead has not been verified. Official `baptist.org.ru` index currently exposes 1910 issues broadly across the year.
 
 ### 7.2 Function
 
@@ -394,7 +394,7 @@ The archive situation is weaker and therefore P0: representative exact facsimile
 - `Христианин` trial issue late 1905 / regular print from Jan 1906;
 - `Братский листок` emerged as a supplement in 1906 and later an internal department;
 - `Баптист` first issue June 1907 after May congress decision;
-- `Утренняя звезда` weekly begins Jan 1910 in the current primary/official trail;
+- `Утренняя звезда` weekly begins Jan 1910 according to the retrospective trail; original first masthead remains unverified;
 - the system segmented audiences and functions;
 - post-1905 legal opening coexisted with censorship/litigation.
 
@@ -440,7 +440,7 @@ Narrative/evidence lane: **DRAFT-READY** with explicit P0 media/source gates.
 - [x] `Христианин` trial-vs-regular start is separated.
 - [x] `Братский листок` is treated as audience/function segmentation.
 - [x] `Баптист` June 1907 founding trail is anchored.
-- [x] `Утренняя звезда` Jan 1910 start + official corpus is anchored.
+- [x] `Утренняя звезда` retrospective Jan 1910 date + official corpus route anchored; exact original first-issue date remains open.
 - [x] external anti-sect/public press is included as a competing print sphere.
 - [x] July direct-link ledgers are integrated without falsely calling URLs received files.
 - [ ] representative `Беседа` facsimile received/verified.
@@ -451,3 +451,23 @@ Narrative/evidence lane: **DRAFT-READY** with explicit P0 media/source gates.
 - [ ] final quote bank has exact page locators and `page_visual_verified`.
 
 Until those media/source objects close: **NOT BOOK-READY / NOT PRODUCTION-READY**.
+
+
+---
+
+## 16 ноября 2026 — читательская глава 8 и live Drive source pass
+
+Литературная редакция: [«Республика печати: как журналы связали разрозненные общины»](./163-ch08-print-republic-literary-manuscript-2026-11-16.md). В 2452 словах повествования 10 источниковых примечаний; не подменять этот рассказ списком газет и технических каталогов.
+
+**Новые прямые опоры:**
+
+1. [«Христианин» №3 за март 1907 — первичное объявление о подписке, современный полнотекстовый репринт](https://mscexb.ru/newspaper-cms/view-newspaper.php?id=paper-1769202843-498f58): **Чернышёв пер., 12, кв.53**, редактор-издатель **И. С. Проханов**, редакционный приём в 8 часов вечера, **32–48 страниц** обещанного объёма, книжный магазин Гроте. **Прямо прочитан текст репринта**, не original scanned facsimile.
+2. [«Братский вестник» 1947 №5](https://mbchurch.ru/publications/brotherly_journal/1628/) и досье 101: Жидков описывает **ручное размножение первых «Христианинов»**, поздняя терминология расходится **стеклограф/литографический**. **Ноябрь 1905 trial ≠ январь 1906 типографская серия**.
+3. Google Drive [«Братский Листок май 1906 года.pdf»](https://drive.google.com/file/d/1M_jJBvfs5FFCqpQ-TpOgsQ_ewskYZrnH/view) и [«Утренняя_Звезда_30_октября_1915_года_.pdf»](https://drive.google.com/file/d/1ilzW_kOr2tfSAjmIdqbhukvnUj0GaG2n/view) найдены **как физические PDF файлы** при live search/fetch, но оба возвращают **пустой текстовый слой**, их картинки/полное содержание в этом проходе **не** проверены и в книгу цитатами/факсимиле не включены. Факты реестра 100 об учтённых оригинальных байтах/хешах сохранены.
+4. Старые записи MASTER о **«17 сентября 1905»** неверны. Исторический манифест издан **17 октября 1905**. Применено resolved rule из досье 101.
+5. Современная архивная реконструкция [«Баптист» №27, 29.06.1911](https://mscexb.ru/newspaper-cms/view-newspaper.php?id=paper-1767397762-461ce8&page=1) связывает конфискацию с материалом Фёдора Носкова; №97 старой подписи — вероятная ошибка, а не отдельный установленный случай. Publisher метаданные современного веб-архива **некорректно отражают реальную редакцию**, нельзя от них строить авторство. Оригинальный выпуск и независимая судебная запись пока OPEN.
+6. [«Христианская периодическая печать на русском языке 1801–1917», т. 2](https://azbyka.ru/otechnik/books/file/24003-%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%B5%D1%80%D0%B8%D0%BE%D0%B4%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D1%8C-%D0%BD%D0%B0-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5-1801-1917-%D0%B3%D0%B3-%D0%A2%D0%BE%D0%BC-2.pdf) содержит детальную библиографию «Христианина» 1905–1917 и его приложений; отдельные выпуски после 1915/1916 не считать исторически несуществующими только по округлённым срокам вторичных справок.
+
+**Литературные ограничения:** не сочинять сцену типографии «Беседы» без фотографии/свидетельства, не путать дореволюционный журнал «Христианин» с подпольным издательством СЦ 1971, не смешивать editor/publisher разных годов «Баптиста», не подменять текстовый репринт visual original, не считать две разные датировки старта «Христианина» ошибочными — они относятся к разным стадиям выпуска.
+
+**Publication gates**: issue-level original image verification / original file sha / rights и судебный оригинал «Баптиста» №27 пока не закрыты. Product, Google Drive и чужие агентные ветки в этом проходе не менялись.
