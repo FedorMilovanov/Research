@@ -1674,11 +1674,11 @@
     {
       "cardId": "21",
       "father": "John Calvin",
-      "work": "Commentarii in Epistolas canonicas on 1 John 2:2 (Genève: Jean Crespin, 1551; CO 55:310) & Rom. 5:18 (CO 49:100)",
+      "work": "Commentarii in Epistolas canonicas on 1 John 2:2 (Genève: Jean Crespin, 1551; CO 55:310) & Rom. 5:18 (CO 49, col. 101 — B1 locator candidate; CO 49:100 is Rom. 5:17)",
       "language": "Latin",
-      "edition": "calviniopera.droz.org (Index Aureliensis 129.853) + Cox/Beman & Goodwin 1651 Latin (CO 55 print scan LOCATOR_HOLD)",
+      "edition": "calviniopera.droz.org (Index Aureliensis 129.853) + Cox/Beman & Goodwin 1651 (Latin text witnesses); locator support: Klempa 1962, Beach 2011, McDonough 2017; CO 49, col. 101 not visually verified (LOCATOR_HOLD); CO 55:310 print scan LOCATOR_HOLD",
       "keyPhrase": "Omitto phreneticorum deliria... Sufficienter pro toto mundo passum esse Christum, sed pro electis tantum efficaciter; Communem omnium gratiam facit, quia omnibus exposita est, non quod ad omnes extendatur re ipsa",
-      "verification": "Resolves docs/research/atonement/21_ §16.5 open publication date (1551) and verifies opening Latin of 1 John 2:2 & Rom. 5:18"
+      "verification": "Resolves docs/research/atonement/21_ §16.5 publication date (1551); Latin wording for 1 John 2:2 and Rom. 5:18 is attested by printed transmissions; Rom. 5:18 locator CO 49, col. 101 is B1 only, not quote-safe; prior CO 49:100 disputed; original CO column not visually checked — see docs/research/atonement/34_ §4.271"
     }
   ],
   "falseFriendRegister": [
