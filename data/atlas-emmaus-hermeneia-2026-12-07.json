@@ -15,6 +15,322 @@
     "RIGHTS_HOLD",
     "PUBLICATION_HOLD"
   ],
+  "grid_outlier_audit": {
+    "method": "дефект данных = остаток>10 ед. AND соседи точны (med<=6) AND доля однонаправленных соседей <50%; иначе — деформация базы",
+    "summary": {
+      "n_places": 88,
+      "residual_units": {
+        "median": 1.15,
+        "p75": 4.53,
+        "p90": 30.37,
+        "p95": 60.23,
+        "max": 111.87
+      },
+      "within_10_units": "72/88"
+    },
+    "isolated_data_defects": [
+      {
+        "id": "aaron-mount",
+        "residual_units": 60.2,
+        "shift_units": [
+          -15,
+          -58
+        ],
+        "n_neighbours_120km": 33,
+        "neighbour_residual_median": 1.0,
+        "neighbour_same_direction_fraction": 0.12,
+        "decoded_placement": {
+          "lat": 30.34667,
+          "lng": 35.21
+        },
+        "record_geo": {
+          "lat": 30.832057,
+          "lng": 35.056872,
+          "accuracyMeters": 5000
+        },
+        "real_error_km_vs_record_geo": 55.9,
+        "placement_nearest_identifications": [
+          {
+            "residual_units": 20.0,
+            "label": "Jebel Nebi Harun",
+            "status": "rejected"
+          },
+          {
+            "residual_units": 60.2,
+            "label": "Har Zin",
+            "status": "candidate"
+          },
+          {
+            "residual_units": 76.3,
+            "label": "Jebel el Hamrah",
+            "status": "rejected"
+          }
+        ]
+      },
+      {
+        "id": "hammam",
+        "residual_units": 25.2,
+        "shift_units": [
+          1,
+          -25
+        ],
+        "n_neighbours_120km": 57,
+        "neighbour_residual_median": 0.6,
+        "neighbour_same_direction_fraction": 0.12,
+        "decoded_placement": {
+          "lat": 31.63,
+          "lng": 35.66
+        },
+        "record_geo": {
+          "lat": 31.8397,
+          "lng": 35.6744
+        },
+        "real_error_km_vs_record_geo": 23.4,
+        "placement_nearest_identifications": []
+      },
+      {
+        "id": "plains-moab",
+        "residual_units": 22.8,
+        "shift_units": [
+          -22,
+          -7
+        ],
+        "n_neighbours_120km": 57,
+        "neighbour_residual_median": 0.6,
+        "neighbour_same_direction_fraction": 0.11,
+        "decoded_placement": {
+          "lat": 31.78,
+          "lng": 35.89
+        },
+        "record_geo": {
+          "lat": 31.84018,
+          "lng": 35.67368
+        },
+        "real_error_km_vs_record_geo": 21.5,
+        "placement_nearest_identifications": [
+          {
+            "residual_units": 21.9,
+            "label": "Tell Matabi",
+            "status": "rejected"
+          },
+          {
+            "residual_units": 22.8,
+            "label": "Tall el Hammam",
+            "status": "primary"
+          },
+          {
+            "residual_units": 25.2,
+            "label": "Tall Kafrayn",
+            "status": "alternative"
+          }
+        ]
+      },
+      {
+        "id": "kishon",
+        "residual_units": 22.7,
+        "shift_units": [
+          -8,
+          -21
+        ],
+        "n_neighbours_120km": 49,
+        "neighbour_residual_median": 0.5,
+        "neighbour_same_direction_fraction": 0.1,
+        "decoded_placement": {
+          "lat": 32.63833,
+          "lng": 35.11
+        },
+        "record_geo": {
+          "lat": 32.816667,
+          "lng": 35.033333
+        },
+        "real_error_km_vs_record_geo": 21.1,
+        "placement_nearest_identifications": [
+          {
+            "residual_units": 22.7,
+            "label": "Kishon River",
+            "status": "primary"
+          },
+          {
+            "residual_units": 35.4,
+            "label": "Nahal Tabor",
+            "status": "minor"
+          }
+        ]
+      },
+      {
+        "id": "emmaus",
+        "residual_units": 18.3,
+        "shift_units": [
+          17,
+          5
+        ],
+        "n_neighbours_120km": 57,
+        "neighbour_residual_median": 0.5,
+        "neighbour_same_direction_fraction": 0.25,
+        "decoded_placement": {
+          "lat": 31.83833,
+          "lng": 34.99
+        },
+        "record_geo": {
+          "lat": 31.79289,
+          "lng": 35.16419
+        },
+        "real_error_km_vs_record_geo": 17.2,
+        "placement_nearest_identifications": [
+          {
+            "residual_units": 0.1,
+            "label": "Emmaus Nicopolis",
+            "status": "alternative"
+          },
+          {
+            "residual_units": 12.3,
+            "label": "Abu Ghosh",
+            "status": "rejected"
+          },
+          {
+            "residual_units": 14.7,
+            "label": "El Qubeibeh",
+            "status": "minor"
+          }
+        ]
+      }
+    ],
+    "base_map_warps_not_defects": [
+      {
+        "id": "elim",
+        "residual_units": 111.9,
+        "shift_units": [
+          -92,
+          63
+        ],
+        "n_neighbours_120km": 3,
+        "neighbour_residual_median": 48.0,
+        "neighbour_same_direction_fraction": 1.0
+      },
+      {
+        "id": "mount-sinai",
+        "residual_units": 110.1,
+        "shift_units": [
+          -62,
+          -91
+        ],
+        "n_neighbours_120km": 1,
+        "neighbour_residual_median": 48.0,
+        "neighbour_same_direction_fraction": 1.0
+      },
+      {
+        "id": "marah",
+        "residual_units": 98.6,
+        "shift_units": [
+          -55,
+          82
+        ],
+        "n_neighbours_120km": 2,
+        "neighbour_residual_median": 66.2,
+        "neighbour_same_direction_fraction": 1.0
+      },
+      {
+        "id": "rameses",
+        "residual_units": 83.4,
+        "shift_units": [
+          74,
+          38
+        ],
+        "n_neighbours_120km": 5,
+        "neighbour_residual_median": 30.4,
+        "neighbour_same_direction_fraction": 0.6
+      },
+      {
+        "id": "egypt",
+        "residual_units": 58.2,
+        "shift_units": [
+          -3,
+          58
+        ],
+        "n_neighbours_120km": 3,
+        "neighbour_residual_median": 41.2,
+        "neighbour_same_direction_fraction": 1.0
+      },
+      {
+        "id": "rephidim",
+        "residual_units": 48.0,
+        "shift_units": [
+          -46,
+          14
+        ],
+        "n_neighbours_120km": 2,
+        "neighbour_residual_median": 111.0,
+        "neighbour_same_direction_fraction": 1.0
+      },
+      {
+        "id": "succoth",
+        "residual_units": 41.2,
+        "shift_units": [
+          31,
+          27
+        ],
+        "n_neighbours_120km": 5,
+        "neighbour_residual_median": 30.4,
+        "neighbour_same_direction_fraction": 0.8
+      },
+      {
+        "id": "etham",
+        "residual_units": 30.4,
+        "shift_units": [
+          6,
+          -30
+        ],
+        "n_neighbours_120km": 4,
+        "neighbour_residual_median": 30.9,
+        "neighbour_same_direction_fraction": 0.0
+      },
+      {
+        "id": "pihahiroth",
+        "residual_units": 20.5,
+        "shift_units": [
+          -12,
+          17
+        ],
+        "n_neighbours_120km": 7,
+        "neighbour_residual_median": 58.2,
+        "neighbour_same_direction_fraction": 0.71
+      },
+      {
+        "id": "shur",
+        "residual_units": 14.8,
+        "shift_units": [
+          -3,
+          14
+        ],
+        "n_neighbours_120km": 4,
+        "neighbour_residual_median": 35.8,
+        "neighbour_same_direction_fraction": 0.75
+      }
+    ],
+    "placement_off_index0": {
+      "n_places_checked": 84,
+      "n_off_index0": 1,
+      "cases": [
+        {
+          "id": "emmaus",
+          "placement": [
+            600,
+            793
+          ],
+          "sits_on": {
+            "label": "Emmaus Nicopolis",
+            "status": "alternative",
+            "residual_units": 0.13
+          },
+          "identifications_0": {
+            "label": "Qalunya",
+            "status": "candidate",
+            "residual_units": 18.25
+          }
+        }
+      ]
+    }
+  },
   "product_audit": {
     "status": "CHECKED",
     "declared_grid_audit": {

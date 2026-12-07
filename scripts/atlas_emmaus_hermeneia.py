@@ -390,6 +390,124 @@ def audit_product(product: str) -> dict:
     }
 
 
+def audit_grid_outliers(product: str) -> dict:
+    """Систематический аудит: изолированные выбросы vs локальная деформация базы.
+
+    Логика (см. пакет §2): место — дефект данных только если
+    (а) остаток к объявленной сетке > 10 ед., (б) соседи в радиусе 120 км точны
+    (медиана остатка <= 6 ед.), (в) доля соседей со смещением в ту же сторону < 50 %.
+    Всё остальное — деформация художественной базы и дефектом НЕ объявляется.
+    """
+    places = load_places(product)
+    rows = []
+    for pid, rec in places.items():
+        g, pl = geo_of(rec), levant_of(rec)
+        if not (g and pl):
+            continue
+        pr = grid_forward(g["lat"], g["lng"])
+        rows.append({"id": pid, "lat": g["lat"], "lng": g["lng"],
+                     "x": pl["x"], "y": pl["y"],
+                     "residual": math.hypot(pr["x"] - pl["x"], pr["y"] - pl["y"]),
+                     "dx": pr["x"] - pl["x"], "dy": pr["y"] - pl["y"]})
+    res = sorted(r["residual"] for r in rows)
+    n = len(res)
+    summary = {
+        "n_places": n,
+        "residual_units": {
+            "median": round(statistics.median(res), 2),
+            "p75": round(res[int(0.75 * (n - 1))], 2),
+            "p90": round(res[int(0.90 * (n - 1))], 2),
+            "p95": round(res[int(0.95 * (n - 1))], 2),
+            "max": round(res[-1], 2),
+        },
+        "within_10_units": f"{sum(1 for e in res if e <= 10)}/{n}",
+    }
+    outliers, warps = [], []
+    for r in sorted(rows, key=lambda z: -z["residual"]):
+        if r["residual"] <= 10:
+            continue
+        nb = [o for o in rows if o["id"] != r["id"] and hav_km(r, o) < 120]
+        if not nb:
+            continue
+        nres = statistics.median(o["residual"] for o in nb)
+        same = sum(1 for o in nb
+                   if (o["dx"] * r["dx"] + o["dy"] * r["dy"]) > 0
+                   and math.hypot(o["dx"], o["dy"]) > 1)
+        frac = same / len(nb)
+        rec = {"id": r["id"], "residual_units": round(r["residual"], 1),
+               "shift_units": [round(r["dx"]), round(r["dy"])],
+               "n_neighbours_120km": len(nb),
+               "neighbour_residual_median": round(nres, 1),
+               "neighbour_same_direction_fraction": round(frac, 2)}
+        if nres <= 6 and frac < 0.5:
+            outliers.append(rec)
+        elif nres > 6:
+            warps.append(rec)
+
+    # деталь по каждому изолированному выбросу
+    for o in outliers:
+        rec = places[o["id"]]
+        pl = levant_of(rec)
+        dec = grid_inverse(pl["x"], pl["y"])
+        g = geo_of(rec)
+        o["decoded_placement"] = {k: round(v, 5) for k, v in dec.items()}
+        o["record_geo"] = g
+        o["real_error_km_vs_record_geo"] = round(
+            hav_km({"lat": g["lat"], "lng": g["lng"]}, dec), 1) if g else None
+        near = []
+        for i in rec.get("identifications", []):
+            if i.get("lat"):
+                gp = grid_forward(i["lat"], i["lng"])
+                near.append((math.hypot(gp["x"] - pl["x"], gp["y"] - pl["y"]),
+                             i.get("label"), i.get("status")))
+        near.sort()
+        o["placement_nearest_identifications"] = [
+            {"residual_units": round(e, 1), "label": l, "status": st} for e, l, st in near[:3]]
+
+    # какое место "сидит" не на identifications[0]
+    off_index0 = []
+    for pid, rec in places.items():
+        pl = levant_of(rec)
+        ids = [i for i in rec.get("identifications", []) if i.get("lat")]
+        if not pl or not ids:
+            continue
+        scored = sorted(
+            (math.hypot(grid_forward(i["lat"], i["lng"])["x"] - pl["x"],
+                        grid_forward(i["lat"], i["lng"])["y"] - pl["y"]),
+             i.get("label") or "", i)
+            for i in ids)
+
+        def err_of(i):
+            gp = grid_forward(i["lat"], i["lng"])
+            return math.hypot(gp["x"] - pl["x"], gp["y"] - pl["y"])
+        top = ids[0]
+        if scored[0][2] is not top and scored[0][0] <= 3 and err_of(top) > 3:
+            off_index0.append({
+                "id": pid,
+                "placement": [pl["x"], pl["y"]],
+                "sits_on": {"label": scored[0][2].get("label"),
+                            "status": scored[0][2].get("status"),
+                            "residual_units": round(scored[0][0], 2)},
+                "identifications_0": {"label": top.get("label"),
+                                      "status": top.get("status"),
+                                      "residual_units": round(err_of(top), 2)},
+            })
+    n_checked = sum(1 for rec in places.values()
+                    if levant_of(rec) and any(i.get("lat") for i in rec.get("identifications", [])))
+    return {
+        "method": ("дефект данных = остаток>10 ед. AND соседи точны (med<=6) AND "
+                   "доля однонаправленных соседей <50%; иначе — деформация базы"),
+        "summary": summary,
+        "isolated_data_defects": outliers,
+        "base_map_warps_not_defects": warps,
+        "placement_off_index0": {
+            "n_places_checked": n_checked,
+            "n_off_index0": len(off_index0),
+            "cases": off_index0,
+        },
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -411,6 +529,10 @@ def main(argv: list[str] | None = None) -> int:
         "holds_in_force": ["EVIDENCE_HOLD", "LOCATOR_HOLD", "ARCHIVE_HOLD",
                            "RIGHTS_HOLD", "PUBLICATION_HOLD"],
     }
+    doc["grid_outlier_audit"] = (
+        audit_grid_outliers(args.product) if args.product else
+        {"status": "NOT_CHECKED", "reason": "--product не передан"}
+    )
     doc["product_audit"] = (
         audit_product(args.product) if args.product else
         {"status": "NOT_CHECKED", "reason": "--product не передан; Product-раздел не заполнялся"}
