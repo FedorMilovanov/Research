@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "authorityId": "ATLAS-MARKER-PLACEMENT-2026-12-07",
+  "status": "READ_ONLY_SNAPSHOT_NOT_AUTHORITY",
+  "productHeadChecked": "56fb3ea2d09aa90dfacd148214f84e43b1c0ec63",
+  "previousSnapshot": "e522af445ec4b6ca684ed920853a364c346ada03",
+  "crossSnapshotNoteRu": "Результаты по emmaus/sodom/etham совпали на обоих снимках.",
+  "generatorFormula": {
+    "source": "Product commit a885934f, message text; found by EMM-NOMOS in PR #666",
+    "attribution": "Найдено EMM-NOMOS (#666). Проверено независимо здесь.",
+    "forward": "x = 623 + (lon - 35.22)*100 ; y = 800 - (lat - 31.78)*120",
+    "inverse": "lat = 31.78 + (800 - y)/120 ; lng = 35.22 + (x - 623)/100",
+    "anisotropic": true,
+    "commitAccessible": false,
+    "commitAccessNoteRu": "git fetch не находит ref a885934f; SHA не найден ни в Research, ни в Product (shallow-клон). Проверена формула, не коммит."
+  },
+  "formulaVerification": {
+    "placesTested": 88,
+    "medianResidualUnits": 1.15,
+    "within1": 43,
+    "within3": 62,
+    "within8": 70,
+    "within20": 74,
+    "worst": [
+      {
+        "id": "elim",
+        "units": 111.87
+      },
+      {
+        "id": "mount-sinai",
+        "units": 110.06
+      },
+      {
+        "id": "marah",
+        "units": 98.64
+      },
+      {
+        "id": "rameses",
+        "units": 83.41
+      },
+      {
+        "id": "hovah",
+        "units": 76.45
+      },
+      {
+        "id": "aaron-mount",
+        "units": 60.23
+      }
+    ],
+    "worstNoteRu": "Все крупнейшие расхождения вне Левант-ядра — подтверждает генератор."
+  },
+  "myMethodLimitationRu": "Подгонка подобия изотропна по построению и структурно не способна обнаружить анизотропию (100 vs 120 ед./градус). Если бы вопрос стоял «изотропна ли проекция», мой метод ответил бы «да» и ошибся. Публикуется как ограничение метода.",
+  "leaveOneOut": {
+    "scaleMin": 0.9359,
+    "scaleMax": 0.9483,
+    "scaleSpreadPct": 1.32,
+    "rotationMin": -0.461,
+    "rotationMax": 0.148
+  },
+  "thresholdSensitivity": [
+    {
+      "onTarget": 2,
+      "missTop": [
+        3,
+        5,
+        10
+      ],
+      "hits": [
+        "emmaus"
+      ]
+    },
+    {
+      "onTarget": 3,
+      "missTop": [
+        3,
+        5,
+        10
+      ],
+      "hits": [
+        "emmaus"
+      ]
+    },
+    {
+      "onTarget": 4,
+      "missTop": [
+        3,
+        5,
+        10
+      ],
+      "hits": [
+        "emmaus"
+      ]
+    },
+    {
+      "onTarget": 5,
+      "missTop": [
+        3,
+        5
+      ],
+      "hits": [
+        "capernaum",
+        "emmaus",
+        "etham",
+        "sodom"
+      ]
+    },
+    {
+      "onTarget": 3,
+      "missTop": [
+        20
+      ],
+      "hits": []
+    }
+  ],
+  "thresholdNoteRu": "Пороги 3/5 объявлены до прогона и не менялись. При 3-4 ед. устойчив только emmaus. etham и sodom попадают в класс лишь при ослаблении до 5 ед.; capernaum — внутри шума генератора.",
+  "classification": {
+    "confirmedDiscrepancy": [
+      {
+        "id": "emmaus",
+        "marker": [
+          600,
+          793
+        ],
+        "decodesTo": {
+          "lat": 31.83833,
+          "lng": 34.99
+        },
+        "topScored": {
+          "label": "Qalunya",
+          "score": 338,
+          "residualUnits": 18.25
+        },
+        "actuallyOn": {
+          "label": "Emmaus Nicopolis",
+          "score": 240,
+          "status": "alternative",
+          "residualUnits": 0.13
+        },
+        "verdict": "CONFIRMED. Устойчиво при всех порогах; остаток на порядок ниже шума генератора (1.15 ед.).",
+        "nature": "Конфликт placements.levant и identifications[].score в одном файле.",
+        "minimalAction": "Владельцу определить текущее поле и привести второе в соответствие."
+      }
+    ],
+    "explainedException": [
+      {
+        "id": "sodom",
+        "topResidualUnits": 8.91,
+        "nearestResidualUnits": 4.14,
+        "nearest": "Numeira",
+        "nearestStatus": "rejected",
+        "why": "Топ-кандидат объявляет accuracyMeters 25000 (±25 км) — больше любого остатка. Место принципиально спорно.",
+        "verdict": "NOT A DEFECT. Артефакт спорной локализации; данные сами объявляют неопределённость."
+      },
+      {
+        "id": "etham",
+        "topResidualUnits": 30.37,
+        "nearestResidualUnits": 4.29,
+        "nearest": "Ismailia",
+        "nearestStatus": "rejected",
+        "why": "Станция Исхода; альтернативы разбросаны 20-114 ед., согласованной локализации нет.",
+        "verdict": "NOT A DEFECT. Артефакт спорной локализации."
+      }
+    ],
+    "uncertainty": [
+      {
+        "id": "capernaum",
+        "topResidualUnits": 5.34,
+        "nearestResidualUnits": 4.87,
+        "differenceUnits": 0.47,
+        "why": "Разница 0.47 ед. при шуме генератора 1.15 ед. — внутри шума.",
+        "verdict": "UNCERTAINTY. Объявлять расхождением нельзя."
+      }
+    ],
+    "notDefectsExtended": [
+      "mount-sinai",
+      "rameses",
+      "aaron-mount",
+      "plains-moab"
+    ],
+    "notDefectsNoteRu": "Те же протяжённые объекты и станции Исхода, объяснённые ранее типом. Расширять список не следует."
+  },
+  "productConsumers": {
+    "kmPerUnit": "karty/_engine/map-engine.js (distanceKm, линейка); audit/atlas-preview/atlas-reader.js",
+    "inverseTransformInRuntime": false,
+    "noteRu": "Формула существует в сообщении коммита, но не в рантайме. Факт о коде, не предположение о поведении UI."
+  },
+  "productHandoff": [
+    {
+      "priority": "P1",
+      "target": "emmaus",
+      "change": "Согласовать placements.levant с identifications[].score",
+      "confidence": "Высокая"
+    },
+    {
+      "priority": "P3",
+      "target": "coordinate-spaces.json",
+      "change": "Задокументировать генератор a885934f",
+      "confidence": "Средняя"
+    },
+    {
+      "priority": "-",
+      "target": "sodom/etham/capernaum",
+      "change": "НЕ передавать как дефекты",
+      "confidence": "Высокая"
+    }
+  ],
+  "notProposedChanges": [
+    "kmPerUnit",
+    "projection.type",
+    "ratings",
+    "score",
+    "status"
+  ],
+  "stopDiscovery": true,
+  "stopDiscoveryRu": "Внутри Левант-ядра остался один устойчивый случай. Дальнейшее дробление sodom/etham/capernaum требует семантики score/promotion, которую ведёт EMM-NOMOS. Уточнение возможно только полной историей Product."
+}
