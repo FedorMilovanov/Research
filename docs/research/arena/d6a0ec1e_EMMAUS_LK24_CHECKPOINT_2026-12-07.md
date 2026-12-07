@@ -199,4 +199,47 @@
 
 ---
 
-*Пакет написан в ветке `arena/d6a0ec1e-research` от a6a6d2f. Правки канонического досье и Product из этой ветки не выполнялись. Числа V7 — локальный расчёт, воспроизводится скриптом `python3 -` (haversine, параметры указаны в V7).*
+## 7. Addendum (тот же день, после первого push): два HOLD сужены/закрыты
+
+### V10. Метцгер, *Textual Commentary* ad Lk 24:13 — **текст заметки восстановлен** (HOLD-EV-1 сужен до «страница/издание»)
+
+Полный текст заметки в единой вторичной транскрипции (BibliaPlus, коммент. «A Textual Commentary On The Greek New Testament by Bruce M. Metzger», Luke 24:13; **B1 — транскрипция книги, не скан**; сверка с бумажным изданием и номер страницы → остаётся HOLD-EV-1):
+
+> **LUKE 24:13 ἑξήκοнτα {B}**
+> The variant reading ἑκατὸν ἑξήκοντα (א K\* Q P syrpal arm) seems to have arisen in connection with patristic identification of Emmaus with ‘Amwâs (mod. Nicopolis), about twenty-two Roman miles (176 stadia) from Jerusalem (**thus Eusebius, Jerome, Sozomen, though they do not mention the distance**). This, however, is too far for the travelers to have re-traversed that same evening (ver. Luke 24:33). The “seven” of ite is undoubtedly due to a scribal blunder.
+
+Независимая вторичная выписка (thetextofthegospels.com, 2018) дословно совпадает по ключевому фрагменту: Metzger considered this «too far for the travelers to have re-traversed that same evening».
+
+**Следствия:**
+- **V3 усилено:** сам Метцгер прямо пишет, что Евсевий/Иероним/Созомен **«не упоминают расстояние»** при отождествлении. Популярные C-утверждения («Eusebius recorded 160» / «Eusebius miscalculated per Metzger») **искажают** Метцгера: его тезис — гармонизация **scribes** под Никополь, а не число у Отцов. Атрибуция DriveThruHistory и FAQ emmaus-nicopolis.org6 — помечена как искажение (проверено против текста заметки).
+- **176 стадий / 22 римские мили** — расстояние Никополя у Метцгера; совпадает с расчётом PEF QS 1883 (V8: «rather 176 than 100 furlongs») — независимая числовая согласованность традиции.
+- Аппарат в заметке: ἑκατὸν ἑξήκοντα (א K\* Q P syrPal arm) + «seven» у ite = scribal blunder — согласуется с V1.
+- Отождествление ‘Amwâs = «mod. Nicopolis» у Метцгера — подтверждение цепочки традиции (V2).
+
+### V11. Wikidata Q165887 — **ПРОВЕРЕН** (HOLD-EV-7 закрыт)
+
+Прочитан элемент целиком (chunk 0–1):
+- **Label:** Emmaus; **description (en):** «village near Jerusalem where the risen Jesus appeared to two disciples (Luke 24); **its site is disputed**» (fr: «son emplacement est incertain»).
+- **instance of:** human settlement + ancient city; country: Palestine; present-day: Israel.
+- **coordinate location: 31°50′21.48″N 34°59′22.06″E = 31.8393, 34.989458** — координаты **Никополя/ʿAmwās** и ровно координата identification «Emmaus Nicopolis» в Product.
+- **P460 «said to be the same as» (полный список):** Emmaus Nicopolis (Q847246), Abu Ghosh (Q335023), Al-Qubayba, Jerusalem (Q6041947), Motza (Q2916387), **Horvat Eqed (Q20502583)**, **Kiryat Anavim (Q2916378)**.
+- **described by source:** Pauly–Wissowa («Ammaus 2»), Brockhaus–Efron, Bible Encyclopedia of Archimandrite Nicephorus, EB 1911; идентификаторы: BnF 12486393w, GND 4231880-4, LoC sh93005265, NLI J9U 987007532355405171, TDV İslam Ansiklopedisi «amvas».
+
+**Следствия для Product (наблюдение, без правок):** `sameAs: Q165887` указывает на элемент, чьи **координаты — Никополь** при `geo = Qalunya` в промошен-записи; сам элемент в description честно пишет «site is disputed», тогда как промошен `needsReview: false`. Список P460 шире identifications Product: отсутствуют **Horvat Eqed** и **Kiryat Anavim** (Kiryat Anavim ≈66 ст. — уже был C-лидом в D6; Horvat Eqed — новый лид, не проверен → в D6).
+
+### V4-уточнение. Hastings DNT — прямая выписка (снята неопределённость)
+
+Из прочитанного текста статьи Hastings DNT «Emmaus» (studylight, A3): «Josephus says (BJ vii.vi.6) that Vespasian established a colony of 800 Roman veterans on the lands which he gave them at a distance of **60 (v.l. 30) furlongs** from Jerusalem, at a place called Emmaus» — т.е. печатная традиция Hastings: основное «60», вариант «30». Там же verbatim-выводка Лагранжа (P. Lagrange, *Rev. Bibl.* 1896, pp. 87–92): «the original reading must have been ‘60 furlongs,’ and that ‘160’ is a correction meant to enable the Emmaus of St. Luke to be identified with that of 1 Maccabees»; и его аргумент πόλις (BJ ii.xx.4) vs κώμη (Лк). Статус: A3-транскрипция с локатором статьи; цитата Лагранжа — через Hastings (B1 для Лагранжа; первичка RB 1896 не читана → расширен HOLD-EV-9a).
+
+### Состояние HOLD после addendum
+
+| ID | Статус |
+|---|---|
+| HOLD-EV-1 (Метцгер) | **сужен:** текст заметки восстановлен (B1, двумя независимыми транскрипциями); открыто только «страница + сверка с изданием» для quoteSafe |
+| HOLD-EV-7 (Wikidata) | **закрыт** (V11) |
+| HOLD-EV-9a (добавлен) | Lagrange RB 1896:87–92 — первичка не читана (цитата через Hastings) |
+| прочие EV-2…6, 8, 9, 10 | без изменений, открыты |
+
+---
+
+*Пакет написан в ветке `arena/d6a0ec1e-research` от a6a6d2f. Правки канонического досье и Product из этой ветки не выполнялись. Числа V7 — локальный расчёт, воспроизводится скриптом `python3 -` (haversine, параметры указаны в V7). Addendum §7 — тот же день, тот же коммит-цепочка в PR #668.*
