@@ -17,6 +17,66 @@
   ],
   "product_audit": {
     "status": "CHECKED",
+    "declared_grid_audit": {
+      "declared_grid": {
+        "x0": 623.0,
+        "lon0": 35.22,
+        "kx": 100.0,
+        "y0": 800.0,
+        "lat0": 31.78,
+        "ky": 120.0
+      },
+      "declared_in": "Product commit a885934f (commit message), verified against all places",
+      "n_places_tested": 88,
+      "residual_units": {
+        "median": 1.15,
+        "p90": 30.37,
+        "max": 111.87
+      },
+      "within_3_units": "62/88",
+      "inverse_of_placements": {
+        "places_json": {
+          "placement": [
+            600,
+            793
+          ],
+          "decoded": {
+            "lat": 31.83833,
+            "lng": 34.99
+          },
+          "nearest_identification": {
+            "label": "Emmaus Nicopolis",
+            "residual_units": 0.13
+          }
+        },
+        "places_draft": {
+          "placement": [
+            615,
+            795
+          ],
+          "decoded": {
+            "lat": 31.82167,
+            "lng": 35.14
+          },
+          "nearest_identification": {
+            "label": "El Qubeibeh",
+            "residual_units": 2.21
+          }
+        }
+      }
+    },
+    "metric_comparison": {
+      "isotropic_kmPerUnit": {
+        "median_relative_error_pct": 2.2,
+        "p90_pct": 13.5,
+        "n": 77
+      },
+      "declared_grid_anisotropic": {
+        "median_relative_error_pct": 5.4,
+        "p90_pct": 21.8,
+        "n": 77
+      }
+    },
     "product_anchor_reported_by_caller": true,
     "place_record_status_counts": {},
     "jerusalem": {

@@ -30,6 +30,11 @@ import sys
 EARTH_R_KM = 6371.0088          # IUGG средний радиус
 STADION_M = 185.0               # олимпийский стадий; 1 стадий = 185 м
 JERUSALEM_PLACE_ID = "jerusalem"
+# Объявленная сетка проекции levant — Product commit a885934f (сообщение коммита):
+#   x = 623 + (lon - 35.22)*100 ;  y = 800 - (lat - 31.78)*120
+# Это калибровка ОТРИСОВКИ, а не карта: см. пакет §5.1a.
+GRID = {"x0": 623.0, "lon0": 35.22, "kx": 100.0,
+        "y0": 800.0, "lat0": 31.78, "ky": 120.0}
 TARGET_PLACE_ID = "emmaus"
 
 # Якоря, прочитанные в этом пакете (см. CANDIDATE-EVIDENCE-emmaus-hermeneia-2026-12-07.md §2)
@@ -52,6 +57,18 @@ def hav_km(a: dict, b: dict) -> float:
 
 def to_stadia(km: float) -> float:
     return km * 1000.0 / STADION_M
+
+
+def grid_forward(lat: float, lng: float) -> dict:
+    """levaнт-сетка Product: градусы -> единицы отрисовки."""
+    return {"x": GRID["x0"] + (lng - GRID["lon0"]) * GRID["kx"],
+            "y": GRID["y0"] - (lat - GRID["lat0"]) * GRID["ky"]}
+
+
+def grid_inverse(x: float, y: float) -> dict:
+    """Обратное преобразование, отсутствующее в корпусе Product."""
+    return {"lat": GRID["lat0"] + (GRID["y0"] - y) / GRID["ky"],
+            "lng": GRID["lon0"] + (x - GRID["x0"]) / GRID["kx"]}
 
 
 def solve_ls(A: list[list[float]], b: list[float]) -> list[float]:
@@ -280,8 +297,76 @@ def audit_product(product: str) -> dict:
             "closest_residual_units": round(scored[0][0], 1),
         }
 
+    # 6. объявленная сетка: проверка на всех местах + обратное преобразование
+    grid_err = []
+    for p_ in ref:
+        g = grid_forward(p_["lat"], p_["lng"])
+        grid_err.append(math.hypot(g["x"] - p_["x"], g["y"] - p_["y"]))
+    grid_err.sort()
+    grid_audit = {
+        "declared_grid": GRID,
+        "declared_in": "Product commit a885934f (commit message), verified against all places",
+        "n_places_tested": len(grid_err),
+        "residual_units": {
+            "median": round(statistics.median(grid_err), 2),
+            "p90": round(grid_err[int(0.9 * (len(grid_err) - 1))], 2),
+            "max": round(grid_err[-1], 2),
+        },
+        "within_3_units": f"{sum(1 for e in grid_err if e <= 3)}/{len(grid_err)}",
+        "inverse_of_placements": {},
+    }
+    if drawn:
+        grid_audit["inverse_of_placements"]["places_json"] = {
+            "placement": [drawn["x"], drawn["y"]],
+            "decoded": {k: round(v, 5) for k, v in grid_inverse(drawn["x"], drawn["y"]).items()},
+        }
+    dplace = levant_of(draft.get(TARGET_PLACE_ID) or {})
+    if dplace:
+        grid_audit["inverse_of_placements"]["places_draft"] = {
+            "placement": [dplace["x"], dplace["y"]],
+            "decoded": {k: round(v, 5) for k, v in grid_inverse(dplace["x"], dplace["y"]).items()},
+        }
+    # ближайший identification к каждой из двух точек
+    for key, pl in (("places_json", drawn), ("places_draft", dplace)):
+        if not pl:
+            continue
+        scored = sorted(
+            (math.hypot(grid_forward(c["lat"], c["lng"])["x"] - pl["x"],
+                        grid_forward(c["lat"], c["lng"])["y"] - pl["y"]), c["label"])
+            for c in cands if c["status"] != "not_in_product")
+        grid_audit["inverse_of_placements"][key]["nearest_identification"] = {
+            "label": scored[0][1], "residual_units": round(scored[0][0], 2)}
+
+    # 7. какая метрика точнее: изотропный 0.92 или объявленная сетка
+    metric_cmp = {}
+    if kmpu:
+        lev = [p_ for p_ in ref if p_["id"] != TARGET_PLACE_ID]
+        jr = next(({"lat": p_["lat"], "lng": p_["lng"], "x": p_["x"], "y": p_["y"]}
+                   for p_ in ref if p_["id"] == JERUSALEM_PLACE_ID), None)
+        if jr:
+            for label, fn in (
+                ("isotropic_kmPerUnit", lambda dx, dy: math.hypot(dx, dy) * kmpu),
+                ("declared_grid_anisotropic",
+                 lambda dx, dy: math.hypot(dx * 111.32 / GRID["kx"], dy * 110.57 / GRID["ky"])),
+            ):
+                errs = []
+                for p_ in lev:
+                    real = hav_km(jr, p_)
+                    if real <= 3:
+                        continue
+                    drawn_km = fn(p_["x"] - jr["x"], p_["y"] - jr["y"])
+                    errs.append(abs(drawn_km - real) / real * 100)
+                if errs:
+                    errs.sort()
+                    metric_cmp[label] = {
+                        "median_relative_error_pct": round(statistics.median(errs), 1),
+                        "p90_pct": round(errs[int(0.9 * (len(errs) - 1))], 1),
+                        "n": len(errs),
+                    }
     return {
         "status": "CHECKED",
+        "declared_grid_audit": grid_audit,
+        "metric_comparison": metric_cmp,
         "product_anchor_reported_by_caller": True,
         "place_record_status_counts": {},
         "jerusalem": {"geo": j_geo, "levant": j_place},
