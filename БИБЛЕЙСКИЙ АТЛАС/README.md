@@ -47,7 +47,7 @@
 | P1 | `ur` — [досье](GEO-DOSSIER-ur.md) | Tell el-Muqayyar и северная теория разведены |
 | P1 | `sodom` + `hammam` — [досье](GEO-DOSSIER-sodom.md) | южный и северный кандидаты; airburst не подаётся как факт |
 | P1 | `bethany-beyond-jordan` — [досье](GEO-DOSSIER-bethany-beyond-jordan.md) | Аль-Махтас и текстовый вопрос разведены |
-| P2 | `emmaus` — [досье](GEO-DOSSIER-emmaus.md) | четыре кандидата и развилка 60/160 стадий |
+| P2 | `emmaus` — [досье](GEO-DOSSIER-emmaus.md) | Qalunya `candidate`, Nicopolis `alternative`, El-Qubeibeh `minor`; развилка 60/160/7 стадий |
 | P2 | `cana` — [досье](GEO-DOSSIER-cana.md) | Хирбет-Кана / Кафр-Канна; остаётся Product data debt |
 | P2 | `mount-beatitudes` — [досье](GEO-DOSSIER-mount-beatitudes.md) | традиционная и альтернативная локализации разведены |
 | P0 active | `pihahiroth` — [досье](GEO-DOSSIER-pihahiroth.md) | owner-review, primary-source strengthening, locator and rights work |
