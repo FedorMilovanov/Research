@@ -16,8 +16,8 @@ import validate_product_handoff as core
 
 ROOT = Path(__file__).resolve().parents[1]
 HANDOFF = ROOT / "product_handoff"
-AUTHORITY_SHA = "0142430af8ba80f28e0fd9cde669d32611a1d2af"
-EXPECTED_AUTHORITY_DIGEST = "1f444991ecc2f180abdbe0f459148ba8dbf0a5045b1d8888e462683c78366c7d"
+AUTHORITY_SHA = "d253404ff0cdc857c25c42ce95e478550b2ac2f0"
+EXPECTED_AUTHORITY_DIGEST = "368df7da7f826df158c27774f48c4833b3565c1a9c650ce90fd684da7acae993"
 SCHEMA_VERSION = 2
 RELEASE_FORMAT_VERSION = 1
 EXPECTED_COUNTS = {
@@ -26,8 +26,8 @@ EXPECTED_COUNTS = {
     "chapter5": 72,
     "current_holds": 0,
     "competitive_candidates": 0,
-    "source_identity_records": 112,
-    "claim_source_inspection_edges": 282,
+    "source_identity_records": 117,
+    "claim_source_inspection_edges": 295,
 }
 EXPECTED_PROTOTYPE_DISPOSITIONS = {
     "SAFE": 26,

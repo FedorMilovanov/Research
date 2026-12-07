@@ -1,0 +1,51 @@
+{
+  "authority_digest_definition": "SHA-256 stable hash of the ordered 144 (candidate_id, effective_claim_digest) pairs derived from effective Research records.",
+  "authority_digest_sha256": "368df7da7f826df158c27774f48c4833b3565c1a9c650ce90fd684da7acae993",
+  "counts": {
+    "chapter4": 72,
+    "chapter5": 72,
+    "claim_source_inspection_edges": 295,
+    "competitive_candidates": 0,
+    "current_holds": 0,
+    "source_identity_records": 117,
+    "total": 144
+  },
+  "determinism": "TWO_INDEPENDENT_CANONICAL_GENERATOR_RUNS_BYTE_EQUIVALENT",
+  "generator": "1_PETER_BOT/scripts/build_product_handoff_release.py",
+  "immutable": true,
+  "payload_file_sha256": {
+    "chapter4-product-handoff.json": "a424578365cf5fc88d634a471e1502ae4aaa89e8af9ec53fd880ab05c887a631",
+    "chapter5-product-handoff.json": "c21306b92edca284c45f9155dc15224662261582cc3470de994f370b771b5d7c",
+    "claim-digests.json": "8a3af6c6ee7fbf029984933f7e921468f0e3f8be3a53f77f0c6c09df4d3f1c2b",
+    "claim-inspection-manifest.json": "89a39dc0f3df28bda5a9f92cfc0b6f42ecd1305ed82b18834d969d540f354345",
+    "claim-overclaim-blacklist.json": "476c9c2bd3d3c84bfda53941c7c0ad10b9a1c11dfb7d6c7fcbb029fcbbf066c0",
+    "claim-source-edge-ids.json": "ecb48359b00d8e1e26442555c9a828bfd2bdd78bf8e1fb4496d085181cb48ed8",
+    "integrity-summary.json": "00f1faa9a361a13c1b9a1fe430c93557c0b89f37b95d612a5f3b5c820dd0c419",
+    "prototype-audit.json": "1529fb6b77eadda8951ff9d4216196ae29a34e6b5d7298e6fed58bbc759921b8",
+    "ranking-audit.json": "6e72ef9459a9925186623f5404401e2c2bde996267800e86e0ba9fafb71c6db1",
+    "semantic-boundary-policy.json": "0f76f5abd221a998f290ddfe29f4e931edcfa61cf65ec691d065e9bad6cf79d0",
+    "source-identity-package.json": "55208ec4bc96b47a145eecba464c38ab3c65dd7ac508ad3c5a37daa07619f504"
+  },
+  "prototype_disposition_counts": {
+    "COURSE_POSITION_ONLY": 2,
+    "NEEDS_REWRITE": 19,
+    "NONCOMPETITIVE_ONLY": 12,
+    "REJECT_AS_PRODUCT_TEMPLATE": 5,
+    "SAFE": 26
+  },
+  "reference_drift_prototype_ids": [
+    "w3mcq_003",
+    "w3mcq_020",
+    "w3mcq_027",
+    "w3mcq_037",
+    "w3mcq_047"
+  ],
+  "release_format_version": 1,
+  "release_id": "368df7da7f826df158c27774f48c4833b3565c1a9c650ce90fd684da7acae993",
+  "release_path": "1_PETER_BOT/product_handoff/releases/368df7da7f826df158c27774f48c4833b3565c1a9c650ce90fd684da7acae993",
+  "release_payload_sha256": "89b20d90c87cba6ce8d8240fd3ed372a21dc40ae467d90d4a40fc67c211cbf81",
+  "research_authority_sha": "d253404ff0cdc857c25c42ce95e478550b2ac2f0",
+  "schema_version": 2,
+  "w3q_123_disposition": "NO_PRODUCT_RANKING_ADMISSION",
+  "whole_authority_sha256": "368df7da7f826df158c27774f48c4833b3565c1a9c650ce90fd684da7acae993"
+}

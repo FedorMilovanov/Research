@@ -1,0 +1,104 @@
+{
+  "authority_digest_sha256": "368df7da7f826df158c27774f48c4833b3565c1a9c650ce90fd684da7acae993",
+  "decoded_bundle_format": "tar+xz; sorted USTAR members; uid=gid=0; mtime=0; XZ preset=9",
+  "decoded_bundle_name": "handoff-release.tar.xz",
+  "decoded_bundle_sha256": "b329adbb9d39f89dfd2cb0c7338ad0108ea94afcc66ad6f0bd01476c12e55f59",
+  "deterministic_bundle_two_run_byte_equivalent": true,
+  "expanded_member_sha256": {
+    "chapter4-product-handoff.json": "a424578365cf5fc88d634a471e1502ae4aaa89e8af9ec53fd880ab05c887a631",
+    "chapter5-product-handoff.json": "c21306b92edca284c45f9155dc15224662261582cc3470de994f370b771b5d7c",
+    "claim-digests.json": "8a3af6c6ee7fbf029984933f7e921468f0e3f8be3a53f77f0c6c09df4d3f1c2b",
+    "claim-inspection-manifest.json": "89a39dc0f3df28bda5a9f92cfc0b6f42ecd1305ed82b18834d969d540f354345",
+    "claim-overclaim-blacklist.json": "476c9c2bd3d3c84bfda53941c7c0ad10b9a1c11dfb7d6c7fcbb029fcbbf066c0",
+    "claim-source-edge-ids.json": "ecb48359b00d8e1e26442555c9a828bfd2bdd78bf8e1fb4496d085181cb48ed8",
+    "integrity-summary.json": "00f1faa9a361a13c1b9a1fe430c93557c0b89f37b95d612a5f3b5c820dd0c419",
+    "prototype-audit.json": "1529fb6b77eadda8951ff9d4216196ae29a34e6b5d7298e6fed58bbc759921b8",
+    "ranking-audit.json": "6e72ef9459a9925186623f5404401e2c2bde996267800e86e0ba9fafb71c6db1",
+    "release-manifest.json": "2a7e76c7c68a85b28f4be6842c7ec0d69fd0390b8db5a7e60b08b6dad3d35f3a",
+    "semantic-boundary-policy.json": "0f76f5abd221a998f290ddfe29f4e931edcfa61cf65ec691d065e9bad6cf79d0",
+    "source-identity-package.json": "55208ec4bc96b47a145eecba464c38ab3c65dd7ac508ad3c5a37daa07619f504"
+  },
+  "immutable": true,
+  "member_count": 12,
+  "members": [
+    "chapter4-product-handoff.json",
+    "chapter5-product-handoff.json",
+    "claim-digests.json",
+    "claim-inspection-manifest.json",
+    "claim-overclaim-blacklist.json",
+    "claim-source-edge-ids.json",
+    "integrity-summary.json",
+    "prototype-audit.json",
+    "ranking-audit.json",
+    "release-manifest.json",
+    "semantic-boundary-policy.json",
+    "source-identity-package.json"
+  ],
+  "reconstruction": "Sort segment names, strip one trailing newline from each, concatenate ASCII base64, decode base64 to handoff-release.tar.xz, verify decoded_bundle_sha256, then extract tar.xz.",
+  "release_format_version": 1,
+  "release_path": "1_PETER_BOT/product_handoff/releases/368df7da7f826df158c27774f48c4833b3565c1a9c650ce90fd684da7acae993",
+  "release_payload_sha256": "89b20d90c87cba6ce8d8240fd3ed372a21dc40ae467d90d4a40fc67c211cbf81",
+  "research_authority_sha": "d253404ff0cdc857c25c42ce95e478550b2ac2f0",
+  "schema_version": 2,
+  "segment_count": 9,
+  "segment_round_trip_verified": true,
+  "segment_size_chars": 12000,
+  "segments": [
+    {
+      "base64_chars": 12000,
+      "bytes": 12001,
+      "name": "handoff-release.tar.xz.part-001.b64",
+      "sha256": "f66a403bef60f82dbd9fe367e4d3b3284a7270417e413a1a8f977365f9d10711"
+    },
+    {
+      "base64_chars": 12000,
+      "bytes": 12001,
+      "name": "handoff-release.tar.xz.part-002.b64",
+      "sha256": "e2dca67fe8389abd589f674f135ff909e765f9c95b3aa87fa0f7e4f87e1157e2"
+    },
+    {
+      "base64_chars": 12000,
+      "bytes": 12001,
+      "name": "handoff-release.tar.xz.part-003.b64",
+      "sha256": "1d588b16cb017a7e8c83f6abd73a5aa3508dff5362ea2d6ce7ebce5331d1dff5"
+    },
+    {
+      "base64_chars": 12000,
+      "bytes": 12001,
+      "name": "handoff-release.tar.xz.part-004.b64",
+      "sha256": "b7eb662fff553d0b46fe61681782e8b235658577d7aeb06f450083540cf1828c"
+    },
+    {
+      "base64_chars": 12000,
+      "bytes": 12001,
+      "name": "handoff-release.tar.xz.part-005.b64",
+      "sha256": "5b96b297e0de609138349121c30deb920b84f9b749e5a86a8819d43465015178"
+    },
+    {
+      "base64_chars": 12000,
+      "bytes": 12001,
+      "name": "handoff-release.tar.xz.part-006.b64",
+      "sha256": "34a291a0c406f51d2c9817637a45ddbe6920f7695f3615f4a83c685c1bf480e5"
+    },
+    {
+      "base64_chars": 12000,
+      "bytes": 12001,
+      "name": "handoff-release.tar.xz.part-007.b64",
+      "sha256": "7d4a616910ba1d1903a8ebbdfa839348ba41a197789f12e2b50ac70a58f33d40"
+    },
+    {
+      "base64_chars": 12000,
+      "bytes": 12001,
+      "name": "handoff-release.tar.xz.part-008.b64",
+      "sha256": "12a5633a3c54e313230ae09645ae57eee14eb22fa31bd8394f0646d5776743cf"
+    },
+    {
+      "base64_chars": 896,
+      "bytes": 897,
+      "name": "handoff-release.tar.xz.part-009.b64",
+      "sha256": "60404d4757facedf72249622e29c99d853e234cbdea63374c58ca4f6de0c46c1"
+    }
+  ],
+  "storage_encoding": "ordered-base64-segments",
+  "whole_authority_sha256": "368df7da7f826df158c27774f48c4833b3565c1a9c650ce90fd684da7acae993"
+}
