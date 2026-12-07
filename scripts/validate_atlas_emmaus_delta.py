@@ -216,9 +216,9 @@ require(
 findings = registry.get("productFindings")
 require(isinstance(findings, list) and bool(findings), "productFindings required")
 findings = findings if isinstance(findings, list) else []
-require(len(findings) == 4, "exactly four product findings required")
+require(len(findings) == 5, "exactly five product findings required")
 finding_ids = [f.get("id") for f in findings if isinstance(f, dict)]
-require(finding_ids == ["EM-P1", "EM-P2", "EM-P3", "EM-P4"], "finding ids drift")
+require(finding_ids == ["EM-P1", "EM-P2", "EM-P3", "EM-P4", "EM-P5"], "finding ids drift")
 for f in findings:
     if not isinstance(f, dict):
         errors.append("product finding must be an object")
@@ -242,6 +242,29 @@ require(
 require(
     any("No Product file was modified" in str(x) for x in (not_changed or [])),
     "the no-product-write statement must remain explicit",
+)
+
+# A wave that is allowed to correct Product must first be seen correcting itself.
+corrections = registry.get("selfCorrections")
+require(
+    isinstance(corrections, list) and bool(corrections),
+    "selfCorrections must document at least one own-error correction",
+)
+for index, row in enumerate(corrections or []):
+    if not isinstance(row, dict):
+        errors.append(f"selfCorrections[{index}]: object required")
+        continue
+    for field in ("subject", "whatWasWrong", "whyWrong", "howDetected", "supersededBy"):
+        require(
+            bool(str(row.get(field, "")).strip()),
+            f"selfCorrections[{index}]: {field} required",
+        )
+require(
+    any(
+        isinstance(f, dict) and f.get("id") == "EM-P5" and f.get("severity") == "T1_SYSTEMIC"
+        for f in findings
+    ),
+    "the systemic review-gate finding EM-P5 must remain stated",
 )
 
 # --- sources ---------------------------------------------------------------
@@ -327,6 +350,6 @@ if errors:
     raise SystemExit(1)
 
 print(
-    "Atlas Emmaus delta: PASS — 9 questions, 4 product findings, 8 sources, "
-    "3 open evidence/locator holds, 0 product writes, conclusion unchanged"
+    "Atlas Emmaus delta: PASS — 9 questions, 5 product findings, 8 sources, "
+    "2 self-correction records, 0 product writes, conclusion unchanged"
 )
