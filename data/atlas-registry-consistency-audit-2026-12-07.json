@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "authorityId": "ATLAS-REGISTRY-CONSISTENCY-AUDIT-2026-12-07",
-  "status": "READ_ONLY_SNAPSHOT_NOT_AUTHORITY_SUPERSEDED_IN_PART",
+  "status": "READ_ONLY_SNAPSHOT_NOT_AUTHORITY_V3",
   "authorityNote": "Read-only measurement snapshot of a Product checkout. Not a corpus authority, not a second source of truth. Reproducible with scripts/atlas_registry_consistency_audit.py.",
   "productHeadChecked": "e522af445ec4b6ca684ed920853a364c346ada03",
   "method": "Ratio of marker-implied great-circle distance to real top-identification distance, across all places with both a levant placement and a geographic identification. The median ratio calibrates the space; per-place normalised ratio exposes contradictions.",
@@ -228,5 +228,227 @@
       }
     ]
   },
-  "v2_interpretationRu": "Подгонка объясняет данные почти идеально: медианный остаток 2.03 км при σ=1.78 км, шкала 0.9406, поворот -0.23°. Альтернативная (неперевёрнутая) ориентация даёт медианный остаток 82.87 км и отвергается. Вывод: пространство levant — НЕ «legacy-artistic», а калиброванная проекция с точностью около 2 км; перевёрнутая ось y — свойство координатного пространства, которое обязано быть задокументировано, иначе любой внешний потребитель координат получит зеркальную карту."
+  "v2_interpretationRu": "Подгонка объясняет данные почти идеально: медианный остаток 2.03 км при σ=1.78 км, шкала 0.9406, поворот -0.23°. Альтернативная (неперевёрнутая) ориентация даёт медианный остаток 82.87 км и отвергается. Вывод: пространство levant — НЕ «legacy-artistic», а калиброванная проекция с точностью около 2 км; перевёрнутая ось y — свойство координатного пространства, которое обязано быть задокументировано, иначе любой внешний потребитель координат получит зеркальную карту.",
+  "v3_retractionsRu": [
+    {
+      "claim": "Ось y пространства levant перевёрнута -> дефект P0",
+      "status": "RETRACTED",
+      "why": "SVG user space имеет y вниз. Проверено по трём якорям base-geo.svg: Алеппо y=280 (36.20°), Раамсес y=880 (30.80°), Эцион-Гевер y=1040 (29.53°). Север на малом y — норма. Обратного преобразования x/y->lat/lng в Product-коде не найдено, поэтому сценарий «зеркальная карта у потребителя» не подтверждается."
+    },
+    {
+      "claim": "Пространство не legacy-artistic",
+      "status": "RETRACTED",
+      "why": "Подгонка подобия показывает поведение равномерного масштаба, но не доказывает геодезическую проекцию. Контракт projection.type остаётся в силе; я не вправе его отменять."
+    },
+    {
+      "claim": "kmPerUnit уточнить до 0.941",
+      "status": "WITHDRAWN",
+      "why": "Модельно-независимая проверка 3030 пар даёт 0.9316, IQR 0.921-0.950. Заявленный 0.92 лежит внутри IQR; изменения не требуется."
+    },
+    {
+      "claim": "aaron-mount и plains-moab — повышенные дефекты",
+      "status": "RETRACTED",
+      "why": "Остаток объясняется типом объекта: медиана у протяжённых (region/spring/camp/river) 18.99 км против 1.51 км у точечных. Это рассогласование «точка против протяжённости», а не смещённый маркер."
+    },
+    {
+      "claim": "bethany — дефект",
+      "status": "RETRACTED_PREVIOUSLY",
+      "why": "Остаток 2.33 км, z=1.3. Ложное срабатывание v1 из-за относительной метрики у места в 2.1 км от Иерусалима."
+    }
+  ],
+  "v3_robustness": {
+    "script": "scripts/atlas_placement_robustness.py",
+    "leaveOneOut": {
+      "scaleMin": 0.9359,
+      "scaleMax": 0.9483,
+      "scaleSpreadPct": 1.32,
+      "rotationMin": -0.461,
+      "rotationMax": 0.148
+    },
+    "typeStratification": {
+      "spring": {
+        "n": 4,
+        "medianKm": 45.79,
+        "maxKm": 102.21
+      },
+      "region": {
+        "n": 6,
+        "medianKm": 31.84,
+        "maxKm": 70.64
+      },
+      "camp": {
+        "n": 4,
+        "medianKm": 25.68,
+        "maxKm": 42.5
+      },
+      "river": {
+        "n": 1,
+        "medianKm": 20.84,
+        "maxKm": 20.84
+      },
+      "valley": {
+        "n": 1,
+        "medianKm": 6.3,
+        "maxKm": 6.3
+      },
+      "mountain": {
+        "n": 6,
+        "medianKm": 5.02,
+        "maxKm": 107.95
+      },
+      "lake": {
+        "n": 1,
+        "medianKm": 3.02,
+        "maxKm": 3.02
+      },
+      "structure": {
+        "n": 2,
+        "medianKm": 2.45,
+        "maxKm": 2.82
+      },
+      "city": {
+        "n": 55,
+        "medianKm": 1.48,
+        "maxKm": 77.21
+      },
+      "sanctuary": {
+        "n": 3,
+        "medianKm": 1.28,
+        "maxKm": 2.07
+      },
+      "garden": {
+        "n": 1,
+        "medianKm": 0.84,
+        "maxKm": 0.84
+      }
+    },
+    "pointsVsExtended": {
+      "points": {
+        "n": 62,
+        "medianKm": 1.51
+      },
+      "extended": {
+        "n": 22,
+        "medianKm": 18.99
+      }
+    },
+    "cleanSubset": {
+      "rule": "type in point-like AND not in contested itinerary",
+      "n": 60,
+      "medianKm": 1.14,
+      "robustSigmaKm": 0.75,
+      "top": [
+        {
+          "id": "emmaus",
+          "residual_km": 16.14,
+          "z": 20.0,
+          "type": "city",
+          "ids": 6
+        },
+        {
+          "id": "sodom",
+          "residual_km": 9.91,
+          "z": 11.7,
+          "type": "city",
+          "ids": 5
+        },
+        {
+          "id": "tarsus",
+          "residual_km": 7.74,
+          "z": 8.8,
+          "type": "city",
+          "ids": 1
+        },
+        {
+          "id": "ur",
+          "residual_km": 7.05,
+          "z": 7.9,
+          "type": "city",
+          "ids": 4
+        },
+        {
+          "id": "lachish",
+          "residual_km": 6.78,
+          "z": 7.5,
+          "type": "city",
+          "ids": 1
+        },
+        {
+          "id": "antioch",
+          "residual_km": 6.65,
+          "z": 7.3,
+          "type": "city",
+          "ids": 1
+        },
+        {
+          "id": "capernaum",
+          "residual_km": 5.0,
+          "z": 5.1,
+          "type": "city",
+          "ids": 2
+        },
+        {
+          "id": "babylon",
+          "residual_km": 4.22,
+          "z": 4.1,
+          "type": "city",
+          "ids": 1
+        },
+        {
+          "id": "alexandria",
+          "residual_km": 4.05,
+          "z": 3.9,
+          "type": "city",
+          "ids": 1
+        },
+        {
+          "id": "harran",
+          "residual_km": 3.25,
+          "z": 2.8,
+          "type": "city",
+          "ids": 1
+        }
+      ]
+    },
+    "pairwiseScale": {
+      "pairs": 3030,
+      "impliedKmPerUnit": 0.9316,
+      "kmPerUnitLow": 0.921,
+      "kmPerUnitHigh": 0.95,
+      "relativeIqrPct": 3.1
+    },
+    "distanceBands": [
+      {
+        "fromKm": 0,
+        "toKm": 50,
+        "n": 28,
+        "medianKm": 1.03,
+        "maxKm": 16.14
+      },
+      {
+        "fromKm": 50,
+        "toKm": 150,
+        "n": 21,
+        "medianKm": 1.11,
+        "maxKm": 9.91
+      },
+      {
+        "fromKm": 150,
+        "toKm": 400,
+        "n": 4,
+        "medianKm": 1.06,
+        "maxKm": 2.28
+      },
+      {
+        "fromKm": 400,
+        "toKm": null,
+        "n": 7,
+        "medianKm": 4.22,
+        "maxKm": 7.74
+      }
+    ],
+    "verdictOnKmPerUnit": "model-free pairwise check: 3030 pairs give 0.9316 (IQR 0.921-0.95). The space behaves as a uniform scale to 3.1%, so kmPerUnit is usable as a ruler. Declared 0.92 lies inside the IQR. No change is proposed here."
+  },
+  "v3_interpretationRu": "После отделения протяжённых объектов и исключения спорных станций Исхода остаётся 60 точечных мест с медианой 1.14 км и σ=0.75 км. Emmaus — 16.14 км, z=20.0, в 11 раз выше медианы своего типа. Это единственная аномалия отдельного места, устоявшая под тремя независимыми методами и четырьмя фильтрами. Остаток не зависит от расстояния до ядра карты (corr=+0.33, медиана по полосам 1.03-1.11 км до 400 км), поэтому списать 16 км на край карты нельзя. Подгонка устойчива: leave-one-out разброс масштаба 1.32%. Проверка линейки без модели: 3030 пар дают kmPerUnit 0.9316, IQR 0.921-0.950, ширина 3.1% — заявленный 0.92 внутри. Ничего в Product не меняется.",
+  "v3_productConsumersRu": "kmPerUnit читается karty/_engine/map-engine.js (distanceKm, линейка) и audit/atlas-preview/atlas-reader.js. Обратного преобразования x/y -> lat/lng в коде не найдено, что согласуется с контрактом legacy-artistic."
 }
