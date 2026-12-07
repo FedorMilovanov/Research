@@ -1,13 +1,13 @@
 {
-  "authority_digest_sha256": "368df7da7f826df158c27774f48c4833b3565c1a9c650ce90fd684da7acae993",
-  "bundle_index_path": "releases/368df7da7f826df158c27774f48c4833b3565c1a9c650ce90fd684da7acae993/bundle-index.json",
-  "decoded_bundle_sha256": "b329adbb9d39f89dfd2cb0c7338ad0108ea94afcc66ad6f0bd01476c12e55f59",
+  "authority_digest_sha256": "6b8f1f9782a3e8a53ffc9db08c6645512f51d82f4d89acb7713fcd1a31ac3386",
+  "bundle_index_path": "releases/6b8f1f9782a3e8a53ffc9db08c6645512f51d82f4d89acb7713fcd1a31ac3386/bundle-index.json",
+  "decoded_bundle_sha256": "72ad631e5b5a1fc4c3a55b5aece00ffeaaa733a58f79828397c7ece7e881bbb4",
   "immutable_release": true,
   "ranking_disposition_w3q_123": "NO_PRODUCT_RANKING_ADMISSION",
   "release_format_version": 1,
-  "release_path": "releases/368df7da7f826df158c27774f48c4833b3565c1a9c650ce90fd684da7acae993",
-  "research_authority_sha": "d253404ff0cdc857c25c42ce95e478550b2ac2f0",
+  "release_path": "releases/6b8f1f9782a3e8a53ffc9db08c6645512f51d82f4d89acb7713fcd1a31ac3386",
+  "research_authority_sha": "03b34d61c623a2882631feadd866f3425848a1eb",
   "schema_version": 2,
   "storage_encoding": "ordered-base64-segments",
-  "whole_authority_sha256": "368df7da7f826df158c27774f48c4833b3565c1a9c650ce90fd684da7acae993"
+  "whole_authority_sha256": "6b8f1f9782a3e8a53ffc9db08c6645512f51d82f4d89acb7713fcd1a31ac3386"
 }
