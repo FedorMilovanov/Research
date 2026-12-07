@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "authorityId": "ATLAS-EMMAUS-TEXTUAL-GEOGRAPHY-CORRECTION-2026-12-07",
+  "status": "CANDIDATE_DELTA_DOSSIER_STILL_OPEN_CONCLUSION_UNCHANGED",
+  "generatedAt": "2026-12-07",
+  "placeId": "emmaus",
+  "canonicalNameRu": "Эммаус",
+  "researchBase": "a6a6d2fb055557e3d0c4ada0ceffd55bed95b0c2",
+  "productReadAnchor": "e522af445ec4b6ca684ed920853a364c346ada03",
+  "ownerScope": "БИБЛЕЙСКИЙ АТЛАС/GEO-DOSSIER-emmaus.md (no other writer on this path observed 2026-12-07)",
+  "conclusionStatus": "UNCHANGED_NO_CONSENSUS_NO_SINGLE_CANDIDATE_IS_FORCED",
+  "directQuotesApproved": false,
+  "productWrites": 0,
+  "questions": [
+    {
+      "id": "EM-Q1",
+      "status": "CLOSED",
+      "claim": "The manuscript tradition of Luke 24:13 carries at least three numeric readings, not two: sixty stadia, one hundred sixty stadia, and seven stadia.",
+      "locators": [
+        "Luke 24:13"
+      ],
+      "finding": "The dossier presents the fork as binary (60 vs 160). The third reading, seven stadia, is carried by the Old Latin Codex Palatinus (it-e) and is treated in the specialised literature as a Latin conversion of the Greek measurement rather than a scribal blunder.",
+      "correctionType": "COMPLETION_NOT_ERROR"
+    },
+    {
+      "id": "EM-Q2",
+      "status": "CLOSED",
+      "claim": "The reading 160 is not a scribal innovation propagated from Eusebius of Caesarea; it is attested before him and has a documented interpretive motive.",
+      "locators": [
+        "Luke 24:13",
+        "Eusebius, Onomasticon (Emmaus entry)"
+      ],
+      "finding": "Marginal notes carried in minuscules 34 and 194 ascribe the 160 reading to Origen. If that attribution is sound, the reading has a third-century antecedent, and the causal arrow runs from an antecedent site identification to the text, not from Eusebius to the text. The attribution is report-level in this wave and stays under EVIDENCE_HOLD.",
+      "correctionType": "CAUSAL_DIRECTION_OF_THE_SAME_FACTS"
+    },
+    {
+      "id": "EM-Q3",
+      "status": "CLOSED",
+      "claim": "The direction of scribal change is not established in either direction; the dossier's framing that 160 is suspect because it is a minority reading is weaker than the framing that both directions are attested.",
+      "locators": [
+        "Luke 24:13"
+      ],
+      "finding": "Two opposite hypotheses are each internally coherent: (a) haplography of the initial letter of hekaton before hexekonta produced 60 from 160; (b) deliberate conformation of 60 to the Nicopolis distance produced 160. The checked apparatus report also indicates partially erased hekaton in Codex Cyprius (017) and a corrector deleting hekaton in Codex N (022), and an independent claim that Vaticanus' first hand read 160. Those do not agree with each other and none was verified against a facsimile here.",
+      "correctionType": "EVIDENCE_OVERCLAIM_REDUCED"
+    },
+    {
+      "id": "EM-Q4",
+      "status": "CLOSED",
+      "claim": "Eusebius' Onomasticon entry for Emmaus identifies the site with Nicopolis but supplies no distance; no distance figure can be cited to Eusebius or to Jerome's translation of the Onomasticon.",
+      "locators": [
+        "Eusebius, Onomasticon, Section E, Gospels, entry Emmaous",
+        "Jerome, Onomasticon (Latin)"
+      ],
+      "finding": "Checked English translation of the entry reads: home of Cleopas, now Nicopolis, a famous city of Palestine. No stadion figure. Any statement attributing a 160-stadion figure to the Onomasticon entry is unsupported by that entry.",
+      "correctionType": "GUARD_AGAINST_EXTERNAL_OVERCLAIM"
+    },
+    {
+      "id": "EM-Q5",
+      "status": "CLOSED",
+      "claim": "Josephus supplies two distinct Emmaus entries with different distances, and the short-distance entry is the one whose distance and settlement type match Lucan usage.",
+      "locators": [
+        "Josephus, Bellum Judaicum 3.54-56",
+        "Josephus, Bellum Judaicum 7.216-218"
+      ],
+      "finding": "At BJ 3.55 Ammaus is listed inside the toparchy roster of Judea. At BJ 7.217-218 a chorion called Ammaous, thirty stadia from Jerusalem, is granted to eight hundred discharged veterans. The 7.217 Greek of the Niese text reads triakonta (thirty), not hexekonta. Luke calls the place a kome, a village; BJ 7.217 calls the settlement a chorion, which is closer to kome than to a toparchy capital.",
+      "correctionType": "PRIMARY_LOCATOR_ADDED"
+    },
+    {
+      "id": "EM-Q6",
+      "status": "BOUNDARY_CLOSED",
+      "claim": "The Josephus 7.217 distance is contested at the level of the Latin and Greek witness families, and the direction of that contest is the reverse of the one the dossier implies.",
+      "locators": [
+        "Josephus, Bellum Judaicum 7.217",
+        "Niese apparatus (not read)"
+      ],
+      "finding": "The claim that the older Latin witnesses name the place Amassa or Amassada rather than Ammaous, and that Greek witnesses read sixty in some copies, comes from the Nicopolis site's own apologetic FAQ and was NOT verified against Niese's apparatus in this wave. It is recorded as B1 with LINK_ONLY access. It matters because it undercuts the Motza identification as well as supporting it: if the Latin witness stream does not read Ammaous at 7.217, the name tradition for Motza is itself thinner than the dossier assumes.",
+      "correctionType": "TWO_SIDED_RISK_RECORDED"
+    },
+    {
+      "id": "EM-Q7",
+      "status": "BOUNDARY_CLOSED",
+      "claim": "The dossier's 'thirty is not sixty unless doubling' objection is not the strongest available objection to the Motza hypothesis, and the strongest available objection should be stated instead.",
+      "locators": [
+        "Luke 24:13",
+        "Josephus, Bellum Judaicum 7.217-218"
+      ],
+      "finding": "Two stronger objections exist. First, the round-trip reading makes Luke's clause absurd: the text says the village lay sixty stadia from Jerusalem, and if Muza's own 192-metre stadion is used the true figure near Qalunya is about 36 stadia, not 30. Second, the name identification rests on a chain of transliterations that specialists describe as difficult; the Septuagint of Josh 18:26 renders ha-Motsa as Amosa in Alexandrinus and Amoke in Vaticanus, not as Ammaous.",
+      "correctionType": "ARGUMENT_STRENGTH_REPLACED"
+    },
+    {
+      "id": "EM-Q8",
+      "status": "BOUNDARY_CLOSED",
+      "claim": "The one-day-travel feasibility constraint used against Nicopolis is weaker than the dossier treats it, and the strongest argument against Nicopolis is a different one.",
+      "locators": [
+        "Luke 24:13",
+        "Luke 24:33-35",
+        "Josephus, Bellum Judaicum 3.55"
+      ],
+      "finding": "Feasibility is a soft argument: a round trip to Nicopolis is about 48 km, which is arduous but not impossible, and feasibility arguments in this debate are routinely reversible. The strong argument is that Josephus places the named Ammaus of the Judean toparchy at the Ayalon end, that a toparchy capital is not a kome, and that the 160 reading stands or falls with the Nicopolis identification it was conformed to.",
+      "correctionType": "ARGUMENT_STRENGTH_REPLACED"
+    },
+    {
+      "id": "EM-Q9",
+      "status": "CLOSED",
+      "claim": "The dossier's selection of Emmaus-Nicopolis as the single map point contradicts the dossier's own stated reasons and the Product contract it cites.",
+      "locators": [
+        "БИБЛЕЙСКИЙ АТЛАС/GEO-DOSSIER-emmaus.md",
+        "БИБЛЕЙСКИЙ АТЛАС/README.md",
+        "data/repository-evidence-policy-v2.json"
+      ],
+      "finding": "The dossier states that no consensus exists, that each candidate's displayed weight is minor or alternative, and that the Atlas contract forbids a single confident point where none is warranted. It then designates one candidate as the point anyway, justified by continuous tradition. Continuous tradition is a continuity-of-veneration argument, not a geographical-identification argument, and it is precisely the tradition that generated the 160 reading it depends on.",
+      "correctionType": "INTERNAL_CONTRADICTION"
+    }
+  ],
+  "productFindings": [
+    {
+      "id": "EM-P1",
+      "severity": "T1_CONTRADICTION",
+      "object": "data/atlas/places/emmaus.json",
+      "field": "identifications[]",
+      "currentState": "Qalunya status=candidate score=338; Emmaus Nicopolis status=alternative score=240; El Qubeibeh status=minor score=60; Artas, Khirbet Khamasa, Abu Ghosh status=rejected",
+      "finding": "The committed dossier designates Emmaus-Nicopolis as the map point and designates El-Qubeibeh as the candidate that fits the sixty-stadion reading exactly. The registry ranks them the other way round and rejects Abu Ghosh outright while the dossier lists it as the Roman-garrison minor candidate. Research and Product are not describing the same identification set.",
+      "proposedChange": "Reconcile the registry against the dossier before rendering a point, or render no point.",
+      "confidence": "HIGH",
+      "hold": "PUBLICATION_HOLD"
+    },
+    {
+      "id": "EM-P2",
+      "severity": "T2_FIELD_INCOHERENCE",
+      "object": "data/atlas/places/emmaus.json",
+      "field": "geo vs placements.levant",
+      "currentState": "geo = 31.79289,35.16419 (Qalunya) while placements.levant = 600,793 versus Jerusalem 623,800",
+      "finding": "By the record's own geodesic the Qalunya point is 6.86 km from Jerusalem. The drawn separation is 24.04 viewBox units, which at the declared kmPerUnit of 0.92 is 22.1 km and which matches the Nicopolis distance of 24.2 km. The contract states that placements are generated from coordinates and that reverse mapping is undefined for this artistic family, so this is recorded as a placement-coherence defect rather than as a measured error. The practical consequence is that the map cannot distinguish any of the four candidates at this separation.",
+      "proposedChange": "Do not render a single point; if the existing placement is retained for continuity, it must not be read as a distance claim.",
+      "confidence": "HIGH_FOR_INCOHERENCE_MEDIUM_FOR_CAUSE",
+      "hold": "PUBLICATION_HOLD"
+    },
+    {
+      "id": "EM-P3",
+      "severity": "T2_REVIEW_STATE",
+      "object": "data/atlas/review-decisions.json",
+      "field": "needsReview / exceptions",
+      "currentState": "place file has needsReview=false; there is no emmaus entry in curatedConfirm.exceptions, dossierConfirmed or confirmedMerges",
+      "finding": "The repository's own stated rule is that places with more than one identification require a decision row or stay needsReview:true. Emmaus carries six identifications and has no decision row. Its review state is therefore inconsistent with the rule that the repository publishes, and the dossier never signed it off.",
+      "proposedChange": "Add an explicit exceptions row for emmaus referring to this dossier, or return needsReview to true.",
+      "confidence": "HIGH",
+      "hold": "PUBLICATION_HOLD"
+    },
+    {
+      "id": "EM-P4",
+      "severity": "T2_CLASS_DRIFT",
+      "object": "data/atlas/places/emmaus.json",
+      "field": "identifications[].sources[].level",
+      "currentState": "every identification carries level=B",
+      "finding": "research/БИБЛЕЙСКИЙ АТЛАС/README.md supersedes the historical Level A/B/C/C-HOLD notation with the evidence classes A1/A2/A3/B1/C/D and states that the old Level notation is not used. One field cannot carry both a level and a class. Emitted place files still use level.",
+      "proposedChange": "Do not introduce A1/A2/A3 values into a field declared as level; decide the mapping in the owning Product lane and state which axis the field carries.",
+      "confidence": "MEDIUM_HIGH",
+      "hold": "PUBLICATION_HOLD"
+    }
+  ],
+  "productNotChanged": [
+    "OpenBible scores and the identification set are NOT re-scored by this research; no new weight model is proposed.",
+    "The dossier conclusion that no single authoritative point exists is unchanged.",
+    "No Product file was modified by this wave."
+  ],
+  "sources": [
+    {
+      "id": "EM-S01",
+      "class": "A1",
+      "object": "Josephus, Bellum Judaicum 7.216-218, critical text of B. Niese (Berlin 1890s)",
+      "url": "http://www.poesialatina.it/_ns/Greek/testi/Flavius_Josephus/Bellum_Judaicum07.html",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "locators": [
+        "BJ 7.216",
+        "BJ 7.217",
+        "BJ 7.218"
+      ],
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "use": "Establishes the Greek reading statdious triakonta at 7.217 and the word chorion at 7.217. Read directly in this wave.",
+      "quotable": false
+    },
+    {
+      "id": "EM-S02",
+      "class": "A1",
+      "object": "Josephus, Bellum Judaicum 3.54-56, same critical text",
+      "url": "http://www.poesialatina.it/_ns/Greek/testi/Flavius_Josephus/Bellum_Judaicum03.html",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "locators": [
+        "BJ 3.54",
+        "BJ 3.55",
+        "BJ 3.56"
+      ],
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "use": "Establishes Ammaus as one of the eleven toparchies of Judea. Read directly in this wave.",
+      "quotable": false
+    },
+    {
+      "id": "EM-S03",
+      "class": "B1",
+      "object": "Eusebius of Caesarea, Onomasticon, trans. C. Umhau Wolf (1971), Section E, Gospels, entry Emmaous",
+      "url": "https://www.tertullian.org/fathers/eusebius_onomasticon_02_trans.htm",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "locators": [
+        "Onomasticon, Section E, THE GOSPELS, Emmaous",
+        "Wolf entry number 457"
+      ],
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "use": "Establishes that the entry names Nicopolis and carries no distance figure. The underlying Greek (Klostermann, GCS 3.1 p.90 ll.15-17) was not opened; the translation is B1 evidence for the Greek.",
+      "quotable": false
+    },
+    {
+      "id": "EM-S04",
+      "class": "B1",
+      "object": "S. Reece, 'Seven Stades to Emmaus', New Testament Studies 48.2 (2002) 262-266, DOI 10.1017/S0028688502000188",
+      "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/seven-stades-to-emmaus/A80A34928505C35AE27021BE7FD456D9",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "COARSE_LOCATOR_ONLY",
+      "locators": [
+        "NTS 48.2 (2002) 262-266"
+      ],
+      "rightsState": "PERMISSION_REQUIRED",
+      "publicationState": "REFERENCE",
+      "use": "Establishes the existence and treatment of the seven-stadia reading in it-e (Trent, Castello del Buonconsiglio, olim Vienna ONB 1185). Only the abstract and a library copy description were seen; the article body was not read. LOCATOR_HOLD on page-level citation.",
+      "quotable": false
+    },
+    {
+      "id": "EM-S05",
+      "class": "B1",
+      "object": "Apparatus report for Luke 24:13 as transcribed from UBS4/NA27 in a specialist blog with manuscript-level detail",
+      "url": "https://www.thetextofthegospels.com/2018/08/luke-2413-do-you-know-way-to-emmaus.html",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "COARSE_LOCATOR_ONLY",
+      "locators": [
+        "transcription of UBS4 apparatus at Luke 24:13"
+      ],
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "use": "Sole route in this wave to the specific witness lists, to the minuscule 34 and 194 marginal attribution to Origen, and to the erasure claims in 017 and 022. Consolidates three claims; single-route sourcing is a weakness, recorded as EVIDENCE_HOLD.",
+      "quotable": false
+    },
+    {
+      "id": "EM-S06",
+      "class": "B1",
+      "object": "Emmaus-Nicopolis project, FAQ 3, with transcribed Greek of BJ 7.217 and citation of John Mauropous, Letter 117 (1050)",
+      "url": "https://www.emmaus-nicopolis.org/english/frequently-asked-questions/question3",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "locators": [
+        "FAQ 3, paragraph on John Mauropous",
+        "Bollig and De Lagarde edition of Codex Vaticanus Graecus 676, p.63"
+      ],
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "BLOCKED",
+      "use": "Source of the Amassa/Amassada Latin-witness claim and of the Mauropous testimony. The page is an advocacy document for the Nicopolis identification and is treated as B1 with adverse interest noted. Its own citation is to a 1882 edition that was not opened.",
+      "quotable": false,
+      "adverseInterest": true
+    },
+    {
+      "id": "EM-S07",
+      "class": "C",
+      "object": "D. Bivin, 'A Farewell to the Emmaus Road', Jerusalem Perspective",
+      "url": "https://www.jerusalemperspective.com/16208/",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "COARSE_LOCATOR_ONLY",
+      "locators": [
+        "article body, notes on Josh 18:26 LXX and on Fischer-Isaac-Roll"
+      ],
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "use": "Supplies the LXX renderings of ha-Motsa in Josh 18:26 (Amosa in Alexandrinus, Amoke in Vaticanus) and the standing of the Motza name chain. Popular-scholarly venue, adverse interest in favour of Motza; used only for the LXX datum, which is independently checkable.",
+      "quotable": false,
+      "adverseInterest": true
+    },
+    {
+      "id": "EM-S08",
+      "class": "C",
+      "object": "Lexical apparatus for Hebrew Motsah (H4681), reporting the LXX variants",
+      "url": "https://biblehub.com/strongs/new/hebrew/4681.htm",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "COARSE_LOCATOR_ONLY",
+      "locators": [
+        "BDB entry for Motsah"
+      ],
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "use": "Independent second route to the LXX reading of Josh 18:26 (Amoke / Amosa / Massa in Lucian). Not a critical edition; the Göttingen Septuagint volume was not consulted.",
+      "quotable": false
+    }
+  ],
+  "holds": [
+    {
+      "type": "EVIDENCE_HOLD",
+      "id": "EM-H1",
+      "subject": "Codex Sinaiticus reading at Luke 24:13",
+      "reason": "codexsinaiticus.org failed at TLS from this environment (SSL_ERROR_SYSCALL) on two attempts. The transcribed text was seen in secondary sources only.",
+      "nextRoute": "Open the codexsinaiticus.org facsimile for Book 35, chapter 24, verse 13, right-hand page, and record the exact line."
+    },
+    {
+      "type": "EVIDENCE_HOLD",
+      "id": "EM-H2",
+      "subject": "Codex Vaticanus reading and its corrections at Luke 24:13",
+      "reason": "Two mutually incompatible third-party descriptions were encountered: one places B among witnesses for 60 including the first hand, another reports an uncorrected 160. Neither was checked at digi.vatlib.it.",
+      "nextRoute": "Open MSS Vat.gr.1209 at the Luke 24 folio and read the first hand and corrections separately."
+    },
+    {
+      "type": "EVIDENCE_HOLD",
+      "id": "EM-H3",
+      "subject": "Minuscules 34 and 194 marginal attribution to Origen",
+      "reason": "Reached only through one specialist blog transcribing the note.",
+      "nextRoute": "Check the INTF manuscript workspace or a facsimile of the folio cited (194, fol. 188v)."
+    },
+    {
+      "type": "LOCATOR_HOLD",
+      "id": "EM-H4",
+      "subject": "Reece 2002 page-level argument",
+      "reason": "Article paywalled at Cambridge Core; only abstract and repository description reached.",
+      "nextRoute": "Interlibrary or author copy of NTS 48.2, pp.262-266."
+    },
+    {
+      "type": "EVIDENCE_HOLD",
+      "id": "EM-H5",
+      "subject": "Niese apparatus for Bellum Judaicum 7.217",
+      "reason": "The apparatus criticus was not read; the Amassa/Amassada claim comes from an advocacy site.",
+      "nextRoute": "Read Niese vol. 6 apparatus at BJ 7.217, or the Loeb apparatus."
+    },
+    {
+      "type": "RIGHTS_HOLD",
+      "id": "EM-H6",
+      "subject": "Nakdimon excavation report (Emmaus-Qalunya) and Hirschfeld publications on Khirbet al-Maqatir",
+      "reason": "The Khirbet al-Maqatir line was NOT added to this package because the excavation reports were not read in this wave; no uncited claim about them is made here.",
+      "nextRoute": "Acquire the Khirbet al-Maqatir preliminary reports and the Nakdimon report before any candidate-table edit."
+    }
+  ],
+  "readerCaveatDraft": "Эммаус Евангелия от Луки не имеет признанной локализации. Древняя рукописная традиция даёт расстояние от Иерусалима в трёх видах — 60, 160 и 7 стадиев, — и ни один из современных кандидатов не подтверждён прямым археологическим или эпиграфическим отождествлением. Карта не должна указывать единственный пункт.",
+  "forbiddenClaims": [
+    "Установлено, где именно находился Эммаус Евангелия от Луки.",
+    "Никополь отождествлён с Эммаусом Луки на основании прямого свидетельства.",
+    "Чтение 160 стадиев возникло у Евсевия.",
+    "Иосиф Флавий называет расстояние до Эммауса в 60 стадиев.",
+    "Кодекс Ватиканский в первоначальном виде содержал 160 стадиев.",
+    "Моца отождествляется с Эммаусом Луки надёжно.",
+    "Эль-Кубейбе — бесспорная локализация.",
+    "Археология установила место дома Клеопы."
+  ],
+  "nextVerifiableAction": "Readback of the three manuscript witnesses under EM-H1, EM-H2 and EM-H3, then a candidate-table rebuild that carries per-candidate witness support and per-candidate weakness instead of a single 'За/Против' pair."
+}
