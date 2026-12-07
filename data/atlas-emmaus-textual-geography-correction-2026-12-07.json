@@ -30,7 +30,7 @@
         "Luke 24:13",
         "Eusebius, Onomasticon (Emmaus entry)"
       ],
-      "finding": "Marginal notes carried in minuscules 34 and 194 ascribe the 160 reading to Origen. If that attribution is sound, the reading has a third-century antecedent, and the causal arrow runs from an antecedent site identification to the text, not from Eusebius to the text. The attribution is report-level in this wave and stays under EVIDENCE_HOLD.",
+      "finding": "CORRECTED ATTRIBUTION. The finding stands but is NOT new. Marecek 2015, p.128 n.39 cites M.-J. Lagrange, 'Origene, la critique textuelle et la tradition topographique', Revue biblique 4 (1895) 87-92, for exactly this proposal: that the 60->160 correction may be Origen's work, Origen having visited Emmaus/Nicopolis. Marecek states the causal direction as established rather than merely possible. This wave reached the same conclusion independently and then found it pre-empted by 130 years; it is recorded as a CONFIRMATION of Lagrange, not as a new discovery. The minuscule 34/194 marginal attribution to Origen remains EVIDENCE_HOLD, but the scholarly position no longer depends on it.",
       "correctionType": "CAUSAL_DIRECTION_OF_THE_SAME_FACTS"
     },
     {
@@ -96,7 +96,7 @@
         "Luke 24:33-35",
         "Josephus, Bellum Judaicum 3.55"
       ],
-      "finding": "Feasibility is a soft argument: a round trip to Nicopolis is about 48 km, which is arduous but not impossible, and feasibility arguments in this debate are routinely reversible. The strong argument is that Josephus places the named Ammaus of the Judean toparchy at the Ayalon end, that a toparchy capital is not a kome, and that the 160 reading stands or falls with the Nicopolis identification it was conformed to.",
+      "finding": "PARTIALLY RETRACTED 2026-12-07. The original finding used two arguments: (a) one-day travel feasibility is a soft argument; (b) a toparchy capital is not a kome, so Nicopolis fails Luke's word. Argument (a) stands. Argument (b) is REFUTED by Marecek 2015, p.126 n.32, following Schuler 1998 p.25: in constitutional-legal usage kome denotes the SUBORDINATE STATUS of a settlement and says nothing about its size or character, and polis in the Roman period cannot be equated with 'city'. The word kome therefore provides no discriminating criterion at all, in either direction. What remains as the real difficulty for Nicopolis is distance, and Marecek adds a witness this wave did not have: Hesychius of Jerusalem (c. 440) was already aware that Nicopolis lay too far from Jerusalem to be Luke's Emmaus.",
       "correctionType": "ARGUMENT_STRENGTH_REPLACED"
     },
     {
@@ -110,6 +110,39 @@
       ],
       "finding": "The dossier states that no consensus exists, that each candidate's displayed weight is minor or alternative, and that the Atlas contract forbids a single confident point where none is warranted. It then designates one candidate as the point anyway, justified by continuous tradition. Continuous tradition is a continuity-of-veneration argument, not a geographical-identification argument, and it is precisely the tradition that generated the 160 reading it depends on.",
       "correctionType": "INTERNAL_CONTRADICTION"
+    },
+    {
+      "id": "EM-Q10",
+      "status": "CLOSED",
+      "claim": "The negative constraint on kome/polis is symmetric and cancels out as a locating criterion.",
+      "locators": [
+        "Luke 24:13",
+        "Josephus, Bellum Judaicum 7.217"
+      ],
+      "finding": "Marecek 2015 p.126 n.32 (after Schuler 1998 p.25): kome is a status term for a subordinate settlement, and Roman-era polis is not the modern 'city'. BJ 7.217 calls the short-distance Emmaus a chorion, not a kome, so the settlement-type argument cannot be used to prefer Motza either. Recorded because this wave's earlier draft leaned on the same invalid inference from the other side.",
+      "correctionType": "TWO_SIDED_RISK_RECORDED"
+    },
+    {
+      "id": "EM-Q11",
+      "status": "CLOSED",
+      "claim": "A fifth candidate exists in the literature and is missing from both the dossier and the Product registry.",
+      "locators": [
+        "W. Zwickel, 'Emmaus. Ein neuer Versuch', Biblische Notizen 74 (1994) 33-36",
+        "V. Michel in Emmaus in Judaa (2003) 140-141"
+      ],
+      "finding": "Bir el-Hammam, roughly 60 stadia (about 11.5 km) north of Jerusalem, proposed by Zwickel 1994. It is the only candidate whose distance matches Luke's figure, and its name (bir = well; Hammam = hot water) matches the hammat etymology. Against it: no historical attestation of the name for the period (Michel 2003, 140-141). Marecek treats it as the fifth main proposal alongside Nicopolis, Qaluniya-Mosa, el-Qubeibeh and Abu Gosh. Neither the Research dossier nor the Product place file carries it.",
+      "correctionType": "COMPLETION_NOT_ERROR"
+    },
+    {
+      "id": "EM-Q12",
+      "status": "CLOSED",
+      "claim": "The strongest available explanation of the number may be literary rather than geographical, which weakens every distance-based candidate argument at once.",
+      "locators": [
+        "M. Wolter, Das Lukasevangelium (Tubingen 2008) 777",
+        "Marecek 2015 pp.129-130 and Summary"
+      ],
+      "finding": "Wolter and Marecek propose that 'sixty stadia' is a 'standard distance' equivalent to about two hours' walk (30 stadia being about one hour), possibly supplied by the evangelist rather than inherited as survey data, and therefore not a reliable locating criterion. Marecek concludes that Luke probably took the name Emmaus from tradition without knowing where the place was, his interest being kerygma rather than geography. If this is right, then arguing for or against Motza, Nicopolis, el-Qubeibeh or Bir el-Hammam from the stadion figure is arguing from a number that was never a survey. This is the strongest single argument against the dossier's framing, which treats the 60/160 figure as the primary discriminator.",
+      "correctionType": "EVIDENCE_OVERCLAIM_REDUCED"
     }
   ],
   "productFindings": [
@@ -302,6 +335,45 @@
       "publicationState": "REFERENCE",
       "use": "Independent second route to the LXX reading of Josh 18:26 (Amoke / Amosa / Massa in Lucian). Not a critical edition; the Göttingen Septuagint volume was not consulted.",
       "quotable": false
+    },
+    {
+      "id": "EM-S09",
+      "class": "B1",
+      "object": "P. Marecek, 'Vesnice Emauzy v Lk 24,13: jeji lokalizace a vyznam', Sbornik praci Pedagogicke fakulty Masarykovy univerzity, rada spolecenskych ved 29/2 (2015) 125-133",
+      "url": "https://journals.muni.cz/dejinyadejepis/article/download/36348/31079/58718",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "locators": [
+        "p.125-133",
+        "p.126 n.32 (kome as status term)",
+        "p.128 n.38 (Hesychius)",
+        "p.128 n.39 (Lagrange 1895)",
+        "p.129 n.44 (round-trip rejected)",
+        "p.130 n.53-54 (Bir el-Hammam)",
+        "Summary"
+      ],
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "use": "Peer-reviewed survey of all five candidate localisations with citation-level apparatus. The single most useful secondary object reached in this wave; it refuted two of my own claims.",
+      "quotable": false
+    },
+    {
+      "id": "EM-S10",
+      "class": "A3",
+      "object": "Josephus, Antiquitates Judaicae 17.282 and 17.291; Bellum Judaicum 2.63.71, as cited by Marecek 2015 p.127",
+      "url": "https://journals.muni.cz/dejinyadejepis/article/download/36348/31079/58718",
+      "accessState": "CATALOG_ONLY",
+      "locatorState": "COARSE_LOCATOR_ONLY",
+      "locators": [
+        "AJ 17.282",
+        "AJ 17.291",
+        "BJ 2.63",
+        "BJ 2.71"
+      ],
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "use": "Establishes that Josephus spells the Ayalon-valley town both Ammaous (BJ) and Emmaous (AJ), i.e. the spelling is not stable in Josephus himself. Reached only through Marecek's citation apparatus in this wave, not read at first hand — hence CATALOG_ONLY.",
+      "quotable": false
     }
   ],
   "holds": [
@@ -368,6 +440,14 @@
       "whyWrong": "The rule only applies where the openbible slug differs from the id; emmaus matches, so the documented rule fired.",
       "howDetected": "Tested the claim against all 33 disputed draft places instead of arguing for it.",
       "supersededBy": "EM-P3 (corrected) and EM-P5"
+    },
+    {
+      "date": "2026-12-07",
+      "subject": "EM-Q8 argument (b) and EM-Q2 novelty claim",
+      "whatWasWrong": "Argument (b) of EM-Q8 claimed that a toparchy capital cannot be Luke's kome, which I used against Nicopolis. EM-Q2 presented the Origen causal direction as this wave's finding.",
+      "whyWrong": "kome is a status term, not a size term (Marecek 2015, 126 n.32; Schuler 1998, 25), so the inference is invalid — and it is invalid against Motza too, which I had not noticed while using it. The Origen proposal was published by Lagrange in Revue biblique 4 (1895) 87-92.",
+      "howDetected": "Read P. Marecek, 'Vesnice Emauzy v Lk 24,13', Sbornik praci PdF MU 29/2 (2015), a free peer-reviewed survey, after the first push.",
+      "supersededBy": "EM-Q8 (corrected), EM-Q2 (corrected attribution), EM-Q10, EM-Q11, EM-Q12"
     }
   ]
 }

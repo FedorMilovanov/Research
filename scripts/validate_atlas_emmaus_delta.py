@@ -159,12 +159,12 @@ require(
 questions = registry.get("questions")
 require(isinstance(questions, list), "questions must be an array")
 questions = questions if isinstance(questions, list) else []
-require(len(questions) == 9, "exactly nine verification questions required")
+require(len(questions) == 12, "exactly twelve verification questions required")
 question_ids = [q.get("id") for q in questions if isinstance(q, dict)]
 require(len(question_ids) == len(set(question_ids)), "question ids must be unique")
 require(
-    question_ids == [f"EM-Q{n}" for n in range(1, 10)],
-    "question ids must be EM-Q1..EM-Q9 in order",
+    question_ids == [f"EM-Q{n}" for n in range(1, 13)],
+    "question ids must be EM-Q1..EM-Q12 in order",
 )
 for q in questions:
     if not isinstance(q, dict):
@@ -267,10 +267,30 @@ require(
     "the systemic review-gate finding EM-P5 must remain stated",
 )
 
+# The wave retracted two of its own arguments. They must not silently return.
+retracted_markers = {
+    "EM-Q8": "REFUTED",
+    "EM-Q2": "NOT new",
+}
+for q in questions:
+    if isinstance(q, dict) and q.get("id") in retracted_markers:
+        require(
+            retracted_markers[q["id"]] in str(q.get("finding", "")),
+            f"{q.get('id')}: retraction note must remain present",
+        )
+require(
+    any(isinstance(q, dict) and q.get("id") == "EM-Q12" for q in questions),
+    "the literary-number question EM-Q12 must remain stated",
+)
+require(
+    any(isinstance(q, dict) and q.get("id") == "EM-Q11" for q in questions),
+    "the missing fifth candidate EM-Q11 must remain stated",
+)
+
 # --- sources ---------------------------------------------------------------
 check_sources(registry.get("sources"), "sources")
 sources = registry.get("sources") if isinstance(registry.get("sources"), list) else []
-require(len(sources) == 8, "exactly eight sources required")
+require(len(sources) == 10, "exactly ten sources required")
 classes = {s.get("class") for s in sources if isinstance(s, dict)}
 require("A1" in classes, "at least one A1 primary object required")
 require(
@@ -350,6 +370,6 @@ if errors:
     raise SystemExit(1)
 
 print(
-    "Atlas Emmaus delta: PASS — 9 questions, 5 product findings, 8 sources, "
+    "Atlas Emmaus delta: PASS — 12 questions, 5 product findings, 10 sources, "
     "2 self-correction records, 0 product writes, conclusion unchanged"
 )
