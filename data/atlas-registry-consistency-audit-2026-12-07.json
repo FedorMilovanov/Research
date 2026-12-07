@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "authorityId": "ATLAS-REGISTRY-CONSISTENCY-AUDIT-2026-12-07",
-  "status": "READ_ONLY_SNAPSHOT_NOT_AUTHORITY",
+  "status": "READ_ONLY_SNAPSHOT_NOT_AUTHORITY_SUPERSEDED_IN_PART",
   "authorityNote": "Read-only measurement snapshot of a Product checkout. Not a corpus authority, not a second source of truth. Reproducible with scripts/atlas_registry_consistency_audit.py.",
   "productHeadChecked": "e522af445ec4b6ca684ed920853a364c346ada03",
   "method": "Ratio of marker-implied great-circle distance to real top-identification distance, across all places with both a levant placement and a geographic identification. The median ratio calibrates the space; per-place normalised ratio exposes contradictions.",
@@ -67,5 +67,166 @@
     "Аудит сравнивает маркер с ТОП-идентификацией; для мест с несколькими равноправными кандидатами расхождение не обязательно ошибка.",
     "Для 'областей' (plains-moab и подобных) маркер может законно стоять не на точечной идентификации.",
     "Оценка не устанавливает, КАКАЯ идентификация верна — только что маркер и данные одного места несовместимы."
-  ]
+  ],
+  "supersededBy": "atlas-placement-similarity-fit-2026-12-07.json",
+  "v1DefectsCorrectedRu": "Метод v1 (отношение к одному опорному пункту) даёт ложные срабатывания, потому что не поглощает глобальный поворот пространства. Установлено прямым измерением: корреляции координат маркеров с локальными км-координатами равны corr(x,east)=0.996, corr(y,north)=-0.993 — то есть ось y в пространстве levant ПЕРЕВЁРНУТА. Метод v1 этого не учитывал. Практическое следствие: (1) bethany НЕ дефект (в v1 отнормированное 2.36, в v2 остаток 2.33 км, z=1.3); (2) заявление v1 о «калибровке ±3%» было слишком оптимистичным и опиралось на медиану смещённой величины; (3) sorek — пограничный случай (остаток 6.3 км, z=3.5), а не «высокоуверенный дефект».",
+  "v2_method": "Совместная МНК-подгонка преобразования подобия (масштаб+поворот+сдвиг, 4 параметра) от маркеров к локальным км-координатам, с проверкой обоих ориентаций. Подгонка поглощает поворот и масштаб, поэтому остаток интерпретируется по каждому месту отдельно.",
+  "v2_result": {
+    "placesFitted": 84,
+    "declaredKmPerUnit": 0.92,
+    "fittedScaleKmPerUnit": 0.9406,
+    "fittedRotationDeg": -0.23,
+    "yAxisReflected": true,
+    "medianResidualKm": 2.03,
+    "robustSigmaKm": 1.78,
+    "p90ResidualKm": 47.37,
+    "alternativeFit": {
+      "yAxisReflected": false,
+      "medianResidualKm": 82.87,
+      "fittedScaleKmPerUnit": 0.4087
+    },
+    "top": [
+      {
+        "id": "mount-sinai",
+        "residual_km": 107.95,
+        "z": 60.7,
+        "type": "mountain",
+        "identifications": 14
+      },
+      {
+        "id": "elim",
+        "residual_km": 102.21,
+        "z": 57.4,
+        "type": "spring",
+        "identifications": 4
+      },
+      {
+        "id": "marah",
+        "residual_km": 88.8,
+        "z": 49.9,
+        "type": "spring",
+        "identifications": 4
+      },
+      {
+        "id": "rameses",
+        "residual_km": 77.21,
+        "z": 43.4,
+        "type": "city",
+        "identifications": 4
+      },
+      {
+        "id": "hovah",
+        "residual_km": 70.64,
+        "z": 39.7,
+        "type": "region",
+        "identifications": 3
+      },
+      {
+        "id": "paran",
+        "residual_km": 63.02,
+        "z": 35.4,
+        "type": "region",
+        "identifications": 1
+      },
+      {
+        "id": "aaron-mount",
+        "residual_km": 59.11,
+        "z": 33.2,
+        "type": "mountain",
+        "identifications": 5
+      },
+      {
+        "id": "egypt",
+        "residual_km": 52.24,
+        "z": 29.4,
+        "type": "region",
+        "identifications": 1
+      },
+      {
+        "id": "rephidim",
+        "residual_km": 42.5,
+        "z": 23.9,
+        "type": "camp",
+        "identifications": 5
+      },
+      {
+        "id": "succoth",
+        "residual_km": 37.12,
+        "z": 20.9,
+        "type": "city",
+        "identifications": 4
+      },
+      {
+        "id": "etham",
+        "residual_km": 30.13,
+        "z": 16.9,
+        "type": "camp",
+        "identifications": 7
+      },
+      {
+        "id": "plains-moab",
+        "residual_km": 21.22,
+        "z": 11.9,
+        "type": "camp",
+        "identifications": 3
+      },
+      {
+        "id": "kishon",
+        "residual_km": 20.84,
+        "z": 11.7,
+        "type": "river",
+        "identifications": 2
+      },
+      {
+        "id": "emmaus",
+        "residual_km": 17.35,
+        "z": 9.7,
+        "type": "city",
+        "identifications": 6
+      },
+      {
+        "id": "pihahiroth",
+        "residual_km": 17.14,
+        "z": 9.6,
+        "type": "camp",
+        "identifications": 14
+      },
+      {
+        "id": "shur",
+        "residual_km": 11.44,
+        "z": 6.4,
+        "type": "region",
+        "identifications": 3
+      },
+      {
+        "id": "sodom",
+        "residual_km": 9.35,
+        "z": 5.3,
+        "type": "city",
+        "identifications": 5
+      },
+      {
+        "id": "ur",
+        "residual_km": 9.3,
+        "z": 5.2,
+        "type": "city",
+        "identifications": 4
+      },
+      {
+        "id": "lachish",
+        "residual_km": 8.11,
+        "z": 4.6,
+        "type": "city",
+        "identifications": 1
+      },
+      {
+        "id": "tarsus",
+        "residual_km": 7.71,
+        "z": 4.3,
+        "type": "city",
+        "identifications": 1
+      }
+    ]
+  },
+  "v2_interpretationRu": "Подгонка объясняет данные почти идеально: медианный остаток 2.03 км при σ=1.78 км, шкала 0.9406, поворот -0.23°. Альтернативная (неперевёрнутая) ориентация даёт медианный остаток 82.87 км и отвергается. Вывод: пространство levant — НЕ «legacy-artistic», а калиброванная проекция с точностью около 2 км; перевёрнутая ось y — свойство координатного пространства, которое обязано быть задокументировано, иначе любой внешний потребитель координат получит зеркальную карту."
 }
