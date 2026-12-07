@@ -78,11 +78,11 @@
 |---|---|---|---|
 | HOLD-SIN-1 | Физическое/издательское чтение Onomasticon (Klostermann GCS или Carta/Freeman-Grenville) — цитаты S1–S6 идут из modern-English transcription (A2) | A1–A3 | Чтение издания с line-локатором |
 | HOLD-SIN-2 | Греческие line-локаторы 172,12 / 173,15-16 и тезис «Евсевий: две горы рядом» — только B1-выписка | A1–A3 | Чтение издания; сверка с researchgate-статьёй |
-| HOLD-SIN-3 | Египерия, Itinerarium — текст о горе/монастыре не читан | A1–A3 | Прямое чтение критич. издания/перевода |
+| HOLD-SIN-3 | Египерия, Itinerarium — **закрыт**: текст прочитан (§8.2, два независимых рендера) | A3 | — |
 | HOLD-SIN-4 | Антонин Мученик — не читан | A1–A3 | Прямое чтение |
 | HOLD-SIN-5 | Косма Индикоплост — не читан | A1–A3 | Прямое чтение |
 | HOLD-SIN-6 | Wikidata Q377485 (sameAs Product) — не проверен | B1 | Чтение элемента |
-| HOLD-SIN-7 | Josephus Ant. 3.49 (Sinai=Horeb) — не читан первично | A1–A3 | Прямое чтение (два независимых digital-свидетеля) |
+| HOLD-SIN-7 | Josephus — **закрыт**: Ant. 2.12.1 + 3.5.1 прочитаны первично (§8.1, penelope/Whiston) | A2 | — |
 | HOLD-SIN-8 | Историческая карта (Мадабская карта, VI в.: панель Madian/Horeb) — содержание не проверено | A1–A3/B1 | Чтение опубликованного описания/плиты |
 | HOLD-SIN-9 | Археология-якоря: изданная работа по каждому кандидату (St Catherine mission / Anati Har Karkom / критика Hoffmeier) — цитирование не выполнено | B1 | Проверка выходных данных |
 | HOLD-SIN-10 | PEF/прочие XIX-вековые карты маршрутов Исхода — не читаны | B1/A3 | По необходимости |
@@ -101,6 +101,78 @@
 3. Мадабская карта: панель Madian/Horeb (историческая карта по заданию).
 4. Архео-якоря: по одной проверенной публикации на позицию (HOLD-SIN-9).
 5. Сведение в финальный пакет + handoff владельцу атласа; отдельно: что лично проверено / что нового / что опровергнуто / что готово Product-владельцу.
+
+---
+
+## 8. Волна 2 (та же сессия): первичные тексты — Josephus и Egeria
+
+### 8.1 Josephus (A2, прочитано напрямую: penelope.uchicago.edu/josephus/ant-2.html chunks 12–13, 15; ant-3.html chunks 0, 2, 3, 5; Whiston EN)
+
+**Ant. 2.12.1 (горелка):**
+> «But some time afterward, taking his station at the mountain called Sinai, he drove his flocks thither to feed them. Now this is the highest of all the mountains thereabouts; and the best for pasturage… and it had not been before fed upon, because of the opinion men had that God dwelt there: the shepherds not daring to ascend up to it. [An. 1532] And here it was that a wonderful prodigy happened to Moses: for a fire fed upon a thorn bush…»
+
+**Ant. 3.5.1 (восхождение):**
+> «When he had said this, he ascended up to Mount Sinai; which is the highest of all the mountains that are in that countrey: and is not only very difficult to be ascended by men, on account of its vast altitude; but because of the sharpness of its precipices also. Nay indeed it cannot be looked at without pain of the eyes. And besides this, it was terrible and inaccessible on account of the rumor that passed about, that God dwelt there.»
+
+**Ant. 2.15.3:** «God had commanded him to bring the people to mount Sinai; that there they might offer him sacrifices.» — Ant. 3.2.1: «going gradually on, he came to Mount Sinai… At which mountain… the vision of the bush… had happened» — **Иосиф сам связывает куст (Хорив) с Синаем**, как и Евсевий (§3 S1).
+
+**Наблюдение (не интерпретация):** «highest thereabouts» относится к **станции пастбища** («drove his flocks thither» — увёл от поселения Мадиан), а НЕ к городу Мадиан; город Мадиан — «upon the Red Sea» (Ant. 2.11.1). Плюс **данный о до-мозаевой святыне**: «the opinion men had that God dwelt there» — местная сакральность горы задолго до Израиля.
+
+### 8.2 Egeria, Itinerarium (A3, два независимых рендера: ldysinger.com Heraeus 1908 + ebin.pub McGowan–Bradshaw 2018)
+
+- Приход **«from Pharan»**: «on coming from Pharan we had made our prayer»; «thirty five miles from Faran to the mountain of God (§6,1)» — маршрут: Фаран → долина Киврот-га-таава (~4 mi; долина ~16×4 mi) → массив.
+- Первый вид: «across the valley appeared **Sinai, the holy mountain of God**»; молитва «when the mount of God is first seen».
+- Массив: «the whole group however is called the mount of God… that particular one… in the middle… **properly called Sinai**»; восхождение «straight up as if by a wall» (монахи ведут); на вершине — **церковь + пещера Моисея, жителей нет**; «another mountain joined to it, **which is called Horeb, where there is a church**».
+- **Ключевое:** Егерией пик **не назван**; отождествление её вершины с Джебель-Муса = **C. W. Wilson, введение к переводу 1919 г.** (B1-lead, christianpure) → «IV в. → Джебель-Муса» — позднейший акт отождествления, не текст IV в.
+
+### 8.3 Вторичные якоря (B1 по цитатам с локаторами; не притворяются первичными)
+
+- **Kerkeslager 1998, 197** (в: Frankfurter, *Pilgrimage and Holy Space in Late Antique Egypt*, Brill): греч. **χώρα** Мадиам = «immediate environs of Madiam» → Евсевий верил: Хорив — в ближности Мадиам (сверить с чтением → HOLD).
+- **Charloux, Ahemed Sahlah & Badaiwi 2021** — «Madian Revealed?», *Semitica et Classica* 14, p. 98, DOI 10.1484/j.sec.5.129522: «general scientific consensus that **Madian is the oasis of Al Bad'**»; первый внебиблейский Мадиан — **тейманическая надпись у Таймы ~600–400 до н.э.** — реальная архео-публикация для оси «Аравия».
+- **Musil 1926** (*Arabien die Nord-Hijaz*): Мадиан = аль-Бад, Синай 31 km юго-вост. от аль-Бада (C-lead; монография реальна).
+- **Garstang** → Эль-Бедр (вулканическая кандидатура; encyclopedia.com, B1-сводка).
+- **Graham Davies (Cambridge)**: ранние еврейские паломничества отождествляли Джебель-Муса → христиане унаследовали (атрибуция → HOLD).
+- **Набатейские паломничества 2–3 вв. до н.э. + надписи** у Муса (атрибуция → HOLD).
+- **Antoninus Martyr (VI в.)**: «Arabian heathens were still celebrating **moon feasts** there» (Wikipedia со сноской на Antoninus → HOLD-SIN-4).
+- **Piacenza Pilgrim (ран. 550-е)** — дословно (Sinai Palimpsests, austriaca.at, B1): «At the foot of the mountain is that spring where Moses saw the sign of the Burning Bush… The spring is enclosed within a monastery, and the monastery is surrounded by fortified walls.»
+- **Ammonius of Canopus**, «Report of the Forty Martyrs of Sinai and Raithou» + **Eparch Nilus** (390–451): грабежи Райфы 305/312, 370, 400; «all the inhabitants of **Pharan** had come to believe in the Holy Trinity» (IV в. — Фаран = христианский центр).
+- **Procopius, *De aedificiis*** (554/5 или 559/60): Юстиниан — крепость «at the base of the mountain where Moses received the Laws».
+- **Иулиан Саба, 362–3**: «reached the Holy Summit» (сайт монастыря св. Екатерины, B1-lead) — якорь IV в. до Егерией.
+- **Madaba Map (VI в., BAS)**: южная граница — «at Mt. Sinai»; надписи «taken word-for-word from the Onomasticon» → карта VI в. наследует Евсевия (B1).
+- **Исторические карты**: 1654 Mariette (LoC), 1682 de Wit (David Rumsey), Fuller, Joansonius ~1650 — «Sinai Mont / Mont Oreb / Madian» к востоку от Мадиана (C-leads, провенанс проверяем: LoC/Rumsey).
+
+## 9. Сильнейшие контраргументы по позициям (по задаче MAX)
+
+- **Против «Аравия = аль-Бад» (популярное чтение Джозефуса):** критика (dawntoduskpublications, C, но сопоставима с прочитанным первичным текстом): Иосиф **не** говорит «highest near Madian» — «drove his flocks thither» = **от** Мадиана; «highest thereabouts» — про пастбищную станцию; Мадиан «upon the Red Sea» (Ant. 2.11.1), аль-Бад — в 14 mi от моря. → «Lawz-чтение Джозефуса» — интерпретация, не текст.
+- **Против «Джебель-Муса = традиция»:** BAS-sidebar (B/C): «**No objective reason can be given. There are neither archaeological nor historical reasons for the identification.**» + «Egeria never names the peak» + Wilson 1919 = акт отождествления (§8.2).
+- **Против «Egeria → Хар-Карком» (Анати):** школа Анати — манипуляция текста копистом Монте-Кассино (Ms Aretinus 405, 1087–1105), «35 миль от Фарана» → Karkom (C-lead, доктринально заинтересован; проверяемо по кодексу → HOLD).
+- **Против «ранний (до-IV) якорь южного Синая»:** из прочитанного — **ни один** первичный источник IV в. не называет пик; Davies/набатейские надписи/«sages before 100 CE» — атрибуции без прочитанного текста → HOLD.
+
+## 10. Результат теста H1 (интерпрейтация vs данные)
+
+- **Egeria прочитана по существу** (§8.2): монахи ведут, вершинная церковь, соседний Хорив с церковью, пик не назван, приход «from Pharan». → H1 **подтверждается в форме «монастырская топография, а не независимый свидетель пика»**, с уточнением: её **маршрут** привязывает регион к Фаранской/Фейранской системе южного полуострова — «непрерывная традиция с IV в.» из досье выживает в **региональной** форме (Фейран), но НЕ в **пиковой** (Джебель-Муса — только с 1919 г. в научном обороте).
+- Falsification-3 из §4 по Egeria: чтение 1 (молчание) **опровергнуто**; чтение 2 (IV в. = именно Джебель-Муса) **опровергнуто** (Wilson 1919); чтение 3 (маршрутная привязка к Фейрану) **подтверждено**.
+- Зеркала 2–3 (Антонин Мученик, Косьма Индикоплест) — HOLD-SIN-4/5 (первичные тексты не прочитаны).
+
+## 11. Что нового / что опровергнуто / что готово Product-владельцу
+
+**Новое:**
+1. Дословные тексты Иосифа Ant. 2.12.1 + 3.5.1 (A2, penelope) + данные о до-мозаевой святыне.
+2. Маршрут Егерией «from Pharan» (35 миль) + отсутствие названия пика + акт Wilson 1919.
+3. Kerkeslager (χώρа Мадиам = окрестности Мадиам) — B1-якорь «Аравии» в Евсевии.
+4. Charloux et al. 2021 (DOI) — консенсус «Мадиан = аль-Бад» + тейманическая надпись 600–400 до н.э.
+5. Piacenza Pilgrim (VI в.), Ammonius/Nilus (IV–V вв.), Прокопий/Юстиниан, Иулиан Саба 362–3 — сплошной слой IV–VI вв. вокруг Фаран–Синай–Райфа.
+6. Madaba Map (VI в.) = наследник Onomasticon, южная граница — Синай (B1).
+7. Musil 1926, Garstang–Эль-Бедр, карты 1654/1682 (LoC/Rumsey) — исторические якоря.
+
+**Опровергнуто:**
+1. «Молчание ранних источников» как полное отсутствие свидетельств → IV–VI вв. дают сплошной слой; молчание — только о **до-IV** свидетельствах и о **названии пика**.
+2. Популярное «Иосиф: высочайшая близ Мадиана» (Wyatt-школа) → первичный текст: станция пастбища, не город; Мадиан «upon the Red Sea» ≠ аль-Бад (14 mi).
+3. «Егериа отождествила Джебель-Муса» → Егериа пик не называет; отождествление = Wilson 1919.
+
+**Готово Product-владельцу (без правок в Product):** пакет §8–11 для обновления GEO-DOSSIER-mount-sinai.md; квоты в mount-sinai.json (needsReview=false при pending owner-review; identifications все level B; sameAs Q377485 без проверки; parentId «sinai») — к обсуждению с владельцем.
+
+**Оставшиеся HOLD (с путями закрытия):** SIN-1/2 (печатные локаторы Onomasticon — tertullian.org `_03_notes.htm` + `_02_trans.htm`); SIN-4/5 (первичные Antoninus Martyr + Cosmas — Loebska/PG-версия); SIN-8 (плита Madaba Map — публикация Kuhlmann–Donner/Данси); SIN-9 (Charloux 2021 + Al-Bid' 2002 + Davies — доступ к статьям); SIN-6 (Wikidata Q377485).
 
 ---
 *Ветка `arena/d6a0ec1e-research`; PR #668 (attribution сохранена). Правки досье/реестров из ветки не выполнялись.*
