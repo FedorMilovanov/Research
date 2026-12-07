@@ -109,21 +109,48 @@
         "stadiumMetresPrimary": 185,
         "stadiumMetresAlternate": 177.6,
         "targets": {
-          "qalunya": {"km": 6.93, "stadia185": 37.5, "stadia1776": 39.0},
-          "artas": {"km": 10.92, "stadia185": 59.0, "stadia1776": 61.5},
-          "qubeibeh": {"km": 11.58, "stadia185": 62.6, "stadia1776": 65.2},
-          "abu-ghosh": {"km": 12.52, "stadia185": 67.7, "stadia1776": 70.5},
-          "khirbet-khamasa": {"km": 14.43, "stadia185": 78.0, "stadia1776": 81.2},
-          "emmaus-nicopolis": {"km": 24.22, "stadia185": 130.9, "stadia1776": 136.4}
+          "qalunya": {
+            "km": 6.93,
+            "stadia185": 37.5,
+            "stadia1776": 39.0
+          },
+          "artas": {
+            "km": 10.92,
+            "stadia185": 59.0,
+            "stadia1776": 61.5
+          },
+          "qubeibeh": {
+            "km": 11.58,
+            "stadia185": 62.6,
+            "stadia1776": 65.2
+          },
+          "abu-ghosh": {
+            "km": 12.52,
+            "stadia185": 67.7,
+            "stadia1776": 70.5
+          },
+          "khirbet-khamasa": {
+            "km": 14.43,
+            "stadia185": 78.0,
+            "stadia1776": 81.2
+          },
+          "emmaus-nicopolis": {
+            "km": 24.22,
+            "stadia185": 130.9,
+            "stadia1776": 136.4
+          }
         },
-        "readingTargetsKm": {"sixty": 11.1, "oneHundredSixty": 29.6}
+        "readingTargetsKm": {
+          "sixty": 11.1,
+          "oneHundredSixty": 29.6
+        }
       }
     },
     {
       "id": "EMM-GEO-02",
       "kind": "PRODUCT_GEOMETRY_DEFECT",
       "statementRu": "В Product файл data/atlas/places/emmaus.json ставит маркер в placements.levant = (600, 793). Иерусалим — (623, 800) по data/atlas/places/jerusalem.json. При заявленном в data/atlas/coordinate-spaces.json kmPerUnit = 0.92 это 24.04 единицы ≈ 22.1 км. При этом топ-идентификацией в том же файле является Qalunya (6.9 км от Иерусалима), а второй идентификацией — Emmaus-Nicopolis (24.2 км). То есть точка на карте соответствует второму по весу кандидату и противоречит первому на ~15 км.",
-      "verificationState": "CONFIRMED_ON_PRODUCT_HEAD_" ,
+      "verificationState": "CONFIRMED_ON_PRODUCT_HEAD_",
       "productHeadChecked": "e522af445ec4b6ca684ed920853a364c346ada03",
       "productPaths": [
         "data/atlas/places/emmaus.json",
@@ -281,13 +308,14 @@
     {
       "id": "EMM-ARG-03",
       "kind": "DATING_CORRECTION",
-      "statementRu": "В досье цепочка традиции датирована «1 Макк 3:40 → Евсевий/Иероним». Пропущено звено: отождествление Эммауса с Никополем становится возможным только после 221 г. (переименование). Между 1 Макк (II в. до н.э.) и Евсевием (нач. IV в.) лежит не «непрерывная традиция отождествления», а разрыв: до 221 г. отождествлять было не с чем. Досье формулирует «единственный Эммаус, непрерывно известный с древности» — это верно для ТОПОНИМА в Аялоне, но не для отождествления с Эммаусом Луки.",
-      "verificationState": "CONFIRMED_CORRECTION",
+      "statementRu": "ИСХОДНОЕ УТВЕРЖДЕНИЕ (отозвано): «отождествление Эммауса с Никополем невозможно ранее 221 г., поскольку до переименования отождествлять было не с чем». ОТОЗВАНО как датирующий барьер. Две причины. (1) Античные датировки переименования расходятся: Евсевий, Chronicon / Иероним, De viris illustribus 63 относят его к Элагабалу (221 г., через Юлия Африкана), а Созомен, Historia Ecclesiastica V.21 — «к римлянам после покорения Иерусалима и победы над иудеями», то есть после 70 г. (2) Даже при датировке 221 г. смена ИМЕНИ не создаёт ОТОЖДЕСТВЛЕНИЯ: Иероним пишет, что Африкан «получил поручение восстановить город Эммаус, который впоследствии был назван Никополем» — место уже называлось Эммаусом до переименования, и отождествление могло существовать раньше имени.",
+      "verificationState": "RETRACTED_AS_DATING_BARRIER_SELF_CORRECTION",
       "evidenceClass": "B1",
       "accessState": "PARTIAL_OBJECT",
       "locatorState": "COARSE_LOCATOR_ONLY",
       "rightsState": "RIGHTS_UNKNOWN",
-      "publicationState": "REFERENCE"
+      "publicationState": "REFERENCE",
+      "conclusionRu": "Что остаётся верным: формулировка «непрерывная традиция с древности» всё равно требует квалификации, потому что ПЕРВОЕ явное свидетельство отождествления — Евсевий (нач. IV в.); более раннего явного свидетеля не найдено, а Ориген остаётся непроверенной возможностью. Что отозвано: сам запрет «невозможно ранее 221 г.»."
     },
     {
       "id": "EMM-NEG-01",
@@ -312,14 +340,91 @@
       "locatorState": "EXACT_LOCATOR_VERIFIED",
       "rightsState": "PUBLICATION_ELIGIBLE",
       "publicationState": "REFERENCE"
+    },
+    {
+      "id": "EMM-SRC-07",
+      "kind": "PRIMARY_TEXT",
+      "statementRu": "Созомен, Historia Ecclesiastica V.21: «Есть ныне город Никополь в Палестине, который прежде был только селением и упомянут в божественной книге Евангелия под именем Эммаус. Имя Никополь дано этому месту римлянами после покорения Иерусалима и победы над иудеями. Тотчас за городом, где сходятся три дороги, — место, где Христос по воскресении простился с Клеопой и его спутником…» Два следствия, которых нет в досье: (а) Созомен прямо утверждает, что Никополь БЫЛ СЕЛЕНИЕМ до получения статуса города — это снимает возражение «Никополь πόλις, а Лука говорит κώμη»; (б) Созомен датирует переименование временем ПОСЛЕ 70 г., а не 221 г.",
+      "verificationState": "CONFIRMED_PRIMARY_READ",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "editionRead": "Sozomen, Ecclesiastical History, Book V, ch. 21, trans. C. D. Hartranft, NPNF ser. 2 vol. 2 (1890), p. 343, read at newadvent.org"
+    },
+    {
+      "id": "EMM-SRC-08",
+      "kind": "PRIMARY_TEXT",
+      "statementRu": "Иероним, De viris illustribus 63 (393 г.): «Юлий Африкан, чьи пять книг О хронологии ещё существуют, в правление Марка Аврелия Антонина, наследовавшего Макрину, получил поручение восстановить город Эммаус, который впоследствии был назван Никополем». Ключевая деталь: место названо Эммаусом УЖЕ в момент поручения; «Никополь» — последующее имя. Это первоисточник для датировки ок. 221 г.",
+      "verificationState": "CONFIRMED_PRIMARY_READ",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "editionRead": "Jerome, De viris illustribus 63, trans. Ernest Cushing Richardson, NPNF ser. 2 vol. 3, read at newadvent.org"
+    },
+    {
+      "id": "EMM-ARG-04",
+      "kind": "SELF_CORRECTION",
+      "statementRu": "Зафиксированная собственная ошибка. В первой версии этого пакета утверждалось, что отождествление Эммауса с Никополем «невозможно ранее 221 г.», и на этом основании формулировка досье о «непрерывной традиции» объявлялась ошибочной. При проверке Созомена (V.21) и Иеронима (Vir. ill. 63) выяснилось, что (а) античные датировки переименования расходятся (после 70 г. vs 221 г.), и (б) смена имени не является условием отождествления. Утверждение отозвано. Сохраняется только более слабое и защитимое: первое ЯВНОЕ свидетельство отождествления — Евсевий (нач. IV в.); более раннего явного свидетеля не найдено.",
+      "verificationState": "SELF_CORRECTED_IN_PLACE",
+      "evidenceClass": "COMPUTED",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "whyRecordedRu": "Отрицательный результат и исправление собственной ошибки публикуются, а не скрываются."
     }
   ],
   "summary": {
-    "confirmed": ["EMM-TXT-01", "EMM-GEO-01", "EMM-SRC-01", "EMM-SRC-02", "EMM-SRC-03", "EMM-SRC-04", "EMM-GEO-03", "EMM-SRC-05", "EMM-ARG-02", "EMM-ARG-03", "EMM-PIN-01", "EMM-GEO-02", "EMM-PROD-03", "EMM-PROD-04", "EMM-SRC-06", "EMM-ARG-01"],
-    "newKnowledge": ["EMM-TXT-02", "EMM-TXT-03", "EMM-TXT-05", "EMM-SRC-03", "EMM-SRC-04", "EMM-GEO-02", "EMM-GEO-03", "EMM-SRC-06", "EMM-NEG-01"],
-    "heldUnconfirmed": ["EMM-TXT-02", "EMM-TXT-05", "EMM-NEG-01", "EMM-SRC-06"],
+    "confirmed": [
+      "EMM-TXT-01",
+      "EMM-GEO-01",
+      "EMM-SRC-01",
+      "EMM-SRC-02",
+      "EMM-SRC-03",
+      "EMM-SRC-04",
+      "EMM-GEO-03",
+      "EMM-SRC-05",
+      "EMM-ARG-02",
+      "EMM-ARG-03",
+      "EMM-PIN-01",
+      "EMM-GEO-02",
+      "EMM-PROD-03",
+      "EMM-PROD-04",
+      "EMM-SRC-06",
+      "EMM-ARG-01"
+    ],
+    "newKnowledge": [
+      "EMM-ARG-04",
+      "EMM-GEO-02",
+      "EMM-GEO-03",
+      "EMM-NEG-01",
+      "EMM-SRC-03",
+      "EMM-SRC-04",
+      "EMM-SRC-06",
+      "EMM-SRC-07",
+      "EMM-SRC-08",
+      "EMM-TXT-02",
+      "EMM-TXT-03",
+      "EMM-TXT-05"
+    ],
+    "heldUnconfirmed": [
+      "EMM-TXT-02",
+      "EMM-NEG-01",
+      "EMM-SRC-06",
+      "EMM-SRC-06"
+    ],
     "noSingleAnswer": true,
-    "uncertaintyPreserved": "Neither 60 nor 160, neither Nicopolis nor Qalunya nor Qubeibeh nor Abu Ghosh can be established as certain from the evidence actually read in this session. The honest output is an ordered constraint set, not a point."
+    "uncertaintyPreserved": "Neither 60 nor 160, neither Nicopolis nor Qalunya nor Qubeibeh nor Abu Ghosh can be established as certain from the evidence actually read in this session. The honest output is an ordered constraint set, not a point.",
+    "retracted": [
+      "EMM-ARG-03 (as a dating barrier)"
+    ],
+    "selfCorrections": [
+      "EMM-ARG-03 -> retracted; superseded by EMM-ARG-04"
+    ]
   },
   "verification": {
     "rootAuthorityValidator": "python -B scripts/validate_research_root_authority.py",
