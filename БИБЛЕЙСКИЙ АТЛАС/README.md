@@ -46,7 +46,7 @@
 | P0 | `kadesh-barnea` — [досье](GEO-DOSSIER-kadesh-barnea.md) | Кудейрат как основной кандидат; Петра как историческая альтернатива |
 | P1 | `ur` — [досье](GEO-DOSSIER-ur.md) | Tell el-Muqayyar и северная теория разведены |
 | P1 | `sodom` + `hammam` — [досье](GEO-DOSSIER-sodom.md) | южный и северный кандидаты; airburst не подаётся как факт |
-| P1 | `bethany-beyond-jordan` — [досье](GEO-DOSSIER-bethany-beyond-jordan.md) | Аль-Махтас `candidate`; прочитаны первичные отчёты восточного берега и цитаты паломников; участок Мадабы проверен по рисунку Palmer/Guthe, история традиции уточнена по Di Segni/Knust; западный берег имеет обзор 2003 г. и запись HUJI, но первичная археология и издание Avi-Yonah — HOLD |
+| P1 | `bethany-beyond-jordan` — [досье](GEO-DOSSIER-bethany-beyond-jordan.md) | Аль-Махтас `candidate`; прочитаны первичные отчёты восточного берега, проверены основной план и бассейны Риториева монастыря; участок Мадабы проверен по рисунку Palmer/Guthe, история традиции уточнена по Di Segni/Knust; западный берег имеет обзор 2003 г. и запись HUJI, но первичная археология и издание Avi-Yonah — HOLD |
 | P2 | `emmaus` — [досье](GEO-DOSSIER-emmaus.md) | Qalunya `candidate`, Nicopolis `alternative`, El-Qubeibeh `minor`; развилка 60/160/7 стадий |
 | P2 | `cana` — [досье](GEO-DOSSIER-cana.md) | Хирбет-Кана / Кафр-Канна; остаётся Product data debt |
 | P2 | `mount-beatitudes` — [досье](GEO-DOSSIER-mount-beatitudes.md) | традиционная и альтернативная локализации разведены |
