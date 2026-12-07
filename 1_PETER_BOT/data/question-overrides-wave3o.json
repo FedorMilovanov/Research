@@ -53,7 +53,10 @@
       "id": "w3q_111",
       "supersedes_fields": [
         "source_minimum",
-        "do_not_claim"
+        "do_not_claim",
+        "stem",
+        "keyed_concept",
+        "tested_distinction"
       ],
       "source_minimum": [
         "sblgnt",
@@ -61,7 +64,10 @@
         "w3_storms_1peter",
         "w3g_step_varapp_1p5"
       ],
-      "do_not_claim": "Do not equate the imperative in the printed SBLGNT with the indicative variant; distinguish the common theme of standing in grace from grammatical force. STEP is a secondary apparatus, not direct ECM."
+      "do_not_claim": "Do not equate the imperative in the printed SBLGNT with the indicative variant; distinguish the common theme of standing in grace from grammatical force. STEP is a secondary apparatus, not direct ECM.",
+      "stem": "Как практически применять заключительное свидетельство об истинной благодати Божьей, различая формы στῆτε и ἑστήκατε в 1 Пет. 5:12?",
+      "keyed_concept": "Устойчиво держаться возвещённой благодати и увещания письма, не превращая благодать в разрешение на пассивность. В SBLGNT στῆτε — аорист повелительного наклонения (стойте); разночтение ἑστήκατε — перфект изъявительного наклонения (вы стоите). Общая тема стояния в благодати сохраняется, но грамматическая сила форм неодинакова.",
+      "tested_distinction": "standing in grace vs passivity or license; shared pastoral theme vs distinct grammatical force of imperative and indicative"
     },
     {
       "id": "w3q_112",
