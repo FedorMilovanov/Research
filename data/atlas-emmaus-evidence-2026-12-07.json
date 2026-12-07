@@ -273,15 +273,17 @@
     {
       "id": "EMM-SRC-06",
       "kind": "NEGATIVE_EVIDENCE",
-      "statementRu": "В Мишне (Сукка 4:5) топоним дан как מוֹצָא (môṣāʾ), а не как «Эммаус». Название «Колония» (קָלוֹנְיָא), из которого выводят араб. Qalunya, встречается в талмудической литературе, но НЕ в этом стихе. Следовательно цепочка «Моца → Колония → Qalunya» опирается на два разных корпуса и на позднейшую арабскую форму, а не на одно непрерывное свидетельство.",
-      "verificationState": "CONFIRMED_NEGATIVE_CONTROL",
+      "statementRu": "Иероним, Chronicon, AD 221 (год Авраама 2240, 250-я олимпиада), ЛАТИНСКИЙ ОРИГИНАЛ прочитан дословно: «In Palaestina Nicopolis, quae prius Emmaus vocabatur, urbs condita est, legationis industriam pro ea suscipiente Julio Africano scriptore Temporum». Три факта из одной строки: (1) переименование датировано именно 221 г.; (2) «quae prius Emmaus vocabatur» — имя Эммаус первично, Никополь вторично; (3) «urbs condita est» — ГОРОД БЫЛ ОСНОВАН, то есть до этого городом не был. Это независимо подтверждает Созомена V.21 («прежде был только селением») и снимает возражение «Никополь πόλις, а Лука говорит κώμη». Атрибуция посольства — Юлию Африкану, «scriptor Temporum».",
+      "verificationState": "CLOSED_A1_LATIN_ORIGINAL_READ",
       "evidenceClass": "A1",
-      "accessState": "PARTIAL_OBJECT",
-      "locatorState": "COARSE_LOCATOR_ONLY",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
       "rightsState": "RIGHTS_UNKNOWN",
       "publicationState": "REFERENCE",
       "residualHold": "EVIDENCE_HOLD",
-      "nextStepRu": "Проверить по изданию Мишны (Kaufmann ms. / Albeck) и по талмудическим конкордансам, где именно засвидетельствовано קלוניא и с какой датировкой слоёв."
+      "nextStepRu": "Проверить по изданию Мишны (Kaufmann ms. / Albeck) и по талмудическим конкордансам, где именно засвидетельствовано קלוניא и с какой датировкой слоёв.",
+      "editionRead": "Jerome, Chronicon, anno Abrahae 2240 / Ol. CCL / AD 221, Latin text ed. tertullian.org (Pearse), http://www.tertullian.org/fathers/jerome_chronicle_06_latin_part2.htm, pp.296/297",
+      "noteRu": "Ранее этот пункт стоял как C / EVIDENCE_HOLD по цитатам из вторичных источников. Теперь прочитан латинский текст по изданию. Остаётся расхождение с Созоменом V.21, который относит переименование ко времени после 70 г.; оба свидетеля прочитаны дословно, и противоречие между ними не снято."
     },
     {
       "id": "EMM-ARG-01",
@@ -413,9 +415,7 @@
     ],
     "heldUnconfirmed": [
       "EMM-TXT-02",
-      "EMM-NEG-01",
-      "EMM-SRC-06",
-      "EMM-SRC-06"
+      "EMM-NEG-01"
     ],
     "noSingleAnswer": true,
     "uncertaintyPreserved": "Neither 60 nor 160, neither Nicopolis nor Qalunya nor Qubeibeh nor Abu Ghosh can be established as certain from the evidence actually read in this session. The honest output is an ordered constraint set, not a point.",
@@ -424,6 +424,9 @@
     ],
     "selfCorrections": [
       "EMM-ARG-03 -> retracted; superseded by EMM-ARG-04"
+    ],
+    "closedHolds": [
+      "EMM-SRC-06 (221 CE dating: Latin original read)"
     ]
   },
   "verification": {
