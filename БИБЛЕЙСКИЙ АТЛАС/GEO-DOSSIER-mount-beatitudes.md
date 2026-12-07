@@ -4,7 +4,7 @@
 - **Product read anchor:** `e522af445ec4b6ca684ed920853a364c346ada03` (только чтение; запись в Product не производилась).
 - **Текущее состояние Product:** `data/atlas/places/mount-beatitudes.json`, blob `992513a43ed67521c244b8988928924aaa36a8ce`; `needsReview:false`, `rank:2`, `type:mountain`; `manualGeo=32.882,35.5556`; `placements.levant=(650,662)`; карта `yeshua`, `localId=mount_beatitudes`.
 - **Review state:** в `data/atlas/review-decisions.json` уже есть `dossierConfirmed[mount-beatitudes]` и `typeOverrides[mount-beatitudes]=mountain`. Эта редакция досье не меняет Product data и не «закрывает» review повторно.
-- **Статус Research:** точка остаётся `candidate/traditional`; печатный Петр Диакон в MPL 173 и полный текст первичного отчёта Багатти 1937 г. прочитаны напрямую; критический аппарат Петра, визуальная колляция планов Багатти и OCR-критические места остаются `EVIDENCE_HOLD` / `LOCATOR_HOLD`; `PUBLICATION_HOLD` сохраняется.
+- **Статус Research:** точка остаётся `candidate/traditional`; Петр Диакон прочитан в MPL 173, Gamurrini 1887 и CSEL 39 с аппаратом, полный текст отчёта Багатти 1937 г. прочитан напрямую; Weber CCL 175, рукописное изображение, визуальная колляция планов Багатти и OCR-критические места остаются `EVIDENCE_HOLD` / `LOCATOR_HOLD`; `PUBLICATION_HOLD` сохраняется.
 - **Позиция сайта:** Нагорная проповедь (Мф 5–7) произнесена исторически; Евангелия не называют гору по имени — вопрос не «какая из гор X», а «какую традицию показываем и как честно её подписываем».
 
 ## 🚩 Суть вопроса
@@ -46,9 +46,11 @@
 | MB-H04 | B. Bagatti, “La cappella sul Monte delle Beatitudini. Scavo della Custodia di Terra Santa”, *Rivista di Archeologia Cristiana* 14 (1937), 43–91; [MaNDA record 619177](https://mandadb.hu/tetel/619177/La_Cappella_sul_monte_delle_Beatitudini), [PDF 965647](https://mandadb.hu/dokumentum/965647/lacappellasulmontedellebeatitudini.pdf), 55 pp. | A2 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | PUBLICATION_ELIGIBLE | REFERENCE | Полный текст прочитан; MaNDA указывает CC BY 4.0. `EVIDENCE_HOLD` / `LOCATOR_HOLD` только для визуальной колляции Tav. I–III и OCR-критических мест; `ARCHIVE_HOLD` и `RIGHTS_HOLD` сняты для цифровой копии |
 | MB-H05 | B. Cobbey Crisler, “The Acoustics and Crowd Capacity of Natural Theaters in Palestine”, *Biblical Archaeologist* 39/4 (1976), 128–141 | B1 | PARTIAL_OBJECT | COARSE_LOCATOR_ONLY | PERMISSION_REQUIRED | REFERENCE | `LOCATOR_HOLD`, `EVIDENCE_HOLD`: полный текст не читался; исследовалась Cove of the Sower, не точный пункт горы Блаженств |
 | MB-H06 | [BiblePlaces, Cove of the Sower](https://www.bibleplaces.com/coveofsower/), описание исследования Crisler и полевых наблюдений | B1 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | Вторичная сводка: 5–7 тыс. слушателей в районе бухты; не доказательство локализации проповеди |
-| MB-H07 | Peter the Deacon / фрагмент Эгерии, воспроизведённый Custodia и SBF | B1 | PARTIAL_OBJECT | COARSE_LOCATOR_ONLY | PERMISSION_REQUIRED | REFERENCE | `LOCATOR_HOLD`, `RIGHTS_HOLD`: вторичный маршрут цитаты; для первичной сверки используется MB-H08, для критического аппарата — MB-H09 |
+| MB-H07 | Peter the Deacon / фрагмент Эгерии, воспроизведённый Custodia и SBF | B1 | PARTIAL_OBJECT | COARSE_LOCATOR_ONLY | PERMISSION_REQUIRED | REFERENCE | `LOCATOR_HOLD`, `RIGHTS_HOLD`: вторичный маршрут цитаты; первичная сверка — MB-H08/MB-H10, аппарат CSEL — MB-H11; Weber MB-H09 не получен |
 | MB-H08 | Petrus Diaconus, *Liber de locis sanctis*, [Migne, *Patrologia Latina* 173](http://www.documentacatholicaomnia.eu/04z/z_1107-1140__Petrus_Diaconus__Liber_De_Locis_Sanctis__MLT.pdf.html), cols. 1115–1134B; Galilee itinerary, Capernaum/Tabgha paragraph, фраза `inde in montem, qui juxta est, est spelunca…` | A2 | FULL_OBJECT_VERIFIED | COARSE_LOCATOR_ONLY | PERMISSION_REQUIRED | REFERENCE | Печатный латинский текст прочитан напрямую. `RIGHTS_HOLD`, `PUBLICATION_HOLD`; `LOCATOR_HOLD` на точную колонку/страницу. Это старое печатное издание, не автограф и не критический аппарат |
-| MB-H09 | R. Weber (ed.), Petrus Diaconus, *Liber de locis sanctis*, in *Itineraria et alia geographica*, CCL 175 (Turnhout, 1965), pp. 93–103 | A2 | CATALOG_ONLY | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | `EVIDENCE_HOLD`, `ARCHIVE_HOLD`: критическое издание идентифицировано, но не получено; рукописная колляция, редакторские знаки и происхождение фрагмента не проверены |
+| MB-H09 | R. Weber (ed.), Petrus Diaconus, *Liber de locis sanctis*, in *Itineraria et alia geographica*, CCL 175 (Turnhout, 1965), pp. 93–103 | A2 | CATALOG_ONLY | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | `EVIDENCE_HOLD`, `ARCHIVE_HOLD`: критическое издание идентифицировано, но не получено; его рукописная колляция, редакторские знаки и происхождение фрагмента не проверены |
+| MB-H10 | G. F. Gamurrini (ed.), *S. Hilarii Tractatus de mysteriis et hymni et S. Silviae Aquitanae Peregrinatio ad loca sancta. Accedit Petri Diaconi Liber de locis sanctis* (Romae, 1887), pp. 111–143, spec. p. 132; [Internet Archive](https://archive.org/details/shilariitractat01petrgoog), [full text](https://archive.org/download/shilariitractat01petrgoog/shilariitractat01petrgoog_djvu.txt) | A2 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | PUBLICATION_ELIGIBLE | REFERENCE | Public-domain издание; прямо прочитана фраза `Inde in montem, qui iuxta est, est spelunca…`; точная страница p. 132. Не критический аппарат |
+| MB-H11 | P. Geyer (ed.), *Itinera hierosolymitana saeculi IIII–VIII*, CSEL 39 (Vindobonae, 1898), Petri Diaconi pp. 106–143, spec. p. 113 и apparatus; [Corpus Corporum id 14900](https://mlat.uzh.ch/browser/14900:11), [scan record](https://archive.org/details/itinerahierosol00geyegoog), [OCR](https://archive.org/download/itinerahierosol00geyegoog/itinerahierosol00geyegoog_djvu.txt) | A2 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | Текст и аппарат прочитаны; OCR скана подтверждает `specula` и `spelunca C specula ipse conieci`. `specula` — конъектура Гейера, а не чтение рукописи; изображение страницы не осмотрено. Год `2014` в метаданных CC не принят как дата издания: библиография и скан указывают 1898. Не заменяет Weber CCL 175 и визуальную колляцию |
 
 ## 🔬 Анализ и отрицательные данные
 
@@ -64,19 +66,24 @@ SBLGNT Мф 5:1 читает `ἀνέβη εἰς τὸ ὄρος` — «взо�
 
 > Juxta cujus ecclesia paricetes via publica transit, ubi Mattbæus apostolus teloneum habuit ; inde in montem, qui juxta est, est spelunca, in qua ascendens beatitudines dixit Salvator.
 
-Багатти в первичном отчёте 1937 г., pp. 39–40, приводит тот же фрагмент по изданию Гамуррини и обсуждает варианты `spelunca` / `specula`: он предпочитает чтение кодекса `spelunca`, поскольку оно согласуется с найденной гротой. Это независимое от Migne свидетельство о рецепции текста и археологическом контексте, но не критический аппарат Weber.
+Два дополнительных печатных маршрута прочитаны напрямую:
+
+- **Gamurrini 1887, p. 132** (`MB-H10`): `Iuxta cuius ecclesiae parietes via publica transit, ubi Mattheus apostolus theloneum habuit. Inde in montem, qui iuxta est, est spelunca, in qua ascendens beatitudines dixit Salvator.` Это типографически независимая от Migne публикация, а не новый рукописный свидетель; здесь есть точный страничный локатор. Орфография отличается от MPL (`parietes` / `paricetes`, `Mattheus` / `Mattbæus`, `theloneum` / `teloneum`), но ключевое чтение — `spelunca`.
+- **Geyer, CSEL 39, p. 113 и apparatus** (`MB-H11`): текст печатает `Inde in montem, qui iuxta est, est specula, in qua ascendens beatitudines dixit Saluator.` Однако аппарат прямо говорит: **`spelunca C specula ipse conieci`**. Следовательно, `specula` — **конъектура Гейера**, а не рукописное чтение и не независимый свидетель; кодекс `C` даёт `spelunca`. OCR Google-скана также содержит и `specula` в тексте, и эту аппаратную формулу; само изображение страницы ещё не осмотрено.
+
+Багатти в первичном отчёте 1937 г., pp. 39–40, приводит тот же фрагмент по изданию Гамуррини и обсуждает `spelunca` / `specula`: он предпочитает чтение кодекса `spelunca`, поскольку оно согласуется с найденной гротой. Теперь это соотносится с аппаратом CSEL 39: Гейер также знал чтение `C` как `spelunca`, но сам предложил конъектуру `specula`. Это не отменяет археологического аргумента Багатти и не делает `specula` древним свидетельством.
 
 Извлечение PDF сохраняет типографические неровности староиздания (`paricetes`, `Mattbæus`); они не исправляются молча. Для настоящего досье существенна вторая часть: **«далее есть гора, которая рядом, есть грот, в который, поднявшись, Спаситель сказал блаженства»**. Это подтверждает печатную латинскую традицию о гроте у nearby mountain, но не устанавливает современный храм Барлуцци и не доказывает непрерывную память о точном уступе.
 
 Границы проверки точные:
 
 - оригинальный Galilee-раздел *Itinerarium Egeriae* не сохранился; текст доходит через более поздний сборник Петра Диакона;
-- проверено **печатное издание MPL 173**, а не автограф, не рукописная колляция и не критический аппарат;
-- точная колонка/страница внутри cols. 1115–1134B в извлечении не зафиксирована — `LOCATOR_HOLD`; уникальная фраза даёт воспроизводимый поисковый locator;
-- критическое издание R. Weber, CCL 175 (1965), pp. 93–103, идентифицировано, но не получено — `EVIDENCE_HOLD`, `ARCHIVE_HOLD`;
+- проверены **MPL 173, Gamurrini 1887 и CSEL 39 с аппаратом**, но не автограф и не визуальная рукописная колляция;
+- точная страница Gamurrini (p. 132) и страница CSEL с аппаратом (p. 113) зафиксированы; точная колонка MPL внутри cols. 1115–1134B в извлечении не установлена — остаточный `LOCATOR_HOLD` только для MPL;
+- критическое издание R. Weber, CCL 175 (1965), pp. 93–103, идентифицировано, но не получено — `EVIDENCE_HOLD`, `ARCHIVE_HOLD`; его текст и аппарат не могут считаться проверенными по CSEL;
 - Custodia и SBF остаются вторичными маршрутами (`MB-H01`, `MB-H02`, `MB-H07`), а не заменой первичной сверки.
 
-Поэтому корректная формулировка — «позднеантичная традиция, сохранённая через Петра Диакона; печатный текст MPL 173 прочитан», а не «Эгерия точно указала нынешнюю точку» или «критический текст полностью проверен».
+Поэтому корректная формулировка — «позднеантичная традиция, сохранённая через Петра Диакона; MPL 173, Gamurrini 1887 и CSEL 39 прочитаны, причём `specula` в CSEL — редакторская конъектура», а не «Эгерия точно указала нынешнюю точку» или «критический текст Weber полностью проверен».
 
 ### 3. Археология: первичный отчёт Багатти прочитан
 
@@ -132,14 +139,14 @@ Product хранит традиционный `manualGeo` и placement на `yes
 - **1935** — раскопки Багатти древнего святилища: первичный отчёт датирует начало 20 мая и возобновление 13 декабря; 1936 г. в Custodia — вторичное расхождение.
 - **1937–1938** — строительство современного храма Барлуцци выше древней капеллы.
 - **1976** — публикация акустического исследования Cove of the Sower.
-- **2026-12-07 (UTC)** — проверены Product record, SBLGNT, Custodia/SBF, HUJI, вторичный акустический маршрут, печатный Петр Диакон в MPL 173 и полный текст отчёта Багатти 1937 г. из MaNDA; критический аппарат Weber, рукописная передача Петра и визуальная колляция планов Багатти остаются `EVIDENCE_HOLD` / `LOCATOR_HOLD`.
+- **2026-12-07 (UTC)** — проверены Product record, SBLGNT, Custodia/SBF, HUJI, вторичный акустический маршрут, Петр Диакон в MPL 173, Gamurrini 1887 и CSEL 39 с аппаратом, а также полный текст отчёта Багатти 1937 г. из MaNDA; Weber CCL 175, рукописная передача Петра и визуальная колляция планов Багатти остаются `EVIDENCE_HOLD` / `LOCATOR_HOLD`.
 
 ## 🧾 Supersession прежних формулировок
 
 Эта редакция заменяет следующие утверждения предыдущей версии:
 
 - **«Level A / Level B / Level C»** → `SUPERSEDED`: используются только `A1/A2/A3/B1/C/D` и независимые оси состояния.
-- **«Эгерия описывает гору, где Господь учил блаженствам»** → `SUPERSEDED`: печатный Петр Диакон в MPL 173 говорит о гроте у nearby mountain; точный маркер современного храма не указан, критический аппарат не проверен.
+- **«Эгерия описывает гору, где Господь учил блаженствам»** → `SUPERSEDED`: печатный Петр Диакон говорит о гроте у nearby mountain; MPL 173 и Gamurrini 1887 дают `spelunca`, CSEL 39 печатает `specula` как конъектуру Гейера. Точный маркер современного храма не указан, Weber не проверен.
 - **«непрерывная память паломников»** → `SUPERSEDED`: доступные источники дают позднеантичную традицию и более поздние слои, но не непрерывный документальный ряд от I в. до современности.
 - **«акустические замеры склона подтверждают тысячи слушателей»** → `SUPERSEDED`: исследование касалось Cove of the Sower; это региональный аргумент, не доказательство локализации.
 - **«досье закрывает review»** → `SUPERSEDED`: на Product anchor review уже закрыт строкой `dossierConfirmed`; эта редакция только уточняет доказательную границу.
@@ -154,11 +161,11 @@ Product хранит традиционный `manualGeo` и placement на `yes
 - Страницы Custodia/SBF заявляют права владельца; текст и изображения не копировались в Product и требуют разрешения для повторного использования (`RIGHTS_HOLD`).
 - PDF MPL 173 на Documenta Catholica Omnia прочитан для проверки, но его страница заявляет права Cooperatorum Veritatis Societas; воспроизведение сканов/существенных фрагментов не разрешено (`RIGHTS_HOLD`, `PUBLICATION_HOLD`). Короткая цитата приведена только как исследовательский locator.
 - Изображения HUJI, BiblePlaces и сканы публикаций не воспроизводились; ссылки оставлены как research leads.
-- Отчёт Багатти получен из MaNDA под CC BY 4.0; полный текст прочитан, но планы и OCR-критические места ещё не коллированы визуально. Полный текст Crisler не читался. Для Петра проверен только печатный MPL 173; критическое издание Weber и рукописная передача остаются под HOLD.
+- Отчёт Багатти получен из MaNDA под CC BY 4.0; полный текст прочитан, но планы и OCR-критические места ещё не коллированы визуально. Полный текст Crisler не читался. Для Петра проверены печатные MPL 173, Gamurrini 1887 (public domain) и CSEL 39 с аппаратом; права скана/цитирования CSEL требуют отдельного подтверждения. Weber CCL 175 и рукописная передача остаются под HOLD.
 
 ## ➡️ Следующее проверяемое действие
 
-1. Получить критический текст Петра Диакона R. Weber, CCL 175 (1965), pp. 93–103, и сверить фрагмент Эгерии, редакторские знаки, рукописную основу и точную колонку/страницу; печатный MPL 173 уже прочитан, но этого недостаточно для снятия `EVIDENCE_HOLD`.
+1. Получить критический текст Петра Диакона R. Weber, CCL 175 (1965), pp. 93–103, и сверить фрагмент Эгерии, редакторские знаки, рукописную основу и точную колонку/страницу; MPL 173, Gamurrini 1887 и CSEL 39 с аппаратом уже прочитаны, но не заменяют Weber для снятия `EVIDENCE_HOLD`.
 2. Визуально коллировать Tav. I–III отчёта Багатти и OCR-критические строки pp. 1–2, 11–13, 37–40 и 47–49; полный текст уже прочитан, но планы и отдельные находки ещё не проверены по изображениям.
 3. Сверить датировку капеллы и монастыря по керамике и позднейшим публикациям, не растворяя IV–VI вв. в одну дату.
 4. Если акустический аргумент нужен Product, получить полный Crisler 1976 и проверить, какие именно участки бухты измерялись; не переносить оценку на точку горы Блаженств.
