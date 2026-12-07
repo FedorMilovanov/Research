@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "authorityId": "ATLAS-REGISTRY-CONSISTENCY-AUDIT-2026-12-07",
+  "status": "READ_ONLY_SNAPSHOT_NOT_AUTHORITY",
+  "authorityNote": "Read-only measurement snapshot of a Product checkout. Not a corpus authority, not a second source of truth. Reproducible with scripts/atlas_registry_consistency_audit.py.",
+  "productHeadChecked": "e522af445ec4b6ca684ed920853a364c346ada03",
+  "method": "Ratio of marker-implied great-circle distance to real top-identification distance, across all places with both a levant placement and a geographic identification. The median ratio calibrates the space; per-place normalised ratio exposes contradictions.",
+  "declared_kmPerUnit": 0.92,
+  "effective_kmPerUnit": 0.933,
+  "placesAudited": 84,
+  "medianRatio": 0.986,
+  "ratioIQR": [
+    0.956,
+    0.998
+  ],
+  "interpretationRu": "Медианное отношение 0.986 и IQR 0.956–0.998 означают, что проекция levant эмпирически калибрована: заявленный kmPerUnit=0.92 фактически 0.933, разброс ±3%. Это важно, потому что снимает защиту 'legacy-artistic, координатам нельзя верить' с отдельных дефектов: если система в целом согласована на ±3%, то место с нормализованным отношением 3.27 не может объясняться погрешностью проекции.",
+  "highConfidenceDefects": [
+    {
+      "id": "emmaus",
+      "normalisedRatio": 3.27,
+      "reasonRu": "Топ-идентификация — Qalunya (6.9 км от Иерусалима), а маркер стоит на 22.1 км. Никакая калибровка не сводит 3.27 к 1.0."
+    },
+    {
+      "id": "sorek",
+      "normalisedRatio": 1.22,
+      "reasonRu": "Единственная идентификация, статус consensus (Nahal Sorek). Маркер удалён от Иерусалима на 21.2 км вместо 17.6 км (+20%). Уверенность максимальна: спорить не о чем, идентификация одна и консенсусная."
+    },
+    {
+      "id": "bethany",
+      "normalisedRatio": 2.36,
+      "reasonRu": "Единственная идентификация, статус primary (Al Eizariya, ~2 км от Иерусалима), а маркер — в 5.0 км. Ошибка мала в абсолютных числах, но двукратна по отношению."
+    }
+  ],
+  "lowConfidenceOrExplained": [
+    {
+      "id": "aaron-mount",
+      "normalisedRatio": 1.51,
+      "reasonRu": "Все идентификации — candidate/alternative/minor, разброс велик; расхождение может отражать выбор иной идентификации."
+    },
+    {
+      "id": "plains-moab",
+      "normalisedRatio": 1.49,
+      "reasonRu": "Здесь возможен семантический дефект: 'равнины Моава' — область, а топ-идентификация 'Tall el Hammam' — конкретный тель на севере. Маркер может стоять в центре области, а identification — на севере. Это не обязательно ошибка координат."
+    },
+    {
+      "id": "elim",
+      "normalisedRatio": 0.72,
+      "reasonRu": "Спорная синайская локализация; Wadi Gharandal не бесспорен."
+    },
+    {
+      "id": "marah",
+      "normalisedRatio": 0.73,
+      "reasonRu": "Спорная локализация; идентификации candidate/alternative."
+    },
+    {
+      "id": "hovah",
+      "normalisedRatio": 0.8,
+      "reasonRu": "Несколько alternative, включая 'Damascus' — сама идентификация сомнительна."
+    },
+    {
+      "id": "mount-sinai",
+      "normalisedRatio": 1.19,
+      "reasonRu": "14 идентификаций; маркер, вероятно, отражает иную, чем топ, но это ожидаемо для нерешённого места и не является дефектом."
+    }
+  ],
+  "scopeCaveats": [
+    "Аудит сравнивает маркер с ТОП-идентификацией; для мест с несколькими равноправными кандидатами расхождение не обязательно ошибка.",
+    "Для 'областей' (plains-moab и подобных) маркер может законно стоять не на точечной идентификации.",
+    "Оценка не устанавливает, КАКАЯ идентификация верна — только что маркер и данные одного места несовместимы."
+  ]
+}
