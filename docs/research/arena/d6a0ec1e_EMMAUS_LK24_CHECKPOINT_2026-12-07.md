@@ -263,4 +263,83 @@
 
 ---
 
-*Пакет написан в ветке `arena/d6a0ec1e-research` от a6a6d2f. Правки канонического досье и Product из этой ветки не выполнялись. Числа V7 — локальный расчёт, воспроизводится скриптом `python3 -` (haversine, параметры указаны в V7). Addendum §7–§8 — тот же день, та же PR-цепочка #668.*
+## 9. Addendum 3: разбор открытых EV-HOLD (явный авторайз владельца: research + один push)
+
+**Авторизация:** пользователь явно подтвердил продолжение (диалог после директивы приёмки «новых push не делать»): research + **один** push в существующую ветку `arena/d6a0ec1e-research`, без новых веток/PR. Статус приёмки Sinai (RETIRED, issuecomment-7496509967) не меняется и не оспаривается. Дата: 2026-12-07/08.
+
+**Источники этой волны (все — прямое чтение в сессии):**
+- **W1** Иосиф, *Of the War*, Book VII (Уистон, penelope.uchicago.edu/josephus/war-7.html, чанки 6–7) — **A2**;
+- **W2** Иосиф, *Antiquities*, Book XII (Уистон, penelope…/ant-12.html, чанк 12) — **A2**;
+- **W3** CATSS/CCAT, «Text and Textual Variants for the Old Greek Book of 1 Maccabees» (Pastis 1994 по Kappler, *Göttingen* 9.1, 1936/1990; ccat.sas.upenn.edu/…/1Macc.html, чанки 5, 17) — **A2/A3** (электронное издание; файл сам предупреждает «early draft»);
+- **W4** Vulgata Latina, Lucas 24 (две независимые веб-транскрипции: bibliacatolica.com.br, latinprayer.org) — **A3**;
+- **W5** Strack–Billerbeck, *Komm. z. NT aus Talmud u. Midrasch*, Bd. II (München 1924), полный OCR-текст издания (archive.org/details/KommentarZumNeuenTestamentAusTalmudUndMidraschVol.2, djvu.txt, чанки 154–155; HathiTrust PD/Google-digitized) — **A3**;
+- **W6** JSTOR-оглавление RB 5 (1896) (jstor.org/stable/i40171428) — **A3** (только оглавление/страницы);
+- **W7** thetextofthegospels.com (2018) — **B1** (транскрипция маргиналии Фульденсиса и репортаж аппарата UBS).
+
+### V13. HOLD-EV-5 — **ЗАКРЫТ**: Уистон, War VII.6.6 verbatim
+
+> «About the same time it was that Cæsar sent a letter to Bassus, and to Liberius Maximus… he assigned a place for eight hundred men only, whom he had dismissed from his army, which he gave them for their habitation. **It is called Emmaus… and is distant from Jerusalem threescore furlongs**…»
+> — Josephus, *Of the War*, Book VII, ch. 6 §6 (Whiston), penelope war-7.html, чанки 6–7 (A2, прочитано verbatim).
+
+**Следствие:** английская печатная традиция Уистона даёт «60 furlongs» при 800 ветеранах — подтверждает V4-дельту (Низе: 30/τριάκοντα; Уистон: 60) и Laney-тезис о гармонизации.
+
+### V14. HOLD-EV-8 — **ЗАКРЫТ**: Иосиф, Ant. XII.7.3–4 verbatim
+
+> §3: «…and sent them against Judea, who came as far as **the city Emmaus, and pitched their camp in the plain countrey**.»
+> §4: «…he marched all night to those enemies that were at **Emmaus**… But about break of day Judas appeared to those enemies that were at Emmaus, with only three thousand men…»
+> — Josephus, *Antiquities*, Book XII, ch. 7 §§3–4 (Whiston), penelope ant-12.html, чанк 12 (A2, прочитано verbatim).
+
+**Следствие:** цитата Ф-Р по Ant. 12.7.4 (сражение у Эммауса) подтверждена первичным текстом; расстояние в этом месте у Иосифа **не называется**.
+
+### V15. HOLD-EV-4 — **ЗАКРЫТ**: LXX, 1 Макк 3:40 / 3:57 / 9:50–51 (греческий)
+
+Прочитано по CATSS/W3 (леммы = текст Kappler/Göttingen; варианты = корпуса):
+- **3:40:** леммы «ἀπῆρε … παρενεβαλεν … **Ἀμμαους** (scripsi, cf. praef. p.42)»; варианты имени: αμμαου S V; αμμαουν A; αμμαουμ 62-542 46 106 340; εμμαουμ q; εμμαους L-19-93 55 58 311; «εμμαου (Niese, εμμαους codd. FLAMVW Lat)» (Jos. XII 298).
+- **3:57:** «παρενεβαλον … νότον … **Αμμαους** (S)» (варианты αμμαουμ / εμμαουμ / εμμαους…).
+- **9:50:** «ωκοδομησαν … **Αμμαους** (S* 542, cf. praef. p.42)»; варианты: εμμαουμ A q L-19-62 46 106 311 340; αμμαουμ V 55; εμμαους 56 58 и др. — **9:51:** «εθετο … φρουρας» (гарнизон) подтверждён леммой.
+
+**Оговорка класса:** файл позиционируется редакторами как «early draft» (1994) — класс A3 для точности текста, сверки с печатным Kappler не было → residual-замечание, не HOLD.
+
+### V16. HOLD-EV-9 — **ЗАКРЫТ (+ коррекция лида)**: Strack–Billerbeck II, pp.269–271 verbatim (OCR)
+
+Прочитано по W5 (чанки 154–155; маркеры страниц «270», «Lukas 24, 13 (Nr. 2); 24,16 271», «272»), ключевые места (OCR-переписка, дословно):
+- Заголовок: «**24,13: In einen Flecken, der von Jerusalem 60 Stadien entfernt war, der den Namen Emmaus hatte.**»
+- «**1. Das südöstlich von Lydda gelegene Emmaus**… später Nikopolis… Am was… lag von Jerusalem **160—170 Stadien** entfernt; **schon aus diesem Grunde kann es nicht das Emmaus in Lk 24,13 sein.**»
+- Nr. 2 (p.271), перевод Bell Jud 7,6,6: «Nur 800 aus dem Heer Entlassenen gab er einen Flecken… der Emmaus heißt u. von Jerusalem **30 Stadien** entfernt ist. **(So die richtige Lesart; die Lesung „60 Stadien" stammt erst aus Lk 24,13.)**»
+- Мишна и палестинский Талмуд: «**H Sukka 4, 5**… Unterhalb Jerusalems lag ein Ort, der [Ammam] hieß (vgl. [Ophni] Jos 18,26)…»; «**pSukka 4, 54 b, 56**: R. Tanchuma (um 380) hat gesagt: [Kolonie] ist sein Name»; «**Sukka 45 a**: … ist der Ort Qelonja; unser Mischnalehrer meint: Warum heißt der Ort Moca? Weil er (als römische Kolonie) frei ausgeht…»
+- «Diese talmudischen Stellen haben ohne Zweifel denselben Ort im Auge, der bei Josephus, **Bell Jud 7, 6, 6 Emmaus** heißt… Dann ist es… eine ansprechende Vermutung, daß derjenige Ort im Nordwesten Jerusalems, der noch heute **„Kulonje"** heißt, die Stätte bezeichnet, an der das alte, auch Lk 24,13 gemeinte Emmaus gelegen hat. Dem Unterschied, der zwischen Lukas u. Josephus in der Entfernungsangabe besteht (**60 Stadien = 11,1 km u. 30 Stadien**) kommt eine besondere Bedeutung nicht zu; ungefähre Schätzungen haben immer nur bedingten Wert.»
+
+**Коррекция лида:** в HOLD-EV-9 было указано «эммаус-свидетельство **в трактате о Хануке**» — по прочитанному тексту цитируется трактат **Сукка** (Сукка 4:5 / Sukka 45a, Лаубхюттенфест), не Ханука. Лид исправлен; содержание закрыто по изданию.
+
+### V17. HOLD-EV-6 — **СУЖЕН**: Вульгата закрыта, Фульденсис — нет
+
+- **Вульгата (закрыта, A3 verbatim, W4, две независимые транскрипции):** «Et ecce duo ex illis ibant ipsa die in castellum, quod erat **in spatio stadiorum sexaginta** ab Ierusalem, nomine Emmaus.» — Clementina: **60**.
+- **Фульденсис (сузен, тело не читано):** маргиналия fol. **174r** (греч., для Лк 24:13): «ἑκατὸν ἑξηκοντα λεκτε[ον] ουτω γαρ τа ακριβη περι εχου» — attested **B1** (W7) вместе с репортажем, что аппарат UBS списывает Vulgate (=60) и «Vulgate manuscripts» (=160, включая Fuldensis). Прямое чтение тела (изображения fuldig.hs-fulda.de, Ranke 1868) не выполнено → остаток открыт.
+
+### V18. Сужения EV-3, EV-9a, EV-10 (без закрытия)
+
+- **EV-3 (аппарат Лк 24:13):** содержание аппарата теперь аттестовано тремя независимыми слоями: S15 (веб-выписка), заметка Метцгера (V10, B1: ἑκατὸν ἑξήκοντα = א K* Q P syrPal arm; «seven» у ite = scribal blunder), W7 (B1, репортаж UBS: vg — за 60, vg(mss) — за 160, вкл. Fuldensis). **NA28/UBS5 (печатный аппарат с номером) не читаны** (paywall) → открыт, сузен до «сверка с печатным NA28/UBS5».
+- **EV-9a (Lagrange RB 1896):** локатор подтверждён точно: **M.-J. Lagrange, «Origène, la critique textuelle et la tradition topographique (fin)», RB 5 (1896), pp. 87–92** (оглавление JSTOR W6 прочитано; утверждение — на **p. 91** по сноске 3 Laney, S13, читанной ранее). Тело статьи — JSTOR/paywall → открыт, сузен до «тело RB 5 (1896) 87–92».
+- **EV-10 («60» в рукописях Иосифа):** MSS-аппарат Низе не читан. Данные волны: CATSS-примечание о чтении Низе («εμμαου (Niese, εμμαους codd. FLAMVW Lat)», W3) + прямое чтение Уистона (60, V13) + Strack–Billerbeck «richtige Lesart» = 30 (V16) + lexicon-выписка (Dindorf/Bekker, B1) — но **список рукописей** (издание аппарата) не открыт → открыт, сузен до «Niese/издание с apparatus».
+
+### Состояние HOLD после addendum §9
+
+| ID | Статус |
+|---|---|
+| HOLD-EV-1 (Метцгер) | сужен (§7): текст восстановлен B1; открыто «страница/издание» |
+| HOLD-EV-2 (Евсевий) | сужен (§8): контент+локаторы закрыты; открыта сверка с изданием |
+| HOLD-EV-3 (NA28/UBS5) | **сужен** (V18): содержание тройно аттестовано B1/A3; открыта печать |
+| HOLD-EV-4 (LXX 1 Макк) | **закрыт** (V15) |
+| HOLD-EV-5 (Уистон) | **закрыт** (V13) |
+| HOLD-EV-6 (Вульгата/Фульденсис) | **сужен** (V17): Вульгата закрыта A3; открыто тело Фульденсиса |
+| HOLD-EV-7 (Wikidata) | закрыт (V11, §7) |
+| HOLD-EV-8 (Ant. 12.7.4) | **закрыт** (V14) |
+| HOLD-EV-9 (Strack–Billerbeck II:271) | **закрыт** (V16, A3-OCR); лид «Ханука» → Сукка |
+| HOLD-EV-9a (Lagrange RB 1896) | **сужен** (V18): локатор точный; открыто тело (JSTOR) |
+| HOLD-EV-10 (MSS Иосифа) | **сужен** (V18): открыт список рукописей |
+
+**Итог волны:** закрыто 4 (EV-4, 5, 8, 9), сужено 4 (EV-3, 6, 9a, 10), без изменений 2 (EV-1, 2 — уже сужены), закрыт ранее 1 (EV-7). Все остатки — **библиотечные** (NA28/UBS5, печать Kappler, JSTOR, тело Фульденсиса, apparatus Низе) → по Emmaus-HOLDs объявлен **STOP_DISCOVERY** (веб-поиск маргинален). §5.3 частично устарел (EV-4/5/8 теперь прочитаны) — актуальна эта таблица.
+
+---
+
+*Пакет написан в ветке `arena/d6a0ec1e-research` от a6a6d2f. Правки канонического досье и Product из этой ветки не выполнялись. Числа V7 — локальный расчёт, воспроизводится скриптом `python3 -` (haversine, параметры указаны в V7). Addendum §7–§9 — та же PR-цепочка #668; §9 — по явному авторайзу владельца (research + один push).*
