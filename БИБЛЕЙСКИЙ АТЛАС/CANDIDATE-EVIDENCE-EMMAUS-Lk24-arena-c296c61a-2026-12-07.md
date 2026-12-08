@@ -108,6 +108,11 @@
 | **AA1** | 8 принципов `policy` прочитаны; пакет исполняет **4 из 8** | **САМОАУДИТ** |
 | **AA2** | Нарушены: `urlReachabilityIsNotContentVerification` (§Q — отождествление по нумерации), `bibliographicRecordIsNotFullObject` (§A — Metzger/NA28 как опора) | **НАРУШЕНИЯ** |
 | **AA3** | **Системное нарушение**: `transitiveAuthorityInputsMustBeValidated` — аудит §X построен по README без проверки его authority-входов (AGENT_RULES §4, policy-v2). Причина ошибок классов 1–2 | **КОРНЕВАЯ ОШИБКА** |
+| **AB1** | Найден **третий уровень authority**: `CURRENT_AUTHORITY.md` → registry → root `00_RESEARCH_CURRENT_AUTHORITY_2026-08-02.md` + corpus `БИБЛЕЙСКИЙ АТЛАС/00_CURRENT_AUTHORITY_2026-08-02.md`. В пакете не было ни разу | **НОВЫЙ УРОВЕНЬ** |
+| **AB2** | Corpus authority §4 = **обязательный Product contract из 7 пунктов** для Пи-Гахирофа | **ТРЕБОВАНИЕ** |
+| **AB3** | В Product (`b7f5ec74`) найден `karty/ishod/pihahiroth-authority.json`; **6 из 7 пунктов исполнено, 1 частично** (нет dataset/date на palaeowater layer). Enforcement в сборке: `renderSinglePoint===false`, ровно 3 коридора, ≥5 source bindings; точка скрыта CSS `display:none`, но запись сохранена | **ИСПОЛНЕНО** |
+| **AB4** | `places/pihahiroth.json` **не** содержит uncertainty-полей: `type:camp`, одна `placements.levant` (360,970), `needsReview:false`. Контракт живёт в карте, реестр — допродуктовый. Не дефект рендера (§V: иных потребителей нет) | **РАЗРЫВ РЕЕСТР/КАРТА** |
+| **AB5** | README:53 держит pihahiroth как `P0 active`, хотя corpus authority §3 объявила строку superseded, а §6 закрывает research-часть | **ПРОТИВОРЕЧИЕ ОЧЕРЕДИ** |
 | **I5** | Геометрия: Qalunya ≈ 37 ст., Эль-Кубейбе ≈ 62 ст., Никополь ≈ 131 ст. по прямой. **Координаты не дефект** | **ПРОВЕРЕНО, не дефект** |
 | **J1** | Механизм Product установлен **3/3**: `geo`/`candidate` всегда = максимальный score OpenBible (`emmaus` 338, `sodom` 250, `ur` 703). **Статус ≠ оценка достоверности** | **УСТАНОВЛЕНО** |
 | **J2** | Содержательная цена: в `sodom` сильный кандидат **Tall el Hammam** = `minor` (30), тогда как Research даёт ему `candidate` | **РАСХОЖДЕНИЕ** |
@@ -2163,3 +2168,104 @@ AGENT_RULES §1: «Каждая запись должна отдельно фи�
 - Оценка «4 из 8» — **моя собственная**; независимой приёмки не было и быть не может (PR закрыт).
 - Проверял принципы по тексту пакета, а не по формальному валидатору: машинной проверки соответствия policy-v2 у меня нет.
 - Принцип `transitiveAuthorityInputsMustBeValidated` я применил только к README Атласа. Другие документы, на которые ссылается пакет (например `GEO-DOSSIER-*.md`), на транзитивные входы **не проверял**.
+
+---
+
+# ЧАСТЬ AB. Найден третий уровень authority — и Пи-Гахироф действительно реализован в Product
+
+**Контекст.** PR #657 закрыт, Product read-only. В §AA.3 я назвал корневой ошибкой то, что строил аудит по README, не проверив его authority-входы. Проверил дальше: у README есть вход, которого нет ни в §X, ни в §Y, ни в §Z.
+
+## AB.1 Три уровня authority, которые я не различал
+
+`CURRENT_AUTHORITY.md` → `data/research-authority-registry-v1.json`:
+
+| Уровень | Документ | Был ли в пакете |
+|---|---|---|
+| root (статус/навигация всего Research) | `00_RESEARCH_CURRENT_AUTHORITY_2026-08-02.md` | **нет ни разу** |
+| control plane | `00_RESEARCH_CONTROL_PLANE_AUTHORITY_2026-08-02.md` | нет |
+| evidence policy | `data/repository-evidence-policy-v2.json` | только §Z |
+| **corpus authority Атласа** | `БИБЛЕЙСКИЙ АТЛАС/00_CURRENT_AUTHORITY_2026-08-02.md` | **нет ни разу** |
+| корпусный контракт | `БИБЛЕЙСКИЙ АТЛАС/README.md` | с §X |
+
+Registry прямо говорит: `exactlyOneRootAuthority = true`, `datedAuthorityMustNotBeOperationalEntrypoint = true`, `formerRootMayRemainSupportingEvidence = true`. И `CURRENT_AUTHORITY.md`: «Не меняйте README/AGENT_RULES на следующий датированный authority-файл».
+
+**Вывод:** иерархия не «README → AGENT_RULES», как я предполагал в §Y. Она: **root → corpus authority → README → досье**. Мой §Y поставил README и AGENT_RULES рядом, хотя над обоими стоит corpus authority, и она **снимает** конфликт: §3 corpus authority говорит, что строки README могут быть `superseded`.
+
+## AB.2 Corpus authority говорит то, чего нет в README
+
+`ATLAS-CURRENT-AUTHORITY-2026-08-02`, §2:
+
+```text
+exact coordinate = UNRESOLVED
+single authoritative point = FORBIDDEN
+Product uncertainty polygons = IMPLEMENTATION REQUIRED
+```
+
+И §4 — **обязательный Product contract** из 7 пунктов. Это уже не исследование: это требование к продукту, зафиксированное authority.
+
+## AB.3 Проверка контракта в Product (read-only, `b7f5ec74`, 2026-12-08)
+
+Клон `gb-is-my-strength` (Product — это он, не репозиторий с именем «Product»; §README:3). Найден **`karty/ishod/pihahiroth-authority.json`** (`PRODUCT-ATLAS-PIHAHIROTH-UNCERTAINTY-2026-08-02`).
+
+| Требование corpus authority §4 | Состояние в Product | Итог |
+|---|---|---|
+| feature как `uncertainty-area`, не confident point | `status: PUBLIC_UNCERTAINTY_CORRIDORS_NO_AUTHORITATIVE_POINT`, `renderSinglePoint: false`, `counts.authoritativePoints: 0` | **ИСПОЛНЕНО** |
+| три corridor variants | `PH-CAND-NORTH` (ALTERNATIVE/LOW), `PH-CAND-BALLAH`, `PH-CAND-BITTER` (CANDIDATE/MODERATE_LOW) | **ИСПОЛНЕНО** |
+| отделить современную гидрографию от реконструированной | `palaeowaterDisclaimer`: «Геометрия схематична: современные канал, озёра и береговые линии нельзя автоматически переносить в поздний бронзовый век» | **ИСПОЛНЕНО** (текстом) |
+| подписать dataset/date/source palaeowater layer | `sourceContract.sourceIds` PH-S01…PH-S09, `textualConstraintIds` PH-T01…PH-T08 — **но date/dataset на слой не привязан** | **ЧАСТИЧНО** |
+| обязательный reader caveat | `readerLabel`: «Точное место Пи-Гахирофа и перехода не установлено; показаны исследовательские коридоры, а не найденная точка» + no-JS блок | **ИСПОЛНЕНО** |
+| source drawer + rights metadata | `rightsContract`: `ORIGINAL_SCHEMATIC_GEOMETRY`, `externalScholarMapReproduced: false`, `baseMapPolicy: EXISTING_PRODUCT_BASEMAP_ONLY` | **ИСПОЛНЕНО** |
+| не воспроизводить издательские карты | `externalScholarMapReproduced: false` + `rights` на каждом коридоре + `forbiddenRuntimeClaims` (включая Ron Wyatt / Нувейба) | **ИСПОЛНЕНО** |
+
+**6 из 7 исполнено, 1 частично.** И исполнение не декларативное:
+
+- `src/components/karty/ishod/IshodMap.astro:124` — `requireValue(authority.renderSinglePoint === false, 'single-point rendering must remain forbidden')`; падает сборка, если флаг изменится;
+- `:125–126` — ровно 3 коридора, порядок и ID зафиксированы (`EXPECTED_CORRIDORS`);
+- `:132` — у каждого коридора проверяется SVG-геометрия;
+- `:133` — ≥5 source bindings на коридор;
+- `:67` — `#stage [data-place-id="pihahiroth"]{display:none!important}` — **историческая точка физически скрыта**, при этом `adaptRoute` **сохраняет** запись (`requireValue(place, 'historical Pihahiroth record missing')`), а не удаляет;
+- `:161` — `wp-suez` вычищается из `verified_waypoints`;
+- `IshodStaticProjection.astro` — no-JS путь перечисляет те же 3 коридора.
+
+## AB.4 Главная находка: точка осталась, но только в реестре
+
+`data/atlas/places/pihahiroth.json`:
+
+```
+type: camp
+placements: { levant: { x: 360, y: 970 } }   ← единственная точка
+needsReview: false
+нет uncertaintyArea, нет exactCoordinateStatus, нет corridors
+identifications: 14 (alternative 1, minor 9, rejected 4, main 0)
+```
+
+То есть **на уровне реестра Пи-Гахироф выглядит как обычное место с одной точкой**, и ничто в записи не говорит, что authoritative point запрещён. Запись **не** помечена `needsReview`.
+
+Но это **не дефект рендера**: карта его скрывает (§AB.3), а другой потребитель `placements` в Product отсутствует — это установлено в §V.
+
+⇒ **Точное утверждение:** реализация контракта живёт в **карте** (`karty/ishod/` + компонент), а **реестр мест остался допродуктовым**. Разделение осознанное (реестр — источник для многих карт, `placements` — знак на канве), но означает: любой **новый** потребитель `places/pihahiroth.json` получит confident point без единого предупреждения.
+
+## AB.5 Очередь README противоречит corpus authority
+
+`README` строка 53: `P0 active | pihahiroth | owner-review, primary-source strengthening, locator and rights work`.
+`corpus authority` §3: строка P2 про pihahiroth **superseded**; §6: открыты только Product polygons, palaeowater, credits, owner-review готовых досье.
+
+Corpus authority сама объявляет README-строку superseded — значит **README устарел** и это не моё открытие, а записанное решение. Но: README ставит pihahiroth в **P0 active**, то есть в голову очереди, тогда как §6 говорит, что исследовательская часть закрыта.
+
+**Практическое следствие для владельца:** если P0-очередь читается буквально, силы пойдут на «primary-source strengthening» уже закрытого вопроса вместо Product polygons.
+
+## AB.6 Что это меняет в пакете
+
+| Часть | Что неверно |
+|---|---|
+| §X (аудит README) | аудит вёлся по документу, который corpus authority уже признала устаревшим в части pihahiroth |
+| §Y (7 vs 8 разделов) | конфликт снимается иерархией: corpus authority выше README, root authority выше обоих; «два равных стандарта» — неверная рамка |
+| §AA.3 | верно по существу, но причина глубже: я не только не проверил входы README — я **не знал, что у README есть вход**, и он не в §1 AGENT_RULES |
+| **P0-очередь** | pihahiroth не «открытый research-вопрос», а **закрытый research → открытая Product-реализация** |
+
+## AB.7 Границы
+
+- Product читался на `b7f5ec74` (2026-12-08 18:44 +0300); мог измениться после.
+- Проверял **наличие и enforcement** контракта, не визуальный результат в браузере: как коридоры выглядят на канве — не смотрел.
+- `pihahiroth.json` мог быть изменён другим lane; `needsReview: false` — на момент чтения.
+- Требование «dataset/date palaeowater» я счёл частично исполненным по отсутствию поля с датой; возможно, дата лежит в `base.svg` или `index.html`, которые я не разбирал.
