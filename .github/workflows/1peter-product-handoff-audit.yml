@@ -53,8 +53,8 @@ jobs:
           import tarfile
           from pathlib import Path
 
-          digest = '6b8f1f9782a3e8a53ffc9db08c6645512f51d82f4d89acb7713fcd1a31ac3386'
-          decoded_sha = '72ad631e5b5a1fc4c3a55b5aece00ffeaaa733a58f79828397c7ece7e881bbb4'
+          digest = '5b782b6139f13fc0a0d23ea57ded56dc1a310d9b497ae471cdb7d01c3a941d14'
+          decoded_sha = '278259793e4968029fdccb2ce9e85b7da5975c401ce628fed9a8e444482d0c13'
           root = Path('/tmp/1peter-immutable-handoff')
           release = root / 'releases' / digest
           pointer = json.loads((root / 'CURRENT_RELEASE.json').read_text(encoding='utf-8'))
@@ -73,7 +73,7 @@ jobs:
           bundle = base64.b64decode(''.join(chunks), validate=True)
           actual_decoded_sha = hashlib.sha256(bundle).hexdigest()
 
-          assert pointer['research_authority_sha'] == '03b34d61c623a2882631feadd866f3425848a1eb'
+          assert pointer['research_authority_sha'] == '7045a31cb0eb420b89757536edd3653a865e2335'
           assert pointer['authority_digest_sha256'] == digest
           assert pointer['whole_authority_sha256'] == digest
           assert pointer['storage_encoding'] == 'ordered-base64-segments'

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "research_authority_sha": "03b34d61c623a2882631feadd866f3425848a1eb",
+  "research_authority_sha": "7045a31cb0eb420b89757536edd3653a865e2335",
   "status": "IMMUTABLE_HANDOFF_BOUNDARY_ANCHORS",
   "rule": "These anchors constrain positive effective-claim text. do_not_claim remains a negative guard and is intentionally not scanned as a positive assertion.",
   "anchors": [
