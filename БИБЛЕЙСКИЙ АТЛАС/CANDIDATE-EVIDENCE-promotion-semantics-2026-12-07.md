@@ -1689,3 +1689,126 @@ L147, где стоит `CANONICAL_ID_RX.test(id)`, находится **вну�
 - Должен ли extractor нормализовать id до `CANONICAL_ID_RX` сам, или `promote` должен сначала
   применять `idRenames`, а потом проверять — это вопрос к владельцу архитектуры; я формулирую
   границу, а не выбираю решение.
+
+---
+
+## 26. `curatedConfirm` применяется **до** переименования id — и это отменяет review-hold на двух P0-местах
+
+### 26.1 Отзыв моего §25.4
+
+В §25.4 я записал: `curatedConfirm.exceptions` содержит «мёртвые ссылки» `salem-moriah` и
+`mount-sinai`, и что это «молчаливый no-op». **Формулировка неверна, и я её отзываю.**
+
+Ключи **не мёртвые**. Я сравнивал их со **свежим extract до переименования**. После применения
+`idRenames` оба ключа **существуют**:
+
+```text
+raw ids: 124  →  final (после idRenames/mergeInto): 123
+salem-moriah  in FINAL?  True      mount-sinai  in FINAL?  True
+salem-moriah  in RAW?    False     mount-sinai  in RAW?    False   <-- вот причина
+```
+
+То есть данные в `review-decisions.json` **корректны**. Дефект — в **порядке операций**.
+
+### 26.2 Порядок, установленный по строкам
+
+```text
+L974   шаг 3   «Типизация, parent, needsReview, чистка служебных полей»
+               └─ L984-987:  const cc = review.curatedConfirm
+                             const isException = !!(cc.exceptions && cc.exceptions[p.id])
+                             if (isCurated && singleMap && p.geo && !isException) p.needsReview = false
+L1007  шаг 3b  idRenames:  for (const p of places) if (renames[p.id]) p.id = renames[p.id]
+```
+
+**Шаг 3 выполняется раньше шага 3b.** В момент, когда считается `isException`, запись ещё носит
+кодировочный id `salem--гора-мория` / `sinai--гора-хорив`, а в `exceptions` лежат **финальные**
+`salem-moriah` / `mount-sinai`. Lookup не совпадает **никогда**.
+
+### 26.3 Доказано инструментированием, не рассуждением
+
+Патч-зонд только в копии `/tmp/pv`, печать фактического `p.id` и результата lookup на шаге 3:
+
+```text
+[PROBE] step3 p.id="salem--гора-мория"  matched? false
+[PROBE] step3 p.id="sinai--гора-хорив"  matched? false
+```
+
+И то же самое на **закоммиченном** дереве (`/tmp/pw`), то есть дефект не зависит от моей пересборки:
+
+```text
+[PROBE] p.id="salem--гора-мория" needsReview=true  exceptionMatch=false
+[PROBE] p.id="sinai--гора-хорив" needsReview=true  exceptionMatch=false
+```
+
+### 26.4 Последствие: два review-hold не доехали до карточек
+
+Правило L987 `… && !isException) p.needsReview = false` при `isException === false` **снимает**
+`needsReview`. Значения по цепочке:
+
+| | `salem--гора-мория` | `sinai--гора-хорив` |
+|---|---|---|
+| в `overrides` (curated) | да | да |
+| `geo` есть | да | да |
+| одна карта (`singleMap`) | да | да |
+| черновик `needsReview` | **true** | **true** |
+| `isException` (фактически) | **false** | **false** |
+| карточка `data/atlas/places/` | **`needsReview: false`** | **`needsReview: false`** |
+| `review-hold:` в `notes` | **отсутствует** | **отсутствует** |
+
+Для сравнения — 6 записей, у которых id **не** переименовывается, отработали штатно:
+
+```text
+gaza-road, hammam, kadesh-barnea, plains-moab, syria-aram, urfa   →  все несут "review-hold: …"
+```
+
+То есть механизм работает; не работает ровно та ветка, где id переименовывается.
+
+### 26.5 Что именно потеряно
+
+Это не косметика: оба места — с пометкой владельца «ждёт решения»:
+
+- **`mount-sinai`** — «P0-досье в Research (крупнейшая дискуссия локализации)»;
+- **`salem-moriah`** — «двойная привязка Шалем/Мория — ждёт решения по city-jerusalem».
+
+Оба опубликованы как **`needsReview: false`**, без `review-hold` в примечаниях. Флаг, которым
+владелец помечал «решение не принято», до карточки не дошёл.
+
+### 26.6 Почему это не противоречит §16 и не было видно раньше
+
+`needsReview` **не входит в 13 buckets** §16 и в 16 buckets §25. Guard сверяет содержательные поля
+(`rank`, `placements`, `geo`, `names*`, `wikidata`, `notes`, `identifications`) и **не проверяет
+флаг ревью**. Поэтому guard молчит при обоих прогонах — и при этом hold теряется. **Слепое пятно
+guard'а, а не расхождение, которое он мог бы поймать.**
+
+### 26.7 Исправление: одна строка порядка, но выбор — не мой
+
+Два взаимоисключающих варианта, оба требуют решения владельца архитектуры:
+
+1. **Перенести блок `curatedConfirm` после шага 3b** — тогда lookup идёт по финальным id, что
+   соответствует тому, как ключи уже записаны.
+2. **Оставить порядок, но резолвить ключ**: `exceptions[resolveFinalId(p.id, mergeInto, idRenames)]`.
+
+Вариант 1 проще и совпадает с очевидным прочтением данных (`exceptions` заполнен финальными id, как
+и `mergeInto`). Но я **не** правлю Product и не выбираю за владельца: у варианта 2 может быть
+причина — у шага 3 есть и другие потребители (`type`, `parentId`), и перенос может задеть их.
+
+### 26.8 Границы
+
+- `needsReview` я проверял на **двух** записях, где id переименовывается **и** есть `exceptions`-ключ.
+  Полный перечень пар «переименовываемый id × ключ в `curatedConfirm`» я не считал: `exceptions`
+  содержит 8 ключей, из них 2 переименовываемых — проверены оба.
+- ✅ **Проверено, дефект ровно в двух ключах.** Сначала я сравнил с ожидаемым («ключи, которые
+  переименовываются») и получил 0 — это была **инверсия**: уязвим не id-источник, а id-**цель**, потому
+  что в `exceptions` записан финальный id, а lookup на шаге 3 видит источник. Правильное сравнение —
+  против `new Set(idRenames.values())`:
+
+  | структура в цикле L984–1005 | ключей | затронуто |
+  |---|---|---|
+  | `curatedConfirm.exceptions` | 8 | **2** (`salem-moriah`, `mount-sinai`) |
+  | `curatedConfirm.noMatchConfirmedTypes` | 12 | **0** |
+  | `dossierConfirmed` | 2 | **0** |
+
+  ⇒ уязвимы **только** `exceptions`, и ровно те 2 записи, что разобраны выше. Остальные 6 ключей
+  `exceptions` указывают на непереименовываемые id и работают штатно (подтверждено их `review-hold`
+  в карточках).
+- Браузерное отображение `needsReview` не проверял — `RENDER_VERIFICATION_HOLD` (§23).
