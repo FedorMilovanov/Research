@@ -42,12 +42,12 @@
 
 | Приоритет | Место | Состояние |
 |---|---|---|
-| P0 | `mount-sinai` — [досье](GEO-DOSSIER-mount-sinai.md) | Джебель-Муса / Джебель-аль-Лавз / Хар-Карком; owner-review |
+| P0 | `mount-sinai` — [досье](GEO-DOSSIER-mount-sinai.md) | Jebel Musa `candidate/традиция`; напрямую прочитаны Егерия (центральная вершина Синая, соседний Хорив, куст/долина), обе рец. Пьяченца, Косма, письма Лепсиуса и собственный отчёт Har Karkom; развитый IV–VI-в. сакральный ландшафт подтверждён, но непрерывная именная цепочка к современному Джебель-Мусу и точное место события не доказаны; культовые объекты Har Karkom датированы BAC, а памятники 2000–1100 гг. до н. э. не зафиксированы, поэтому этот кандидат не поддерживает якорь 1446 г. до н. э.; Product-подпись о «непрерывной паломнической истории» и датировка нынешнего монастыря IV в. требуют owner-review; первичная археология монастыря/надписей — HOLD |
 | P0 | `kadesh-barnea` — [досье](GEO-DOSSIER-kadesh-barnea.md) | Кудейрат как основной кандидат; Петра как историческая альтернатива |
 | P1 | `ur` — [досье](GEO-DOSSIER-ur.md) | Tell el-Muqayyar и северная теория разведены |
 | P1 | `sodom` + `hammam` — [досье](GEO-DOSSIER-sodom.md) | южный и северный кандидаты; airburst не подаётся как факт |
-| P1 | `bethany-beyond-jordan` — [досье](GEO-DOSSIER-bethany-beyond-jordan.md) | Аль-Махтас и текстовый вопрос разведены |
-| P2 | `emmaus` — [досье](GEO-DOSSIER-emmaus.md) | четыре кандидата и развилка 60/160 стадий |
+| P1 | `bethany-beyond-jordan` — [досье](GEO-DOSSIER-bethany-beyond-jordan.md) | Аль-Махтас `candidate`; прочитаны первичные отчёты восточного берега, проверены основной план и бассейны Риториева монастыря; напрямую прочитаны Theodosius, Piacenza Pilgrim (обе латинские рец.), Arculf/Adamnan и Willibald; участок Мадабы проверен по рисунку Palmer/Guthe, история традиции уточнена по Di Segni/Knust; на западе проверены обзор 2003 г., HUJI, CIIP no. 3121 (только каменщицкие знаки; ссылка на Sussman/Strauss не проверена) и связанные публикации об одном спасательном комплексе 1983 г. (34 скелета, 250 фрагментов; 787–877 CE — только для одного текстиля, RT-656 — 506–880 CE); Bar-Adon 1989 “Qasr el-Yahud” исключён как омоним Khirbat Mazin на Мёртвом море; первичная публикация по византийскому монастырю/церкви и издание Avi-Yonah — HOLD |
+| P2 | `emmaus` — [досье](GEO-DOSSIER-emmaus.md) | Qalunya `candidate`, Nicopolis `alternative`, El-Qubeibeh `minor`; развилка 60/160/7 стадий |
 | P2 | `cana` — [досье](GEO-DOSSIER-cana.md) | Хирбет-Кана / Кафр-Канна; остаётся Product data debt |
 | P2 | `mount-beatitudes` — [досье](GEO-DOSSIER-mount-beatitudes.md) | традиционная и альтернативная локализации разведены |
 | P0 active | `pihahiroth` — [досье](GEO-DOSSIER-pihahiroth.md) | owner-review, primary-source strengthening, locator and rights work |
