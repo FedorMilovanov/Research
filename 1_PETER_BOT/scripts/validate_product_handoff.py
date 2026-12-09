@@ -18,6 +18,7 @@ OVERRIDES = [
     "question-overrides-wave3k.json",
     "question-overrides-wave3l.json",
     "question-overrides-wave3n.json",
+    "question-overrides-wave3o.json",
 ]
 SOURCE_EXTRA_INSPECTION_FILES = ["source-upgrade-wave3e.json"]
 CAND_RE = re.compile(r"question-candidates-wave3-(\d{3})-(\d{3})\.json$")
@@ -178,8 +179,15 @@ def read_sources():
         for row in rows:
             sid = source_id(row)
             fail(not sid, f"{path.name}: source without id")
+            scope = row.get("candidate_ids")
+            if scope is not None:
+                fail(path.name.startswith("source-ledger-"), f"{path.name}:{sid}: identity ledger cannot be claim scoped")
+                fail(not isinstance(scope, list) or not scope or
+                     any(not isinstance(q, str) or not re.fullmatch(r"w3q_\d{3}", q) for q in scope) or
+                     len(set(scope)) != len(scope),
+                     f"{path.name}:{sid}: invalid candidate_ids")
             lane = {
-                "path": str(path.relative_to(ROOT)),
+                "path": path.relative_to(ROOT).as_posix(),
                 "layer": layer_of(path),
                 "record": row,
                 "lane_kind": (
@@ -196,7 +204,12 @@ def read_sources():
     return identity_lanes, inspection_lanes
 
 def choose_owner(rec, sid, identity_lanes, inspection_lanes):
-    lanes = inspection_lanes.get(sid, [])
+    # Scoped inspections are evidence only for their declared claims.
+    lanes = [
+        x for x in inspection_lanes.get(sid, [])
+        if x["record"].get("candidate_ids") is None
+        or cid(rec) in x["record"]["candidate_ids"]
+    ]
     fail(not lanes, f"{cid(rec)}: unresolved source id {sid}")
     target = source_contract_layer(rec)
     matching = [

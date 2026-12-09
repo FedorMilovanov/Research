@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "authority": "1PETER-WAVE3O-SOURCE-QUORUM-2026-12-07",
+  "status": "RESEARCH_ONLY_FAIL_CLOSED",
+  "sources": [
+    {
+      "source_id": "sblgnt",
+      "title": "SBL Greek New Testament",
+      "url": "https://www.sblgnt.com/",
+      "source_role": "primary_greek",
+      "inspection_scope": "exact_SBLGNT_1Peter_5_2_3_4_6_7_8_12_text_in_MorphGNT_rows_210502_210503_210504_210506_210507_210508_210512_inspected",
+      "claim_limit": "Printed SBLGNT only: shepherding without domination, future crown, casting care, adversary identification, and standing in grace. Does not establish every manuscript or a complete doctrine.",
+      "access_state": "PARTIAL_OBJECT",
+      "rights_state": "RIGHTS_UNKNOWN",
+      "holds": [],
+      "inspection_date": "2026-12-07",
+      "candidate_ids": [
+        "w3q_054",
+        "w3q_063",
+        "w3q_065",
+        "w3q_111",
+        "w3q_112"
+      ]
+    },
+    {
+      "source_id": "morphgnt_1peter",
+      "title": "MorphGNT 1 Peter data file",
+      "url": "https://github.com/morphgnt/sblgnt/blob/master/81-1Pe-morphgnt.txt",
+      "source_role": "morphology",
+      "inspection_scope": "exact_MorphGNT_rows_210508_and_210512_inspected",
+      "claim_limit": "w3q_065: adversary, devil and roaring lion in printed text; w3q_111: stete is second-person plural aorist active imperative. No authority for variant parsing absent from this edition.",
+      "access_state": "PARTIAL_OBJECT",
+      "rights_state": "RIGHTS_UNKNOWN",
+      "holds": [],
+      "inspection_date": "2026-12-07",
+      "candidate_ids": [
+        "w3q_065",
+        "w3q_111"
+      ]
+    },
+    {
+      "source_id": "w3_storms_1peter",
+      "title": "Sam Storms, 1 Peter Commentary, The Gospel Coalition Bible Commentary",
+      "url": "https://www.thegospelcoalition.org/commentary/1-peter/",
+      "source_role": "evangelical_passage_commentary",
+      "inspection_scope": "exact_TGC_commentary_1Peter_5_2_4_and_5_12_sections_inspected_2026_12_07",
+      "claim_limit": "w3q_054 and 112: leadership by example rather than domination or financial gain, Christward reward; w3q_111: final appeal to stand in grace. Storms's specific reward model is his interpretation, not neutral consensus. No manuscript collation.",
+      "access_state": "PARTIAL_OBJECT",
+      "rights_state": "RIGHTS_UNKNOWN",
+      "holds": [],
+      "inspection_date": "2026-12-07",
+      "candidate_ids": [
+        "w3q_054",
+        "w3q_111",
+        "w3q_112"
+      ]
+    },
+    {
+      "source_id": "w3_byrley_adversary_2017",
+      "title": "Christopher Byrley, Persecution and the 'Adversary' of 1 Peter 5:8, SBJT 21.3 (2017), 77–98",
+      "url": "https://equip.sbts.edu/publications/journals/journal-of-theology/sbjt-213-fall-2017/persecution-adversary-1-peter-58/",
+      "source_role": "evangelical_peer_reviewed_persecution_lion_control",
+      "inspection_scope": "exact_SBJT_21_3_2017_77_78_introduction_and_5_8_text_inspected",
+      "claim_limit": "w3q_065: direct devil/adversary/lion identification; cosmic-conflict interpretation is Byrley's argument, not lexical necessity or consensus.",
+      "access_state": "PARTIAL_OBJECT",
+      "rights_state": "RIGHTS_UNKNOWN",
+      "holds": [],
+      "inspection_date": "2026-12-07",
+      "candidate_ids": [
+        "w3q_065"
+      ]
+    },
+    {
+      "source_id": "w3_babylon_history_map",
+      "title": "Roy Schroeder, The Babylon of 1 Peter 5:13, Concordia Seminary B.Div thesis (1954)",
+      "url": "https://scholar.csl.edu/bdiv/924/",
+      "source_role": "history_of_interpretation",
+      "inspection_scope": "institutional_abstract_inspected_2026_12_07_explicit_three_theories",
+      "claim_limit": "w3q_080: Schroeder's 1954 BDiv thesis abstract explicitly names Rome, Mesopotamia and Egypt. Abstract only, not full thesis or current consensus.",
+      "access_state": "PARTIAL_OBJECT",
+      "rights_state": "RIGHTS_UNKNOWN",
+      "holds": [],
+      "inspection_date": "2026-12-07",
+      "candidate_ids": [
+        "w3q_080"
+      ]
+    },
+    {
+      "source_id": "w3g_step_varapp_1p5",
+      "title": "STEP Bible VarApp — 1 Peter 5",
+      "url": "https://www.stepbible.org/?q=version%3DVarApp%40reference%3D1Pet.5",
+      "source_role": "secondary_open_textual_apparatus",
+      "inspection_scope": "exact_STEP_VarApp_1Peter_5_12_unit_inspected_2026_12_07",
+      "claim_limit": "w3q_111: secondary apparatus reports stete and hestekate and other alternatives; not direct ECM, not manuscript unanimity.",
+      "access_state": "PARTIAL_OBJECT",
+      "rights_state": "RIGHTS_UNKNOWN",
+      "holds": [],
+      "inspection_date": "2026-12-07",
+      "candidate_ids": [
+        "w3q_111"
+      ]
+    },
+    {
+      "source_id": "w3o_gty_1p5_1_4",
+      "title": "John MacArthur, Shepherding the Flock, Part 2 (60-47)",
+      "url": "https://www.gty.org/sermons/print/60-47/shepherding-the-flock-part-2",
+      "source_role": "project_exposition_passage_level",
+      "inspection_scope": "full_web_transcript_relevant_1Peter_5_3_4_paragraphs_inspected_2026_12_07",
+      "claim_limit": "w3q_054 and 112: opposition to oppressive leadership and greed; future reward motivates fidelity to the Chief Shepherd. MacArthur's eternal-glory identification is attributed, not made a mandatory reading. Transcript only, no audio claim.",
+      "access_state": "PARTIAL_OBJECT",
+      "rights_state": "RIGHTS_UNKNOWN",
+      "holds": [],
+      "inspection_date": "2026-12-07",
+      "candidate_ids": [
+        "w3q_054",
+        "w3q_112"
+      ]
+    },
+    {
+      "source_id": "w3o_piper_1p5_6_7",
+      "title": "John Piper, Anxieties: To Be Cast Not Carried (1 Peter 5:1-11)",
+      "url": "https://www.desiringgod.org/messages/anxieties-to-be-cast-not-carried",
+      "source_role": "project_exposition_passage_level",
+      "inspection_scope": "full_web_transcript_Why_Does_Humility_Create_Anxiety_and_Casting_Your_Anxiety_sections_inspected",
+      "claim_limit": "w3q_063: humility includes acknowledging weakness and requesting help; Peter connects this humility to entrusting worries to God. No promise of immediate symptom relief and no medical advice.",
+      "access_state": "PARTIAL_OBJECT",
+      "rights_state": "RIGHTS_UNKNOWN",
+      "holds": [],
+      "inspection_date": "2026-12-07",
+      "candidate_ids": [
+        "w3q_063"
+      ]
+    },
+    {
+      "source_id": "w3o_welch_fearful_2016",
+      "title": "Ed Welch, For the Fearful and Anxious (2016)",
+      "url": "https://www.ccef.org/fearful-and-anxious/",
+      "source_role": "evangelical_pastoral_counseling_application",
+      "inspection_scope": "full_web_article_1Peter_5_6_7_and_When_You_Want_Hope_and_Long_Term_Direction_inspected",
+      "claim_limit": "w3q_063: anxiety can coexist with faith; prayer, requesting prayer, learning from others and sharing with friends are compatible with trusting God. Pastoral application, not clinical advice or diagnosis.",
+      "access_state": "PARTIAL_OBJECT",
+      "rights_state": "RIGHTS_UNKNOWN",
+      "holds": [],
+      "inspection_date": "2026-12-07",
+      "candidate_ids": [
+        "w3q_063"
+      ]
+    },
+    {
+      "source_id": "w3o_ellicott_1p5_13",
+      "title": "Ellicott's Commentary for English Readers, 1 Peter 5:13",
+      "url": "https://www.bibliaplus.org/en/commentaries/66/ellicotts-commentary-on-the-whole-bible/1-peter/5/13",
+      "source_role": "historical_commentary_reception_witness",
+      "inspection_scope": "exact_verse_commentary_That_is_at_Babylon_three_locations_inspected",
+      "claim_limit": "w3q_080: historical commentary explicitly enumerates Egyptian Babylon, eastern literal Babylon and Rome and weights them unequally. Witness to reception history only; its polemical and probability judgments are not present-day consensus.",
+      "access_state": "PARTIAL_OBJECT",
+      "rights_state": "RIGHTS_UNKNOWN",
+      "holds": [],
+      "inspection_date": "2026-12-07",
+      "candidate_ids": [
+        "w3q_080"
+      ]
+    },
+    {
+      "source_id": "w3o_net_1p5_13",
+      "title": "NET Bible, 1 Peter 5:13 study note 2",
+      "url": "https://classic.net.bible.org/verse.php?book=1Pe&chapter=5&tab=commentaries&theme=false&verse=13",
+      "source_role": "translation_note_historical_control",
+      "inspection_scope": "exact_NET_1Peter_5_13_study_note_2_inspected",
+      "claim_limit": "w3q_080: modern translation note prefers Rome over Mesopotamian Babylon, with reasons. Does not enumerate Egypt or prove universal consensus.",
+      "access_state": "PARTIAL_OBJECT",
+      "rights_state": "RIGHTS_UNKNOWN",
+      "holds": [],
+      "inspection_date": "2026-12-07",
+      "candidate_ids": [
+        "w3q_080"
+      ]
+    }
+  ]
+}
