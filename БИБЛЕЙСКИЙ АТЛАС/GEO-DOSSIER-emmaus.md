@@ -797,3 +797,137 @@ e7f824684407e8d2ca57d62ad1c099823c079fe2bfa70b2a3cff72143a015ec8  canonical-gree
 - Ограничение метода: разобран закоммиченный исходник, без `npm install`, без сборки и без браузера; поведение задеплоенного сайта не проверялось. Это наблюдение, не PR-approval и не изменение Product.
 
 **Итог A.15.** (1) «Все 14 `<pb>`» в #667 — неполный перечень: в файле 59 маркеров, 14 — первые. (2) Границы блоков аппарата: стр. 6 = L338–L353, стр. 7 = L381–L401. (3) На `main` `3ac3f5f33da9` спорность Еммауса в UI не отображается ни при каком значении `needsReview`, потому что реестр `data/atlas` в UI не читается, а карта `maccabim` снята с витрины. Остаточные HOLD те же, что в A.12/A.13 (печатный Swete vol. 2, Brooke–McLean, Göttingen, сикстинское издание 1587 г., минускулы, New Advent как идентификация Rahlfs 1935, лицензия thekoinebible.com). Не PR-approval; Product не менялся.
+
+---
+
+## Приложение B. Дельта #662 после интеграции с консолидированной редакцией #670 (2026-12-09)
+
+> **Провенанс и границы.** Это приложение переносит только дельты PR #662, не покрытые консолидированной редакцией #670. База — `БИБЛЕЙСКИЙ АТЛАС/GEO-DOSSIER-emmaus.md` @ `40b5fa96bce81c5bcaa3761a4fd2cb7752d84c16`; ранее BEROEA принял readback `62fd8caad7be8ce9900b08a9c41618fee72094bb` (C1–C10 PASS). Между `62fd8caa` и `40b5fa9` изменены только шапка и хвост: приняты предложения BEROEA по хешу вывода `git merge-file` и по Horn 1964; закреплённые 33 строки, блок BEROEA и 41 строка реестра сохранены. Настоящее приложение не переписывает эти блоки и не меняет Product. `PUBLICATION_HOLD`, `RIGHTS_HOLD`, `ARCHIVE_HOLD`, `LOCATOR_HOLD` и `EVIDENCE_HOLD` сохраняются; Research `DONE` не означает Product `FIXED` / `MERGED` / `DEPLOYED` / `PUBLICATION APPROVED`.
+
+> **Пространство имён.** Исторические ID #662 `EM-A*`, `EM-H*`, `EM-P*`, `EM-T*` не сливаются с ID `EM-B*` / `EM-S*` консолидированной редакции. Новые строки получают префикс `EM662-`; пяти осей policy-v2 и все квалификаторы доступа/прав сохранены. Строки, дублирующие уже принятые источники, не добавляются повторно.
+
+### B.1 Кросс-уокер ID #662 → консолидированная редакция
+
+| Исторический ID #662 | Решение | Строка консолидированной редакции / новая строка |
+|---|---|---|
+| `EM-A01` | дубль по объекту | `EM-B11` (IAA *HA-ESI* 133); независимое чтение #662 не повышает права |
+| `EM-A02` | уникальная дельта #662 | `EM662-A02` (Greenhut 2009: отрицательный результат по нижней Qaluniya) |
+| `EM-A03` | уникальная дельта #662 | `EM662-A03` (BAS: Эль-Кубейбе, сообщение 1290 г.) |
+| `EM-A04`, `EM-A05` | дубли по объекту | `EM-B06`, `EM-B07`; более строгие права из A.6 сохраняются |
+| `EM-A06` | уникальная дельта #662 | `EM662-A06` (USCCB: 1 Макк 3:40, вероятно, не селение Луки) |
+| `EM-A07` | уникальная дельта #662 | `EM662-A07` (FAQ Emmaus-Nicopolis как заинтересованная сторона) |
+| `EM-A08` | уникальная дельта #662 | `EM662-A08` (Thiede: только реферат) |
+| `EM-A09`–`EM-A12` | уникальные каталожные маршруты #662 | `EM662-A09`–`EM662-A12`; `ARCHIVE_HOLD` / `EVIDENCE_HOLD` не сняты |
+| `EM-H01`, `EM-H02`, `EM-H05`, `EM-H06` | дубли по объекту | `EM-S09`, `EM-S11`, `EM-S17`; состояния #662 не переносятся как более сильные |
+| `EM-H03`, `EM-H04` | дубли по утверждению | `EM-S13` / `EM-S14` и закреплённый блок BEROEA; отдельные web-маршруты #662 остаются в истории PR |
+| `EM-P01`, `EM-P02`, `EM-P04` | дубли по объекту | `EM-S26` |
+| `EM-P03` | уникальная дельта #662 | `EM662-P03` (маршрутный профиль `yeshua`) |
+| `EM-T01`, `EM-T02` | дубли по объекту | `EM-S01`, `EM-S04`; более строгие права консолидации сохраняются |
+| `EM-T03`–`EM-T09` | уникальные состояния доступа #662 | `EM662-T03`–`EM662-T09`; изображения не получены, визуальное чтение не заявляется |
+| `EM-T10` | уточняющая строка реестра | `EM662-T10`; Reece остаётся `PARTIAL_OBJECT` / `PERMISSION_REQUIRED` |
+| `EM-T11`–`EM-T14` | уникальные маршруты #662 | `EM662-T11`–`EM662-T14`; `EVIDENCE_HOLD` сохранён |
+
+### B.2 Уникальные source rows #662 (policy-v2)
+
+`HOLD` — не evidence class. Общий `PUBLICATION_HOLD` распространён на досье и любой Product transfer.
+
+| ID | Источник и проверенный локатор | evidenceClass | accessState | locatorState | rightsState | publicationState | HOLD / назначение |
+|---|---|---|---|---|---|---|---|
+| EM662-P03 | Product `karty/yeshua/route.json` @ `e522af4`, blob `abbed9f16db64f91c2cd6bcee6e5a38c85b3d8ec`; profile `data/route-profiles/karty-yeshua.json`, blob `9804491dcc38f76a29254af67273412b9c1d4655` | A2 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | В маршруте 15 мест; Emmaus отсутствует |
+| EM662-T03 | [British Library IIIF manifest Add MS 43725](https://bl.digirati.io/iiif/ark:/81055/man_10000000.0x000001), metadata `Usage terms`; canvas f.246r | A2 | PARTIAL_OBJECT | COARSE_LOCATOR_ONLY | PUBLICATION_ELIGIBLE | REFERENCE | Manifest говорит: public domain in most countries other than the UK; территориальный Product review обязателен |
+| EM662-T04 | BL Add MS 43725, f.246r, canvas `man_10000000.0x000492`; [image URL](https://bl.digirati.io/images/ark:/81055/81055/man_10000000.0x000492/full/1019,1024/0/default.jpg) | A1 | NOT_ACQUIRED | COARSE_LOCATOR_ONLY | RIGHTS_UNKNOWN | BLOCKED | `EVIDENCE_HOLD`, `LOCATOR_HOLD`, `ARCHIVE_HOLD`, `RIGHTS_HOLD`, `PUBLICATION_HOLD`: изображение не получено/не прочитано |
+| EM662-T05 | [STEP Variant Apparatus, Luk.24](https://www.stepbible.org/?q=version%3DVarApp%40reference%3DLuk.24) | B1 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | Перечень свидетелей 60/160; не первичная рукопись |
+| EM662-T06 | [Gallica Coislin 195 manifest](https://gallica.bnf.fr/iiif/ark:/12148/btv1b110001383/manifest.json), `ark:/12148/btv1b110001383` | A2 | PARTIAL_OBJECT | EXACT_LOCATOR_VERIFIED | PUBLICATION_ELIGIBLE | REFERENCE | Public domain; 496 canvases; Luke ff.241–348; точный лист Лк 24:13 не установлен |
+| EM662-T07 | Coislin 195, image-service metadata и попытки изображений ff.338–348 | A1 | NOT_ACQUIRED | COARSE_LOCATOR_ONLY | RIGHTS_UNKNOWN | BLOCKED | `EVIDENCE_HOLD`, `LOCATOR_HOLD`, `ARCHIVE_HOLD`, `RIGHTS_HOLD`, `PUBLICATION_HOLD`: image body не получен; OCR f.340 пуст; права конкретного image body не подтверждены |
+| EM662-T08 | [Teca Plutei, Plut.6.33](https://tecabml.contentdm.oclc.org/digital/api/singleitem/collection/plutei/id/340941), item `340941`, `IT:FI0100_Plutei_06.33` | A2 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | STORAGE_ONLY | REFERENCE | CC BY-NC-SA; метаданные рукописи, не изображение |
+| EM662-T09 | Teca f.188v: item `340772`, filename `340773.jp2`; IIIF `/iiif/2/plutei:340772/info.json` | A1 | PARTIAL_OBJECT | EXACT_LOCATOR_VERIFIED | STORAGE_ONLY | BLOCKED | `EVIDENCE_HOLD`, `LOCATOR_HOLD`, `ARCHIVE_HOLD`, `RIGHTS_HOLD`, `PUBLICATION_HOLD`: info.json работает; image/thumbnail/download — HTTP 500 |
+| EM662-T10 | S. Reece, [“Seven Stades to Emmaus”](https://www.cambridge.org/core/journals/new-testament-studies/article/abs/seven-stades-to-emmaus/A80A34928505C35AE27021BE7FD456D9), *NTS* 48/2 (2002), 262–266 | B1 | PARTIAL_OBJECT | COARSE_LOCATOR_ONLY | PERMISSION_REQUIRED | REFERENCE | `LOCATOR_HOLD`, `EVIDENCE_HOLD`: полный текст не читался |
+| EM662-T11 | [Vetus Latina Gospel MS register](https://itseeweb.cal.bham.ac.uk/vetuslatina/GospelMSS/), VL 2/e / Codex Palatinus | B1 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | Идентификация рукописи; онлайн доступен только другой лист BL Add MS 40107 |
+| EM662-T12 | [The Text of the Gospels, Luke 24:13](https://www.thetextofthegospels.com/2018/08/luke-2413-do-you-know-way-to-emmaus.html) | B1 | PARTIAL_OBJECT | COARSE_LOCATOR_ONLY | RIGHTS_UNKNOWN | REFERENCE | `EVIDENCE_HOLD`: источник перечня свидетелей, заметок 34/194 и утверждений о 017/022; единственный доступный маршрут |
+| EM662-T13 | Emmaus-Nicopolis, [FAQ 6](https://www.emmaus-nicopolis.org/english/frequently-asked-questions/question6) | C | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | `EVIDENCE_HOLD`: заинтересованная сторона; атрибуция Оригена конфликтует с EM662-T12 |
+| EM662-T14 | [GreekNewTestament, Luke 24:13](https://greeknewtestament.net/lk24-13), строки транскрипций א / B / A / D | B1 | LINK_ONLY | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | Полезная source row #655/#657/#659; в #662 страница не перепроверялась. `EVIDENCE_HOLD`: веб-транскрипция не заменяет facsimile и критический аппарат |
+| EM662-A02 | Zvi Greenhut, [“Introduction”, *Salvage Excavations at Tel Moza*](https://publications.iaa.org.il/cgi/viewcontent.cgi?article=1037&context=iaareports&filename=1&type=additional), IAA Reports 38 (2009), ch. 1, “Identification of the Site” | A2 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | В нижней Qaluniya римская colonia не выявлена; рассматриваются Horbat Ha-Moza, ‘En Ha-Mevasser и долина Сорек |
+| EM662-A03 | Biblical Archaeology Society, [“Another Contender for the Honor: Emmaus-Qubeibeh”](https://library.biblicalarchaeology.org/sidebar/another-contender-for-the-honor-emmaus-qubeibeh/) | B1 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | Совпадение с 60 стадиями; первое сообщение об Emmaus-идентификации — 1290; данные Багатти |
+| EM662-A06 | [1 Макк 3:40, 3:57 и примечание USCCB](https://bible.usccb.org/bible/1maccabees/3) | B1 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | Стратегический Emmaus к западу от Иерусалима; примечание USCCB: probably not the village of Lk 24:13 |
+| EM662-A07 | Emmaus-Nicopolis, [FAQ 3](https://www.emmaus-nicopolis.org/english/frequently-asked-questions/question3) | C | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | `EVIDENCE_HOLD`: контраргумент заинтересованной стороны (`Amassa/Amassada`); не нейтральное доказательство |
+| EM662-A08 | Thiede, [“Die Wiederentdeckung von Emmaus bei Jerusalem”](https://www.degruyterbrill.com/document/doi/10.1515/zach.2005.8.3.593/html?lang=en), *ZAC* 8/3 (2004), 593–599 | B1 | CATALOG_ONLY | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE | `EVIDENCE_HOLD`: получен только реферат; полный текст не читался |
+| EM662-A09 | L.-H. Vincent and F.-M. Abel, *Emmaüs* (Paris, 1932) | A2 | CATALOG_ONLY | COARSE_LOCATOR_ONLY | RIGHTS_UNKNOWN | REFERENCE | Полезная source row закрытого #660; в #662 монография не получена. `ARCHIVE_HOLD`, `EVIDENCE_HOLD`: нет постраничной проверки находок и планов |
+| EM662-A10 | C. P. Thiede, *The Emmaus Mystery* (2005) и сообщения о раскопках Моцы 2001–2005 | B1 | CATALOG_ONLY | COARSE_LOCATOR_ONLY | RIGHTS_UNKNOWN | REFERENCE | Полезная source row закрытого #660; в #662 отчёт не читался. `ARCHIVE_HOLD`, `EVIDENCE_HOLD`: стратиграфия и инвентарные номера не проверены |
+| EM662-A11 | I. Fischer, B. Isaac and I. Roll, *Roman Roads in Judaea II* (1996), обсуждение Qalunya/Colonia | A2 | CATALOG_ONLY | COARSE_LOCATOR_ONLY | RIGHTS_UNKNOWN | REFERENCE | Полезная source row закрытого #660; в #662 надпись/страница не проверялись. `ARCHIVE_HOLD`, `EVIDENCE_HOLD`: топонимическая связь остаётся lead |
+| EM662-A12 | M. Gichon / V. Sussman, раскопки Имваса/Никополя 1970-х гг. | A2 | CATALOG_ONLY | COARSE_LOCATOR_ONLY | RIGHTS_UNKNOWN | REFERENCE | Полезная source row закрытого #660; первичные отчёты в #662 не получены. `ARCHIVE_HOLD`, `EVIDENCE_HOLD`: бассейн/надпись не повышены до допустимых для дословного цитирования |
+
+### B.3 Crosswalk #655–#661 и собственный вклад #662
+
+Этот синтез **не является независимым открытием Эммауса после #655–#661**. PR #662 — редакторская и источниковедческая реконсиляция на фиксированном Product anchor, а не претензия на роль интегратора чужих кандидатов. Закрытые #655, #660 и #661 не возобновляются; активные #656, #657, #658 и #659 сохраняют собственные задачи и не считаются закрытыми или переписанными этим файлом.
+
+| PR | Состояние и head на 2026-12-07 | Полезный вклад, сохранённый с атрибуцией | Как использован в #662 / граница |
+|---|---|---|---|
+| [#655](https://github.com/FedorMilovanov/Research/pull/655) | CLOSED/retired; `fa2af2865509c7781df6ca7c9958457cc99bb02d` | подход реестра источников; GreekNewTestament и Teca/BL как поисковые локаторы; различение греческого Иосифа и перевода Уистона; Laney как вторичный обзор | закрыт владельцем; ни один вывод не принят на доверие. Полезные строки сохранены как `EM-T14`, `EM-H05`, `EM-H06` со статусом поискового маршрута с `EVIDENCE_HOLD`, а не как собственная проверка #662 |
+| [#656](https://github.com/FedorMilovanov/Research/pull/656) | OPEN/active; `a41dde64edaccdba96245a8aa61eb9df12eb1235` | IAA 2021 и Greenhut 2009; Иероним *Ep.* 108.8; Laney; Product anchor только для чтения и структурный риск соседнего Product PR #2466 | #662 самостоятельно перечитал IAA 2021 (`EM-A01`) и Greenhut 2009 (`EM-A02`) и зафиксировал Product anchor. Иероним остаётся вторичным свидетельством (`EM-H04`); активная работа #656 не присваивается |
+| [#657](https://github.com/FedorMilovanov/Research/pull/657) | OPEN/conditional; `b89f277d042dded2a12079745a12fdf00a3a694b` | source-attribution correction; осторожность с witness-аппаратом; точный Product-locator; отдельная ономастика Клеопы/Клопы | #662 сохраняет исправление локатора и запрет выдавать вторичную реконструкцию аппарата за колляцию. Причинные версии о происхождении 160 и ономастика не импортированы; последующая задача остаётся за #657 |
+| [#658](https://github.com/FedorMilovanov/Research/pull/658) | OPEN/active; `1d6a2f63cbf16d0b44df1e7a7345aeefe19b6164` | кандидатский доказательный пакет; текстуально-географические поправки; аудит реестра и reflected-y similarity fit | fit используется ниже только как **атрибутированная диагностика #658**, не как самостоятельное открытие или доказательство геодезии. Кандидатский пакет и аудит не становятся корпусным authority |
+| [#659](https://github.com/FedorMilovanov/Research/pull/659) | OPEN/active; `22ec0ae453829f6b2bc99fe562e30eb6abba1ab1` | прямое чтение SBLGNT и Niese/Perseus; различение 30 у Низе и 60 в примечании Уистона; Product readback | #662 независимо перечитал SBLGNT (`EM-T01`) и греческий Niese/Perseus (`EM-H01`). Уистон сохранён как `EM-H05`; вопрос аппарата остаётся `EVIDENCE_HOLD`. Активная задача #659 не закрывается |
+| [#660](https://github.com/FedorMilovanov/Research/pull/660) | CLOSED/retired; `0e9b3192e6028411bc0e057bb3295fd661269f90` | широкий source ledger (Thiede, Fischer–Isaac–Roll, Vincent–Abel, Gichon/Sussman); модель пешеходного дня; пакет о учениках | закрыт владельцем. Полезные книжные/раскопочные строки сохранены как `EM-A09`–`EM-A12` только на уровне каталожных/ссылочных маршрутов; «ведущий кандидат», причинная гармонизация 160 и модель дней не приняты. Пакет о учениках вне географического охвата #662 |
+| [#661](https://github.com/FedorMilovanov/Research/pull/661) | CLOSED/retired; `2ad57d5b721be58648a22f52812e4681c93cc35a` | третье чтение 7 стадий в Old Latin; текстуально-географическая дельта и Product observations | #662 сохраняет 7 стадий как каталожно-реферативное свидетельство (`EM-T10`, `EM-T11`) с точным `EVIDENCE_HOLD`. Кандидатский JSON, валидатор и Product-дельты #661 не импортируются |
+
+**Собственный вклад #662:** независимое read-only чтение Product на `e522af4`; прямая проверка SBLGNT, официальной транскрипции Синайского кодекса, греческого Niese/Perseus, перевода Евсевия и IAA/Greenhut; исправление конфляции маккавейского, иосифова и луканова Эммаусов; явное разведение текста, топонимики и Product placement; редакторское сведение source states и HOLD. Это не новая идентификация и не интеграция активных PR. В отдельном досье `mount-beatitudes` собственный вклад — прямое чтение печатного Петра Диакона в MPL 173 и полного текста отчёта Багатти 1937 г. с сужением HOLD до планов и OCR-критических мест.
+
+**Полезные чужие source rows сохранены без повышения статуса:** GreekNewTestament (`EM-T14`), Уистон/Perseus (`EM-H05`), Laney (`EM-H06`), Vincent–Abel, Thiede, Fischer–Isaac–Roll и Gichon/Sussman (`EM-A09`–`EM-A12`). Их `accessState` отражает доступность именно в #662; полное чтение в другом PR не объявляется полным чтением здесь.
+
+### B.4 Оценка кандидатов из #662 (не меняет закреплённые статусы и не является Product write)
+
+Расстояния ниже — **расчёт по прямым координатам Product**, а не измерение древней дороги. Исходная точка — Product `jerusalem` (`31.776667, 35.234167`); для пересчета использован обычный римский стадий 185 м. Эти цифры являются проверкой масштаба, но не воспроизводят маршрутную дистанцию.
+
+| Кандидат | Координаты Product | Прямое расстояние / стадии при 185 м | Статус Product @ anchor | Research-оценка | Сильная сторона | Слабая сторона |
+|---|---|---:|---|---|---|---|
+| **Qalunya / Моца / Колония** | `31.79289, 35.16419` | 6,86 км / ≈37,1 | `candidate`, score 338; `geo` записи | **`candidate`** | римское поселение с колоннадной улицей и перистильным двором, использовавшимися до IV в.; византийская церковь; раввинские источники знают Моцу ниже Иерусалима; отчёт IAA 2021 г. склоняется к Emmaus/Colonia | нет надписи, прямо отождествляющей сайт с Эммаусом Луки; 30 стадий у Флавия не равны 60/160; раскопки нижней Qaluniya не выявили римской колонии, поэтому локализация внутри района остаётся открытой; сама римская колония не доказывает лукановскую идентичность |
+| **Эммаус-Никополь / Имвас** | `31.8393, 34.989458` | 24,15 км / ≈130,5 | `alternative`, score 240 | **`alternative`** | сильнейшая позднеантичная христианская традиция; Евсевий и Иероним связывают Никополь с Эммаусом и домом Клеопы | прямое расстояние ближе к 130, чем к 160 стадиям; дорожная оценка может приближаться к 160, но маршрут здесь не измерен; не согласуется с чтением 60; культовая традиция не является географическим доказательством современником событий |
+| **Эль-Кубейбе** | `31.839933, 35.13685` | 11,58 км / ≈62,6 | `minor`, score 60 | **`minor`** | очень близко к 60 стадиям; римский слой и крестоносная церковь; Багатти сообщает о римской керамике | идентификация как Emmaus впервые сообщается только в 1290 г.; римский слой сам по себе не доказывает имя; древнего имени «Эммаус» не засвидетельствовано |
+| **Абу-Гош / Кириаф-Иарим** | `31.80742, 35.107541` | 12,45 км / ≈67,3 | `rejected`, score −21 | **`rejected`** | расстояние примерно совместимо с 60 стадиями; крестоносная церковь | нет надёжного отождествления с Эммаусом Луки; прежняя ссылка на ветеранскую колонию Флавия была ошибочной: BJ 7.216–218 даёт 30 стадий и обычно связывается с Моцей/Колонией, не с Абу-Гош |
+| **Артас** | `31.689167, 35.186111` | 10,74 км / ≈58,0 | `rejected`, score −17 | **`rejected`** | расстояние само по себе близко к 60 стадиям | Product отвергает кандидата; новых A-class опор в этом проходе не получено; совпадение дистанции не создаёт идентификации |
+| **Хирбет-Хамаса** | `31.70639, 35.10816` | 14,25 км / ≈77,0 | `rejected`, score −17 | **`rejected`** | — | Product отвергает кандидата; новых A-class опор не получено; расстояние не согласуется ни с 60, ни с 160 стадиями |
+
+**Вывод по кандидатам:** Qalunya остаётся текущим картографическим кандидатом Product и имеет серьёзную археологическую базу, но не получает статус `primary`. Никополь — сильнейшая традиционная альтернатива, а не безусловный default. Эль-Кубейбе остаётся `minor` до появления более ранней идентификации. Абу-Гош не должен показываться как живой кандидат на основании прежней конфляции с Флавием.
+
+### B.5 Состояние доступа к рукописям и маргиналии «Ориген»
+
+- Специализированный текстологический блог сообщает о заметке в минускуле 34, связывающей чтение 160 с «Ωρ.», и о сходной заметке в минускуле 194 на f.188v.
+- FAQ Emmaus-Nicopolis утверждает обратное распределение атрибуции: минускул 194 называет Оригена, а минускул 34 имеет сходную заметку без него.
+- Современный Teca record для Laurenziana Plut.6.33 (минускул 194) найден: item `340941`, identifier `IT:FI0100_Plutei_06.33`; лист f.188v соответствует item `340772`, filename `340773.jp2`. IIIF `info.json` для `plutei:340772` работает (3575 × 4094), но image body, thumbnail и download возвращают HTTP 500.
+- Следовательно, атрибуция «Ориген читал 160» остаётся **`EVIDENCE_HOLD`**. Допустимо только: «позднейшая маргинальная традиция связывает чтение 160 с Оригеном; первичная сверка не выполнена».
+
+| Объект | Проверенный маршрут | Что подтверждено | Что не подтверждено |
+|---|---|---|---|
+| **Codex Sinaiticus / Add MS 43725** | официальный XML; BL IIIF manifest; canvas `man_10000000.0x000492` для f.246r | чтение 160 в транскрипции; каталожная привязка folio | изображение f.246r не получено; визуальное чтение не выполнено |
+| **Coislin 195 / GA 34** | Gallica manifest `ark:/12148/btv1b110001383`; 496 canvases; Luke ff.241–348 | public-domain статус; общекаталожная датировка X в.; image-service metadata | точный лист Лк 24:13 не установлен; попытки получения изображений ff.338–348 завершились `SSL_ERROR_SYSCALL` / HTTP 500; OCR f.340 пуст |
+| **Laurenziana Plut.6.33 / GA 194** | Teca item `340941`; f.188v → item `340772` / `340773.jp2` | метаданные: *Evangelia cum expositione incerti auctoris*, 1001–1100, пергамен, 235 × 300 мм, 263 листа; права CC BY-NC-SA | изображение f.188v не получено; заметка и её атрибуция не прочитаны визуально |
+
+### B.6 Диагностическая сверка placement из #658, воспроизведённая в #662
+
+**Диагностическая сверка similarity fit по 84 местам Product** (воспроизведённая диагностика активного PR #658, а не самостоятельное открытие #662):
+
+| Модель | scale | rotation | median residual | sigma | Emmaus residual |
+|---|---:|---:|---:|---:|---:|
+| direct | 0.4087026 | 57.1962° | 82.8710 km | 84.7840 km | 13.8038 km |
+| reflected-y | 0.9405703 | −0.230624° | 2.0317 km | 1.7812 km | 17.3460 км (`z=9.7385`) |
+
+При reflected-y fit без Эммауса residual составляет 17.5579 km; trimmed fit по 68 местам даёт median 0.9810 km и sigma 0.6238 km. Обратный диагностический fit переводит published `(600,793)` в 24.1996 км диагностической модели от Иерусалима, draft `(615,795)` — в 10.1584 км диагностической модели. Это **не геодезическими координатами Product** и не доказательство ошибки координат; вывод ограничен: placement Эммауса представляет риск несогласованности и требует отдельного owner/audit решения до использования маркера как расстояния.
+
+### B.7 Дополнительный Product readback #662
+
+На Product anchor `e522af445ec4b6ca684ed920853a364c346ada03` дополнительно проверен `data/route-profiles/karty-yeshua.json` (blob `9804491dcc38f76a29254af67273412b9c1d4655`): профиль имеет `production-dist`, но `publication.status=temporary-placeholder` и `indexable:false`. Исходные координаты для расчёта расстояний взяты из `data/atlas/places/jerusalem.json` (blob `26c3b25323091066577e6c0f13fa40e5d26643ca`, `geo=31.776667,35.234167`). Это read-only наблюдение; оно не отменяет Product audit §9.7 и не разрешает добавление Emmaus в `yeshua`.
+
+Предложение #662 остаётся handoff, а не применённой дельтой: вернуть `emmaus` в ручной review до owner решения; сохранить Qalunya отображаемым `candidate`, не повышая до `primary`; не возвращать Абу-Гош в живые кандидаты; заменить legacy `level:"B"` на records с пятью осями policy-v2 и точными локаторами; добавить читательское примечание о 60/160/7; отдельно проверить `placements.levant`; не добавлять Emmaus в `yeshua` этим research patch.
+
+### B.8 Следующие проверяемые действия #662
+
+1. Получить BL Add MS 43725 **f.246r** (`man_10000000.0x000492`) через IIIF, визуально проверить `εκατον εξηκοντα`, вычислить SHA-256 и только затем снять `EVIDENCE_HOLD` на уровне изображения.
+2. Получить изображение Teca Plut.6.33 **f.188v** (`plutei:340772`, filename `340773.jp2`) и прочитать маргиналию; установить, назван ли в ней Ориген. До этого атрибуция остаётся `EVIDENCE_HOLD`.
+3. Установить точный лист Coislin 195 для Лк 24:13 и получить его изображение; текущий f.340 не привязан к стиху.
+4. Сверить список свидетелей 60/160/7 с NA28/UBS5 или ECM Lucam, а BJ 7.217 — с аппаратом Низе по вопросу `Ἀμμαοῦς` / `Amassa` / `Amassada` и 30/60.
+5. Передать Product owner решение: оставить Qalunya отображаемым `candidate` и вернуть запись в ручной review либо обосновать иной default; отдельно проверить placement.
+6. Если требуется карта `yeshua`, открыть отдельную Product-задачу на реализацию места и маршрута; Research сам по себе не создаёт маршрутную линию.
+
+### B.9 Права и публикация
+
+Все новые строки сохраняют исходные `rightsState` / `publicationState` #662, кроме усиленного по независимому ревью BEROEA (`#662#issuecomment-7550573378`) состояния `EM662-T07`: для неполученного image body Coislin 195 права не подтверждены, поэтому `rightsState = RIGHTS_UNKNOWN` и добавлен `RIGHTS_HOLD`; `publicationState = BLOCKED` сохранён. Изображения BL f.246r, Coislin 195 и Teca Plut.6.33 f.188v не получены и не архивированы; визуальное чтение не заявляется. Codex Sinaiticus Project XML — CC BY-NC-SA 3.0; Teca — CC BY-NC-SA; BL manifest ограничивает public-domain формулировку территорией «most countries other than the UK». Для Product требуется отдельная проверка лицензий и территорий. Отчёты IAA, BAS, Sefaria, USCCB и сторонние сайты использованы как исследовательские ссылки; воспроизведение их изображений не разрешено этим досье. `PUBLICATION_HOLD` не снят.

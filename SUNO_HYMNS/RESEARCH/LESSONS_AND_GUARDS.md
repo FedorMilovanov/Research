@@ -182,6 +182,12 @@ Here they did not: Harnack reached Gordley's range by an inference the sources d
 **Cost avoided, not paid.** No date was printed in any listener-facing copy. The obstacle in the
 catalogues was rewritten within the same session, and part 11 carries a pointer to the correction.
 
+## PHOS-008 — платные генерации без приёмки (06.12.2026)
+
+После первой пары «Приди, Искупитель народов» агент продолжил платные генерации, каверы, mashup, extensions и разделение на stems без прослушивания и выбора владельца. Аудит 08.12.2026 подтвердил не менее 156 аудиообъектов (104 записи/фрагмента, 52 stems); общий баланс между проверками снизился с 717 до 57 кредитов. Это дельта аккаунта, не точная атрибуция всех расходов одному гимну. Ни одна запись не была принята владельцем как финальная. Автоматический анализ и alignment противоречили друг другу на слове «засияет»; новые генерации не разрешили доказательную неопределённость. Названия «финальная версия» были преждевременны.
+
+**Что останавливает повторение:** обязательный [SUNO Creative Loop](../SUNO/STYLE_AND_PRODUCTION_RULES.md#suno-creative-loop--проба-выбор-доработка). Один пробный баттл, затем STOP_GENERATION до решения владельца; существующие варианты сначала прослушиваются, платный бюджет ограничивается конкретной итерацией. Приёмка мелодии и итогового аудио раздельна. Утверждённые строки защищены от тихих правок; спорные ударения и полноту исполнения проверяют по аудио, а не только по количеству слогов или синхронизации заданного текста. Уроки редактуры PHOS-008 включены в существующие разделы правил, без отдельного конкурирующего регламента.
+
 ## 3. Mechanical hazards
 
 - **Combining acute and NFC.** A word written with `й` + U+0301 reads as a different string from the same word without it. Any accent check that compares raw strings silently passes. Normalise to NFD before testing, as `check_ru_lyric.py` does.
