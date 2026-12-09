@@ -1,0 +1,64 @@
+# Патч входов Atlas — предложение владельцу данных
+#
+# Измерено в /tmp/pf на Product b7f5ec7 с кэшем OpenBible 1341/1595.
+# Product НЕ изменялся: этот файл — предложение, а не применённая правка.
+#
+# Что делает: снимает две мёртвые ссылки и закрывает шесть мест без мэппинга.
+# Что НЕ делает: не трогает places-draft.json (он перегенерируется extract'ом) и не
+#                пытается закрыть rank/names.gr — у них нет производителя (§38.4).
+#
+# Результат (проверено запуском):
+#   enrich:   было exit 1 на 'hebron-shoftim'  ->  стало exit 0, unmapped=0, withGeo=102
+#   promote:  было 237 условий                ->  стало 234 условия
+#
+# Метрики до/после см. §38 пакета CANDIDATE-EVIDENCE-promotion-semantics-2026-12-07.md
+#
+diff --git a/data/atlas/openbible-mapping.json b/data/atlas/openbible-mapping.json
+index d0ebb305a..6d1ee5e02 100644
+--- a/data/atlas/openbible-mapping.json
++++ b/data/atlas/openbible-mapping.json
+@@ -18,7 +18,6 @@
+     "harran": "haran",
+     "hazor": "hazor-1",
+     "hebron--мамре": "mamre",
+-    "hebron-shoftim": "hebron",
+     "hovah": "hobah",
+     "jericho": "jericho-1",
+     "jerusalem--горница": "jerusalem",
+@@ -49,7 +48,9 @@
+     "timnah": "timnah-1",
+     "tomb--воскресение": "jerusalem",
+     "ur": "ur-1",
+-    "athens--ареопаг": "areopagus"
++    "athens--ареопаг": "areopagus",
++    "uruk-city": "erech",
++    "babylon--башня": "babel"
+   },
+   "notes": {
+     "beersheba": "beersheba-2 = патриархальный контекст (Быт 21), наша карта — Авраам; локация та же (Tell es-Seba)",
+@@ -88,6 +89,10 @@
+     "mount-beatitudes": "традиционная идентификация без библейского топонима; статус traditional",
+     "urfa": "Шанлыурфа — современный город, кандидат северной теории Ура/родины Авраама; остаётся отдельной записью-кандидатом",
+     "gaza-road": "объект-дорога (Деян 8:26), не тождественен месту gaza; конечная точка — в notes, sameAs не ставится",
+-    "hammam": "Талл эль-Хаммам — археологический сайт, КАНДИДАТ Содома (северная теория); тождество не установлено — связь живёт в identifications места sodom, не в sameAs"
++    "hammam": "Талл эль-Хаммам — археологический сайт, КАНДИДАТ Содома (северная теория); тождество не установлено — связь живёт в identifications места sodom, не в sameAs",
++    "paran-region": "пустыня Паран — регион; OpenBible slug \"paran\" (aa6b19b) = natural/region, не точка города paran",
++    "akkad": "вне листа Леванта; отдельного канонического мэппинга нет",
++    "eden": "вне листа Леванта; локализация не установлена — мэппинга нет намеренно",
++    "mari": "вне листа Леванта; мэппинга нет"
+   }
+-}
+\ No newline at end of file
++}
+diff --git a/data/atlas/review-decisions.json b/data/atlas/review-decisions.json
+index 8d2346a47..453d57702 100644
+--- a/data/atlas/review-decisions.json
++++ b/data/atlas/review-decisions.json
+@@ -16,7 +16,6 @@
+     "kadesh-barnea": "Кадеш-Варни (Эйн эль-Кудейрат): avraam «Кадеш» (Быт 14:7 Эн-Мишпат; 16:14) + ishod «Кадеш-Барнеа» — одно место, дубль подтверждён одинаковым sameAs/geo; P0-досье в Research"
+   },
+   "mergeInto": {
+-    "hebron-shoftim": "hebron",
+     "kadesh": "kadesh-barnea"
+   },
+   "splits": [
