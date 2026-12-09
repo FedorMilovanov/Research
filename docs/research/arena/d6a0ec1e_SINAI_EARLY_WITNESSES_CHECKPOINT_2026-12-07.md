@@ -278,4 +278,17 @@
 **Процедура:** erratum внесён в существующую ветку `arena/d6a0ec1e-research` одним push'ом по явному авторайзу владельца после директивы «новых push не делать»; новых исследований не выполнено (контрдоказательства приняты как данные приёмки). Ветка и HEAD сохранены; PR #668 остаётся CLOSED, статус приёмки не меняется.
 
 ---
-*Ветка `arena/d6a0ec1e-research`; PR #668 (attribution сохранена; CLOSED, RETIRED). Erratum §16 внесён по авторайзу владельца. Правки досье/реестров из ветки не выполнялись.*
+## 17. Addendum (2026-12-09): Product реализовал handoff-пункт (в)/#10 — needsReview=true + review-hold
+
+Read-only факт (сверено диффом фактических версий): коммит `40235e5d` (2026-12-08T22:58:50Z, «fix(atlas): resolve post-idRenames review-decisions keys in atlas-promote and restore P0 review…») в `main` Product изменил `data/atlas/places/mount-sinai.json` ровно в двух местах (версия `56fb3ea` → текущая):
+
+- `needsReview`: `false` → **`true`** — ровно рекомендация §13 п. 10 / handoff (в) («needsReview=true до owner-review»);
+- `notes`: добавлен фрагмент **«review-hold: P0-досье в Research (крупнейшая дискуссия локализации)»** — реестр явно ссылается на P0-досье; скрытое противоречие §1 («needsReview: false при открытом owner-review») снято.
+
+Не менялось: `geo` (28.539722/33.973333, accuracyMeters 5000), `identifications` (все level B, первый — Jebel Musa), `placements`, `sameAs` Q377485 — наблюдения §6/§11 остаются точными со своим пином `56fb3ea`.
+
+Следствие: паттерн «false при открытом review-hold» устранен upstream на обоих узлах пакета (Еммаус — §12 Emmaus-чекпойнта; Синай — здесь). Прочие handoff-пункты (а), (б), (г), (д) остаются за владельцем; PUBLICATION_HOLD не снят, правок Product/досье с моей стороны не было.
+
+---
+
+*Ветка `arena/d6a0ec1e-research`; PR #668 (attribution сохранена; CLOSED, RETIRED). Erratum §16 внесён по авторайзу владельца; §17 — интеграция факта #40235e5d по продолжению владельца (2026-12-09). Правки досье/реестров из ветки не выполнялись.*
