@@ -17,6 +17,12 @@
 
 ## 🔍 Анализ и верификация
 
+### Scientific-source delta: Sr baseline and diagenesis at Tell el-Muqayyar (2025 online / 2026 issue)
+
+Iorga, Twiss, Göhring, Wright, Rasbury & Wooton, “Strontium Isotope Analysis and the Southern Mesopotamian City: Intraurban 87Sr/86Sr Variation and Diagenesis at Ur (Iraq),” *Environmental Archaeology* 31(4) (2026), 441–452, DOI [10.1080/14614103.2025.2484168](https://doi.org/10.1080/14614103.2025.2484168), is a new site-specific scientific source for the southern candidate. The publisher abstract reports that the authors recovered biogenic strontium isotope values in faunal bone from Tell al-Muqayyar, showing that bone can be suitable in at least some southern Mesopotamian contexts, and reports intra-urban soil ^87Sr/^86Sr values of 0.70799–0.70821. The abstract lists several possible causes (former watercourses, diachronic sediment variation, anthropogenic inputs, and modern water-table effects) and says further work is needed. This supports a caution about using animal remains for mobility/provenance, not an individual migration claim, and has no bearing on identifying biblical Ur or Abraham’s presence.
+
+**Access/rights boundary:** publisher abstract and bibliographic metadata checked; full text (pp. 441–452), tables, and supplement remain behind access control and were not read. The publisher offers institutional access or purchase and the article PDF was listed at USD 56 when checked. Copyright is attributed to the Association for Environmental Archaeology; cite/link and paraphrase only, do not reproduce tables/figures/text. Exact sample IDs, designs, uncertainties, and bone pretreatment remain `HOLD`. See the claim-scoped [discovery package](GEO-DISCOVERY-PACKAGE-ur-iorka-et-al-2025.md) for source/access log and HOLDs. Research note only; no Product change or publication approval.
+
 - **Level A:** раскопки Вулли надёжно дают шумерский Ур в Tell el-Muqayyar — но они доказывают идентификацию ГОРОДА Ур, а не тождество «Ур Халдейский = этот Ур» (это шаг интерпретации текста).
 - **Level B:** консенсус современных академических атласов — южный Ур; при этом добросовестные справочники (Anchor Yale Bible Dictionary, статья «Ur») фиксируют северную гипотезу как живое меньшинство. Декадная модель OpenBible: 703 vs 53 — устойчивый перевес юга во всех декадах после 1969.
 - **Эпитет «Халдейский»:** обе стороны используют его в свою пользу; честная подача — пояснить в панели, что эпитет датируется позже эпохи патриархов независимо от локализации.
