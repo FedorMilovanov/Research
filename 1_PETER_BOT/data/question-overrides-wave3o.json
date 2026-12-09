@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "authority": "1PETER-WAVE3O-QUESTION-OVERRIDES-2026-12-07",
+  "status": "RESEARCH_OVERRIDES_NOT_PRODUCTION",
+  "overrides": [
+    {
+      "id": "w3q_054",
+      "supersedes_fields": [
+        "source_minimum",
+        "stem",
+        "keyed_concept"
+      ],
+      "source_minimum": [
+        "sblgnt",
+        "w3_storms_1peter",
+        "w3o_gty_1p5_1_4"
+      ],
+      "stem": "Как применять запрет господства в 1 Пет. 5:3?",
+      "keyed_concept": "Духовные руководители не должны господствовать над вверенными им людьми; они призваны руководить служением и личным примером, не отказываясь от ответственности за стадо."
+    },
+    {
+      "id": "w3q_063",
+      "supersedes_fields": [
+        "source_minimum",
+        "stem",
+        "keyed_concept"
+      ],
+      "source_minimum": [
+        "sblgnt",
+        "w3o_piper_1p5_6_7",
+        "w3o_welch_fearful_2016"
+      ],
+      "stem": "Как применять призыв возложить все заботы на Бога в 1 Пет. 5:7?",
+      "keyed_concept": "Доверие заботе Бога совместимо с признанием тревоги, просьбой о помощи и поддержкой общины; верующий не обязан скрывать тяжёлое состояние. Стих не обещает немедленного исчезновения тревоги и не служит диагнозом."
+    },
+    {
+      "id": "w3q_065",
+      "supersedes_fields": [
+        "source_minimum",
+        "do_not_claim"
+      ],
+      "source_minimum": [
+        "sblgnt",
+        "morphgnt_1peter",
+        "w3_byrley_adversary_2017"
+      ],
+      "do_not_claim": "Do not construct a complete demonology from the Greek forms or identify a single exclusive lion background from the wording."
+    },
+    {
+      "id": "w3q_080",
+      "supersedes_fields": [
+        "source_minimum"
+      ],
+      "source_minimum": [
+        "w3_babylon_history_map",
+        "w3o_ellicott_1p5_13",
+        "w3o_net_1p5_13"
+      ]
+    },
+    {
+      "id": "w3q_111",
+      "supersedes_fields": [
+        "source_minimum",
+        "do_not_claim",
+        "stem",
+        "keyed_concept",
+        "tested_distinction"
+      ],
+      "source_minimum": [
+        "sblgnt",
+        "morphgnt_1peter",
+        "w3_storms_1peter",
+        "w3g_step_varapp_1p5"
+      ],
+      "do_not_claim": "Do not equate the imperative in the printed SBLGNT with the indicative variant; distinguish the common theme of standing in grace from grammatical force. STEP is a secondary apparatus, not direct ECM.",
+      "stem": "Как практически применять заключительное свидетельство об истинной благодати Божьей, различая формы στῆτε и ἑστήκατε в 1 Пет. 5:12?",
+      "keyed_concept": "Устойчиво держаться возвещённой благодати и увещания письма, не превращая благодать в разрешение на пассивность. В SBLGNT στῆτε — аорист повелительного наклонения (стойте); разночтение ἑστήκατε — перфект изъявительного наклонения (вы стоите). Общая тема стояния в благодати сохраняется, но грамматическая сила форм неодинакова.",
+      "tested_distinction": "standing in grace vs passivity or license; shared pastoral theme vs distinct grammatical force of imperative and indicative"
+    },
+    {
+      "id": "w3q_112",
+      "supersedes_fields": [
+        "source_minimum"
+      ],
+      "source_minimum": [
+        "sblgnt",
+        "w3_storms_1peter",
+        "w3o_gty_1p5_1_4"
+      ]
+    }
+  ]
+}
