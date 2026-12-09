@@ -2404,3 +2404,147 @@ PROBE_EXIT=0
 `DECLARATION NOT HONOURED` в `OK` по **обеим** половинам. `kadesh-barnea` (§28.3) переносом **не
 лечится** — его флаг снимается на L980 `confirmed.has(p.id)`, выше и до исключения; для него нужен
 отдельный ответ владельца на вопрос §28.6(1).
+
+---
+
+## 33. Замечание владельца к §32 принято (мой зонд был неполон); исправление #2501 выпущено — §28.1 закрыт на 7 из 8
+
+### 33.1 Отзыв §32.2 как доказательства достаточности
+
+Владелец указал на реальный дефект моего зонда: `simulate()` воспроизводил блок `curatedConfirm`
+(L982–988), но **не** строки L978–980:
+
+```js
+const singleMap = p.maps.length === 1;
+const autoMatched = p.sameAs && p.sameAs.openbible === p.id;
+if (confirmed.has(p.id) || (singleMap && autoMatched)) p.needsReview = false;
+```
+
+Поэтому мой `renamed-first` — это **не** буквальный перенос `idRenames` перед шагом 3, а перенос без
+гейта L978–980. **Замечание справедливо, отзываю §32.2 и §32.3 в части «безопасности переноса».**
+
+Что остаётся верным: `as-is` действительно не находит ключ (`reached=false` для обоих) — это ядро
+§26 и оно воспроизведено независимо трижды (мой зонд, зонд владельца, код #2501).
+
+**Зонд исправлен и теперь воспроизводит ваше замечание как проверку.** После добавления гейта
+L978–980 в `simulate()` он даёт **другой** результат для `mount-sinai`:
+
+```text
+=== renamed-first (исправленный зонд) ===
+  salem-moriah: reached=true  needsReview=true
+  mount-sinai:  reached=true  needsReview=false     <-- было true в неполной версии
+
+  F1 as-is never reaches exceptions ......... PASS  (ядро §26)
+  F2 literal rename keeps mount-sinai=false ... PASS  (гейт L980 autoMatched, §33.1)
+  F3 literal rename rescues salem-moriah ..... PASS
+✅ probe CONFIRMED
+```
+
+То есть ваш вывод подтверждён **моим же инструментом** после устранения его дефекта: буквальный
+перенос спасает `salem-moriah`, но **не** `mount-sinai`.
+
+### 33.2 Проверил ключевое утверждение владельца — подтверждается точно
+
+> `overrides` держит только кодировочные id; 11 не-ASCII ключей совпадают ровно с 11 ключами `idRenames`
+
+```text
+overrides total: 49 | non-ASCII keys: 11 | idRenames keys: 11
+match? True   (only in overrides: []   only in idRenames: [])
+```
+
+⇒ При буквальном переносе `isCurated = !!(overrides[p.id])` стал бы `false` для **всех** 11
+переименованных, и они потеряли бы автоподтверждение. Мой `TOTAL CHANGED = 2` был срезом только по
+слою исключений — владелец прав, что полный эффект иной. Это второй мой недосчёт в §32 (первый —
+§31.2 про `autoMatched`).
+
+### 33.3 Исправление выпущено владельцем: #2501 — точнее обоих моих вариантов
+
+Коммит `40235e5d` «resolve post-idRenames review-decisions keys… restore P0 review-hold cards»:
+
+```text
+data/atlas/places/_index.json            +2/-2
+data/atlas/places/mount-sinai.json       +2/-2      needsReview восстановлен
+data/atlas/places/salem-moriah.json      +2/-2
+scripts/atlas-promote-places-contract-test.js +216/-2
+scripts/atlas-promote-places.js         +123/-30
+```
+
+Реализовано **не** как мой вариант 1 и **не** как вариант 2 в моей формулировке, а лучше: оба ключа
+проверяются (`lookupReviewEntry(map, preId, finalId, …)`), и добавлен защитный конъюнкт:
+
+```js
+L188  if (confirmedHit.matched || (singleMap && autoMatched && !isException)) p.needsReview = false;
+L189  if (isCurated && singleMap && p.geo && !isException) p.needsReview = false;
+L190  if (isException) p.notes = [p.notes, `review-hold: ${exceptionHit.value}`]…
+```
+
+**`&& !isException` на L188 — ровно то, чего не хватало в §28.3:** исключение теперь имеет полномочие
+удержать флаг, и порядок шагов трогать не нужно. Мой вопрос §26.7 («вариант 1 или 2») оказался
+ложной дихотомией — правильный ответ был третьим.
+
+### 33.4 Проверка результата: §28.1 → 7/8
+
+Перезапуск моей read-only сверки §28.1 на текущем Product:
+
+```text
+gaza-road       hold=True  needsReview=True   OK
+hammam          hold=True  needsReview=True   OK
+kadesh-barnea   hold=True  needsReview=False  VIOLATION
+mount-sinai     hold=True  needsReview=True   OK      <-- БЫЛО VIOLATION
+plains-moab     hold=True  needsReview=True   OK
+salem-moriah    hold=True  needsReview=True   OK      <-- БЫЛО VIOLATION
+syria-aram      hold=True  needsReview=True   OK
+urfa            hold=True  needsReview=True   OK
+
+OK=7  VIOLATIONS=1  of 8        (было OK=5, VIOLATIONS=3)
+```
+
+**`mount-sinai` и `salem-moriah` исправлены полностью — обе половины.** Прогноз §32.5 сбылся для
+выпущенной формы исправления.
+
+### 33.5 Единственный остаток — `kadesh-barnea`, и он теперь зафиксирован тестом
+
+Владелец подтвердил §31 и §32.5: `kadesh-barnea` перестановкой не лечится, приоритет отдан
+`confirmedMerges`. В `review-decisions.json` одновременно стоят подтверждение и hold — это его решение.
+
+**Важно:** новый контрактный тест (L695, «Committed curatedConfirm.exceptions match canonical place
+cards…») кодирует именно это:
+
+```js
+if (!confirmedFinal.has(finalId) && !dossierFinal.has(finalId)) {
+  assert.strictEqual(card.needsReview, true, `${finalId}.json must preserve needsReview: true`);
+}
+```
+
+То есть инвариант §28.1 **принят в Product как проверка**, с явным исключением для
+`confirmedMerges`/`dossierConfirmed`. `kadesh-barnea` — единственная запись, попадающая в это
+исключение, и она **документирована**, а не молчалива. Прогон: `26/26 PASS` (было 8, добавлено 18).
+
+⇒ **Мой §28.6(1) получил ответ делом:** `exceptions` **удерживает** флаг, кроме явно подтверждённых
+записей. Формулировка «только аннотирует» опровергнута выпущенным кодом.
+
+### 33.6 Что не закрыто: §29 остаётся
+
+Прогон `atlas-labels` на текущем дереве — **без изменений**:
+
+```text
+[atlas-labels] мест: 64 · размещено: 49 … скрыто до зума: 15 · НЕРАЗРЕШЁНО: 0
+report keys: placed, perBucket, demoted, leaders, clustered, hiddenAtStatic, unresolved
+excluded present? False
+```
+
+45 из 123 карточек по-прежнему не отражены в отчёте, и `#2501` этого не касался (другая жила).
+Предложение §29.6 остаётся в силе и **не** отклонено — просто не входило в область исправления.
+
+### 33.7 Итог по пакету
+
+| раздел | статус |
+|---|---|
+| §26 (порядок шагов) | **принят и исправлен** в Product `#2501` |
+| §28.1 (сверка 8 исключений) | **принята как контрактный тест**, 3 нарушения → 1 документированный |
+| §28.3 / §31.2 / §32.2 | **мои ошибки, отозваны** |
+| §29 (охват labels) | открыт, не входил в область #2501 |
+| §27 (гейт как детектор регрессий) | остаётся описательным, не требует действия |
+
+Три моих поправки к себе (§31.2, §32.2, §33.1) — все найдены проверкой, а не спором; две указал
+владелец, одну я поймал сам.
