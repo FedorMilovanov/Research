@@ -34,20 +34,24 @@
     {
       "id": "EMM-TXT-02",
       "kind": "TEXTUAL_CRITICISM_NEW",
-      "statementRu": "Маргинальная заметка в минускулах 34 и 194 (у Лк 24:13) гласит, что чтение «160» стоит «в точных [списках]» и что его подтверждает Ориген. Если атрибуция не ошибочна, свидетельство о чтении «160» восходит к Оригену (первая половина III в.), то есть ДО Евсевия (нач. IV в.) и ДО Синайского кодекса (сер. IV в.).",
-      "verificationState": "SECONDARY_REPORTED_NOT_PRIMARY_VERIFIED",
+      "statementRu": "Заметка на поле у Лк 24:13 существует в ДВУХ рукописях и в РАЗНЫХ видах: (1) минускул 194 — «One should read 'one hundred and sixty', because this is what is in the exact texts, and in the confirmation of the truth by Origen»; (2) минускул 34 — ТА ЖЕ заметка, НО БЕЗ ИМЕНИ ОРИГЕНА. Греческий 194: «ἑκατὸν ἑξήκοντα λεκτέον· οὕτω γὰρ τὰ ἀκριβῆ περιέχουσι, καὶ ἡ τῆς Ὠρ. ἀλήθ. βεβαίωσις». Проверено прочитанным объектом (emmaus-nicopolis.org, FAQ 6, англ.), а не сниппетом.",
+      "verificationState": "PRIMARY_OBJECT_READ_FOR_ATTRIBUTION_SCOPE",
       "evidenceClass": "C",
-      "accessState": "NOT_ACQUIRED",
-      "locatorState": "COARSE_LOCATOR_ONLY",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
       "rightsState": "RIGHTS_UNKNOWN",
       "publicationState": "REFERENCE",
       "locators": [
-        "Marginal note in minuscule 34 ad Luc 24:13 (and parallel note in minuscule 194, fol. 188v) — reported in a specialist textual-criticism blog with transcription; manuscript itself not inspected",
-        "Analogy: the abbreviation 'Ωρ.' appears in the margin of Codex Vaticanus"
+        "Minuscule 194, marginal note ad Luc 24:13 — text and translation read in full at emmaus-nicopolis.org, FAQ 6 (English)",
+        "Minuscule 34 — same note WITHOUT the name of Origen, stated at the same place",
+        "Lagrange, Commentaire de l'Evangile de Luc (Paris 1921) p. 617; Meistermann, Guide de la Terre Sainte (1923) p. 14 — attributed the correction to Origen, cited there",
+        "Origen's commentary on Luke — LOST; stated explicitly at the same source"
       ],
       "residualHold": "EVIDENCE_HOLD",
-      "nextStepRu": "Заказать/просмотреть цифровые изображения минускула 34 (маргиналия у Лк 24:13) и минускула 194, ф. 188v; установить, воспроизводит ли заметка реальный схолий. Без этого публиковать как «Ориген читал 160» НЕЛЬЗЯ — только как «позднейшая маргинальная атрибуция».",
-      "whyItMattersRu": "Это единственный путь удревнить чтение «160» на столетие. Но он же и самый рискованный: маргинальные атрибуции часто ложны."
+      "nextStepRu": "Закрыть в пользу (а) можно только найдя у самого Оригена место о числе стадиев Лк 24:13. Комментарий на Луку утрачен; остаются цитаты у позднейших авторов и латинские переводы. Без такого места (б) остаётся более экономным объяснением, а (а) — недоказанной.",
+      "whyItMattersRu": "Прежде: «единственный путь удревнить чтение 160 на столетие». В прежней форме неверно. Заметка документирует апелляцию позднейшего писца к авторитету Оригена, а не рукописное свидетельство. Удревнение до III в. возможно только при допущении (а), которого заметка не даёт, и которое нечем подкрепить: комментарий Оригена на Луку УТРАЧЕН.",
+      "noteRu": "ИСПРАВЛЕНО 2026-12-08 — два отдельных уточнения, оба по существу.\n1) СОСТАВ РУКОПИСЕЙ. Моя прежняя редакция говорила «маргинальная заметка в минускулах 34 и 194 ... его подтверждает Ориген». Это описывает 194 и НЕ описывает 34: в 34 имени Оригена нет. Значит атрибуция Оригену держится на ОДНОЙ рукописи, а не на двух — вдвое слабее, чем я записал.\n2) ЧТО ИМЕННО УТВЕРЖДАЕТСЯ. «ἡ τῆς Ὠρ. ἀλήθ. βεβαίωσις» = «подтверждение ИСТИНЫ — от Оригена», то есть апелляция к авторитету Оригена в пользу чтения. Это НЕ утверждение, что его рукописи читали 160. Отсюда два разных тезиса: (а) экземпляр(ы) Оригена содержали 160 — рукописная генеалогия, III в.; (б) Ориген доказывал, что верно 160 — экзегетическая традиция. Заметка совместима с (б), не даёт (а).",
+      "holdKind2026_12_08": "NOT_ACCESS_BOUND_BUT_INFERENCE_BOUND"
     },
     {
       "id": "EMM-TXT-03",
@@ -430,7 +434,8 @@
       "EMM-SRC-06 (221 CE dating: Latin original read)"
     ],
     "corrections": [
-      "EMM-TXT-05: логическая ошибка (221 г. как барьер для писца IV в.) исправлена; тезис остаётся открытым"
+      "EMM-TXT-05: логическая ошибка (221 г. как барьер для писца IV в.) исправлена; тезис остаётся открытым",
+      "EMM-TXT-02: имя Оригена — только в 194, не в 34; текст заметки прочитан как объект; тезис (а) ослаблен до (б)"
     ]
   },
   "verification": {
