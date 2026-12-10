@@ -130,7 +130,7 @@
 2. Перевод У. Прингла (CTS, 1847) *«reconciled to the whole world»* является переводческим смещением (переводом `propitium` в терминологию судебного примирения), которым впоследствии злоупотребляли в полемике вокруг Ин. 3:16.
 3. Сразу за этим предложением Кальвин по-латыни разделяет всеобщую открытость Христа в предложении (`Patet enim omnibus Christus ac expositus est`) и исключительность действенного просвещения (`solis tamen electis oculos Deus aperit`).
 
-### 8.2. Кальвин на 1 Ин. 2:2 (`CO 55:310`) и Рим. 5:18 (`CO 49:100`) — закрытие библиографического и латинского пробела `21_` §16.5
+### 8.2. Кальвин на 1 Ин. 2:2 (`CO 55:310`) и Рим. 5:18 (`CO 49, col. 101`) — закрытие библиографического и латинского пробела `21_` §16.5
 
 **Что было открыто:** в `docs/research/atonement/21_exegesis_1john_2_2_and_parakletos_trilemma.md` (§16.5) было прямо отмечено: *«Класс B1 (перевод; лат. текст не сверен)... Дата латинского издания толкований на 1 Ин. — не устанавливалась (не утверждать по памяти)»*.
 
@@ -138,10 +138,12 @@
 1. **Точная дата и выходные данные первого латинского издания (закрывает `21_` §16.5):** *Ioannis Calvini Commentarii in Epistolas canonicas, Unam Petri. Unam Joannis...*, **Genève: Jean Crespin, 1551** (подтверждено каталогом `calviniopera.droz.org`, критич. изд. Kenneth Hagen 2009; *Index Aureliensis* 129.853; Classiques Garnier).
 2. **Латынь зачина схоластического разбора на 1 Ин. 2:2 (`CO 55:310`, цит. по Cox / Beman, *Atonement*; на вторую половину абзаца от `Solutio haec in scholis` по печатному скану CO 55:310 сохраняется `LOCATOR_HOLD`):**
    > `Sed hic movetur quaestio, quomodo mundi totius peccata expientur. Omitto phreneticorum deliria, qui hoc praetextu reprobos omnes, adeoque Satanam ipsum in salutem admittunt: tale portentum refutatione indignum est. Qui hanc absurditatem volebant effugere, dixerunt: Sufficienter pro toto mundo passum esse Christum, sed pro electis tantum efficaciter.`
-3. **Параллельная проверенная латынь Кальвина на Рим. 5:18 (`CO 49:100`, двойная независимая передача — John Goodwin 1651 и Cox / Beman):**
-   > `Communem omnium gratiam facit, quia omnibus exposita est, non quod ad omnes extendatur re ipsa: nam etsi passus est Christus pro peccatis totius mundi, atque omnibus indifferenter Dei benignitate offertur, non tamen omnes apprehendunt.`
+3. **Параллельная проверенная латынь Кальвина на Рим. 5:18 (`CO 49, col. 101`, визуально сверено по A1-скану UNIGE Tome 49; двойная независимая передача — John Goodwin 1651 и Cox / Beman):**
+   > `Communem omnium gratiam facit, quia omnibus exposita est, non quod ad omnes extendatur re ipsa. Nam etsi passus est Christus pro peccatis totius mundi, atque omnibus indifferenter Dei benignitate offertur, non tamen omnes apprehendunt.`
 
 **Итог:** оба латинских текста (Ин. 3:16 и 1 Ин. 2:2 / Рим. 5:18) показывают единую архитектуру Кальвина: универсализм предложения (`omnibus exposita est` / `se tamen toti mundo propitium ostendit`) соединён с отрицанием универсального фактического приложения (`non quod ad omnes extendatur re ipsa`; `solis tamen electis oculos Deus aperit`) и неприятием как фанатического универсализма (`phreneticorum deliria`), так и переноса ломбардской дистинкции в непосредственный смысл 1 Ин. 2:2.
+
+> **Поправка Q267 после первичной визуальной колляции (2026-12-05).** Официальная запись Archive ouverte UNIGE unige:650 содержит отдельный опубликованный файл Tome 49, bf_433x_77.pdf ([запись](https://archive-ouverte.unige.ch/unige:650), [прямой PDF](https://access.archive-ouverte.unige.ch/access/metadata/82276fec-d3a2-4a82-b2e1-58c15a08e52b/download); 49 165 578 байт; SHA-256 8a20b17192977adccc8e5af7f9cf80f9ecc16009ddba981467b021bdf752463c). Внутренние титульные страницы подтверждают CR LXXVII / CO XLIX, Brunsvigae 1892, а оглавление включает комментарий на Римлянам. PDF p. 84 визуально показывает печатную col. 100 с леммой Рим. 5:18; PDF p. 85 — печатную col. 101 с искомым пояснительным абзацем. Оригинал читается: Communem omnium gratiam facit, quia omnibus exposita est, non quod ad omnes extendatur re ipsa. Nam etsi passus est Christus pro peccatis totius mundi, atque omnibus indifferenter Dei benignitate offertur, non tamen omnes apprehendunt. После re ipsa стоит точка; чтение apprehendunt подтверждено сканом, Klempa и Beach, тогда как apprehendum у McDonough не принимается. Текущий статус для Рим. 5:18: **A1 / EXACT_LOCATOR_VERIFIED / PARTIAL_OBJECT** (визуально сверены col. 100–101). Старый локатор col. 100 относился к лемме, пояснительный текст находится в col. 101. Изменён только локатор и класс доказательства; богословский вывод не расширяется. UNIGE обозначает доступ как Public access, но сохраняет copyright notice; права и публикационные разрешения не меняются.
 
 ---
 
