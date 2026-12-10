@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 610" role="img" aria-labelledby="title description" xml:lang="ru">
+<title id="title">Бородино: происхождение исторических планов</title>
+<desc id="description">Первичная французская съёмка 1812 года и производные копии 1815 и 1820 годов, публикация Хатова 1824 года. Отдельно план Толя 1837 года, основанный на его работе 1814 года. Связи обозначают семейства источников, а не доказанный порядок копирования каждого листа. Это схема происхождения, не географическая карта.</desc>
+<defs><style>text{font-family:system-ui,sans-serif;fill:#242d34}.head{font-size:27px;font-weight:700}.sub{font-size:15px;fill:#4c5860}.label{font-size:19px;font-weight:650}.note{font-size:14px;fill:#424e56}.small{font-size:13px;fill:#424e56}.box{fill:#fff;stroke:#8799a6;stroke-width:1.5}.primary{fill:#e3edf2;stroke:#35627a;stroke-width:2}.edge{fill:none;stroke:#35627a;stroke-width:2}.other{fill:none;stroke:#87603e;stroke-width:2;stroke-dasharray:6 5}</style></defs>
+<rect width="920" height="610" fill="#faf8f3"/>
+<text x="34" y="46" class="head">Бородино: происхождение исторических планов</text>
+<text x="34" y="74" class="sub">Схема источников • не карта местности • без географических координат</text>
+<rect x="34" y="104" width="520" height="100" rx="8" class="primary"/>
+<text x="52" y="132" class="label">1812 · французская инструментальная съёмка</text>
+<text x="52" y="156" class="note">Пресса, Шеврие, Реньо · 1:14 400</text>
+<text x="52" y="180" class="note">РГВИА, ф. 846, оп. 16, д. 3803, л. 1 · BR-V31</text>
+<path d="M294 204 V234 M118 258 V234 H474 V258 M294 234 V258" class="edge"/>
+<rect x="34" y="258" width="168" height="94" rx="7" class="box"/>
+<text x="48" y="284" class="label">1815</text><text x="48" y="307" class="note">Уменьш. копия</text><text x="48" y="330" class="small">д. 3803, л. 2 · V32</text>
+<rect x="210" y="258" width="168" height="94" rx="7" class="box"/>
+<text x="224" y="284" class="label">1820</text><text x="224" y="307" class="note">Уменьш. копия</text><text x="224" y="330" class="small">д. 3803, л. 3 · V33</text>
+<rect x="386" y="258" width="168" height="94" rx="7" class="box"/>
+<text x="400" y="284" class="label">1824</text><text x="400" y="307" class="note">Хатов, 1:32 000</text><text x="400" y="330" class="small">РГБ · BR-V34</text>
+<rect x="582" y="104" width="304" height="100" rx="8" class="box"/>
+<text x="598" y="132" class="label">1814 · работа Толя</text><text x="598" y="157" class="note">Ранний материал по BR-S35</text><text x="598" y="180" class="small">Самостоятельный лист не проверен</text>
+<path d="M734 204 V258" class="other"/>
+<rect x="582" y="258" width="304" height="94" rx="7" class="box"/>
+<text x="598" y="284" class="label">1837 · план К. Ф. Толя</text><text x="598" y="307" class="note">1:21 000 · РГВИА, д. 3801</text><text x="598" y="330" class="small">BR-V35 · поздняя интерпретация</text>
+<rect x="34" y="380" width="852" height="77" rx="8" fill="#f1ede4" stroke="#c1b6a4"/>
+<text x="50" y="406" class="label">1852 · атлас А. К. Джонстона</text><text x="50" y="430" class="note">BR-V36 · происхождение геометрии не установлено, поэтому связь не нанесена.</text>
+<path d="M34 484 H79" class="edge"/><text x="89" y="489" class="small">Семейство производных источников (не порядок копирования)</text>
+<path d="M34 509 H79" class="other"/><text x="89" y="514" class="small">Основа по исследованию; первичный лист не сверён</text>
+<text x="34" y="548" class="note">Источник: А. А. Парамонова, BR-S35, с. 105, 125–126 и примечания.</text>
+<text x="34" y="571" class="small">Оригиналы карт не получены. Авторская схема Research, W6 · 03.12.2026.</text>
+<text x="34" y="591" class="small">Не воспроизводит графику исторических планов или современной монографии.</text>
+</svg>
