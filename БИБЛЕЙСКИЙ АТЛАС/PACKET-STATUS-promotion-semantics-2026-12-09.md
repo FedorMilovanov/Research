@@ -1,6 +1,6 @@
 # Сводка пакета «promotion semantics» — состояние на 2026-12-09
 
-Служебная страница к `CANDIDATE-EVIDENCE-promotion-semantics-2026-12-07.md` (45 разделов).
+Служебная страница к `CANDIDATE-EVIDENCE-promotion-semantics-2026-12-07.md` (46 разделов).
 Нужна потому, что пакет вырос волнами и содержит **восемь отзывов моих же утверждений**. Читать
 подряд — плохой способ понять, что осталось живым.
 
@@ -253,6 +253,27 @@ modern.jsonl   da731f6e110bac4e…   3 224 520 байт
 
 ---
 
+## 4f. `accuracyMeters` — поле, которое теряется и искажается, и которое никто не читает (§46)
+
+Контракт (`docs/ATLAS-CONTRACT-2026-07-10.md` L50) обещает точность позиции отдельным полем.
+Источник `modern.jsonl` даёт её **числом**: `precision: {meters, type, radius_geometry_id}`.
+
+```text
+источник даёт precision.meters:  204 / 213 идентификаций (96%)
+карточка несёт accuracyMeters:    35 / 213 (16%)
+  потеряно:   176    искажено: 28 (24 случая — 1000 м записано как 5000)    сфабриковано: 7
+словарь типа в источнике: settlement/visible/tel/terrain/distance/water/region
+таблица в коде:           exact/close/terrain/region/unlocated  → пересечение 2 из 7
+```
+
+Потребителей поля **ноль**: полный `git grep` по 3959 файлам — `src/` 0, `karty/` 0, только producer
+в `scripts/` + объявление в схеме и контракте. Плюс §44: тип `accuracyMeters` не проверяется гейтом.
+
+⇒ Восстановление — одна строка (`прочитать precision.meters`), но **ценность нулевая, пока поле не
+читает рендерер**. Это делает вопрос продуктовым, а не техническим.
+
+---
+
 
 ## 5. Чего в пакете **нет**
 
@@ -281,7 +302,7 @@ modern.jsonl   da731f6e110bac4e…   3 224 520 байт
 |---|---|
 | `probes/curatedconfirm-order-probe.js` | read-only, self-asserting: подтверждает, что `as-is` не находит ключ, и что буквальный перенос **не** лечит `mount-sinai` (F1/F2/F3, exit 0) |
 | `probes/schema-strictness-probe.js` | read-only (работает на `mkdtemp`-копии): 12 инъекций нарушения схемы → 3 поймано / 9 нет; exit 0 при измеренном состоянии, exit 1 при расхождении |
-| `CANDIDATE-EVIDENCE-promotion-semantics-2026-12-07.md` | полный пакет, §0–§45 (индекс закрытых классов — §45.3) |
+| `CANDIDATE-EVIDENCE-promotion-semantics-2026-12-07.md` | полный пакет, §0–§46 (индекс закрытых классов — §45.3, дополнен §46) |
 
 Прогон пробы на любом пине:
 `node "БИБЛЕЙСКИЙ АТЛАС/probes/curatedconfirm-order-probe.js" <path-to-product-clone>`
