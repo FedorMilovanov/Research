@@ -172,8 +172,17 @@
 - Canonical article candidate: `/articles/nebo-sarsekim-jeremiah-39/`.
 - Department landing candidate: `/bible-history-archaeology/`.
 - The GB article is a reader-facing adaptation of this dossier, not a second research record. The current research document remains the canonical evidence map; future corrections should be made here first and then propagated to GB.
-- Publication status: DRAFT / CI IN PROGRESS on GB PR #2542; do not describe the article as live until the PR is merged and production is verified. The exact licensed BM 114789 photograph is stored locally in the GB successor branch; attribution and CC BY-SA 4.0 conditions are recorded in `public/images/archaeology/ATTRIBUTION.md`. The social preview uses the existing site-owned `images/og-preview-1200x630.webp` as a general editorial illustration, not as a photograph of the tablet; the authentic tablet image remains the displayed artifact and JSON-LD primary image.
+- Publication status: DRAFT / CI IN PROGRESS on GB PR #2542; do not describe the article as live until the PR is merged and production is verified. The exact licensed BM 114789 photograph is stored locally in the GB successor branch; attribution and CC BY-SA 4.0 conditions are recorded in `public/images/archaeology/ATTRIBUTION.md`. The social preview uses the existing site-owned `images/og-preview-1200x630.webp` as a general editorial illustration, not as a photograph of the tablet; the authentic tablet image remains the displayed artifact and JSON-LD primary image. The route also depends on GB SYSTEM PR #2543, which introduces an explicit date source for indexable sitemap routes intentionally excluded from the search manifest.
 
+## Current GB integration blockers (2026-12-11)
+
+The successor publication candidate is **GB PR #2542**; predecessor PR #2541 is retired and must not be reopened or treated as canonical.
+
+1. **Native article rendering:** the exact-head Native Source Contract found no H1 and no Pagefind body. Read-only source tracing identified the cause: `NeboSarsekimArticlePage.astro` passes its entire body into `NeboSarsekimPageChrome.astro`, but the chrome component currently has no `<slot />`. Restore the slot once at the intended content position, then verify the built HTML rather than adding duplicate headings or a detached Pagefind marker.
+2. **Article search/RSS/sitemap rows:** the article is `searchManifestPolicy=include`, but it is not yet in `data/search-manifest.json`. The normalizer reports one deterministic `ADD` candidate. The authorized `autofix` job is skipped until the lane owner triggers it; generated manifest, RSS and sitemap files must not be hand-edited.
+3. **Department sitemap ownership:** `/bible-history-archaeology/` is intentionally excluded from the search manifest but included in the sitemap. The old sitemap normalizer incorrectly required a manifest row. GB SYSTEM PR #2543 provides the new `sitemapLastmod` contract; the department route must set an explicit timestamp before the route lane can pass Source Authority.
+
+These are publication/integration blockers, not changes to the historical identification or the evidence grades in this dossier.
 ## Visual asset candidates for the department landing page
 
 These are future editorial teasers, not evidence for the BM 114789 identification. Each image has its own source and rights record; do not merge them into a collage.
