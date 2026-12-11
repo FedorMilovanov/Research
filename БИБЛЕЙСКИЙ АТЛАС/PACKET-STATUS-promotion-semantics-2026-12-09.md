@@ -1,6 +1,6 @@
 # Сводка пакета «promotion semantics» — состояние на 2026-12-09
 
-Служебная страница к `CANDIDATE-EVIDENCE-promotion-semantics-2026-12-07.md` (46 разделов).
+Служебная страница к `CANDIDATE-EVIDENCE-promotion-semantics-2026-12-07.md` (47 разделов).
 Нужна потому, что пакет вырос волнами и содержит **восемь отзывов моих же утверждений**. Читать
 подряд — плохой способ понять, что осталось живым.
 
@@ -274,6 +274,34 @@ modern.jsonl   da731f6e110bac4e…   3 224 520 байт
 
 ---
 
+## 4g. Сверка с актуальным состоянием (2026-12-10, §47) — ЧИТАТЬ ПЕРВОЙ
+
+```text
+my branch 5246412  |  main 78f2341  |  main-only 83 · mine-only 40  |  PR #666 BEHIND, MERGEABLE
+Product    b7f5ec7 → 05c111b2 (+109 коммитов)
+```
+
+**ЗАКРЫТО ВЛАДЕЛЬЦЕМ В PRODUCT (не переоткрывать):**
+
+| моя находка | чем закрыта |
+|---|---|
+| §26 `exceptions` × `idRenames` → HOLD не доезжал | `#2501` `lookupReviewEntry`; `salem-moriah`, `mount-sinai` теперь `needsReview: true` + `review-hold` дословно моей формулировкой |
+| §29/§35/§36 `labels-levant` молча исключал | отчёт печатает `cardsTotal 123`, `excludedCount 45` с раскрытием по причинам |
+| Emmaus Никополь/Калунья | карточка перестроена: Никополь первым с `argument` + `level: "A"`; добавлен `exceptions.emmaus` |
+
+Реестр: **14 `needsReview`** (было 11) — ровно +3 от этих правок.
+
+**ОСТАЁТСЯ ОТКРЫТЫМ — проверено на `05c111b2`, пережило 109 коммитов:**
+
+| раздел | проверка | результат |
+|---|---|---|
+| §44 G7 | проба на текущем main | 3 из 12 поймано — **не изменилось** |
+| §43 кэш | `grep sha256\|digest` | **0** — не изменилось |
+| §46 `precision.meters` | `grep \.meters` | **0** — не изменилось |
+| §42 порядок карт | `listMapSlugs()` | `.sort()` без фиксации — не изменилось |
+
+---
+
 
 ## 5. Чего в пакете **нет**
 
@@ -302,7 +330,7 @@ modern.jsonl   da731f6e110bac4e…   3 224 520 байт
 |---|---|
 | `probes/curatedconfirm-order-probe.js` | read-only, self-asserting: подтверждает, что `as-is` не находит ключ, и что буквальный перенос **не** лечит `mount-sinai` (F1/F2/F3, exit 0) |
 | `probes/schema-strictness-probe.js` | read-only (работает на `mkdtemp`-копии): 12 инъекций нарушения схемы → 3 поймано / 9 нет; exit 0 при измеренном состоянии, exit 1 при расхождении |
-| `CANDIDATE-EVIDENCE-promotion-semantics-2026-12-07.md` | полный пакет, §0–§46 (индекс закрытых классов — §45.3, дополнен §46) |
+| `CANDIDATE-EVIDENCE-promotion-semantics-2026-12-07.md` | полный пакет, §0–§47; **§47 — сверка с текущим main/Product, читать первой** |
 
 Прогон пробы на любом пине:
 `node "БИБЛЕЙСКИЙ АТЛАС/probes/curatedconfirm-order-probe.js" <path-to-product-clone>`
