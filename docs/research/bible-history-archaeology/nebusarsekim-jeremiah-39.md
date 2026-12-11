@@ -1,6 +1,6 @@
 # Нево-Сарсехим: Иеремия 39:3 и нововавилонские документы
 
-Статус: исследовательская рукопись v4, 2026-12-11. Не опубликовано. Назначение — первая статья нового раздела GB «Библия — история и археология». Один текущий текст и его доказательная карта. Research не является самостоятельным разрешением на публикацию.
+Статус: исследовательская рукопись v4, 2026-12-11. Публикационный кандидат подготовлен в GB PR #2541, но PR открыт и не слит; production-публикации пока нет. Назначение — первая статья нового раздела GB «Библия — история и археология». Один текущий текст и его доказательная карта. Research не является самостоятельным разрешением на публикацию.
 
 ## Проверяемый вопрос и САМОПЛАН
 
@@ -157,6 +157,15 @@
 
 Наследуемый source registry GB: [археологический реестр](https://github.com/FedorMilovanov/gb-is-my-strength/blob/71eda158cf80c517100619ff663231884d3fdf3b/karty/_data/archaeology-source-registry.json), запись bm-nebusarsekim-tablet, проверка 2026-12-06; не объявлять текущим непосредственным открытием музейной карточки. 
 
-Повторная сверка 2026-12-11: растровые оригиналы Jursa, с. 9–10, и Mitchell, с. 7, прочитаны; фотография Zunkir открыта по прямому URL и визуально сверена, автор и CC BY-SA 4.0 повторно проверены. Музейный URL по-прежнему недоступен. Не путать иллюстрацию Mitchell, фото C. J. Davey, с открытой лицензией фото Zunkir.
+Повторная сверка 2026-12-11: растровые оригиналы Jursa, с. 9–10, и Mitchell, с. 7–10, прочитаны; фотография Zunkir открыта по прямому URL и визуально сверена, автор, размеры 1338 × 955 и CC BY-SA 4.0 повторно проверены. Страница Commons также содержит точную ссылку на музейный объект BM 114789; сам сайт музея в текущем сеансе не открылся. Не путать иллюстрацию Mitchell, фото C. J. Davey, с открытой лицензией фото Zunkir.
 
 Открытые вопросы: LOCATOR_HOLD на полный текст Da Riva и Becking, на непосредственную сверку музейных карточек (масоретский текст WLC и греческая проекция BiblIndex теперь сверены, критический аппарат LXX остаётся вне заявленного объёма; русский Синодальный перечень сверен; RINBE 1/1, с. 115, прочитана текстовая проекция, визуальный снимок недоступен); ARCHIVE_HOLD на скачивание и readback оригинала фото; RIGHTS_HOLD на прорисовку Юрсы и прочие непроверенные изображения; PUBLICATION_HOLD до редакционной приёмки. Не использовать искусственные артефакты из дизайн-макетов как иллюстрации предметов. Не выдавать предложенный заголовок, подписи или byline за утверждённые финальные метаданные.
+
+## Downstream publication candidate
+
+- GB repository: `FedorMilovanov/gb-is-my-strength`.
+- Draft PR: [#2541 — Библия — история и археология — первый выпуск](https://github.com/FedorMilovanov/gb-is-my-strength/pull/2541).
+- Canonical article candidate: `/articles/nebo-sarsekim-jeremiah-39/`.
+- Department landing candidate: `/bible-history-archaeology/`.
+- The GB article is a reader-facing adaptation of this dossier, not a second research record. The current research document remains the canonical evidence map; future corrections should be made here first and then propagated to GB.
+- Publication status: DRAFT / CI IN PROGRESS; do not describe the article as live until the PR is merged and production is verified.
