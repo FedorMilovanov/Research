@@ -1,0 +1,50 @@
+# Патч extractor: разводить he/gr по скрипту — предложение владельцу
+#
+# Измерено в /tmp/pf на Product b7f5ec7, кэш OpenBible 1341/1595. Product НЕ изменялся.
+#
+# ПРИЧИНА (causal chain, проверена по истории):
+#   33029036 "Atlas SSOT" переименовал в 16 карточках names.he -> names.gr, потому что
+#   names.he = иврит (106/106 карточек), names.gr = греческий (18/18). Переименование ВЕРНО.
+#   Но extractor продолжал брать route places[].he КАК ЕСТЬ в names.he (L149/L170), а в
+#   karty/{pavel,revelation,maccabim,early-church}/route.json поле he содержит ГРЕЧЕСКИЙ
+#   (19 записей: Κόρινθος, Ἔφεσος, Ῥώμη …).
+#   Следствие: extract производил greekInHe (греческий в names.he) и НЕ производил names.gr.
+#
+# ЧТО ДЕЛАЕТ: разводит по скрипту — греческое значение из route.he идёт в names.gr, не в names.he.
+#   Это СОХРАНЯЕТ информацию (не теряет греческое имя), а не просто отбрасывает его.
+#
+# РЕЗУЛЬТАТ (проверено запуском extract -> enrich -> promote):
+#   greekInHe        16  ->  0     (устранён)
+#   namesGrChanged   18  ->  3     (15 из 18 закрыты; 3 остатка — карточки без греческого в route)
+#   ВСЕГО условий    237 -> 203    (34 условия снято)
+#   buckets          16  ->  15
+#
+diff --git a/scripts/atlas-extract-places.js b/scripts/atlas-extract-places.js
+index d4635c475..5407e0f9e 100644
+--- a/scripts/atlas-extract-places.js
++++ b/scripts/atlas-extract-places.js
+@@ -28,6 +28,8 @@
+  * и подтверждение слияний. См. docs/ATLAS-CONTRACT-2026-07-10.md §7.
+  */
+ 'use strict';
++const HEBREW_RX = /[\u05d0-\u05ea]/;
++const GREEK_RX = /[\u0370-\u03ff]/;
+ 
+ const fs = require('fs');
+ const path = require('path');
+@@ -167,7 +169,14 @@ function buildDraft(groups) {
+       id: canonicalId,
+       names: {
+         ru: occ[0].mainName + (allSub && occ[0].subName ? ' · ' + occ[0].subName : ''),
+-        ...(heNames.length ? { he: heNames[0] } : {}),
++        // Поле he в route.json исторически может содержать ГРЕЧЕСКИЙ топоним (19 записей в
++        // pavel/revelation/maccabim/early-church: Κόρινθος, Ἔφεσος, Ῥώμη …). В реестре карточек
++        // names.he = иврит, names.gr = греческий (commit 33029036). Разводим по скрипту, чтобы не
++        // порождать greekInHe и не терять греческое имя (иначе namesGrChanged).
++        ...(heNames.length && HEBREW_RX.test(heNames[0]) ? { he: heNames[0] } : {}),
++        ...(heNames.length && GREEK_RX.test(heNames[0])
++          ? { gr: heNames[0], ...(heNames.length && HEBREW_RX.test(heNames[0]) ? {} : {}) }
++          : {}),
+         ...(ruNames.length > 1 ? { variants: ruNames } : {}),
+       },
+       // Тип уточняется вручную в KA-2; черновая эвристика по type движка.

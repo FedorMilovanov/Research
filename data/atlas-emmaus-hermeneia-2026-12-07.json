@@ -1,0 +1,1273 @@
+{
+  "schemaVersion": 1,
+  "authorityId": "ATLAS-EMMAUS-HERMENEIA-EVIDENCE-2026-12-07",
+  "status": "CANDIDATE_EVIDENCE_PACKET_NOT_AUTHORITY",
+  "$comment": "Машинный спутник кандидатского пакета EMM-NOMOS. НЕ является canonical SSOT, не заменяет GEO-DOSSIER-emmaus.md и data/atlas-pihahiroth-authority-*.json. Все величины воспроизводимы этим скриптом; Product не изменяется.",
+  "constants": {
+    "earth_radius_km": 6371.0088,
+    "stadion_m": 185.0
+  },
+  "evidenceClass": "A1 (первичные тексты) / B1 (газетир) — см. пакет §2",
+  "holds_in_force": [
+    "EVIDENCE_HOLD",
+    "LOCATOR_HOLD",
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+  ],
+  "grid_outlier_audit": {
+    "method": "дефект данных = остаток>10 ед. AND соседи точны (med<=6) AND доля однонаправленных соседей <50%; иначе — деформация базы",
+    "summary": {
+      "n_places": 88,
+      "residual_units": {
+        "median": 1.15,
+        "p75": 4.53,
+        "p90": 30.37,
+        "p95": 60.23,
+        "max": 111.87
+      },
+      "within_10_units": "72/88"
+    },
+    "isolated_data_defects": [
+      {
+        "id": "aaron-mount",
+        "residual_units": 60.2,
+        "shift_units": [
+          -15,
+          -58
+        ],
+        "n_neighbours_120km": 33,
+        "neighbour_residual_median": 1.0,
+        "neighbour_same_direction_fraction": 0.12,
+        "decoded_placement": {
+          "lat": 30.34667,
+          "lng": 35.21
+        },
+        "record_geo": {
+          "lat": 30.832057,
+          "lng": 35.056872,
+          "accuracyMeters": 5000
+        },
+        "real_error_km_vs_record_geo": 55.9,
+        "placement_nearest_identifications": [
+          {
+            "residual_units": 20.0,
+            "label": "Jebel Nebi Harun",
+            "status": "rejected"
+          },
+          {
+            "residual_units": 60.2,
+            "label": "Har Zin",
+            "status": "candidate"
+          },
+          {
+            "residual_units": 76.3,
+            "label": "Jebel el Hamrah",
+            "status": "rejected"
+          }
+        ]
+      },
+      {
+        "id": "hammam",
+        "residual_units": 25.2,
+        "shift_units": [
+          1,
+          -25
+        ],
+        "n_neighbours_120km": 57,
+        "neighbour_residual_median": 0.6,
+        "neighbour_same_direction_fraction": 0.12,
+        "decoded_placement": {
+          "lat": 31.63,
+          "lng": 35.66
+        },
+        "record_geo": {
+          "lat": 31.8397,
+          "lng": 35.6744
+        },
+        "real_error_km_vs_record_geo": 23.4,
+        "placement_nearest_identifications": []
+      },
+      {
+        "id": "plains-moab",
+        "residual_units": 22.8,
+        "shift_units": [
+          -22,
+          -7
+        ],
+        "n_neighbours_120km": 57,
+        "neighbour_residual_median": 0.6,
+        "neighbour_same_direction_fraction": 0.11,
+        "decoded_placement": {
+          "lat": 31.78,
+          "lng": 35.89
+        },
+        "record_geo": {
+          "lat": 31.84018,
+          "lng": 35.67368
+        },
+        "real_error_km_vs_record_geo": 21.5,
+        "placement_nearest_identifications": [
+          {
+            "residual_units": 21.9,
+            "label": "Tell Matabi",
+            "status": "rejected"
+          },
+          {
+            "residual_units": 22.8,
+            "label": "Tall el Hammam",
+            "status": "primary"
+          },
+          {
+            "residual_units": 25.2,
+            "label": "Tall Kafrayn",
+            "status": "alternative"
+          }
+        ]
+      },
+      {
+        "id": "kishon",
+        "residual_units": 22.7,
+        "shift_units": [
+          -8,
+          -21
+        ],
+        "n_neighbours_120km": 49,
+        "neighbour_residual_median": 0.5,
+        "neighbour_same_direction_fraction": 0.1,
+        "decoded_placement": {
+          "lat": 32.63833,
+          "lng": 35.11
+        },
+        "record_geo": {
+          "lat": 32.816667,
+          "lng": 35.033333
+        },
+        "real_error_km_vs_record_geo": 21.1,
+        "placement_nearest_identifications": [
+          {
+            "residual_units": 22.7,
+            "label": "Kishon River",
+            "status": "primary"
+          },
+          {
+            "residual_units": 35.4,
+            "label": "Nahal Tabor",
+            "status": "minor"
+          }
+        ]
+      },
+      {
+        "id": "emmaus",
+        "residual_units": 18.3,
+        "shift_units": [
+          17,
+          5
+        ],
+        "n_neighbours_120km": 57,
+        "neighbour_residual_median": 0.5,
+        "neighbour_same_direction_fraction": 0.25,
+        "decoded_placement": {
+          "lat": 31.83833,
+          "lng": 34.99
+        },
+        "record_geo": {
+          "lat": 31.79289,
+          "lng": 35.16419
+        },
+        "real_error_km_vs_record_geo": 17.2,
+        "placement_nearest_identifications": [
+          {
+            "residual_units": 0.1,
+            "label": "Emmaus Nicopolis",
+            "status": "alternative"
+          },
+          {
+            "residual_units": 12.3,
+            "label": "Abu Ghosh",
+            "status": "rejected"
+          },
+          {
+            "residual_units": 14.7,
+            "label": "El Qubeibeh",
+            "status": "minor"
+          }
+        ]
+      }
+    ],
+    "base_map_warps_not_defects": [
+      {
+        "id": "elim",
+        "residual_units": 111.9,
+        "shift_units": [
+          -92,
+          63
+        ],
+        "n_neighbours_120km": 3,
+        "neighbour_residual_median": 48.0,
+        "neighbour_same_direction_fraction": 1.0
+      },
+      {
+        "id": "mount-sinai",
+        "residual_units": 110.1,
+        "shift_units": [
+          -62,
+          -91
+        ],
+        "n_neighbours_120km": 1,
+        "neighbour_residual_median": 48.0,
+        "neighbour_same_direction_fraction": 1.0
+      },
+      {
+        "id": "marah",
+        "residual_units": 98.6,
+        "shift_units": [
+          -55,
+          82
+        ],
+        "n_neighbours_120km": 2,
+        "neighbour_residual_median": 66.2,
+        "neighbour_same_direction_fraction": 1.0
+      },
+      {
+        "id": "rameses",
+        "residual_units": 83.4,
+        "shift_units": [
+          74,
+          38
+        ],
+        "n_neighbours_120km": 5,
+        "neighbour_residual_median": 30.4,
+        "neighbour_same_direction_fraction": 0.6
+      },
+      {
+        "id": "egypt",
+        "residual_units": 58.2,
+        "shift_units": [
+          -3,
+          58
+        ],
+        "n_neighbours_120km": 3,
+        "neighbour_residual_median": 41.2,
+        "neighbour_same_direction_fraction": 1.0
+      },
+      {
+        "id": "rephidim",
+        "residual_units": 48.0,
+        "shift_units": [
+          -46,
+          14
+        ],
+        "n_neighbours_120km": 2,
+        "neighbour_residual_median": 111.0,
+        "neighbour_same_direction_fraction": 1.0
+      },
+      {
+        "id": "succoth",
+        "residual_units": 41.2,
+        "shift_units": [
+          31,
+          27
+        ],
+        "n_neighbours_120km": 5,
+        "neighbour_residual_median": 30.4,
+        "neighbour_same_direction_fraction": 0.8
+      },
+      {
+        "id": "etham",
+        "residual_units": 30.4,
+        "shift_units": [
+          6,
+          -30
+        ],
+        "n_neighbours_120km": 4,
+        "neighbour_residual_median": 30.9,
+        "neighbour_same_direction_fraction": 0.0
+      },
+      {
+        "id": "pihahiroth",
+        "residual_units": 20.5,
+        "shift_units": [
+          -12,
+          17
+        ],
+        "n_neighbours_120km": 7,
+        "neighbour_residual_median": 58.2,
+        "neighbour_same_direction_fraction": 0.71
+      },
+      {
+        "id": "shur",
+        "residual_units": 14.8,
+        "shift_units": [
+          -3,
+          14
+        ],
+        "n_neighbours_120km": 4,
+        "neighbour_residual_median": 35.8,
+        "neighbour_same_direction_fraction": 0.75
+      }
+    ],
+    "placement_off_index0": {
+      "n_places_checked": 84,
+      "n_off_index0": 1,
+      "cases": [
+        {
+          "id": "emmaus",
+          "placement": [
+            600,
+            793
+          ],
+          "sits_on": {
+            "label": "Emmaus Nicopolis",
+            "status": "alternative",
+            "residual_units": 0.13
+          },
+          "identifications_0": {
+            "label": "Qalunya",
+            "status": "candidate",
+            "residual_units": 18.25
+          }
+        }
+      ]
+    }
+  },
+  "product_audit": {
+    "status": "CHECKED",
+    "declared_grid_audit": {
+      "declared_grid": {
+        "x0": 623.0,
+        "lon0": 35.22,
+        "kx": 100.0,
+        "y0": 800.0,
+        "lat0": 31.78,
+        "ky": 120.0
+      },
+      "declared_in": "Product commit a885934f (commit message), verified against all places",
+      "n_places_tested": 88,
+      "residual_units": {
+        "median": 1.15,
+        "p90": 30.37,
+        "max": 111.87
+      },
+      "within_3_units": "62/88",
+      "inverse_of_placements": {
+        "places_json": {
+          "placement": [
+            600,
+            793
+          ],
+          "decoded": {
+            "lat": 31.83833,
+            "lng": 34.99
+          },
+          "nearest_identification": {
+            "label": "Emmaus Nicopolis",
+            "residual_units": 0.13
+          }
+        },
+        "places_draft": {
+          "placement": [
+            615,
+            795
+          ],
+          "decoded": {
+            "lat": 31.82167,
+            "lng": 35.14
+          },
+          "nearest_identification": {
+            "label": "El Qubeibeh",
+            "residual_units": 2.21
+          }
+        }
+      }
+    },
+    "metric_comparison": {
+      "isotropic_kmPerUnit": {
+        "median_relative_error_pct": 2.2,
+        "p90_pct": 13.5,
+        "n": 77
+      },
+      "declared_grid_anisotropic": {
+        "median_relative_error_pct": 5.4,
+        "p90_pct": 21.8,
+        "n": 77
+      }
+    },
+    "product_anchor_reported_by_caller": true,
+    "place_record_status_counts": {},
+    "jerusalem": {
+      "geo": {
+        "lat": 31.776667,
+        "lng": 35.234167
+      },
+      "levant": {
+        "x": 623,
+        "y": 800
+      }
+    },
+    "candidates_real_distance": [
+      {
+        "label": "Qalunya",
+        "status": "candidate",
+        "lat": 31.79289,
+        "lng": 35.16419,
+        "km_great_circle": 6.86,
+        "stadia": 37.1,
+        "delta_from_60_stadia_pct": -38.2
+      },
+      {
+        "label": "Emmaus Nicopolis",
+        "status": "alternative",
+        "lat": 31.8393,
+        "lng": 34.989458,
+        "km_great_circle": 24.15,
+        "stadia": 130.5,
+        "delta_from_60_stadia_pct": 117.6
+      },
+      {
+        "label": "El Qubeibeh",
+        "status": "minor",
+        "lat": 31.839933,
+        "lng": 35.13685,
+        "km_great_circle": 11.58,
+        "stadia": 62.6,
+        "delta_from_60_stadia_pct": 4.3
+      },
+      {
+        "label": "Artas",
+        "status": "rejected",
+        "lat": 31.689167,
+        "lng": 35.186111,
+        "km_great_circle": 10.74,
+        "stadia": 58.0,
+        "delta_from_60_stadia_pct": -3.3
+      },
+      {
+        "label": "Khirbet Khamasa",
+        "status": "rejected",
+        "lat": 31.70639,
+        "lng": 35.10816,
+        "km_great_circle": 14.25,
+        "stadia": 77.0,
+        "delta_from_60_stadia_pct": 28.4
+      },
+      {
+        "label": "Abu Ghosh",
+        "status": "rejected",
+        "lat": 31.80742,
+        "lng": 35.107541,
+        "km_great_circle": 12.45,
+        "stadia": 67.3,
+        "delta_from_60_stadia_pct": 12.1
+      },
+      {
+        "label": "Moza (Pleiades 687979, comparison only)",
+        "status": "not_in_product",
+        "lat": 31.79224,
+        "lng": 35.167596,
+        "km_great_circle": 6.53,
+        "stadia": 35.3,
+        "delta_from_60_stadia_pct": -41.2
+      }
+    ],
+    "distance_at_declared_kmPerUnit": {
+      "units": 24.04,
+      "km": 22.12
+    },
+    "projection_reconstruction": {
+      "drawn_placement": {
+        "x": 600,
+        "y": 793
+      },
+      "fit": {
+        "model": "x,y = a*lng + b*lat + c*lng*lat + d",
+        "coeffs_x": [
+          383.3962085137836,
+          312.77510190852354,
+          -8.889534439197606,
+          -12869.276587354554
+        ],
+        "coeffs_y": [
+          -243.6951568931556,
+          -399.16865074821544,
+          7.8136610350016085,
+          13324.181361225192
+        ],
+        "n_reference_places": 70,
+        "residual_units": {
+          "median": 3.047,
+          "p90": 19.325,
+          "max": 54.865
+        }
+      },
+      "placement_implied_by_each_candidate": {
+        "Qalunya": {
+          "x": 618.3,
+          "y": 799.6
+        },
+        "Emmaus Nicopolis": {
+          "x": 600.8,
+          "y": 792.9
+        },
+        "El Qubeibeh": {
+          "x": 615.6,
+          "y": 793.6
+        },
+        "Artas": {
+          "x": 620.5,
+          "y": 812.6
+        },
+        "Khirbet Khamasa": {
+          "x": 612.6,
+          "y": 810.1
+        },
+        "Abu Ghosh": {
+          "x": 612.6,
+          "y": 797.5
+        },
+        "Moza (Pleiades 687979, comparison only)": {
+          "x": 618.7,
+          "y": 799.7
+        }
+      },
+      "placement_implied_by_record_geo": {
+        "x": 618.3,
+        "y": 799.6
+      },
+      "distance_km_from_record_geo": 6.86,
+      "drawn_units_from_jerusalem": 24.04,
+      "drawn_point_best_match": {
+        "label": "Emmaus Nicopolis",
+        "residual_units": 0.8
+      }
+    },
+    "kmPerUnit_audit": {
+      "declared_kmPerUnit": 0.92,
+      "median_km_per_unit_all_pairs": 0.93,
+      "n_pairs": 3066,
+      "verdict": "declared constant consistent with global isotropy (within 2%)"
+    },
+    "registry_divergence": {
+      "n_common_ids": 102,
+      "n_levan_placement_mismatches": 54,
+      "full_list": [
+        {
+          "id": "ai",
+          "places_json": [
+            627,
+            784
+          ],
+          "places_draft": [
+            645,
+            790
+          ],
+          "units_apart": 19.0,
+          "km_apart_at_declared_kmPerUnit": 17.46
+        },
+        {
+          "id": "alexandria",
+          "places_json": [
+            91,
+            872
+          ],
+          "places_draft": [
+            250,
+            950
+          ],
+          "units_apart": 177.1,
+          "km_apart_at_declared_kmPerUnit": 162.93
+        },
+        {
+          "id": "antioch",
+          "places_json": [
+            718,
+            266
+          ],
+          "places_draft": [
+            880,
+            240
+          ],
+          "units_apart": 164.1,
+          "km_apart_at_declared_kmPerUnit": 150.95
+        },
+        {
+          "id": "asher",
+          "places_json": [
+            614,
+            646
+          ],
+          "places_draft": [
+            660,
+            600
+          ],
+          "units_apart": 65.1,
+          "km_apart_at_declared_kmPerUnit": 59.85
+        },
+        {
+          "id": "babylon",
+          "places_json": [
+            1543,
+            708
+          ],
+          "places_draft": [
+            1472,
+            755
+          ],
+          "units_apart": 85.1,
+          "km_apart_at_declared_kmPerUnit": 78.34
+        },
+        {
+          "id": "beit-shean",
+          "places_json": [
+            651,
+            713
+          ],
+          "places_draft": [
+            680,
+            670
+          ],
+          "units_apart": 51.9,
+          "km_apart_at_declared_kmPerUnit": 47.72
+        },
+        {
+          "id": "benjamin",
+          "places_json": [
+            633,
+            791
+          ],
+          "places_draft": [
+            635,
+            785
+          ],
+          "units_apart": 6.3,
+          "km_apart_at_declared_kmPerUnit": 5.82
+        },
+        {
+          "id": "beth-horon",
+          "places_json": [
+            609,
+            786
+          ],
+          "places_draft": [
+            620,
+            785
+          ],
+          "units_apart": 11.0,
+          "km_apart_at_declared_kmPerUnit": 10.16
+        },
+        {
+          "id": "beth-zur",
+          "places_json": [
+            610,
+            823
+          ],
+          "places_draft": [
+            615,
+            815
+          ],
+          "units_apart": 9.4,
+          "km_apart_at_declared_kmPerUnit": 8.68
+        },
+        {
+          "id": "bethlehem",
+          "places_json": [
+            622,
+            809
+          ],
+          "places_draft": [
+            630,
+            815
+          ],
+          "units_apart": 10.0,
+          "km_apart_at_declared_kmPerUnit": 9.2
+        },
+        {
+          "id": "caesarea-cornelius",
+          "places_json": [
+            590,
+            714
+          ],
+          "places_draft": [
+            630,
+            740
+          ],
+          "units_apart": 47.7,
+          "km_apart_at_declared_kmPerUnit": 43.89
+        },
+        {
+          "id": "caesarea-philippi",
+          "places_json": [
+            670,
+            624
+          ],
+          "places_draft": [
+            720,
+            580
+          ],
+          "units_apart": 66.6,
+          "km_apart_at_declared_kmPerUnit": 61.28
+        },
+        {
+          "id": "capernaum",
+          "places_json": [
+            654,
+            665
+          ],
+          "places_draft": [
+            700,
+            620
+          ],
+          "units_apart": 64.4,
+          "km_apart_at_declared_kmPerUnit": 59.2
+        },
+        {
+          "id": "carmel",
+          "places_json": [
+            610,
+            693
+          ],
+          "places_draft": [
+            624,
+            670
+          ],
+          "units_apart": 26.9,
+          "km_apart_at_declared_kmPerUnit": 24.77
+        },
+        {
+          "id": "emmaus",
+          "places_json": [
+            600,
+            793
+          ],
+          "places_draft": [
+            615,
+            795
+          ],
+          "units_apart": 15.1,
+          "km_apart_at_declared_kmPerUnit": 13.92
+        },
+        {
+          "id": "ephraim",
+          "places_json": [
+            616,
+            764
+          ],
+          "places_draft": [
+            630,
+            750
+          ],
+          "units_apart": 19.8,
+          "km_apart_at_declared_kmPerUnit": 18.22
+        },
+        {
+          "id": "gad",
+          "places_json": [
+            684,
+            752
+          ],
+          "places_draft": [
+            710,
+            740
+          ],
+          "units_apart": 28.6,
+          "km_apart_at_declared_kmPerUnit": 26.34
+        },
+        {
+          "id": "gaza",
+          "places_json": [
+            547,
+            833
+          ],
+          "places_draft": [
+            490,
+            870
+          ],
+          "units_apart": 68.0,
+          "km_apart_at_declared_kmPerUnit": 62.52
+        },
+        {
+          "id": "gerasa",
+          "places_json": [
+            690,
+            741
+          ],
+          "places_draft": [
+            720,
+            730
+          ],
+          "units_apart": 32.0,
+          "km_apart_at_declared_kmPerUnit": 29.4
+        },
+        {
+          "id": "gezer",
+          "places_json": [
+            593,
+            790
+          ],
+          "places_draft": [
+            595,
+            770
+          ],
+          "units_apart": 20.1,
+          "km_apart_at_declared_kmPerUnit": 18.49
+        },
+        {
+          "id": "gibeah",
+          "places_json": [
+            624,
+            795
+          ],
+          "places_draft": [
+            632,
+            790
+          ],
+          "units_apart": 9.4,
+          "km_apart_at_declared_kmPerUnit": 8.68
+        },
+        {
+          "id": "gibeon",
+          "places_json": [
+            619,
+            792
+          ],
+          "places_draft": [
+            635,
+            790
+          ],
+          "units_apart": 16.1,
+          "km_apart_at_declared_kmPerUnit": 14.83
+        },
+        {
+          "id": "harod",
+          "places_json": [
+            637,
+            708
+          ],
+          "places_draft": [
+            670,
+            660
+          ],
+          "units_apart": 58.2,
+          "km_apart_at_declared_kmPerUnit": 53.59
+        },
+        {
+          "id": "hazor",
+          "places_json": [
+            658,
+            651
+          ],
+          "places_draft": [
+            740,
+            500
+          ],
+          "units_apart": 171.8,
+          "km_apart_at_declared_kmPerUnit": 158.08
+        },
+        {
+          "id": "issachar",
+          "places_json": [
+            641,
+            703
+          ],
+          "places_draft": [
+            665,
+            660
+          ],
+          "units_apart": 49.2,
+          "km_apart_at_declared_kmPerUnit": 45.3
+        },
+        {
+          "id": "jericho",
+          "places_json": [
+            645,
+            789
+          ],
+          "places_draft": [
+            660,
+            815
+          ],
+          "units_apart": 30.0,
+          "km_apart_at_declared_kmPerUnit": 27.62
+        },
+        {
+          "id": "jezreel",
+          "places_json": [
+            634,
+            707
+          ],
+          "places_draft": [
+            670,
+            665
+          ],
+          "units_apart": 55.3,
+          "km_apart_at_declared_kmPerUnit": 50.89
+        },
+        {
+          "id": "joppa",
+          "places_json": [
+            576,
+            767
+          ],
+          "places_draft": [
+            590,
+            775
+          ],
+          "units_apart": 16.1,
+          "km_apart_at_declared_kmPerUnit": 14.83
+        },
+        {
+          "id": "kir-haraseth",
+          "places_json": [
+            671,
+            872
+          ],
+          "places_draft": [
+            650,
+            850
+          ],
+          "units_apart": 30.4,
+          "km_apart_at_declared_kmPerUnit": 27.98
+        },
+        {
+          "id": "kishon",
+          "places_json": [
+            612,
+            697
+          ],
+          "places_draft": [
+            655,
+            625
+          ],
+          "units_apart": 83.9,
+          "km_apart_at_declared_kmPerUnit": 77.15
+        },
+        {
+          "id": "lahairoi",
+          "places_json": [
+            534,
+            931
+          ],
+          "places_draft": [
+            492,
+            946
+          ],
+          "units_apart": 44.6,
+          "km_apart_at_declared_kmPerUnit": 41.03
+        },
+        {
+          "id": "lydda",
+          "places_json": [
+            591,
+            780
+          ],
+          "places_draft": [
+            605,
+            785
+          ],
+          "units_apart": 14.9,
+          "km_apart_at_declared_kmPerUnit": 13.68
+        },
+        {
+          "id": "manasseh-e",
+          "places_json": [
+            692,
+            688
+          ],
+          "places_draft": [
+            720,
+            680
+          ],
+          "units_apart": 29.1,
+          "km_apart_at_declared_kmPerUnit": 26.79
+        },
+        {
+          "id": "manasseh-n",
+          "places_json": [
+            618,
+            730
+          ],
+          "places_draft": [
+            650,
+            710
+          ],
+          "units_apart": 37.7,
+          "km_apart_at_declared_kmPerUnit": 34.72
+        },
+        {
+          "id": "masada",
+          "places_json": [
+            636,
+            856
+          ],
+          "places_draft": [
+            590,
+            850
+          ],
+          "units_apart": 46.4,
+          "km_apart_at_declared_kmPerUnit": 42.68
+        },
+        {
+          "id": "megiddo",
+          "places_json": [
+            619,
+            703
+          ],
+          "places_draft": [
+            660,
+            640
+          ],
+          "units_apart": 75.2,
+          "km_apart_at_declared_kmPerUnit": 69.15
+        },
+        {
+          "id": "mizpah-gilead",
+          "places_json": [
+            679,
+            759
+          ],
+          "places_draft": [
+            730,
+            700
+          ],
+          "units_apart": 78.0,
+          "km_apart_at_declared_kmPerUnit": 71.75
+        },
+        {
+          "id": "mizpah-judah",
+          "places_json": [
+            623,
+            787
+          ],
+          "places_draft": [
+            635,
+            785
+          ],
+          "units_apart": 12.2,
+          "km_apart_at_declared_kmPerUnit": 11.19
+        },
+        {
+          "id": "modiin",
+          "places_json": [
+            605,
+            782
+          ],
+          "places_draft": [
+            610,
+            790
+          ],
+          "units_apart": 9.4,
+          "km_apart_at_declared_kmPerUnit": 8.68
+        },
+        {
+          "id": "mount-beatitudes",
+          "places_json": [
+            650,
+            662
+          ],
+          "places_draft": [
+            705,
+            615
+          ],
+          "units_apart": 72.3,
+          "km_apart_at_declared_kmPerUnit": 66.56
+        },
+        {
+          "id": "nain",
+          "places_json": [
+            636,
+            698
+          ],
+          "places_draft": [
+            680,
+            645
+          ],
+          "units_apart": 68.9,
+          "km_apart_at_declared_kmPerUnit": 63.37
+        },
+        {
+          "id": "naphtali",
+          "places_json": [
+            646,
+            643
+          ],
+          "places_draft": [
+            700,
+            570
+          ],
+          "units_apart": 90.8,
+          "km_apart_at_declared_kmPerUnit": 83.54
+        },
+        {
+          "id": "nazareth",
+          "places_json": [
+            631,
+            689
+          ],
+          "places_draft": [
+            675,
+            650
+          ],
+          "units_apart": 58.8,
+          "km_apart_at_declared_kmPerUnit": 54.09
+        },
+        {
+          "id": "ophrah",
+          "places_json": [
+            630,
+            701
+          ],
+          "places_draft": [
+            650,
+            680
+          ],
+          "units_apart": 29.0,
+          "km_apart_at_declared_kmPerUnit": 26.68
+        },
+        {
+          "id": "reuben",
+          "places_json": [
+            677,
+            818
+          ],
+          "places_draft": [
+            710,
+            780
+          ],
+          "units_apart": 50.3,
+          "km_apart_at_declared_kmPerUnit": 46.3
+        },
+        {
+          "id": "samaria",
+          "places_json": [
+            621,
+            740
+          ],
+          "places_draft": [
+            640,
+            720
+          ],
+          "units_apart": 27.6,
+          "km_apart_at_declared_kmPerUnit": 25.38
+        },
+        {
+          "id": "sea-galilee",
+          "places_json": [
+            658,
+            678
+          ],
+          "places_draft": [
+            710,
+            610
+          ],
+          "units_apart": 85.6,
+          "km_apart_at_declared_kmPerUnit": 78.76
+        },
+        {
+          "id": "shiloh",
+          "places_json": [
+            630,
+            767
+          ],
+          "places_draft": [
+            660,
+            740
+          ],
+          "units_apart": 40.4,
+          "km_apart_at_declared_kmPerUnit": 37.13
+        },
+        {
+          "id": "syria-aram",
+          "places_json": [
+            731,
+            594
+          ],
+          "places_draft": [
+            780,
+            560
+          ],
+          "units_apart": 59.6,
+          "km_apart_at_declared_kmPerUnit": 54.87
+        },
+        {
+          "id": "tabor",
+          "places_json": [
+            640,
+            691
+          ],
+          "places_draft": [
+            690,
+            610
+          ],
+          "units_apart": 95.2,
+          "km_apart_at_declared_kmPerUnit": 87.57
+        },
+        {
+          "id": "tarsus",
+          "places_json": [
+            590,
+            184
+          ],
+          "places_draft": [
+            850,
+            330
+          ],
+          "units_apart": 298.2,
+          "km_apart_at_declared_kmPerUnit": 274.33
+        },
+        {
+          "id": "timnah",
+          "places_json": [
+            592,
+            799
+          ],
+          "places_draft": [
+            580,
+            790
+          ],
+          "units_apart": 15.0,
+          "km_apart_at_declared_kmPerUnit": 13.8
+        },
+        {
+          "id": "tyre",
+          "places_json": [
+            621,
+            621
+          ],
+          "places_draft": [
+            650,
+            580
+          ],
+          "units_apart": 50.2,
+          "km_apart_at_declared_kmPerUnit": 46.2
+        },
+        {
+          "id": "zebulun",
+          "places_json": [
+            628,
+            681
+          ],
+          "places_draft": [
+            670,
+            640
+          ],
+          "units_apart": 58.7,
+          "km_apart_at_declared_kmPerUnit": 54.0
+        }
+      ],
+      "emmaus_draft_representable_by_identification": {
+        "draft_placement": [
+          615,
+          795
+        ],
+        "closest_candidate": "El Qubeibeh",
+        "closest_residual_units": 1.5
+      }
+    },
+    "sha256_of_read_objects": {
+      "prod_emmaus_place": "a1c3946649315212d4f4fa7558bf7585cdc737dc36e0f3f3f6c8304f3ac41291",
+      "prod_jerusalem_place": "152a6b52fb793fe9213fc332c57cacdc216ba5429624291b44b1bdf17b035086",
+      "prod_places_draft": "2ad515ef193c8d9798b1b9caea2c72d882f6de812bd39f9529ac13d80d8fbb68",
+      "prod_coordinate_spaces": "0406a301e92b6796decb7545550bd33a965457b6116935fe90dafb530259c2f1"
+    }
+  }
+}
