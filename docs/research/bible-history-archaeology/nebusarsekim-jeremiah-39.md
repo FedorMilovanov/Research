@@ -95,7 +95,7 @@
 
 ### Не все исследователи одинаково уверены
 
-В 1999 году Дэвид Вандерхоофт уже предложил восстановление аккадского имени за еврейской формой (*The Neo-Babylonian Empire and Babylon in the Latter Prophets*, с. 151; локатор непосредственно указан Юрсой, с. 10, прим. 2; самостоятельное чтение книги пока не подтверждено). Юрса прямо признаёт приоритет этой гипотезы в примечании на с. 10 своей статьи.[1] Поэтому находка имеет особый исследовательский вес: она появилась после постановки вопроса.
+В 1999 году Дэвид Вандерхоофт уже предложил восстановление аккадского имени за еврейской формой (*The Neo-Babylonian Empire and Babylon in the Latter Prophets*, HSM 59, Atlanta: Scholars Press, 1999, с. 151; локатор непосредственно указан Юрсой, с. 10, прим. 2; самостоятельное чтение книги пока не подтверждено). Юрса прямо признаёт приоритет этой гипотезы в примечании на с. 10 своей статьи.[1] Поэтому находка имеет особый исследовательский вес: она появилась после постановки вопроса.
 
 Однако не все детали получили одинаковую оценку. Генри Стадхаудерс подготовил собственное чтение документа по музейным фотографиям. Он рассматривает вариант восстановления окончания имени и оставляет открытым вопрос об отождествлении с библейским лицом, а также с одноимённым чиновником эпохи Амель-Мардука.[6] Юрса, напротив, отвергает последнее отождествление, обращая внимание на различие должностей.[1, с. 10, прим. 2]
 
@@ -137,6 +137,8 @@
 
 9. [Westminster Leningrad Codex, Иер 39:3](https://www.openbible.com/text/jeremiah/39-3.htm); [Sefaria, Иер 39:3](https://www.sefaria.org/Jeremiah.39?with=Quoting+Commentary) — сверено разделение согласных и маккеф; Revised JPS 2023 сохраняет традиционное разделение в английском переводе.
 10. [BiblIndex, Септуагинта, Иер 46:3](https://monitoring.biblindex.org/en/bible/septuaginta/jr-46%3A3) — сверена последовательность греческих имён; критический аппарат издания не изучен.
+
+11. David S. Vanderhooft. *The Neo-Babylonian Empire and Babylon in the Latter Prophets*. Harvard Semitic Monographs 59. Atlanta: Scholars Press, 1999, p. 151. [Harvard Museum of the Ancient Near East catalogue](https://hmane.harvard.edu/publications/neo-babylonian-empire-and-babylon-latter-prophets); [Google Books](https://books.google.com/books?id=6WltAAAAMAAJ). Page locator is reported by Jursa, not independently checked in the full book.
 
 ## Редакционная доказательная карта (не выводить читателю)
 
