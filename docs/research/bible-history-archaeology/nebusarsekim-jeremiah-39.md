@@ -168,11 +168,11 @@
 ## Downstream publication candidate
 
 - GB repository: `FedorMilovanov/gb-is-my-strength`.
-- Draft PR: [#2541 — Библия — история и археология — первый выпуск](https://github.com/FedorMilovanov/gb-is-my-strength/pull/2541).
+- Canonical successor PR: [#2542 — Библия — история и археология — первый выпуск](https://github.com/FedorMilovanov/gb-is-my-strength/pull/2542). Predecessor PR #2541 is closed as superseded; its branch is preserved as evidence.
 - Canonical article candidate: `/articles/nebo-sarsekim-jeremiah-39/`.
 - Department landing candidate: `/bible-history-archaeology/`.
 - The GB article is a reader-facing adaptation of this dossier, not a second research record. The current research document remains the canonical evidence map; future corrections should be made here first and then propagated to GB.
-- Publication status: DRAFT / CI IN PROGRESS; do not describe the article as live until the PR is merged and production is verified. The exact licensed BM 114789 photograph is now stored locally in the GB branch; attribution and CC BY-SA 4.0 conditions are recorded in `public/images/archaeology/ATTRIBUTION.md`.
+- Publication status: DRAFT / CI IN PROGRESS on GB PR #2542; do not describe the article as live until the PR is merged and production is verified. The exact licensed BM 114789 photograph is stored locally in the GB successor branch; attribution and CC BY-SA 4.0 conditions are recorded in `public/images/archaeology/ATTRIBUTION.md`. The social preview uses the existing site-owned `images/og-preview-1200x630.webp` as a general editorial illustration, not as a photograph of the tablet; the authentic tablet image remains the displayed artifact and JSON-LD primary image.
 
 ## Visual asset candidates for the department landing page
 
