@@ -169,3 +169,15 @@
 - Department landing candidate: `/bible-history-archaeology/`.
 - The GB article is a reader-facing adaptation of this dossier, not a second research record. The current research document remains the canonical evidence map; future corrections should be made here first and then propagated to GB.
 - Publication status: DRAFT / CI IN PROGRESS; do not describe the article as live until the PR is merged and production is verified.
+
+## Visual asset candidates for the department landing page
+
+These are future editorial teasers, not evidence for the BM 114789 identification. Each image has its own source and rights record; do not merge them into a collage.
+
+| Future research teaser | Exact Commons asset | Attribution / rights | Verified scope |
+|---|---|---|---|
+| Sennacherib and Hezekiah: the Assyrian account | [Taylor Prism, British Museum.jpg](https://commons.wikimedia.org/wiki/File:Taylor_Prism,_British_Museum.jpg) | Gary Todd; CC0 1.0; 683 × 1261 | Photograph of the Taylor Prism; it is an image of the artifact, not an image of the Jerusalem siege. |
+| Mesha Stele: Moab and Israel | [Mesha Stele Louvre.JPG](https://commons.wikimedia.org/wiki/File:Mesha_Stele_Louvre.JPG) | Paterm; CC BY-SA 4.0; 1952 × 2608 | Photograph of the basalt stele in the Louvre; credit and share-alike terms must be retained. |
+| Great Isaiah Scroll: Isaiah 53 | [Great Isaiah Scroll Ch53.jpg](https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg) | Ardon Bar Hama (photography of Israel Museum source); Public Domain Mark; 2040 × 2319 | Photograph of the Isaiah 53 portion, not the whole scroll. Do not use the unrelated Temple Scroll image returned by broad image search under a Great Isaiah Scroll caption. |
+
+The landing page can use these three as restrained «В разработке» teasers. Their role is visual/editorial navigation only; no article should be described as underway until a research brief is created.
