@@ -14,9 +14,9 @@
 
 **Редактор:** Фёдор Милованов (проектная атрибуция; окончательное редакционное принятие ещё не состоялось).
 
-![Вавилонская административная табличка BM 114789, фотография из коллекции Британского музея](https://commons.wikimedia.org/wiki/File:Administrative_tablet_Nabu-sharrussu-ukin_BM_114789.jpg)
+![Вавилонская административная табличка BM 114789, фотография из коллекции Британского музея](https://upload.wikimedia.org/wikipedia/commons/b/be/Administrative_tablet_Nabu-sharrussu-ukin_BM_114789.jpg)
 
-*Предложенное изображение для выпуска: фотография музейного предмета BM 114789, Zunkir, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Ссылка ведёт на карточку файла, не на изображение для встраивания. При интеграции получить оригинальные байты и оформить атрибуцию; не изменять клинописные знаки.*
+*Предложенное изображение для выпуска: фотография музейного предмета BM 114789, Zunkir, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Карточка оригинала и лицензия](https://commons.wikimedia.org/wiki/File:Administrative_tablet_Nabu-sharrussu-ukin_BM_114789.jpg). Оригинальное фото непосредственно просмотрено; для Product требуется локальный оптимизированный файл с сохранением происхождения. При интеграции получить оригинальные байты и оформить атрибуцию; не изменять клинописные знаки.*
 
 ### Золото, отправленное в храм
 
@@ -85,6 +85,8 @@
 
 Однако не все детали получили одинаковую оценку. Генри Стадхаудерс подготовил собственное чтение документа по музейным фотографиям. Он рассматривает вариант восстановления окончания имени и оставляет открытым вопрос об отождествлении с библейским лицом, а также с одноимённым чиновником эпохи Амель-Мардука.[6] Юрса, напротив, отвергает последнее отождествление, обращая внимание на различие должностей.[1, с. 10, прим. 2]
 
+Боб Бекинг в официально опубликованной аннотации своей статьи 2009 года также считает идентификацию весьма вероятной, но отдельно подчёркивает: из неё не вытекает подтверждение всего повествования Иер 39.[7] Его полный текст пока не получен; не приписываем ему дополнительные аргументы по одной аннотации.
+
 Это содержательное научное разногласие, а не повод объявлять документ сомнительным. Существование таблички, имя на ней и запись о доставке золота — один уровень доказательства. Отождествление её владельца с персонажем Иеремии — другой. Предполагаемая связь с ещё одним придворным — третий.
 
 Ни редкое имя само по себе, ни титул без имени не были бы столь убедительны. Сила гипотезы состоит в их сочетании с хронологией и независимым объяснением границы соседнего имени. Поэтому отождествление заслуживает серьёзного доверия, но нет основания выражать его произвольным числом процентов.
@@ -106,6 +108,8 @@
 5. Rocío Da Riva. «Nebuchadnezzar II’s Prism (EŞ 7834): A New Edition». Zeitschrift für Assyriologie und Vorderasiatische Archäologie 103/2 (2013), с. 196–229. [Выпуск журнала](https://www.degruyterbrill.com/journal/key/zava/103/2/html). Точный локатор VI.21, с. 213, пока по Кёнену, не по самостоятельно просмотренной странице оригинала.
 6. Henry Stadhouders. «The Nebu(!)sarsekim Tablet, BM 114789 (1920-12-13, 81): Some Provisional Remarks». [Авторская версия](https://www.researchgate.net/publication/27708047_The_Nebusarsekim_Tablet), с. 1–2. Итоговое приложение к Bob Becking, Biblische Notizen 140 (2009), с. 35–46; [библиографическая карточка университета](https://research-portal.uu.nl/en/publications/the-identity-of-nabu-sharrussu-ukin-the-chamberlain-an-epigraphic/).
 
+7. Bob Becking. «The Identity of Nabu-sharrussu-ukin, the Chamberlain». Biblische Notizen 140 (2009), с. 35–46. [Официальная аннотация выпуска, с. 3 PDF](https://www.plus.ac.at/wp-content/uploads/2021/02/Abstract_140.pdf#page=3). Прочитана аннотация, не полный текст.
+
 ## Редакционная доказательная карта (не выводить читателю)
 
 | Источник | evidenceClass | accessState | locatorState | rightsState | publicationState |
@@ -115,10 +119,10 @@
 | Mitchell 2009 | B1 | PARTIAL_OBJECT (с. 7, аннотация) | EXACT_LOCATOR_VERIFIED | PUBLICATION_ELIGIBLE для материала на условиях CC BY-NC-SA; фото имеет отдельные права | REFERENCE |
 | Koenen, WiBiLex | B1 | PARTIAL_OBJECT (ключевой §2 и библиография) | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN | REFERENCE |
 | Da Riva 2013 | A2 | CATALOG_ONLY | COARSE_LOCATOR_ONLY (VI.21 со слов Кёнена) | RIGHTS_UNKNOWN | REFERENCE |
-| Becking 2009 | B1 | CATALOG_ONLY | COARSE_LOCATOR_ONLY | RIGHTS_UNKNOWN | REFERENCE |
+| Becking 2009 | B1 | PARTIAL_OBJECT (официальная аннотация) | EXACT_LOCATOR_VERIFIED (только аннотация, PDF с. 3) | RIGHTS_UNKNOWN | REFERENCE |
 | BM 114789 | A1 (сам документ) | PARTIAL_OBJECT (научные издания; музейная карточка в текущем сеансе не открылась) | EXACT_LOCATOR_VERIFIED (номер у Юрсы) | RIGHTS_UNKNOWN для музейного изображения | REFERENCE |
 | BM 21946 | A1 | LINK_ONLY (предыдущий GB registry) | COARSE_LOCATOR_ONLY | RIGHTS_UNKNOWN | REFERENCE |
-| Фото Zunkir | A2 (документальная фотография, не основание филологии) | PARTIAL_OBJECT (карточка и лицензия прочитаны; байты не скачаны) | EXACT_LOCATOR_VERIFIED | PUBLICATION_ELIGIBLE при CC BY-SA 4.0 | REFERENCE |
+| Фото Zunkir | A2 (документальная фотография, не основание филологии) | PARTIAL_OBJECT (карточка и лицензия прочитаны, фото просмотрено; локальные байты не скачаны) | EXACT_LOCATOR_VERIFIED | PUBLICATION_ELIGIBLE при CC BY-SA 4.0 | REFERENCE |
 
 Наследуемый source registry GB: [археологический реестр](https://github.com/FedorMilovanov/gb-is-my-strength/blob/71eda158cf80c517100619ff663231884d3fdf3b/karty/_data/archaeology-source-registry.json), запись bm-nebusarsekim-tablet, проверка 2026-12-06; не объявлять текущим непосредственным открытием музейной карточки. 
 
