@@ -181,3 +181,17 @@ These are future editorial teasers, not evidence for the BM 114789 identificatio
 | Great Isaiah Scroll: Isaiah 53 | [Great Isaiah Scroll Ch53.jpg](https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg) | Ardon Bar Hama (photography of Israel Museum source); Public Domain Mark; 2040 × 2319 | Photograph of the Isaiah 53 portion, not the whole scroll. Do not use the unrelated Temple Scroll image returned by broad image search under a Great Isaiah Scroll caption. |
 
 The landing page can use these three as restrained «В разработке» teasers. Their role is visual/editorial navigation only; no article should be described as underway until a research brief is created.
+
+## Exact Hebrew witness for the name-boundary problem
+
+The Westminster Leningrad Codex (OpenBible WLC display, Jer 39:3) reads the relevant sequence:
+
+`סַֽמְגַּר־נְב֞וּ שַׂר־סְכִ֣ים רַב־סָרִ֗יס`
+
+The Masoretic pointing and maqaf bind `סַמְגַּר־נְבוּ` in the received reading. The proposed historical division is not a claim that the consonants are absent or that a bilingual tablet has been found; it is a re-segmentation of the sequence so that *Nabû* is read with the following *šar-səḵîm* as the personal name, while *Samgar* is interpreted as the title associated with the preceding Nergal-šar-eṣer. Keep the two layers visually distinct in the article:
+
+- **Masoretic reading:** preserve the WLC sequence exactly, including maqaf and pointing.
+- **Proposed division:** label explicitly as a scholarly reconstruction, never as the manuscript's printed form.
+- **Akkadian evidence:** BM 114789 contains the Akkadian personal name *Nabû-šarrūssu-ukīn* and title *rab ša-rēši*; it does not contain the Hebrew wording.
+
+Source: [Westminster Leningrad Codex, Jeremiah 39:3](https://www.openbible.com/text/jeremiah/39-3.htm), lines 7–8. Visual comparison must not suggest a bilingual inscription or direct copying between the two documents.
