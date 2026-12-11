@@ -89,7 +89,7 @@
 
 ### Два обладателя одного титула?
 
-В Иер 39:13, при освобождении Иеремии, титул рабсарис относится уже к Невушазбану, а не к Нево-Сарсехиму. Это важное внутреннее затруднение для гипотезы об одном носителе должности. Митчелл в 1991 году считал маловероятной смену столь высокого чиновника за немногим более месяца; в статье 2009 года (с. 9–10) он пересмотрел прежнее возражение, допустив кадровую смену в период организации вавилонского управления Иерусалимом. Однако документ BM 114789 не датирует такую смену и не удостоверяет её. Это объяснение Митчелла, а не установленный факт. Возможность двух Нергал-Шарецеров также остаётся открытой.[2, с. 9–10]
+В Иер 39:13, при освобождении Иеремии, титул рабсарис относится уже к Невушазбану, а не к Нево-Сарсехиму. Это важное внутреннее затруднение для гипотезы об одном носителе должности. Митчелл в 1991 году считал маловероятной смену столь высокого чиновника за немногим более месяца; в статье 2009 года (с. 9–10) он пересмотрел прежнее возражение, допустив кадровую смену в период организации вавилонского управления Иерусалимом. Первоначальная формулировка содержится в его главе «Judah until the Fall of Jerusalem (c.700–586 BC)», *The Cambridge Ancient History*, III.2, 2nd ed., ch. 30, Cambridge University Press, 1991, p. 407ff; полная глава отдельно не прочитана, цитата проверена по статье 2009 года. Однако документ BM 114789 не датирует такую смену и не удостоверяет её. Это объяснение Митчелла, а не установленный факт. Возможность двух Нергал-Шарецеров также остаётся открытой.[2, с. 9–10]
 
 Здесь необходимо различать достоверность чтения имени, вероятность идентификации и реконструкцию дальнейшей карьеры чиновника. Нельзя на основании таблички утверждать, что именно Нево-Сарсехим лично освобождал пророка.
 
@@ -137,6 +137,8 @@
 
 9. [Westminster Leningrad Codex, Иер 39:3](https://www.openbible.com/text/jeremiah/39-3.htm); [Sefaria, Иер 39:3](https://www.sefaria.org/Jeremiah.39?with=Quoting+Commentary) — сверено разделение согласных и маккеф; Revised JPS 2023 сохраняет традиционное разделение в английском переводе.
 10. [BiblIndex, Септуагинта, Иер 46:3](https://monitoring.biblindex.org/en/bible/septuaginta/jr-46%3A3) — сверена последовательность греческих имён; критический аппарат издания не изучен.
+
+12. Terence C. Mitchell. «Judah until the Fall of Jerusalem (c. 700–586 BC)». In J. Boardman et al. (eds.), *The Cambridge Ancient History*, vol. III.2, 2nd ed., ch. 30. Cambridge: Cambridge University Press, 1991, p. 407ff. Citation and locator confirmed through Mitchell 2009, pp. 9–10; full chapter not independently consulted.
 
 11. David S. Vanderhooft. *The Neo-Babylonian Empire and Babylon in the Latter Prophets*. Harvard Semitic Monographs 59. Atlanta: Scholars Press, 1999, p. 151. [Harvard Museum of the Ancient Near East catalogue](https://hmane.harvard.edu/publications/neo-babylonian-empire-and-babylon-latter-prophets); [Google Books](https://books.google.com/books?id=6WltAAAAMAAJ). Page locator is reported by Jursa, not independently checked in the full book.
 
