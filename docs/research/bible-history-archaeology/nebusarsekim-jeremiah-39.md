@@ -153,7 +153,7 @@
 | BM 21946 | A1 | LINK_ONLY (предыдущий GB registry) | COARSE_LOCATOR_ONLY | RIGHTS_UNKNOWN | REFERENCE |
 | WLC / Sefaria, Иер 39:3 | A1 (текстовое свидетельство в электронной проекции) | PARTIAL_OBJECT | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN для редакционного оформления издания | REFERENCE |
 | BiblIndex, LXX Иер 46:3 | A1 (текстовое свидетельство в электронной проекции) | PARTIAL_OBJECT | EXACT_LOCATOR_VERIFIED | RIGHTS_UNKNOWN для редакционного оформления издания | REFERENCE |
-| Фото Zunkir | A2 (документальная фотография, не основание филологии) | PARTIAL_OBJECT (карточка и лицензия прочитаны, фото просмотрено; локальные байты не скачаны: DNS/сетевой доступ контейнера отсутствует; карточка Commons указывает 1338 × 955, 406707 байт, SHA-1 0f2f6260c1b8aa77c4c5ab8667e9d52376205c95, это метаданные источника, не локальный хеш) | EXACT_LOCATOR_VERIFIED | PUBLICATION_ELIGIBLE при CC BY-SA 4.0 | REFERENCE |
+| Фото Zunkir | A2 (документальная фотография, не основание филологии) | PARTIAL_OBJECT (карточка и лицензия прочитаны, фото просмотрено; оригинальные байты 406707 сохранены в GB PR #2541 как `public/images/archaeology/bm-114789-zunkir.jpg`; размеры 1338 × 955 и SHA-1 0f2f6260c1b8aa77c4c5ab8667e9d52376205c95 совпадают с карточкой Commons) | EXACT_LOCATOR_VERIFIED | PUBLICATION_ELIGIBLE при CC BY-SA 4.0 | REFERENCE |
 
 Наследуемый source registry GB: [археологический реестр](https://github.com/FedorMilovanov/gb-is-my-strength/blob/71eda158cf80c517100619ff663231884d3fdf3b/karty/_data/archaeology-source-registry.json), запись bm-nebusarsekim-tablet, проверка 2026-12-06; не объявлять текущим непосредственным открытием музейной карточки. 
 
@@ -168,7 +168,7 @@
 - Canonical article candidate: `/articles/nebo-sarsekim-jeremiah-39/`.
 - Department landing candidate: `/bible-history-archaeology/`.
 - The GB article is a reader-facing adaptation of this dossier, not a second research record. The current research document remains the canonical evidence map; future corrections should be made here first and then propagated to GB.
-- Publication status: DRAFT / CI IN PROGRESS; do not describe the article as live until the PR is merged and production is verified.
+- Publication status: DRAFT / CI IN PROGRESS; do not describe the article as live until the PR is merged and production is verified. The exact licensed BM 114789 photograph is now stored locally in the GB branch; attribution and CC BY-SA 4.0 conditions are recorded in `public/images/archaeology/ATTRIBUTION.md`.
 
 ## Visual asset candidates for the department landing page
 
