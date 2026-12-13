@@ -218,8 +218,8 @@ __CARDS__
 
   <footer>
     Страница собрана скриптом <code>SUNO_HYMNS/scripts/render_telegram_html.py</code> из
-    <code>DUTCH-005_TELEGRAM_HYMNSFORGOD.md</code>: три формы текста (разметка Telegram, HTML,
-    чистый текст) выводятся из одного источника и сверяются между собой. Ни одна строка не
+    <code>DUTCH-005_TELEGRAM_HYMNSFORGOD.md</code>: Markdown, Clipboard HTML, Bot API HTML
+    и чистый текст выводятся из одного источника и сверяются между собой. Ни одна строка не
     набрана вручную. Лимит одного сообщения — 4096 знаков; счётчики над карточками —
     по видимому тексту, без символов разметки.
   </footer>
