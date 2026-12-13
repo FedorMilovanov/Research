@@ -72,17 +72,17 @@ def markup_to_clipboard_html(text: str) -> str:
 
 def self_test_clipboard_contract() -> None:
     """Fail closed if rich-copy formatting or paragraph boundaries regress."""
-    sample = "**Жирный** и *курсив*\\n\\nАбзац & <тег>\\nПоследняя строка"
+    sample = "**Жирный** и *курсив*" + chr(10) * 2 + "Абзац & <тег>" + chr(10) + "Последняя строка"
     rich = markup_to_clipboard_html(sample)
     assert "<b>Жирный</b>" in rich, "clipboard HTML lost bold"
     assert "<i>курсив</i>" in rich, "clipboard HTML lost italic"
     assert "<br><br>" in rich, "clipboard HTML collapsed a blank paragraph"
     assert "<br>Последняя строка" in rich, "clipboard HTML lost a single line break"
     assert "&amp;" in rich and "&lt;тег&gt;" in rich, "clipboard HTML failed escaping"
-    assert "\\n" not in rich, "clipboard HTML still relies on literal newlines"
+    assert chr(10) not in rich, "clipboard HTML still relies on literal newlines"
     bot = markup_to_html(sample)
     assert "<br>" not in bot, "Bot API HTML must remain a separate format"
-    assert "\\n\\n" in bot, "Bot API HTML must preserve source paragraph newlines"
+    assert chr(10) * 2 in bot, "Bot API HTML must preserve source paragraph newlines"
 
 
 def visible(text: str) -> str:
