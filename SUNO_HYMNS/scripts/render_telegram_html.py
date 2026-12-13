@@ -7,10 +7,15 @@ exist in three shapes at once —
 
   1. Telegram markup (``**``/``*``) — what the .md file carries and what is
      pasted into a field that does render it;
-  2. HTML (``<b>``/``<i>``) — what Telegram Desktop 6.8.0+ takes from the
-     clipboard (changelog, 07.05.26: "Copy and paste formatting to and from
-     HTML") and what a bot takes with ``parse_mode=HTML``;
-  3. clean text — what lands in a client that understands neither.
+  2. Clipboard HTML — a dedicated HTML representation with explicit <br>
+     separators, intended for manual paste into Telegram Desktop;
+  3. Bot API HTML — Telegram's restricted HTML subset for parse_mode=HTML;
+  4. clean text — the plain-text clipboard fallback.
+  
+The two HTML formats are deliberately separate. Browser CSS margins and
+whitespace collapsing are not reliable paragraph separators in clipboard
+HTML. The clipboard representation therefore encodes every source newline
+as an explicit <br>, preserving blank lines as <br><br>.
 
 Three hand-kept copies of one hymn is how a line drifts. This script derives
 shapes 2 and 3 from shape 1, compares them with what the .md already states,
@@ -53,6 +58,18 @@ def markup_to_html(text: str) -> str:
     return out
 
 
+def markup_to_clipboard_html(text: str) -> str:
+    """Build clipboard HTML with explicit structural line breaks.
+
+    Keep Bot API HTML untouched: Telegram Desktop imports clipboard HTML,
+    while Bot API accepts its own restricted HTML subset. CSS margins and
+    literal newlines are not reliable paragraph separators after paste.
+    Every source newline becomes an explicit <br>; a blank source line thus
+    becomes <br><br>. Inline formatting is generated before line breaks.
+    """
+    return markup_to_html(text).replace("\\n", "<br>")
+
+
 def visible(text: str) -> str:
     return text.replace("*", "")
 
@@ -85,7 +102,7 @@ def build_page(messages: list[dict]) -> str:
             label=message["label"],
             count=message["count"],
             limit=message["limit"],
-            html=message["html"],
+            html=message["rich"],
         )
         for index, message in enumerate(messages)
     )
@@ -247,7 +264,10 @@ function writePlain(text, btn, label) {
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(text).then(
       function () { flash(btn, label, true); },
-      function () { flash(btn, copyPlain(text) ? label : 'Не дали доступ — выделите и Ctrl+C', copyPlain(text)); }
+      function () {
+        var ok = copyPlain(text);
+        flash(btn, ok ? label : 'Не дали доступ — выделите и Ctrl+C', ok);
+      }
     );
     return;
   }
@@ -264,7 +284,7 @@ function copyRich(i, btn) {
   var node = document.getElementById('preview-' + i);
   if (navigator.clipboard && window.ClipboardItem) {
     var item = new ClipboardItem({
-      'text/html': new Blob([m.html], { type: 'text/html' }),
+      'text/html': new Blob([m.rich], { type: 'text/html' }),
       'text/plain': new Blob([m.plain], { type: 'text/plain' })
     });
     navigator.clipboard.write([item]).then(
@@ -331,12 +351,16 @@ def main() -> int:
         if count > TG_LIMIT:
             problems.append(f"{label}: {count} знаков, лимит {TG_LIMIT}")
 
+        rich = markup_to_clipboard_html(text)
+        if text.count("\\n\\n") and "<br><br>" not in rich:
+            problems.append(f"{label}: clipboard HTML does not preserve blank paragraphs")
         messages.append(
             {
                 "label": label,
                 "count": count,
                 "limit": TG_LIMIT,
                 "html": generated,
+                "rich": rich,
                 "plain": plain,
                 "markdown": text,
             }
