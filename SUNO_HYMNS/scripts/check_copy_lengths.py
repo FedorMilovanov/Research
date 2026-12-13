@@ -199,7 +199,7 @@ def check_quoted_description_lengths(actual: int, problems: list[str]) -> None:
 
 def check_clipboard_contract(problems: list[str]) -> None:
     """Run the rich-copy regression probe from the canonical HTML generator."""
-    renderer = SUNO / "scripts" / "render_telegram_html.py"
+    renderer = ROOT / "SUNO_HYMNS" / "scripts" / "render_telegram_html.py"
     spec = importlib.util.spec_from_file_location("telegram_renderer", renderer)
     if spec is None or spec.loader is None:
         problems.append("Telegram clipboard contract: renderer cannot be imported")
