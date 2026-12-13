@@ -143,14 +143,14 @@ def check_telegram_clipboard_pages(problems: list[str]) -> None:
             if not isinstance(rich, str) or not isinstance(plain, str):
                 problems.append(f"{label}: missing rich Clipboard HTML or plain-text payload")
                 continue
-            expected = plain.count("\\n\\n")
+            expected = plain.count(chr(10) * 2)
             actual = rich.count("<br><br>")
             if actual != expected:
                 problems.append(
                     f"{label}: Clipboard HTML has {actual} blank-paragraph separators; "
                     f"plain text has {expected}"
                 )
-            if "\\n" in rich:
+            if chr(10) in rich:
                 problems.append(f"{label}: Clipboard HTML still relies on literal newlines")
 
 
