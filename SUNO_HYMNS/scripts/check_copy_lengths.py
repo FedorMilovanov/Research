@@ -126,6 +126,34 @@ def telegram_html_pages() -> list[tuple[str, int, int | None]]:
     return out
 
 
+def check_telegram_clipboard_pages(problems: list[str]) -> None:
+    """Verify rich-copy payloads retain the source's explicit blank paragraphs."""
+    for page in sorted(SUNO.glob("*TELEGRAM*.html")):
+        src = page.read_text(encoding="utf-8")
+        block = re.search(
+            r'<script type="application/json" id="post-data">(.*?)</script>', src, re.S
+        )
+        if block is None:
+            continue  # telegram_html_pages() reports the missing payload
+        data = json.loads(block.group(1))
+        for index, message in enumerate(data.get("messages", []), 1):
+            label = f"{page.name} — сообщение {index}"
+            rich = message.get("rich")
+            plain = message.get("plain")
+            if not isinstance(rich, str) or not isinstance(plain, str):
+                problems.append(f"{label}: missing rich Clipboard HTML or plain-text payload")
+                continue
+            expected = plain.count("\\n\\n")
+            actual = rich.count("<br><br>")
+            if actual != expected:
+                problems.append(
+                    f"{label}: Clipboard HTML has {actual} blank-paragraph separators; "
+                    f"plain text has {expected}"
+                )
+            if "\\n" in rich:
+                problems.append(f"{label}: Clipboard HTML still relies on literal newlines")
+
+
 def claimed(patterns: list[str], text: str, label: str, problems: list[str]) -> list[int]:
     found: list[int] = []
     for pattern in patterns:
@@ -187,6 +215,7 @@ def check_clipboard_contract(problems: list[str]) -> None:
 def main() -> int:
     problems: list[str] = []
     check_clipboard_contract(problems)
+    check_telegram_clipboard_pages(problems)
 
     yt = (SUNO / "DUTCH-005_YOUTUBE.md").read_text(encoding="utf-8")
     tg = (SUNO / "DUTCH-005_TELEGRAM.md").read_text(encoding="utf-8")
