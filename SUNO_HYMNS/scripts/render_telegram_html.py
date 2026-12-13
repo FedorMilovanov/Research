@@ -67,7 +67,22 @@ def markup_to_clipboard_html(text: str) -> str:
     Every source newline becomes an explicit <br>; a blank source line thus
     becomes <br><br>. Inline formatting is generated before line breaks.
     """
-    return markup_to_html(text).replace("\\n", "<br>")
+    return markup_to_html(text).replace("\n", "<br>")
+
+
+def self_test_clipboard_contract() -> None:
+    """Fail closed if rich-copy formatting or paragraph boundaries regress."""
+    sample = "**Жирный** и *курсив*\\n\\nАбзац & <тег>\\nПоследняя строка"
+    rich = markup_to_clipboard_html(sample)
+    assert "<b>Жирный</b>" in rich, "clipboard HTML lost bold"
+    assert "<i>курсив</i>" in rich, "clipboard HTML lost italic"
+    assert "<br><br>" in rich, "clipboard HTML collapsed a blank paragraph"
+    assert "<br>Последняя строка" in rich, "clipboard HTML lost a single line break"
+    assert "&amp;" in rich and "&lt;тег&gt;" in rich, "clipboard HTML failed escaping"
+    assert "\\n" not in rich, "clipboard HTML still relies on literal newlines"
+    bot = markup_to_html(sample)
+    assert "<br>" not in bot, "Bot API HTML must remain a separate format"
+    assert "\\n\\n" in bot, "Bot API HTML must preserve source paragraph newlines"
 
 
 def visible(text: str) -> str:
@@ -313,6 +328,12 @@ function selectText(i, btn) {
 
 def main() -> int:
     problems: list[str] = []
+    try:
+        self_test_clipboard_contract()
+    except AssertionError as exc:
+        print(f"FAIL: clipboard contract self-test: {exc}")
+        return 1
+    print("clipboard contract self-test: PASS")
     src = MD.read_text(encoding="utf-8")
     texts, stored_html = fenced(src, "text"), fenced(src, "html")
 
