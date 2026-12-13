@@ -373,7 +373,7 @@ def main() -> int:
             problems.append(f"{label}: {count} знаков, лимит {TG_LIMIT}")
 
         rich = markup_to_clipboard_html(text)
-        if text.count("\\n\\n") and "<br><br>" not in rich:
+        if text.count(chr(10) * 2) and "<br><br>" not in rich:
             problems.append(f"{label}: clipboard HTML does not preserve blank paragraphs")
         messages.append(
             {
