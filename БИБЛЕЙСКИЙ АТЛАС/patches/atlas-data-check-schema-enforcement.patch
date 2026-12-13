@@ -1,0 +1,158 @@
+diff --git a/scripts/atlas-data-check.js b/scripts/atlas-data-check.js
+index eb2435db8..ac85f89a0 100644
+--- a/scripts/atlas-data-check.js
++++ b/scripts/atlas-data-check.js
+@@ -36,12 +36,101 @@ const KARTY = path.join(ROOT, 'karty');
+ const errors = [];
+ function fail(msg) { errors.push(msg); }
+ 
++/**
++ * Минимальный исполнитель подмножества JSON-Schema (draft 2020-12), нужного
++ * всех шести схем: type, required, additionalProperties (false | схема),
++ * properties, items, enum, pattern, minLength, minItems, minimum, maximum,
++ * anyOf/allOf/oneOf. Набор зафиксирован по факту: 20 ключевых слов, которые
++ * реально встречаются в data/atlas/schemas/*.schema.json.
++ * Без внешних зависимостей и без претензии на полноту спецификации: если в схему
++ * попадёт незнакомая конструкция, validateNode сообщит об этом как об ошибке
++ * гейта, а не молча пропустит (иначе гейт снова разойдётся со схемой).
++ */
++const KNOWN_SCHEMA_KEYWORDS = new Set([
++  '$schema', '$id', 'title', 'description',
++  'type', 'required', 'additionalProperties', 'properties', 'items',
++  'enum', 'pattern', 'minLength', 'minItems', 'minimum', 'maximum',
++  'anyOf', 'allOf', 'oneOf',
++]);
++
++function typeOf(v) {
++  if (v === null) return 'null';
++  if (Array.isArray(v)) return 'array';
++  if (typeof v === 'number') return Number.isInteger(v) ? 'integer' : 'number';
++  return typeof v;
++}
++
++function typeMatches(value, want) {
++  const got = typeOf(value);
++  if (want === 'number') return got === 'number' || got === 'integer';
++  return got === want;
++}
++
++function validateNode(value, schema, at, ctx, out) {
++  for (const key of Object.keys(schema)) {
++    if (!KNOWN_SCHEMA_KEYWORDS.has(key)) out.push(`${ctx}: схема использует неисполняемое ключевое слово \"${key}\" в ${at}`);
++  }
++  if (schema.type) {
++    const want = Array.isArray(schema.type) ? schema.type : [schema.type];
++    if (!want.some((t) => typeMatches(value, t))) {
++      out.push(`${ctx}: ${at} — тип ${typeOf(value)}, ожидался ${want.join('|')}`);
++      return;
++    }
++  }
++  if (schema.enum && !schema.enum.some((e) => e === value)) {
++    out.push(`${ctx}: ${at} = ${JSON.stringify(value)} вне enum [${schema.enum.join(',')}]`);
++  }
++  if (typeof value === 'string') {
++    if (schema.pattern && !new RegExp(schema.pattern).test(value)) out.push(`${ctx}: ${at} = ${JSON.stringify(value)} не соответствует паттерну ${schema.pattern}`);
++    if (schema.minLength != null && value.length < schema.minLength) out.push(`${ctx}: ${at} короче minLength ${schema.minLength}`);
++  }
++  if (typeof value === 'number') {
++    if (schema.minimum != null && value < schema.minimum) out.push(`${ctx}: ${at} = ${value} меньше minimum ${schema.minimum}`);
++    if (schema.maximum != null && value > schema.maximum) out.push(`${ctx}: ${at} = ${value} больше maximum ${schema.maximum}`);
++  }
++  if (Array.isArray(value)) {
++    if (schema.minItems != null && value.length < schema.minItems) out.push(`${ctx}: ${at} — элементов ${value.length}, требуется ≥ ${schema.minItems}`);
++    if (schema.items) value.forEach((el, i) => validateNode(el, schema.items, `${at}[${i}]`, ctx, out));
++  }
++  for (const key of ['anyOf', 'allOf', 'oneOf']) {
++    const branches = schema[key];
++    if (!Array.isArray(branches)) continue;
++    const hits = branches.filter((b) => { const o = []; validateNode(value, b, at, ctx, o); return o.length === 0; });
++    const ok = key === 'anyOf' || key === 'oneOf' ? hits.length >= 1 : hits.length === branches.length;
++    if (!ok) out.push(`${ctx}: ${at} — не выполнено ${key} (${branches.length} ветвей, подошло ${hits.length})`);
++  }
++  if (value && typeof value === 'object' && !Array.isArray(value)) {
++    for (const req of schema.required || []) {
++      if (!Object.hasOwn(value, req)) out.push(`${ctx}: ${at} — отсутствует обязательное поле \"${req}\"`);
++    }
++    const props = schema.properties || {};
++    for (const [k, v] of Object.entries(value)) {
++      if (Object.hasOwn(props, k)) {
++        validateNode(v, props[k], `${at}.${k}`, ctx, out);
++      } else if (schema.additionalProperties === false) {
++        out.push(`${ctx}: ${at} — лишнее поле \"${k}\" (additionalProperties: false)`);
++      } else if (schema.additionalProperties && typeof schema.additionalProperties === 'object') {
++        validateNode(v, schema.additionalProperties, `${at}.${k}`, ctx, out);
++      }
++    }
++  }
++}
++
++function validateAgainstSchema(doc, schema, ctx, out) {
++  validateNode(doc, schema, '$', ctx, out);
++}
++
+ function main() {
+   if (!fs.existsSync(PLACES_DIR)) {
+     console.error('[atlas-data-check] каталога data/atlas/places нет — сначала node scripts/atlas-promote-places.js');
+     process.exit(1);
+   }
+-  const schema = JSON.parse(fs.readFileSync(SCHEMA, 'utf8'));
++  const schemas = {};
++  const loadSchema = (name) => {
++    if (!schemas[name]) schemas[name] = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'atlas', 'schemas', name + '.schema.json'), 'utf8'));
++    return schemas[name];
++  };
++  const schema = loadSchema('place');
+   const ID_RE = new RegExp(schema.properties.id.pattern);
+   const TYPES = new Set(schema.properties.type.enum);
+   const STATUSES = new Set(schema.properties.identifications.items.properties.status.enum);
+@@ -91,6 +180,10 @@ function main() {
+ 
+     if (!p.names || !p.names.ru || !String(p.names.ru).trim()) fail(`${ctx}: names.ru пуст`);
+     if (!TYPES.has(p.type)) fail(`${ctx}: type "${p.type}" вне enum схемы`);
++    // Схема исполняется, а не декларируется: required/additionalProperties/type/enum
++    // проверяются по place.schema.json, единому источнику истины (иначе гейт держит
++    // только те правила, которые кто-то продублировал руками вручную — §44).
++    validateAgainstSchema(p, schema, ctx, errors);
+ 
+     if (p.geo) {
+       if (!(p.geo.lat >= -90 && p.geo.lat <= 90)) fail(`${ctx}: geo.lat вне диапазона`);
+@@ -160,6 +253,7 @@ function main() {
+     periods.sort((a, b) => a.d.start - b.d.start);
+     for (const { f, d } of periods) {
+       const ctx = `periods/${f}`;
++      validateAgainstSchema(d, ps, ctx, errors);
+       if (d.id !== path.basename(f, '.json')) fail(`${ctx}: id != имя файла`);
+       if (!P_ID.test(d.id)) fail(`${ctx}: id вне паттерна`);
+       if (!d.title || !d.title.ru) fail(`${ctx}: title.ru пуст`);
+@@ -180,6 +274,7 @@ function main() {
+     for (const f of fs.readdirSync(ROUTES_DIR).filter((x) => x.endsWith('.json'))) {
+       const r = JSON.parse(fs.readFileSync(path.join(ROUTES_DIR, f), 'utf8'));
+       const ctx = `routes/${f}`;
++      validateAgainstSchema(r, rs, ctx, errors);
+       if (r.id !== path.basename(f, '.json')) fail(`${ctx}: id != имя файла`);
+       if (!r.title || !r.title.ru) fail(`${ctx}: title.ru пуст`);
+       if (!KINDS.has(r.kind)) fail(`${ctx}: kind вне enum`);
+@@ -205,6 +300,7 @@ function main() {
+     for (const f of personFiles) {
+       const h = JSON.parse(fs.readFileSync(path.join(PERSONS_DIR, f), 'utf8'));
+       const ctx = `persons/${f}`;
++      validateAgainstSchema(h, loadSchema('person'), ctx, errors);
+       if (h.id !== path.basename(f, '.json')) fail(`${ctx}: id != имя файла`);
+       if (!ID_RE.test(h.id)) fail(`${ctx}: id вне паттерна`);
+       if (!h.names || !h.names.ru) fail(`${ctx}: names.ru пуст`);
+@@ -233,6 +329,7 @@ function main() {
+     for (const f of fs.readdirSync(EVENTS_DIR).filter((x) => x.endsWith('.json'))) {
+       const e = JSON.parse(fs.readFileSync(path.join(EVENTS_DIR, f), 'utf8'));
+       const ctx = `events/${f}`;
++      validateAgainstSchema(e, loadSchema('event'), ctx, errors);
+       if (e.id !== path.basename(f, '.json')) fail(`${ctx}: id != имя файла`);
+       if (!e.title || !e.title.ru) fail(`${ctx}: title.ru пуст`);
+       if (!EKINDS.has(e.kind)) fail(`${ctx}: kind вне enum`);
+@@ -260,6 +357,7 @@ function main() {
+     for (const f of fs.readdirSync(BOOKS_DIR).filter((x) => x.endsWith('.json'))) {
+       const b = JSON.parse(fs.readFileSync(path.join(BOOKS_DIR, f), 'utf8'));
+       const ctx = `books/${f}`;
++      validateAgainstSchema(b, loadSchema('book'), ctx, errors);
+       if (b.id !== path.basename(f, '.json')) fail(`${ctx}: id != имя файла`);
+       if (!b.title || !b.title.ru) fail(`${ctx}: title.ru пуст`);
+       if (!SECTIONS.has(b.section)) fail(`${ctx}: section вне enum`);
