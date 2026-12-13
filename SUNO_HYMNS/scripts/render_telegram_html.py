@@ -18,7 +18,8 @@ HTML. The clipboard representation therefore encodes every source newline
 as an explicit <br>, preserving blank lines as <br><br>.
 
 Three hand-kept copies of one hymn is how a line drifts. This script derives
-shapes 2 and 3 from shape 1, compares them with what the .md already states,
+all publication representations from shape 1, compares the Bot API HTML with
+what the .md already states,
 refuses to write the page if they disagree, and emits the page itself.
 
 It also enforces the Bot API rule that every ``<``, ``>`` and ``&`` outside a
