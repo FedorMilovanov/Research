@@ -34,6 +34,7 @@ Read-only. Usage:
 
 from __future__ import annotations
 
+import importlib.util
 import json
 import re
 import sys
@@ -168,8 +169,24 @@ def check_quoted_description_lengths(actual: int, problems: list[str]) -> None:
                     )
 
 
+def check_clipboard_contract(problems: list[str]) -> None:
+    """Run the rich-copy regression probe from the canonical HTML generator."""
+    renderer = SUNO / "scripts" / "render_telegram_html.py"
+    spec = importlib.util.spec_from_file_location("telegram_renderer", renderer)
+    if spec is None or spec.loader is None:
+        problems.append("Telegram clipboard contract: renderer cannot be imported")
+        return
+    module = importlib.util.module_from_spec(spec)
+    try:
+        spec.loader.exec_module(module)
+        module.self_test_clipboard_contract()
+    except Exception as exc:
+        problems.append(f"Telegram clipboard contract self-test failed: {exc}")
+
+
 def main() -> int:
     problems: list[str] = []
+    check_clipboard_contract(problems)
 
     yt = (SUNO / "DUTCH-005_YOUTUBE.md").read_text(encoding="utf-8")
     tg = (SUNO / "DUTCH-005_TELEGRAM.md").read_text(encoding="utf-8")
