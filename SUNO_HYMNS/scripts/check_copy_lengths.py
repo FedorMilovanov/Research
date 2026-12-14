@@ -197,25 +197,82 @@ def check_quoted_description_lengths(actual: int, problems: list[str]) -> None:
                     )
 
 
-def check_clipboard_contract(problems: list[str]) -> None:
-    """Run the rich-copy regression probe from the canonical HTML generator."""
+def load_telegram_renderer(problems: list[str]):
+    """Load the canonical renderer without running its write-capable main()."""
     renderer = ROOT / "SUNO_HYMNS" / "scripts" / "render_telegram_html.py"
     spec = importlib.util.spec_from_file_location("telegram_renderer", renderer)
     if spec is None or spec.loader is None:
         problems.append("Telegram clipboard contract: renderer cannot be imported")
-        return
+        return None
     module = importlib.util.module_from_spec(spec)
     try:
         spec.loader.exec_module(module)
-        module.self_test_clipboard_contract()
+    except Exception as exc:
+        problems.append(f"Telegram renderer import failed: {exc}")
+        return None
+    return module
+
+
+def check_clipboard_contract(problems: list[str], renderer) -> None:
+    """Run the rich-copy regression probe from the canonical HTML generator."""
+    if renderer is None:
+        return
+    try:
+        renderer.self_test_clipboard_contract()
     except Exception as exc:
         problems.append(f"Telegram clipboard contract self-test failed: {exc}")
 
 
+def check_telegram_page_is_reproducible(problems: list[str], renderer) -> None:
+    """Require the committed HTML artifact to equal the canonical generator output."""
+    if renderer is None:
+        return
+    try:
+        source = renderer.MD.read_text(encoding="utf-8")
+        texts = renderer.fenced(source, "text")
+        stored_html = renderer.fenced(source, "html")
+        if len(texts) != 2 or len(stored_html) != 2:
+            problems.append(
+                "DUTCH-005 Telegram source: expected exactly two text and two HTML blocks"
+            )
+            return
+        messages = []
+        for index, (text, stored) in enumerate(zip(texts, stored_html), 1):
+            generated = renderer.markup_to_html(text)
+            if renderer.unescape(stored) != renderer.unescape(generated):
+                problems.append(
+                    f"DUTCH-005 Telegram message {index}: stored Bot API HTML differs from Markdown"
+                )
+                return
+            plain = renderer.visible(text)
+            messages.append(
+                {
+                    "label": f"Сообщение {index}",
+                    "count": len(plain),
+                    "limit": renderer.TG_LIMIT,
+                    "html": generated,
+                    "rich": renderer.markup_to_clipboard_html(text),
+                    "plain": plain,
+                    "markdown": text,
+                }
+            )
+        expected = renderer.build_page(messages)
+        actual = renderer.PAGE.read_text(encoding="utf-8")
+        if actual != expected:
+            problems.append(
+                "DUTCH-005_TELEGRAM_HYMNSFORGOD.html is not byte-for-byte reproducible "
+                "from its canonical Markdown and renderer; regenerate it with "
+                "python SUNO_HYMNS/scripts/render_telegram_html.py"
+            )
+    except Exception as exc:
+        problems.append(f"Telegram generated-page reproducibility check failed: {exc}")
+
 def main() -> int:
     problems: list[str] = []
-    check_clipboard_contract(problems)
+    renderer = load_telegram_renderer(problems)
+    check_clipboard_contract(problems, renderer)
     check_telegram_clipboard_pages(problems)
+    check_telegram_page_is_reproducible(problems, renderer)
 
     yt = (SUNO / "DUTCH-005_YOUTUBE.md").read_text(encoding="utf-8")
     tg = (SUNO / "DUTCH-005_TELEGRAM.md").read_text(encoding="utf-8")
