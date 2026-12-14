@@ -102,7 +102,7 @@ CARD = """
         </div>
         <div class="preview" id="preview-{index}">{html}</div>
         <div class="buttons">
-          <button type="button" onclick="copyRich({index}, this)">Скопировать с разметкой</button>
+          <button type="button" onclick="copyRich({index}, this)">Скопировать с форматированием</button>
           <button type="button" class="ghost" onclick="copyBot({index}, this)">Скопировать HTML для бота</button>
           <button type="button" class="ghost" onclick="copyMarkup({index}, this)">Скопировать разметку Telegram</button>
           <button type="button" class="ghost" onclick="selectText({index}, this)">Выделить</button>
@@ -294,22 +294,35 @@ function giveUp(btn) {
   flash(btn, 'Теперь нажмите Ctrl+C', false);
 }
 
+function fallbackRich(node, btn) {
+  if (copyFromDom(node)) {
+    flash(btn, 'Скопировано с форматированием', true);
+  } else {
+    selectNode(node);
+    giveUp(btn);
+  }
+}
+
 function copyRich(i, btn) {
   var m = DATA.messages[i];
   var node = document.getElementById('preview-' + i);
   if (navigator.clipboard && window.ClipboardItem) {
-    var item = new ClipboardItem({
-      'text/html': new Blob([m.rich], { type: 'text/html' }),
-      'text/plain': new Blob([m.plain], { type: 'text/plain' })
-    });
-    navigator.clipboard.write([item]).then(
-      function () { flash(btn, 'Скопировано с разметкой', true); },
-      function () { if (copyFromDom(node)) { flash(btn, 'Скопировано с разметкой', true); } else { selectNode(node); giveUp(btn); } }
-    );
-    return;
+    try {
+      var item = new ClipboardItem({
+        'text/html': new Blob([m.rich], { type: 'text/html' }),
+        'text/plain': new Blob([m.plain], { type: 'text/plain' })
+      });
+      navigator.clipboard.write([item]).then(
+        function () { flash(btn, 'Скопировано с форматированием', true); },
+        function () { fallbackRich(node, btn); }
+      );
+      return;
+    } catch (e) {
+      fallbackRich(node, btn);
+      return;
+    }
   }
-  if (copyFromDom(node)) { flash(btn, 'Скопировано с разметкой', true); }
-  else { selectNode(node); giveUp(btn); }
+  fallbackRich(node, btn);
 }
 
 function copyBot(i, btn) { writePlain(DATA.messages[i].html, btn, 'HTML скопирован'); }
