@@ -7,13 +7,19 @@ exist in three shapes at once —
 
   1. Telegram markup (``**``/``*``) — what the .md file carries and what is
      pasted into a field that does render it;
-  2. HTML (``<b>``/``<i>``) — what Telegram Desktop 6.8.0+ takes from the
-     clipboard (changelog, 07.05.26: "Copy and paste formatting to and from
-     HTML") and what a bot takes with ``parse_mode=HTML``;
-  3. clean text — what lands in a client that understands neither.
+  2. Clipboard HTML — a dedicated HTML representation with explicit <br>
+     separators, intended for manual paste into Telegram Desktop;
+  3. Bot API HTML — Telegram's restricted HTML subset for parse_mode=HTML;
+  4. clean text — the plain-text clipboard fallback.
+  
+The two HTML formats are deliberately separate. Browser CSS margins and
+whitespace collapsing are not reliable paragraph separators in clipboard
+HTML. The clipboard representation therefore encodes every source newline
+as an explicit <br>, preserving blank lines as <br><br>.
 
 Three hand-kept copies of one hymn is how a line drifts. This script derives
-shapes 2 and 3 from shape 1, compares them with what the .md already states,
+all publication representations from shape 1, compares the Bot API HTML with
+what the .md already states,
 refuses to write the page if they disagree, and emits the page itself.
 
 It also enforces the Bot API rule that every ``<``, ``>`` and ``&`` outside a
@@ -53,6 +59,33 @@ def markup_to_html(text: str) -> str:
     return out
 
 
+def markup_to_clipboard_html(text: str) -> str:
+    """Build clipboard HTML with explicit structural line breaks.
+
+    Keep Bot API HTML untouched: Telegram Desktop imports clipboard HTML,
+    while Bot API accepts its own restricted HTML subset. CSS margins and
+    literal newlines are not reliable paragraph separators after paste.
+    Every source newline becomes an explicit <br>; a blank source line thus
+    becomes <br><br>. Inline formatting is generated before line breaks.
+    """
+    return markup_to_html(text).replace("\n", "<br>")
+
+
+def self_test_clipboard_contract() -> None:
+    """Fail closed if rich-copy formatting or paragraph boundaries regress."""
+    sample = "**Жирный** и *курсив*" + chr(10) * 2 + "Абзац & <тег>" + chr(10) + "Последняя строка"
+    rich = markup_to_clipboard_html(sample)
+    assert "<b>Жирный</b>" in rich, "clipboard HTML lost bold"
+    assert "<i>курсив</i>" in rich, "clipboard HTML lost italic"
+    assert "<br><br>" in rich, "clipboard HTML collapsed a blank paragraph"
+    assert "<br>Последняя строка" in rich, "clipboard HTML lost a single line break"
+    assert "&amp;" in rich and "&lt;тег&gt;" in rich, "clipboard HTML failed escaping"
+    assert chr(10) not in rich, "clipboard HTML still relies on literal newlines"
+    bot = markup_to_html(sample)
+    assert "<br>" not in bot, "Bot API HTML must remain a separate format"
+    assert chr(10) * 2 in bot, "Bot API HTML must preserve source paragraph newlines"
+
+
 def visible(text: str) -> str:
     return text.replace("*", "")
 
@@ -69,7 +102,7 @@ CARD = """
         </div>
         <div class="preview" id="preview-{index}">{html}</div>
         <div class="buttons">
-          <button type="button" onclick="copyRich({index}, this)">Скопировать с разметкой</button>
+          <button type="button" onclick="copyRich({index}, this)">Скопировать с форматированием</button>
           <button type="button" class="ghost" onclick="copyBot({index}, this)">Скопировать HTML для бота</button>
           <button type="button" class="ghost" onclick="copyMarkup({index}, this)">Скопировать разметку Telegram</button>
           <button type="button" class="ghost" onclick="selectText({index}, this)">Выделить</button>
@@ -85,7 +118,7 @@ def build_page(messages: list[dict]) -> str:
             label=message["label"],
             count=message["count"],
             limit=message["limit"],
-            html=message["html"],
+            html=message["rich"],
         )
         for index, message in enumerate(messages)
     )
@@ -168,25 +201,24 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
         сказано: «Copy and paste formatting to and from HTML»; текущая версия — 7.3.3).
         Нажмите <em>«Скопировать с разметкой»</em> под сообщением, затем Ctrl+V в поле ввода канала.
         Разметка приезжает вместе с текстом.</li>
-      <li><strong>Через бота</strong> — работает и с телефона, где буфер обмена форматирование не держит.
-        Нажмите <em>«Скопировать HTML для бота»</em> и отправьте вызовом
-        <code>sendMessage</code> с <code>parse_mode=HTML</code>. Текст подготовлен именно для этого
-        режима: <code>&lt;</code>, <code>&gt;</code> и <code>&amp;</code> вне тегов заменены на сущности,
-        как требует Bot API.</li>
+      <li><strong>Bot API HTML — только отдельный технический экспорт.</strong> Кнопка
+        <em>«Скопировать HTML для бота»</em> сохраняется для совместимости с другими инструментами,
+        но для ручной публикации через Telegram Desktop она не нужна и не используется.</li>
       <li><strong>Если браузер не дал доступ к буферу</strong> (например, страница открыта внутри
         чужого окна): <em>«Выделить»</em>, затем Ctrl+C самостоятельно. Браузер кладёт в буфер и
         разметку, и простой текст — Telegram Desktop возьмёт разметку.</li>
     </ol>
-    <p style="margin:12px 0 0">Вставляйте долгим нажатием → «Вставить» из системного меню.
-      Вставка из буфера клавиатуры форматирование снимает.</p>
+    <p style="margin:12px 0 0">В Telegram Desktop вставляйте Ctrl+V в поле сообщения.
+      Не используйте мобильную клавиатурную панель как замену rich-copy: на телефоне обычная
+      вставка может оставить только plain text.</p>
   </div>
 
 __CARDS__
 
   <footer>
     Страница собрана скриптом <code>SUNO_HYMNS/scripts/render_telegram_html.py</code> из
-    <code>DUTCH-005_TELEGRAM_HYMNSFORGOD.md</code>: три формы текста (разметка Telegram, HTML,
-    чистый текст) выводятся из одного источника и сверяются между собой. Ни одна строка не
+    <code>DUTCH-005_TELEGRAM_HYMNSFORGOD.md</code>: Markdown, Clipboard HTML, Bot API HTML
+    и чистый текст выводятся из одного источника и сверяются между собой. Ни одна строка не
     набрана вручную. Лимит одного сообщения — 4096 знаков; счётчики над карточками —
     по видимому тексту, без символов разметки.
   </footer>
@@ -247,7 +279,10 @@ function writePlain(text, btn, label) {
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(text).then(
       function () { flash(btn, label, true); },
-      function () { flash(btn, copyPlain(text) ? label : 'Не дали доступ — выделите и Ctrl+C', copyPlain(text)); }
+      function () {
+        var ok = copyPlain(text);
+        flash(btn, ok ? label : 'Не дали доступ — выделите и Ctrl+C', ok);
+      }
     );
     return;
   }
@@ -259,22 +294,35 @@ function giveUp(btn) {
   flash(btn, 'Теперь нажмите Ctrl+C', false);
 }
 
+function fallbackRich(node, btn) {
+  if (copyFromDom(node)) {
+    flash(btn, 'Скопировано с форматированием', true);
+  } else {
+    selectNode(node);
+    giveUp(btn);
+  }
+}
+
 function copyRich(i, btn) {
   var m = DATA.messages[i];
   var node = document.getElementById('preview-' + i);
   if (navigator.clipboard && window.ClipboardItem) {
-    var item = new ClipboardItem({
-      'text/html': new Blob([m.html], { type: 'text/html' }),
-      'text/plain': new Blob([m.plain], { type: 'text/plain' })
-    });
-    navigator.clipboard.write([item]).then(
-      function () { flash(btn, 'Скопировано с разметкой', true); },
-      function () { if (copyFromDom(node)) { flash(btn, 'Скопировано с разметкой', true); } else { selectNode(node); giveUp(btn); } }
-    );
-    return;
+    try {
+      var item = new ClipboardItem({
+        'text/html': new Blob([m.rich], { type: 'text/html' }),
+        'text/plain': new Blob([m.plain], { type: 'text/plain' })
+      });
+      navigator.clipboard.write([item]).then(
+        function () { flash(btn, 'Скопировано с форматированием', true); },
+        function () { fallbackRich(node, btn); }
+      );
+      return;
+    } catch (e) {
+      fallbackRich(node, btn);
+      return;
+    }
   }
-  if (copyFromDom(node)) { flash(btn, 'Скопировано с разметкой', true); }
-  else { selectNode(node); giveUp(btn); }
+  fallbackRich(node, btn);
 }
 
 function copyBot(i, btn) { writePlain(DATA.messages[i].html, btn, 'HTML скопирован'); }
@@ -293,6 +341,12 @@ function selectText(i, btn) {
 
 def main() -> int:
     problems: list[str] = []
+    try:
+        self_test_clipboard_contract()
+    except AssertionError as exc:
+        print(f"FAIL: clipboard contract self-test: {exc}")
+        return 1
+    print("clipboard contract self-test: PASS")
     src = MD.read_text(encoding="utf-8")
     texts, stored_html = fenced(src, "text"), fenced(src, "html")
 
@@ -331,12 +385,16 @@ def main() -> int:
         if count > TG_LIMIT:
             problems.append(f"{label}: {count} знаков, лимит {TG_LIMIT}")
 
+        rich = markup_to_clipboard_html(text)
+        if text.count(chr(10) * 2) and "<br><br>" not in rich:
+            problems.append(f"{label}: clipboard HTML does not preserve blank paragraphs")
         messages.append(
             {
                 "label": label,
                 "count": count,
                 "limit": TG_LIMIT,
                 "html": generated,
+                "rich": rich,
                 "plain": plain,
                 "markdown": text,
             }
