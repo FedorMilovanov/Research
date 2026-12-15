@@ -3435,6 +3435,114 @@
     "С. 84: приведены результаты подсчётов Косгроува (41% мелизмов и 65% соответствия Pitch Height Rule); знаменатель и методика в оригинальной книге ещё не проверены."
    ],
    "limits": "Контекстуальный исследовательский источник, не критическое издание и не самостоятельная основа quote-safe. Снимки страниц не загрузились. Таблица нотных знаков и графика ритмических знаков в извлечённом представлении могут быть искажены; не выдавать извлечённые буквы за проверенные знаки папируса. Авторская статистика Косгроува известна через Кезен, а не перепроверена. Права на графику не очищены."
+  },
+  {
+   "id": "SRC-EUSEBIUS-HE-GRC-II17",
+   "title": "Eusebius, Historia ecclesiastica II.17.9,13,21–23, Greek text, BKV Université de Fribourg",
+   "url": "https://bkv.unifr.ch/en/works/cpg-3495/compare/kklisiastik-stora/34/the-church-history-of-eusebius",
+   "type": "Греческий текст с параллельным английским переводом; доступен индексированный контекст главы.",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "II.17.21–22: Евсевий сопоставляет описанные Филоном обычаи с современными ему христианскими бдениями; ἀκροτελεύτια — окончания гимнов, которые остальные поют вместе (συνεξηχοῦσιν), слушая одного ведущего."
+   ],
+   "limits": "Редакция греческого цифрового текста и критический аппарат не проверены; вывод по индексированным параграфам. Не свидетельство апостольской практики."
+  },
+  {
+   "id": "SRC-EUSEBIUS-HE-GRC-V28",
+   "title": "Eusebius, Historia ecclesiastica V.28.4–6, Greek text (Bibleox; parallel Verbum)",
+   "url": "https://bibleox.com/grc/grc/w/1%CE%95%CE%9A%CE%9A%CE%9B%CE%97%CE%A3%CE%99%CE%91%CE%A3%CE%A4%CE%99%CE%9A%CE%97%CE%A3_%CE%99%CE%A3%CE%A4%CE%9F%CE%A1%CE%99%CE%91%CE%A3-5/",
+   "type": "Индексированный греческий текст и контекст полемики против Артемона.",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "V.28.5: ψαλμοί и ᾠδαί, написанные верующими, прославляют Христа как Бога. Автор цитируемого сочинения не назван."
+   ],
+   "limits": "Редакция не установлена; не прочитан аппарат. Дополнительный локатор https://legeverbum.com/en/r/greek-patristic/eusebius5/28 . Не выводить конкретное богослужение или названия гимнов."
+  },
+  {
+   "id": "SRC-EUSEBIUS-HE-GRC-VII30",
+   "title": "Eusebius, Historia ecclesiastica VII.30.10, Dindorf 4:336, Sophia Scriptura",
+   "url": "https://www.sophiascriptura.com/fathers/eusebius-historia/7-30-1/",
+   "type": "Индексированный греческий текст цитируемого соборного письма.",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "VII.30.10: прекращение псалмов, обращённых к Иисусу Христу, под предлогом их новизны; обвинение в организации пения женщин в честь самого Павла в церкви на Пасху."
+   ],
+   "limits": "Это обвинительный документ, цитируемый Евсевием, не нейтральное описание. Издание Dindorf обозначено сайтом; печатный лист не проверен."
+  },
+  {
+   "id": "SRC-EUSEBIUS-HE-GRC-VII24",
+   "title": "Eusebius, Historia ecclesiastica VII.24.4, Greek text, BKV Université de Fribourg",
+   "url": "https://bkv.unifr.ch/fr/works/cpg-3495/compare/kklisiastik-stora/217/the-church-history-of-eusebius",
+   "type": "Индексированный греческий текст и контекст книги Дионисия О обетованиях.",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "VII.24.4: Дионисий хвалит Непоса за веру, труд, занятие Писанием и πολλὴ ψαλμῳδία, которой братья радуются доныне."
+   ],
+   "limits": "Фраза не устанавливает, что Непос именно сочинил новый небиблейский текст; ни одного произведения не названо. Редакция и аппарат не проверены."
+  },
+  {
+   "id": "SRC-PHOS-PHILO-ROYSE-2009",
+   "title": "James R. Royse (with Adam Kamesar), The Works of Philo, Cambridge Companion to Philo (2009), p. 52",
+   "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-philo/works-of-philo/DE1D7F0DC7CB82615E9F3B56D07A7100",
+   "type": "Научный справочник; библиография издателя и индексированный текст страницы 52 копии.",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Royse в 2009 характеризует признание авторства Филона и иудейского характера группы как научный консенсус, аргументируя рукописями, языком и стилем; историчность группы и степень идеализации остаются дискуссионными."
+   ],
+   "limits": "Страница прочитана по индексированному фрагменту https://www.academia.edu/96723506/The_Cambridge_Companion_to_Philo_Cambridge_University_Press . Монография целиком не прочитана; позиция датирована 2009 г."
+  },
+  {
+   "id": "SRC-PHOS-PHILO-TAYLOR-2003",
+   "title": "Joan E. Taylor, Jewish Women Philosophers of First-Century Alexandria: Philo’s ‘Therapeutae’ Reconsidered (Oxford, 2003), publisher abstracts",
+   "url": "https://academic.oup.com/book/6221",
+   "type": "Издательская аннотация книги и глав, не полный текст.",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Исследование помещает группу в контекст иудейской философии Александрии I века, различает терапевтов и ессеев; подчёркивает риторический характер описания и особую роль женщин."
+   ],
+   "limits": "Читались только аннотации книги и главы Identity: The Name ‘Therapeutae’ and the Essenes https://academic.oup.com/book/6221/chapter-abstract/149844495 . Не приписывать автору выводы непрочитанных глав."
   }
  ]
 }
