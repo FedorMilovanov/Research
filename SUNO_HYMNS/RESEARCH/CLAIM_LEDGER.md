@@ -789,19 +789,20 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-PHOS-CPDL, SRC-PHOS-PRAVENC · **HOLDs:** LOCATOR_HOLD
 **Limits / next action:** read in a community transcription; collate against a printed Horologion or Plank 2001 before quoting it as "the received text".
 
-### CLM-PHOS-BASIL-73 — earliest testimony
+### CLM-PHOS-BASIL-73 — Earliest testimony
 
-**Claim:** Basil, *De Spiritu Sancto* 29.73 (c. 375), says the author of the lamp-lighting thanksgiving cannot be named, that the people utter "the ancient form", and quotes "We praise Father, Son, and God's Holy Spirit"; the Hymn of Athenogenes is mentioned separately.
+**Claim:** De Spiritu Sancto 29.73 (c. 375): Basil describes ancient communal thanksgiving on receiving evening light; he does not know the author of its words. The Greek formula is αἰνοῦμεν Πατέρα καὶ Υἱὸν καὶ ἅγιον Πνεῦμα Θεοῦ. The following sentence introduces the hymn of Athenogenes as a further testimony, without identifying it with the lamp-lighting formula.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-PRAVENC · **HOLDs:** none
-**Limits / next action:** read in the NPNF English translation, Greek not collated. Establishes antiquity by c. 375, not a date of composition.
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-PRAVENC, SRC-PHOS-BASIL-DSS-GRC · **HOLDs:** none
+**Notes:** The ancient formula is closely parallel to the received Phos Hilaron, but αἰνοῦμεν differs from ὑμνοῦμεν and the end reads Πνεῦμα Θεοῦ rather than the received Πνεῦμα Θεόν.; W13: Greek checked in indexed digital presentations; NPNF remains a comparison, not a second independent witness.
 
-### CLM-PHOS-AUTHORSHIP — authorship
+### CLM-PHOS-AUTHORSHIP — Authorship
 
-**Claim:** the author is unknown; the ascriptions to Athenogenes and to Sophronius are not established — the first from a conflation of two testimonies in Basil, the second failing not because of P. Lond. 2037 (a 7th-century copy can carry a 7th-century hymn) but because Basil calls the thanksgiving ancient c. 375B (6th–7th c.).
+**Claim:** The author of the received Phos Hilaron is unknown. Basil names no author of the ancient lamp-lighting thanksgiving; he mentions Athenogenes separately, without making the attribution. The attribution to Sophronius is not established, and the catalogue date of Papyrus 2037 B (late 7th–early 8th century) cannot exclude him by itself. The ancient Trinitarian formula predates Sophronius, but authorship of the complete received text and possible later redaction remain unresolved.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PRAVENC, SRC-PHOS-BASIL-DSS · **HOLDs:** ARCHIVE_HOLD
-**Limits / next action:** the papyrus is known only through the encyclopaedia's report; see it in a catalogue.
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PRAVENC, SRC-PHOS-BASIL-DSS, SRC-PHOS-BASIL-DSS-GRC, SRC-PHOS-BL-PAP2037B-CATALOG · **HOLDs:** ARCHIVE_HOLD
+**Notes:** Owner-facing copy: anonymous; Athenogenes and Sophronius only as later attributions. W13 replaces the previously contradictory dating argument.
+**Limits / next action:** The full received hymn is not quoted by Basil; neither the papyrus nor its apparatus has been collated.
 
 ### CLM-PHOS-AC-CHECKED — the Apostolic Constitutions claim, read and dropped
 
@@ -810,12 +811,12 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** `VERIFIED_NEGATIVE` — looked for in a primary text and found not to be the case · **Sources:** SRC-PHOS-AC-ANF · **HOLDs:** none
 **Limits:** checked in English translation only; the Greek text of the Constitutions was not collated.
 
-### CLM-PHOS-OLDEST-SCOPE — what «oldest» may mean
+### CLM-PHOS-OLDEST-SCOPE — The scope of the word 'oldest'
 
-**Claim:** Phos Hilaron is the earliest non-scriptural Christian hymn whose complete text survives and which has been sung continuously to the present day. It is **not** the oldest by manuscript age or by date of composition.
+**Claim:** Phos Hilaron is one of the earliest known non-scriptural Christian hymns whose received complete text survives and which remains in liturgical use. An ancient lamp-lighting formula is attested by Basil c. 375. It is not demonstrably the oldest by composition or manuscript age; uninterrupted use in every intervening period and an absolute superlative have not been independently demonstrated.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-PRAVENC, SRC-PHOS-POXY, SRC-PHOS-ODES
-**Limits / next action:** older by manuscript — P.Oxy. XV 1786 (c. 250–300, notated, fragmentary), P. Bodmer XI (Odes of Solomon 11, 3rd–4th c.); older by composition — the Odes of Solomon (c. 70–125), the Naassene hymn in Hippolytus. The superlative may appear in copy only with the full qualifier (dossier § 3.6).
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-PRAVENC, SRC-PHOS-POXY, SRC-PHOS-ODES, SRC-PHOS-BASIL-DSS-GRC, SRC-PHOS-BL-PAP2037B-CATALOG · **HOLDs:** none
+**Limits / next action:** Do not use an absolute superlative or infer the date of the complete text from Basil or the two-line papyrus. Prior series wording retained in history, but narrower wording governs future copy.
 
 ### CLM-PHOS-NOT-ALEXANDRINUS — the Codex Alexandrinus claim, dropped
 
@@ -824,19 +825,19 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** `VERIFIED_NEGATIVE` — looked for in a primary text and found not to be the case · **Sources:** SRC-PHOS-BL-ALEX, SRC-PHOS-ODES-BOOK
 **Limits:** from the library's description and the standard list of odes; the codex was not examined page by page. The confusion is with the Gloria, which does have a 5th-century Alexandrian witness.
 
-### CLM-PHOS-BASIL-SCOPE — what Basil does and does not attest
+### CLM-PHOS-BASIL-SCOPE — What Basil does and does not attest
 
-**Claim:** Basil c. 375 attests the antiquity of the lamp-lighting thanksgiving and quotes its Trinitarian clause, but does not quote the six lines. The core is therefore attested by 375; the complete six-line text is first read in a papyrus of the 6th–7th century.
+**Claim:** Basil c. 375 attests an ancient lamp-lighting thanksgiving and its Trinitarian formula, not all six lines of the received hymn. British Library Papyrus 2037 B is a fragment of two incomplete lines, dated late 7th–early 8th century in the official catalogue. It cannot attest the complete six-line text. The earliest complete manuscript witness has not yet been established in this project.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-DSS
-**Limits / next action:** whether the six lines existed verbatim in 375 is not established and is not asserted.
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-BASIL-DSS-GRC, SRC-PHOS-BL-PAP2037B-CATALOG · **HOLDs:** none
+**Limits / next action:** The precise relationship between Basil’s formula and the received hymn requires textual history; no claim that the six lines existed verbatim in 375.; The fragment itself has not been inspected. The VI–VII century date in secondary literature is not silently reconciled with the catalogue.
 
-### CLM-PHOS-DATING-OPEN — date of composition
+### CLM-PHOS-DATING-OPEN — Date of composition
 
-**Claim:** the date of composition is unknown; the hymn is called ancient by Basil c. 375; the oldest physical witness in this record is P. Lond. 2037B.
+**Claim:** Composition date unknown. Basil c. 375 attests the ancient lamp-lighting formula; the oldest physical witness located in this project is the fragment P.Lond.Lit. 244 (Papyrus 2037 B), dated late 7th–early 8th century in the British Library catalogue, in contrast to VI–VII in secondary literature.
 
-**Review state:** RESEARCH_OPEN · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-PRAVENC · **HOLDs:** ARCHIVE_HOLD
-**Limits / next action:** the popular "200 AD or earlier" is unverified here and is not used.
+**Review state:** RESEARCH_OPEN · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-PRAVENC, SRC-PHOS-BASIL-DSS-GRC, SRC-PHOS-BL-PAP2037B-CATALOG, SRC-PHOS-HYMNARC-LAMPLIGHT · **HOLDs:** ARCHIVE_HOLD
+**Notes:** Catalogue identification verified W13; archive hold for the actual fragment/edition remains.; The popular '200 AD or earlier' date remains unverified.
 
 ### CLM-PHOS-RU-TRADITION — Russian translation history
 
@@ -2024,3 +2025,19 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PHILO-ROYSE-2009, SRC-PHOS-PHILO-TAYLOR-2003 · **Level:** series
 **Notes:** Граница: признание авторства не означает, что каждая описанная практика наблюдалась автором или что сообщество было историческим во всех деталях.; Не включать пение терапевтов в корпус доказанных христианских гимнов I века.
 **Limits:** Royse — фрагмент с. 52, Taylor — издательские аннотации, не полные книги. Не заявлять исчерпывающий обзор 2026 года.
+
+### CLM-PHOS-BASIL-LETTER207-PSALMODY — Ночное общинное пение у Василия, Ep. 207.3
+
+**Claim:** Василий защищает ночные собрания своей общины: после молитвы две группы поют попеременно; затем один начинает песнь, остальные отвечают; молитва чередуется с псалмодией, на рассвете все вместе возносят покаянный псалом. Он связывает практику с вниманием к словам Писания и сосредоточенностью сердца.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-LETTER207-GRC · **HOLDs:** none
+**Notes:** Связь с SING-003 и SING-004; это описание и аргумент автора, не новая нормативная заповедь.
+**Limits / next action:** Греческие и английские цифровые фрагменты, без колляции критического аппарата. Нельзя вывести конкретный напев, размер групп, пол певцов, всеобщность или тождество двух форм пения.
+
+### CLM-PHOS-BASIL-HOM-PS1-MELODY — Мелодия служит слову: Василий, беседа на Псалом 1, PG 29, 212–213
+
+**Claim:** Василий сравнивает соединение наставления Писания с мелодией с лекарством, поданным с мёдом. Он связывает псалмодию с запоминанием слов, миром, нравственным воздействием, единством общины; упоминает пение дома и на площади.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-HOM-PS1-GRC · **HOLDs:** none
+**Notes:** Историко-богословский материал для SING-006 и SING-007, не замена экзегезе.
+**Limits / next action:** Прочитаны индексированные фрагменты, не печатная страница и не критический аппарат. Не обосновывает конкретный современный стиль, инструментарий или обязательную форму исполнения.
