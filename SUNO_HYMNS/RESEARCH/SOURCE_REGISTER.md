@@ -1867,3 +1867,29 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - HOLDs: RIGHTS_HOLD
 - Supports: Аллилуйя и псалмы с ответом присутствующих на окончания; молитва среди псалмов и гимнов.
 - Limits / caveats: Не установлен способ исполнения ответа, конкретные псалмы, день и место; сверить Diercks 1956 / Evans 1953. Современная транскрипция: не объявлять quote-safe без отдельной проверки редакции и прав.
+
+## SRC-PHOS-OXY-WEST-1992 — M. L. West, Analecta Musica, V. The Christian Hymn from Oxyrhynchus: Greek Musik or Syriac? ZPE 92 (1992), pp. 47–54
+
+- URL: https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1992/092pdf/092001.pdf
+- Source role/type: Научная статья; электронный PDF издательского архива
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: С. 47–54: Уэст обосновывает греческие музыкальные и литературные параллели вместо необходимого сирийского происхождения.; С. 53: осмотрена страница с сопоставлениями нотных фраз гимна, Berlin Paean и P. Oslo 1413. Это редакторские транскрипции, не фотография папируса.
+- Limits / caveats: Прочитан доступный текст раздела V, визуально проверена с. 53; другие запрошенные снимки страниц не загрузились. Не выполнена самостоятельная колляция нот. Аргумент Уэста не исключает всякое влияние иных традиций. Права на печатные нотные примеры не установлены.
+
+## SRC-PHOS-OXY-BARKER-2013 — Don Barker, review of C. H. Cosgrove, The Classical Review 63.1 (2013), pp. 95–97, DOI 10.1017/S0009840X12002521
+
+- URL: https://researchers.mq.edu.au/en/publications/an-ancient-christian-hymn-with-musical-notation-papyrus-oxyrhynch/
+- Source role/type: Академическая рецензия; библиографическая запись Macquarie University и доступный текст рецензии
+- Evidence class: B1
+- Access state: FULL_OBJECT_VERIFIED
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: С. 96: Баркера беспокоит неразрешённый вопрос, одной или разными руками выполнены текст и музыкальные знаки; сам он склоняется к двум рукам.; С. 97: по пересказу Баркера Косгроув предполагает, что сохранившаяся запись — копия, и критикует исключительно евхаристическую локализацию Вольбергса.; С. 97: Баркер ставит вопрос о недостаточной самостоятельной палеографической проверке датировки Косгроувом.
+- Limits / caveats: Рецензия прочитана по текстовой копии https://www.academia.edu/52597866/Book_review_An_ancient_Christian_hymn_with_musical_notation_papyrus_oxyrhynchus_1786_text_and_commentary ; запись университета подтверждает страницы и DOI. Это вторичный пересказ главы 6, не прямое чтение монографии и не самостоятельная экспертиза папируса. Copyright Cambridge UP 2013, лицензия не указана.
