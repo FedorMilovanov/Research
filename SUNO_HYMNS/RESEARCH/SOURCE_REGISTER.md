@@ -2051,3 +2051,35 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Evidence class: C · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: Fig. 1 подписан как фрагмент Φῶς ἱλαρόν, British Library Papyrus 2037; фотография размещена с разрешения библиотеки. В обзоре дана более ранняя датировка VI–VII вв.; Библиографическая ссылка на A. Tripolitis, Vigiliae Christianae 24 (1970), pp. 189–196.
 - Limits: Фотография не осмотрена; разрешение владельца сайта не передаётся нашему проекту. Не использовать изображение в публичном продукте без отдельного разрешения. Обзор не является первичным свидетельством; сравнивать датировку с официальной записью BL.
+
+### SRC-PHOS-TRIPOLITIS-1970 — Antonia Tripolitis, Phos Hilaron: Ancient Hymn and Modern Enigma, Vigiliae Christianae 24.3 (1970), pp. 189–196
+
+- URL: https://doi.org/10.1163/157007270X00038
+- Source role/type: Научная статья; доступный OCR текстовой копии, с. 189–191
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: С. 189: Милн 1927, №244 (2037B), описал фрагмент двух строк; Сикутрис в Deutsche Literatur-Zeitung 49 (1928), col. 1508, идентифицировал гимн, но не дал реконструкции. Т. C. Skeat сверил для Триполитис спорные чтения.; С. 189–190: напечатан восстановленный текст с квадратными скобками, затем варианты чтений иных свидетелей; полный текст не является дипломатической транскрипцией папируса.
+- Limits: Прочитана выборка OCR https://www.scribd.com/document/744611508/Tripolitis-Phos-hilaron-Ancient-Hymn-and-Modern-Enigma-1970 ; греческие знаки OCR сильно искажены, снимок печатной страницы не проверен. Не цитировать OCR как дипломатический текст. Дата VI–VII в. передаёт Милна, не отменяет позднейшую датировку BL. Права на статью и фото не очищены.
+
+### SRC-PHOS-PINAKES-MS-WITNESSES — IRHT/CNRS Pinakes, Liturgica, Hymni, notices oeuvre 7303; Dumbarton Oaks MS 3 and Marciana gr. I.49
+
+- URL: https://pinakes.irht.cnrs.fr/notices/oeuvre/7303/
+- Source role/type: Официальный научный каталог рукописей, точные листы
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Dumbarton Oaks MS 3, 84v, около 1084 г.: заглавие ὕμνος λυχνικὸς ὁ κατὰ συνήθειαν, incipit Φῶς ἱλαρὸν ἁγίας δόξης, desinit διὸ ὁ κόσμος σὲ δοξάζει; указано издание Christ–Paranikas 1871, с. 40.; Marciana gr. I.49 (coll. 1213), 241v, XI век: Hymnus Phôs Hilaron.
+- Limits: Каталог прочитан; факсимиле листов не просмотрены, полный текст не коллирован. Инципит и десинит не удостоверяют отсутствие лакун или разночтений. Не отождествлять Marciana gr. I.49 с Marcianus 59 у Tripolitis без проверки сигнатур.
+
+### SRC-PHOS-DOAKS-MS3-CATALOG — Dumbarton Oaks, Psalter and New Testament, MS 3, official collection catalogue
+
+- URL: https://museum.doaks.org/objects-1/info/27038?page=35&query=Portfolios+%3D+%223671%22+and+Creation_Place2+%3D+%22Middle+Byzantine%22&sort=52
+- Source role/type: Официальная запись учреждения-хранителя
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Рукопись датируется 1084 г. по пасхальным таблицам; каталог указывает цифровое факсимиле.
+- Limits: Путь к факсимиле https://www.doaks.org/resources/manuscripts-in-the-byzantine-collection/psalter-and-new-testament не открылся в текущей сессии. Лист 84v не осмотрен. Права на фотографии отдельно.
+
+### SRC-PHOS-SINAI863-MATEOS-LOCATOR — J. Mateos, Un Horologion inédit de Saint-Sabas. Le Codex sinaïtique grec 863 (IXe siècle), Studi e testi 233 (1964), pp. 47–76 — bibliographic locator
+
+- URL: https://pinakes.irht.cnrs.fr/notices/bibliographie/V4RE8CF3/
+- Source role/type: Библиографическая запись Pinakes; сопоставлена с научной статьёй о найденной тетради
+- Evidence class: B1 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Sinai gr. 863, IX в., издан Матеосом в 1964 г.; исследование о найденной тетради отмечает важность издания для текста Φῶς ἱλαρόν.
+- Limits: Издание 47–76 не получено; статья Un fascicolo ritrovato dell’horologion Sinai gr. 863 доступна фрагментом https://www.academia.edu/2045507/Un_fascicolo_ritrovato_dell_horologion_Sinai_gr_863 ; Taft указывает pp. 56, 70–74 (https://azbyka.ru/otechnik/konfessii/liturgicheskij-leksikon/163). Не утверждать, что весь гимн на конкретном листе, до чтения издания. LOCATOR к изданию, не к листу гимна.
