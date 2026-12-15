@@ -2057,3 +2057,19 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PINAKES-MS-WITNESSES, SRC-PHOS-DOAKS-MS3-CATALOG, SRC-PHOS-SINAI863-MATEOS-LOCATOR · **HOLDs:** none
 **Notes:** Дата MS 3 подтверждается учреждением-хранителем по пасхальным таблицам. Sinai gr. 863 не объявлять древнейшим полным текстом без проверки.
 **Limits:** Каталожные описания и фрагмент научной статьи, не сами изображения листов. Непрерывность текста, варианты и возможные утраты не проверены.
+
+### CLM-PHOS-SINAI30-HYMN-LOCATOR — Φῶς ἱλαρόν в Sinai gr. 30
+
+**Claim:** Parpulov 2010, с. 101, локализует вечерний гимн с инципитом Φῶς ἱλαρόν на ff. 396r–v Псалтири Sinai gr. 30 IX века, между песнью Симеона и утренним гимном. LOC и Pinakes дают дополнительные каталожные ориентиры.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PARPULOV-2010-PSALTERS, SRC-PHOS-LOC-SINAI30, SRC-PHOS-PINAKES-SINAI30 · **HOLDs:** none
+**Notes:** Отдельный кандидат на ранний полный рукописный текст, не доказанное первенство.
+**Limits:** Целевые листы не прочитаны; полнота, дата конкретной записи и варианты не коллированы.
+
+### CLM-PHOS-DOAKS-DATE-SCOPE — Различие датировок Dumbarton Oaks MS 3
+
+**Claim:** Parpulov 2010, с. 101, датирует MS 3 1083 г., официальный каталог музея — около 1084 г. Обе датировки следует атрибутировать, не утверждая точный год написания гимна.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PARPULOV-2010-PSALTERS, SRC-PHOS-DOAKS-MS3-CATALOG · **HOLDs:** none
+**Notes:** Пасхальные таблицы и календарный пересчёт требуют отдельной сверки.
+**Limits:** Не выполнен самостоятельный пересчёт или чтение колофона.

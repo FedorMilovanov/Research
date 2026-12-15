@@ -4186,6 +4186,43 @@
     "Каталожные описания и фрагмент научной статьи, не сами изображения листов. Непрерывность текста, варианты и возможные утраты не проверены."
    ],
    "projectLevel": true
+  },
+  {
+   "id": "CLM-PHOS-SINAI30-HYMN-LOCATOR",
+   "topic": "Φῶς ἱλαρόν в Sinai gr. 30",
+   "claim": "Parpulov 2010, с. 101, локализует вечерний гимн с инципитом Φῶς ἱλαρόν на ff. 396r–v Псалтири Sinai gr. 30 IX века, между песнью Симеона и утренним гимном. LOC и Pinakes дают дополнительные каталожные ориентиры.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-PHOS-PARPULOV-2010-PSALTERS",
+    "SRC-PHOS-LOC-SINAI30",
+    "SRC-PHOS-PINAKES-SINAI30"
+   ],
+   "notes": [
+    "Отдельный кандидат на ранний полный рукописный текст, не доказанное первенство."
+   ],
+   "holds": [],
+   "limits": [
+    "Целевые листы не прочитаны; полнота, дата конкретной записи и варианты не коллированы."
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-PHOS-DOAKS-DATE-SCOPE",
+   "topic": "Различие датировок Dumbarton Oaks MS 3",
+   "claim": "Parpulov 2010, с. 101, датирует MS 3 1083 г., официальный каталог музея — около 1084 г. Обе датировки следует атрибутировать, не утверждая точный год написания гимна.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-PHOS-PARPULOV-2010-PSALTERS",
+    "SRC-PHOS-DOAKS-MS3-CATALOG"
+   ],
+   "notes": [
+    "Пасхальные таблицы и календарный пересчёт требуют отдельной сверки."
+   ],
+   "holds": [],
+   "limits": [
+    "Не выполнен самостоятельный пересчёт или чтение колофона."
+   ],
+   "projectLevel": true
   }
  ]
 }

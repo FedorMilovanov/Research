@@ -2083,3 +2083,43 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Evidence class: B1 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: Sinai gr. 863, IX в., издан Матеосом в 1964 г.; исследование о найденной тетради отмечает важность издания для текста Φῶς ἱλαρόν.
 - Limits: Издание 47–76 не получено; статья Un fascicolo ritrovato dell’horologion Sinai gr. 863 доступна фрагментом https://www.academia.edu/2045507/Un_fascicolo_ritrovato_dell_horologion_Sinai_gr_863 ; Taft указывает pp. 56, 70–74 (https://azbyka.ru/otechnik/konfessii/liturgicheskij-leksikon/163). Не утверждать, что весь гимн на конкретном листе, до чтения издания. LOCATOR к изданию, не к листу гимна.
+
+### SRC-PHOS-PARPULOV-2010-PSALTERS — Georgi R. Parpulov, Psalters and Personal Piety in Byzantium, The Old Testament in Byzantium (2010), pp. 77–105, esp. 101–103
+
+- URL: https://www.academia.edu/1489609/Psalters_and_Personal_Piety_in_Byzantium
+- Source role/type: Научное описание состава рукописей
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: С. 101: Sinai gr. 30, ff. 396r–v: вечерний гимн с инципитом Φῶς ἱλαρόν, после песни Симеона и перед утренним гимном.; В том же описании Dumbarton Oaks MS 3 датирован 1083 г.; музей указывает около 1084 г.
+- Limits: Проверен текст описания, не снимки листов. Инципит и границы не дают полного текста и разночтений.
+
+### SRC-PHOS-LOC-SINAI30 — Library of Congress, Greek Manuscripts 30. Psalter
+
+- URL: https://www.loc.gov/item/0027107735A-ms/
+- Source role/type: Официальная каталожная запись цифровой коллекции микрофильмов
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Индексированная запись подтверждает существование цифрового объекта Sinai gr. 30.
+- Limits: Прямое открытие LOC не удалось; зеркало https://loc.getarchive.net/media/greek-manuscripts-30-psalter-e06b6e содержит кадр без проверенного номера листа. Не считать целевые листы прочитанными; права отдельно.
+
+### SRC-PHOS-PINAKES-SINAI30 — Pinakes, Sinai gr. 30, notice 58405
+
+- URL: https://pinakes-dev.irht.cnrs.fr/notices/cote/58405/
+- Source role/type: Индексированная запись научного каталога
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Псалтирь IX века, ff. 56–403v по записи; Kamil 30.
+- Limits: Прямое открытие записи не удалось; точные листы гимна установлены по Parpulov 2010, не по этому каталогу.
+
+### SRC-PHOS-PARENTI-2009-SINAI863 — Stefano Parenti, Un fascicolo ritrovato dell’horologion Sinai gr. 863 (IX secolo), OCP 75 (2009), 343–358
+
+- URL: https://www.academia.edu/2045507/Un_fascicolo_ritrovato_dell_horologion_Sinai_gr_863
+- Source role/type: Научная статья, релевантные фрагменты
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Основной кодекс отнесён к первой половине IX века; издание Mateos 1964 значимо для истории текста гимна.
+- Limits: Не заменяет чтение Mateos pp. 56, 70–74 и целевых листов. Новая тетрадь не удостоверяет полноту вечернего гимна.
+
+### SRC-PHOS-PARPULOV-2023-HOROLOGION — Georgi Parpulov, A New Fragment from the Horologion of Mar Saba, The Byzantine Review 5 (2023), pp. 1–7
+
+- URL: https://doi.org/10.17879/byzrev-2023-5160
+- Source role/type: Научная статья, текстовая публикация
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Дополнительная тетрадь Sinai New Finds Greek MF 33 отнесена к Sinai gr. 863 по кодикологии и почерку.
+- Limits: Текст статьи доступен также https://www.academia.edu/108811028/A_New_Fragment_from_the_Horologion_of_Mar_Saba . Не утверждать наличие нового текста вечернего гимна; снимки не коллированы.
