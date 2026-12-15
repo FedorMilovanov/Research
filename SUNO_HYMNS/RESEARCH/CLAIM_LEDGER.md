@@ -2073,3 +2073,27 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PARPULOV-2010-PSALTERS, SRC-PHOS-DOAKS-MS3-CATALOG · **HOLDs:** none
 **Notes:** Пасхальные таблицы и календарный пересчёт требуют отдельной сверки.
 **Limits:** Не выполнен самостоятельный пересчёт или чтение колофона.
+
+### CLM-PHOS-SINAI863-FRAGMENTS-SCOPE — Новые фрагменты Часослова Sinai gr. 863 и предел их доказательности
+
+**Claim:** Parenti 2009 и Parpulov 2023 исследуют дополнительные части раннего Часослова Sinai gr. 863. Они уточняют состав и кодикологию рукописи, но описанные ночные службы сами по себе не подтверждают полный текст вечернего гимна.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PARENTI-2009-SINAI863, SRC-PHOS-PARPULOV-2023-HOROLOGION, SRC-PHOS-SINAI863-MATEOS-LOCATOR · **HOLDs:** none
+**Notes:** Не смешивать идентификаторы тетрадей и не приписывать вечерний текст вновь найденным ночным псалмам.
+**Limits:** Mateos 1964 и целевой лист не прочитаны; изображения тетрадей не коллированы.
+
+### CLM-PHOS-PAP2037B-VISUAL-SCOPE — Визуальная проверка фотографии Papyrus 2037 B
+
+**Claim:** Опубликованное изображение подтверждает две повреждённые строки. Во второй строке различимы элементы последовательности ἰδόντες φῶς ἑσπερινόν. Полный текст гимна на фотографии отсутствует.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PAP2037B-PHOTO, SRC-PHOS-BL-PAP2037B-CATALOG, SRC-PHOS-TRIPOLITIS-1970 · **HOLDs:** RIGHTS_HOLD
+**Notes:** Не считать нормализованную греческую последовательность дипломатической транскрипцией всех видимых букв.
+**Limits:** Фотография осмотрена, не физический предмет; лакуны, палеография и точные чтения не аттестованы.
+
+### CLM-PHOS-PRINTED-VARIANT-LEADS — Предварительное сопоставление ранней печати и цифровой транскрипции
+
+**Claim:** Репродукция Ussher 1647, pp. 43–44, содержит латинские Spiritum Dei и sanctis vocibus. Цифровая транскрипция, заявленная как Routh 1846, p. 515, даёт четыре разночтения с принятой редакцией: τοῦ ἡλίου δύσιν, Πνεῦμα Θεοῦ, Ἄξιος εἶ, φωναῖς ὁσίαις. Они требуют проверки печатного оригинала.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-PHOS-USSHER-1647-PRINT, SRC-PHOS-ROUTH-1846-TRANSCRIPTION · **HOLDs:** RIGHTS_HOLD
+**Notes:** Латинское чтение проверено визуально; цифровой греческий текст не является критическим изданием.
+**Limits:** Не переносить автоматически в утверждённый перевод; не выводить древность конкретного чтения или родство рукописей.

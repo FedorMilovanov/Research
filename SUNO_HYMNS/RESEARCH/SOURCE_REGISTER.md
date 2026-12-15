@@ -2123,3 +2123,27 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: Дополнительная тетрадь Sinai New Finds Greek MF 33 отнесена к Sinai gr. 863 по кодикологии и почерку.
 - Limits: Текст статьи доступен также https://www.academia.edu/108811028/A_New_Fragment_from_the_Horologion_of_Mar_Saba . Не утверждать наличие нового текста вечернего гимна; снимки не коллированы.
+
+### SRC-PHOS-PAP2037B-PHOTO — British Library Papyrus 2037 B, photograph reproduced by Chris Fenner, Hymnology Archive, fig. 1
+
+- URL: https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1532023070575-CET5G8YYIXVXGLMIFY7W/PhosHilaron-BL.jpg
+- Source role/type: Опубликованная фотография фрагмента, визуально осмотрена
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Две повреждённые строки, утраченные края; во второй различима последовательность, соответствующая словам ἰδόντες φῶς ἑσπερινόν (без утверждения сохранности всех букв).
+- Limits: Фото осмотрено, не оригинал; точные границы лакун и букв требуют сопоставления с Tripolitis. Подпись https://www.hymnologyarchive.com/lamplighting-hymn указывает разрешение библиотеки для этой публикации, не для GB. Не копировать в Product.
+
+### SRC-PHOS-USSHER-1647-PRINT — James Ussher, De Romanae Ecclesiae symbolo apostolico vetere (London 1647), pp. 43–44, composite reproduction
+
+- URL: https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1532023471775-3KI0FYXYII0A05G3URSL/PhosHilaron-RmEcc1647.jpg
+- Source role/type: Визуально осмотренная репродукция греческого текста и латинского перевода
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Напечатан связный вечерний гимн с латинским переводом; в латинском тексте Spiritum Dei и sanctis vocibus.; На полях обозначены варианты; издание не заменяет проверку рукописей.
+- Limits: Осмотрен композит Hymnology Archive, не вся книга. Заявление об абсолютном первенстве печати требует самостоятельной проверки. Wikimedia Commons содержит отдельный скан издания с Public Domain Mark; право на конкретный композит не установлено.
+
+### SRC-PHOS-ROUTH-1846-TRANSCRIPTION — Martin Joseph Routh, Reliquiae sacrae, 2nd ed., vol. 3 (1846), p. 515, digital transcription via Sophia Scriptura
+
+- URL: https://www.sophiascriptura.com/fathers/hymnus-vespertinus/1/
+- Source role/type: Цифровая транскрипция, AI-assisted presentation; предварительный свидетель
+- Evidence class: C · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Цифровая греческая строка имеет τοῦ ἡλίου δύσιν, Πνεῦμα Θεοῦ, Ἄξιος εἶ, φωναῖς ὁσίαις в отличие от принятого текста §5.
+- Limits: Сайт прямо указывает генеративное происхождение перевода и отсутствие аппарата. Примечание на сайте не вполне согласуется с собственной транскрипцией фразы о закате. Печатный оригинал p. 515 не прочитан; не аттестовать чтения как точный текст Раута, не выводить дату вариантов.
