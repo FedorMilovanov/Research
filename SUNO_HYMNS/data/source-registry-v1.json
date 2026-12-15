@@ -2477,7 +2477,8 @@
     "**Строка 5:** «the scanty vestiges well suit μόνῳ, but δ[ωτ]ῆ[ρι] is highly doubtful»; «In the preceding lacuna the musical notes indicate a loss of seven syllables»",
     "**Литургическая параллель от первых издателей** (к строке 5): одиннадцатая молитва греческой утрени, Εὐχολόγιον τὸ μέγα — «ὅτι σε αἰνοῦσι πᾶσαι αἱ Δυνάμεις τῶν οὐρανῶν καὶ σοὶ τὴν δόξαν ἀναπέμπομεν τῷ Πατρὶ καὶ τῷ Υἱῷ καὶ τῷ ἁγίῳ Πνεύματι νῦν καὶ ἀεὶ …»",
     "«A transcription in modern notation has been kindly supplied by Professor H. Stuart Jones» — транскрипция в современной нотации выполнена в самом издании 1922 г.",
-    "Формулировка статуса: «by far the most ancient piece of Church music extant, and may be placed among the earliest written relics of Christianity»"
+    "Формулировка статуса: «by far the most ancient piece of Church music extant, and may be placed among the earliest written relics of Christianity»",
+    "Предисловие тома XV, цифровая страница 11 PDF Commons: №1786 и №1793 приобретены Гренфеллом покупкой в Оксиринхе зимой 1919–1920 гг. (индексированный текст скана; совпадает с текстом превью Biblia). Дата первоначального обнаружения не установлена."
    ],
    "limits": "Прочитан OCR-текст скана (tesseract, grc+eng), а не напечатанная страница: английский читается уверенно, греческий с искажениями, строка музыкальных знаков не распознана вовсе — восемь уверенно читаемых нот я по этой выдаче перечислить не могу. Расхождения с Cosgrove 2011 записаны по двум изданиям, а не по папирусу. Пластина I (P. Oxy. 15 pl. I) не видена."
   },
@@ -3372,6 +3373,44 @@
     "С. 97: Баркер ставит вопрос о недостаточной самостоятельной палеографической проверке датировки Косгроувом."
    ],
    "limits": "Рецензия прочитана по текстовой копии https://www.academia.edu/52597866/Book_review_An_ancient_Christian_hymn_with_musical_notation_papyrus_oxyrhynchus_1786_text_and_commentary ; запись университета подтверждает страницы и DOI. Это вторичный пересказ главы 6, не прямое чтение монографии и не самостоятельная экспертиза папируса. Copyright Cambridge UP 2013, лицензия не указана."
+  },
+  {
+   "id": "SRC-PHOS-OXY-HAGEL-2016",
+   "title": "Stefan Hagel, ‘Leading Notes’ in Ancient Near Eastern and Greek Music and Their Relation to Instrument Design, Studien zur Musikarchäologie X (2016), p. 138",
+   "url": "https://homepage.univie.ac.at/stefan.hagel/litoa/Hagel2016a.pdf",
+   "type": "Научная статья, электронный авторский PDF; прочитан контекст на с. 137–139, скриншот с. 138 недоступен",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PERMISSION_REQUIRED",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "С. 138, DAGM 59: Hagel сопоставляет два сходных окончания в строках 2 и 5 и обозначает их Hypolydian.",
+    "Автор предполагает исполнение с лирой; это его историко-музыкальная гипотеза, не зафиксированный папирусом инструментарий."
+   ],
+   "limits": "Нотный пример в текстовом слое PDF отсутствует; снимок страницы не загрузился. Не заявляется транскрипция отдельных знаков. Издательская страница содержит all rights reserved; нотный пример не копировать без разрешения."
+  },
+  {
+   "id": "SRC-PHOS-OXY-OXFORD-RECITAL",
+   "title": "Ancient Music at Oxford, A Recital of Reconstructed and Reimagined Ancient Greek Music, programme notes, Trinitarian Hymn POxy. 1786",
+   "url": "https://ancientmusicoxford.site.ox.ac.uk/programme-notes",
+   "type": "Официальная программа современного исполнения, прочитана 2026-12-15",
+   "evidenceClass": "A2",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Организаторы прямо обозначают дополнения Стефана Хагеля и сопровождение хора на кифаре.",
+    "Памятник датируется концом III или возможным началом IV века в программе."
+   ],
+   "limits": "Первичное свидетельство только о современной программе, не о древнем звучании. Запись концерта не прослушана, партитура не приобретена, права не очищены."
   }
  ]
 }
