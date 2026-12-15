@@ -18,7 +18,7 @@
 | `ARCHIVE_HOLD` | 17 | 29 |
 | `LOCATOR_HOLD` | 31 | 15 |
 | `EVIDENCE_HOLD` | 4 | 11 |
-| `RIGHTS_HOLD` | 138 | 43 |
+| `RIGHTS_HOLD` | 140 | 43 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -287,6 +287,8 @@
 - `SRC-L-HERT-I-1673-34` — I. Hert-sterckte in Jehova, Op 1 Sam. 30:6 — critical-edition item 34  
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-L-SCHEPSELEN-51` — Schepselen niet en Jesus al — critical-edition item 51  
+  доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
+- `SRC-PHOS-OXY-HAGEL-2016` — Stefan Hagel, ‘Leading Notes’ in Ancient Near Eastern and Greek Music and Their Relation to Instrument Design, Studien zur Musikarchäologie X (2016), p. 138  
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-PHOS-SHOEMAKER-2008-KOLLYRIDIANS` — Stephen J. Shoemaker, «Epiphanius of Salamis, the Kollyridians, and the Early Dormition Narratives: The Cult of the Virgin in the Fourth Century», Journal of Early Christian Studies 16.3 (2008): 371–401, DOI 10.1353/earl.0.0185 — аннотация прочитана, полный текст за пейволлом  
   доступ: `LINK_ONLY`, права: `PERMISSION_REQUIRED`
