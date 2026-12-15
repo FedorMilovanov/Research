@@ -2097,3 +2097,19 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-PHOS-USSHER-1647-PRINT, SRC-PHOS-ROUTH-1846-TRANSCRIPTION · **HOLDs:** RIGHTS_HOLD
 **Notes:** Латинское чтение проверено визуально; цифровой греческий текст не является критическим изданием.
 **Limits:** Не переносить автоматически в утверждённый перевод; не выводить древность конкретного чтения или родство рукописей.
+
+### CLM-PHOS-ROUTH-LATIN-VARIANTS-SCOPE — Независимая проверка смысла вариантов по латинскому тексту Раута
+
+**Claim:** OCR исторического издания Routh 1846, III, p. 515, даёт Spiritum Dei, Dignus es и sanctis vocibus. Это подтверждает смысл трёх вариантов, найденных в современной цифровой транскрипции (Πνεῦμα Θεοῦ, Ἄξιος εἶ, φωναῖς ὁσίαις), но не точное греческое чтение.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-ROUTH-1846-PRINT-OCR, SRC-PHOS-ROUTH-1846-TRANSCRIPTION, SRC-PHOS-USSHER-1647-PRINT · **HOLDs:** none
+**Notes:** Латинское ad solis occasum не позволяет различить положение артикля в греческом; этот вариант остаётся непроверенным.
+**Limits:** Сверка на уровне смысла, не независимые рукописные свидетели. Не менять принятую редакцию или русский перевод.
+
+### CLM-PHOS-ROUTH-DATING-HISTORY — Аргумент Раута о древности гимна и атрибуция Софронию
+
+**Claim:** Routh 1846, III, pp. 515–519, предлагает датировку II–III вв. на основании свидетельства Василия и сравнения с Афиногеном; приводит аргументацию Thomas Smith 1686 против атрибуции Софронию. Это история редакторской интерпретации, не независимое датированное свидетельство полного гимна.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-ROUTH-1846-PRINT-OCR · **HOLDs:** none
+**Notes:** Smith цитируется через Routh; оригинал Miscellanea p. 151 отдельно не проверен. Не переносить уверенность редактора на современную текстологическую аттестацию.
+**Limits:** Прочитаны релевантные латинские фрагменты OCR; страницы визуально не проверены.

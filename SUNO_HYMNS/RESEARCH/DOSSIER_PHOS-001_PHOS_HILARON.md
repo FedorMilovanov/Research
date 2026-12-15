@@ -357,3 +357,25 @@ Parpulov 2010, с. 101, повторно проверен по [тексту г�
 
 ### 14.3. CI W16 — устранение выявленного дефекта
 Run 49645680118, job 152904364436: три другие проверки PASS, SUNO hymns registry FAIL из-за двух зарегистрированных, но не связанных с формальным тезисом источников SRC-PHOS-PARENTI-2009-SINAI863 и SRC-PHOS-PARPULOV-2023-HOROLOGION. Добавлен ограниченный по доказательности тезис CLM-PHOS-SINAI863-FRAGMENTS-SCOPE, связывающий оба источника по их действительному содержанию. Валидатор не изменён. Новые тезисы и источники W17 синхронизированы с Markdown и JSON. Новый CI необходим. Перевод, название, промпты, production и GB Product не изменены.
+
+## 15. W18 — исторический печатный текст Раута: границы проверки (2026-12-16)
+
+W17 HEAD 6543d0f401b9f40d8d9902ed23040895a1bc1b44 — четыре проверки CI завершились SUCCESS, включая SUNO hymns registry run 49651800592. Исправление W16 сертифицировано. PR остаётся Draft; это не редакционная приёмка.
+
+### 15.1. Routh 1846, III, pp. 515–520
+Получен [текстовый слой оцифровки University of Toronto](https://www.scribd.com/document/67132984/Routh-Reliquiae-sacrae-sive-auctorum-fere-jam-perditorum-secundi-tertiique-saeculi-post-Christum-natum-quae-supersunt-1846-Volume-3). Содержание тома локализует Hymnus vespertinus на p. 515 и Annotationes на pp. 516–520. Прочитаны латинский перевод и релевантные примечания, не изображения страниц. Греческий OCR не пригоден для точной транскрипции.
+
+| Вариант W17 | Латинский текст p. 515 | Результат |
+|---|---|---|
+| Πνεῦμα Θεοῦ | Spiritum Dei | смысл подтверждён |
+| Ἄξιος εἶ | Dignus es | смысл подтверждён |
+| φωναῖς ὁσίαις | sanctis vocibus | смысл подтверждён |
+| τοῦ ἡλίου δύσιν | ad solis occasum | артикль не различим по переводу |
+
+Латинский текст не даёт точной греческой графики или синтаксиса; это не независимый рукописный свидетель. Sophia Scriptura по-прежнему предварительный цифровой текст. Не переносить варианты в утверждённую рабочую редакцию.
+
+### 15.2. История редакторской аргументации
+Заголовок p. 515 относит гимн ко II или III веку. В pp. 516–517 Routh приводит Thomas Smith, Miscellanea (1686), p. 151; Smith возражает против атрибуции Софронию и различает гимн, вечерний псалом и молитву Apostolic Constitutions. На pp. 517–519 Routh объясняет включение гимна свидетельством Basil, De Spiritu Sancto 29, и аргументирует возможную древность относительно Афиногена. Не выдавать это за установленный terminus ante quem для полного текста. Исторический аргумент редактора не снимает неопределённость авторства и датировки. Оригинал Smith не прочитан.
+
+### 15.3. Альтернативные пути к печатным свидетелям
+Routh: два экземпляра в Google Books/Play, IDs D2kXAAAAIAAJ и w_cUAAAAQAAJ; обе записи соответствуют тому III 1846 г., но открытие p. 515 не удалось. Christ–Paranikas 1871: [Internet Archive, anthologiagraeca00chri](https://archive.org/details/anthologiagraeca00chri), экземпляр Robarts, Toronto, 426 кадров; [Theological Commons](https://commons.ptsem.edu/id/anthologiagraeca00chri), No Known Copyright; [University of Crete](https://anemi.lib.uoc.gr/metadata/e/d/4/metadata-1570448642-166920-13544.tkl), идентификатор 000181557. PDF и целевой кадр p. 40 не открылись, визуальная проверка не выполнена. Не повышать статус до FULL_OBJECT_VERIFIED. В следующей колляции проверить печатные pp. 515–520 и p. 40, затем Sinai gr. 30 и Mateos. Никаких изменений перевода, production, GB Product, прав или ARCHIVE_HOLD.

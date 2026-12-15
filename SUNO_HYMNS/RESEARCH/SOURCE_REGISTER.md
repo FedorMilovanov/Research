@@ -2147,3 +2147,11 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Evidence class: C · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: Цифровая греческая строка имеет τοῦ ἡλίου δύσιν, Πνεῦμα Θεοῦ, Ἄξιος εἶ, φωναῖς ὁσίαις в отличие от принятого текста §5.
 - Limits: Сайт прямо указывает генеративное происхождение перевода и отсутствие аппарата. Примечание на сайте не вполне согласуется с собственной транскрипцией фразы о закате. Печатный оригинал p. 515 не прочитан; не аттестовать чтения как точный текст Раута, не выводить дату вариантов.
+
+### SRC-PHOS-ROUTH-1846-PRINT-OCR — M. J. Routh, Reliquiae sacrae, editio altera, vol. III (Oxford, 1846), pp. 515–520, OCR of University of Toronto digitization
+
+- URL: https://www.scribd.com/document/67132984/Routh-Reliquiae-sacrae-sive-auctorum-fere-jam-perditorum-secundi-tertiique-saeculi-post-Christum-natum-quae-supersunt-1846-Volume-3
+- Source role/type: Историческое печатное издание, прочитанный текстовый слой, не визуальная страница
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: С. 515: латинский перевод содержит Spiritum Dei, Dignus es, sanctis vocibus; заголовок датирует сочинение II или III веком.; С. 516–517: цитируется Thomas Smith, Miscellanea (1686), p. 151; отрицается атрибуция Софронию и различаются вечерний гимн, вечерний псалом и молитва в Апостольских постановлениях.; С. 517–519: Роут основывает включение гимна на Василии и предполагает, что гимн не позднее Афиногена; это аргумент редактора, а не независимая рукописная датировка.
+- Limits: Латинский OCR читаем, греческий сильно повреждён. Не считать точные греческие варианты, страницу или аппарат визуально коллированными. Два дополнительных экземпляра локализованы https://play.google.com/store/books/details?id=D2kXAAAAIAAJ и https://play.google.com/store/books/details?id=w_cUAAAAQAAJ ; доступ к p. 515 через Google Books не получен. Исторический печатный текст не равнозначен рукописи; права на конкретное цифровое представление отдельно.
