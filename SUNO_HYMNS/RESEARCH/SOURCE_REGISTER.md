@@ -706,12 +706,13 @@ The nine entries below were added after reading the 1676 printing directly, the 
 
 The Greek lane is registered in the same file as the Dutch one because it is the same project and the same evidence policy. The eleven records below support the Φῶς ἱλαρόν dossier; their full field set lives in `../data/source-registry-v1.json`.
 
-### SRC-PHOS-PRAVENC — «Свете тихий», Православная энциклопедия, т. 62, с. 54–55
+### SRC-PHOS-PRAVENC — «Свете тихий» — Православная энциклопедия, т. 62, с. 54–55 (свящ. Михаил Желтов)
 
 - URL: https://www.pravenc.ru/text/2662040.html
+- Source role/type: Scholarly encyclopaedia article on the hymn, its rite position, transmission and bibliography
 - Evidence class: B1 · Access: FULL_OBJECT_VERIFIED · Locator: EXACT_LOCATOR_VERIFIED · Rights: PERMISSION_REQUIRED · Publication: REFERENCE · HOLDs: RIGHTS_HOLD, ARCHIVE_HOLD
-- Supports: the hymn's fixed place in all post-iconoclast Byzantine monastic Vespers and its absence from the Hagia Sophia rite; its presence in the earliest Palestinian Horologia; the Sophronius ascription and why it is probably wrong (P. Lond. 2037B, 6th–7th c.); Basil, *De Spiritu Sancto* 73, as the earliest testimony, with the Trinitarian formula; the Athenogenes conflation; the three-part structure; the Φῶς ἀγαθόν parallel in Varro.
-- Limits: a secondary encyclopaedia article, not an edition. It does **not** ascribe the hymn to the *Apostolic Constitutions* — which is why that claim is under `EVIDENCE_HOLD`.
+- Supports: The hymn is a fixed part of Vespers in all post-iconoclast Byzantine monastic Typika and is not omitted even at Pascha, while the Hagia Sophia cathedral rite did not have it; It stands in the earliest Palestinian Horologia; many manuscripts and editions, including the modern Russian Horologion, ascribe it to Sophronius of Jerusalem; The attribution to Sophronius is probably wrong because the hymn already appears in a 6th–7th century papyrus, P. Lond. 2037B (Tripolitis 1970); Basil, De Spiritu Sancto 73, is understood by ancient and modern authors alike as referring to this hymn, and quotes the Trinitarian formula 'We praise Father and Son and the Holy Spirit of God'; The attribution to Athenogenes arose from conflating two distinct testimonies in Basil; The hymn falls into three parts: Christological, Trinitarian, and Christological again; The opening has a parallel in the ancient acclamation Φῶς ἀγαθόν before a lamp (Varro, De lingua Latina VI 4), a derivation some scholars reject
+- Limits: A secondary encyclopaedia article, not a critical edition: it reports the papyrus and the manuscript position without printing an apparatus; It does NOT ascribe the hymn to the Apostolic Constitutions; the widespread 'first recorded in the Apostolic Constitutions VIII.35' is therefore not supported by the source read here and is held open; The papyrus itself was not seen; only the article's report of it; W13: официальный каталог BL Papyrus 2037 B (P.Lond.Lit. 244, TM 65200, LDAB 6442) датирует фрагмент концом VII — началом VIII века; две фрагментарные строки. Более ранняя дата и вывод об авторстве Софрония здесь — позиция энциклопедии, не актуальная независимая проверка. См. SRC-PHOS-BL-PAP2037B-CATALOG.
 
 ### SRC-PHOS-BASIL-DSS — Basil of Caesarea, *De Spiritu Sancto* 29.73
 
@@ -2010,3 +2011,43 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - HOLDs: RIGHTS_HOLD
 - Supports: Исследование помещает группу в контекст иудейской философии Александрии I века, различает терапевтов и ессеев; подчёркивает риторический характер описания и особую роль женщин.
 - Limits / caveats: Читались только аннотации книги и главы Identity: The Name ‘Therapeutae’ and the Essenes https://academic.oup.com/book/6221/chapter-abstract/149844495 . Не приписывать автору выводы непрочитанных глав.
+
+### SRC-PHOS-BASIL-DSS-GRC — Basil, De Spiritu Sancto 29.73 — Greek text, Catholic Library, parallel English; Sophia Scriptura
+
+- URL: https://catholiclibrary.org/library/view?chunk.id=00000102&docId=%2FSynchronized-EN%2FBasilofCaesarea.DeSpirituSancto.en.html
+- Source role/type: Индексированный греческий текст с параллельным английским переводом
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Василий сообщает о неизвестном авторе светильничного благодарения и древней формуле народа: αἰνοῦμεν Πατέρα καὶ Υἱὸν καὶ ἅγιον Πνεῦμα Θεοῦ.; Следующее предложение упоминает гимн Афиногена как дополнительное свидетельство; тождество двух песнопений не установлено.
+- Limits: Прямое открытие Catholic Library не удалось; фрагмент доступен в индексированном тексте и подтверждается https://www.sophiascriptura.com/fathers/basil-spiritu-sancto/27-65/ . Не проверены критический аппарат и точная редакция; не доказано существование полного текста современного гимна в IV веке.
+
+### SRC-PHOS-BASIL-LETTER207-GRC — Basil, Epistula 207.3, Ad clericos Neocaesarienses (traditionally 375) — Greek and NPNF
+
+- URL: https://falsafa.ai/works/basil-of-caesarea-letters-31f35e/207-letter-207/original/
+- Source role/type: Индексированный греческий текст, сопоставлен с NPNF
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Ночное собрание для молитвы и исповедания, разделение на две группы, попеременная псалмодия (ἀντιψάλλουσιν ἀλλήλοις), затем ведущий и отвечающие, молитвы между псалмами, общий покаянный псалом на рассвете.; Василий защищает эти обычаи от критиков, ссылаясь на практики церквей других областей.
+- Limits: Сопоставление с https://www.newadvent.org/fathers/3202207.htm ; редакции греческого текста и аппарат не проверены. Универсальность — аргумент Василия в полемическом письме, не независимая перепись церквей. Мелодия и число певцов не известны.
+
+### SRC-PHOS-BASIL-HOM-PS1-GRC — Basil, Homilia in Psalmum primum, PG 29, 212–213 — Greek text and parallel English
+
+- URL: https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FBasilius_Caesariensis__Homiliae_super_Psalmos.en.html
+- Source role/type: Индексированный текст гомилии, параллельный перевод
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Мелодия помогает принять и запомнить содержание Писания; образ лекарства с мёдом. Василий говорит о пении псалмов дома и на площади и о его миротворческом, нравственном и общинном значении.
+- Limits: Сопоставлено с https://www.mignereadingroom.org/PG/29/in_psalmum_1/ и https://legeverbum.com/en/r/greek-patristic/pt-basil-psalmos/1 ; прямое открытие не удалось, не сверена печатная колонка или аппарат. Это богословская аргументация автора, не доказательство конкретного музыкального стиля.
+
+### SRC-PHOS-BL-PAP2037B-CATALOG — British Library, Papyrus 2037 B = P.Lond.Lit. 244; TM 65200; LDAB 6442, official catalogue
+
+- URL: https://searcharchives.bl.uk/catalog/040-002105404
+- Source role/type: Официальная каталожная запись фонда, индексированное описание части B
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Часть B — фрагмент вечернего гимна, конец VII — начало VIII века по каталогу; две фрагментарные строки, утрачены все поля, на обороте остатки протокола.; Номера: P.Lond.Lit. 244, TM 65200, LDAB 6442; Milne 1927 №244, Van Haelst 1976 №942, Tripolitis 1970, pp. 189–196.
+- Limits: Официальный каталог доступен в индексированном описании, прямое открытие записи не удалось; https://searcharchives.bl.uk/?q=040-002105404&sort=hierarchy подтверждает описание и недоступность изображений. Сам фрагмент не прочитан; это не полный шестистрочный текст. Датировка расходится с VI–VII вв. во вторичной литературе; не выдавать датировку каталога за собственную палеографическую экспертизу.
+
+### SRC-PHOS-HYMNARC-LAMPLIGHT — Chris Fenner, Lamplighting Hymn, Hymnology Archive (2018; rev. 2025-11-06), Fig. 1
+
+- URL: https://www.hymnologyarchive.com/lamplighting-hymn
+- Source role/type: Индексированный обзор и указатель фотографии
+- Evidence class: C · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Fig. 1 подписан как фрагмент Φῶς ἱλαρόν, British Library Papyrus 2037; фотография размещена с разрешения библиотеки. В обзоре дана более ранняя датировка VI–VII вв.; Библиографическая ссылка на A. Tripolitis, Vigiliae Christianae 24 (1970), pp. 189–196.
+- Limits: Фотография не осмотрена; разрешение владельца сайта не передаётся нашему проекту. Не использовать изображение в публичном продукте без отдельного разрешения. Обзор не является первичным свидетельством; сравнивать датировку с официальной записью BL.
