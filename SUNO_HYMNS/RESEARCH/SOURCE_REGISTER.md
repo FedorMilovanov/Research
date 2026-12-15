@@ -1932,3 +1932,81 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - HOLDs: RIGHTS_HOLD
 - Supports: С. 61–62, 73: Кезен допускает одну руку текста и музыкальных знаков, в том числе из-за похожего начертания Φ; различная форма ε сама по себе не доказывает разные руки.; С. 63–65: выделены мелизматические участки, в том числе четыре ἀμήν; сообщается о кадансовом сочетании CΦ, дисеме над ρα слова πατέρα и leimma после πνεῦμα, а также о возможном сдвиге ритмической разметки от πᾶσαι в строке 4.; С. 84: приведены результаты подсчётов Косгроува (41% мелизмов и 65% соответствия Pitch Height Rule); знаменатель и методика в оригинальной книге ещё не проверены.
 - Limits / caveats: Контекстуальный исследовательский источник, не критическое издание и не самостоятельная основа quote-safe. Снимки страниц не загрузились. Таблица нотных знаков и графика ритмических знаков в извлечённом представлении могут быть искажены; не выдавать извлечённые буквы за проверенные знаки папируса. Авторская статистика Косгроува известна через Кезен, а не перепроверена. Права на графику не очищены.
+
+## SRC-EUSEBIUS-HE-GRC-II17 — Eusebius, Historia ecclesiastica II.17.9,13,21–23, Greek text, BKV Université de Fribourg
+
+- URL: https://bkv.unifr.ch/en/works/cpg-3495/compare/kklisiastik-stora/34/the-church-history-of-eusebius
+- Source role/type: Греческий текст с параллельным английским переводом; доступен индексированный контекст главы.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: II.17.21–22: Евсевий сопоставляет описанные Филоном обычаи с современными ему христианскими бдениями; ἀκροτελεύτια — окончания гимнов, которые остальные поют вместе (συνεξηχοῦσιν), слушая одного ведущего.
+- Limits / caveats: Редакция греческого цифрового текста и критический аппарат не проверены; вывод по индексированным параграфам. Не свидетельство апостольской практики.
+
+## SRC-EUSEBIUS-HE-GRC-V28 — Eusebius, Historia ecclesiastica V.28.4–6, Greek text (Bibleox; parallel Verbum)
+
+- URL: https://bibleox.com/grc/grc/w/1%CE%95%CE%9A%CE%9A%CE%9B%CE%97%CE%A3%CE%99%CE%91%CE%A3%CE%A4%CE%99%CE%9A%CE%97%CE%A3_%CE%99%CE%A3%CE%A4%CE%9F%CE%A1%CE%99%CE%91%CE%A3-5/
+- Source role/type: Индексированный греческий текст и контекст полемики против Артемона.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: V.28.5: ψαλμοί и ᾠδαί, написанные верующими, прославляют Христа как Бога. Автор цитируемого сочинения не назван.
+- Limits / caveats: Редакция не установлена; не прочитан аппарат. Дополнительный локатор https://legeverbum.com/en/r/greek-patristic/eusebius5/28 . Не выводить конкретное богослужение или названия гимнов.
+
+## SRC-EUSEBIUS-HE-GRC-VII30 — Eusebius, Historia ecclesiastica VII.30.10, Dindorf 4:336, Sophia Scriptura
+
+- URL: https://www.sophiascriptura.com/fathers/eusebius-historia/7-30-1/
+- Source role/type: Индексированный греческий текст цитируемого соборного письма.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: VII.30.10: прекращение псалмов, обращённых к Иисусу Христу, под предлогом их новизны; обвинение в организации пения женщин в честь самого Павла в церкви на Пасху.
+- Limits / caveats: Это обвинительный документ, цитируемый Евсевием, не нейтральное описание. Издание Dindorf обозначено сайтом; печатный лист не проверен.
+
+## SRC-EUSEBIUS-HE-GRC-VII24 — Eusebius, Historia ecclesiastica VII.24.4, Greek text, BKV Université de Fribourg
+
+- URL: https://bkv.unifr.ch/fr/works/cpg-3495/compare/kklisiastik-stora/217/the-church-history-of-eusebius
+- Source role/type: Индексированный греческий текст и контекст книги Дионисия О обетованиях.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: VII.24.4: Дионисий хвалит Непоса за веру, труд, занятие Писанием и πολλὴ ψαλμῳδία, которой братья радуются доныне.
+- Limits / caveats: Фраза не устанавливает, что Непос именно сочинил новый небиблейский текст; ни одного произведения не названо. Редакция и аппарат не проверены.
+
+## SRC-PHOS-PHILO-ROYSE-2009 — James R. Royse (with Adam Kamesar), The Works of Philo, Cambridge Companion to Philo (2009), p. 52
+
+- URL: https://www.cambridge.org/core/books/abs/cambridge-companion-to-philo/works-of-philo/DE1D7F0DC7CB82615E9F3B56D07A7100
+- Source role/type: Научный справочник; библиография издателя и индексированный текст страницы 52 копии.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Royse в 2009 характеризует признание авторства Филона и иудейского характера группы как научный консенсус, аргументируя рукописями, языком и стилем; историчность группы и степень идеализации остаются дискуссионными.
+- Limits / caveats: Страница прочитана по индексированному фрагменту https://www.academia.edu/96723506/The_Cambridge_Companion_to_Philo_Cambridge_University_Press . Монография целиком не прочитана; позиция датирована 2009 г.
+
+## SRC-PHOS-PHILO-TAYLOR-2003 — Joan E. Taylor, Jewish Women Philosophers of First-Century Alexandria: Philo’s ‘Therapeutae’ Reconsidered (Oxford, 2003), publisher abstracts
+
+- URL: https://academic.oup.com/book/6221
+- Source role/type: Издательская аннотация книги и глав, не полный текст.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Исследование помещает группу в контекст иудейской философии Александрии I века, различает терапевтов и ессеев; подчёркивает риторический характер описания и особую роль женщин.
+- Limits / caveats: Читались только аннотации книги и главы Identity: The Name ‘Therapeutae’ and the Essenes https://academic.oup.com/book/6221/chapter-abstract/149844495 . Не приписывать автору выводы непрочитанных глав.
