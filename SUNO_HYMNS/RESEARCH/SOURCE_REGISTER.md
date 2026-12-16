@@ -2291,3 +2291,27 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: Примечание 695 к De institutis II.8 поясняет, что antiphona в данном месте употреблено не в позднем узком смысле «антифон», а как обозначение всей псалмодии богослужения
 - Limits: Перевод и редакторское примечание серии NPNF II/11 (1894); это вторичная интерпретация термина, не самостоятельный первичный источник и не доказательство употребления antiphona в других текстах. Использовать только как экспликацию конкретного места II.8; права на цифровую копию не проверены.
+
+### SRC-IGNATIUS-EPHESIANS-LAKE-CCEL — Ignatius of Antioch, Epistula ad Ephesios IV.1–2, Greek text in Kirsopp Lake, The Apostolic Fathers, LCL 24 (1912), CCEL transcription
+
+- URL: https://www.ccel.org/l/lake/fathers/ignatius-ephesians.htm
+- Source role/type: Первичный греческий текст, цифровая транскрипция издания Kirsopp Lake
+- Evidence class: A2 · Access: FULL_OBJECT_VERIFIED · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: EVIDENCE_HOLD, RIGHTS_HOLD
+- Supports: IV.1: пресвитерий настроен к епископу, как струны к лире; Христос «поётся» в согласии и гармоничной любви общины; IV.2: верующим предлагается стать хором, согласным в единстве, и петь одним голосом Отцу через Иисуса Христа; В тексте присутствуют музыкальные термины χορὸς, σύμφωνοι, ὁμόνοια, ᾄδητε и φωνῇ μιᾷ
+- Limits: CCEL воспроизводит греческий текст Lake (1912), но в IV.2 видны ошибки цифровой транскрипции (например, γίνεθε и σύμωνοι); эту страницу нельзя использовать для точного цитирования или подсчёта словоформ без сверки с критическим изданием. Для нормализованного текста и обсуждения вариантов см. Kelhoffer, “Passing the Audition”, pp. 175–201. Критический аппарат на странице CCEL отсутствует; права на цифровую копию отдельно не проверены.
+
+### SRC-IGNATIUS-ROMANS-LAKE-CCEL — Ignatius of Antioch, Epistula ad Romanos II.2, Greek text in Kirsopp Lake, The Apostolic Fathers, LCL 24 (1912), CCEL transcription
+
+- URL: https://www.ccel.org/l/lake/fathers/ignatius-romans.htm
+- Source role/type: Первичный греческий текст, цифровая транскрипция издания Kirsopp Lake
+- Evidence class: A2 · Access: FULL_OBJECT_VERIFIED · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: II.2: Игнатий просит общину стать хором в любви и петь Отцу во Христе Иисусе; Пассаж соединяет χορὸς γενόμενοι с ᾄσητε и образами жертвенника и приношения
+- Limits: Цифровая страница воспроизводит греческий текст Lake (1912), но не критический аппарат. В порядке слов фразы «во Христе Иисусе» есть разночтения: Lake/CCEL даёт ἐν Χριστῷ Ἰησοῦ, а текст Kelhoffer — ἐν Ἰησοῦ Χριστῷ; аргумент о хоровом образе от этого не зависит. Права на цифровую копию отдельно не проверены.
+
+### SRC-WHY-WE-SING-KELHOFFER-CH7 — James A. Kelhoffer, “Passing the Audition: Mode and Harmony in Ignatius of Antioch’s Chorus (Eph. 4.2; Rom. 2.2),” in Why We Sing (Brill, e-book 2022 / print 2023), 175–201
+
+- URL: https://uu.diva-portal.org/smash/get/diva2%3A1735389/FULLTEXT01.pdf
+- Source role/type: Академическая глава в сборнике Brill, Vigiliae Christianae Supplements 177
+- Evidence class: B1 · Access: FULL_OBJECT_VERIFIED · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Глава 175–201 анализирует Ign. Eph. 4.2 и Rom. 2.2 как два связанных призыва образовать хор и петь в единстве; Автор рассматривает епископа как ведущего хора, а общину как хор; музыкальные термины истолковываются на фоне древнегреческих представлений о гармонии, диссонансе, ладах и интервалах; Разбирается неоднозначность οἱ κατ’ ἄνδρα: «каждый из вас» или «каждый мужчина»; автор предпочитает первый вариант, но обозначает решение как предварительное; Автор прямо оставляет за пределами исследования вопрос о том, какие лады и ноты музыканты фактически выбирали
+- Limits: Это современная академическая интерпретация риторического хорового образа, а не свидетельство реального состава хора, нотной записи, конкретной мелодии или фактического выбора лада в христианском собрании. Лицензия главы — CC BY-NC-ND 4.0; условия возможного использования для канала не оценены, поэтому RIGHTS_HOLD сохраняется. Библиографическая дата: DiVA record lists 2022; PDF copyright and print edition give 2023.

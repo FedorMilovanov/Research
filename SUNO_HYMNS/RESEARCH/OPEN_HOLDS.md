@@ -17,8 +17,8 @@
 |---|---|---|
 | `ARCHIVE_HOLD` | 17 | 29 |
 | `LOCATOR_HOLD` | 31 | 15 |
-| `EVIDENCE_HOLD` | 4 | 11 |
-| `RIGHTS_HOLD` | 182 | 45 |
+| `EVIDENCE_HOLD` | 5 | 11 |
+| `RIGHTS_HOLD` | 185 | 45 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -228,6 +228,8 @@
 
 - `SRC-HB-1938-PRINT` — Psalmen en Gezangen voor den Eeredienst (Hervormde Bundel, 1938) — printed object  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-IGNATIUS-EPHESIANS-LAKE-CCEL` — Ignatius of Antioch, Epistula ad Ephesios IV.1–2, Greek text in Kirsopp Lake, The Apostolic Fathers, LCL 24 (1912), CCEL transcription  
+  доступ: `FULL_OBJECT_VERIFIED`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-AUG372` — Проповедь 372 «На Рождество Господне», приписываемая Августину, — цитата шестой строфы с именем Амвросия  
