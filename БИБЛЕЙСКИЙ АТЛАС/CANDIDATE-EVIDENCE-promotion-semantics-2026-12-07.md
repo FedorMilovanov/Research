@@ -4080,3 +4080,72 @@ package-lock.json   → node_modules/ajv@8.20.0, ajv-draft-04, ajv-i18n — вс
 Отдельно: строка `atlas-data-check.js` L5 «Ajv появится системным лейном» — это обещание, которое
 на `7d629da` не исполнено. Ссылаться в комментарии на будущий системный лейн и одновременно
 держать три правила из двенадцати — и есть тот разрыв, который §44 измерил.
+
+---
+
+## 50. W13 photo provenance — current-main readback, exact visible-credit path, original pages still HOLD
+
+После §49 перечитал **актуальный** Product, а не продолжал измерения на старой базе. Это ограниченная W13 provenance-проверка; она **не** заменяет чтение оригинальных Commons/LOC/Ritmeyer pages.
+
+### 50.1 Сверка текущего состояния
+
+- GitHub API + свежий read-only clone: Product `main` = **`7d98a58c11479c8e4a1f8c440b31a2ebb5bcc47f`**; #2570 уже влит, #2448 **закрыт без merge**. Поэтому ни `a1acff22`, ни `7d629da` не называю текущим Product.
+- `docs/atlas/avraam-edition.json`: выбрана `W13`; published asset — `public/karty/avraam/atlas-w13/route-1d0708dfd4909c48.json`.
+- Точный Git blob маршрута — **`94ff91e9b73f72c5ff4532588baaa11eafbe4389`**, SHA-256 — **`1d0708dfd4909c484d614896eaa6af0e335319ebafcc3edf3362190b6903c18e`**, в точности значение в текущем `integrity.json`. W53-проверка #2570 comment `7737454524` была на том же route blob: наследование её трёх record-фактов допустимо; выдавать её за мою независимую проверку нельзя.
+- §49 patch — только быстрая текущая применимость: `git apply --check` остаётся чистым на `main@7d98a58`. `atlas-data-check.js` Product не менял.
+
+### 50.2 Что подтвердил локально
+
+Протокол `probes/w13-photo-payload-audit.py` читает один локальный Product checkout; HTTP не делает. На текущих байтах:
+
+```text
+HEAD                                  7d98a58c11479c8e4a1f8c440b31a2ebb5bcc47f
+selected edition                     W13
+published route blob                 94ff91e9b73f72c5ff4532588baaa11eafbe4389
+route SHA-256 == integrity SHA-256   yes
+photo records                        38
+Commons Special:FilePath              36 (36 distinct requested filenames)
+external source assets                2 (Ritmeyer, LOC)
+src/thumb same requested identity     38/38 (NOT byte comparison)
+exact Commons registry matches        0/36 of 94 pinned records
+source-level verdicts                3 PARTIAL; 35 NOT_TESTED
+```
+
+`0/36` — только пробел покрытия `data/atlas/commons-photo-registry.json`; **не** вывод, что файлов нет, что URLs сломаны или что у всех нарушены права. Для остальных 35 author/license/required credit сознательно оставлены `NOT_TESTED`.
+
+### 50.3 Цепочка до видимой подписи
+
+В versioned W13 renderer `66c6ad36a9d15d33-map-engine.js`:
+
+- L3135 выводит `ph.alt` в title; L3140 передаёт `ph.alt` в `img.alt`.
+- L3136 помещает **`ph.credit`** в видимый `p`; L3141 сохраняет это же значение на изображении для modal; L3147 добавляет card в DOM.
+
+Поэтому `credit` — видимое поле, а не только текстовое описание. На текущем route три локальные пары действительно расходятся:
+
+| Record | `alt` в текущем payload | `credit` в текущем видимом поле | Этот прогон |
+|---|---|---|---|
+| `kadesh#1` | Benno Rothenberg; Meitar / National Library of Israel / Pritzker; `CC BY 4.0` | `Wikimedia Commons / CC BY-SA` | **PARTIAL**; W53 сообщает direct-page результат `Benno Rothenberg / Meitar–NLI–Pritzker, CC BY 4.0`, но я страницу повторно не читал |
+| `kadesh#2` | те же коллекция/автор; январь 1954; `CC BY 4.0` | `Wikimedia Commons / PD / LOC Matson Collection heritage` | **PARTIAL**; W53 сообщает тот же NLI/Meitar source и `CC BY 4.0`, не LOC/PD; не переобозначаю как самостоятельно verified |
+| `lahairoi#2` | Little Savage; собственная работа; общественное достояние | `Wikimedia Commons / CC BY-SA / BiblePlaces Negev heritage` | **PARTIAL**; W53 сообщает Little Savage / own work / public domain; не переобозначаю как самостоятельно verified |
+
+Полные строки, requested file title, candidate `File:` URL (не посещён), `src`, `thumb`, `alt`, visible credit, registry check и поле следующего владельца для **всех 38** — в `CANDIDATE-EVIDENCE-atlas-w13-photo-provenance-2026-12-07.md` и JSON ledger рядом с воспроизводителем.
+
+### 50.4 Найден правильный слой W13 source/export
+
+Это не исправление в `public/` и не старый `karty/avraam/route.json` напрямую:
+
+- Product manifest pins route input из #2445: blob `5f1abddb90f5781188eb0bfd6d30ac260f50fc23`; текущий `karty/avraam/route.json` — **тот же blob**.
+- Выбранный W13 source pin — AuditRepo `cf112e05c9540b740de8c0f9484746fd721fa773`; `readings.py` на нём и на текущем PR #759 head `32005e31` — один blob `d6593c136a46afd7fb124860e423df4e0297bb5f`.
+- В `readings.py` L90–97 W13 меняет alt у `lahairoi` и `kadesh`; L104–122 — explicit override credit для 16 записей, **без этих трёх**. Следовательно текущая связка доказуема внутри исходников: alt обогащён, а `credit` наследуется. Это указывает куда адресовать дельту, но не доказывает юридический credit без оригинальной page.
+- Product `scripts/verify-avraam-edition.mjs` L31–46 проверяет asset hashes и общий `photoCount`; per-record authorship/license/credit не проверяет. `map-photo-integrity.js` L20/29 исключает legacy `karty/avraam/route.json`; contract test L40–53 фиксирует 10 свободных карт и `avraam locked`. Выбранный versioned W13 inventory остаётся вне этой source-page приемки.
+
+### 50.5 Минимальный candidate delta, не применён
+
+`patches/w13-photo-credit-overrides-candidate.patch` добавляет три `credit` override **в source transform** `readings.py`, не в generated engine. `git apply --check` → PASS и на source pin `cf112e05`, и на PR #759 head `32005e31`. Patch **не применялся** ни к AuditRepo, ни к Product; candidate строки построены из W53 claim и требуют оригинального page readback перед применением.
+
+### 50.6 Граница/передача
+
+- В этой сессии Commons, LOC и Ritmeyer **не запрашивались**: их хосты вне session outbound allowlist. Это не HTTP-failure и не доказательство, что page не существует; это конкретное ограничение доступа.
+- В результате три row — `PARTIAL` по локальному route/renderer + prior W53 source report; прочие **35** — `NOT_TESTED`. `src/thumb` совпадает только по requested title/URL; бинарные оригиналы/thumbs не загружены.
+- Следующий владелец всего source-readback — **MAX ATLAS**: независимо сверить 36 Commons pages; два внешних originals — отдельная rights/source проверка; затем применить или отклонить candidate в W13 source/export и подтвердить новый exact route/integrity. До этого — evidence handoff, не Product fix и не approval выпуска.
+- Product/AuditRepo файлы, refs, CI и deployment не изменялись. Не открывал новый PR и не создавал competing branch; результат помещён в существующий Research PR #666.

@@ -550,3 +550,26 @@ gh api /installation/repositories → 403 (тот же отказ)
 расхождение с `promote` семантическое. Схема отвечает «правильной ли формы значение», не «верно ли оно».
 И не требует `rank` (в схеме он не в `required`) — отсутствие `rank` у `mari`/`resen` остаётся
 редакционным решением владельца.
+
+
+---
+
+### 4k §50 — W13 provenance, прочитан current Product main (читать после 4j)
+
+**Актуальная база:** Product `main` `7d98a58c11479c8e4a1f8c440b31a2ebb5bcc47f`; #2570 merged, #2448 closed без merge. Не продолжаю проверки на `7d629da`/`a1acff22` как будто они current.
+
+| | Результат |
+|---|---|
+| Выбранный payload | W13 `public/karty/avraam/atlas-w13/route-1d0708dfd4909c48.json`, blob `94ff91e9b73f72c5ff4532588baaa11eafbe4389`, SHA-256 == `integrity.json` |
+| Инвентарь | **38** записей: 36 Commons + 2 внешних (Ritmeyer, LOC); 36 уникальных requested titles, дублей нет |
+| src/thumb | 38/38 совпадают по requested filename/URL identity; бинарные bytes **не проверены** |
+| Commons registry | **0/36** exact matches в 94 записях — coverage gap, не вывод о broken URLs или нарушении прав |
+| W53 три conflict | текущий route — тот же blob, локальные alt/видимые credits воспроизведены; эти строки **PARTIAL**, потому что original pages заново не открывались |
+| Остальные | **35 NOT_TESTED** по creator/license/required credit; не заполнять из JSON как источника истины |
+| Gate | `verify-avraam-edition.mjs` проверяет hashes/count, не record-level attribution; `map-photo-integrity.js` держит Avraam locked на legacy route и не покрывает выбранный versioned W13 inventory |
+| Source path | W13 source pin `cf112e05`; `readings.py` blob `d6593c13…`, на L90–97 меняются alt трёх строк, в L104–122 credit override этих трёх нет |
+| Candidate | `patches/w13-photo-credit-overrides-candidate.patch`; apply-check PASS на `cf112e05` и PR #759 head `32005e31`; **не применён**, требует source-page recheck |
+| Ограничение | исходные Commons/LOC/Ritmeyer pages и image bytes не запрашивались — вне session outbound allowlist; не выдавать это за техническую ошибку URL |
+| Владелец | **MAX ATLAS** — source-page readback → W13 source/export → новая exact-route/integrity проверка; до этого не Product fix/release approval |
+
+Полный 38-row ledger — `CANDIDATE-EVIDENCE-atlas-w13-photo-provenance-2026-12-07.md` + `probes/w13-photo-payload-ledger.json`; воспроизводитель read-only, без HTTP: `probes/w13-photo-payload-audit.py`. Product и AuditRepo не изменялись.
