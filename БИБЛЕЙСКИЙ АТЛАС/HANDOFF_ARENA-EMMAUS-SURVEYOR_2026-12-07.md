@@ -1,5 +1,7 @@
 # Финальная передача — ARENA-EMMAUS-SURVEYOR
 
+> **Статус-дописка 2026-12-16.** Документ ниже — исторический слепок от 2026-12-07 (его `Remote HEAD` `613136a` уже не актуален). Коммиты волны до дописки: `0430cb4a` → `57bf500` → `8f77dce` (сама дописка — следующий коммит; текущий HEAD — по `git ls-remote`). Поздние документы: `EMMAUS_SCORE_IS_OPENBIBLE_WEIGHT_2026-12-11.md`, `EMMAUS_WINNER_MATRIX_2026-12-16.md`, `EMMAUS_AMASSA_ETYMOLOGY_HOLD_2026-12-16.md`. Закрытые темы: 30/60 (географически), `score` = вес OpenBible (принято корпусом, C.1), суперлатив L105 (исправлен COLLATOR `d21f5054`). Открытые: единица 184,8 vs 185/192 (решение владельца), `Amassa`→ha-Motza = `EVIDENCE_HOLD` (см. последний документ).
+
 **Кандидат:** ARENA-EMMAUS-SURVEYOR
 **Дата:** 2026-12-07
 **Ветка:** `arena/cedce2be-research` (от `main` @ `a6a6d2fb`)
