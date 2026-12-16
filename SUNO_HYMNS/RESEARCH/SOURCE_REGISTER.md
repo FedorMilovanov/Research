@@ -2026,7 +2026,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Source role/type: Индексированный греческий текст, сопоставлен с NPNF
 - Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: Ночное собрание для молитвы и исповедания, разделение на две группы, попеременная псалмодия (ἀντιψάλλουσιν ἀλλήλοις), затем ведущий и отвечающие, молитвы между псалмами, общий покаянный псалом на рассвете.; Василий защищает эти обычаи от критиков, ссылаясь на практики церквей других областей.
-- Limits: Сопоставление с https://www.newadvent.org/fathers/3202207.htm ; редакции греческого текста и аппарат не проверены. Универсальность — аргумент Василия в полемическом письме, не независимая перепись церквей. Мелодия и число певцов не известны.
+- Limits: Сопоставление с https://www.newadvent.org/fathers/3202207.htm ; редакции греческого текста и аппарат не проверены. Универсальность — аргумент Василия в полемическом письме, не независимая перепись церквей. Мелодия и число певцов не известны. W24: непосредственно прочитан NPNF §3; https://romanletters.org/letters/basil_caesarea/207/ открыта как английская параллель (не независимый греческий свидетель), её метаданные c.369 расходятся с традиционной датой 375. Не решать датировку по этим метаданным.
 
 ### SRC-PHOS-BASIL-HOM-PS1-GRC — Basil, Homilia in Psalmum primum, PG 29, 212–213 — Greek text and parallel English
 
@@ -2034,7 +2034,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Source role/type: Индексированный текст гомилии, параллельный перевод
 - Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: Мелодия помогает принять и запомнить содержание Писания; образ лекарства с мёдом. Василий говорит о пении псалмов дома и на площади и о его миротворческом, нравственном и общинном значении.
-- Limits: Сопоставлено с https://www.mignereadingroom.org/PG/29/in_psalmum_1/ и https://legeverbum.com/en/r/greek-patristic/pt-basil-psalmos/1 ; прямое открытие не удалось, не сверена печатная колонка или аппарат. Это богословская аргументация автора, не доказательство конкретного музыкального стиля.
+- Limits: Сопоставлено с https://www.mignereadingroom.org/PG/29/in_psalmum_1/ и https://legeverbum.com/en/r/greek-patristic/pt-basil-psalmos/1 ; прямое открытие не удалось, не сверена печатная колонка или аппарат. Это богословская аргументация автора, не доказательство конкретного музыкального стиля. W24: ранее недоступный Catholic Library открыт; цифровая разметка PG 29:212–213 подтверждает контекст. Сверка печатных колонок остаётся открытой. Не переносить альтернативную маркировку PG 29:418 из Sophia Scriptura. Пение дома и перенос псаломских речений на площадь не доказывают определённую форму публичного исполнения.
 
 ### SRC-PHOS-BL-PAP2037B-CATALOG — British Library, Papyrus 2037 B = P.Lond.Lit. 244; TM 65200; LDAB 6442, official catalogue
 
@@ -2194,7 +2194,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Source role/type: Двуязычный цифровой текст патристического сочинения, греческий контекст
 - Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: Греческий текст противопоставляет цель псалмодии простому благозвучию и описывает её связь с гармонией помыслов.; Автор призывает не переделывать слова Псалтири, а произносить и петь написанное. В §14 цифровой разбивки различает обычное чтение и протяжённое пение.
-- Limits: https://viapatrum.org/works/athanasius-epistula-marcellinum/14/ ; параллельный контекст https://catholiclibrary.org/library/view?chunk.id=00000025&docId=Fathers-Synchronized-EN%2FAthanasius_the_Great_of_Alexandria__Epistula_ad_Marcellinum_de_interpretatione_Psalmorum.en.html . Разбивка на 17 разделов на сайте отличается от традиционной. Критический аппарат и печатная страница не сверены. Не выводить из образного толкования инструментов универсальный запрет или разрешение; речь о псалмах, не обо всех внебиблейских гимнах.
+- Limits: https://viapatrum.org/works/athanasius-epistula-marcellinum/14/ ; параллельный контекст https://catholiclibrary.org/library/view?chunk.id=00000025&docId=Fathers-Synchronized-EN%2FAthanasius_the_Great_of_Alexandria__Epistula_ad_Marcellinum_de_interpretatione_Psalmorum.en.html . Разбивка на 17 разделов на сайте отличается от традиционной. Критический аппарат и печатная страница не сверены. Не выводить из образного толкования инструментов универсальный запрет или разрешение; речь о псалмах, не обо всех внебиблейских гимнах. W24: открыт английский контекст PG 27:40–41, https://catholiclibrary.org/library/view?chunk.id=00000023&docId=Fathers-Synchronized-EN%2FAthanasius_the_Great_of_Alexandria__Epistula_ad_Marcellinum_de_interpretatione_Psalmorum.en.html , и PG 27:41–44 в ранее указанном chunk 25; содержание подтверждает имеющийся тезис. Не считать параллель самостоятельным рукописным свидетельством.
 
 ### SRC-PHOS-AUGUSTINE-CONF-X33-LAT — Augustinus, Confessiones X.33.49–50, Latin CSEL text via Bibliothek der Kirchenväter, Fribourg
 
@@ -2363,3 +2363,19 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: Обнаружение в 2012 году 29 гомилий и их атрибуция Оригену после внешнего и внутреннего сопоставления
 - Limits: Прочитана только аннотация, не полная глава; не свидетельство конкретных чтений гомилии. Права не выяснены.
+
+### SRC-AUGUSTINE-ENARR-PS95-2 — Augustinus, Enarrationes in Psalmos 95.2 (LXX/Vulgate 95 = MT 96), Monumenta Latin text
+
+- URL: https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&inframe=1&lang=0&level=&links=&rumpfid=Augustinus%2C+Enarrationes+in+Psalmos%2C+095&tabelle=Augustinus&translation_links=1
+- Source role/type: Латинская цифровая транскрипция, прочитан §2
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Противопоставление плотского желания и любви Божией в истолковании новой песни; Прямая связь с Ин 13:34; образ новой песни сердца и созидания единства
+- Limits: Печатное издание и аппарат не сверены, права не выяснены; не quote-safe. Заголовок текущего текста IN PSALMUM XCV, соседний XCIV — навигация. Не брать английскую страницу New Advent 1801095.htm за параллель: там толкование LXX 94.
+
+### SRC-AUGUSTINE-ENARR-PS149-1-3 — Augustinus, Enarrationes in Psalmos 149.1–3, Monumenta Latin text
+
+- URL: https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&hilite_id=&id=&inframe=1&lang=1&level=3&links=&rumpfid=Augustinus%2C+Enarrationes+in+Psalmos%2C+149&satz=&string=&tabelle=Augustinus
+- Source role/type: Латинская цифровая транскрипция, сопоставлена с NPNF https://www.newadvent.org/fathers/1801149.htm
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Новая песнь связана с новым человеком, Новым Заветом, любовью, миром и единством; Обновление во Христе по благодати противопоставлено ветхости греха
+- Limits: Печатное издание и аппарат не сверены; права не выяснены; не quote-safe. Английская разбивка абзацев не гарантирует совпадения локаторов. Антираскольническая полемика и типология автора не заменяют историческую экзегезу псалма.

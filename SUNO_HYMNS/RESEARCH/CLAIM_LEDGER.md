@@ -2281,3 +2281,19 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-ORIGEN-HOM-PS80-II1-DYSINGER, SRC-ORIGEN-PSALM-HOMILIES-PERRONE-2022 · **HOLDs:** none
 **Notes:** SING-005 и SING-006: различать метафору и буквальное музыкальное свидетельство.
 **Limits:** Аннотация Perrone подтверждает историю атрибуции, не конкретный текст; метафора не решает вопрос литургических инструментов; B1, не quote-safe.
+
+### CLM-AUGUSTINE-NEW-SONG-CHARITY — Августин: новая песнь и любовь
+
+**Claim:** В Enarr. in Ps. 95.2 Августин отличает новую песнь любви Божией от ветхой песни плотского желания; связывает её с Ин 13:34 и созиданием единства. Образ песни сердца допускает молчание уст.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-AUGUSTINE-ENARR-PS95-2 · **HOLDs:** none
+**Notes:** SING-002, SING-004, SING-008: историческая рецепция.
+**Limits:** Не отменяет библейскую заповедь буквального пения и не определяет новизну мелодии; B1, не quote-safe.
+
+### CLM-AUGUSTINE-NEW-SONG-NEW-MAN — Августин: новый человек и новая песнь
+
+**Claim:** В Enarr. in Ps. 149.1–3 Августин связывает новую песнь с обновлением человека во Христе по благодати, Новым Заветом, любовью и миром общины.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-AUGUSTINE-ENARR-PS149-1-3 · **HOLDs:** none
+**Notes:** SING-002: историческая рецепция новизны.
+**Limits:** Не исчерпывает первоначальный смысл псалма; не переносить антираскольническую полемику и типологию Ветхого Завета в вероучение GB; B1, не quote-safe.
