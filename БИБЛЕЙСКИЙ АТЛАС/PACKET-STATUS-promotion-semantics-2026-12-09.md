@@ -589,3 +589,22 @@ Remote Product `main` и локальный read-only clone независимо
 Штатные числа 144/124/15 для baseline и yeshua-first не меняются, но значения draft меняются. Reverse `extract` сам дублирующий canonical ID пропускает. Полные JSON SHA-256 и граница теста — §51 в evidence note.
 
 **Ограничение:** настоящий OpenBible cache отсутствует; обычный `enrich` останавливается с exit 1 до чтения draft. В disposable copy с двумя пустыми JSONL placeholder-файлами (без source records) reverse-draft запуск вывел текущую duplicate-ID диагностику для `antioch`, но также mapping errors и exit 1. Значит проверена только эта диагностическая ветка, не полная source enrichment. Успешные `enrich`/`promote` и запись каталога не валидированы; прежний end-to-end результат §42 к `7d98a58c` не приписываю. Product/AuditRepo не изменялись.
+
+---
+
+### 4m §49 — current-main runtime + mutations на Product `d892738b` (после 4l)
+
+**HEAD:** `d892738bc5a727612502dfc8fc5a1684da46c1bc`; от `7d98a58c` изменены только три governance/doc файла, atlas checker/schemas/data/§42 inputs без изменений.
+
+| Проверка | До candidate | С candidate в scratch archive |
+|---|---:|---:|
+| baseline `atlas-data-check.js` | exit 0 | exit 0, stdout byte-identical (`123+14+3+77+40+66`, 144/11) |
+| прежние 19 mutation cases | 10/19 отказов | **19/19** |
+| из них place cases | 3/12 | **12/12** |
+| 7 прежних non-place cases | **7/7 уже отказывали** | 7/7 |
+| 5 дополнительных top-level extras в person/event/book/period/route | 0/5 | **5/5** через `additionalProperties:false` |
+| все 24 отрицательных входа | 10/24 | **24/24** |
+
+**Поправка:** опубликованное ранее «non-place 0/7 → 7/7» не является current-main delta для тех же семи перечисленных свидетелей: unpatched d892 уже ловит их ручными проверками. Candidate добавил девять отказов в исходных 19 и пять дополнительных `additionalProperties` отказов в пяти других реестрах. Не меняю Product; патч `git apply --check` и запускались только в disposable archive. Полный CI не запускался, дубли диагностик на уже проверяемых случаях есть, `oneOf` остаётся вне проверки.
+
+Подробные cases, SHA и метод — §52 evidence note. Последняя Product main не изменила файлы §42/§50–51, так что их результаты остаются актуальными для d892.

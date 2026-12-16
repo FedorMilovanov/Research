@@ -4184,3 +4184,51 @@ jerusalem--горница.names.he    הָעֲלִיָּה → הַסְּעֻד�
 В Product checkout нет `.cache/openbible/ancient.jsonl` и `modern.jsonl`. Обычный запуск `atlas-enrich-places.js` в изолированной копии завершается **exit 1 до чтения draft** с сообщением об отсутствии `ancient.jsonl`; настоящий снимок не скачивал. Затем сделал узкую проверку duplicate-ID пути: только в той же disposable копии создал два **пустых** JSONL placeholder-файла (в них нет OpenBible source records) и запустил `enrich` на reverse draft. Текущий скрипт напечатал `draft: дублирующийся id "antioch"` и также ошибки отсутствующих mapping slugs; exit 1. Это подтверждает только текущую duplicate-ID диагностику на этом вводе, не корректную source enrichment. Успешные `enrich` и `promote` не запускались; поведение текущего `promote` и факт записи каталога не проверены.
 
 **Вывод ровно в измеренном объёме:** чувствительность к порядку остаётся воспроизведённой в current-main `extract` и видна в данных draft; reverse создаёт дубли canonical ID, пропускаемые extract-stage проверкой. Это не доказательство текущей порчи канонического каталога, не end-to-end повтор старого опыта и не Product patch. Ни один Product/AuditRepo файл не изменён.
+
+---
+
+## 52. §49 — runtime/mutation refresh on latest Product `main` `d892738b`
+
+После §42 current remote `main` снова сверена: **`d892738bc5a727612502dfc8fc5a1684da46c1bc`** (`git ls-remote` = fetched `FETCH_HEAD`). Между проверенным для §§50–51 `7d98a58c` и этим commit изменены только `AGENTS.md`, `data/document-authority.json`, `docs/MAX-GB-MISSION.md`. `scripts/atlas-data-check.js`, шесть atlas schemas, шесть реестров и входы §42 не менялись; поэтому replay §42 остаётся применим к d892 без повторного запуска.
+
+### 52.1 Patch и baseline
+
+В чистый `git archive` **d892** применён только Research candidate `patches/atlas-data-check-schema-enforcement.patch` (SHA-256 `3ec8826a0f30b3c52e89a7998c5c70583b45d04541a6744a444d4820dc4c84d8`). `git apply --check` — **PASS**. Product script до патча: blob `eb2435db8647c0d4449526d9258bff783148fb5b`.
+
+До и после применения прогнан `node scripts/atlas-data-check.js` на baseline:
+
+```text
+exit 0, byte-identical stdout
+123 мест + 14 эпох + 3 дорог + 77 персон + 40 событий + 66 книг
+покрытие: 144 вхождения в 11 картах
+```
+
+### 52.2 Повтор 19 зафиксированных mutation witnesses
+
+Те же 12 place cases §44 и семь non-place cases, перечисленные в PR #666 comment `7667643311`; каждый раз файл изменялся только в чистой временной копии и восстанавливался до baseline.
+
+| Набор | До patch | После patch | Наблюдение |
+|---|---:|---:|---|
+| 12 мутаций `places/ai.json` | **3/12** exit nonzero | **12/12** | все девять ранее пропускавшихся случаев теперь отвергаются schema executor |
+| 7 прежних non-place свидетелей (person/event/book/route) | **7/7** exit nonzero | **7/7** | все семь уже ловились существующими ручными проверками; после patch часть выдаёт также schema-диагностику |
+| Итого прежний набор | **10/19** | **19/19** | baseline остаётся зелёным |
+
+**Уточнение прежнего счёта:** строка PR-комментария 7667643311 «other registries: 0/7 → 7/7» не воспроизвелась на текущем непатченом d892 для тех же семи описанных свидетелей: текущий `atlas-data-check.js` уже отказывает на них до patch. Здесь не переоцениваю исторический прогон на `7d629da`; это исправление только current-main delta. По данному набору patch добавил девять новых отказов, не девятнадцать.
+
+### 52.3 Узкие проверки реального schema execution на остальных реестрах
+
+Чтобы проверить не только уже существующие ручные enum/range guards, добавил по одному верхнеуровневому неизвестному полю в пять **не-place** реестров. На unpatched current main все такие файлы принимались; patched checker отверг каждый через `additionalProperties: false`:
+
+| Registry | До patch | После patch |
+|---|---:|---:|
+| `persons/abijah.json` | exit 0 | exit 1 |
+| `events/akedah.json` | exit 0 | exit 1 |
+| `books/1chronicles.json` | exit 0 | exit 1 |
+| `periods/byzantine.json` | exit 0 | exit 1 |
+| `routes/kings-highway.json` | exit 0 | exit 1 |
+
+Итого в текущем targeted наборе **24** отрицательных входа: **10/24** уже блокировались без patch; **24/24** блокируются с patch. Все 24 исходных файлы восстановлены; затем baseline повторно дал exit 0 в обоих архивах. Из двух архивов различается только `scripts/atlas-data-check.js`; никаких Product writes не было.
+
+### 52.4 Граница
+
+Проверены current-main apply, реальный baseline и 24 точечных mutation inputs; не запускался весь Product CI. Это локальная runtime-валидация candidate в scratch-копии, не merge/deployment и не Product fix. Дублирование части ошибок из-за schema executor + ручных проверок наблюдается на уже охваченных witness cases. Семантика `oneOf` остаётся за пределами этого прогона и уже отмечена в §49.6–49.7; непроверенную полноту JSON-Schema не заявляю.
