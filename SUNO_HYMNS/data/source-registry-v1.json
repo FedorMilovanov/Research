@@ -3989,6 +3989,119 @@
     "Сдержанную псалмодию Афанасия он передаёт как услышанный рассказ, а не собственное наблюдение."
    ],
    "limits": "Сопоставлено с https://www.thelatinlibrary.com/augustine/conf10.shtml . Печатный аппарат не проверен. Августин описывает личную духовную борьбу, не устанавливает обязательный для всех темп, диапазон или стиль."
+  },
+  {
+   "id": "SRC-PHOS-PELARGUS-1594-EMORY",
+   "title": "Emory University, Pitts Digital Image Archive, Enchiridion Græco Latinum, 1594, call number 1594Ench",
+   "url": "https://dia.pitts.emory.edu/book_details.cfm?ID=3583",
+   "type": "Официальный каталог университетского экземпляра",
+   "evidenceClass": "A2",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Издание 1594 г., греческий и латинский языки, без пагинации, 13 см; шифр 1594Ench.",
+    "Список https://dia.pitts.emory.edu/book_lists.cfm?ID=3583 содержит ровно два изображения Ornamental Title-Page Border."
+   ],
+   "limits": "Целевой лист тетради N не представлен в этом архиве изображений; полный экземпляр не прочитан. Не выводить первенство печати из каталога."
+  },
+  {
+   "id": "SRC-PHOS-CHRYSOSTOM-PS41-GRC",
+   "title": "Ioannes Chrysostomus, Expositiones in Psalmos 41 (LXX; MT 42), PG 55, 155–167",
+   "url": "https://sophiascriptura.com/fathers/chrysostom-expositiones-psalmos/41-1/",
+   "type": "Цифровой греческий текст, сопоставленный с параллельной публикацией",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "В начале толкования мелодия соединена с пророчеством ради усердного пения; автор напоминает об общем ответе собрания.",
+    "PG 55, 157: петь с разумением, чтобы слова не произносились при рассеянном уме; наставляет петь с семьёй до и после трапезы.",
+    "В конце толкования призывает сохранять припевы псалмов и упражняться в них дома."
+   ],
+   "limits": "Вторая часть https://sophiascriptura.com/fathers/chrysostom-expositiones-psalmos/41-5/ ; греческий OCR местами сильно повреждён. Параллельный греческий/английский текст PG 55, 157 https://catholiclibrary.org/library/view?chunk.id=00000253&docId=Fathers-Synchronized-EN%2FJohn_Chrysostom__Expositiones_in_Psalmos.en.html проверен; печатный лист и аппарат не сверены. Не превращать метафоры и пастырскую риторику в технические правила музыки."
+  },
+  {
+   "id": "SRC-PHOS-AMBROSE-AUXENTIUS34-LAT",
+   "title": "Ambrosius, Sermo contra Auxentium de basilicis tradendis 34 (Ep. 75a.34), 386",
+   "url": "https://la.wikisource.org/wiki/Sermo_contra_Auxentium_de_basilicis_tradendis",
+   "type": "Латинская цифровая транскрипция, издание не указано",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Амвросий отвечает на обвинение против его гимнов; говорит о ежедневном исповедании Троицы всем народом и возвещении Отца, Сына и Святого Духа в стихах."
+   ],
+   "limits": "Сопоставлено с латинской цитатой в PL 16, https://catholiclibrary.org/library/view?chunk.id=00001215&docId=Fathers-OR%2FPL.016.html и английским переводом https://www.tertullian.org/fathers/ambrose_letters_03_letters21_30.htm . Не выводить атрибуцию любого отдельного гимна или его мелодии из множественного числа hymnorum. Полемический контекст, критический аппарат не проверен."
+  },
+  {
+   "id": "SRC-PHOS-AUGUSTINE-CONF-IX7-LAT",
+   "title": "Augustinus, Confessiones IX.7.15–16, CSEL, digital edition via Bibliothek der Kirchenväter",
+   "url": "https://bkv.unifr.ch/en/works/cpl-251/compare/the-confessions-of-st-augustin-in-thirteen-books/138/aug-conf-csel",
+   "type": "Латинский текст и параллельный перевод",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "В контексте конфликта с Юстиной в Милане введено пение гимнов и псалмов по обычаю восточных областей для утешения народа; Августин описывает участие братьев и своей матери.",
+    "Автор сообщает о распространении практики за пределами Милана."
+   ],
+   "limits": "Не утверждает происхождение христианского пения вообще, не описывает точной мелодии или обязательного чередования двух хоров. Автобиографический ретроспективный рассказ; печатный аппарат не проверен."
+  },
+  {
+   "id": "SRC-PHOS-PAULINUS-VITA-AMBROSII13",
+   "title": "Paulinus Mediolanensis, Vita sancti Ambrosii 13, Latin digital text",
+   "url": "https://la.wikisource.org/wiki/Vita_Sancti_Ambrosii",
+   "type": "Латинский цифровой текст жития",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Гл. 13 связывает начало празднования антифонов, гимнов и бдений в Милане с конфликтом вокруг базилики и сообщает о распространении обычая на Западе."
+   ],
+   "limits": "Более позднее житие; в прологе автор различает личные наблюдения и рассказы других. Не считать каждую деталь независимым свидетельством очевидца. Сверено с цитатой в Bailey 2012, прим. 17; критическое издание Pellegrino 1961, p. 68 не прочитано."
+  },
+  {
+   "id": "SRC-PHOS-BAILEY-2012-AMBROSIAN-CHANT",
+   "title": "Terence Bailey, Ambrosian Mass chants before the Carolingian intervention, Plainsong & Medieval Music (2012)",
+   "url": "https://www.cambridge.org/core/journals/plainsong-and-medieval-music/article/abs/ambrosian-mass-chants-before-the-carolingian-intervention/437FC83764083BF10AC632BB55B410EB",
+   "type": "Научная статья, аннотация и библиографические примечания",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Аннотация датирует древнейший сохранившийся Manuale началом XI в., древнейшую редакцию ординария временем после 1126, древнейший нотированный антифонарий серединой XII в.",
+    "Автор отмечает существенную переработку миланской литургии после франкского завоевания 774 г.; прим. 14–17 приводят Августина и Павлина."
+   ],
+   "limits": "Доступны аннотация и примечания, не весь текст. Даты конкретных книг не следует переносить на все нотные памятники амвросианских гимнов; поздняя фиксация не доказывает отсутствия раннего музыкального наследия."
   }
  ]
 }
