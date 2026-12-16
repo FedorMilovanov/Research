@@ -2331,3 +2331,35 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: §17 повторяет трёхчастное определение гимна: пение, хвала и Бог как предмет хвалы; В начале проповеди Августин призывает к прославлению Бога не только голосом, но также совестью, жизнью и поступками
 - Limits: Ресурс указывает Corpus Corporum, PL 37 (Migne, 1841), CC BY-NC-SA, а в нижней части страницы также Perseus/CC BY-SA; происхождение и права конкретной цифровой транскрипции требуют уточнения. §17 сопоставлен с https://www.monumenta.ch/latein/a.php?apparat=&domain=&id=Augustinus%2C+Enarrationes+in+Psalmos%2C+148%2C++17&inframe=1&lang=0&nummer=&s=119309&sectio=17&string=&tabelle=Augustinus&target= . Печатный оригинал и критический аппарат не сверены; не quote-safe по политике корпуса. Образ хвалы жизнью не является свидетельством буквального домашнего пения.
+
+### SRC-CLEMENT-PAED-II4-STAEHLIN-DIGITAL — Clemens Alexandrinus, Paedagogus II.4.40–44, Stählin 1905, Greek digital transcription
+
+- URL: https://sophiascriptura.com/fathers/clement-paedagogus/2-4-40/
+- Source role/type: Греческая цифровая транскрипция; сопоставлена с ANF https://www.newadvent.org/fathers/02092.htm
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Аллегория инструментов Пс 150 и критика музыки пиршеств; II.4.43.3 допускает пение под кифару или лиру при трапезе; II.4.44: псалом назван духовной песнью
+- Limits: Английский перевод Sophia Scriptura машинный, не независимое свидетельство. Печатный аппарат не сверен, права не выяснены; не quote-safe. Контекст трапезы не тождествен литургическому собранию.
+
+### SRC-ORIGEN-CONTRA-CELSUM-VIII67-BKV — Origenes, Contra Celsum VIII.67, Bibliothek der Kirchenväter, Fribourg
+
+- URL: https://bkv.unifr.ch/fr/works/cpg-1476/compare/contra-celsum/629/origen-against-celsus
+- Source role/type: Греческий текст и английский перевод; прочитан §67
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Славословие Бога и Единородного Слова противопоставлено гимнам Гелиосу и Афине; Образ небесного хора
+- Limits: Печатная редакция и аппарат не сверены, права не выяснены; не quote-safe. Не описание реального хора или инструментария.
+
+### SRC-ORIGEN-HOM-PS80-II1-DYSINGER — Origenes, Homilia II in Psalmum LXXX, §1, Greek digital excerpt from Perrone et al. (2015)
+
+- URL: https://www.ldysinger.com/@texts/0250_origen/psalms/80_Psalm_80_Hom_2.htm
+- Source role/type: Греческий текст начала гомилии с английским переводом
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Люди и пророки уподобляются музыкальным инструментам Бога; Метафора передачи Божьего слова
+- Limits: Указано критическое издание 2015, начало §1 на с. 496–497; скан и аппарат не сверены. Не quote-safe. Метафора не решает вопрос литургических инструментов.
+
+### SRC-ORIGEN-PSALM-HOMILIES-PERRONE-2022 — Lorenzo Perrone, Origen’s New Homilies on the Psalms: An Assessment of Codex Monacensis Graecus 314, Oxford Handbook of Origen (2022), 562–576
+
+- URL: https://academic.oup.com/edited-volume/40575/chapter-abstract/348064859
+- Source role/type: Издательская аннотация академической главы
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Обнаружение в 2012 году 29 гомилий и их атрибуция Оригену после внешнего и внутреннего сопоставления
+- Limits: Прочитана только аннотация, не полная глава; не свидетельство конкретных чтений гомилии. Права не выяснены.

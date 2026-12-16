@@ -4299,6 +4299,82 @@
     "В начале проповеди Августин призывает к прославлению Бога не только голосом, но также совестью, жизнью и поступками"
    ],
    "limits": "Ресурс указывает Corpus Corporum, PL 37 (Migne, 1841), CC BY-NC-SA, а в нижней части страницы также Perseus/CC BY-SA; происхождение и права конкретной цифровой транскрипции требуют уточнения. §17 сопоставлен с https://www.monumenta.ch/latein/a.php?apparat=&domain=&id=Augustinus%2C+Enarrationes+in+Psalmos%2C+148%2C++17&inframe=1&lang=0&nummer=&s=119309&sectio=17&string=&tabelle=Augustinus&target= . Печатный оригинал и критический аппарат не сверены; не quote-safe по политике корпуса. Образ хвалы жизнью не является свидетельством буквального домашнего пения."
+  },
+  {
+   "id": "SRC-CLEMENT-PAED-II4-STAEHLIN-DIGITAL",
+   "title": "Clemens Alexandrinus, Paedagogus II.4.40–44, Stählin 1905, Greek digital transcription",
+   "url": "https://sophiascriptura.com/fathers/clement-paedagogus/2-4-40/",
+   "type": "Греческая цифровая транскрипция; сопоставлена с ANF https://www.newadvent.org/fathers/02092.htm",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Аллегория инструментов Пс 150 и критика музыки пиршеств",
+    "II.4.43.3 допускает пение под кифару или лиру при трапезе",
+    "II.4.44: псалом назван духовной песнью"
+   ],
+   "limits": "Английский перевод Sophia Scriptura машинный, не независимое свидетельство. Печатный аппарат не сверен, права не выяснены; не quote-safe. Контекст трапезы не тождествен литургическому собранию."
+  },
+  {
+   "id": "SRC-ORIGEN-CONTRA-CELSUM-VIII67-BKV",
+   "title": "Origenes, Contra Celsum VIII.67, Bibliothek der Kirchenväter, Fribourg",
+   "url": "https://bkv.unifr.ch/fr/works/cpg-1476/compare/contra-celsum/629/origen-against-celsus",
+   "type": "Греческий текст и английский перевод; прочитан §67",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Славословие Бога и Единородного Слова противопоставлено гимнам Гелиосу и Афине",
+    "Образ небесного хора"
+   ],
+   "limits": "Печатная редакция и аппарат не сверены, права не выяснены; не quote-safe. Не описание реального хора или инструментария."
+  },
+  {
+   "id": "SRC-ORIGEN-HOM-PS80-II1-DYSINGER",
+   "title": "Origenes, Homilia II in Psalmum LXXX, §1, Greek digital excerpt from Perrone et al. (2015)",
+   "url": "https://www.ldysinger.com/@texts/0250_origen/psalms/80_Psalm_80_Hom_2.htm",
+   "type": "Греческий текст начала гомилии с английским переводом",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Люди и пророки уподобляются музыкальным инструментам Бога",
+    "Метафора передачи Божьего слова"
+   ],
+   "limits": "Указано критическое издание 2015, начало §1 на с. 496–497; скан и аппарат не сверены. Не quote-safe. Метафора не решает вопрос литургических инструментов."
+  },
+  {
+   "id": "SRC-ORIGEN-PSALM-HOMILIES-PERRONE-2022",
+   "title": "Lorenzo Perrone, Origen’s New Homilies on the Psalms: An Assessment of Codex Monacensis Graecus 314, Oxford Handbook of Origen (2022), 562–576",
+   "url": "https://academic.oup.com/edited-volume/40575/chapter-abstract/348064859",
+   "type": "Издательская аннотация академической главы",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Обнаружение в 2012 году 29 гомилий и их атрибуция Оригену после внешнего и внутреннего сопоставления"
+   ],
+   "limits": "Прочитана только аннотация, не полная глава; не свидетельство конкретных чтений гомилии. Права не выяснены."
   }
  ]
 }

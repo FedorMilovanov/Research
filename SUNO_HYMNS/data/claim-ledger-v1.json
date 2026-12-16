@@ -4628,6 +4628,75 @@
     "Историческая рецепция не заменяет экзегезу Писания; цифровая транскрипция класса B1, не quote-safe"
    ],
    "projectLevel": true
+  },
+  {
+   "id": "CLM-CLEMENT-PAED-INSTRUMENTS-MEAL",
+   "topic": "Климент: инструменты при трапезе",
+   "claim": "Paedagogus II.4.41–43 сочетает аллегорию инструментов Пс 150, критику музыки, возбуждающей страсти, и разрешение петь под кифару или лиру при благодарственной трапезе (§43.3).",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-CLEMENT-PAED-II4-STAEHLIN-DIGITAL"
+   ],
+   "notes": [
+    "SING-005, SING-007: приводить обе стороны свидетельства."
+   ],
+   "holds": [],
+   "limits": [
+    "Не доказательство всеобщего запрета или разрешения инструментов в церковном собрании; B1, не quote-safe."
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-CLEMENT-PAED-PSALM-SPIRITUAL-SONG",
+   "topic": "Климент: псалом и духовная песнь",
+   "claim": "В Paedagogus II.4.43–44 Климент применяет Кол 3:16 к трапезе, называет псалом духовной песнью и связывает благодарение с повседневной жизнью, в том числе перед сном.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-CLEMENT-PAED-II4-STAEHLIN-DIGITAL"
+   ],
+   "notes": [
+    "SING-001, SING-004, SING-006, SING-007."
+   ],
+   "holds": [],
+   "limits": [
+    "Не универсальная таксономия Павловых терминов; благодарение перед сном не обязательно буквальное пение; B1, не quote-safe."
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-ORIGEN-CELSUM-HYMNS-GOD-WORD",
+   "topic": "Ориген: адресат христианского гимна",
+   "claim": "В Contra Celsum VIII.67 Ориген отвергает гимническое почитание Гелиоса и Афины и утверждает славословие Бога и Единородного Слова, используя образ небесного хора.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-ORIGEN-CONTRA-CELSUM-VIII67-BKV"
+   ],
+   "notes": [
+    "SING-001 и SING-008; контекст христологических гимнов."
+   ],
+   "holds": [],
+   "limits": [
+    "Не доказывает конкретный текст, мелодию или инструментарий; не переносить все богословские позиции Оригена в GB; B1, не quote-safe."
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-ORIGEN-PS80-PROPHET-INSTRUMENT",
+   "topic": "Ориген: пророк как инструмент Бога",
+   "claim": "В Homilia II in Psalmum LXXX §1 Ориген сравнивает человека с настроенным инструментом, Бога с музыкантом, а пророка с орудием передачи Божьего слова.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-ORIGEN-HOM-PS80-II1-DYSINGER",
+    "SRC-ORIGEN-PSALM-HOMILIES-PERRONE-2022"
+   ],
+   "notes": [
+    "SING-005 и SING-006: различать метафору и буквальное музыкальное свидетельство."
+   ],
+   "holds": [],
+   "limits": [
+    "Аннотация Perrone подтверждает историю атрибуции, не конкретный текст; метафора не решает вопрос литургических инструментов; B1, не quote-safe."
+   ],
+   "projectLevel": true
   }
  ]
 }
