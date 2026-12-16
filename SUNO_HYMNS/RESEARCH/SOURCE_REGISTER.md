@@ -2315,3 +2315,19 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Evidence class: B1 · Access: FULL_OBJECT_VERIFIED · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: Глава 175–201 анализирует Ign. Eph. 4.2 и Rom. 2.2 как два связанных призыва образовать хор и петь в единстве; Автор рассматривает епископа как ведущего хора, а общину как хор; музыкальные термины истолковываются на фоне древнегреческих представлений о гармонии, диссонансе, ладах и интервалах; Разбирается неоднозначность οἱ κατ’ ἄνδρα: «каждый из вас» или «каждый мужчина»; автор предпочитает первый вариант, но обозначает решение как предварительное; Автор прямо оставляет за пределами исследования вопрос о том, какие лады и ноты музыканты фактически выбирали
 - Limits: Это современная академическая интерпретация риторического хорового образа, а не свидетельство реального состава хора, нотной записи, конкретной мелодии или фактического выбора лада в христианском собрании. Лицензия главы — CC BY-NC-ND 4.0; условия возможного использования для канала не оценены, поэтому RIGHTS_HOLD сохраняется. Библиографическая дата: DiVA record lists 2022; PDF copyright and print edition give 2023.
+
+### SRC-AUGUSTINE-ENARR-PS72-1 — Augustinus, Enarrationes in Psalmos 72.1 (LXX; MT 73), PL 36, digital Latin text
+
+- URL: https://ancientlibrary.net/augustine-enarrationes-in-psalmos-psalms-179/89/
+- Source role/type: Латинская цифровая транскрипция PL 36; прочитан контекст §1
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Августин определяет гимн посредством трёх составляющих: хвалы, Бога как её предмета и пения; Связывает пение хвалы с радостью и любовью к Прославляемому
+- Limits: Ресурс указывает Corpus Corporum, PL 36 (Migne, 1841), CC BY-NC-SA; применимость лицензии отдельно не проверена. Сопоставление https://www.tha.de/~harsch/Chronologia/Lspost04/Ambrosius/amb_hy00.html . Печатный оригинал и критический аппарат не сверены; не quote-safe по политике корпуса.
+
+### SRC-AUGUSTINE-ENARR-PS148 — Augustinus, Enarrationes in Psalmos 148, opening sermon and §17, PL 37, digital Latin text
+
+- URL: https://ancientlibrary.net/augustine-enarrationes-in-psalmos-psalms-80150/70/
+- Source role/type: Латинская цифровая транскрипция PL 37; прочитаны начало проповеди и §17
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: §17 повторяет трёхчастное определение гимна: пение, хвала и Бог как предмет хвалы; В начале проповеди Августин призывает к прославлению Бога не только голосом, но также совестью, жизнью и поступками
+- Limits: Ресурс указывает Corpus Corporum, PL 37 (Migne, 1841), CC BY-NC-SA, а в нижней части страницы также Perseus/CC BY-SA; происхождение и права конкретной цифровой транскрипции требуют уточнения. §17 сопоставлен с https://www.monumenta.ch/latein/a.php?apparat=&domain=&id=Augustinus%2C+Enarrationes+in+Psalmos%2C+148%2C++17&inframe=1&lang=0&nummer=&s=119309&sectio=17&string=&tabelle=Augustinus&target= . Печатный оригинал и критический аппарат не сверены; не quote-safe по политике корпуса. Образ хвалы жизнью не является свидетельством буквального домашнего пения.
