@@ -2251,3 +2251,35 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: Аннотация датирует древнейший сохранившийся Manuale началом XI в., древнейшую редакцию ординария временем после 1126, древнейший нотированный антифонарий серединой XII в.; Автор отмечает существенную переработку миланской литургии после франкского завоевания 774 г.; прим. 14–17 приводят Августина и Павлина.
 - Limits: Доступны аннотация и примечания, не весь текст. Даты конкретных книг не следует переносить на все нотные памятники амвросианских гимнов; поздняя фиксация не доказывает отсутствия раннего музыкального наследия.
+
+### SRC-JEROME-EPHESIOS-3-5-19-PL26 — Hieronymus, Commentarii in Epistolam ad Ephesios III.5.19, PL 26:528b–529a; digital Latin transcription
+
+- URL: https://sophiascriptura.com/fathers/jerome-commentarii-ephesios/3-5-16/
+- Source role/type: Первичный латинский комментарий, текст PL 26 в цифровой транскрипции
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: В §3.5.19 Иероним кратко различает псалом, гимн и духовную песнь; гимн определяет как прославление силы и величия Бога и Его дел.; Призывает петь Господу умом/сердцем, а не театральным голосом; церковному певцу важны страх Божий, дела и знание Писания; «не голос певца, но слова, которые читаются».; Локатор PL 26:528b–529a, греческая лексема κακόφωνος в цифровом тексте повреждена и восстановлена редактором сайта.
+- Limits: Цифровая страница включает Latin Migne PL 26 и машинный английский перевод Claude; цитировать латинский текст, не машинный перевод как научное издание. Критический аппарат и рукописные варианты не представлены. Иеронимова краткая экзегетическая классификация не является универсальной таксономией жанров.
+
+### SRC-JEROME-EPHESIOS-BNF-CATALOG — Bibliothèque nationale de France, notice d’autorité: Jérôme, Ad Ephesios, work date ca. 0388
+
+- URL: https://catalogue.bnf.fr/ark:/12148/cb144632676
+- Source role/type: Официальный авторитетный библиотечный каталог
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Каталог датирует сочинение приблизительно 388 годом и описывает его как комментарий к посланию Павла Ефесянам, основанный на Оригене.
+- Limits: Каталог подтверждает библиографические сведения, но не содержание толкования и не точный год. Другие цифровые метаданные дают ca. 386; датировать точнее нельзя.
+
+### SRC-CASSIAN-INSTITUTES-II-CSEL17 — Ioannes Cassianus, De institutis coenobiorum II, ed. M. Petschenig, CSEL 17 (Vienna, 1888), chapters II–XII; Latin text checked against scans
+
+- URL: https://abbatia.abbayesaintpierre.org/library-cassian-institutes-i-2.html
+- Source role/type: Полный латинский текст книги II критического издания, рядом английский перевод
+- Evidence class: A2 · Access: FULL_OBJECT_VERIFIED · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: II.2: разные монастыри и области используют разное число псалмов; некоторые поют 20–30 с antiphonarum melodiis/modulationibus.; II.4–6: египетский обычай — 12 псалмов на вечернем и ночном служении, затем два чтения; рассказ об ангельском установлении передан как монастырское предание.; II.8: в области Кассиана он видел совместное пение Gloria Patri после псалма; на Востоке, по его словам, после псалма следуют молчание и молитва певца, а тринитарный гимн завершает всю псалмодию.; II.10–12: община слушает одного певца; псалмы делятся на 2–3 части с молитвами между ними; десять стихов с пониманием лучше целого псалма в смятённом уме; обычно поют не более четырёх братьев.
+- Limits: Книга II целиком доступна; издатель страницы указывает Petschenig CSEL 17 (1888), текст сверен со сканами, критический аппарат не воспроизведён. Кассиан пишет в Галлии около 420-х, описывая египетский опыт и сравнивая его с практикой «в этой области»; это не универсальный порядок всех церквей. Не смешивать antiphonarum melodiis из II.2 с конкретным египетским распорядком II.11–12. Ангельское происхождение числа 12 — переданное предание, не независимо проверяемое событие.
+
+### SRC-AUGUSTINE-DE-MUSICA-VI-PL32 — Aurelius Augustinus, De musica, liber VI, PL 32; Latin text
+
+- URL: https://la.wikisource.org/wiki/De_Musica_(Augustinus)/VI
+- Source role/type: Первичный латинский философский диалог о ритме и числах
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: VI.1.1: пять предшествующих книг о временных числах представлены как ступени от телесных ощущений к неизменной истине.; VI.2–11: разбираются числовые отношения в звуке, восприятии, действии произносящего, памяти и суждении; временная ритмическая красота рассматривается в иерархии.; VI.11–17: рассуждение переходит к вечным и неизменным числам/равенству и к их отношению к Богу.
+- Limits: Доступен полный текст только книги VI из шести; цифровой текст Wikisource по PL 32, критический аппарат не сверен. Это философско-метрический трактат, не описание богослужебного пения, не нотный источник и не нормативное предписание о церковной музыке. Не выводить из него историческую практику, запрет/разрешение инструментов или конкретную мелодию.

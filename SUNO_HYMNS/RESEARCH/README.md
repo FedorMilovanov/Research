@@ -72,6 +72,7 @@ Candidates in `DUTCH_HYMN_BACKLOG.md` are unrecorded as produced in the current 
 | `CLAIM_LEDGER.md` | every historical claim, its status, its sources, its limits |
 | `SOURCE_REGISTER.md` | what each source is and what it cannot support |
 | `DOSSIER_DUTCH-001…`, `DOSSIER_DUTCH-002…`, `DOSSIER_DUTCH-003…`, `DOSSIER_HERT_STERCKTE_I_II.md` | per-work dossiers |
+| `DOSSIER_SERIES_PATRISTIC_PSALMODY_JEROME_AUGUSTINE_CASSIAN.md` | W21: Jerome on Eph 5:19; Cassian's Egyptian psalmody; Augustine's theoretical *De musica* — research only, not editorial acceptance |
 | `CANDIDATE_DUTCH-004_…`, `CANDIDATE_DUTCH-CAND-021_…` | activation dossiers for works that became DUTCH-004 and DUTCH-005 |
 | `AUTHOR_JODOCUS_VAN_LODENSTEIN.md`, `AUTHOR_ABRAHAM_RUTGERS.md`, `AUTHOR_JACOBUS_REVIUS.md` | author files: dates, roles, what is and is not known |
 | `DUTCH_HYMN_CATALOG.md`, `DUTCH_HYMN_BACKLOG.md` | what is active and what is only a candidate |
