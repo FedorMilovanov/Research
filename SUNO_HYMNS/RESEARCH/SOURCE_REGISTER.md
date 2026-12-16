@@ -2155,3 +2155,51 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: С. 515: латинский перевод содержит Spiritum Dei, Dignus es, sanctis vocibus; заголовок датирует сочинение II или III веком.; С. 516–517: цитируется Thomas Smith, Miscellanea (1686), p. 151; отрицается атрибуция Софронию и различаются вечерний гимн, вечерний псалом и молитва в Апостольских постановлениях.; С. 517–519: Роут основывает включение гимна на Василии и предполагает, что гимн не позднее Афиногена; это аргумент редактора, а не независимая рукописная датировка.
 - Limits: Латинский OCR читаем, греческий сильно повреждён. Не считать точные греческие варианты, страницу или аппарат визуально коллированными. Два дополнительных экземпляра локализованы https://play.google.com/store/books/details?id=D2kXAAAAIAAJ и https://play.google.com/store/books/details?id=w_cUAAAAQAAJ ; доступ к p. 515 через Google Books не получен. Исторический печатный текст не равнозначен рукописи; права на конкретное цифровое представление отдельно.
+
+### SRC-PHOS-SMOTHERS-1929 — Edgar R. Smothers, Φῶς ἱλαρόν, Recherches de Science Religieuse 19 (1929), pp. 266–283
+
+- URL: https://fr.scribd.com/document/744611610/Smothers-Phos-hilaron-RSR-19-1929-p266-283
+- Source role/type: Историческая научная статья с критическим аппаратом, текстовый слой
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: В разделе I автор оспаривает первенство Ussher и приводит Pelargus 1594 (тетрадь N, последний лист verso и далее) и Allatius 1645, pp. 179–181.; Раздел II сопоставляет текст Pitra, Christ и парижские Часословы; Paris grec 329, f. 55, XIII в., назван согласным с Pitra. Рукопись Paris grec 331 имеет неполную концовку по автору. Приведены варианты Bodleian и ватиканских свидетелей.
+- Limits: Прочитаны французский текст и фрагменты аппарата, греческий OCR повреждён; точные сигнатуры, страницы и варианты проверять по изображению. Библиографическая запись https://www.biblindex.org/en/work-editions/hymnus-lumen-hilare/recherches-de-science-religieuse-19 подтверждает издание; инициалы в записи отличаются от подписи самой статьи. Не считать все указанные рукописи самостоятельно прочитанными.
+
+### SRC-PHOS-PELARGUS-1594-CATALOG — Christophorus Pelargus, Enchiridion graecolatinum, Eichorn, 1594; bibliographic sale record, VD16 S 9307
+
+- URL: https://www.reiss-sohn.de/en/lots/9454-A187-175/
+- Source role/type: Каталожное описание исторического печатного экземпляра
+- Evidence class: C · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Книга 1594 года библиографически засвидетельствована; описание приводит формат и VD16 S 9307.
+- Limits: Не подтверждает непосредственно присутствие гимна. Локатор тетради N получен у Smothers, не из просмотренного экземпляра. Абсолютное первенство не установлено.
+
+### SRC-PHOS-ALLATIUS-1645-CATALOG — Leo Allatius, De templis Graecorum recentioribus ... nec non De Graecorum hodie quorundam opinationibus, Cologne, 1645
+
+- URL: https://www.nationaltrustcollections.org.uk/object/3093232
+- Source role/type: Каталог учреждения-хранителя исторического издания
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Подтверждает выход книги 1645 года; другие экземпляры локализованы в Onassis Library и Google Books.
+- Limits: Страницы 179–181 не прочитаны; p. 180 с цитатой гимна указана Smothers. Не путать с другим произведением Allatius 1648. https://library.onassis.org/en/collection-items/allatios-leon-de-templis-graecorum-recentioribus-ad-ioannem-morinum-de-narthece ; https://books.google.co.uk/books?id=uUysLFgjpzgC .
+
+### SRC-PHOS-PARIS329-PINAKES — IRHT/CNRS Pinakes, Paris, BNF, Grec 0329, diktyon 49901
+
+- URL: https://pinakes.irht.cnrs.fr/notices/cote/49901/
+- Source role/type: Научный каталог рукописи
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Рукопись содержит Horologium XIII в., ff. 1–116; каталог указывает Gallica microfilm.
+- Limits: Лист 55 гимна указан у Smothers, а не удостоверен этим каталогом; изображение не просмотрено.
+
+### SRC-PHOS-ATHANASIUS-MARCELLINUS-GRC — Athanasius of Alexandria, Epistula ad Marcellinum de interpretatione Psalmorum, traditional §§27–30; Via Patrum sections 14–16
+
+- URL: https://viapatrum.org/works/athanasius-epistula-marcellinum/16/
+- Source role/type: Двуязычный цифровой текст патристического сочинения, греческий контекст
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Греческий текст противопоставляет цель псалмодии простому благозвучию и описывает её связь с гармонией помыслов.; Автор призывает не переделывать слова Псалтири, а произносить и петь написанное. В §14 цифровой разбивки различает обычное чтение и протяжённое пение.
+- Limits: https://viapatrum.org/works/athanasius-epistula-marcellinum/14/ ; параллельный контекст https://catholiclibrary.org/library/view?chunk.id=00000025&docId=Fathers-Synchronized-EN%2FAthanasius_the_Great_of_Alexandria__Epistula_ad_Marcellinum_de_interpretatione_Psalmorum.en.html . Разбивка на 17 разделов на сайте отличается от традиционной. Критический аппарат и печатная страница не сверены. Не выводить из образного толкования инструментов универсальный запрет или разрешение; речь о псалмах, не обо всех внебиблейских гимнах.
+
+### SRC-PHOS-AUGUSTINE-CONF-X33-LAT — Augustinus, Confessiones X.33.49–50, Latin CSEL text via Bibliothek der Kirchenväter, Fribourg
+
+- URL: https://bkv.unifr.ch/fr/works/cpl-251/compare/the-confessions-of-st-augustin-in-thirteen-books/178/aug-conf-csel
+- Source role/type: Латинский цифровой текст и параллельный перевод
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Августин признаёт пользу ясного, уместного пения священных слов, но осуждает в себе увлечение звучанием сильнее содержания.; Сдержанную псалмодию Афанасия он передаёт как услышанный рассказ, а не собственное наблюдение.
+- Limits: Сопоставлено с https://www.thelatinlibrary.com/augustine/conf10.shtml . Печатный аппарат не проверен. Августин описывает личную духовную борьбу, не устанавливает обязательный для всех темп, диапазон или стиль.

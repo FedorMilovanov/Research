@@ -3878,6 +3878,117 @@
     "С. 517–519: Роут основывает включение гимна на Василии и предполагает, что гимн не позднее Афиногена; это аргумент редактора, а не независимая рукописная датировка."
    ],
    "limits": "Латинский OCR читаем, греческий сильно повреждён. Не считать точные греческие варианты, страницу или аппарат визуально коллированными. Два дополнительных экземпляра локализованы https://play.google.com/store/books/details?id=D2kXAAAAIAAJ и https://play.google.com/store/books/details?id=w_cUAAAAQAAJ ; доступ к p. 515 через Google Books не получен. Исторический печатный текст не равнозначен рукописи; права на конкретное цифровое представление отдельно."
+  },
+  {
+   "id": "SRC-PHOS-SMOTHERS-1929",
+   "title": "Edgar R. Smothers, Φῶς ἱλαρόν, Recherches de Science Religieuse 19 (1929), pp. 266–283",
+   "url": "https://fr.scribd.com/document/744611610/Smothers-Phos-hilaron-RSR-19-1929-p266-283",
+   "type": "Историческая научная статья с критическим аппаратом, текстовый слой",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "В разделе I автор оспаривает первенство Ussher и приводит Pelargus 1594 (тетрадь N, последний лист verso и далее) и Allatius 1645, pp. 179–181.",
+    "Раздел II сопоставляет текст Pitra, Christ и парижские Часословы; Paris grec 329, f. 55, XIII в., назван согласным с Pitra. Рукопись Paris grec 331 имеет неполную концовку по автору. Приведены варианты Bodleian и ватиканских свидетелей."
+   ],
+   "limits": "Прочитаны французский текст и фрагменты аппарата, греческий OCR повреждён; точные сигнатуры, страницы и варианты проверять по изображению. Библиографическая запись https://www.biblindex.org/en/work-editions/hymnus-lumen-hilare/recherches-de-science-religieuse-19 подтверждает издание; инициалы в записи отличаются от подписи самой статьи. Не считать все указанные рукописи самостоятельно прочитанными."
+  },
+  {
+   "id": "SRC-PHOS-PELARGUS-1594-CATALOG",
+   "title": "Christophorus Pelargus, Enchiridion graecolatinum, Eichorn, 1594; bibliographic sale record, VD16 S 9307",
+   "url": "https://www.reiss-sohn.de/en/lots/9454-A187-175/",
+   "type": "Каталожное описание исторического печатного экземпляра",
+   "evidenceClass": "C",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Книга 1594 года библиографически засвидетельствована; описание приводит формат и VD16 S 9307."
+   ],
+   "limits": "Не подтверждает непосредственно присутствие гимна. Локатор тетради N получен у Smothers, не из просмотренного экземпляра. Абсолютное первенство не установлено."
+  },
+  {
+   "id": "SRC-PHOS-ALLATIUS-1645-CATALOG",
+   "title": "Leo Allatius, De templis Graecorum recentioribus ... nec non De Graecorum hodie quorundam opinationibus, Cologne, 1645",
+   "url": "https://www.nationaltrustcollections.org.uk/object/3093232",
+   "type": "Каталог учреждения-хранителя исторического издания",
+   "evidenceClass": "A2",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Подтверждает выход книги 1645 года; другие экземпляры локализованы в Onassis Library и Google Books."
+   ],
+   "limits": "Страницы 179–181 не прочитаны; p. 180 с цитатой гимна указана Smothers. Не путать с другим произведением Allatius 1648. https://library.onassis.org/en/collection-items/allatios-leon-de-templis-graecorum-recentioribus-ad-ioannem-morinum-de-narthece ; https://books.google.co.uk/books?id=uUysLFgjpzgC ."
+  },
+  {
+   "id": "SRC-PHOS-PARIS329-PINAKES",
+   "title": "IRHT/CNRS Pinakes, Paris, BNF, Grec 0329, diktyon 49901",
+   "url": "https://pinakes.irht.cnrs.fr/notices/cote/49901/",
+   "type": "Научный каталог рукописи",
+   "evidenceClass": "A2",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Рукопись содержит Horologium XIII в., ff. 1–116; каталог указывает Gallica microfilm."
+   ],
+   "limits": "Лист 55 гимна указан у Smothers, а не удостоверен этим каталогом; изображение не просмотрено."
+  },
+  {
+   "id": "SRC-PHOS-ATHANASIUS-MARCELLINUS-GRC",
+   "title": "Athanasius of Alexandria, Epistula ad Marcellinum de interpretatione Psalmorum, traditional §§27–30; Via Patrum sections 14–16",
+   "url": "https://viapatrum.org/works/athanasius-epistula-marcellinum/16/",
+   "type": "Двуязычный цифровой текст патристического сочинения, греческий контекст",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Греческий текст противопоставляет цель псалмодии простому благозвучию и описывает её связь с гармонией помыслов.",
+    "Автор призывает не переделывать слова Псалтири, а произносить и петь написанное. В §14 цифровой разбивки различает обычное чтение и протяжённое пение."
+   ],
+   "limits": "https://viapatrum.org/works/athanasius-epistula-marcellinum/14/ ; параллельный контекст https://catholiclibrary.org/library/view?chunk.id=00000025&docId=Fathers-Synchronized-EN%2FAthanasius_the_Great_of_Alexandria__Epistula_ad_Marcellinum_de_interpretatione_Psalmorum.en.html . Разбивка на 17 разделов на сайте отличается от традиционной. Критический аппарат и печатная страница не сверены. Не выводить из образного толкования инструментов универсальный запрет или разрешение; речь о псалмах, не обо всех внебиблейских гимнах."
+  },
+  {
+   "id": "SRC-PHOS-AUGUSTINE-CONF-X33-LAT",
+   "title": "Augustinus, Confessiones X.33.49–50, Latin CSEL text via Bibliothek der Kirchenväter, Fribourg",
+   "url": "https://bkv.unifr.ch/fr/works/cpl-251/compare/the-confessions-of-st-augustin-in-thirteen-books/178/aug-conf-csel",
+   "type": "Латинский цифровой текст и параллельный перевод",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Августин признаёт пользу ясного, уместного пения священных слов, но осуждает в себе увлечение звучанием сильнее содержания.",
+    "Сдержанную псалмодию Афанасия он передаёт как услышанный рассказ, а не собственное наблюдение."
+   ],
+   "limits": "Сопоставлено с https://www.thelatinlibrary.com/augustine/conf10.shtml . Печатный аппарат не проверен. Августин описывает личную духовную борьбу, не устанавливает обязательный для всех темп, диапазон или стиль."
   }
  ]
 }
