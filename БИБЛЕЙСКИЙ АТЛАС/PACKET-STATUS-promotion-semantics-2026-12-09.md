@@ -573,3 +573,19 @@ gh api /installation/repositories → 403 (тот же отказ)
 | Владелец | **MAX ATLAS** — source-page readback → W13 source/export → новая exact-route/integrity проверка; до этого не Product fix/release approval |
 
 Полный 38-row ledger — `CANDIDATE-EVIDENCE-atlas-w13-photo-provenance-2026-12-07.md` + `probes/w13-photo-payload-ledger.json`; воспроизводитель read-only, без HTTP: `probes/w13-photo-payload-audit.py`. Product и AuditRepo не изменялись.
+
+---
+
+### 4l §42 — current-main mutation replay, **extract-stage only** (читать после 4k)
+
+Remote Product `main` и локальный read-only clone независимо совпали на `7d98a58c11479c8e4a1f8c440b31a2ebb5bcc47f`. В `atlas-extract-places.js` `listMapSlugs()` всё ещё использует bare `.sort()` (blob `569764b3f881017d6ad79236fb7e6bd3eceb50bf`). В `git archive HEAD` временно перенёс `yeshua` вперёд или развернул отсортированные slugs; Product не менял.
+
+| Режим | Exit | occurrences → canonical | duplicate IDs | `jericho` placement | Горница `names.he` |
+|---|---:|---:|---|---|---|
+| sorted | 0 | 144 → 124 | нет | `(645,789)` | `הָעֲלִיָּה` |
+| yeshua-first | 0 | 144 → 124 | нет | `(645,791)` | `הַסְּעֻדָּה הָאַחֲרוֹנָה` |
+| reverse | 0 | 144 → 125 | `antioch` | `(645,791)` | `הַסְּעֻדָּה הָאַחֲרוֹנָה` |
+
+Штатные числа 144/124/15 для baseline и yeshua-first не меняются, но значения draft меняются. Reverse `extract` сам дублирующий canonical ID пропускает. Полные JSON SHA-256 и граница теста — §51 в evidence note.
+
+**Ограничение:** OpenBible cache отсутствует; `enrich` проверенно останавливается с exit 1 до чтения draft. Поэтому нынешние enrich/promote не валидированы этим прогоном и прежний downstream-результат §42 к `7d98a58c` не приписываю. Это только измеренная чувствительность текущего `extract`, не утверждение о записанном каталоге и не Product fix. Product/AuditRepo не изменялись.

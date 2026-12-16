@@ -4149,3 +4149,38 @@ source-level verdicts                3 PARTIAL; 35 NOT_TESTED
 - В результате три row — `PARTIAL` по локальному route/renderer + prior W53 source report; прочие **35** — `NOT_TESTED`. `src/thumb` совпадает только по requested title/URL; бинарные оригиналы/thumbs не загружены.
 - Следующий владелец всего source-readback — **MAX ATLAS**: независимо сверить 36 Commons pages; два внешних originals — отдельная rights/source проверка; затем применить или отклонить candidate в W13 source/export и подтвердить новый exact route/integrity. До этого — evidence handoff, не Product fix и не approval выпуска.
 - Product/AuditRepo файлы, refs, CI и deployment не изменялись. Не открывал новый PR и не создавал competing branch; результат помещён в существующий Research PR #666.
+
+---
+
+## 51. §42 — повторный mutation replay на current Product main `7d98a58c`
+
+Это именно refresh старого §42 на текущем ref, а не пересмотр остальных разделов и не предложение менять Product. Remote `refs/heads/main` сверена через `git ls-remote` с Product checkout: оба указывают **`7d98a58c11479c8e4a1f8c440b31a2ebb5bcc47f`**. В исходном Product скрипте `scripts/atlas-extract-places.js` (`listMapSlugs()`, строки 69–73; Git blob **`569764b3f881017d6ad79236fb7e6bd3eceb50bf`**) остаётся `.sort()` без comparator/явно заявленного контрактного порядка.
+
+### 51.1 Метод без изменения Product
+
+Создана временная чистая копия `git archive HEAD` в `/tmp/gb42-current-main.p8KAS3`. В **этой изолированной копии** только для пробы инструментировал `listMapSlugs()` после штатной сортировки: режим `yeshua-first` переносил slug `yeshua` в начало, режим `reverse` обращал отсортированный список. JSON-источники/route-файлы и все остальные скрипты оставлены как в current main. Product clone после пробы чистый; исходники и draft в Product не менялись.
+
+### 51.2 Наблюдаемый результат на текущих route-файлах
+
+| Режим обхода | Extract exit | occurrences | кандидаты | crossMap | duplicate canonical IDs | SHA-256 `places-draft.json` |
+|---|---:|---:|---:|---:|---|---|
+| штатный sorted | 0 | 144 | 124 | 15 | нет | `3e445876a68451ab6b32c08df43191b19b420c8367239baf75b280cb7e0f5762` |
+| `yeshua-first` | 0 | 144 | 124 | 15 | нет | `908102b3066001cf8b5e7907a77ba8d3e4e060571dce110858dca5d431dc216e` |
+| reverse sorted | 0 | 144 | 125 | 15 | `antioch` | `32b3f50476824b5c7b3c48b225682c913c2b404cfa0fd55ddc6d36c556ad8f79` |
+
+В baseline и `yeshua-first` множества canonical IDs и membership of `maps[]` совпадают. При этом draft **содержательно меняется**:
+
+```text
+jericho.placements.levant     {x:645, y:789} → {x:645, y:791}
+jerusalem--горница.names.he    הָעֲלִיָּה → הַסְּעֻדָּה הָאַחֲרוֹנָה
+```
+
+В каждой из этих двух записей меняется ещё и порядок occurrences/maps в массиве. Остальные сравниваемые `placements`, `names.ru` и членство `maps[]` совпадают. То есть текущий replay вновь показывает, что одинаковые входные route records при иной последовательности карт дают отличный draft; штатные счётчики `occurrences/canonical/crossMap` сами по себе эту разницу не показывают.
+
+На `reverse` текущий **extract завершается exit 0** и пишет 125 кандидатов, включая два canonical entry с ID `antioch`; его проверка вхождений L227–237 ловит потерю/повтор `map:localId`, но не дубли canonical `id`.
+
+### 51.3 Чёткая граница результата
+
+В Product checkout и в изолированной копии нет `.cache/openbible/ancient.jsonl` и `modern.jsonl`. Я проверил downstream шаг: `atlas-enrich-places.js` завершается **exit 1 до чтения draft** с сообщением «нет кэша `.cache/openbible/ancient.jsonl`». Снапшот не скачивал. Поэтому на current main **не запускались** успешные `enrich` и `promote`; не утверждаю, что текущий downstream gate поймал бы reverse duplicate или что каталог был бы записан. Ранее описанное в §42 поведение enrich/promote не переношу на новый commit без исполнения.
+
+**Вывод ровно в измеренном объёме:** чувствительность к порядку остаётся воспроизведённой в current-main `extract` и видна в данных draft; reverse создаёт дубли canonical ID, пропускаемые extract-stage проверкой. Это не доказательство текущей порчи канонического каталога, не end-to-end повтор старого опыта и не Product patch. Ни один Product/AuditRepo файл не изменён.
