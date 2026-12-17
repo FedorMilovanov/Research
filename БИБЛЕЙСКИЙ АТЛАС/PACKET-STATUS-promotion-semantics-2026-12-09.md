@@ -628,3 +628,9 @@ On all modes failed `enrich` left draft bytes unchanged. I did not alter that or
 ### 4o §42 — scratch-only follow-through on `e86fac10`: six more mapping gaps
 
 Product latest main **`e86fac109c7d6888d60c0e4c47925e387daf42ca`**; changes since b17 are release-only, no Atlas files changed. In a disposable archive only, removed the orphan `overrides.hebron-shoftim` row to learn what the current baseline fails on next. Sorted and yeshua-first enrich now reach summary (`auto=52 curated=48 noMatch=18`) but stop with six unmapped generated IDs: `akkad`, `babylon--башня`, `eden`, `mari`, `paran-region`, `uruk-city`; `withGeo=100`, `wikidata=95`. Reverse still stops first at duplicate `antioch`. All failed drafts remain byte-identical to extract output. No guesses or Product edits; no successful enrich, no promote, no catalog claim. On e86 the §49 candidate also passes apply-check and baseline remains byte-identical before/after; mutation cases were not rerun because Atlas paths are unchanged. Full qualification §54.
+
+---
+
+### 4p §42 — raw-draft `promote` guard probe (не штатный e2e)
+
+На Product `e86fac10`, disposable archive + реальный 2021-11 cache: свежий sorted extract даёт 124 записи, без `hebron-shoftim`; `review-decisions.mergeInto` всё ещё требует `hebron-shoftim → hebron`. Прямой вызов promote на raw extract draft (до enrich, только чтобы проверить ранний guard) завершился exit 1: `mergeInto: hebron-shoftim → hebron — запись не найдена`. Digest каталога до/после неизменен. Это не штатный pipeline/promote result и не Product write; подробные границы — evidence §55.

@@ -4301,3 +4301,17 @@ reverse      extract 0; enrich 1
 For all three, the enriched draft was **not written** (its SHA-256 stayed exactly at the raw extract output). This isolates two categories without changing Product: (1) two otherwise valid-order modes cannot complete enrichment because six current extracted IDs have no override/noMatch decision; (2) reverse is rejected earlier for duplicate canonical ID. The original unmodified Product run also stops on its stale `hebron-shoftim` override. `promote` remains unrun because no successful enriched draft exists. The six entries are diagnostic facts, **not** recommendations to guess `noMatch` or to modify mapping.
 
 Product remote `main` remained `e86fac10` at final check. On this exact head the §49 candidate also passes `git apply --check`; patched/unpatched `atlas-data-check.js` baselines both exit 0 with byte-identical output. The 24-case mutation set was not rerun on e86 because the Atlas checker/schema/data paths are unchanged from its d892 run. This still does not establish a current-main catalog write or end-to-end promote outcome.
+
+---
+
+## 55. §42 — `promote` guard probe on fresh raw draft: stale `mergeInto` key stops before publication
+
+Последний точный Product ref **`e86fac109c7d6888d60c0e4c47925e387daf42ca`**; повторный `git ls-remote` подтвердил его, Atlas paths без изменений. Чтобы проверить следующий путь после текущих enrichment blockers, в disposable archive с тем же OpenBible cache выполнил штатный sorted `extract`, затем **напрямую** вызвал `atlas-promote-places.js` на его raw (ещё не enrich-нутом) draft. Это намеренно только probe ранней проверки, не штатный pipeline replay.
+
+- Свежий extract: 144 occurrences → 124 canonical entries; `hebron-shoftim` отсутствует, `hebron` присутствует.
+- `review-decisions.json` всё ещё содержит `mergeInto.hebron-shoftim = hebron`.
+- В `atlas-promote-places.js` L1047–1051 цикл требует, чтобы и `dupId`, и `targetId` существовали в `draft.places`; иначе немедленно завершает процесс с ошибкой.
+- Прямой probe на raw fresh draft: exit 1, точный вывод `❌ mergeInto: hebron-shoftim → hebron — запись не найдена`.
+- SHA-256 каталога `data/atlas/places/*.json` до/после probe совпадает: **`ea839b8d8d111270e86db5d806f443fa19ef516107f1f8226859ed6f296b8bd6`**; каталог не менялся.
+
+Это показывает ещё один текущий precondition, но **не** результат нормального end-to-end запуска: сначала текущий `enrich` уже останавливается на `hebron-shoftim`/шести unmapped IDs (§53–54), а `promote` здесь был вызван без успешного enrichment. Не утверждаю, что в настоящей последовательности `promote` был достигнут, и не предлагаю молча удалять `mergeInto`: решение относится к каноническим входам/владельцу. Product/AuditRepo не изменялись.
