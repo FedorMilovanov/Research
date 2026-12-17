@@ -652,3 +652,9 @@ Current extract origins read back: `akkad` (`nachalo:akkad`), `babylon--башн
 ### 4s §42 — six source-side leads; not mapping authority
 
 On exact OpenBible snapshot `7eb18a5e`, read-only name/scripture crosswalk: `akkad` ↔ nearby `accad` (Gen 10:10; multiple modern alternatives); generated `babylon--башня` ↔ `babel` (Gen 11:9; city association, no Etemenanki row); `eden` ↔ `eden-1` (garden/special, competing locations); `mari` has no exact whole-token identity row in 1,342 ancient records and is a route context card; `paran-region` ↔ regional `paran` (route `placeId` differs from extracted ID); `uruk-city` ↔ `erech` (Gen 10:10; Uruk identity). All are source-side leads only. Exact-match auto-enrichment remains; no override/noMatch decision or Product edit. Full row IDs, reference details, and limits: evidence §58.
+
+---
+
+### 4t §42 — current canonical registry crosswalk (after 4s)
+
+Fresh extract vs current `places/*.json`: all six route occurrences already have canonical registry coverage—`akkad`, `eden`, `mari`, `uruk-city` direct; `paran-region` is claimed by canonical `paran` with `sameAs.openbible=paran`; `nachalo:babylon` is currently claimed by city `babylon`, not a separate tower card. Extractor uses `p.id`, not route `p.placeId`; Paran's route has `id=paran-region`, `placeId=paran`, while canonical `paran.json` maps localId `paran-region`. G4 contract test passes against all 11 maps. Fresh-draft enrich still fails because it does not import existing canonical rows. Evidence §59; no Product edit or mapping decision.

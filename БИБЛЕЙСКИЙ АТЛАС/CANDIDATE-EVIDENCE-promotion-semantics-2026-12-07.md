@@ -4366,3 +4366,28 @@ Follow-up to §57: the exact-slug check was not enough to distinguish “no sour
 | `uruk-city` — `nachalo:uruk-city`, displayed as “Эрех (Урук)”; route cites Gen 10:10 and identifies Erech with Uruk. | `erech` (row 427; `a5db1a6`), settlement; `Gen.10.10`, `Ezra.4.9`; source identification and sole modern association are Uruk. | The alias and verse line up directly, but a source-side lead is not approval to add the override or adopt the source’s coordinate/identification payload into the canonical registry. |
 
 The current `atlas-enrich-places.js` auto path is exact `draft.id == url_slug`; it has no fuzzy/alias match. Otherwise a curated `overrides` entry or explicit `noMatch` record is required. So these source rows explain what merits owner review, not how the pipeline should be made to pass. No candidate was written to `openbible-mapping.json`, no `noMatch` was inferred, and no hypothetical mapping was used to bypass the §42 blocker. Product and AuditRepo remain untouched; this does not establish successful `enrich`, `promote`, or any catalog write.
+
+---
+
+## 59. §42 — six enrichment failures are draft-key gaps, not six empty registry slots
+
+Rebuilt the current `e86fac109c7d6888d60c0e4c47925e387daf42ca` extract from a fresh disposable archive, then matched each generated `maps[]` route occurrence to the committed `data/atlas/places/*.json` `maps[]` claims. The six failed `enrich` IDs are not six wholly absent route/registry records:
+
+| Fresh raw draft ID | Generated route occurrence | Current canonical registry owner | Existing canonical state relevant to this comparison |
+|---|---|---|---|
+| `akkad` | `nachalo:akkad` | `akkad` (`places/akkad.json`) | exact same ID and map claim; Wikidata `Q150996`; `needsReview: true`; no OpenBible sameAs |
+| `babylon--башня` | `nachalo:babylon` | `babylon` (`places/babylon.json`) | no standalone tower card. The current city record already claims this local occurrence, has OpenBible `babylon-1`, `needsReview: false`; fresh extract turns the route label `Вавилон · башня` into a child candidate with `parentId: babylon` but retains the same `maps[]` local ID |
+| `eden` | `nachalo:eden` | `eden` (`places/eden.json`) | exact same ID and map claim; Wikidata `Q19014`; `needsReview: true`; no OpenBible sameAs |
+| `mari` | `avraam:mari` | `mari` (`places/mari.json`) | exact same ID and map claim; Wikidata `Q46841`, Tell Hariri identification/coordinates; `needsReview: false`; no OpenBible sameAs |
+| `paran-region` | `avraam:paran-region` | `paran` (`places/paran.json`) | canonical ID differs, but existing map claim is `localId: paran-region`; canonical record already has OpenBible `paran` and `needsReview: false` |
+| `uruk-city` | `nachalo:uruk-city` | `uruk-city` (`places/uruk-city.json`) | exact same ID and map claim; Pleiades `912986` + Wikidata `Q168518`; `needsReview: false`; no OpenBible sameAs |
+
+### 59.1 Extractor vs the existing `placeId` binding
+
+Current Product `scripts/atlas-extract-places.js` collects `localId: p.id` from route cards (lines 78–90) and builds candidate IDs from that local ID; it does not read route `p.placeId`. For the Paran route, current JSON contains both `id: paran-region` and `placeId: paran`. Product commit `03b095e8a4` changed the latter from `paran-region` to `paran`, leaving the route `id` intact. The committed canonical card `places/paran.json` has `id: paran`, claims `avraam:paran-region`, and already carries `sameAs.openbible: paran`. A fresh extract nevertheless emits `paran-region`, which has no mapping entry. This is a concrete route-ID / canonical-ID / draft-ID divergence; it does **not** authorize changing the extractor or mapping in this Research task.
+
+Product `scripts/atlas-gate.js` G4 uses the canonical `maps[]` local-ID claims to check `route.id → route.placeId`; the Product contract test reports G4 passing against all 11 live route registries. Thus this evidence distinguishes a passing current route-to-catalog binding from the separate fresh-draft enrich failure. The current enricher reads the raw draft and mapping/cache, not the existing canonical place files, so existing catalog metadata does not cause those generated draft IDs to pass `atlas-enrich`.
+
+### 59.2 Boundary
+
+The six `enrich` gaps remain real for the attempted fresh-draft pipeline; this crosswalk only corrects their interpretation as **draft key / regeneration gaps**, not six missing current catalog rows. `akkad`/`eden` still carry `needsReview: true`; no current OpenBible sameAs exists for `akkad`, `eden`, `mari`, or `uruk-city`; and the tower candidate is not a separate canonical card. The existing `paran` association and all other registry facts above were read only. No Product/AuditRepo file, mapping, route, or canonical card was edited; no hypothetical `enrich` bypass, promotion, or catalog write was attempted.
