@@ -26,7 +26,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from check_copy_lengths import description, pinned, telegram_visible  # noqa: E402
+from check_copy_lengths import (  # noqa: E402
+    PHOS_COUNT_SITES, description, phos_counts, pinned, rewrite_phos_counts, telegram_visible,
+)
 
 DOCS = [
     "SUNO_HYMNS/README.md",
@@ -77,22 +79,33 @@ def main() -> int:
         (re.compile(r"(\*\*Закреп 2\*\*[^\n]{0,40}?)\d+(\s*знак)"), rf"\g<1>{pins[1]}\g<2>"),
     ]
 
+    # Resolve every PHOS site before writing anything, so missing/duplicate
+    # declarations cannot leave a half-synchronised PHOS package.
+    phos = phos_counts()
+    phos_docs = {f"SUNO_HYMNS/SUNO/{name}": name for name in PHOS_COUNT_SITES}
+    for path, name in phos_docs.items():
+        rewrite_phos_counts(name, (ROOT / path).read_text(encoding="utf-8"), phos)
+    print(f"PHOS-001 measured: {phos[0]}/{phos[1]}/{phos[2]} characters")
+
     changed: list[str] = []
-    for name in DOCS:
+    for name in dict.fromkeys([*DOCS, *phos_docs]):
         path = ROOT / name
         if not path.exists():
             continue
         text = original = path.read_text(encoding="utf-8")
-        text = rules[0][0].sub(str(5000 - desc), text)
-        text = rules[1][0].sub(str(desc), text)
-        text = rules[2][0].sub(str(desc), text)
-        text = rules[3][0].sub(str(desc), text)
-        text = rules[4][0].sub(str(desc), text)
-        text = rules[5][0].sub(str(desc), text)
-        for pattern, replacement in pair_rules:
-            text = pattern.sub(replacement, text)
-        # Telegram: «Длина: **1477** видимых знаков»
-        text = re.sub(r"(Длина: \*\*)\d+(\*\* видимых знаков)", rf"\g<1>{tg}\g<2>", text)
+        if name in DOCS:
+            # Existing DUTCH substitutions only; PHOS-only documents are never
+            # sent through these patterns. Protect PHOS live rows in shared docs.
+            def legacy(line: str) -> str:
+                if "PHOS-001_YOUTUBE.md" in line or line.startswith("| P7 |"):
+                    return line
+                for pattern, replacement in rules + pair_rules:
+                    line = pattern.sub(replacement, line)
+                return re.sub(r"(Длина: \*\*)\d+(\*\* видимых знаков)", rf"\g<1>{tg}\g<2>", line)
+
+            text = "".join(legacy(line) for line in text.splitlines(keepends=True))
+        if name in phos_docs:
+            text = rewrite_phos_counts(phos_docs[name], text, phos)
         if text != original:
             changed.append(name)
             if not args.check:

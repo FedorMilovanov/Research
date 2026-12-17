@@ -1,6 +1,6 @@
 # OPEN_HOLDS — открытые HOLD-ы реестров SUNO_HYMNS
 
-Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-11-15. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
+Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-12-17. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
 
 Смысл сводки: HOLD — это обещание, которое ещё не исполнено. Список ниже — перечень того, что в текстах рубрики **нельзя** выдавать за проверенное.
 
@@ -17,8 +17,8 @@
 |---|---|---|
 | `ARCHIVE_HOLD` | 17 | 29 |
 | `LOCATOR_HOLD` | 31 | 15 |
-| `EVIDENCE_HOLD` | 4 | 11 |
-| `RIGHTS_HOLD` | 133 | 43 |
+| `EVIDENCE_HOLD` | 5 | 11 |
+| `RIGHTS_HOLD` | 197 | 45 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -228,6 +228,8 @@
 
 - `SRC-HB-1938-PRINT` — Psalmen en Gezangen voor den Eeredienst (Hervormde Bundel, 1938) — printed object  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-IGNATIUS-EPHESIANS-LAKE-CCEL` — Ignatius of Antioch, Epistula ad Ephesios IV.1–2, Greek text in Kirsopp Lake, The Apostolic Fathers, LCL 24 (1912), CCEL transcription  
+  доступ: `FULL_OBJECT_VERIFIED`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-AUG372` — Проповедь 372 «На Рождество Господне», приписываемая Августину, — цитата шестой строфы с именем Амвросия  
@@ -287,6 +289,8 @@
 - `SRC-L-HERT-I-1673-34` — I. Hert-sterckte in Jehova, Op 1 Sam. 30:6 — critical-edition item 34  
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-L-SCHEPSELEN-51` — Schepselen niet en Jesus al — critical-edition item 51  
+  доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
+- `SRC-PHOS-OXY-HAGEL-2016` — Stefan Hagel, ‘Leading Notes’ in Ancient Near Eastern and Greek Music and Their Relation to Instrument Design, Studien zur Musikarchäologie X (2016), p. 138  
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-PHOS-SHOEMAKER-2008-KOLLYRIDIANS` — Stephen J. Shoemaker, «Epiphanius of Salamis, the Kollyridians, and the Early Dormition Narratives: The Cult of the Virgin in the Fourth Century», Journal of Early Christian Studies 16.3 (2008): 371–401, DOI 10.1353/earl.0.0185 — аннотация прочитана, полный текст за пейволлом  
   доступ: `LINK_ONLY`, права: `PERMISSION_REQUIRED`
