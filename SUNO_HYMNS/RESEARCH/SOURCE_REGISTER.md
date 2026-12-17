@@ -2379,3 +2379,35 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
 - Supports: Новая песнь связана с новым человеком, Новым Заветом, любовью, миром и единством; Обновление во Христе по благодати противопоставлено ветхости греха
 - Limits: Печатное издание и аппарат не сверены; права не выяснены; не quote-safe. Английская разбивка абзацев не гарантирует совпадения локаторов. Антираскольническая полемика и типология автора не заменяют историческую экзегезу псалма.
+
+### SRC-AQUINAS-ST-IIII-Q91-A2-NE — Thomas Aquinas, Summa Theologiae II-II q.91 a.2, English Dominican translation (1920), New Advent
+
+- URL: https://www.newadvent.org/summa/3091.htm
+- Source role/type: Английский перевод, цифровая публикация; прочитаны a.2, obj.4 и ad4, основной ответ
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Аквинат обосновывает пользу вокального пения для благочестия; отдельно возражает против некоторых инструментов, привлекая Аристотеля и типологию ВЗ
+- Limits: Текст английского перевода, не сверенный с латинским изданием и печатными страницами. Онлайн-редакция указывает copyright 2017; права не выяснены. Не всеобщая перепись практики XIII века; не quote-safe.
+
+### SRC-LAODICEA-CANONS-15-17-59-NPNF — Synod of Laodicea, canons 15, 17, 59, Henry Percival, NPNF II.14 (1900), New Advent
+
+- URL: https://www.newadvent.org/fathers/3806.htm
+- Source role/type: Цифровой английский перевод соборных правил
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Правило 15 ограничивает церковное пение каноническими певцами; правило 17 предусматривает чтения между псалмами; правило 59 ограничивает частные псалмы и неканонические книги
+- Limits: Прочитаны указанные правила и вводная справка, не греческий критический текст и не печатные страницы. Точная дата собора спорна; текст нормы не доказывает повсеместное исполнение. Права не выяснены.
+
+### SRC-LAODICEA-CANON15-HEFELE-NPNF — Hefele, note to Laodicea canon XV, NPNF II.14, Wikisource
+
+- URL: https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_1/Synod_of_Laodicea/Canons/Canon_XV
+- Source role/type: Исторический комментарий в цифровом воспроизведении NPNF
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Гефеле сопоставляет толкования Биния, Ван Эспена, Неандера и Бингема; предпочитает ограничение ведущих, а не всего участия мирян
+- Limits: Это позднейшее толкование правила, не его буквальный текст. Привлечённые Гефеле свидетельства Василия и Златоуста здесь отдельно не коллированы. Скан страницы и условия переиспользования не сверены.
+
+### SRC-LAODICEA-CANON59-HEFELE-NPNF — Hefele, note to Laodicea canon LIX, NPNF II.14, Wikisource
+
+- URL: https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_1/Synod_of_Laodicea/Canons/Canon_LIX
+- Source role/type: Исторический комментарий в цифровом воспроизведении NPNF
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Гефеле со ссылкой на Люфта толкует запрет частных псалмов как ограничение неутверждённых церковных гимнов
+- Limits: Историческая интерпретация, не буквальная формула канона и не доказательство допустимости всякого внебиблейского гимна. Примеры рецепции и печатные страницы отдельно не сверены; права не выяснены.

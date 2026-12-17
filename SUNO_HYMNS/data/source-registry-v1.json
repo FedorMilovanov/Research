@@ -4413,6 +4413,78 @@
     "Обновление во Христе по благодати противопоставлено ветхости греха"
    ],
    "limits": "Печатное издание и аппарат не сверены; права не выяснены; не quote-safe. Английская разбивка абзацев не гарантирует совпадения локаторов. Антираскольническая полемика и типология автора не заменяют историческую экзегезу псалма."
+  },
+  {
+   "id": "SRC-AQUINAS-ST-IIII-Q91-A2-NE",
+   "title": "Thomas Aquinas, Summa Theologiae II-II q.91 a.2, English Dominican translation (1920), New Advent",
+   "url": "https://www.newadvent.org/summa/3091.htm",
+   "type": "Английский перевод, цифровая публикация; прочитаны a.2, obj.4 и ad4, основной ответ",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Аквинат обосновывает пользу вокального пения для благочестия; отдельно возражает против некоторых инструментов, привлекая Аристотеля и типологию ВЗ"
+   ],
+   "limits": "Текст английского перевода, не сверенный с латинским изданием и печатными страницами. Онлайн-редакция указывает copyright 2017; права не выяснены. Не всеобщая перепись практики XIII века; не quote-safe."
+  },
+  {
+   "id": "SRC-LAODICEA-CANONS-15-17-59-NPNF",
+   "title": "Synod of Laodicea, canons 15, 17, 59, Henry Percival, NPNF II.14 (1900), New Advent",
+   "url": "https://www.newadvent.org/fathers/3806.htm",
+   "type": "Цифровой английский перевод соборных правил",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Правило 15 ограничивает церковное пение каноническими певцами; правило 17 предусматривает чтения между псалмами; правило 59 ограничивает частные псалмы и неканонические книги"
+   ],
+   "limits": "Прочитаны указанные правила и вводная справка, не греческий критический текст и не печатные страницы. Точная дата собора спорна; текст нормы не доказывает повсеместное исполнение. Права не выяснены."
+  },
+  {
+   "id": "SRC-LAODICEA-CANON15-HEFELE-NPNF",
+   "title": "Hefele, note to Laodicea canon XV, NPNF II.14, Wikisource",
+   "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_1/Synod_of_Laodicea/Canons/Canon_XV",
+   "type": "Исторический комментарий в цифровом воспроизведении NPNF",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Гефеле сопоставляет толкования Биния, Ван Эспена, Неандера и Бингема; предпочитает ограничение ведущих, а не всего участия мирян"
+   ],
+   "limits": "Это позднейшее толкование правила, не его буквальный текст. Привлечённые Гефеле свидетельства Василия и Златоуста здесь отдельно не коллированы. Скан страницы и условия переиспользования не сверены."
+  },
+  {
+   "id": "SRC-LAODICEA-CANON59-HEFELE-NPNF",
+   "title": "Hefele, note to Laodicea canon LIX, NPNF II.14, Wikisource",
+   "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_1/Synod_of_Laodicea/Canons/Canon_LIX",
+   "type": "Исторический комментарий в цифровом воспроизведении NPNF",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Гефеле со ссылкой на Люфта толкует запрет частных псалмов как ограничение неутверждённых церковных гимнов"
+   ],
+   "limits": "Историческая интерпретация, не буквальная формула канона и не доказательство допустимости всякого внебиблейского гимна. Примеры рецепции и печатные страницы отдельно не сверены; права не выяснены."
   }
  ]
 }

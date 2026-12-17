@@ -132,3 +132,31 @@ Kelhoffer рассматривает χορός как «хор», а не ав
 - SRC-PHOS-ATHANASIUS-MARCELLINUS-GRC: PG 27:40–44 в цифровых фрагментах подтверждает гармонию внутреннего человека как цель псалмодии; новых записей не требуется.
 
 Для SING-003/004 и SING-006/007 использовать существующие тезисы с их ограничениями. SING-002 теперь имеет самостоятельное историческое толкование; STOP_DISCOVERY до редакционной приёмки. Не изменять статьи и не снимать права или архивные HOLD автоматически.
+
+## 9. Сквозная сверка исторических врезок и границы приёмки — W34
+
+Срез рукописей: HEAD W33 `5d70b8c183927601b3747eb790d39c86e7e423e8`. Все восемь статей уже содержат исторические врезки (W25–W32); утверждения §§4 и 7 о неизменённых статьях относятся к прежним волнам. Врезки остаются пересказами, не quote-safe цитатами.
+
+| Статья | Действующие тезисы реестра |
+|---|---|
+| SING-001 | CLM-JEROME-EPH519-HEART-AND-WORD; CLM-AUGUSTINE-HYMN-DEFINITION; CLM-CLEMENT-PAED-PSALM-SPIRITUAL-SONG |
+| SING-002 | CLM-AUGUSTINE-NEW-SONG-CHARITY; CLM-AUGUSTINE-NEW-SONG-NEW-MAN |
+| SING-003 | CLM-IGNATIUS-CHORUS-UNITY; CLM-CASSIAN-EGYPT-PSALMODY-STRUCTURE; CLM-PHOS-BASIL-LETTER207-PSALMODY |
+| SING-004 | CLM-IGNATIUS-CHORUS-UNITY; CLM-CLEMENT-PAED-PSALM-SPIRITUAL-SONG; CLM-AUGUSTINE-PRAISE-LIFE-PS148 |
+| SING-005 | CLM-CLEMENT-PAED-INSTRUMENTS-MEAL; CLM-ORIGEN-CELSUM-HYMNS-GOD-WORD; CLM-ORIGEN-PS80-PROPHET-INSTRUMENT; CLM-AQUINAS-Q91-SONG-INSTRUMENTS |
+| SING-006 | CLM-JEROME-EPH519-HEART-AND-WORD; CLM-PHOS-ATHANASIUS-PSALMODY-PURPOSE; CLM-PHOS-BASIL-HOM-PS1-MELODY; CLM-ORIGEN-PS80-PROPHET-INSTRUMENT |
+| SING-007 | CLM-CLEMENT-PAED-INSTRUMENTS-MEAL; CLM-CLEMENT-PAED-PSALM-SPIRITUAL-SONG; CLM-PHOS-BASIL-HOM-PS1-MELODY |
+| SING-008 | CLM-AUGUSTINE-PRAISE-LIFE-PS148; CLM-ORIGEN-CELSUM-HYMNS-GOD-WORD; CLM-LAODICEA-PSALMODY-CANONS; CLM-LAODICEA-HEFELE-INTERPRETATION |
+
+### 9.1. Закрытые пробелы учёта
+
+Аквинат: непосредственно прочитаны [STh II-II q.91 a.2](https://www.newadvent.org/summa/3091.htm), obj.4, основной ответ и ad4. Английский перевод 1920 года, онлайн-редакция New Advent. Позиция автора отличается от утверждения о практике всей западной церкви. Латинский текст и печатные страницы не сверены.
+
+Лаодикия: [правила 15, 17 и 59](https://www.newadvent.org/fathers/3806.htm) по NPNF II.14 (1900). Отдельно прочитаны примечания Гефеле к [XV](https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_1/Synod_of_Laodicea/Canons/Canon_XV) и [LIX](https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_1/Synod_of_Laodicea/Canons/Canon_LIX). Предпочтение одного толкования у историка не превращено в буквальное содержание правила. Точная дата собора, греческая колляция и независимая проверка всех примеров рецепции остаются открытыми.
+
+### 9.2. Решение о готовности
+
+- 8/8 врезок сопоставлены с досье и реестром тезисов, 4 новых цифровых источника и 3 тезиса заполняют два ранее обнаруженных пробела. Исторические тексты ранее зарегистрированных авторов заново постранично не коллировались.
+- У источников в действующей карте сохраняется RIGHTS_HOLD. У греческого цифрового текста Игнатия Eph. дополнительно EVIDENCE_HOLD (дефекты транскрипции); не цитировать его как безошибочный. Тезис ограничен риторическим образом и дополнен исследованием Kelhoffer.
+- В каждой из восьми рукописей сохраняется LOCATOR_HOLD на сверку Синодального с печатным изданием. ARCHIVE_HOLD по комментариям, лексиконам и специальным историко-текстологическим вопросам не закрыт этой сверкой. Сводка OPEN_HOLDS относится ко всему SUNO_HYMNS, не только SING; нельзя считать все её записи отдельными блокерами данной серии.
+- Приёмка точных восьми текстов и отдельно визуального корпуса владельцем не получена. Нет разрешения Product write или публикации. До него — REFERENCE, пересказ с ограничениями, без новой публикации. STOP_DISCOVERY для расширения исторического корпуса; конкретные необходимые колляции остаются отдельными задачами.
