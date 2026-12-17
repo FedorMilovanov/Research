@@ -4315,3 +4315,22 @@ Product remote `main` remained `e86fac10` at final check. On this exact head the
 - SHA-256 каталога `data/atlas/places/*.json` до/после probe совпадает: **`ea839b8d8d111270e86db5d806f443fa19ef516107f1f8226859ed6f296b8bd6`**; каталог не менялся.
 
 Это показывает ещё один текущий precondition, но **не** результат нормального end-to-end запуска: сначала текущий `enrich` уже останавливается на `hebron-shoftim`/шести unmapped IDs (§53–54), а `promote` здесь был вызван без успешного enrichment. Не утверждаю, что в настоящей последовательности `promote` был достигнут, и не предлагаю молча удалять `mergeInto`: решение относится к каноническим входам/владельцу. Product/AuditRepo не изменялись.
+
+---
+
+## 56. §42 blocker provenance — route-level merge predates and conflicts with retained KA-2 keys
+
+Read-only history on current Product `e86fac10` identifies how the current `hebron-shoftim` orphan arose; this is not a proposed data decision.
+
+- Product commit **`a885934fd551ccd0e3db2de3de36246f61b270df`** (`Атлас Ф2-Ц2`, 2026-07-11) removes the `karty/shoftim/route.json` place record with ID `hebron_shoftim`, folds its content into the existing `hebron` record, and sets `placeId: "hebron"`. It also updates `data/atlas/places/hebron.json` and many other atlas files. The commit’s message explicitly describes this as merging the duplicate; the route diff confirms the identity change.
+- That commit's changed-path set does **not** include `data/atlas/openbible-mapping.json` or `data/atlas/review-decisions.json`. Current `git blame` pins the retained rows precisely: the mapping override was introduced by `3192b20b9` (KA-2b), and the `mergeInto` decision by `d55606c9a` (KA-2e). Both are still present with the same values on `e86fac10`:
+
+```text
+data/atlas/openbible-mapping.json: overrides.hebron-shoftim = "hebron"
+data/atlas/review-decisions.json: mergeInto.hebron-shoftim = "hebron"
+```
+
+- Current `atlas-extract-places.js` strips `_kings` from `hebron_kings` (`ID_SUFFIXES`, L48) and groups route occurrences by name/id base (`groupOccurrences`, L99–124). Fresh current output therefore has canonical `hebron` with maps `melachim:hebron_kings` + `shoftim:hebron`; it has no `hebron-shoftim` ID. The committed `places-draft.json` still contains that pre-refresh entry, which is why it can conceal the drift until regenerated.
+- Consequence was measured in §§53–55: current `enrich` rejects the orphan override; after a scratch-only removal, six more IDs lack a mapping/noMatch decision; direct raw-draft `promote` rejects the orphan `mergeInto` key before publishing. The history and code path explain these failures, but do not authorize deleting or rewriting either canonical decision.
+
+**Handoff boundary:** treat as an input-coherence issue for the canonical Atlas owner to resolve together across route identity, `openbible-mapping.json`, `review-decisions.json`, and regenerated draft. I did not apply a fix, select an OpenBible mapping, or write to Product/AuditRepo. This remains separate from the order-sensitivity result and is not evidence of an already-written catalog corruption.

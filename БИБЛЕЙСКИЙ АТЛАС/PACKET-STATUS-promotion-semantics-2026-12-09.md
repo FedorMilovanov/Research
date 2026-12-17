@@ -634,3 +634,9 @@ Product latest main **`e86fac109c7d6888d60c0e4c47925e387daf42ca`**; changes sinc
 ### 4p §42 — raw-draft `promote` guard probe (не штатный e2e)
 
 На Product `e86fac10`, disposable archive + реальный 2021-11 cache: свежий sorted extract даёт 124 записи, без `hebron-shoftim`; `review-decisions.mergeInto` всё ещё требует `hebron-shoftim → hebron`. Прямой вызов promote на raw extract draft (до enrich, только чтобы проверить ранний guard) завершился exit 1: `mergeInto: hebron-shoftim → hebron — запись не найдена`. Digest каталога до/после неизменен. Это не штатный pipeline/promote result и не Product write; подробные границы — evidence §55.
+
+---
+
+### 4q §42 blocker provenance — `a885934f` merged the route ID, not its KA-2 keys
+
+Read-only Product history ties the current orphan to `a885934fd`: `karty/shoftim/route.json` removes `hebron_shoftim`, moves its content into `hebron`, and assigns `placeId: hebron`; the commit updates `places/hebron.json` but not `openbible-mapping.json` or `review-decisions.json`. Current extraction groups `melachim:hebron_kings` and `shoftim:hebron` as `hebron`, while the two older files still require `hebron-shoftim`. This explains the enrich and early-promote errors in §§53–55; no mapping/review edit was made. Full code/history path and boundary: evidence §56.
