@@ -28,7 +28,7 @@ The exact prompt must be stored verbatim from the submitted prompt text or recov
 | DUTCH-004-RU-DRAFT-v0.1 | **None — nothing generated** | `PROMPT-DUTCH-004-V1`, authored in this repository, never submitted | v0.1 draft in the production package | NOT APPLICABLE | NONE |
 | DUTCH-005-RU-v0.10 | **Owner reports a finished upload; no file, duration or settings held here** | five directions `STYLE-DUTCH-005-A`…`E` in `DUTCH-005_STYLE.md`; **which one was sent is not recorded** — `NOT_CAPTURED` until the owner supplies the exact text | v0.10 in `DUTCH-005_LYRICS.md` (replaces v0.9: stanza 3.2); tagged copy in `DUTCH-005_LYRICS_SUNO.md`; **which stanza-3 line is in the audio is unconfirmed** | NOT APPLICABLE | NONE RECORDED |
 | PHOS-001-RU-v0.5 | Draft arrangement, distinct from recovered takes | Authored A–E; exact submission of revised prompts unverified | Draft in `PHOS-001_LYRICS.md` and `PHOS-001_LYRICS_SUNO.md` | See W36 | NOT VERIFIED |
-| PHOS-001-RECOVERED-T1 | MP3 and MP4 verified locally; full signal correspondence W37 | Recovered platform style P1 below | Platform lyric metadata + medium-confidence automated structure check; exact transcription open | ffprobe + SHA-256 + UTF-8 tags + signal QA W36–W37 | NOT VERIFIED |
+| PHOS-001-RECOVERED-T1 | MP3 and MP4 verified locally; full signal correspondence W37 | Recovered platform style P1 below | Platform lyric metadata + medium-confidence automated structure check; exact transcription open | ffprobe + SHA-256 + UTF-8 tags + signal QA W36–W37 | [YouTube work publication](https://www.youtube.com/watch?v=OIe6sNb79Vc); exact T1 public rendition not verified |
 
 ## Authored versus recovered prompts
 
@@ -76,3 +76,5 @@ Greek Orthodox hymn, ancient through-composed chant; firm slow pulse; large, cle
 These are verbatim returned style fields, not proof of exact raw request parameters. T1–T3 style P1 says no repeats/chorus, but metadata.lyrics contains two written refrains and a fragment of line 1 in the outro. Preserve the difference from authored R1 (line 6 outro). T4 includes vocatives and extra words/repetitions in its lyric field; T5 includes vocatives and no written refrain. Exact audio transcription and final take approval remain open. No new generations performed.
 
 W37 listening evidence: automated Suno analysis of T1 reported initial words before Christ's address (~19 s), three Trinitarian refrains and reprise of opening text (~84–94 s), layered male a cappella choir. Medium confidence only; exact word count, pronunciation and owner approval remain open. The contradictory written style/lyric metadata are preserved, not silently rewritten. [Evidence checkpoint](https://github.com/FedorMilovanov/Research/pull/680#issuecomment-7819128726).
+
+W39: YouTube publication of the work verified by exact-ID catalog lookup (https://www.youtube.com/watch?v=OIe6sNb79Vc); the exact public audio-to-T1 association is not certified. Telegram remains unverified. No new generation.

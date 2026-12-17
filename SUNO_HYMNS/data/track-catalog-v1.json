@@ -559,7 +559,7 @@
     "source": "the six-line received text, as read in this pass"
    },
    "productionState": "ASSETS_PREPARED",
-   "publicPublicationStatus": "UNKNOWN_NOT_VERIFIED",
+   "publicPublicationStatus": "PUBLISHED_VERIFIED",
    "promptCapture": "CAPTURED_IN_REPOSITORY",
    "versions": [
     {
@@ -769,9 +769,9 @@
     "Collate the Greek text against a printed Horologion or Plank 2001 (LOCATOR_HOLD).",
     "Closed 2026-10-26: Apostolic Constitutions VIII.35–37 read — the hymn is not there; the claim is false (CLM-PHOS-AC-CHECKED)",
     "Catalogue located (W13): Papyrus 2037 B, two-line fragment, late 7th–early 8th century per BL; inspect facsimile/Tripolitis 1970 and locate complete manuscript witness (ARCHIVE_HOLD).",
-    "YouTube description and two pinned comments exist; reconcile against final selected audio and verified historical facts before release. Telegram copy status not checked.",
+    "W39 verified YouTube publication by exact title and video ID; stale historical claim found in public description. W40 correction candidates in PHOS-001_YOUTUBE.md and PHOS-001_PINNED.md; actual comment content and live edit remain unverified. Telegram message ID unresolved.",
     "W37: local MP3/MP4 full signal correspondence verified, sampled visual frames and Unicode tags read. Remaining: final lyric/pronunciation and visual approval, metadata decision, rights; no destructive metadata edits without explicit decision.",
-    "Independent private backup and publication receipt not verified. Do not copy private media to public Git."
+    "Independent private backup, Telegram and other platform publication receipts remain unverified. YouTube receipt verified W39. Do not copy private media to public Git."
    ],
    "displayTitleNote": "Approved by the owner on 2026-10-26 as «Свет Отрадный», with the capital О as the owner wrote it; the verse line keeps the ordinary lowercase «отрадный». «Свете тихий» is not available: it names the Church Slavonic text.",
    "sunoHandoff": "SUNO/PHOS-001_SUNO_HANDOFF.md",
@@ -779,7 +779,23 @@
     "The three genitive adjectives now read as attributes of the Father: the Greek ambiguity cannot survive a nominative address. Resolved in favour of the case, not of the majority translation; variant В resolves it the other way and is documented.",
     "The nominative «Иисус Христос» / «Сын Божий» is an address by position and context, not by form: Russian lost the vocative, and the Church Slavonic -е forms would have raised the register above the Greek, which uses the vocative neutrally. The owner chose register over case.",
     "One of the earliest known non-scriptural Christian hymns with a complete received text and present liturgical use. Absolute priority, uninterrupted use and date of complete text not established. W13, dossier §10."
-   ]
+   ],
+   "publicationReceipts": [
+    {
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/watch?v=OIe6sNb79Vc",
+     "videoId": "OIe6sNb79Vc",
+     "channelId": "UCeSJsC6go2c9pdJCuUI1BYA",
+     "publishedAt": "2026-10-29T15:24:33Z",
+     "duration": "PT1M43S",
+     "title": "ДРЕВНИЙ ГИМН ✝ Свет Отрадный ✝ Φῶς ἱλαρόν - Гимн Вечерни",
+     "verifiedAt": "2026-12-17",
+     "verification": "Public catalog exact-title search and separate exact-ID detail lookup via vidIQ; no direct playback or public-rendition comparison",
+     "evidence": "https://github.com/FedorMilovanov/Research/pull/680#issuecomment-7819714207",
+     "liveDescriptionDefect": "Incorrect complete-papyrus claim; correction candidate only"
+    }
+   ],
+   "publicationScope": "YouTube only; Telegram, VK Video and RUTUBE unverified. Publication existence is not owner master/rights approval or verified public-rendition match."
   },
   {
    "id": "PHOS-007",
