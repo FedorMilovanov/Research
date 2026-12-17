@@ -648,7 +648,7 @@
      "generatedOutput": "SUNO_COMPLETE_VERIFIED_METADATA",
      "audioExport": "LOCAL_FILES_VERIFIED",
      "cover": "EMBEDDED_IMAGE_PRESENT_APPROVAL_UNVERIFIED",
-     "metadataReadback": "FFPROBE_AND_SHA256_2026-12-17",
+     "metadataReadback": "FFPROBE_SHA256_UTF8_READBACK_AND_SIGNAL_QA_2026-12-17",
      "assets": {
       "mp3": "Свет Отрадный.mp3",
       "youtubeMp4": "Свет Отрадный 1080p.mp4"
@@ -681,7 +681,56 @@
       }
      ],
      "qaStatus": "OPEN",
-     "associationNote": "T1 is the only liked and downloaded/exported result among five title matches; MP3 duration matches to 0.000001 s. No byte comparison to Suno or audio listening yet; MP4 relation not acoustically verified. No private clip IDs or links stored in Git."
+     "associationNote": "T1 is the only liked and downloaded/exported result among five title matches; MP3 duration matches to 0.000001 s. W37 establishes full local MP3/MP4 recording correspondence by signal comparison; T1 cloud-byte identity remains unverified. Automated listening of T1 corroborates broad lyric structure with medium confidence, not word-level certification. No private clip IDs or links stored in Git.",
+     "localSignalQA": {
+      "evidence": "W37 PR #680 comment 7819128726",
+      "inputSha256Unchanged": true,
+      "monoRateHz": 8000,
+      "lagSamples": 0,
+      "mp3OverlapFraction": 1,
+      "overlapSeconds": 98.845875,
+      "correlation": 0.9999969033033422,
+      "windowsChecked": 10,
+      "minWindowCorrelation": 0.9999938851,
+      "stereoRateHz": 48000,
+      "overlapStereoFrames": 4744599,
+      "stereoCorrelations": [
+       0.9999920478897407,
+       0.9999927848099689
+      ],
+      "saturatedS16Samples": [
+       0,
+       0
+      ],
+      "mp4VideoSeconds": 102.033333,
+      "mp4AudioSeconds": 98.846,
+      "visualSampleSeconds": [
+       0.5,
+       50,
+       98.5,
+       101.5
+      ],
+      "visualObservation": "Consistent dark oil lamp and flame at right; no visible lettering in four sampled frames. Not complete visual review or approved artwork identity.",
+      "mp3Tags": {
+       "title": "Свет Отрадный",
+       "artist": "ACCOUNT_STYLE_NAME_PRESENT",
+       "album": "ABSENT_FROM_READBACK",
+       "genre": "ABSENT_FROM_READBACK"
+      },
+      "mp4Tags": "Title/artist/album/genre absent from returned set; encoder Lavf62.12.102",
+      "automatedListening": {
+       "confidence": "MEDIUM",
+       "openingAddressSecondsApprox": 19,
+       "trinitarianRefrainCountReported": 3,
+       "openingTextRepriseSecondsApprox": [
+        84,
+        94
+       ],
+       "arrangement": "layered male a cappella choir",
+       "wordLevelQA": "OPEN"
+      },
+      "limits": "No cloud byte match, definitive word-level pronunciation review, owner approval, true-peak mastering certification, independent private backup or publication receipt."
+     }
     }
    ],
    "authorId": "ANON-PHOS-001",
@@ -716,12 +765,12 @@
     "Lines 1–2 order: the address now stands first because the Greek order with a nominative address is ungrammatical in Russian; the owner should confirm the new line break, or pick variant В (dash, adjectives in the nominative, order kept) — dossier § 4.2.",
     "Closed: owner authorised repetitions of existing words; preserve the distinction between the written R1 arrangement and recovered earlier lyric metadata.",
     "Five completed takes verified; owner final selection remains open, T1 is a candidate only.",
-    "W36 recovered exact metadata.style for three distinct styles and metadata.lyrics for all five; actual submission controls and performed lyrics remain unverified.",
+    "W36 recovered exact metadata.style for three distinct styles and metadata.lyrics for all five; W37 automated listening of T1 corroborates broad structure at medium confidence. Raw controls and word-level performed lyric QA remain open.",
     "Collate the Greek text against a printed Horologion or Plank 2001 (LOCATOR_HOLD).",
     "Closed 2026-10-26: Apostolic Constitutions VIII.35–37 read — the hymn is not there; the claim is false (CLM-PHOS-AC-CHECKED)",
     "Catalogue located (W13): Papyrus 2037 B, two-line fragment, late 7th–early 8th century per BL; inspect facsimile/Tripolitis 1970 and locate complete manuscript witness (ARCHIVE_HOLD).",
     "YouTube description and two pinned comments exist; reconcile against final selected audio and verified historical facts before release. Telegram copy status not checked.",
-    "W36: actual MP3 and MP4 present and SHA-256/ffprobe readback recorded. Verify full playback, lyric fidelity, MP4 soundtrack/cover, ID3 title/artist/album/genre and rights; no destructive metadata edits without explicit decision.",
+    "W37: local MP3/MP4 full signal correspondence verified, sampled visual frames and Unicode tags read. Remaining: final lyric/pronunciation and visual approval, metadata decision, rights; no destructive metadata edits without explicit decision.",
     "Independent private backup and publication receipt not verified. Do not copy private media to public Git."
    ],
    "displayTitleNote": "Approved by the owner on 2026-10-26 as «Свет Отрадный», with the capital О as the owner wrote it; the verse line keeps the ordinary lowercase «отрадный». «Свете тихий» is not available: it names the Church Slavonic text.",
