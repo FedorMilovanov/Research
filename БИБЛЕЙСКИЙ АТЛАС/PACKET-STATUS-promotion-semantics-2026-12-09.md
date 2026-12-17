@@ -608,3 +608,17 @@ Remote Product `main` и локальный read-only clone независимо
 **Поправка:** опубликованное ранее «non-place 0/7 → 7/7» не является current-main delta для тех же семи перечисленных свидетелей: unpatched d892 уже ловит их ручными проверками. Candidate добавил девять отказов в исходных 19 и пять дополнительных `additionalProperties` отказов в пяти других реестрах. Не меняю Product; патч `git apply --check` и запускались только в disposable archive. Полный CI не запускался, дубли диагностик на уже проверяемых случаях есть, `oneOf` остаётся вне проверки.
 
 Подробные cases, SHA и метод — §52 evidence note. Последняя Product main не изменила файлы §42/§50–51, так что их результаты остаются актуальными для d892.
+
+---
+
+### 4n §42 — actual snapshot on latest Product main `b17c0566`, blocked before promote (после 4m)
+
+Latest Product `main` **`b17c05666f3c4479781d4f6b7f8e73eab228b5f7`**; since `d892738b` only two non-Atlas commits. §42 order replay still holds; reran all three modes with the documented OpenBible cache in disposable archives. Source: OpenBible `main` `7eb18a5e` (2021-11-01 UTC), `ancient.jsonl` / `modern.jsonl` SHA-256 `b8187aa4…c0f2` / `da731f6e…0087`; Product itself does not pin this commit.
+
+| Mode | Extract | Enrich current result |
+|---|---|---|
+| sorted | 144 → 124, no duplicate | exit 1: mapping key `hebron-shoftim` absent from generated draft |
+| yeshua-first | 144 → 124; Jericho/name values change per §51 | same mapping error, exit 1 |
+| reverse | 144 → 125, duplicate `antioch` | duplicate-ID diagnostic **and** same mapping error, exit 1 |
+
+On all modes failed `enrich` left draft bytes unchanged. I did not alter that orphan mapping key; hence there is no passing enrich control, no `promote` run, and no catalog-write claim. This confirms Extract sensitivity and the reverse duplicate diagnostic, but **not** end-to-end promotion. §49 candidate was also apply-checked on b17; patched/unpatched baseline exits 0 with byte-identical output (`123+14+3+77+40+66`). Full source blob/SHA and limits: evidence §53. No Product changes.

@@ -4232,3 +4232,46 @@ exit 0, byte-identical stdout
 ### 52.4 Граница
 
 Проверены current-main apply, реальный baseline и 24 точечных mutation inputs; не запускался весь Product CI. Это локальная runtime-валидация candidate в scratch-копии, не merge/deployment и не Product fix. Дублирование части ошибок из-за schema executor + ручных проверок наблюдается на уже охваченных witness cases. Семантика `oneOf` остаётся за пределами этого прогона и уже отмечена в §49.6–49.7; непроверенную полноту JSON-Schema не заявляю.
+
+---
+
+## 53. §42 — current-main replay with the documented OpenBible snapshot; pipeline stops at mapping validation
+
+Product `main` moved again after §52. Fetched remote `main` is **`b17c05666f3c4479781d4f6b7f8e73eab228b5f7`**. Since §52's `d892738b`, current changes are two non-Atlas commits (`26e7ccc3` news/editorial, `b17c0566` CSS); no extractor, route, enrichment, promote, map, registry, or Atlas checker/schema paths changed. Thus §52's §49 test remains applicable by path/blob identity, and §51's extract-order result applies to unchanged route inputs; this section adds the real cache/downstream attempt at the latest head.
+
+### 53.1 Cache source and exact bytes
+
+Product scripts say OpenBible snapshot **2021-11** but do not pin a Git commit. I used a read-only clone of the public OpenBible repository's current `main`, verified via GitHub API and `git ls-remote` at **`7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f`**, commit date 2021-10-31 local / 2021-11-01 UTC. The two data-file blobs are unchanged from the repo's first data commit `2e0e9d0669da998c5e2cb4e10d48f42116587fb4`, and GitHub API reports the same blob IDs at both commits:
+
+```text
+data/ancient.jsonl blob b127b4446c6f4ba36ec62dde290c752afeb51bf3
+  11,550,193 bytes · sha256 b8187aa4737e8517ccc090f765d2be11da4c548cd2a59d3cdcb62e952cb8c0f2
+data/modern.jsonl  blob 9da83575127fc5aa1dab7aff61e01d4bc5ac9fdc
+   3,224,520 bytes · sha256 da731f6e110bac4ea66a9f037a0a31cfb11c4f1efc1206aa9e109092b2c60087
+```
+
+Only those files were copied into each **temporary** Product archive under `.cache/openbible/`. Neither Product nor Research contains a copied cache; no cache data was committed. This establishes the exact source bytes used for this run, not a Product-owned pin (the Product code still requests branch `main`).
+
+### 53.2 Latest-main order experiment and first downstream boundary
+
+On current Product `b17c0566`, ran sorted, `yeshua-first`, and reverse modes in three independent clean archives. All three `extract` invocations exit 0; exact draft results, placements, and source spans are in §51. With actual OpenBible source files present, `atlas-enrich-places.js` now reaches mapping validation, then returns exit 1 in **all three** modes:
+
+```text
+sorted      ❌ mapping: "hebron-shoftim" нет в draft-реестре
+yeshua-first ❌ mapping: "hebron-shoftim" нет в draft-реестре
+reverse     ❌ draft: дублирующийся id "antioch"
+               ❌ mapping: "hebron-shoftim" нет в draft-реестре
+```
+
+For each failure, the `places-draft.json` SHA remains identical to the raw extract output: enrichment did not atomically rewrite it. The first error is a common **baseline blocker**: `openbible-mapping.json` has a key `hebron-shoftim` which the generated draft does not contain. I did not delete/retarget this mapping in the experiment. Reverse additionally exercises the duplicate-ID validation with the real cache present. Therefore:
+
+- current Extract-stage permutation effect is reproduced;
+- current `enrich` rejects reverse duplicate IDs;
+- sorted and `yeshua-first` cannot serve as passing downstream controls because both stop on the same unrelated mapping validation error;
+- no valid enriched draft was produced, so I did **not** run `promote`, claim its behavior, or claim any catalog write.
+
+This is an honest pipeline stop, not a successful end-to-end promotion replay. No attempt to bypass the common blocker by editing current Product data or a scratch mapping was made.
+
+### 53.3 Current-state boundary
+
+At final check Product remote `main` was still `b17c0566`; none of the tested Atlas paths changed since archive creation. The §49 candidate was also apply-checked on this exact head; patched and unpatched `atlas-data-check.js` baselines both exit 0 with byte-identical output (`123+14+3+77+40+66`, full coverage). The cached source is pinned for reproducibility in this evidence, but the Product build itself does not pin that commit. Research branch stays `arena/fbbbb576-research`; Product/AuditRepo and external owner refs remain read-only. The finding remains an order-sensitive generated draft plus a blocked current downstream pipeline, not evidence that the published canonical catalog was corrupted.
