@@ -646,3 +646,9 @@ Read-only Product history ties the current orphan to `a885934fd`: `karty/shoftim
 ### 4r §42 — six unmapped IDs have no exact 2021-11 OpenBible slug
 
 Current extract origins read back: `akkad` (`nachalo:akkad`), `babylon--башня` (synthetic sublocation over `nachalo:babylon`, parent `babylon`), `eden` (`nachalo:eden`), `mari` (`avraam:mari`), `paran-region` (`avraam:paran-region`), `uruk-city` (`nachalo:uruk-city`). None has an exact slug among 1,342 OpenBible `url_slug`s; none has a current override/noMatch. No candidate or rights/source decision made. Evidence §57.
+
+---
+
+### 4s §42 — six source-side leads; not mapping authority
+
+On exact OpenBible snapshot `7eb18a5e`, read-only name/scripture crosswalk: `akkad` ↔ nearby `accad` (Gen 10:10; multiple modern alternatives); generated `babylon--башня` ↔ `babel` (Gen 11:9; city association, no Etemenanki row); `eden` ↔ `eden-1` (garden/special, competing locations); `mari` has no exact whole-token identity row in 1,342 ancient records and is a route context card; `paran-region` ↔ regional `paran` (route `placeId` differs from extracted ID); `uruk-city` ↔ `erech` (Gen 10:10; Uruk identity). All are source-side leads only. Exact-match auto-enrichment remains; no override/noMatch decision or Product edit. Full row IDs, reference details, and limits: evidence §58.
