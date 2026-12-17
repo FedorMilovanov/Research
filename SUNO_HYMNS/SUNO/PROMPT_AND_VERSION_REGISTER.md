@@ -27,7 +27,8 @@ The exact prompt must be stored verbatim from the submitted prompt text or recov
 | DUTCH-003-V1-REPORTED | MP3 filename reported; QA incomplete | NOT CAPTURED | NOT IN REPOSITORY | ID3 tag readback and cover state unconfirmed | NOT VERIFIED |
 | DUTCH-004-RU-DRAFT-v0.1 | **None — nothing generated** | `PROMPT-DUTCH-004-V1`, authored in this repository, never submitted | v0.1 draft in the production package | NOT APPLICABLE | NONE |
 | DUTCH-005-RU-v0.10 | **Owner reports a finished upload; no file, duration or settings held here** | five directions `STYLE-DUTCH-005-A`…`E` in `DUTCH-005_STYLE.md`; **which one was sent is not recorded** — `NOT_CAPTURED` until the owner supplies the exact text | v0.10 in `DUTCH-005_LYRICS.md` (replaces v0.9: stanza 3.2); tagged copy in `DUTCH-005_LYRICS_SUNO.md`; **which stanza-3 line is in the audio is unconfirmed** | NOT APPLICABLE | NONE RECORDED |
-| PHOS-001-RU-v0.5 | **None — nothing generated** | five directions `STYLE-PHOS-001-A`…`E` in `PHOS-001_STYLE.md`; the registry's `promptText` is direction A, marked as the primary slot only, never submitted | v0.1 in `PHOS-001_LYRICS.md`; staged copy in `PHOS-001_LYRICS_SUNO.md` | NOT APPLICABLE | NONE |
+| PHOS-001-RU-v0.5 | Draft arrangement, distinct from recovered takes | Authored A–E; exact submission of revised prompts unverified | Draft in `PHOS-001_LYRICS.md` and `PHOS-001_LYRICS_SUNO.md` | See W36 | NOT VERIFIED |
+| PHOS-001-RECOVERED-T1 | MP3 and MP4 verified locally | Recovered platform style P1 below | Platform lyric metadata recovered; performed text not transcribed | ffprobe + SHA-256, W36 | NOT VERIFIED |
 
 ## Authored versus recovered prompts
 
@@ -41,3 +42,35 @@ Two different objects are recorded here and must not be confused:
 Choose style from the text's literary type and rhetorical arc. The owner's general preference is a restrained, dark, acoustic sacred sound; strings, cello and contrabass may fit. Avoid harsh or “smoker-like” bass. These preferences are not a replacement for a per-track prompt, nor evidence that the historical poet used those instruments.
 
 For a text with a verified tune instruction, the prompt may explicitly say “modern setting inspired by the source's devotional context”; do not claim historical authenticity unless separately proven.
+
+## PHOS-001 — W36 recovered platform metadata (2026-12-17)
+
+Read directly from authenticated Suno library search and individual audio retrieval. Labels T1–T5 are local evidence labels, not platform IDs. All five are complete/private. Private identifiers, account handle and URLs are not copied to Git. Dates are UTC. Duration and textual metadata are not audio QA.
+
+| Take | Created UTC | Seconds | Style | Lyric metadata | Evidence |
+|---|---|---:|---|---|---|
+| T1 | 2026-10-25T23:33:54.723Z | 98.8458125 | P1 | nominative address, refrain, first-line fragment outro | liked; downloaded/exported |
+| T2 | 2026-10-25T23:12:37.187Z | 95.01827083333333 | P1 | nominative address, refrain, first-line fragment outro | not selected |
+| T3 | 2026-10-25T23:01:47.235Z | 109.56 | P1 | nominative address, refrain, first-line fragment outro | not selected |
+| T4 | 2026-10-25T22:57:04.582Z | 148 | P2 | vocatives; additional repetitions and elongated Бог | not selected |
+| T5 | 2026-10-25T22:50:40.655Z | 88.8 | P3 | vocatives; six lines without written refrain | not selected |
+
+### Exact metadata.style (P1; T1–T3)
+
+```text
+ancient Greek Orthodox lamp-lighting hymn, through-composed, a cappella, one male cantor singing a clear modal melody in a Byzantine-flavoured mode on E, a male choir holding a soft ison drone on the tonic beneath him, the drone entering only after the first two lines, strictly syllabic declamation, one syllable per note, no melisma, no vocal runs, no vibrato, natural diction, narrow range, a firm slow pulse rather than free drifting rubato, short two-bar breath of silence as the introduction, the whole six-line Russian text sung once from beginning to end with no repeats and no chorus, then a short held final chord and silence, large but clean stone-church acoustic with an intelligible forward cantor, no percussion, no organ, no strings, no synthesizers
+```
+
+### Exact metadata.style (P2; T4)
+
+```text
+Hymn, low dark male cantor in a half-spoken, clear narrow-range delivery; firm slow pulse; soft male choir joining with a tonic ison drone after two lines, a cappella in a Byzantine-flavoured mode on E, strictly syllabic; two-bar silent opening, through-composed single pass, held final chord; large clean stone-church acoustic, cantor forward and intelligible.
+```
+
+### Exact metadata.style (P3; T5)
+
+```text
+Greek Orthodox hymn, ancient through-composed chant; firm slow pulse; large, clean stone-church resonance with a dry, close, forward cantor; two bars of silence before the chant, then an E-centered Byzantine-flavoured melody with a male ison drone entering after the first two lines, held final chord and silence; one male cantor, hushed and intimate, clear narrow-range syllabic delivery, with a soft male choir drone beneath.
+```
+
+These are verbatim returned style fields, not proof of exact raw request parameters. T1–T3 style P1 says no repeats/chorus, but metadata.lyrics contains two written refrains and a fragment of line 1 in the outro. Preserve the difference from authored R1 (line 6 outro). T4 includes vocatives and extra words/repetitions in its lyric field; T5 includes vocatives and no written refrain. Exact audio transcription and final take approval remain open. No new generations performed.

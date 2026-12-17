@@ -101,3 +101,17 @@ Earlier trials, listed only so the same pictures are not re-made (files no longe
 **О несохранившемся.** Невыбранные варианты из каждого battle лежали в папке `Unselected files`
 внутри сессии; песочница не выживает между сессиями, поэтому этих файлов больше нет нигде.
 База D выше — единственный уцелевший исходник обложки.
+
+## PHOS-001 — W36 local audio/video readback (2026-12-17)
+
+Actual files in the owner's Downloads folder, read-only on the authorized workstation. No new transfer, no public Git media, no private cloud backup receipt. The earlier unverified-path statements remain historical for other tracks.
+
+| File | Bytes | Duration (s) | SHA-256 |
+|---|---:|---:|---|
+| Свет Отрадный.mp3 | 2153435 | 98.845813 | `7c9a1d90c1428ecb2f426b4cb31d6811a0d8ed5634ec129438094f6354edbaf4` |
+| Свет Отрадный 1080p.mp4 | 9651962 | 102.033333 | `fa3fe59cf0f2317cc6584142ef85b26806cbf7e48785df30acd57f66fc4b4ca2` |
+
+- MP3: stereo 48 kHz, audio stream bitrate 172742 bps; attached MJPEG image 360×360. ffprobe returned title and artist tags; album/genre were not returned in the requested tag set. Title encoding in remote output was garbled, so exact tag value not certified.
+- MP4: H.264 1920×1080 30 fps, AAC stereo 48 kHz; no requested title/artist/album/genre tags returned. No visual or full playback review yet.
+- T1 Suno duration 98.8458125 s, only liked and downloaded/exported match; MP3 duration 98.845813 s. Strong association, not byte-level cloud comparison. MP4 soundtrack relationship remains unverified.
+- Both SHA-256 hashes were computed directly by read-only .NET stream after Get-FileHash was unavailable. No file was modified. Do not treat checksums as a backup. Final selected master, visual approval, metadata and publication receipts remain open.
