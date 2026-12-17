@@ -30,7 +30,7 @@
 
 ## Текущее состояние Product — отдельный read-only контроль
 
-На GB `main` `7d629dae6af80f3887b11237df5e9830c380d1db` повторно прочитаны `data/genealogy/v2/{persons,edges}.json`, `publishable/{persons,relations}.json`, `edge-annotations.json` и `ru-overrides.json` на точном SHA.
+Последний readback GB `main` выполнен на `7d98a58c11479c8e4a1f8c440b31a2ebb5bcc47f`. Targeted blobs побайтно идентичны предыдущему снимку `7d629dae6af80f3887b11237df5e9830c380d1db`: `v2/persons.json` `5446eec01eb17a5c4242cc54f9222ff865dbf1ac`; `edges.json` `0bec7ae784b034cb8a5734b4b9bf9f7c409ceced`; `publishable/persons.json` `7cb5422d3ac7c90bb17ddb1d57ac400572352d86`; `publishable/relations.json` `a7a9ba0b9790b679508275c541bc1c95c7fb0fb9`; `edge-annotations.json` `81565c2c11cf3a4ebe59b17b911d9c9a97c4c230`; `ru-overrides.json` `7d10b97500c4e8757ca70a872b63ad55947143eb`.
 
 - В raw v2 существуют узлы `bilhah--gen-29-29` / `zilpah--gen-29-24` и все четыре raw parent-edge с ролью `mother` к указанным выше сыновьям.
 - Русские raw labels женщин — `Вила` / `Зилпа`, обе помечены `review:true`, confidence `0.3`; у четырёх мужских узлов labels соответственно `Дан`, `Неффалим`, `Гад`, `Асир`, без этого review-флага.
