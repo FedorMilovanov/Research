@@ -4275,3 +4275,29 @@ This is an honest pipeline stop, not a successful end-to-end promotion replay. N
 ### 53.3 Current-state boundary
 
 At final check Product remote `main` was still `b17c0566`; none of the tested Atlas paths changed since archive creation. The §49 candidate was also apply-checked on this exact head; patched and unpatched `atlas-data-check.js` baselines both exit 0 with byte-identical output (`123+14+3+77+40+66`, full coverage). The cached source is pinned for reproducibility in this evidence, but the Product build itself does not pin that commit. Research branch stays `arena/fbbbb576-research`; Product/AuditRepo and external owner refs remain read-only. The finding remains an order-sensitive generated draft plus a blocked current downstream pipeline, not evidence that the published canonical catalog was corrupted.
+
+---
+
+## 54. §42 — diagnostic of the current mapping blocker on Product `e86fac10`
+
+At the start of this continuation Product remote `main` had advanced to **`e86fac109c7d6888d60c0e4c47925e387daf42ca`**. The only commit since §53's `b17c0566` touches `.github/workflows/deploy.yml` and two release/browser-contract scripts; the Atlas paths, mapping, routes, and cache consumer are unchanged. The following targeted diagnostic therefore uses exact current `e86fac10` inputs in disposable archives.
+
+To tell whether the first `hebron-shoftim` validation error was the only baseline obstacle, I made **one test-only edit in each scratch copy**: removed the `overrides.hebron-shoftim` row from its copied `openbible-mapping.json`; no Product file, route, review decision, or cache bytes changed. The freshly extracted draft has `hebron` and `hebron--мамре`, but no `hebron-shoftim`, so the removed override had no matching generated `p.id`. No attempt was made to decide how any missing place should be curated.
+
+Results with the exact 2021-11 source files:
+
+```text
+sorted       extract 0; enrich 1
+  auto=52 curated=48 noMatch=18 unmapped=6 withGeo=100 wikidata=95
+  unmapped: akkad, babylon--башня, eden, mari, paran-region, uruk-city
+
+yeshua-first extract 0; enrich 1
+  same six unmapped IDs and same enrichment counters
+
+reverse      extract 0; enrich 1
+  draft: дублирующийся id "antioch"
+```
+
+For all three, the enriched draft was **not written** (its SHA-256 stayed exactly at the raw extract output). This isolates two categories without changing Product: (1) two otherwise valid-order modes cannot complete enrichment because six current extracted IDs have no override/noMatch decision; (2) reverse is rejected earlier for duplicate canonical ID. The original unmodified Product run also stops on its stale `hebron-shoftim` override. `promote` remains unrun because no successful enriched draft exists. The six entries are diagnostic facts, **not** recommendations to guess `noMatch` or to modify mapping.
+
+Product remote `main` remained `e86fac10` at final check. On this exact head the §49 candidate also passes `git apply --check`; patched/unpatched `atlas-data-check.js` baselines both exit 0 with byte-identical output. The 24-case mutation set was not rerun on e86 because the Atlas checker/schema/data paths are unchanged from its d892 run. This still does not establish a current-main catalog write or end-to-end promote outcome.

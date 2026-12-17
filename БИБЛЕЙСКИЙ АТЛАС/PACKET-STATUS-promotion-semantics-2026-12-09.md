@@ -622,3 +622,9 @@ Latest Product `main` **`b17c05666f3c4479781d4f6b7f8e73eab228b5f7`**; since `d89
 | reverse | 144 → 125, duplicate `antioch` | duplicate-ID diagnostic **and** same mapping error, exit 1 |
 
 On all modes failed `enrich` left draft bytes unchanged. I did not alter that orphan mapping key; hence there is no passing enrich control, no `promote` run, and no catalog-write claim. This confirms Extract sensitivity and the reverse duplicate diagnostic, but **not** end-to-end promotion. §49 candidate was also apply-checked on b17; patched/unpatched baseline exits 0 with byte-identical output (`123+14+3+77+40+66`). Full source blob/SHA and limits: evidence §53. No Product changes.
+
+---
+
+### 4o §42 — scratch-only follow-through on `e86fac10`: six more mapping gaps
+
+Product latest main **`e86fac109c7d6888d60c0e4c47925e387daf42ca`**; changes since b17 are release-only, no Atlas files changed. In a disposable archive only, removed the orphan `overrides.hebron-shoftim` row to learn what the current baseline fails on next. Sorted and yeshua-first enrich now reach summary (`auto=52 curated=48 noMatch=18`) but stop with six unmapped generated IDs: `akkad`, `babylon--башня`, `eden`, `mari`, `paran-region`, `uruk-city`; `withGeo=100`, `wikidata=95`. Reverse still stops first at duplicate `antioch`. All failed drafts remain byte-identical to extract output. No guesses or Product edits; no successful enrich, no promote, no catalog claim. On e86 the §49 candidate also passes apply-check and baseline remains byte-identical before/after; mutation cases were not rerun because Atlas paths are unchanged. Full qualification §54.
