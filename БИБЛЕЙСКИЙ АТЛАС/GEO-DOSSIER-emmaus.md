@@ -1157,7 +1157,7 @@ A.11 (L722) утверждала, что файл 1 Макк в `First1KGreek@ed
 
 **Границы.** Product и чужие ветки — только на чтение; ни один HOLD не снят; статусы кандидатов, §9.8 и рекомендации A.14 не изменены; блок BEROEA (L153–290) и Приложение B не редактировались. Числа получены из API (деревья `d892738bc5a7` и `b17c05666f3c`, PR и комментарии).
 
-### C.12 Волна 2026-12-17 (12:26–12:49Z): Product `main` → `e86fac109c7d`, живая сверка §9.7, `geo` ↔ `placements`, `К-48`
+### C.12 Волна 2026-12-17 (12:26–12:48Z): Product `main` → `e86fac109c7d`, живая сверка §9.7, `geo` ↔ `placements`, `К-48`
 
 **Product.** `main` сдвинулся на `e86fac109c7d` (12-17 12:24:26Z, PR #2577 «fix(release): verify live service worker generation before promotion») — на один коммит позже якоря C.11. Четыре файла: `.github/workflows/deploy.yml` (+13), `scripts/reader-library-premium-browser-contract.cjs` (+100/−15), `scripts/release-pipeline-contract-test.mjs` (+168, новый), `scripts/sw-release-generation-preflight.mjs` (+158, новый). Под `data/atlas/` и `karty/` изменений нет; семнадцать якорных объектов C.6/C.8/C.11 совпадают по SHA с `b17c05666f3c`, в том числе `scripts/atlas-data-check.js` `eb2435db8647…`, `data/atlas/places-draft.json` `1f9a6c9cff8e…`, `docs/MACCABIM-ARCHAEOLOGY-RESEARCH-2026.md` `d1a99c911ece…`, `scripts/atlas-build-timeline.js` `9867b0ed4cd2…`, `docs/ATLAS-CONTRACT-2026-07-10.md` `8575d01d93df…`, `data/atlas/events/samaria-fall.json` `0311f0a6e949…`. Выводы C.1, C.6, C.8, C.9 и C.11 сохраняются; меняется только якорь `main`.
 
