@@ -640,3 +640,9 @@ Product latest main **`e86fac109c7d6888d60c0e4c47925e387daf42ca`**; changes sinc
 ### 4q §42 blocker provenance — `a885934f` merged the route ID, not its KA-2 keys
 
 Read-only Product history ties the current orphan to `a885934fd`: `karty/shoftim/route.json` removes `hebron_shoftim`, moves its content into `hebron`, and assigns `placeId: hebron`; the commit updates `places/hebron.json` but not `openbible-mapping.json` or `review-decisions.json`. Current extraction groups `melachim:hebron_kings` and `shoftim:hebron` as `hebron`, while the two older files still require `hebron-shoftim`. This explains the enrich and early-promote errors in §§53–55; no mapping/review edit was made. Full code/history path and boundary: evidence §56.
+
+---
+
+### 4r §42 — six unmapped IDs have no exact 2021-11 OpenBible slug
+
+Current extract origins read back: `akkad` (`nachalo:akkad`), `babylon--башня` (synthetic sublocation over `nachalo:babylon`, parent `babylon`), `eden` (`nachalo:eden`), `mari` (`avraam:mari`), `paran-region` (`avraam:paran-region`), `uruk-city` (`nachalo:uruk-city`). None has an exact slug among 1,342 OpenBible `url_slug`s; none has a current override/noMatch. No candidate or rights/source decision made. Evidence §57.

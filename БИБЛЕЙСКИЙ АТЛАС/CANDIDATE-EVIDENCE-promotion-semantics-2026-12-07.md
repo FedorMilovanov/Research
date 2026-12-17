@@ -4334,3 +4334,18 @@ data/atlas/review-decisions.json: mergeInto.hebron-shoftim = "hebron"
 - Consequence was measured in §§53–55: current `enrich` rejects the orphan override; after a scratch-only removal, six more IDs lack a mapping/noMatch decision; direct raw-draft `promote` rejects the orphan `mergeInto` key before publishing. The history and code path explain these failures, but do not authorize deleting or rewriting either canonical decision.
 
 **Handoff boundary:** treat as an input-coherence issue for the canonical Atlas owner to resolve together across route identity, `openbible-mapping.json`, `review-decisions.json`, and regenerated draft. I did not apply a fix, select an OpenBible mapping, or write to Product/AuditRepo. This remains separate from the order-sensitivity result and is not evidence of an already-written catalog corruption.
+
+---
+
+## 57. §42 — six unmapped output IDs, traced to their current route occurrences (no mapping decision)
+
+Read-only re-extract on current Product `e86fac10` shows each unmapped ID's exact route provenance. The 2021-11 OpenBible snapshot has 1,342 `url_slug` values; **none** of these six IDs is an exact slug, and current `openbible-mapping.json` has neither an `overrides` nor `noMatch` entry for them:
+
+- `akkad` — `nachalo:akkad`, name `Аккад`.
+- `babylon--башня` — generated sub-location candidate from `nachalo:babylon`, name `Вавилон · башня`, `parentId: babylon`. Its `maps[]` contains the one occurrence `nachalo:babylon`; the localId string is `babylon`, while the parent candidate’s occurrences are `avraam:babylon` and `melachim:babylon`. There is no separate route record with a dedicated tower ID.
+- `eden` — `nachalo:eden`, name `Эдем? (версии)`.
+- `mari` — `avraam:mari`, name `Мари`.
+- `paran-region` — `avraam:paran-region`, name `пустыня Фаран`.
+- `uruk-city` — `nachalo:uruk-city`, name `Эрех (Урук)`.
+
+This is an ID/route/source coverage readback only. I did not search/qualify alternate OpenBible candidates, decide whether any should be an override or documented no-match, or edit canonical inputs. Those are content-owner decisions, not a safe inference from missing exact slugs.
