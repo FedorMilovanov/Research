@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "authorityId": "ATLAS-REGISTRY-CONSISTENCY-AUDIT-2026-12-07",
+  "status": "READ_ONLY_SNAPSHOT_NOT_AUTHORITY_V3",
+  "authorityNote": "Read-only measurement snapshot of a Product checkout. Not a corpus authority, not a second source of truth. Reproducible with scripts/atlas_registry_consistency_audit.py.",
+  "productHeadChecked": "e522af445ec4b6ca684ed920853a364c346ada03",
+  "method": "Ratio of marker-implied great-circle distance to real top-identification distance, across all places with both a levant placement and a geographic identification. The median ratio calibrates the space; per-place normalised ratio exposes contradictions.",
+  "declared_kmPerUnit": 0.92,
+  "effective_kmPerUnit": 0.933,
+  "placesAudited": 84,
+  "medianRatio": 0.986,
+  "ratioIQR": [
+    0.956,
+    0.998
+  ],
+  "interpretationRu": "Медианное отношение 0.986 и IQR 0.956–0.998 означают, что проекция levant эмпирически калибрована: заявленный kmPerUnit=0.92 фактически 0.933, разброс ±3%. Это важно, потому что снимает защиту 'legacy-artistic, координатам нельзя верить' с отдельных дефектов: если система в целом согласована на ±3%, то место с нормализованным отношением 3.27 не может объясняться погрешностью проекции.",
+  "highConfidenceDefects": [
+    {
+      "id": "emmaus",
+      "normalisedRatio": 3.27,
+      "reasonRu": "Топ-идентификация — Qalunya (6.9 км от Иерусалима), а маркер стоит на 22.1 км. Никакая калибровка не сводит 3.27 к 1.0."
+    },
+    {
+      "id": "sorek",
+      "normalisedRatio": 1.22,
+      "reasonRu": "Единственная идентификация, статус consensus (Nahal Sorek). Маркер удалён от Иерусалима на 21.2 км вместо 17.6 км (+20%). Уверенность максимальна: спорить не о чем, идентификация одна и консенсусная."
+    },
+    {
+      "id": "bethany",
+      "normalisedRatio": 2.36,
+      "reasonRu": "Единственная идентификация, статус primary (Al Eizariya, ~2 км от Иерусалима), а маркер — в 5.0 км. Ошибка мала в абсолютных числах, но двукратна по отношению."
+    }
+  ],
+  "lowConfidenceOrExplained": [
+    {
+      "id": "aaron-mount",
+      "normalisedRatio": 1.51,
+      "reasonRu": "Все идентификации — candidate/alternative/minor, разброс велик; расхождение может отражать выбор иной идентификации."
+    },
+    {
+      "id": "plains-moab",
+      "normalisedRatio": 1.49,
+      "reasonRu": "Здесь возможен семантический дефект: 'равнины Моава' — область, а топ-идентификация 'Tall el Hammam' — конкретный тель на севере. Маркер может стоять в центре области, а identification — на севере. Это не обязательно ошибка координат."
+    },
+    {
+      "id": "elim",
+      "normalisedRatio": 0.72,
+      "reasonRu": "Спорная синайская локализация; Wadi Gharandal не бесспорен."
+    },
+    {
+      "id": "marah",
+      "normalisedRatio": 0.73,
+      "reasonRu": "Спорная локализация; идентификации candidate/alternative."
+    },
+    {
+      "id": "hovah",
+      "normalisedRatio": 0.8,
+      "reasonRu": "Несколько alternative, включая 'Damascus' — сама идентификация сомнительна."
+    },
+    {
+      "id": "mount-sinai",
+      "normalisedRatio": 1.19,
+      "reasonRu": "14 идентификаций; маркер, вероятно, отражает иную, чем топ, но это ожидаемо для нерешённого места и не является дефектом."
+    }
+  ],
+  "scopeCaveats": [
+    "Аудит сравнивает маркер с ТОП-идентификацией; для мест с несколькими равноправными кандидатами расхождение не обязательно ошибка.",
+    "Для 'областей' (plains-moab и подобных) маркер может законно стоять не на точечной идентификации.",
+    "Оценка не устанавливает, КАКАЯ идентификация верна — только что маркер и данные одного места несовместимы."
+  ],
+  "supersededBy": "atlas-placement-similarity-fit-2026-12-07.json",
+  "v1DefectsCorrectedRu": "Метод v1 (отношение к одному опорному пункту) даёт ложные срабатывания, потому что не поглощает глобальный поворот пространства. Установлено прямым измерением: корреляции координат маркеров с локальными км-координатами равны corr(x,east)=0.996, corr(y,north)=-0.993 — то есть ось y в пространстве levant ПЕРЕВЁРНУТА. Метод v1 этого не учитывал. Практическое следствие: (1) bethany НЕ дефект (в v1 отнормированное 2.36, в v2 остаток 2.33 км, z=1.3); (2) заявление v1 о «калибровке ±3%» было слишком оптимистичным и опиралось на медиану смещённой величины; (3) sorek — пограничный случай (остаток 6.3 км, z=3.5), а не «высокоуверенный дефект».",
+  "v2_method": "Совместная МНК-подгонка преобразования подобия (масштаб+поворот+сдвиг, 4 параметра) от маркеров к локальным км-координатам, с проверкой обоих ориентаций. Подгонка поглощает поворот и масштаб, поэтому остаток интерпретируется по каждому месту отдельно.",
+  "v2_result": {
+    "placesFitted": 84,
+    "declaredKmPerUnit": 0.92,
+    "fittedScaleKmPerUnit": 0.9406,
+    "fittedRotationDeg": -0.23,
+    "yAxisReflected": true,
+    "medianResidualKm": 2.03,
+    "robustSigmaKm": 1.78,
+    "p90ResidualKm": 47.37,
+    "alternativeFit": {
+      "yAxisReflected": false,
+      "medianResidualKm": 82.87,
+      "fittedScaleKmPerUnit": 0.4087
+    },
+    "top": [
+      {
+        "id": "mount-sinai",
+        "residual_km": 107.95,
+        "z": 60.7,
+        "type": "mountain",
+        "identifications": 14
+      },
+      {
+        "id": "elim",
+        "residual_km": 102.21,
+        "z": 57.4,
+        "type": "spring",
+        "identifications": 4
+      },
+      {
+        "id": "marah",
+        "residual_km": 88.8,
+        "z": 49.9,
+        "type": "spring",
+        "identifications": 4
+      },
+      {
+        "id": "rameses",
+        "residual_km": 77.21,
+        "z": 43.4,
+        "type": "city",
+        "identifications": 4
+      },
+      {
+        "id": "hovah",
+        "residual_km": 70.64,
+        "z": 39.7,
+        "type": "region",
+        "identifications": 3
+      },
+      {
+        "id": "paran",
+        "residual_km": 63.02,
+        "z": 35.4,
+        "type": "region",
+        "identifications": 1
+      },
+      {
+        "id": "aaron-mount",
+        "residual_km": 59.11,
+        "z": 33.2,
+        "type": "mountain",
+        "identifications": 5
+      },
+      {
+        "id": "egypt",
+        "residual_km": 52.24,
+        "z": 29.4,
+        "type": "region",
+        "identifications": 1
+      },
+      {
+        "id": "rephidim",
+        "residual_km": 42.5,
+        "z": 23.9,
+        "type": "camp",
+        "identifications": 5
+      },
+      {
+        "id": "succoth",
+        "residual_km": 37.12,
+        "z": 20.9,
+        "type": "city",
+        "identifications": 4
+      },
+      {
+        "id": "etham",
+        "residual_km": 30.13,
+        "z": 16.9,
+        "type": "camp",
+        "identifications": 7
+      },
+      {
+        "id": "plains-moab",
+        "residual_km": 21.22,
+        "z": 11.9,
+        "type": "camp",
+        "identifications": 3
+      },
+      {
+        "id": "kishon",
+        "residual_km": 20.84,
+        "z": 11.7,
+        "type": "river",
+        "identifications": 2
+      },
+      {
+        "id": "emmaus",
+        "residual_km": 17.35,
+        "z": 9.7,
+        "type": "city",
+        "identifications": 6
+      },
+      {
+        "id": "pihahiroth",
+        "residual_km": 17.14,
+        "z": 9.6,
+        "type": "camp",
+        "identifications": 14
+      },
+      {
+        "id": "shur",
+        "residual_km": 11.44,
+        "z": 6.4,
+        "type": "region",
+        "identifications": 3
+      },
+      {
+        "id": "sodom",
+        "residual_km": 9.35,
+        "z": 5.3,
+        "type": "city",
+        "identifications": 5
+      },
+      {
+        "id": "ur",
+        "residual_km": 9.3,
+        "z": 5.2,
+        "type": "city",
+        "identifications": 4
+      },
+      {
+        "id": "lachish",
+        "residual_km": 8.11,
+        "z": 4.6,
+        "type": "city",
+        "identifications": 1
+      },
+      {
+        "id": "tarsus",
+        "residual_km": 7.71,
+        "z": 4.3,
+        "type": "city",
+        "identifications": 1
+      }
+    ]
+  },
+  "v2_interpretationRu": "Подгонка объясняет данные почти идеально: медианный остаток 2.03 км при σ=1.78 км, шкала 0.9406, поворот -0.23°. Альтернативная (неперевёрнутая) ориентация даёт медианный остаток 82.87 км и отвергается. Вывод: пространство levant — НЕ «legacy-artistic», а калиброванная проекция с точностью около 2 км; перевёрнутая ось y — свойство координатного пространства, которое обязано быть задокументировано, иначе любой внешний потребитель координат получит зеркальную карту.",
+  "v3_retractionsRu": [
+    {
+      "claim": "Ось y пространства levant перевёрнута -> дефект P0",
+      "status": "RETRACTED",
+      "why": "SVG user space имеет y вниз. Проверено по трём якорям base-geo.svg: Алеппо y=280 (36.20°), Раамсес y=880 (30.80°), Эцион-Гевер y=1040 (29.53°). Север на малом y — норма. Обратного преобразования x/y->lat/lng в Product-коде не найдено, поэтому сценарий «зеркальная карта у потребителя» не подтверждается."
+    },
+    {
+      "claim": "Пространство не legacy-artistic",
+      "status": "RETRACTED",
+      "why": "Подгонка подобия показывает поведение равномерного масштаба, но не доказывает геодезическую проекцию. Контракт projection.type остаётся в силе; я не вправе его отменять."
+    },
+    {
+      "claim": "kmPerUnit уточнить до 0.941",
+      "status": "WITHDRAWN",
+      "why": "Модельно-независимая проверка 3030 пар даёт 0.9316, IQR 0.921-0.950. Заявленный 0.92 лежит внутри IQR; изменения не требуется."
+    },
+    {
+      "claim": "aaron-mount и plains-moab — повышенные дефекты",
+      "status": "RETRACTED",
+      "why": "Остаток объясняется типом объекта: медиана у протяжённых (region/spring/camp/river) 18.99 км против 1.51 км у точечных. Это рассогласование «точка против протяжённости», а не смещённый маркер."
+    },
+    {
+      "claim": "bethany — дефект",
+      "status": "RETRACTED_PREVIOUSLY",
+      "why": "Остаток 2.33 км, z=1.3. Ложное срабатывание v1 из-за относительной метрики у места в 2.1 км от Иерусалима."
+    }
+  ],
+  "v3_robustness": {
+    "script": "scripts/atlas_placement_robustness.py",
+    "leaveOneOut": {
+      "scaleMin": 0.9359,
+      "scaleMax": 0.9483,
+      "scaleSpreadPct": 1.32,
+      "rotationMin": -0.461,
+      "rotationMax": 0.148
+    },
+    "typeStratification": {
+      "spring": {
+        "n": 4,
+        "medianKm": 45.79,
+        "maxKm": 102.21
+      },
+      "region": {
+        "n": 6,
+        "medianKm": 31.84,
+        "maxKm": 70.64
+      },
+      "camp": {
+        "n": 4,
+        "medianKm": 25.68,
+        "maxKm": 42.5
+      },
+      "river": {
+        "n": 1,
+        "medianKm": 20.84,
+        "maxKm": 20.84
+      },
+      "valley": {
+        "n": 1,
+        "medianKm": 6.3,
+        "maxKm": 6.3
+      },
+      "mountain": {
+        "n": 6,
+        "medianKm": 5.02,
+        "maxKm": 107.95
+      },
+      "lake": {
+        "n": 1,
+        "medianKm": 3.02,
+        "maxKm": 3.02
+      },
+      "structure": {
+        "n": 2,
+        "medianKm": 2.45,
+        "maxKm": 2.82
+      },
+      "city": {
+        "n": 55,
+        "medianKm": 1.48,
+        "maxKm": 77.21
+      },
+      "sanctuary": {
+        "n": 3,
+        "medianKm": 1.28,
+        "maxKm": 2.07
+      },
+      "garden": {
+        "n": 1,
+        "medianKm": 0.84,
+        "maxKm": 0.84
+      }
+    },
+    "pointsVsExtended": {
+      "points": {
+        "n": 62,
+        "medianKm": 1.51
+      },
+      "extended": {
+        "n": 22,
+        "medianKm": 18.99
+      }
+    },
+    "cleanSubset": {
+      "rule": "type in point-like AND not in contested itinerary",
+      "n": 60,
+      "medianKm": 1.14,
+      "robustSigmaKm": 0.75,
+      "top": [
+        {
+          "id": "emmaus",
+          "residual_km": 16.14,
+          "z": 20.0,
+          "type": "city",
+          "ids": 6
+        },
+        {
+          "id": "sodom",
+          "residual_km": 9.91,
+          "z": 11.7,
+          "type": "city",
+          "ids": 5
+        },
+        {
+          "id": "tarsus",
+          "residual_km": 7.74,
+          "z": 8.8,
+          "type": "city",
+          "ids": 1
+        },
+        {
+          "id": "ur",
+          "residual_km": 7.05,
+          "z": 7.9,
+          "type": "city",
+          "ids": 4
+        },
+        {
+          "id": "lachish",
+          "residual_km": 6.78,
+          "z": 7.5,
+          "type": "city",
+          "ids": 1
+        },
+        {
+          "id": "antioch",
+          "residual_km": 6.65,
+          "z": 7.3,
+          "type": "city",
+          "ids": 1
+        },
+        {
+          "id": "capernaum",
+          "residual_km": 5.0,
+          "z": 5.1,
+          "type": "city",
+          "ids": 2
+        },
+        {
+          "id": "babylon",
+          "residual_km": 4.22,
+          "z": 4.1,
+          "type": "city",
+          "ids": 1
+        },
+        {
+          "id": "alexandria",
+          "residual_km": 4.05,
+          "z": 3.9,
+          "type": "city",
+          "ids": 1
+        },
+        {
+          "id": "harran",
+          "residual_km": 3.25,
+          "z": 2.8,
+          "type": "city",
+          "ids": 1
+        }
+      ]
+    },
+    "pairwiseScale": {
+      "pairs": 3030,
+      "impliedKmPerUnit": 0.9316,
+      "kmPerUnitLow": 0.921,
+      "kmPerUnitHigh": 0.95,
+      "relativeIqrPct": 3.1
+    },
+    "distanceBands": [
+      {
+        "fromKm": 0,
+        "toKm": 50,
+        "n": 28,
+        "medianKm": 1.03,
+        "maxKm": 16.14
+      },
+      {
+        "fromKm": 50,
+        "toKm": 150,
+        "n": 21,
+        "medianKm": 1.11,
+        "maxKm": 9.91
+      },
+      {
+        "fromKm": 150,
+        "toKm": 400,
+        "n": 4,
+        "medianKm": 1.06,
+        "maxKm": 2.28
+      },
+      {
+        "fromKm": 400,
+        "toKm": null,
+        "n": 7,
+        "medianKm": 4.22,
+        "maxKm": 7.74
+      }
+    ],
+    "verdictOnKmPerUnit": "model-free pairwise check: 3030 pairs give 0.9316 (IQR 0.921-0.95). The space behaves as a uniform scale to 3.1%, so kmPerUnit is usable as a ruler. Declared 0.92 lies inside the IQR. No change is proposed here."
+  },
+  "v3_interpretationRu": "После отделения протяжённых объектов и исключения спорных станций Исхода остаётся 60 точечных мест с медианой 1.14 км и σ=0.75 км. Emmaus — 16.14 км, z=20.0, в 11 раз выше медианы своего типа. Это единственная аномалия отдельного места, устоявшая под тремя независимыми методами и четырьмя фильтрами. Остаток не зависит от расстояния до ядра карты (corr=+0.33, медиана по полосам 1.03-1.11 км до 400 км), поэтому списать 16 км на край карты нельзя. Подгонка устойчива: leave-one-out разброс масштаба 1.32%. Проверка линейки без модели: 3030 пар дают kmPerUnit 0.9316, IQR 0.921-0.950, ширина 3.1% — заявленный 0.92 внутри. Ничего в Product не меняется.",
+  "v3_productConsumersRu": "kmPerUnit читается karty/_engine/map-engine.js (distanceKm, линейка) и audit/atlas-preview/atlas-reader.js. Обратного преобразования x/y -> lat/lng в коде не найдено, что согласуется с контрактом legacy-artistic."
+}
