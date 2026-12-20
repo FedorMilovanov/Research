@@ -4391,3 +4391,19 @@ Product `scripts/atlas-gate.js` G4 uses the canonical `maps[]` local-ID claims t
 ### 59.2 Boundary
 
 The six `enrich` gaps remain real for the attempted fresh-draft pipeline; this crosswalk only corrects their interpretation as **draft key / regeneration gaps**, not six missing current catalog rows. `akkad`/`eden` still carry `needsReview: true`; no current OpenBible sameAs exists for `akkad`, `eden`, `mari`, or `uruk-city`; and the tower candidate is not a separate canonical card. The existing `paran` association and all other registry facts above were read only. No Product/AuditRepo file, mapping, route, or canonical card was edited; no hypothetical `enrich` bypass, promotion, or catalog write was attempted.
+
+---
+
+## 60. §42 — latest Product-head refresh and static review-key coverage (no new promote run)
+
+Fetched Product `main` at **`c0200e456a509fc445cf3243c86ef641698e2123`**. Compared with the previously replayed `e86fac10`, the only changes are two editorial-policy documents; zero extractor/enricher/promoter or `data/atlas` paths changed. On a fresh disposable archive of `c0200e4`, `atlas-extract-places.js` still exits 0 with **144 occurrences → 124 candidates, 15 cross-map**.
+
+For a narrower preflight after §55’s raw-draft guard, compared the actual fresh draft IDs/occurrences to the current review decision references without applying or editing any decision:
+
+| Review input | Draft/config coverage |
+|---|---|
+| `mergeInto.hebron-shoftim → hebron` | source absent; target present |
+| `mergeInto.kadesh → kadesh-barnea` | source and target both present |
+| `splits[0].from = jericho` | source present; `keepFor shvatim:jericho` and `moveMaps yeshua:jericho` occurrences both present |
+
+`atlas-promote-places.js` processes `mergeInto` before splits, review-key validation, destructive-loss checks, and catalog publication. Thus the known first guard is explained by the missing `hebron-shoftim` draft key, while these other merge/split references are present. This is **input-key coverage only**: later review-key rules, `assertNoDestructiveLoss`, and publication were not run or declared clear. I did not run `promote` on `c0200e4`, remove a review decision in scratch, or claim an end-to-end run. Product/AuditRepo unchanged.

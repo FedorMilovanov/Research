@@ -658,3 +658,9 @@ On exact OpenBible snapshot `7eb18a5e`, read-only name/scripture crosswalk: `akk
 ### 4t §42 — current canonical registry crosswalk (after 4s)
 
 Fresh extract vs current `places/*.json`: all six route occurrences already have canonical registry coverage—`akkad`, `eden`, `mari`, `uruk-city` direct; `paran-region` is claimed by canonical `paran` with `sameAs.openbible=paran`; `nachalo:babylon` is currently claimed by city `babylon`, not a separate tower card. Extractor uses `p.id`, not route `p.placeId`; Paran's route has `id=paran-region`, `placeId=paran`, while canonical `paran.json` maps localId `paran-region`. G4 contract test passes against all 11 maps. Fresh-draft enrich still fails because it does not import existing canonical rows. Evidence §59; no Product edit or mapping decision.
+
+---
+
+### 4u §42 — latest Product `main` `c0200e4`: review-key preflight only
+
+Since `e86fac10`, only two editorial-policy docs changed; no Atlas paths. Fresh disposable extract remains 144 → 124 (15 cross-map). Static current draft coverage: `mergeInto.hebron-shoftim → hebron` has absent source/present target; `kadesh → kadesh-barnea` has both; the `jericho` split and its `shvatim:jericho`/`yeshua:jericho` refs exist. Promote handles `mergeInto` before those later stages, explaining the known early guard; later review validation / loss guard / publish not tested. No fresh promote/e2e claim. Evidence §60.
