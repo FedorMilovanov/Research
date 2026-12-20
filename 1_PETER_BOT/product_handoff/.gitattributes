@@ -1,0 +1,2 @@
+*.json text eol=lf
+*.b64 text eol=lf

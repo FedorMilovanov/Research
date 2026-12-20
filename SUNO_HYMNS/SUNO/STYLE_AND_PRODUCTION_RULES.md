@@ -14,7 +14,7 @@ This is a living project-local playbook. It records confirmed preferences and pr
 ## Historical sound versus modern adaptation
 
 - A source's printed melody direction, when verified, belongs in Research as historical evidence.
-- A new SUNO style prompt belongs in production metadata and must not be attributed to the historical poet.
+- A new SUNO style prompt belongs in production metadata and must not be attributed to the historical poet. If no original melody has been reliably identified, say so; distinguish later attested tunes from a new historically inspired composition. Do not call a generated tune a recovered ancient original.
 - For *Schepselen niet en Jesus al*, the 1676 text gives a tune direction to *Rosemont waer gy vliedt*. This is a historical tune indication, not evidence that a modern SUNO take recreates the original arrangement.
 - *Hy droech onse smerten* is cataloged as a sonnet; no original melody direction is verified in the current record. Treat any music as a modern setting unless a primary source is located.
 
@@ -46,6 +46,8 @@ These are project-wide working principles, adopted 2026-10-25 from the owner's n
 
 **Precedence.** Where a per-work decision and a standing rule conflict, the per-work decision wins — but it must be written down as a per-work decision, with its reason. The standing rules exist to prevent defaults from being invented silently.
 
+**Поэтическое переложение, когда оно разрешено владельцем.** Буквальный подстрочник — исследовательская основа, а не обязательный синтаксис певческого текста. Сохранять смысл, богословие, образы и структуру автора; добиваться естественной русской духовной поэзии и певучести без новых утверждений ради размера или рифмы. До черновика сверить конкретную редакцию оригинала и библейские параллели (цитаты отдельно от аллюзий; Синодальный, для НЗ также Кассиан при необходимости). Показывать 2–5 отобранных вариантов в контексте строфы и соседних строф, отличать намеренный смысловой повтор от случайной русской тавтологии. Допустимые инверсии, эллипсис, синонимы и раскрытие подразумеваемого смысла объяснять в таблице решений. Утверждённые владельцем строки сохранять дословно; при каждой правке сверять полный текст с предыдущей редакцией. Слоговой подсчёт не равен просодии: согласовывать мелодию с естественным ударением, а не ломать текст ради сетки.
+
 **What these rules do not do.** They do not establish that any existing recording followed them. The three existing works have `NOT_CAPTURED` prompts, so compliance cannot be demonstrated retrospectively.
 
 ## Style delivery — five distinct directions per work
@@ -63,6 +65,19 @@ What every direction must keep, however different it sounds:
 What may differ freely: instrumentarium, vocal constitution, language region and era of the idiom, tempo, metre, density of polyphony, and the point at which the ensemble enters.
 
 Each direction is recorded with: an ID, a one-line label, the prompt string, what is excluded, what it is for, and its risk. **Five prompts per work is the delivery minimum; none of them is "the" style until the owner picks one.**
+
+## SUNO Creative Loop — проба, выбор, доработка
+
+**Обязательное правило владельца от 08.12.2026 (после PHOS-008).** Оно распространяется на все музыкальные работы проекта, модели, аккаунты и агентов, в том числе при MAX и при возобновлении другого чата.
+
+1. До платной операции сверить существующие записи, согласованный текст и музыкальное направление, текущий баланс и цену операции (если цена неизвестна — не запускать). Пять стилевых направлений выше — это пять текстовых промптов для выбора, а не пять разрешённых генераций.
+2. По явной команде начать генерацию — по умолчанию **один баттл: один вызов, два варианта**. Показать обе записи, ссылки, краткие различия, известные дефекты и расход кредитов; затем **STOP_GENERATION: ждать прослушивания и выбора владельца**. Если уже есть непринятые версии, сначала показать их, а не создавать ещё одну пробную пару. Бесплатная подготовка и проверка существующего материала допустимы.
+3. Следующий платный вызов (новая генерация, cover, extend, mashup, remaster, stems или платный анализ/экспорт) требует отдельного явного разрешения на конкретную итерацию либо заранее явно согласованного ограниченного пакета с целью, количеством вызовов/вариантов и предельной стоимостью. «Продолжай», «доделывай», «до нуля», MAX и доступный баланс сами по себе не разрешают новую трату. Не запускать фоновые/параллельные платные серии, не обходить лимит другим аккаунтом, моделью или инструментом. При неясном результате вызова сначала проверить его ID и баланс; не повторять платный запрос вслепую.
+4. Сначала выбор мелодии, голоса и характера песни владельцем, затем точечное улучшение именно выбранного кандидата. Не делать stems, каверы и расширения невыбранных вариантов. Если для исправления нужна новая мелодия или более дорогой способ, согласовать это отдельно. Новые версии не уничтожают прежние.
+5. Автоматический анализ помогает обнаружить дефекты, но не заменяет прослушивание. Выравнивание заданного текста по аудио не доказывает, что все слова действительно спеты; при расхождении транскрипции, alignment и анализа указать спорный таймкод и проверить вручную, а не компенсировать неопределённость генерациями. Лайк, технический PASS, название «финальная версия» и завершение генерации не являются творческой приёмкой.
+6. В существующем `PROMPT_AND_VERSION_REGISTER.md` сохранить точный lyric revision, verbatim prompt, ID/ссылки обеих записей, настройки, родительский ID для доработок, расход и решение владельца. Отобранная мелодия и окончательно принятое аудио — отдельные решения; до последнего не объявлять песню финальной и не переходить к платному оформлению или публикации без соответствующего допуска.
+
+**После возобновления PHOS-008:** действующий шаг — бесплатный отбор существующих кандидатов и прослушивание владельцем; новых платных операций до его выбора не выполнять. См. разбор в [LESSONS_AND_GUARDS.md](../RESEARCH/LESSONS_AND_GUARDS.md#phos-008--платные-генерации-без-приёмки-06122026).
 
 ## Per-work decisions (not project defaults)
 
@@ -94,10 +109,10 @@ An accent is **not** an annotation. It is a change to the text the model reads: 
 
 **Mark a word when at least one of these is true:**
 
-1. **The same spelling carries two stresses in Russian** and grammar decides which: `сто́ит` ("is worth") vs `стои́т` ("costs"); `узна́ю` / `узнаю́`; `до́ро́г`-type cases only where the line is genuinely ambiguous.
+1. **The same spelling carries two stresses in Russian** and grammar decides which: `сто́ит` ("costs / is worth") vs `стои́т` ("stands"); `узна́ю` / `узнаю́`; `до́ро́г`-type cases only where the line is genuinely ambiguous.
 2. **The stress is fixed by the grammatical form but is not where a model defaults:** short feminine participles and adjectives on the ending (`соединена́`, `заключена́`, `рождена́`), imperatives (`помы́сли`, `воспря́нь`, `сомкни́`), `-у́ет` verbs often mis-stressed in speech (`дару́ет`, not `да́рует`).
 3. **Long or compound words** where the stress is not audible from the stem: `драгоце́нная`, `прекрасне́йшая`, `благослове́нный`, `недоуме́ние`.
-4. **Biblical names and Church-Slavonic forms**, checked explicitly: `Иису́с` (four syllables), `Госпо́день`, `Церко́вь`, `Богоро́дица`.
+4. **Biblical names and Church-Slavonic forms**, checked explicitly: `Иису́с` (three syllables: И-и-сус), `Госпо́день`, `Це́рковь`, `Богоро́дица`.
 5. **A word heard sung wrong in an actual take.** This always earns a mark, whatever the rules above say.
 
 **Never mark:**
@@ -111,13 +126,7 @@ An accent is **not** an annotation. It is a change to the text the model reads: 
 
 ### 3. When singing overrides the dictionary
 
-A sung stress is not always the dictionary stress, and this is legitimate:
-
-- **Rhyme and assonance** can pull a stress onto the rhyming syllable, and a hymn that rhymes must be allowed to do it.
-- **Metre and the tune** can lengthen or shift a stress; a syllable that is stressed in speech may sit on a weak beat.
-- Where the sung form is deliberate, **write the sung stress, and record the case** in the deviation table with the reason. Do not "correct" a singer into an unrhymed line.
-- Where the sung form is an accident of the model, that is an error, not a licence — fix it.
-- The distinction is decided by the text, not by convenience: if the line rhymes and the shifted stress serves the rhyme, it is deliberate; if nothing in the stanza explains it, it is a mistake.
+Keep normative Russian lexical stress. A weak musical beat or a lengthened unstressed syllable is not the same as a changed lexical stress. Rhyme and metre alone do not authorize a non-normative stress. An intentional historical/poetic pronunciation variant requires evidence or explicit owner approval, must remain intelligible, and is recorded as a departure; accidental model mispronunciation is a defect. Do not launch a new paid take to investigate a suspected stress error before the current take has been checked and the next iteration authorized.
 
 ### 4. Two-layer discipline
 
