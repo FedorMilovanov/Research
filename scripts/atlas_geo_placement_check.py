@@ -44,6 +44,7 @@ def check_dir(places_dir, tol=DEFAULT_TOL):
     if not os.path.isdir(places_dir):
         raise FileNotFoundError(places_dir)
     ok, flagged, info = [], [], {"total": 0, "no_geo": 0, "no_placement": 0,
+                                 "no_placement_total": 0, "no_pl_and_no_geo": 0,
                                  "other_families": {}, "unlocated": 0}
     for name in sorted(os.listdir(places_dir)):
         if not name.endswith(".json") or name == "_index.json":
@@ -57,11 +58,19 @@ def check_dir(places_dir, tol=DEFAULT_TOL):
         for fam in placements:
             if fam != "levant":
                 info["other_families"][fam] = info["other_families"].get(fam, 0) + 1
+        pl = placements.get("levant")
+        has_pl = bool(pl and pl.get("x") is not None and pl.get("y") is not None)
+        # Поправка COLLATOR (#677, коммит d349b36): «без placements.levant» —
+        # это ВСЕ карточки без точки levant, включая карточки без geo;
+        # прежний счётчик no_placement считал только карточки с geo.
+        if not has_pl:
+            info["no_placement_total"] += 1
         if not geo or geo.get("lat") is None or geo.get("lng") is None:
             info["no_geo"] += 1
+            if not has_pl:
+                info["no_pl_and_no_geo"] += 1
             continue
-        pl = placements.get("levant")
-        if not pl or pl.get("x") is None or pl.get("y") is None:
+        if not has_pl:
             info["no_placement"] += 1
             continue
         px, py = project(geo["lat"], geo["lng"])
@@ -120,7 +129,8 @@ def main(argv):
         print(f"нет каталога: {exc}", file=sys.stderr)
         return 2
     print(f"карточек: {info['total']}; с geo+placements.levant: {len(ok) + len(flagged)}; "
-          f"без geo: {info['no_geo']}; без placements.levant: {info['no_placement']}")
+          f"без geo: {info['no_geo']}; без placements.levant: {info['no_placement_total']} "
+          f"(с geo: {info['no_placement']}; без обоих полей: {info['no_pl_and_no_geo']})")
     if info["other_families"]:
         print("другие семейства placements:", info["other_families"])
     print(f"допуск: {tol} ед. (≈{tol * KM_PER_UX:.2f} км по X)\n")
