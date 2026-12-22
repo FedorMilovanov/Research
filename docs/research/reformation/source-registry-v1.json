@@ -3,7 +3,7 @@
  "scope": "research-only",
  "provenance": "User-supplied source ledger plus independent selective public verification on 2026-11-04; 2026-11-04 second collation: Oxford/GHDI/DDE/THULB/Trent/e-rara",
  "noAutoPublication": true,
- "sourceCount": 232,
+ "sourceCount": 233,
  "sources": [
   {
    "id": "REF-P01",
@@ -4456,6 +4456,25 @@
    ],
    "url": "https://digital.ub.uni-leipzig.de/object/viewid/0000003732",
    "verificationNote": "2026-12-22: registration and attempted access only. The Leipzig digital object returned HTTP 500 on the object page and the De Gruyter DOI 10.1515/9783112491683 is paywalled, so NO page of Barge was read in this pass; the volume is cited below only through Mueller 1911's own references (e.g. Barge Nr. 11 = Mueller Nr. 44, Barge Nr. 19 = Mueller Nr. 97) and through BAKFJ 1482. LOCATOR_HOLD until a readable copy is obtained",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-P110",
+   "documentYear": 1523,
+   "title": "Acht Sermon 1523: Sammelausgabe der acht Wittenberger Predigten (Exemplar archive.org achtsermon00luth)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://archive.org/details/achtsermon00luth",
+   "verificationNote": "2026-12-22: read the whole OCR text of this copy (djvu.txt, 69 475 bytes) and collated the readings quoted in dossier 13 section 13; the copy is an Augsburg print of the Steiner type, its colophon and foliation are not legible in the OCR, so the exact print letter (B or C/D) is NOT identified; no page-image collation; DUPLICATE REGISTRATION: the same digitised copy is registered as REF-P106 in the parallel dossier-14 branch - consolidate to one ID at merge",
    "checkedAt": "2026-12-22"
   }
  ]
