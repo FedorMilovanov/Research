@@ -116,7 +116,7 @@ class ReformationEpilogueAdversarialTests(unittest.TestCase):
                        if line.startswith("| C")
                        and line.split(" |", 1)[0][3:].isdigit()]
         ids = [int(line.split(" |", 1)[0][3:]) for line in claim_lines]
-        self.assertEqual(ids, list(range(1, 352)))
+        self.assertEqual(ids, list(range(1, 354)))
         c316 = next(s for s in claim_lines if s.startswith("| C316 |"))
         for mark in ("REF-P82", "REF-S94", "REF-S95",
                      "REJECTED_FORMULATION", "PUBLICATION_HOLD"):

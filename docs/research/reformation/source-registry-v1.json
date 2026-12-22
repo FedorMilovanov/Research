@@ -3,7 +3,7 @@
  "scope": "research-only",
  "provenance": "User-supplied source ledger plus independent selective public verification on 2026-11-04; 2026-11-04 second collation: Oxford/GHDI/DDE/THULB/Trent/e-rara",
  "noAutoPublication": true,
- "sourceCount": 237,
+ "sourceCount": 238,
  "sources": [
   {
    "id": "REF-P01",
@@ -4542,6 +4542,25 @@
    ],
    "url": "https://drive.google.com/",
    "verificationNote": "2026-12-22: копии получены из Drive и сверены по md5; мастер 1:18:39.02, 48 kHz stereo 128 kb/s, I -16.5 LUFS, LRA 4.0, TP -3.4 dBFS; превью 6:21.28, 160 kb/s; SRT и аудио в Git не переносятся и в рабочей среде не сохраняются; звук человеком не прослушан (AUDIO_NOT_LISTENED), поэтому это не слуховая экспертиза",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-S114",
+   "documentYear": 2026,
+   "title": "ThULB Jena, Sammlung Rörer: каталожные записи Ms. Bos. o. 17A (проповеди 2.11.1522–31.1.1524, «1 (1522/23)») и Ms. Bos. o. 17d (1525/26, «Tomus 4»)",
+   "evidenceClass": "B1",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD",
+    "LOCATOR_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://collections.thulb.uni-jena.de/receive/HisBest_cbu_00005264",
+   "verificationNote": "2026-12-22: записи прочитаны только в поисковой копии — сами страницы закрыты проверкой PoW. 17A: 118 листов, «Bandzahl … 1 (1522/23)», старые фолиации по красной (17–26, 28–51, 64–147 = 35–118 новой; в поисковой копии второе число читается и как 1–118) и чёрной (57–68 = 35–46) нумерации, в 1963 г. листы 64–75 старой красной нумерации возвращены в 17A из 17a. 17d: 198 листов, «Tomus 4» (1526), прямые записи Рёрера — это другой том, не 1522 года; ни рукопись, ни изображения не открывались",
    "checkedAt": "2026-12-22"
   }
  ]
