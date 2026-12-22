@@ -176,7 +176,7 @@ class Luther1517WormsEditorialTests(unittest.TestCase):
         claim = (D / "03_claim_verification_register.md").read_text(encoding="utf-8")
         import re
         ids = [int(x) for x in re.findall(r"^\|\s*C(\d+)\s*\|", claim, re.M)]
-        self.assertEqual(ids, list(range(1, 337)))
+        self.assertEqual(ids, list(range(1, 343)))
 
 if __name__ == "__main__":
     unittest.main()
