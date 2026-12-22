@@ -310,7 +310,7 @@ class BookContinuityTests(unittest.TestCase):
                     self.assertIn(sid, known, "do not cite invented source IDs")
         claims = (HERE / "03_claim_verification_register.md").read_text(encoding="utf-8")
         numbered = [int(x) for x in CLAIM_RE.findall(claims)]
-        self.assertEqual(numbered, list(range(1, 366)))
+        self.assertEqual(numbered, list(range(1, 368)))
         self.assertIn("| C302 |", claims)
         # C315 must follow the actual 14-part book without promoting publication.
         c315 = next((line for line in claims.splitlines() if line.startswith("| C315 |")), None)
