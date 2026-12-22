@@ -2,6 +2,7 @@
 """Собрать RESEARCH/OPEN_HOLDS.md — сводку незакрытых HOLD-ов реестров.
 
 Читает source-registry и claim-ledger, пишет Markdown-зеркало. Реестры не меняет.
+Дата сборки берётся из общего поля `asOf` реестров (системная дата — только если оно отсутствует).
 Запуск:  python3 scripts/render_hold_ledger.py
 
 Зеркало нужно затем, чтобы расхождение между тем, что заявлено в досье, и тем, что
@@ -37,9 +38,14 @@ ACTIONABLE = ("ARCHIVE_HOLD", "LOCATOR_HOLD", "EVIDENCE_HOLD")
 
 
 def main():
-    sources = json.loads(SRC_JSON.read_text(encoding="utf-8"))["sources"]
-    claims = json.loads(CLM_JSON.read_text(encoding="utf-8"))["claims"]
-    today = datetime.date.today().isoformat()
+    source_doc = json.loads(SRC_JSON.read_text(encoding="utf-8"))
+    claim_doc = json.loads(CLM_JSON.read_text(encoding="utf-8"))
+    sources = source_doc["sources"]
+    claims = claim_doc["claims"]
+    snapshot_dates = {doc.get("asOf") for doc in (source_doc, claim_doc) if doc.get("asOf")}
+    if len(snapshot_dates) > 1:
+        raise ValueError(f"source/claim registry snapshot dates differ: {sorted(snapshot_dates)}")
+    today = next(iter(snapshot_dates), datetime.date.today().isoformat())
 
     src_counts = {k: 0 for k, _ in HOLD_GLOSS}
     clm_counts = {k: 0 for k, _ in HOLD_GLOSS}
@@ -85,7 +91,7 @@ def main():
             out.append("**Источники**")
             out.append("")
             for s in sorted(ss, key=lambda x: x["id"]):
-                out.append(f"- `{s['id']}` — {s['title']}  ")
+                out.append(f"- `{s['id']}` — {s['title']}<br>")
                 out.append(f"  доступ: `{s['accessState']}`, локатор: `{s['locatorState']}`, "
                            f"права: `{s['rightsState']}`")
             out.append("")
@@ -93,7 +99,7 @@ def main():
             out.append("**Тезисы**")
             out.append("")
             for c in sorted(cc, key=lambda x: x["id"]):
-                out.append(f"- `{c['id']}` — {c['topic']}  ")
+                out.append(f"- `{c['id']}` — {c['topic']}<br>")
                 out.append(f"  статус: `{c['claimStatus']}`")
             out.append("")
 
@@ -108,7 +114,7 @@ def main():
                    "и при этом текст не прочитан полностью:")
         out.append("")
         for s in sorted(blocked, key=lambda x: x["id"]):
-            out.append(f"- `{s['id']}` — {s['title']}  ")
+            out.append(f"- `{s['id']}` — {s['title']}<br>")
             out.append(f"  доступ: `{s['accessState']}`, права: `{s['rightsState']}`")
         out.append("")
     else:
