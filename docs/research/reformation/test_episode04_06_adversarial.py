@@ -190,7 +190,7 @@ class ReformationAdversarialFourSixTests(unittest.TestCase):
         ledger = (HERE / "03_claim_verification_register.md").read_text(encoding="utf-8")
         lines = [line for line in ledger.splitlines() if line.startswith("| C") and len(line) > 3 and line[3].isdigit()]
         ids = [int(line.split(" |", 1)[0][3:]) for line in lines]
-        self.assertEqual(ids, list(range(1, 353)))
+        self.assertEqual(ids, list(range(1, 356)))
         plan = (HERE / "SELF_PLAN.md").read_text(encoding="utf-8")
         # Previous editorial wave must remain in history when active plan advances.
         self.assertIn("ИСТОРИЧЕСКИЙ СРЕЗ ВОЛНЫ 384", plan)
