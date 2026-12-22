@@ -3,7 +3,7 @@
  "scope": "research-only",
  "provenance": "User-supplied source ledger plus independent selective public verification on 2026-11-04; 2026-11-04 second collation: Oxford/GHDI/DDE/THULB/Trent/e-rara",
  "noAutoPublication": true,
- "sourceCount": 240,
+ "sourceCount": 241,
  "sources": [
   {
    "id": "REF-P01",
@@ -4598,6 +4598,24 @@
    ],
    "url": "https://www.wartburg.de/objekt-des-monats-archiv/der-luthergang-im-ersten-obergeschoss-der-vogtei-der-wartburg",
    "verificationNote": "2026-12-22: страница фонда прочитана целиком; помещение Лютера — «eins von drei Gemächern im ersten Stockwerk der Vogtei» (Lutherstube + Schlafkammer), единственный доступ — через Luthergang и лестницу; там же цитата из застольных речей о «Gepolter» на лестнице. Название «Luthergang» — XIX в. Веб-копия в архив не сдавалась, поэтому ARCHIVE_HOLD",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-P110",
+   "documentYear": 1900,
+   "title": "WA 11 (1900): «Die Predigten des Jahres 1523», Einleitung S. XLIII–XLVI — описание рукописей Рёрера (Bos. o. 17A, 17a) и библиография печатей",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://archive.org/details/werkekritischege11luthuoft",
+   "verificationNote": "2026-12-22: S. XLIII — «Handschrift Bos. o. 17A … 116 Blätter in Oktav … von alter Hand beziffert 17–26; 28–51; 76–147», запись от 2 ноября 1522 г. указана на «Bl. 138b–139a» под заголовком «Anno 23 de np … Ptinent ista ad Euä: sup de coena»; S. XLIV — «Die jetzt mit 57–68 bezeichneten Blätter haben auch eine alte Zählung von 64–75» (это листы, перенесённые в 17a, в 1963 г. возвращены). Читано по машинному распознаванию; фрактура распознана неровно",
    "checkedAt": "2026-12-22"
   }
  ]
