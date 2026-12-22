@@ -3,7 +3,7 @@
  "scope": "research-only",
  "provenance": "User-supplied source ledger plus independent selective public verification on 2026-11-04; 2026-11-04 second collation: Oxford/GHDI/DDE/THULB/Trent/e-rara",
  "noAutoPublication": true,
- "sourceCount": 231,
+ "sourceCount": 237,
  "sources": [
   {
    "id": "REF-P01",
@@ -4437,6 +4437,111 @@
    ],
    "url": "https://www.public.asu.edu/~rhaefer/quickpropers/lent1.html",
    "verificationNote": "2026-12-22: read the introit and psalm verse for Dominica I in Quadragesima in a teaching transcript of the pre-1970 missal propers: 'Introitus: Ps 90. 15-16; ibid. 1. Invocabit me, et ego exaudiam eum ... Ps. Qui habitat in adiutorio Altissimi'; a transcript, not a photographed missal page; the underlying Missale edition and its printing were not collated",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-P106",
+   "documentYear": 1523,
+   "title": "Acht Sermon 1523: сводная печать восьми проповедей (экземпляр archive.org achtsermon00luth, аугсбургский оттиск штайнеровского типа)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://archive.org/details/achtsermon00luth",
+   "verificationNote": "2026-12-22: прочитан весь распознанный текст оттиска — восемь заголовков по дням, зачин о смерти, пиво с Филиппом и Ампсдорфом, «Saw», «Herodes und Pilatus», тройное «noch nicht», уголь и мел, обрезание пальцев, цитата «Ich hab ain altar gebawet»; фолиация и колофон в OCR не читаются, поэтому буква печати (B или C/D) не установлена; по чтениям «nariſche geſetz» и «narrenſpil» экземпляр не относится к смягчённым E/F; сверки с изображениями страниц не было, это не визуальная колляция",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-P107",
+   "documentYear": 1907,
+   "title": "Lietzmann, Die Wittenberger Ordnung von 1522 (текст городского устава по печати; статьи 13-14)",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://archive.org/details/diewittenberger00luthgoog",
+   "verificationNote": "2026-12-22: прочитаны статья 13 (об образах) и статья 14 («Es mag auch der communicant die consecrierten Hostien in die hand nemen», S. 5-6) по изданию текста устава, а не по подлинному листу 1522 г.; модальность «mag» как предписания проверена по аппарату KGK 219, а не по этому изданию",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-P108",
+   "documentYear": 2012,
+   "title": "Michel/Speer, исследование и каталог записей Рёрера (ThULB Jena, Ms. Bos. o. 17A)",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://www.theologische-buchhandlung.de/pdf/978-3-374-03002-6.pdf",
+   "verificationNote": "2026-12-22: S. 9-14 — матрикуляция Рёрера 11 апреля 1522 г. и первая сохранившаяся запись 2 ноября 1522 г. (Ms. Bos. o. 17A, 109r-110v = WA 10/3, 410-418, Nr. 59); сама рукопись не осматривалась, поэтому тождество старой нумерации 138-139 и нынешней 109-110 остаётся выводом каталога",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-S111",
+   "documentYear": 1523,
+   "title": "VD16 L 3632 и VD16 L 3634: каталожные записи аугсбургских печатей 1523 г. (Heinrich Steiner; Benzing 50/54)",
+   "evidenceClass": "B1",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://gateway-bayern.de/VD16+L+3632",
+   "verificationNote": "2026-12-22: обе записи подтверждают издателя, место и год (Heinrich Steiner, Augsburg 1523); приписка «Nadler» к L 3634 каталогом не подтверждается; экземпляры не заказывались и не сверялись побуквенно",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-S112",
+   "documentYear": 1592,
+   "title": "Vulgata Clementina, Psalmus 90 (стихи 1 и 15) — сверка стиха интроита Invocavit",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://latinprayer.org/en/biblia/psalmi/90/",
+   "verificationNote": "2026-12-22: стих 1 «Qui habitat in adjutorio Altissimi», стих 15 «Clamabit ad me» — то есть «Invocabit» не является началом псалма; это современная сетевая передача текста, а не фотография издания 1592 г. и не рукопись",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-S113",
+   "documentYear": 2026,
+   "title": "Аудиокнига «Восемь проповедей Инвокавит»: SRT (835 реплик), RU_timeline.json, RU_chapters.txt, мастер- и превью-MP3 — пользовательские файлы из Drive",
+   "evidenceClass": "C",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PRIVATE_STUDY_ONLY",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://drive.google.com/",
+   "verificationNote": "2026-12-22: копии получены из Drive и сверены по md5; мастер 1:18:39.02, 48 kHz stereo 128 kb/s, I -16.5 LUFS, LRA 4.0, TP -3.4 dBFS; превью 6:21.28, 160 kb/s; SRT и аудио в Git не переносятся и в рабочей среде не сохраняются; звук человеком не прослушан (AUDIO_NOT_LISTENED), поэтому это не слуховая экспертиза",
    "checkedAt": "2026-12-22"
   }
  ]
