@@ -3,7 +3,7 @@
  "scope": "research-only",
  "provenance": "User-supplied source ledger plus independent selective public verification on 2026-11-04; 2026-11-04 second collation: Oxford/GHDI/DDE/THULB/Trent/e-rara",
  "noAutoPublication": true,
- "sourceCount": 234,
+ "sourceCount": 235,
  "sources": [
   {
    "id": "REF-C01",
@@ -4493,6 +4493,24 @@
    ],
    "url": "https://dev2.hab.de/apps/edoc/view.html?id=kgk_219_transcript",
    "verificationNote": "2026-12-22: read the introductions and (for KGK 219) the transcript of the Wittenberg town and church order with its notes: article 13 on images, article 14 'Es mag auch der communicant die consecrierten Hostien in die hand nemen' with the editor's note that 'moegen' functions as command, not permission, and article 15 on unchaste persons; also KGK 221 (university answer, Knodel fine), KGK 227 (April 1522 pre-censorship) and KGK 217/220/231 introductions; KGK 220 was read only as introduction, not as transcript; edition apparatus, NOT the Weimar archive sheets; 2026-12-22 second pass: KGK 229 introduction (Karlstadt, Byt vnd vermanung an Doctor Ochssenfart, Wittenberg, Nickel Schirlentz 1522, VD16 B 6119, HAB A: 265 Quod. (17)) read, including Barge's early-February dating before Luther's return and the censorship of the April 1522 mass tract (KGK 227)",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-P112",
+   "documentYear": 2021,
+   "title": "Wartburg-Stiftung: «Der Luthergang im ersten Obergeschoss der Vogtei der Wartburg» (Objekt des Monats Mai 2021) и страница «Lutherstube» (wartburg.de)",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://www.wartburg.de/objekt-des-monats-archiv/der-luthergang-im-ersten-obergeschoss-der-vogtei-der-wartburg",
+   "verificationNote": "2026-12-22: прочитаны обе страницы музея. Описание: апартаменты Лютера — одно из трёх помещений **первого этажа Фогтай** (фахверк ок. 1480 г. над старой каменной основой), состоявшие из Lutherstube и спальной камеры; единственный доступ — через Luthergang по восточной стороне к первому двору; отхожее место между этажами; лестница, по Тишреден, была заперта цепями. Ни о какой башне речь не идёт. Дубликат записи REF-S115 соседней ветки, при слиянии объединить. Сами помещения не осмотрены",
    "checkedAt": "2026-12-22"
   }
  ]
