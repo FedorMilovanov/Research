@@ -222,7 +222,7 @@ class ReformationAdversarialSevenNineTests(unittest.TestCase):
         ids = [int(line.split(" |", 1)[0][3:])
                for line in lines if line.startswith("| C")
                and len(line) > 3 and line[3].isdigit()]
-        self.assertEqual(ids, list(range(1, 320)))
+        self.assertEqual(ids, list(range(1, 337)))
         plan = (HERE / "SELF_PLAN.md").read_text(encoding="utf-8")
         self.assertIn("ИСТОРИЧЕСКИЙ СРЕЗ ВОЛНЫ 385", plan)
         self.assertIn("RF-EDIT-10-12", plan)

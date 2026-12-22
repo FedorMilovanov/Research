@@ -209,3 +209,22 @@
 | REF-S72, критическое введение к Вормсскому эдикту | [EuReD, Corinna Ehlers](https://tueditions.ulb.tu-darmstadt.de/v/pa000008-0107) | Различает дату, подписание, публикацию и сохранившиеся печати |
 
 **Материал введён в источниковый реестр, но PUBLICATION_HOLD остаётся на всех семи записях.** Библиотечные картинки, полные переводы и сканы не копировались в Git.
+
+## Инвокавит 1522: источники аудита аудиокниги (22.12.2026)
+
+Новая партия зарегистрирована вместе с досье [13 — Инвокавит 1522](13_invocavit_1522_agent_a_source_audit.md). Это **критические издания и регесты**, а не автографы: ни один архивный оригинал в этой волне не осматривался.
+
+| ID | Дата / документ | Доступный текст и архивный ориентир | Формат, язык и что реально проверено |
+| --- | --- | --- | --- |
+| REF-P95 | 1520–1522, **переписка Лютера**, WA Br 2 | [Archive.org, WA Br 2 (1931)](https://archive.org/details/supplwerkebriefwecr0302luthuoft) | LA/DE; прочитаны Nr. 405, 408, 410, 443, 445, 446, 449, 450, 452, 454–464, 470–473, 477–481, 538 с пагинацией; OCR фрактуры, не сверка с автографами; `ARCHIVE_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD` |
+| REF-P96 | 1522, **восемь Инвокавит-проповедей**, WA 10/3 (1905) | [Archive.org, WA 10/3](https://archive.org/details/pt3werkekritisch10luthuoft) | DE; прочитаны введение S. XXXVI–LXXVII и текст проповедей 1–3, 5–8; верхний текст — печать 1523 г., нижний — обработка Аурифабера 1564 г.; страницы печатей 1523 г. не коллированы |
+| REF-P97 | 1522/1929, **WA DB 6**: введение к Новому Завету 1522 | [Archive.org, WA DB 6](https://archive.org/details/s1werkediedeutsc06luth) | DE; S. XXXIII–XLVII: начало перевода, длительность, основы (Гербель 1521, Вульгата, Эразм), дата 21 сентября и тираж — с оговорками самого издания |
+| REF-P98 | 1525, **Против разбойничьих крестьян**, WA 18 (1908) | [Archive.org, WA 18](https://archive.org/details/werkekritischege18luthuoft) | DE; прочитаны S. 357–361; сверки с нюрнбергской печатью 1525 г. нет |
+| REF-P99 | 1521–1522, **Müller, Die Wittenberger Bewegung (1911)** | [Archive.org, Müller 1911](https://archive.org/details/mueller_diewittenbergerbewegung1521und1522_1911) | DE; Nr. 31–37, 59–75, 80–102, 105–106; с. 84–127 и 219–222 не читаны; это издание веймарских архивных документов, не сами листы |
+| REF-P100 | ок. 1533–1539, **Kessler, Sabbata** (изд. 1902) | [Archive.org, Kessler 1902](https://archive.org/details/johanneskessler00kessgoog) | DE; с. 76–84: приезд, одежда, первая проповедь, позднейший переход Карлштадта; воспоминание, не протокол |
+| REF-P101 | 1521–1522, **BAKFJ, онлайн-издание** (Nr. 1435, 1479, 1494, 1496) | [BAKFJ Nr. 1496](https://bakfj.saw-leipzig.de/print/1496) | DE; регесты с архивными сигнатурами (EGA Reg. O 225, Reg. N 140), не транскрипты; лицензия CC BY-NC-SA 4.0 |
+| REF-P102 | после 1559, **Ratzeberger** (изд. 1850) | [Archive.org, Ratzeberger](https://archive.org/details/diehandschriftl01ratzgoog) | DE; с. 55–57: «Juncker Georgen», меч, Кранах; позднее воспоминание, рукопись не осмотрена |
+| REF-P103 | 1522–1537, **портреты «Юнкер Йорг»**, Cranach Digital Archive | [CDA, Bildnisgruppe 2](https://lucascranach.org/index.php/luther/portrait-2) | DE/EN; каталог считает имя анахронизмом и фиксирует спор о датировке; это искусствоведческий аппарат, не источник XVI в. для имени и меча |
+| REF-P104 | 2026, **glaubensstimme/Volksbibliothek 17–18** — база русского перевода | [glaubensstimme, `wittenberg_3`](https://glaubensstimme.de/doku.php?id=autoren:l:luther:w:wittenberg_3) | DE; воспроизводит **нижний** текст WA 10/3 (Аурифабер 1564), включая редакторскую сноску в тексте проповеди; C-класс, не цитатно безопасно |
+| REF-P105 | 1962, **интроит Invocavit** (Ps 90, 15–16; Ps 90, 1) | [Propers, First Sunday in Lent](https://www.public.asu.edu/~rhaefer/quickpropers/lent1.html) | LA; учебная передача текста мессы, не фотография миссала; доказывает только литургическую функцию стиха |
+| REF-S110 | 1521–1522, **KGK, критическая редакция Карлштадта** (181, 190, 210, 217, 219, 220, 221, 227, 231) | [KGK 219, транскрипт устава](https://dev2.hab.de/apps/edoc/view.html?id=kgk_219_transcript) | DE; введения и (для 219) транскрипт с примечаниями; KGK 220 прочитан только как введение; аппарат издания, не веймарские листы |
