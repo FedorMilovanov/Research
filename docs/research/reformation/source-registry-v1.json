@@ -4348,7 +4348,7 @@
     "PUBLICATION_HOLD"
    ],
    "url": "https://bakfj.saw-leipzig.de/print/1496",
-   "verificationNote": "2026-12-22: read the German regests with edition data for Nr.1435 (canons, 29 December 1521, EGA Reg. O 225 fol.89r-90v), Nr.1479 (Einsiedel instruction before 13 February 1522), Nr.1494 (Luther to the Elector, around 24 February 1522, EGA Reg. N 140 fol.1) and Nr.1496 (Elector to Johann Oswald, around 26 February 1522, EGA Reg. N 140 fol.2r-5v); regests and notes, NOT the transcripts; the underlying Weimar manuscripts were not inspected; licence CC BY-NC-SA 4.0; 2026-12-22 second pass: read the regest and apparatus of Nr. 1482 (Einsiedel to the Elector, Eilenburg 14 February 1522, EGA Reg. O 225 fol. 106r-110v+116v, copy fol. 112r-115v), which names the Elector's mandate against innovations pending examination by other universities and the agreed mass order",
+   "verificationNote": "2026-12-22: read the German regests with edition data for Nr.1435 (canons, 29 December 1521, EGA Reg. O 225 fol.89r-90v), Nr.1479 (Einsiedel instruction before 13 February 1522), Nr.1494 (Luther to the Elector, around 24 February 1522, EGA Reg. N 140 fol.1) and Nr.1496 (Elector to Johann Oswald, around 26 February 1522, EGA Reg. N 140 fol.2r-5v); regests and notes, NOT the transcripts; the underlying Weimar manuscripts were not inspected; licence CC BY-NC-SA 4.0; 2026-12-22 second pass: read the regest and apparatus of Nr. 1482 (Einsiedel to the Elector, Eilenburg 14 February 1522, EGA Reg. O 225 fol. 106r-110v+116v, copy fol. 112r-115v), which names the Elector's mandate against innovations pending examination by other universities and the agreed mass order; 2026-12-22 third pass: regests Nr. 1434 (Melanchthon to the Elector, 27 December 1521, SLUB Dresden Mscr.Dresd.C.352 fol. 61v-62v, copy: Weimar EGA Reg. N 173 fol. 2r-3v; MBW.T 1 Nr. 192; Mueller Nr. 59) and Nr. 1512 (Christoph Gross, Amtmann at Belzig, 11 March 1522, EGA Reg. Ll 78 fol. 2rv) read, the latter reporting the mortal wounding of the Belzig parish priest on Sunday 9 March 1522",
    "checkedAt": "2026-12-22"
   },
   {
@@ -4436,11 +4436,11 @@
     "PUBLICATION_HOLD"
    ],
    "url": "https://www.public.asu.edu/~rhaefer/quickpropers/lent1.html",
-   "verificationNote": "2026-12-22: read the introit and psalm verse for Dominica I in Quadragesima in a teaching transcript of the pre-1970 missal propers: 'Introitus: Ps 90. 15-16; ibid. 1. Invocabit me, et ego exaudiam eum ... Ps. Qui habitat in adiutorio Altissimi'; a transcript, not a photographed missal page; the underlying Missale edition and its printing were not collated",
+   "verificationNote": "2026-12-22: read the introit and psalm verse for Dominica I in Quadragesima in a teaching transcript of the pre-1970 missal propers: 'Introitus: Ps 90. 15-16; ibid. 1. Invocabit me, et ego exaudiam eum ... Ps. Qui habitat in adiutorio Altissimi'; a transcript, not a photographed missal page; the underlying Missale edition and its printing were not collated; 2026-12-22: cross-checked against the Vulgate text of Ps 90,15 (vulgate.org/ot/psalms_90.htm), which reads 'Clamabit ad me'; the introit antiphon 'Invocabit me' is the Old Latin/LXX form, so the two must not be quoted interchangeably",
    "checkedAt": "2026-12-22"
   },
   {
-   "id": "REF-P106",
+   "id": "REF-P109",
    "documentYear": 1912,
    "title": "Hermann Barge (ed.), Aktenstuecke zur Wittenberger Bewegung Anfang 1522 (Leipzig 1912)",
    "evidenceClass": "A2",
