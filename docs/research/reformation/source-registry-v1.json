@@ -3,7 +3,7 @@
  "scope": "research-only",
  "provenance": "User-supplied source ledger plus independent selective public verification on 2026-11-04; 2026-11-04 second collation: Oxford/GHDI/DDE/THULB/Trent/e-rara",
  "noAutoPublication": true,
- "sourceCount": 238,
+ "sourceCount": 240,
  "sources": [
   {
    "id": "REF-P01",
@@ -4313,7 +4313,7 @@
     "PUBLICATION_HOLD"
    ],
    "url": "https://archive.org/details/mueller_diewittenbergerbewegung1521und1522_1911",
-   "verificationNote": "2026-12-22: read Nr.31-37,59-75,80-102,105-106 (pp.71-218) with item numbers and pages, including the 3/4/5 December 1521 reports, canons' letter of 29 December, Beyer 25 January, Eilenburg 13 February material, the blacksmith's-fine note on Leonhard Knodel (p.195 n.1) and Burer's letter of 27 March; NOT read: pp.84-127, 219-222 and the Personalien; textual readings are Mueller's editions of Weimar archive items, not the originals",
+   "verificationNote": "2026-12-22: read Nr.31-37, 44-47, 50-51, 59-75, 80-102, 105-107 (pp.71-223) with item numbers and pages: the 3/4/5 December reports, the Wittenberg council's letter of 12 December, the canons' letters of 14 December, Otto Beckmann's memorial against reform by force, Beyer 25 January, the Eilenburg material of 13 February, the blacksmith's fine note on Leonhard Knodel (p.195 n.1), Burer's letter of 27 March, the Augustinian inventory and Blanck's letter of 18 March, plus Mueller's own note on p.222 that 6 March 1522 is his boundary date; NOT read: pp.84-94, 98-106, 111-219 and the Personalien part from p.223; textual readings are Mueller's editions of Weimar archive items, not the originals",
    "checkedAt": "2026-12-22"
   },
   {
@@ -4348,7 +4348,7 @@
     "PUBLICATION_HOLD"
    ],
    "url": "https://bakfj.saw-leipzig.de/print/1496",
-   "verificationNote": "2026-12-22: read the German regests with edition data for Nr.1435 (canons, 29 December 1521, EGA Reg. O 225 fol.89r-90v), Nr.1479 (Einsiedel instruction before 13 February 1522), Nr.1494 (Luther to the Elector, around 24 February 1522, EGA Reg. N 140 fol.1) and Nr.1496 (Elector to Johann Oswald, around 26 February 1522, EGA Reg. N 140 fol.2r-5v); regests and notes, NOT the transcripts; the underlying Weimar manuscripts were not inspected; licence CC BY-NC-SA 4.0",
+   "verificationNote": "2026-12-22: read the German regests with edition data for Nr.1435 (canons, 29 December 1521, EGA Reg. O 225 fol.89r-90v), Nr.1479 (Einsiedel instruction before 13 February 1522), Nr.1494 (Luther to the Elector, around 24 February 1522, EGA Reg. N 140 fol.1) and Nr.1496 (Elector to Johann Oswald, around 26 February 1522, EGA Reg. N 140 fol.2r-5v); regests and notes, NOT the transcripts; the underlying Weimar manuscripts were not inspected; licence CC BY-NC-SA 4.0; 2026-12-22 second pass: read the regest and apparatus of Nr. 1482 (Einsiedel to the Elector, Eilenburg 14 February 1522, EGA Reg. O 225 fol. 106r-110v+116v, copy fol. 112r-115v), which names the Elector's mandate against innovations pending examination by other universities and the agreed mass order",
    "checkedAt": "2026-12-22"
   },
   {
@@ -4418,7 +4418,7 @@
     "PUBLICATION_HOLD"
    ],
    "url": "https://dev2.hab.de/apps/edoc/view.html?id=kgk_219_transcript",
-   "verificationNote": "2026-12-22: read the introductions and (for KGK 219) the transcript of the Wittenberg town and church order with its notes: article 13 on images, article 14 'Es mag auch der communicant die consecrierten Hostien in die hand nemen' with the editor's note that 'moegen' functions as command, not permission, and article 15 on unchaste persons; also KGK 221 (university answer, Knodel fine), KGK 227 (April 1522 pre-censorship) and KGK 217/220/231 introductions; KGK 220 was read only as introduction, not as transcript; edition apparatus, NOT the Weimar archive sheets",
+   "verificationNote": "2026-12-22: read the introductions and (for KGK 219) the transcript of the Wittenberg town and church order with its notes: article 13 on images, article 14 'Es mag auch der communicant die consecrierten Hostien in die hand nemen' with the editor's note that 'moegen' functions as command, not permission, and article 15 on unchaste persons; also KGK 221 (university answer, Knodel fine), KGK 227 (April 1522 pre-censorship) and KGK 217/220/231 introductions; KGK 220 was read only as introduction, not as transcript; edition apparatus, NOT the Weimar archive sheets; 2026-12-22 second pass: KGK 229 introduction (Karlstadt, Byt vnd vermanung an Doctor Ochssenfart, Wittenberg, Nickel Schirlentz 1522, VD16 B 6119, HAB A: 265 Quod. (17)) read, including Barge's early-February dating before Luther's return and the censorship of the April 1522 mass tract (KGK 227)",
    "checkedAt": "2026-12-22"
   },
   {
@@ -4441,6 +4441,25 @@
   },
   {
    "id": "REF-P106",
+   "documentYear": 1912,
+   "title": "Hermann Barge (ed.), Aktenstuecke zur Wittenberger Bewegung Anfang 1522 (Leipzig 1912)",
+   "evidenceClass": "A2",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://digital.ub.uni-leipzig.de/object/viewid/0000003732",
+   "verificationNote": "2026-12-22: registration and attempted access only. The Leipzig digital object returned HTTP 500 on the object page and the De Gruyter DOI 10.1515/9783112491683 is paywalled, so NO page of Barge was read in this pass; the volume is cited below only through Mueller 1911's own references (e.g. Barge Nr. 11 = Mueller Nr. 44, Barge Nr. 19 = Mueller Nr. 97) and through BAKFJ 1482. LOCATOR_HOLD until a readable copy is obtained",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-P107",
    "documentYear": 1523,
    "title": "Acht Sermon 1523: сводная печать восьми проповедей (экземпляр archive.org achtsermon00luth, аугсбургский оттиск штайнеровского типа)",
    "evidenceClass": "A1",
@@ -4458,7 +4477,7 @@
    "checkedAt": "2026-12-22"
   },
   {
-   "id": "REF-P107",
+   "id": "REF-P108",
    "documentYear": 1907,
    "title": "Lietzmann, Die Wittenberger Ordnung von 1522 (текст городского устава по печати; статьи 13-14)",
    "evidenceClass": "A2",
@@ -4476,7 +4495,7 @@
    "checkedAt": "2026-12-22"
   },
   {
-   "id": "REF-P108",
+   "id": "REF-P109",
    "documentYear": 2012,
    "title": "Michel/Speer, исследование и каталог записей Рёрера (ThULB Jena, Ms. Bos. o. 17A)",
    "evidenceClass": "B1",
@@ -4561,6 +4580,24 @@
    ],
    "url": "https://collections.thulb.uni-jena.de/receive/HisBest_cbu_00005264",
    "verificationNote": "2026-12-22: записи прочитаны только в поисковой копии — сами страницы закрыты проверкой PoW. 17A: 118 листов, «Bandzahl … 1 (1522/23)», старые фолиации по красной (17–26, 28–51, 64–147 = 35–118 новой; в поисковой копии второе число читается и как 1–118) и чёрной (57–68 = 35–46) нумерации, в 1963 г. листы 64–75 старой красной нумерации возвращены в 17A из 17a. 17d: 198 листов, «Tomus 4» (1526), прямые записи Рёрера — это другой том, не 1522 года; ни рукопись, ни изображения не открывались",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-S115",
+   "documentYear": 2021,
+   "title": "Wartburg-Stiftung: описания «Lutherstube» и «Der Luthergang im ersten Obergeschoss der Vogtei» — помещение Лютера 1521/22",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://www.wartburg.de/objekt-des-monats-archiv/der-luthergang-im-ersten-obergeschoss-der-vogtei-der-wartburg",
+   "verificationNote": "2026-12-22: страница фонда прочитана целиком; помещение Лютера — «eins von drei Gemächern im ersten Stockwerk der Vogtei» (Lutherstube + Schlafkammer), единственный доступ — через Luthergang и лестницу; там же цитата из застольных речей о «Gepolter» на лестнице. Название «Luthergang» — XIX в. Веб-копия в архив не сдавалась, поэтому ARCHIVE_HOLD",
    "checkedAt": "2026-12-22"
   }
  ]
