@@ -128,6 +128,8 @@ Two systems that exist because agents generate reports faster than humans can re
 
 **Scale.** 2,786 files and 120 MB of evidence · 2,076 documents and ≈3.9M words.
 
+**Recent delivery.** AuditRepo PR [#762](https://github.com/FedorMilovanov/AuditRepo/pull/762) was merged into MAIN: 118 commits and 566 changed files; merge HEAD `221c7d986dfdd98a5d69fa8e7171b373401908c9`. This is a verified tooling delivery, not a count of active tasks.
+
 **Applied investigation: ChatGPT Plus shared-usage reliability and Instant continuity.**
 
 **The problem.** My concern was not a request for a predictable deduction formula; it was whether a subscription provides enough sustained, uninterrupted working time. Rapid allowance depletion was not observed only during large engineering work on GB. I also noticed substantial usage during lower-complexity tasks such as MP3 retrieval, textology research and SUNO preparation. In a separate extended Astra session on the GB project, the interface appeared to show most of the five-hour allowance being consumed.
