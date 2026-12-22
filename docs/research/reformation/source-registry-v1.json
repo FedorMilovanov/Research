@@ -3,7 +3,7 @@
  "scope": "research-only",
  "provenance": "User-supplied source ledger plus independent selective public verification on 2026-11-04; 2026-11-04 second collation: Oxford/GHDI/DDE/THULB/Trent/e-rara",
  "noAutoPublication": true,
- "sourceCount": 233,
+ "sourceCount": 234,
  "sources": [
   {
    "id": "REF-P01",
@@ -4475,6 +4475,24 @@
    ],
    "url": "https://archive.org/details/achtsermon00luth",
    "verificationNote": "2026-12-22: read the whole OCR text of this copy (djvu.txt, 69 475 bytes) and collated the readings quoted in dossier 13 section 13; the copy is an Augsburg print of the Steiner type, its colophon and foliation are not legible in the OCR, so the exact print letter (B or C/D) is NOT identified; no page-image collation; DUPLICATE REGISTRATION: the same digitised copy is registered as REF-P106 in the parallel dossier-14 branch - consolidate to one ID at merge",
+   "checkedAt": "2026-12-22"
+  },
+  {
+   "id": "REF-P111",
+   "documentYear": 1907,
+   "title": "Hans Lietzmann (ed.), Die Wittenberger und Leisniger Kastenordnung 1522, 1523 (Kleine Texte für theologische Vorlesungen 21, Bonn 1907): текст «Ain lobliche Ordnung der fürstlichen Stat Wittenberg» по оригинальному печатному экземпляру Jenenser Universitätsbibliothek Bud. Var. o 635 (2)",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "url": "https://archive.org/details/diewittenberger00luthgoog",
+   "verificationNote": "2026-12-22: прочитан OCR-текст издания целиком в объёме устава (§ 1–17, S. 4–6) и введения Лицмана (S. 3). Датировка «24 Jan. 1522» — из введения Лицмана со ссылкой на Barge 1905; сам оригинальный печатный лист не смотрен, фолиация/сигнатуры (tj, tij) не сверены с изображениями, поэтому ARCHIVE_HOLD. Текст набран готической антиквой с OCR-искажениями: цитаты приводятся с оговоркой",
    "checkedAt": "2026-12-22"
   }
  ]
