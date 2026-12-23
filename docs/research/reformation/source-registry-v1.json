@@ -3,7 +3,7 @@
   "scope": "research-only",
   "provenance": "User-supplied source ledger plus independent selective public verification on 2026-11-04; 2026-11-04 second collation: Oxford/GHDI/DDE/THULB/Trent/e-rara",
   "noAutoPublication": true,
-  "sourceCount": 242,
+  "sourceCount": 241,
   "sources": [
     {
       "id": "REF-C01",
@@ -4510,7 +4510,7 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://www.wartburg.de/objekt-des-monats-archiv/der-luthergang-im-ersten-obergeschoss-der-vogtei-der-wartburg",
-      "verificationNote": "2026-12-22: прочитаны обе страницы музея. Описание: апартаменты Лютера — одно из трёх помещений **первого этажа Фогтай** (фахверк ок. 1480 г. над старой каменной основой), состоявшие из Lutherstube и спальной камеры; единственный доступ — через Luthergang по восточной стороне к первому двору; отхожее место между этажами; лестница, по Тишреден, была заперта цепями. Ни о какой башне речь не идёт. Дубликат записи REF-S115 соседней ветки, при слиянии объединить. Сами помещения не осмотрены",
+      "verificationNote": "2026-12-22: прочитаны обе страницы музея. Описание: апартаменты Лютера — одно из трёх помещений **первого этажа Фогтай** (фахверк ок. 1480 г. над старой каменной основой), состоявшие из Lutherstube и спальной камеры; единственный доступ — через Luthergang по восточной стороне к первому двору; отхожее место между этажами; лестница, по Тишреден, была заперта цепями. Ни о какой башне речь не идёт. Дубликат записи REF-S115 соседней ветки, при слиянии объединить. Сами помещения не осмотрены. Дубликат REF-S115 (та же страница фонда, внесён досье 14 при слиянии 22.12.2026) снят: запись одна, все ссылки переведены на REF-P112.",
       "checkedAt": "2026-12-22"
     },
     {
@@ -4599,24 +4599,6 @@
       ],
       "url": "https://collections.thulb.uni-jena.de/receive/HisBest_cbu_00005264",
       "verificationNote": "2026-12-22: записи прочитаны только в поисковой копии — сами страницы закрыты проверкой PoW. 17A: 118 листов, «Bandzahl … 1 (1522/23)», старые фолиации по красной (17–26, 28–51, 64–147 = 35–118 новой; в поисковой копии второе число читается и как 1–118) и чёрной (57–68 = 35–46) нумерации, в 1963 г. листы 64–75 старой красной нумерации возвращены в 17A из 17a. 17d: 198 листов, «Tomus 4» (1526), прямые записи Рёрера — это другой том, не 1522 года; ни рукопись, ни изображения не открывались",
-      "checkedAt": "2026-12-22"
-    },
-    {
-      "id": "REF-S115",
-      "documentYear": 2021,
-      "title": "Wartburg-Stiftung: описания «Lutherstube» и «Der Luthergang im ersten Obergeschoss der Vogtei» — помещение Лютера 1521/22",
-      "evidenceClass": "B1",
-      "accessState": "PARTIAL_OBJECT",
-      "locatorState": "EXACT_LOCATOR_VERIFIED",
-      "rightsState": "RIGHTS_UNKNOWN",
-      "publicationState": "REFERENCE",
-      "holds": [
-        "ARCHIVE_HOLD",
-        "RIGHTS_HOLD",
-        "PUBLICATION_HOLD"
-      ],
-      "url": "https://www.wartburg.de/objekt-des-monats-archiv/der-luthergang-im-ersten-obergeschoss-der-vogtei-der-wartburg",
-      "verificationNote": "2026-12-22: страница фонда прочитана целиком; помещение Лютера — «eins von drei Gemächern im ersten Stockwerk der Vogtei» (Lutherstube + Schlafkammer), единственный доступ — через Luthergang и лестницу; там же цитата из застольных речей о «Gepolter» на лестнице. Название «Luthergang» — XIX в. Веб-копия в архив не сдавалась, поэтому ARCHIVE_HOLD",
       "checkedAt": "2026-12-22"
     },
     {
