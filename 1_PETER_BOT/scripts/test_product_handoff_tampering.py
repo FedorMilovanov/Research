@@ -101,6 +101,26 @@ def main() -> None:
     assert fake_edges[0]["inspection_depth_class"] != "CLAIM_INSPECTION_PRESENT"
     assert core.exact_claim_ready(fake_edges) is False
 
+    # A claim-scoped lane must never leak to a different claim, including when
+    # its earlier source was resolved by the sole-inspection fallback.
+    scoped = copy.deepcopy(fake_inspection_lanes)
+    scoped["shared_source"][1]["record"]["candidate_ids"] = ["w3q_111"]
+    earlier = copy.deepcopy(fake_claim)
+    earlier["_field_provenance"] = {}
+    earlier_edge = core.inspection_for(earlier, {}, scoped)[0]
+    assert earlier_edge["owning_lane"] == "data/source-quorum-wave3g.json"
+    assert not core.exact_claim_ready([earlier_edge])
+    intended = copy.deepcopy(fake_claim)
+    intended["id"] = "w3q_111"
+    intended["_field_provenance"]["source_minimum"] = "override:question-overrides-wave3n.json"
+    assert core.exact_claim_ready(core.inspection_for(intended, {}, scoped))
+    try:
+        core.inspection_for(earlier, {}, {"shared_source": [scoped["shared_source"][1]]})
+    except core.AuditError:
+        pass
+    else:
+        raise AssertionError("claim-scoped source leaked to undeclared claim")
+
     # 5. A project position cannot silently become neutral merely by editing the record.
     project_tamper = copy.deepcopy(effective)
     project_tamper["w3q_013"]["position"] = "neutral"
@@ -128,7 +148,7 @@ def main() -> None:
 
     print(
         "TAMPER_SUITE_OK "
-        "claim_digest source_owner source_depth access_vs_evidence lane_depth project_position ecm_vs_decm manuscript_unanimity"
+        "claim_digest source_owner source_depth access_vs_evidence lane_depth claim_scope project_position ecm_vs_decm manuscript_unanimity"
     )
 
 

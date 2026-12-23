@@ -53,8 +53,8 @@ jobs:
           import tarfile
           from pathlib import Path
 
-          digest = '1f444991ecc2f180abdbe0f459148ba8dbf0a5045b1d8888e462683c78366c7d'
-          decoded_sha = '2810acfc23c8476a0adbd224500f910612b29d438fbcdf489e7552420a983122'
+          digest = '5b782b6139f13fc0a0d23ea57ded56dc1a310d9b497ae471cdb7d01c3a941d14'
+          decoded_sha = '278259793e4968029fdccb2ce9e85b7da5975c401ce628fed9a8e444482d0c13'
           root = Path('/tmp/1peter-immutable-handoff')
           release = root / 'releases' / digest
           pointer = json.loads((root / 'CURRENT_RELEASE.json').read_text(encoding='utf-8'))
@@ -73,7 +73,7 @@ jobs:
           bundle = base64.b64decode(''.join(chunks), validate=True)
           actual_decoded_sha = hashlib.sha256(bundle).hexdigest()
 
-          assert pointer['research_authority_sha'] == '0142430af8ba80f28e0fd9cde669d32611a1d2af'
+          assert pointer['research_authority_sha'] == '7045a31cb0eb420b89757536edd3653a865e2335'
           assert pointer['authority_digest_sha256'] == digest
           assert pointer['whole_authority_sha256'] == digest
           assert pointer['storage_encoding'] == 'ordered-base64-segments'
@@ -87,8 +87,8 @@ jobs:
               'chapter5': 72,
               'current_holds': 0,
               'competitive_candidates': 0,
-              'source_identity_records': 112,
-              'claim_source_inspection_edges': 282,
+              'source_identity_records': 117,
+              'claim_source_inspection_edges': 295,
           }
           assert manifest['prototype_disposition_counts'] == {
               'SAFE': 26,
@@ -98,7 +98,7 @@ jobs:
               'REJECT_AS_PRODUCT_TEMPLATE': 5,
           }
           assert index['decoded_bundle_sha256'] == decoded_sha
-          assert index['segment_count'] == len(index['segments']) == 8
+          assert index['segment_count'] == len(index['segments']) == 9
           assert index['member_count'] == 12
           assert index['deterministic_bundle_two_run_byte_equivalent'] is True
           assert index['segment_round_trip_verified'] is True
@@ -119,9 +119,9 @@ jobs:
           assert claims['count'] == 144
           assert len({x['candidate_id'] for x in claims['records']}) == 144
           assert all(len(x['effective_claim_digest']) == 64 for x in claims['records'])
-          assert edges['count'] == 282
-          assert len({x['claim_inspection_edge_id'] for x in edges['records']}) == 282
-          assert len(identities) == 112
+          assert edges['count'] == 295
+          assert len({x['claim_inspection_edge_id'] for x in edges['records']}) == 295
+          assert len(identities) == 117
           forbidden_identity_keys = {
               'claim_id', 'claim_confidence', 'claim_position', 'claim_ready',
               'passage_exegesis_proved', 'ranking_ready', 'inspection_depth',
