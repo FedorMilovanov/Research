@@ -1,6 +1,6 @@
 # Кадеш-Варни (`kadesh-barnea`) — P0-досье исследования
 
-**Состояние:** `review-hold` до owner-review этого досье. В `00_RESEARCH_CURRENT_AUTHORITY_2026-08-02.md` отдельный человеческий content owner для Kadesh не указан. PR #663 в Research открыт; комментарий владельца назначает этот профиль следующим, но не является формальным approval. Research findings не разрешают публикацию или изменение Product.
+**Состояние:** `review-hold` до owner-review этого досье. В `00_RESEARCH_CURRENT_AUTHORITY_2026-08-02.md` отдельный человеческий content owner для Kadesh не указан. PR #663 включён в Research MAIN (merge commit `d58f589661a4aa65a69eed56c0c5835dde721d5a`); комментарий владельца назначает этот профиль следующим, но не является формальным approval данного досье. Research findings не разрешают публикацию или изменение Product.
 
 **Product-граница (read-only snapshot, 2026-12-07):** в `FedorMilovanov/gb-is-my-strength`, `main`, `data/atlas/places/kadesh-barnea.json` (blob `ed7e3790…`) задана точка Ain el Qudeirat (30.648333, 34.422222), статус `primary`, Ain Qedeis как `rejected`, обе связи с картами (`ishod/kadesh_barnea`, `avraam/kadesh`), `needsReview:false`, OpenBible `kadesh-barnea`, Wikidata `Q954599`. Внутренние notes JSON всё ещё говорят о `review-hold` и необходимости P0-досье. Это выявленное расхождение между исследовательским hold и текущим Product record, **не** разрешение его редактировать. Kadesh dossier не называет владельца; до owner-review никаких изменений Product, карт, статуса/координат/текста публикации не предлагать как уже принятые.
 
