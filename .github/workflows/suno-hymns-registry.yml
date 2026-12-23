@@ -51,40 +51,26 @@ jobs:
       - name: Validate the project registries
         run: python3 SUNO_HYMNS/scripts/validate_project_registry.py
 
-      - name: Check YouTube/Telegram markup wrappers
-        # A closing * followed by a comma does not close on YouTube: the asterisk
-        # prints literally and the bold cascades through the paragraph. This gate
-        # enforces the rule that a wrapper closes against a space or end of line.
+      - name: Check YouTube markup wrappers for both works
+        # The same extractor is used for count and markup validation.
+        # Fail on missing/ambiguous description and missing/extra comment blocks.
         run: |
           set -euo pipefail
-          python3 SUNO_HYMNS/scripts/check_youtube_markup.py SUNO_HYMNS/SUNO/DUTCH-005_YOUTUBE.md || true
-          # NB: the first fenced block of that file is a *title candidate*, not the
-          # description. Taking it unchecked made this gate pass while checking
-          # 59 characters of headline. The description is the first block under
-          # "## 2.", and its length is asserted so a wrong block fails loudly.
-          python3 - <<'PY'
-          import re
-          from pathlib import Path
-          src = Path("SUNO_HYMNS/SUNO/DUTCH-005_YOUTUBE.md").read_text(encoding="utf-8")
-          section = src.split("## 2.", 1)[1]
-          body = re.search(r"```text\n(.*?)\n```", section, re.S).group(1)
-          assert len(body) > 1000, f"wrong block extracted: {len(body)} chars"
-          Path("/tmp/dutch005-yt.txt").write_text(body, encoding="utf-8")
+          python3 -B - <<'PY'
+          import sys
+          sys.path.insert(0, "SUNO_HYMNS/scripts")
+          from check_copy_lengths import description, pinned
+          from check_youtube_markup import check
+          for work in ("DUTCH-005", "PHOS-001"):
+              body = description(work)
+              comments = pinned(work)
+              assert len(body) > 1000 and len(comments) == 2
+              for label, copy in zip(("description", "pin 1", "pin 2"), (body, *comments)):
+                  problems = check(copy)
+                  if problems:
+                      raise SystemExit(f"{work} {label}: {problems}")
+                  print(f"{work} {label}: clean")
           PY
-          python3 SUNO_HYMNS/scripts/check_youtube_markup.py /tmp/dutch005-yt.txt
-          # The two pinned comments live in their own file, one ```text block
-          # each. Both must pass the same gate before they go anywhere near Studio.
-          python3 - <<'PY'
-          import re
-          from pathlib import Path
-          src = Path("SUNO_HYMNS/SUNO/DUTCH-005_PINNED.md").read_text(encoding="utf-8")
-          blocks = re.findall(r"```text\n(.*?)\n```", src, re.S)
-          assert len(blocks) == 2, f"expected 2 pinned-comment blocks, found {len(blocks)}"
-          for n, body in enumerate(blocks, 1):
-              Path(f"/tmp/dutch005-pin{n}.txt").write_text(body, encoding="utf-8")
-          PY
-          python3 SUNO_HYMNS/scripts/check_youtube_markup.py /tmp/dutch005-pin1.txt
-          python3 SUNO_HYMNS/scripts/check_youtube_markup.py /tmp/dutch005-pin2.txt
 
       - name: Check the title separator
         # Owner decision 2026-10-26: titles separate parts with ✝. The retired ✦ is
@@ -95,6 +81,9 @@ jobs:
         # Four documents quoted the description length; three of them were wrong.
         # Every quoted length is now recomputed from the block it describes.
         run: python3 SUNO_HYMNS/scripts/check_copy_lengths.py
+
+      - name: Regression-test PHOS copy validation and count synchronisation
+        run: python3 -B -m unittest discover -s SUNO_HYMNS/scripts -p 'test_phos_copy.py'
 
       - name: Check the Russian lyric (ё, selective stress marks)
         # This gate existed but was never wired, while two documents claimed it

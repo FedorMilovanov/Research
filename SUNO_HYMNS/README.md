@@ -4,6 +4,10 @@
 **Snapshot date:** 2026-10-26  
 **State:** publication pass (2026-10-26), plus a new lane opened the same day. DUTCH-005 carries a full publication package — YouTube titles, description, tags, two pinned comments and a Telegram post — and the owner reports it generated, covered and uploaded; no URL, file or take is held here, so nothing is marked published. **PHOS-001** (Φῶς ἱλαρόν, «Свет Отрадный») is a new, non-Dutch work: a Russian verse **translation** of six Greek lines and five style directions exist; nothing is generated. Earlier works keep their states; prompt recovery for DUTCH-001/002/003 is still open.
 
+## Музыкальный отдел GB
+
+Существующий проект служит исследовательским и производственным контуром будущего Музыкального отдела. См. [проект устава отдела](DEPARTMENT_CHARTER.md) и [богословскую серию «Почему мы поём»](SING/00_SERIES_CHARTER.md). Исторический идентификатор, прежние реестры и пути сохраняются; проект устава не является разрешением на публикацию или изменение Product.
+
 ## Purpose
 
 This scoped project records hymn and Scripture-song work prepared for **«Господь Бог — Сила Моя»**, initially focusing on Dutch Reformed devotional poetry and hymnody. It separates two related but non-interchangeable workstreams:

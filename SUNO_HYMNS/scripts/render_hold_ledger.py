@@ -2,7 +2,6 @@
 """Собрать RESEARCH/OPEN_HOLDS.md — сводку незакрытых HOLD-ов реестров.
 
 Читает source-registry и claim-ledger, пишет Markdown-зеркало. Реестры не меняет.
-Дата сборки берётся из общего поля `asOf` реестров (системная дата — только если оно отсутствует).
 Запуск:  python3 scripts/render_hold_ledger.py
 
 Зеркало нужно затем, чтобы расхождение между тем, что заявлено в досье, и тем, что
@@ -10,9 +9,11 @@
 дыра, замаскированная под вывод.
 """
 
+import argparse
 import datetime
 import json
 import pathlib
+import re
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SRC_JSON = ROOT / "data" / "source-registry-v1.json"
@@ -37,15 +38,7 @@ HOLD_GLOSS = [
 ACTIONABLE = ("ARCHIVE_HOLD", "LOCATOR_HOLD", "EVIDENCE_HOLD")
 
 
-def main():
-    source_doc = json.loads(SRC_JSON.read_text(encoding="utf-8"))
-    claim_doc = json.loads(CLM_JSON.read_text(encoding="utf-8"))
-    sources = source_doc["sources"]
-    claims = claim_doc["claims"]
-    snapshot_dates = {doc.get("asOf") for doc in (source_doc, claim_doc) if doc.get("asOf")}
-    if len(snapshot_dates) > 1:
-        raise ValueError(f"source/claim registry snapshot dates differ: {sorted(snapshot_dates)}")
-    today = next(iter(snapshot_dates), datetime.date.today().isoformat())
+def render(sources, claims, today):
 
     src_counts = {k: 0 for k, _ in HOLD_GLOSS}
     clm_counts = {k: 0 for k, _ in HOLD_GLOSS}
@@ -130,13 +123,59 @@ def main():
                "прямо оговаривается в тексте рубрики.")
     out.append("")
 
-    OUT.write_text("\n".join(out) + "\n", encoding="utf-8")
+    return "\n".join(out) + "\n"
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Проверить зеркало без записи")
+    args = parser.parse_args()
+    source_doc = json.loads(SRC_JSON.read_text(encoding="utf-8"))
+    claim_doc = json.loads(CLM_JSON.read_text(encoding="utf-8"))
+    sources = source_doc["sources"]
+    claims = claim_doc["claims"]
+    snapshot_dates = {doc.get("asOf") for doc in (source_doc, claim_doc) if doc.get("asOf")}
+    if len(snapshot_dates) > 1:
+        raise ValueError(f"source/claim registry snapshot dates differ: {sorted(snapshot_dates)}")
+    today = next(iter(snapshot_dates), datetime.date.today().isoformat())
+    datetime.date.fromisoformat(today)
+
+    if args.check:
+        if not OUT.is_file():
+            print("ERROR: OPEN_HOLDS.md missing")
+            return 1
+        current = OUT.read_bytes()
+        # The recorded build date is historical metadata, not a daily CI expiry.
+        match = re.search(r"; сборка от (\d{4}-\d{2}-\d{2})\.", current.decode("utf-8"))
+        if not match:
+            print("ERROR: OPEN_HOLDS.md build date missing")
+            return 1
+        date = match.group(1)
+        try:
+            datetime.date.fromisoformat(date)
+        except ValueError:
+            print("ERROR: OPEN_HOLDS.md build date invalid")
+            return 1
+        if current != render(sources, claims, date).encode("utf-8"):
+            print("ERROR: OPEN_HOLDS.md stale; run python3 SUNO_HYMNS/scripts/render_hold_ledger.py")
+            return 1
+        print("OPEN_HOLDS.md matches registry renderer (read-only)")
+        return 0
+    OUT.write_text(render(sources, claims, today), encoding="utf-8", newline="\n")
+    src_counts = {kind: 0 for kind, _ in HOLD_GLOSS}
+    clm_counts = {kind: 0 for kind, _ in HOLD_GLOSS}
+    for source in sources:
+        for hold in source.get("holds", []):
+            src_counts[hold] = src_counts.get(hold, 0) + 1
+    for claim in claims:
+        for hold in claim.get("holds", []):
+            clm_counts[hold] = clm_counts.get(hold, 0) + 1
     print(f"собрано: {OUT.relative_to(ROOT)}; "
           f"ARCHIVE={src_counts['ARCHIVE_HOLD']}/{clm_counts['ARCHIVE_HOLD']} "
           f"LOCATOR={src_counts['LOCATOR_HOLD']}/{clm_counts['LOCATOR_HOLD']} "
           f"EVIDENCE={src_counts['EVIDENCE_HOLD']}/{clm_counts['EVIDENCE_HOLD']} "
           f"RIGHTS={src_counts['RIGHTS_HOLD']}/{clm_counts['RIGHTS_HOLD']}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

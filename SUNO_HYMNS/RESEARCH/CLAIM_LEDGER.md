@@ -791,19 +791,20 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-PHOS-CPDL, SRC-PHOS-PRAVENC · **HOLDs:** LOCATOR_HOLD
 **Limits / next action:** read in a community transcription; collate against a printed Horologion or Plank 2001 before quoting it as "the received text".
 
-### CLM-PHOS-BASIL-73 — earliest testimony
+### CLM-PHOS-BASIL-73 — Earliest testimony
 
-**Claim:** Basil, *De Spiritu Sancto* 29.73 (c. 375), says the author of the lamp-lighting thanksgiving cannot be named, that the people utter "the ancient form", and quotes "We praise Father, Son, and God's Holy Spirit"; the Hymn of Athenogenes is mentioned separately.
+**Claim:** De Spiritu Sancto 29.73 (c. 375): Basil describes ancient communal thanksgiving on receiving evening light; he does not know the author of its words. The Greek formula is αἰνοῦμεν Πατέρα καὶ Υἱὸν καὶ ἅγιον Πνεῦμα Θεοῦ. The following sentence introduces the hymn of Athenogenes as a further testimony, without identifying it with the lamp-lighting formula.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-PRAVENC · **HOLDs:** none
-**Limits / next action:** read in the NPNF English translation, Greek not collated. Establishes antiquity by c. 375, not a date of composition.
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-PRAVENC, SRC-PHOS-BASIL-DSS-GRC · **HOLDs:** none
+**Notes:** The ancient formula is closely parallel to the received Phos Hilaron, but αἰνοῦμεν differs from ὑμνοῦμεν and the end reads Πνεῦμα Θεοῦ rather than the received Πνεῦμα Θεόν.; W13: Greek checked in indexed digital presentations; NPNF remains a comparison, not a second independent witness.
 
-### CLM-PHOS-AUTHORSHIP — authorship
+### CLM-PHOS-AUTHORSHIP — Authorship
 
-**Claim:** the author is unknown; the ascriptions to Athenogenes and to Sophronius are not established — the first from a conflation of two testimonies in Basil, the second failing not because of P. Lond. 2037 (a 7th-century copy can carry a 7th-century hymn) but because Basil calls the thanksgiving ancient c. 375B (6th–7th c.).
+**Claim:** The author of the received Phos Hilaron is unknown. Basil names no author of the ancient lamp-lighting thanksgiving; he mentions Athenogenes separately, without making the attribution. The attribution to Sophronius is not established, and the catalogue date of Papyrus 2037 B (late 7th–early 8th century) cannot exclude him by itself. The ancient Trinitarian formula predates Sophronius, but authorship of the complete received text and possible later redaction remain unresolved.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PRAVENC, SRC-PHOS-BASIL-DSS · **HOLDs:** ARCHIVE_HOLD
-**Limits / next action:** the papyrus is known only through the encyclopaedia's report; see it in a catalogue.
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PRAVENC, SRC-PHOS-BASIL-DSS, SRC-PHOS-BASIL-DSS-GRC, SRC-PHOS-BL-PAP2037B-CATALOG · **HOLDs:** ARCHIVE_HOLD
+**Notes:** Owner-facing copy: anonymous; Athenogenes and Sophronius only as later attributions. W13 replaces the previously contradictory dating argument.
+**Limits / next action:** The full received hymn is not quoted by Basil; neither the papyrus nor its apparatus has been collated.
 
 ### CLM-PHOS-AC-CHECKED — the Apostolic Constitutions claim, read and dropped
 
@@ -812,12 +813,12 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** `VERIFIED_NEGATIVE` — looked for in a primary text and found not to be the case · **Sources:** SRC-PHOS-AC-ANF · **HOLDs:** none
 **Limits:** checked in English translation only; the Greek text of the Constitutions was not collated.
 
-### CLM-PHOS-OLDEST-SCOPE — what «oldest» may mean
+### CLM-PHOS-OLDEST-SCOPE — The scope of the word 'oldest'
 
-**Claim:** Phos Hilaron is the earliest non-scriptural Christian hymn whose complete text survives and which has been sung continuously to the present day. It is **not** the oldest by manuscript age or by date of composition.
+**Claim:** Phos Hilaron is one of the earliest known non-scriptural Christian hymns whose received complete text survives and which remains in liturgical use. An ancient lamp-lighting formula is attested by Basil c. 375. It is not demonstrably the oldest by composition or manuscript age; uninterrupted use in every intervening period and an absolute superlative have not been independently demonstrated.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-PRAVENC, SRC-PHOS-POXY, SRC-PHOS-ODES
-**Limits / next action:** older by manuscript — P.Oxy. XV 1786 (c. 250–300, notated, fragmentary), P. Bodmer XI (Odes of Solomon 11, 3rd–4th c.); older by composition — the Odes of Solomon (c. 70–125), the Naassene hymn in Hippolytus. The superlative may appear in copy only with the full qualifier (dossier § 3.6).
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-PRAVENC, SRC-PHOS-POXY, SRC-PHOS-ODES, SRC-PHOS-BASIL-DSS-GRC, SRC-PHOS-BL-PAP2037B-CATALOG · **HOLDs:** none
+**Limits / next action:** Do not use an absolute superlative or infer the date of the complete text from Basil or the two-line papyrus. Prior series wording retained in history, but narrower wording governs future copy.
 
 ### CLM-PHOS-NOT-ALEXANDRINUS — the Codex Alexandrinus claim, dropped
 
@@ -826,19 +827,19 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** `VERIFIED_NEGATIVE` — looked for in a primary text and found not to be the case · **Sources:** SRC-PHOS-BL-ALEX, SRC-PHOS-ODES-BOOK
 **Limits:** from the library's description and the standard list of odes; the codex was not examined page by page. The confusion is with the Gloria, which does have a 5th-century Alexandrian witness.
 
-### CLM-PHOS-BASIL-SCOPE — what Basil does and does not attest
+### CLM-PHOS-BASIL-SCOPE — What Basil does and does not attest
 
-**Claim:** Basil c. 375 attests the antiquity of the lamp-lighting thanksgiving and quotes its Trinitarian clause, but does not quote the six lines. The core is therefore attested by 375; the complete six-line text is first read in a papyrus of the 6th–7th century.
+**Claim:** Basil c. 375 attests an ancient lamp-lighting thanksgiving and its Trinitarian formula, not all six lines of the received hymn. British Library Papyrus 2037 B is a fragment of two incomplete lines, dated late 7th–early 8th century in the official catalogue. It cannot attest the complete six-line text. The earliest complete manuscript witness has not yet been established in this project.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-DSS
-**Limits / next action:** whether the six lines existed verbatim in 375 is not established and is not asserted.
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-BASIL-DSS-GRC, SRC-PHOS-BL-PAP2037B-CATALOG · **HOLDs:** none
+**Limits / next action:** The precise relationship between Basil’s formula and the received hymn requires textual history; no claim that the six lines existed verbatim in 375.; The fragment itself has not been inspected. The VI–VII century date in secondary literature is not silently reconciled with the catalogue.
 
-### CLM-PHOS-DATING-OPEN — date of composition
+### CLM-PHOS-DATING-OPEN — Date of composition
 
-**Claim:** the date of composition is unknown; the hymn is called ancient by Basil c. 375; the oldest physical witness in this record is P. Lond. 2037B.
+**Claim:** Composition date unknown. Basil c. 375 attests the ancient lamp-lighting formula; the oldest physical witness located in this project is the fragment P.Lond.Lit. 244 (Papyrus 2037 B), dated late 7th–early 8th century in the British Library catalogue, in contrast to VI–VII in secondary literature.
 
-**Review state:** RESEARCH_OPEN · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-PRAVENC · **HOLDs:** ARCHIVE_HOLD
-**Limits / next action:** the popular "200 AD or earlier" is unverified here and is not used.
+**Review state:** RESEARCH_OPEN · **Sources:** SRC-PHOS-BASIL-DSS, SRC-PHOS-PRAVENC, SRC-PHOS-BASIL-DSS-GRC, SRC-PHOS-BL-PAP2037B-CATALOG, SRC-PHOS-HYMNARC-LAMPLIGHT · **HOLDs:** ARCHIVE_HOLD
+**Notes:** Catalogue identification verified W13; archive hold for the actual fragment/edition remains.; The popular '200 AD or earlier' date remains unverified.
 
 ### CLM-PHOS-RU-TRADITION — Russian translation history
 
@@ -906,11 +907,11 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-PHOS-002-LACUNAE — Состояние текста Оксиринхского гимна
 
-**Claim:** Текст P.Oxy. XV 1786 дошёл с тяжёлыми утратами: строка 1 утрачена почти целиком, строка 5 читается обрывками, в строке 3 восстановлены ῥιπαὶ πνοιῶν, πηγαὶ. Больше половины связного текста — реставрация издателя (Cosgrove 2011), а не древние слова. Связный подлинный отрезок — примерно полторы строки, от ποταμῶν ῥοθίων πᾶσαι до ἀμήν ἀμήν.
+**Claim:** Текст и нотация P.Oxy. XV 1786 сохранились фрагментарно. В начале и конце имеются значительные лакуны, а чтения отдельных букв, слов и нот спорны. Из консервативного набора исключено ποταμῶν на краю лакуны; наиболее связный участок — конец строки 3 и строка 4, где первая буква [π] восстановлена. Финальное ἀμήν ἀμήν сохранилось отдельно от повреждённой строки 5. Не считать редакторские восполнения древним текстом и не выдавать лакуны нотации за сохранённую мелодию.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-OXY-TEXT, SRC-PHOS-OXY-EDITIO-PRINCEPS-1922 · **Level:** series
-**Notes:** Прочитано в этом проходе с разметкой лакун.; Основание предлагаемого решения: петь только подлинный отрезок, лакуны оставлять инструментальными.; Проверено по первоизданию 2026-10-27: издатели 1922 г. пишут, что для строки 3 «the uncertainties are too many for a convincing restoration», а δ[ωτ]ῆ[ρι] в строке 5 — «highly doubtful»; в строке 2 они читают πρυτανήω там, где Cosgrove 2011 печатает τὰν ἠῶ (CLM-PHOS-OXY-EDITIO-PRINCEPS-CHECK).;
-**Limits:** Cosgrove 2011 не открывался целиком; LOCATOR_HOLD.; Папирус не видел; ARCHIVE_HOLD.;
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-OXY-TEXT, SRC-PHOS-OXY-EDITIO-PRINCEPS-1922, SRC-PHOS-OXY-POHLMANN-WEST-2001, SRC-PHOS-OXY-PLATE-IMAGE · **Level:** series
+**Notes:** Досье §§3–4, части 2–3 и часть 5: подлинный текст, издательские реконструкции и ноты имеют разные границы сохранности.; Решение владельца о лакунах ожидается. При отсутствии нот тишина или маркированное современное решение; при наличии нот и утрате слов возможна инструментальная версия по явно названному чтению.; Количественная доля реконструкции не установлена надёжным подсчётом; прежняя формула «больше половины» снята.
+**Limits:** Cosgrove 2011 прочитан частично; LOCATOR_HOLD.; Фотография Commons осматривалась ранее (PR #504); спорные штрихи и ноты не разрешены, мастер-снимок не исследован; ARCHIVE_HOLD по спорным деталям.
 
 ### CLM-PHOS-002-SETS-CRITERION — Критерий серии, подтверждённый извне
 
@@ -1044,11 +1045,11 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-PHOS-CLEM-BULL-CONJECTURE — Догадка Джорджа Булла и свидетельство Тертуллиана об агапах
 
-**Claim:** Британника 1911 сообщает, что Джордж Булл (епископ Сент-Дейвидса, 1634–1710) полагал гимн Климента одним из тех «древних сочинений», о которых говорит Тертуллиан, описывая агапы: после омовения рук и внесения светильников каждый пел «нечто либо из Писаний, либо своего сочинения» (ut quisque de Sacris Scripturis vel proprio ingenio potest). Тертуллиан свидетельствует практику около 200 г., но гимна не называет; отождествление Булла — догадка XVII века, а не свидетель.
+**Claim:** Британника 1911 сообщает о гипотезе Джорджа Булла, будто гимн Климента был одним из древних сочинений, исполнявшихся на агапах. Прямой текст Тертуллиана Apologeticum 39.18 действительно свидетельствует пение из Писания либо от собственного дарования, но не называет гимн Климента. Отождествление остаётся поздней гипотезой, не первичным свидетельством.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-CLEM-EB1911 · **Level:** series
-**Notes:** Отсюда и растут уверенные заявления о богослужебном употреблении гимна: цепочка Тертуллиан → Булл → энциклопедии. Практика пения собственных сочинений при возжении светильников около 200 г. засвидетельствована — это контекст серии, а не доказательство о гимне.
-**Limits:** Тертуллиан прочитан в цитате внутри Британники 1911, не по сочинению.; Сочинение Булла не открывалось.
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-CLEM-EB1911, SRC-PHOS-SERIES-TERTULLIAN-APOL-39 · **Level:** series
+**Notes:** Прежний вторичный пересказ теперь проверен по Apologeticum 39.16–19, редакция Becker.; de proprio ingenio не устанавливает обязательную импровизацию или использование на воскресной Евхаристии.; The chain from Tertullian through Bull to later encyclopaedias is historical context, not proof that Clement’s surviving hymn was sung at the agape.;
+**Limits:** Сочинение Булла не открывалось; его гипотеза известна по Британнике 1911.; Не отождествлять неопознанную песню агапы с конкретным сохранившимся гимном.
 
 ### CLM-PHOS-CLEM-VARIANT-OPENING — Расхождение в начале гимна между изданиями
 
@@ -1260,11 +1261,11 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-PHOS-EUSEBIUS-HYMNODY-KINDS — Три рода свидетельств о ранних христианских песнях у Евсевия (для всей серии)
 
-**Claim:** У Евсевия есть три разных типа известий о ранних христианских песнях, и их нельзя подменять друг другом. **(1) Сочинение** — Ц. И. V, 28, § 5: «how many psalms and hymns, **written** by the faithful brethren from the beginning, celebrate Christ the Word of God, speaking of him as Divine»; о пении в собрании здесь не сказано. **(2) Пение в церкви** — Ц. И. VII, 30, § 10, из соборного послания против Павла Самосатского (Антиохия, ок. 268): «stops the **psalms to our Lord Jesus Christ**, as being the modern productions of modern men, and trains women to sing psalms to himself in the midst of the church on the great day of the passover». **(3) Спор о новизне** — там же: новизну этих псалмов ставят в вину. Есть ещё промежуточный случай — Дионисий о Непосе (VII, 24): ψαλμῳδία как сочинение или как усердие в пении, чтение спорно. Критерий серии (Смит 2011) требует **второго** типа; первым его часто подменяют (Британника 1911 приводит V, 28 именно как свидетельство «употребления» — сильнее, чем стоит в первоисточнике). Гимн Климента не покрывается ни одним из трёх. Кроме того, в V, 28, § 4 Климент назван среди писателей «старше времён Виктора» (до 189/190) — это то место, на которое опирается Гарнак, датируя «Протрептик».
+**Claim:** У Евсевия три различимых типа свидетельств. (1) V.28.5: анонимное сочинение против Артемона говорит о написанных верующими псалмах и песнях (ψαλμοί, ᾠδαί), славящих Христа как Бога; не указан чин исполнения. (2) VII.30.10: соборное письмо обвиняет Павла Самосатского в прекращении псалмов Христу как новых сочинений и организации пения женщин в честь себя на Пасху в церкви. (3) Там же: спор о новизне — позиция, приписанная Павлу его противниками, а не всеобщая церковная норма. VII.24.4: Дионисий ценит многочисленную/обильную псалмодию Непоса, которой радуются братья, но термин ψαλμῳδία не определяет, сочинял ли он новые тексты или исполнял их. Ни одно место не идентифицирует конкретный сохранившийся гимн Климента.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-EUSEBIUS-HE-V-NPNF, SRC-EUSEBIUS-HE-VII-NPNF, SRC-FELTOE-DIONYSIUS, SRC-PHOS-CLEM-EB1911 · **Level:** series
-**Notes:** Препятствие 1 по гимну Климента теперь подтверждено не только отсутствием, но и знанием того, как выглядит такое свидетельство, когда оно есть (Антиохия, ок. 268).; Различение важно для всей серии: PHOS-001 и PHOS-002 проходят критерий именно по второму типу.
-**Limits:** Читаются английские переводы NPNF и Фелтоу, не греческий подлинник Евсевия.; Автор труда против Артемона (V, 28) Евсевием не назван; атрибуция Гаю Римскому взята из Британники 1911, а не из Евсевия.; Дата соборного послания против Павла Самосатского (ок. 268) взята из контекста повествования, а не из самого документа.
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-EUSEBIUS-HE-V-NPNF, SRC-EUSEBIUS-HE-VII-NPNF, SRC-FELTOE-DIONYSIUS, SRC-PHOS-CLEM-EB1911, SRC-EUSEBIUS-HE-GRC-V28, SRC-EUSEBIUS-HE-GRC-VII30, SRC-EUSEBIUS-HE-GRC-VII24 · **Level:** series
+**Notes:** Греческие локаторы уточнены W12: V.28.5 — γραφεῖσαι и θεολογοῦντες; VII.30.10 — παύσας и νεωτέρων ἀνδρῶν συγγράμματα; VII.24.4 — τῆς πολλῆς ψαλμῳδίας.; Для серии различать факт сочинения, свидетельство исполнения, идентификацию конкретного текста. PHOS-001 имеет свидетельство Василия о лампадном гимне; PHOS-002 — музыкальную нотацию и научную аргументацию о богослужебном контексте, но конкретный чин не установлен.; Separately, Eusebius, H.E. V.28.4 lists Clement among writers before Victor; this is relevant to dating the Protreptic, not evidence that Clement’s hymn was sung in worship.;
+**Limits:** Греческий текст доступен через индексированные цифровые представления, не проверены печатные критические аппараты.; Автор труда против Артемона не назван; атрибуция Гаю известна из позднего обзора.; Дата послания около 268 г. — историческая датировка, не дата в отрывке; текст представляет обвинения противников Павла.
 
 ### CLM-PHOS-CLEM-HYMN-GLOSSES — Две глоссы к гимну в списке M
 
@@ -1372,11 +1373,11 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-PHOS-SERIES-EUSEBIUS-PRACTICE — Евсевий читает Филона как описание своей собственной практики начала IV в.
 
-**Claim:** В Ц. И. II, 17 Евсевий отождествляет терапевтов с христианами («наши аскеты»), видит в их διακονία и ἐπισκοπή диаконство и епископство (§ 23), а в «писаниях древних мужей» — Евангелия и апостольские писания (§ 12); пересказывая пение, он говорит прямо о своём времени: обычаи «даже доныне соблюдаемые нами» (§ 21), «the hymns customarily recited by us», и «пока один поёт размеренно, остальные слушают в молчании и подпевают только завершение гимнов» (§ 22). Следовательно свидетельство Евсевия **двойное**: о богослужебном пении его собственной эпохи (ок. 325) оно прямое — он так видел бдение и пение с припевом; о I веке оно производное от его отождествления и не независимо. Греческий текст Евсевия не прочитан: чтение идёт по переводу 1890 г.
+**Claim:** В II.17.21–22 Евсевий сопоставляет описанный Филоном образ жизни с христианскими обычаями своего времени: посты, бдения праздника Страстей, внимание к Писанию и гимны. Греческий текст II.17.22 описывает одного ведущего, поющего размеренно, молча слушающих остальных и совместное звучание окончаний гимнов (τὰ ἀκροτελεύτια συνεξηχοῦσιν). У Евсевия здесь ἀκροτελεύτια, а не ἐφύμνια; оба термина стоят у Филона DVC 80. Это свидетельство о том, что Евсевий считал современной ему христианской практикой; не доказательство того, что терапевты были христианами или тот же чин существовал у апостолов.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-SERIES-EUSEBIUS-HE-II17-NPNF, SRC-PHOS-SERIES-PHILO-DVC · **Level:** series
-**Notes:** Пересказ Евсевия согласуется с греческим текстом Филона, прочитанным независимо: DVC 80 действительно описывает одного поющего, молчание слушающих и припев, который поют все.; Это второй случай в исследовании, когда свидетель говорит о своём времени, а древность выводится: ср. Гарнак о Клите и Непосе (часть 8).;
-**Limits:** Евсевий прочитан в английском переводе NPNF 1890 г., не по-гречески; различению «ὕμνους» и «ἐφύμνια» в греческом оригинале нужна отдельная проверка.; Утверждение «так было от апостолов» (II 17, 24) — вера Евсевия, а не свидетельство.;
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-SERIES-EUSEBIUS-HE-II17-NPNF, SRC-PHOS-SERIES-PHILO-DVC, SRC-EUSEBIUS-HE-GRC-II17 · **Level:** series
+**Notes:** Сопоставить DVC 80: Филон употребляет два термина, Евсевий в II.17.22 один; нельзя автоматически переносить лексику или весь порядок из одного текста в другой.; Евсевий пишет в начале IV в.; его собственная характеристика современных обычаев отделяется от интерпретации Филона.; The comparison was also checked against Philo, De vita contemplativa 80: the parallel does not make Eusebius and Philo’s terminology interchangeable.; This is a case where Eusebius speaks about practice in his own time while the first-century setting is inferred; compare the separate Harnack/Clitus/Nepos discussion in the dossier.;
+**Limits:** Проверен индексированный греческий контекст BKV II.17.21–22, редакция/аппарат не проверены.; Нельзя утверждать прямое личное присутствие Евсевия на конкретном бдении или апостольское происхождение описанного порядка.
 
 ### CLM-PHOS-SERIES-THERAPEUTAE-DATE-DISPUTED — Датировка «О созерцательной жизни»: I в. (Филон) против конца III в. (Люциус) — спор не закрыт
 
@@ -1410,20 +1411,20 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Notes:** Ни одного исследования или издания с обоснованием даты не прочитано: дата взята из энциклопедической статьи (класс С).;
 **Limits:** Класс C: обзорная статья.; Независимой проверки по другому источнику не было.;
 
-### CLM-PHOS-SERIES-JUSTIN-NO-SINGING — Юстин, 1 Апология 67: подробное описание воскресного собрания — без пения; но умолчание не доказательство
+### CLM-PHOS-SERIES-JUSTIN-NO-SINGING — Юстин, 1 Апология 67: пение не названо; умолчание не доказательство отсутствия
 
-**Claim:** Прочитано по-гречески (1 Апология, гл. 67): чтение «ἀπομνημονεύματα τῶν ἀποστόλων ἢ τὰ συγγράμματα τῶν προφητῶν», проповедь предстоятеля, «ἔπειτα ἀνιστάμεθα κοινῇ πάντες καὶ εὐχὰς πέμπομεν», хлеб, вино и вода, молитва и благодарение предстоятеля, «ὁ λαὸς ἐπευφημεῖ λέγων τὸ Ἀμήν», причащение, посылание отсутствующим, сбор в пользу нуждающихся. **Пения на этом перечне нет.** Подсчёт по всему файлу (68 глав, ~14 400 слов): ὕμνος — 1 раз, ψαλμός, ᾠδή, ᾄδω, μέλος — ни разу; εὐχαριστ- — 10 раз; ἐπευφημέω — 3. **Но умолчание не доказательство**: слово ὕμνος Юстин знает и употребляет о христианском богослужении вообще (гл. 13: «πομπὰς καὶ ὕμνους πέμπειν»), а описание его сжатое и апологетическое, а не устав. Вывода «в собрании не пели» из этого не делается.
+**Claim:** Прочитано по-гречески (1 Апология, гл. 67): чтение «ἀπομνημονεύματα τῶν ἀποστόλων ἢ τὰ συγγράμματα τῶν προφητῶν», проповедь предстоятеля, «ἔπειτα ἀνιστάμεθα κοινῇ πάντες καὶ εὐχὰς πέμπομεν», хлеб, вино и вода, молитва и благодарение предстоятеля, «ὁ λαὸς ἐπευφημεῖ λέγων τὸ Ἀμήν», причащение, посылание отсутствующим, сбор в пользу нуждающихся. **Пение в перечне не названо.** Подсчёт по всему файлу (68 глав, ~14 400 слов): ὕμνος — 1 раз, ψαλμός, ᾠδή, ᾄδω, μέλος — ни разу; εὐχαριστ- — 10 раз; ἐπευφημέω — 3. **Но умолчание не доказательство**: слово ὕμνος Юстин знает и употребляет о христианском богослужении вообще (гл. 13: «πομπὰς καὶ ὕμνους πέμπειν»), а описание его сжатое и апологетическое, а не устав. Вывода «в собрании не пели» из этого не делается.
 
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-SERIES-JUSTIN-APOL-I · **Level:** series
-**Notes:** Участие народа у Юстина — возглас «Ἀμήν», а не припев; у Филона (DVC 80) община как раз подхватывает припевы, τὰ ἀκροτελεύτια καὶ ἐφύμνια.; В гл. 67 пение не упомянуто, но это не доказывает его отсутствия; слова молитвы и благодарения также не цитируются, но из этого нельзя заключить, что текста не существовало или что молитва слагалась заново.;
-**Limits:** Подсчёт слов — по одному файлу; критического издания не читал.; Аргумент от умолчания в этой записи прямо назван слабым и не используется как доказательство.; Юстин описывает Рим, Плиний — Вифинию: это не одна община и не одно десятилетие.;
+**Notes:** Ответ народа «Ἀμήν» засвидетельствован; способ его исполнения не указан.; Иустин в гл. 13 упоминает гимны вообще; гл. 67 не устанавливает музыкальную практику или репертуар.; Philo, De vita contemplativa 80, explicitly describes refrains; Justin 1 Apol. 67 names an “Amen” response but does not specify whether it was spoken or sung. The two forms should not be conflated.;
+**Limits:** Подсчёт слов — по одному файлу; критического издания не читал.; Аргумент от умолчания в этой записи прямо назван слабым и не используется как доказательство.; Юстин описывает Рим, Плиний — Вифинию: это не одна община и не одно десятилетие.
 
 ### CLM-PHOS-SERIES-JUSTIN-EXTEMPORE — Формула «ὅση δύναμις αὐτῷ» не доказывает экспромт; слова молитвы в Апологии не цитируются
 
 **Claim:** В 1 Апологии 67 сказано: «ὁ προεστὼς εὐχὰς ὁμοίως καὶ εὐχαριστίας, **ὅση δύναμις αὐτῷ**, ἀναπέμπει» — предстоятель возсылает молитвы и благодарения **насколько есть у него сила/способность**; Преображенский переводит «сколько он может», ANF — “according to his ability”. В гл. 13 стоит та же мера: «ὅση δύναμις» («по мере сил»). В гл. 65 выражение «ἐπὶ πολὺ ποιεῖται» передано как «подробно совершает благодарение»; его не следует противопоставлять гл. 67. Ни одна из этих формул не сообщает, читалась ли молитва по книге, произносилась по памяти или свободно. Юстин не цитирует слов молитвы и благодарения в гл. 67, но это отсутствие цитаты не доказывает ни отсутствия письменного текста, ни его наличия.
 
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-SERIES-JUSTIN-APOL-I · **Level:** series
-**Notes:** Вывод ограничен буквальным смыслом формулы и отсутствием цитаты молитвы в 1 Апологии 67. Сравнения с Плинием и Филоном не устанавливают способа произнесения молитвы у Юстина.;
+**Notes:** Вывод ограничен буквальным смыслом формулы и отсутствием цитаты молитвы в 1 Апологии 67. Сравнения с Плинием и Филоном не устанавливают способа произнесения молитвы у Юстина.; Прежний категорический вывод заменён в соответствии с досье §6, §9, §13; историю сохраняет Git.; Молитва и благодарение Иустина не равнозначны песне Плиния или гимнам Филона.;
 **Limits:** Чтение «ὅση δύναμις αὐτῷ» — по изданию Раушена; критического аппарата не видел.; Формула выражает меру способности, а не способ подготовки молитвы.; Дата (150–160) — по источнику класса C, с внутренней привязкой гл. 46 (CLM-PHOS-SERIES-JUSTIN-DATE).;
 
 ### CLM-PHOS-SERIES-JUSTIN-SUNDAY — Юстин называет день собрания — день солнца; Плиниев «stato die» остаётся не названным
@@ -1514,17 +1515,17 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 **Claim:** Pöhlmann & West 2001 (с. 193): Виламовиц определил метр как анапестический и указал параллель у Месомеда; Крёнерт отметил близость к Синесию, у которого мир тоже умолкает перед хвалой Богу; Э. Веллес пытался вывести гимн из иудейской или сирийской гимнографии; Уиннингтон-Инграм (1955) возразил ему и подчеркнул близость нотации к греческим музыкальным фрагментам; итог за Уэстом: «**M. L. West has shown that the text and the melody too can be fully accounted for from Hellenic models. He has recollated the papyrus for the present edition**». Для серии это значит: «восточного» колорита в напеве искать не на чем — это греческая музыка той же традиции, что Месомед и Синесий.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-OXY-POHLMANN-WEST-2001, SRC-PHOS-OXY-COSGROVE-2011 · **Level:** series
-**Notes:** Практический вывод для аранжировки: ориентир — античная греческая мелодика (Месомед, эпитафия Сейкила), а не ближневосточные лады.; Уэст лично заново сличил папирус для этого издания — это повышает ценность его чтений.; По Косгроуву (гл. 1), Уэст (1992a, 54) заключает: «musically speaking the hymn stands squarely in the Greek tradition».; Уиннингтон-Инграм (1955, 80–81, прим. 2): «The words are Greek, the metre is Greek, the melodic notation is Greek; so is the rhythmical notation».; Косгроув подробно разбирает и отвергает версии Веллеса (1945/1961) и Холлемана (1972) о негреческом происхождении.;
-**Limits:** Саму мелодию я не прочёл: утверждение о её греческом характере принято по Уэсту, а не проверено мной по нотам.; Cosgrove 2011 не открывался; его аргументация неизвестна.;
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-OXY-POHLMANN-WEST-2001, SRC-PHOS-OXY-COSGROVE-2011, SRC-PHOS-OXY-WEST-1992 · **Level:** series
+**Notes:** Практический вывод для аранжировки: ориентир — античная греческая мелодика (Месомед, эпитафия Сейкила), а не ближневосточные лады.; Уэст лично заново сличил папирус для этого издания — это повышает ценность его чтений.; По Косгроуву (гл. 1), Уэст (1992a, 54) заключает: «musically speaking the hymn stands squarely in the Greek tradition».; Уиннингтон-Инграм (1955, 80–81, прим. 2): «The words are Greek, the metre is Greek, the melodic notation is Greek; so is the rhythmical notation».; Косгроув подробно разбирает и отвергает версии Веллеса (1945/1961) и Холлемана (1972) о негреческом происхождении.; W07: непосредственно прочитан раздел V Уэста (1992), с. 47–54; на с. 53 визуально проверены его нотные сравнительные примеры.
+**Limits:** Сопоставления Уэста дают аргументы в пользу греческой традиции; они не доказывают отсутствие всякого негреческого влияния.; С. 53 просмотрена; папирус нота за нотой не коллирован. Cosgrove 2011 прочитан частично.
 
 ### CLM-PHOS-OXY-PW-ACCENT — В семи местах гимна мелодия идёт против ударения — выравнивать напев по ударениям нельзя
 
 **Claim:** Pöhlmann & West 2001 (с. 194): «**Neither restoration yields a proper correspondence of melody and accent**, though there are clear examples of divergence elsewhere in the hymn: 3 ποταμῶν, πᾶσαι (if not παγαί), ἡμῶν, 4 ἅγιον, ἀμήν, 5 ἀγαθῶν, ἀμήν». Кроме того: «the scansion of πατέρα χ᾿ υἱὸν χ᾿ ἅγιον πνεῦμα (4) as four anapaests, **Procrustean prosody imposed on the poet by the need to use the doxological formula**» — ради формулы поэт пожертвовал правильной долготой. Для нас это прямое указание: при переложении не переправлять напев под русские или греческие ударения; расхождения заданы античным оригиналом.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-OXY-POHLMANN-WEST-2001 · **Level:** series
-**Notes:** Согласуется с правилом владельца «верность греческому выше гладкости».; Расхождение мелодии с ударением — один из аргументов против «реконструкции на слух».; Косгроув (гл. 1) добавляет масштаб: расхождение мелодии с ударениями — общая черта греческой музыки III в., а не особенность христианского гимна (со ссылкой на West 1992b, 202–4).;
-**Limits:** Перечень мест принят по изданию; по нотам я их не проверил.;
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-OXY-POHLMANN-WEST-2001, SRC-PHOS-OXY-KAISIN-2019 · **Level:** series
+**Notes:** Согласуется с правилом владельца «верность греческому выше гладкости».; Расхождение мелодии с ударением — один из аргументов против «реконструкции на слух».; Косгроув (гл. 1) добавляет масштаб: расхождение мелодии с ударениями — общая черта греческой музыки III в., а не особенность христианского гимна (со ссылкой на West 1992b, 202–4).; Кезен 2019, с. 84, передаёт статистику Косгроува: 65% соответствия Pitch Height Rule (в многосложном слове высота ударного слога не ниже остальных). Не считать 35% от всех слогов или доказанным нашим подсчётом.
+**Limits:** Перечень мест принят по изданию; по нотам я их не проверил.
 
 ### CLM-PHOS-OXY-WEB-CENTO — Сетевые версии текста Оксиринхского гимна печатают современный центон Пёльманна как древние слова
 
@@ -1563,10 +1564,10 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 **Claim:** Cosgrove 2011 (гл. 1) пересказывает чужие предложения о месте гимна. Вольбергс (1971, 13–14, 100–111) «proposed that the hymn was intended for use in **the eucharistic service**». Уршпрунг (1923, 125–26) «suggested that the hymn was probably sung by a **solo singer** and had its place at the “**agape**” meal or a similar setting», а композитора отнёс к Александрии и кругам Климента и Оригена (1923, 132). Косгроув приводит это как мнения предшественников, а не как свой вывод: свой разбор он обещает в шестой главе. Для нашего критерия «пелся ли в богослужении» это самый прямой из известных мне материалов — и это именно гипотезы.
 
-**Review state:** REPORTED_NOT_INDEPENDENTLY_VERIFIED · **Sources:** SRC-PHOS-OXY-COSGROVE-2011 · **Level:** series
-**HOLDs:** LOCATOR_HOLD.
-**Notes:** Гипотеза Уршпрунга о круге Климента и Оригена перекликается с PHOS-007 (гимн Климента) — но это догадка 1923 г., а не свидетельство.; Smith 2011 (с. 211) считает гимн одним из двух древнейших, о которых обоснованно можно сказать, что они пелись в богослужении; конкретные гипотезы о службе здесь перечислены впервые.;
-**Limits:** Чужой пересказ чужих гипотез: ни Вольбергс, ни Уршпрунг мной не читаны.; Шестая глава Косгроува с собственным разбором контекста не прочитана.;
+**Review state:** REPORTED_NOT_INDEPENDENTLY_VERIFIED · **Sources:** SRC-PHOS-OXY-COSGROVE-2011, SRC-PHOS-OXY-BARKER-2013 · **Level:** series
+**Notes:** Гипотеза Уршпрунга о круге Климента и Оригена перекликается с PHOS-007 (гимн Климента) — но это догадка 1923 г., а не свидетельство.; Smith 2011 (с. 211) считает гимн одним из двух древнейших, о которых обоснованно можно сказать, что они пелись в богослужении; конкретные гипотезы о службе здесь перечислены впервые.; W07: рецензия Баркера, с. 97, передаёт собственный разбор главы 6 Косгроува: предположение о передаче копии между общинами и критика исключительно евхаристического употребления; ни место, ни состав исполнителей не доказаны.
+**Limits:** Чужой пересказ чужих гипотез: ни Вольбергс, ни Уршпрунг мной не читаны.; Шестая глава Косгроува с собственным разбором контекста не прочитана.; Глава 6 по-прежнему не прочитана напрямую; рецензия не снимает LOCATOR_HOLD.
+**HOLDs:** LOCATOR_HOLD
 
 ### CLM-PHOS-OXY-PRE-GREGORIAN — Оксиринхский гимн — единственный известный образец доргигорианской христианской музыки; он на шесть веков старше невменных рукописей
 
@@ -1997,3 +1998,373 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Limits:** Не утверждать ни наличие, ни отсутствие рецензирования именно статьи Shea; не выводить число рецензентов, имена, редакторскую обработку или отвод из общих правил и редакторских ролей.; Отсутствие отчёта или упоминания процедуры в открытой карточке и тексте статьи не является доказательством отсутствия рецензирования.;
 **Evidence gap:** В проверенной открытой карточке и полном тексте статьи Shea нет индивидуального редакционного решения, отчёта о рецензировании или списка рецензентов; отдельная запись о процессе этой статьи не получена.
 **Next check:** Если потребуется продолжить, проверить только доступные официальные архивные материалы или публичное подтверждение процедуры для статьи Shea; не запрашивать конфиденциальные рецензии и персональные данные рецензентов. До появления конкретного документа сохранять EVIDENCE_HOLD.
+
+## Additional claim records carried from #680 (IDs absent from the #682 snapshot)
+
+### CLM-PHOS-SERIES-TERTULLIAN-APOL-39 — Пение на агапе
+
+**Claim:** На агапе участникам предлагается петь Богу из Священного Писания либо от собственного дарования.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-SERIES-TERTULLIAN-APOL-39 · **Level:** series
+**Notes:** См. досье Иустина §14; свидетельство о практике, не идентификация сохранившегося гимна.
+**Limits:** Не установлен текст гимна, импровизационный характер, мелодия или воскресный евхаристический чин.; Права на современную цифровую редакцию не очищены; публикационная приёмка отдельно.
+
+### CLM-PHOS-SERIES-TERTULLIAN-AD-UXOREM-II8 — Пение христианских супругов
+
+**Claim:** Христианские супруги вместе молятся и побуждают друг друга петь Господу псалмы и гимны.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-SERIES-TERTULLIAN-AD-UXOREM-II8 · **Level:** series
+**Notes:** См. досье Иустина §14; свидетельство о практике, не идентификация сохранившегося гимна.
+**Limits:** Описание идеала брака; не устанавливает точный репертуар, мелодию, литургический порядок или обязательный антифон.; Права на современную цифровую редакцию не очищены; публикационная приёмка отдельно.
+
+### CLM-PHOS-SERIES-TERTULLIAN-DE-ORATIONE-27 — Ответное участие при молитве и псалмах
+
+**Claim:** Аллилуйя и псалмы с ответом присутствующих на окончания; молитва среди псалмов и гимнов.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-SERIES-TERTULLIAN-DE-ORATIONE-27 · **Level:** series
+**Notes:** См. досье Иустина §14; свидетельство о практике, не идентификация сохранившегося гимна.
+**Limits:** Не установлен способ исполнения ответа, конкретные псалмы, день и место; сверить Diercks 1956 / Evans 1953.; Права на современную цифровую редакцию не очищены; публикационная приёмка отдельно.
+
+### CLM-PHOS-OXY-COPY-HANDS — Сохранившийся нотированный папирус: копия и вопрос о двух руках
+
+**Claim:** По рецензии Баркера на Косгроува, с. 96–97, Косгроув предполагает копийный характер сохранившейся записи, в частности из-за ошибок в нотации; Баркер считает, что текст и ноты выполнены разными руками, но это дискуссионная интерпретация, не установленный факт. Не определены дата сочинения, имя автора и конкретная цепочка передачи.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-OXY-BARKER-2013, SRC-PHOS-OXY-KAISIN-2019 · **Level:** series
+**Notes:** Контекст рецензии: Баркер предлагает исследовать обе руки, а также пересмотреть самостоятельную палеографическую аргументацию датировки.; Кезен 2019, с. 61–62 и 73, склоняется к одной руке, ссылаясь на сходство Φ и различие графики текстовых и музыкальных ε. Это противоположная гипотеза Баркера; спор остаётся открытым.
+**Limits:** B1 — рецензия, не единственная опора для спорной публикационной цитаты; глава 6 Косгроува ещё не открыта, мастер-снимок не проверен.; Кезен — магистерское исследование (C); фотографические примеры с. 73 не просмотрены напрямую.
+
+### CLM-PHOS-OXY-ACQUISITION-1919-20 — История поступления папируса: покупка зимой 1919–1920, а не установленная дата раскопок 1918
+
+**Claim:** Предисловие Grenfell & Hunt, The Oxyrhynchus Papyri XV (1922), цифровая страница 11 скана Commons, сообщает, что №1786 и №1793 были приобретены Гренфеллом покупкой в Оксиринхе зимой 1919–1920. Первоначальная дата и обстоятельства обнаружения предмета не названы. В редакционном тексте не утверждать раскопки 1918 г.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-OXY-EDITIO-PRINCEPS-1922 · **Level:** series
+**Notes:** Контрольный локатор: https://upload.wikimedia.org/wikipedia/commons/1/13/The_Oxyrhynchus_papyri%2C_part_15._Bernard_Pyne_Grenfell%2C_Arthur_Surridge_Hunt._1922_%28IA_oxyrhynchuspapyr15gren%29.pdf#page=11
+**Limits:** Индексированный текст скана совпадает с превью Biblia; визуальный снимок предисловия не получен. Не делать вывода о конкретном археологическом контексте.
+
+### CLM-PHOS-OXY-CADENCES-AND-ACCOMPANIMENT — Два сходных окончания и инструментальное сопровождение: граница свидетельства и реконструкции
+
+**Claim:** Hagel 2016, p. 138, сопоставляет сходные окончания строк 2 и 5 (DAGM 59) в Hypolydian и предлагает исполнение с лирой. Оксфордская программа современного концерта документирует хор с кифарой и дополнениями Хагеля. Нельзя на этом основании утверждать, что папирус фиксирует инструментальное сопровождение, хор или современную гармонизацию.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-OXY-HAGEL-2016, SRC-PHOS-OXY-OXFORD-RECITAL · **Level:** series
+**Notes:** Приоритет сверки: два окончания строк 2 и 5, затем наиболее связная строка 4. Различать музыкальный ключ/τόνος и ладовую интерпретацию; в первоиздании 1922 диатонический гиполидийский ключ и гипофригийский/иастийский mode.; W10: рисунок Hagel 2016, с. 138, просмотрен; сходство окончаний конкретизировано в CLM-PHOS-OXY-FINAL-AMEN-COLLATION.
+**Limits:** С. 138 теперь проверена визуально; относительный контур финала прочитан, древняя абсолютная высота и темп не установлены. Лира остаётся гипотезой Хагеля, концерт не прослушан.
+
+### CLM-PHOS-OXY-LINE4-RHYTHM — Ритмическая разметка славословия и мелизматичность Оксиринхского гимна
+
+**Claim:** Pöhlmann & West 2001, №59, с. 193–194, и West 1992, с. 48, абз. 1 и прим. 91, объясняют приспособление тринитарной формулы к анапестическому метру. По Уэсту, на конечных гласных πατέρα и πνεῦμα стоят двухъединичные ноты; за πνεῦμα следует двухъединичная пауза. Уэст предлагает четырёхъединичную паузу в соответствии с метром; он связывает исходную ошибку с дальнейшим сдвигом помет arsis, ссылаясь на Winnington-Ingram 1955, с. 81. Кезен 2019, с. 64–65, обсуждает те же ритмические особенности и предполагаемый сдвиг; с. 63–64 — мелизмы на четырёх ἀμήν. На с. 84 передана статистика Косгроува (41%). Это проверенные научные аргументы о нотированных длительностях, а не самостоятельное прочтение всех знаков папируса.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-OXY-POHLMANN-WEST-2001, SRC-PHOS-OXY-KAISIN-2019, SRC-PHOS-OXY-WEST-1992 · **Level:** series
+**Notes:** Дисема — обозначение двух временных единиц, leimma — пауза; не заменять эти сведения современным BPM или абсолютной высотой.; Четвёртая строка — приоритет при получении партитуры. Статистика не оправдывает замену древних мелизмов слоговым распевом; точное определение знаменателя 41% требует оригинального анализа Косгроува.; W11: явно различать переданное Уэстом рукописное значение паузы 2 и его метрическое исправление 4; не выдавать исправление за чтение папируса. Время в относительных единицах, не в секундах. Сопоставление с P.Oxy. 3704 verso — West 1992, с. 51, прим. 104; не заявлять прямое чтение этого папируса.
+**Limits:** West 1992, с. 48 и прим. 91, проверены по текстовому слою; попытка получить снимок страницы не удалась. Прочитана аргументация Уэста, а не все знаки строки 4. Winnington-Ingram 1955 известен через ссылку Уэста. Показатель 41% по Кезен; методика и знаменатель не проверены. Публичная нотная редакция не готова.
+
+### CLM-PHOS-OXY-FINAL-AMEN-COLLATION — Сопоставление трёх печатных чтений заключительного двойного ἀμήν
+
+**Claim:** В Hagel 2016, с. 138, DAGM 59, строка 5, визуально прочитаны четыре слоговые группы заключительного ἀμήν ἀμήν: 3+3+2+2 нотных событий (всего 10). Древние буквенные обозначения в редакции Хагеля: C O Z | Z I Z | O Φ | C Φ. Наблюдается восхождение, нисхождение и завершение на тон ниже предпоследней ноты; относительные высоты в полутонах от последней ноты: 2,4,5 | 5,7,5 | 4,0 | 2,0. Сопоставлены с West 1992, с. 53 (нижний левый пример) и Pöhlmann–West 2001, с. 191, по репродукции Athanasopoulos 2013, с. 53, рис. 7; группировка и контур согласуются.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-OXY-POHLMANN-WEST-2001, SRC-PHOS-OXY-WEST-1992, SRC-PHOS-OXY-HAGEL-2016 · **Level:** series
+**Notes:** В современной транскрипции Хагеля одна диезная ключевая сигнатура, заключительное движение E–D. Абсолютный регистр — условность редакторской записи; не переносить в древнюю акустику.; Наблюдаемая группировка по слогам: ἀ = 3, μήν = 3, ἀ = 2, μήν = 2. Сохраняется мелизматика и движение, но не восстанавливается утраченная музыка.; Три печатных изображения опираются на один рукописный памятник; нельзя считать тремя независимыми первичными свидетелями.
+**Limits:** Сверены научные расшифровки, не физические чернила папируса; не все тонкие знаки ритма и аппарат проверены. Вывод ограничен концовкой строки 5. Не выпускать MIDI или партитуру до проверки остальных источников, редакторских границ и прав.
+
+### CLM-PHOS-SERIES-PHILO-AUTHENTICITY-MODERN — Современное состояние вопроса об авторстве De vita contemplativa и характере терапевтов
+
+**Claim:** Royse (2009), с. 52, характеризует авторство Филона и иудейский контекст терапевтов как научный консенсус, опираясь на язык, стиль и рукописную традицию. Taylor (2003) изучает их в среде иудейской философии Александрии I века; связь с ессеями и историчность конкретного сообщества остаются отдельными исследовательскими вопросами. Гипотезу Люциуса 1879 о христианской подделке конца III века следует представить как историю науки, а не равновесную современную датировку.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PHILO-ROYSE-2009, SRC-PHOS-PHILO-TAYLOR-2003 · **Level:** series
+**Notes:** Граница: признание авторства не означает, что каждая описанная практика наблюдалась автором или что сообщество было историческим во всех деталях.; Не включать пение терапевтов в корпус доказанных христианских гимнов I века.
+**Limits:** Royse — фрагмент с. 52, Taylor — издательские аннотации, не полные книги. Не заявлять исчерпывающий обзор 2026 года.
+
+### CLM-PHOS-BASIL-LETTER207-PSALMODY — Ночное общинное пение у Василия, Ep. 207.3
+
+**Claim:** Василий защищает ночные собрания своей общины: после молитвы две группы поют попеременно; затем один начинает песнь, остальные отвечают; молитва чередуется с псалмодией, на рассвете все вместе возносят покаянный псалом. Он связывает практику с вниманием к словам Писания и сосредоточенностью сердца.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-LETTER207-GRC · **HOLDs:** none
+**Notes:** Связь с SING-003 и SING-004; это описание и аргумент автора, не новая нормативная заповедь.
+**Limits / next action:** Греческие и английские цифровые фрагменты, без колляции критического аппарата. Нельзя вывести конкретный напев, размер групп, пол певцов, всеобщность или тождество двух форм пения.
+
+### CLM-PHOS-BASIL-HOM-PS1-MELODY — Мелодия служит слову: Василий, беседа на Псалом 1, PG 29, 212–213
+
+**Claim:** Василий сравнивает соединение наставления Писания с мелодией с лекарством, поданным с мёдом. Он связывает псалмодию с запоминанием слов, миром, нравственным воздействием, единством общины; упоминает пение дома и на площади.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BASIL-HOM-PS1-GRC · **HOLDs:** none
+**Notes:** Историко-богословский материал для SING-006 и SING-007, не замена экзегезе.
+**Limits / next action:** Прочитаны индексированные фрагменты, не печатная страница и не критический аппарат. Не обосновывает конкретный современный стиль, инструментарий или обязательную форму исполнения.
+
+### CLM-PHOS-TRIPOLITIS-FRAGMENT-HISTORY — История идентификации Papyrus 2037 B и статус реконструкции Tripolitis
+
+**Claim:** Tripolitis 1970, с. 189–190, сообщает о первоначальном описании Милна (1927), идентификации Сикутрисом (1928) и проверке отдельных чтений Т. C. Skeat. Напечатанный связный текст имеет редакторские восполнения, а не представляет полностью сохранившиеся строки папируса.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-TRIPOLITIS-1970, SRC-PHOS-BL-PAP2037B-CATALOG · **HOLDs:** none
+**Notes:** Размер по приведённому описанию Милна: 3 × 13,8 см. Поздняя дата BL не совпадает с VI–VII в. у Милна.
+**Limits:** С. 189–190 прочитаны по повреждённому OCR, не визуальной странице. Не устанавливать точные границы сохранённых букв по OCR.
+
+### CLM-PHOS-MEDIEVAL-MS-LOCATORS — Локализованные средневековые свидетели Φῶς ἱλαρόν
+
+**Claim:** Pinakes локализует гимн в Dumbarton Oaks MS 3, л. 84v, около 1084 г., с инципитом и десинитом, и Marciana gr. I.49, л. 241v, XI в. Более ранний Sinai gr. 863, IX в., — приоритет для проверки текста по изданию Mateos 1964. Все эти локаторы продвигают поиск полного свидетеля, но ни один пока не коллирован целиком.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PINAKES-MS-WITNESSES, SRC-PHOS-DOAKS-MS3-CATALOG, SRC-PHOS-SINAI863-MATEOS-LOCATOR · **HOLDs:** none
+**Notes:** Дата MS 3 подтверждается учреждением-хранителем по пасхальным таблицам. Sinai gr. 863 не объявлять древнейшим полным текстом без проверки.
+**Limits:** Каталожные описания и фрагмент научной статьи, не сами изображения листов. Непрерывность текста, варианты и возможные утраты не проверены.
+
+### CLM-PHOS-SINAI30-HYMN-LOCATOR — Φῶς ἱλαρόν в Sinai gr. 30
+
+**Claim:** Parpulov 2010, с. 101, локализует вечерний гимн с инципитом Φῶς ἱλαρόν на ff. 396r–v Псалтири Sinai gr. 30 IX века, между песнью Симеона и утренним гимном. LOC и Pinakes дают дополнительные каталожные ориентиры.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PARPULOV-2010-PSALTERS, SRC-PHOS-LOC-SINAI30, SRC-PHOS-PINAKES-SINAI30 · **HOLDs:** none
+**Notes:** Отдельный кандидат на ранний полный рукописный текст, не доказанное первенство.
+**Limits:** Целевые листы не прочитаны; полнота, дата конкретной записи и варианты не коллированы.
+
+### CLM-PHOS-DOAKS-DATE-SCOPE — Различие датировок Dumbarton Oaks MS 3
+
+**Claim:** Parpulov 2010, с. 101, датирует MS 3 1083 г., официальный каталог музея — около 1084 г. Обе датировки следует атрибутировать, не утверждая точный год написания гимна.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PARPULOV-2010-PSALTERS, SRC-PHOS-DOAKS-MS3-CATALOG · **HOLDs:** none
+**Notes:** Пасхальные таблицы и календарный пересчёт требуют отдельной сверки.
+**Limits:** Не выполнен самостоятельный пересчёт или чтение колофона.
+
+### CLM-PHOS-SINAI863-FRAGMENTS-SCOPE — Новые фрагменты Часослова Sinai gr. 863 и предел их доказательности
+
+**Claim:** Parenti 2009 и Parpulov 2023 исследуют дополнительные части раннего Часослова Sinai gr. 863. Они уточняют состав и кодикологию рукописи, но описанные ночные службы сами по себе не подтверждают полный текст вечернего гимна.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PARENTI-2009-SINAI863, SRC-PHOS-PARPULOV-2023-HOROLOGION, SRC-PHOS-SINAI863-MATEOS-LOCATOR · **HOLDs:** none
+**Notes:** Не смешивать идентификаторы тетрадей и не приписывать вечерний текст вновь найденным ночным псалмам.
+**Limits:** Mateos 1964 и целевой лист не прочитаны; изображения тетрадей не коллированы.
+
+### CLM-PHOS-PAP2037B-VISUAL-SCOPE — Визуальная проверка фотографии Papyrus 2037 B
+
+**Claim:** Опубликованное изображение подтверждает две повреждённые строки. Во второй строке различимы элементы последовательности ἰδόντες φῶς ἑσπερινόν. Полный текст гимна на фотографии отсутствует.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PAP2037B-PHOTO, SRC-PHOS-BL-PAP2037B-CATALOG, SRC-PHOS-TRIPOLITIS-1970 · **HOLDs:** RIGHTS_HOLD
+**Notes:** Не считать нормализованную греческую последовательность дипломатической транскрипцией всех видимых букв.
+**Limits:** Фотография осмотрена, не физический предмет; лакуны, палеография и точные чтения не аттестованы.
+
+### CLM-PHOS-PRINTED-VARIANT-LEADS — Предварительное сопоставление ранней печати и цифровой транскрипции
+
+**Claim:** Репродукция Ussher 1647, pp. 43–44, содержит латинские Spiritum Dei и sanctis vocibus. Цифровая транскрипция, заявленная как Routh 1846, p. 515, даёт четыре разночтения с принятой редакцией: τοῦ ἡλίου δύσιν, Πνεῦμα Θεοῦ, Ἄξιος εἶ, φωναῖς ὁσίαις. Они требуют проверки печатного оригинала.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-PHOS-USSHER-1647-PRINT, SRC-PHOS-ROUTH-1846-TRANSCRIPTION · **HOLDs:** RIGHTS_HOLD
+**Notes:** Латинское чтение проверено визуально; цифровой греческий текст не является критическим изданием.
+**Limits:** Не переносить автоматически в утверждённый перевод; не выводить древность конкретного чтения или родство рукописей.
+
+### CLM-PHOS-ROUTH-LATIN-VARIANTS-SCOPE — Независимая проверка смысла вариантов по латинскому тексту Раута
+
+**Claim:** OCR исторического издания Routh 1846, III, p. 515, даёт Spiritum Dei, Dignus es и sanctis vocibus. Это подтверждает смысл трёх вариантов, найденных в современной цифровой транскрипции (Πνεῦμα Θεοῦ, Ἄξιος εἶ, φωναῖς ὁσίαις), но не точное греческое чтение.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-ROUTH-1846-PRINT-OCR, SRC-PHOS-ROUTH-1846-TRANSCRIPTION, SRC-PHOS-USSHER-1647-PRINT · **HOLDs:** none
+**Notes:** Латинское ad solis occasum не позволяет различить положение артикля в греческом; этот вариант остаётся непроверенным.
+**Limits:** Сверка на уровне смысла, не независимые рукописные свидетели. Не менять принятую редакцию или русский перевод.
+
+### CLM-PHOS-ROUTH-DATING-HISTORY — Аргумент Раута о древности гимна и атрибуция Софронию
+
+**Claim:** Routh 1846, III, pp. 515–519, предлагает датировку II–III вв. на основании свидетельства Василия и сравнения с Афиногеном; приводит аргументацию Thomas Smith 1686 против атрибуции Софронию. Это история редакторской интерпретации, не независимое датированное свидетельство полного гимна.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-ROUTH-1846-PRINT-OCR · **HOLDs:** none
+**Notes:** Smith цитируется через Routh; оригинал Miscellanea p. 151 отдельно не проверен. Не переносить уверенность редактора на современную текстологическую аттестацию.
+**Limits:** Прочитаны релевантные латинские фрагменты OCR; страницы визуально не проверены.
+
+### CLM-PHOS-EARLY-PRINT-PRIORITY-REVISION — Пересмотр заявления о первой печати Φῶς ἱλαρόν
+
+**Claim:** Smothers 1929 в разделе I оспаривает первенство Ussher 1647: указывает Pelargus 1594 (тетрадь N, последний лист verso и далее) и Allatius 1645, p. 180. Выход обеих книг библиографически подтверждён. Утверждение о первом издании в 1647 г. не следует воспроизводить как установленный факт.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-SMOTHERS-1929, SRC-PHOS-PELARGUS-1594-CATALOG, SRC-PHOS-ALLATIUS-1645-CATALOG, SRC-PHOS-USSHER-1647-PRINT · **HOLDs:** none
+**Notes:** Pelargus предшествует Ussher на 53 года по датам изданий.
+**Limits:** Целевые страницы двух ранних изданий не просмотрены; не утверждать окончательное первенство 1594 или точные чтения.
+
+### CLM-PHOS-SMOTHERS-MS-APPARATUS-LEADS — Критический аппарат Smothers и дополнительные рукописи
+
+**Claim:** Smothers 1929 описывает Paris grec 329, f. 55, и другие рукописи в сравнении с Pitra и Christ; сообщает согласие Paris grec 329 с редакцией Pitra. Pinakes независимо подтверждает Часослов XIII в. Paris grec 329 и цифровой локатор. Это расширяет программу колляции, но не является прямой проверкой листа.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-PHOS-SMOTHERS-1929, SRC-PHOS-PARIS329-PINAKES · **HOLDs:** none
+**Notes:** Поиск вариантов Bodleian и Vatican вести через точные сигнатуры, а не реконструкцию повреждённого OCR.
+**Limits:** Греческий аппарат не аттестован визуально. Не считать чтения нескольких изданий независимыми без установления их рукописной базы.
+
+### CLM-PHOS-ATHANASIUS-PSALMODY-PURPOSE — Афанасий: мелодия, гармония души и сохранение слов Псалтири
+
+**Claim:** В Epistula ad Marcellinum традиционных §§27–30 мелодическая псалмодия описывается как средство духовного устроения, а не погоня за приятным звучанием; автор требует не изменять написанных слов псалмов. Греческий контекст проверен в цифровом тексте.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-ATHANASIUS-MARCELLINUS-GRC · **HOLDs:** none
+**Notes:** Материал исторической рецепции для SING-006 и принципов сохранения исходного текста. Нормативный аргумент строится на Писании, а не на одном патристическом свидетельстве.
+**Limits:** Не распространять требование о словах Псалтири автоматически на все поэтические переводы и внебиблейские сочинения; не выводить конкретную мелодию или инструментальный запрет.
+
+### CLM-PHOS-AUGUSTINE-SINGING-TEXT-PRIORITY — Августин: польза пения и приоритет содержания, Conf. X.33.49–50
+
+**Claim:** Августин допускает церковное пение ради духовной пользы, сохраняя настороженность к эстетическому наслаждению, оттесняющему смысл. Рассказ о близком к речи исполнении Афанасия передан как неоднократно услышанный, не как личное наблюдение.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-AUGUSTINE-CONF-X33-LAT · **HOLDs:** none
+**Notes:** Дополнительный материал для SING-006, не общая историческая реконструкция александрийской мелодии.
+**Limits:** Латинский цифровой текст проверен, аппарат нет. Личная оценка автора не равнозначна универсальному церковному постановлению.
+
+### CLM-PHOS-PELARGUS-EMORY-WITNESS — Университетский экземпляр Pelargus 1594
+
+**Claim:** Каталог Emory University удостоверяет экземпляр Enchiridion Græco Latinum 1594 г. (1594Ench), но открытый архив содержит только два изображения титульного оформления. Это путь к проверке указанного Smothers листа, а не проверенный текст гимна.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-PELARGUS-1594-EMORY, SRC-PHOS-SMOTHERS-1929 · **HOLDs:** none
+**Notes:** Приоритет: запрос нужной тетради N у библиотеки, без заявления, что запрос уже отправлен.
+**Limits:** Факсимиле текста гимна не получено; первое печатное издание окончательно не установлено.
+
+### CLM-PHOS-CHRYSOSTOM-PS41-SINGING — Златоуст: осмысленная псалмодия, общинный ответ и домашнее пение
+
+**Claim:** В толковании на Псалом 41 LXX (42 MT) Златоуст связывает мелодию с усердием в пении пророческих слов, требует внимания к их смыслу, упоминает общий ответ собрания и наставляет петь с семьёй, в том числе до и после трапезы, и сохранять псаломские припевы дома.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-CHRYSOSTOM-PS41-GRC · **HOLDs:** none
+**Notes:** Материал исторической рецепции для SING-003/004/006/007; не самостоятельное нормативное основание.
+**Limits:** Греческие цифровые фрагменты, не дипломатическая транскрипция PG. Не устанавливать мелодию, универсальный порядок службы или всеобщность практики.
+
+### CLM-PHOS-AMBROSE-TRINITARIAN-HYMNS — Амвросий: общинное исповедание Троицы в гимнах
+
+**Claim:** В Contra Auxentium 34 Амвросий прямо говорит о своих гимнах и ежедневном исповедании Троицы народом, возвещающим в стихах Отца, Сына и Святого Духа. Это прямое свидетельство о богословской и обучающей функции гимнов в конфликте 386 г.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-AMBROSE-AUXENTIUS34-LAT · **HOLDs:** none
+**Notes:** Для SING о назидании и содержании; не доказательство авторства конкретного трека.
+**Limits:** Риторика участника конфликта; музыкальная форма и состав репертуара неизвестны.
+
+### CLM-PHOS-MILAN-386-PSALMODY — Миланское общинное пение в конфликте 386 года
+
+**Claim:** Августин (Conf. IX.7.15) описывает введение пения гимнов и псалмов по восточному обычаю для поддержки общины во время конфликта с Юстиной. Павлин (Vita Ambrosii 13) связывает с тем же периодом антифоны, гимны и бдения. Свидетельства согласуются в общей исторической рамке.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-AUGUSTINE-CONF-IX7-LAT, SRC-PHOS-PAULINUS-VITA-AMBROSII13, SRC-PHOS-AMBROSE-AUXENTIUS34-LAT · **HOLDs:** none
+**Notes:** Различать прямую речь Амвросия, ретроспективную автобиографию Августина и позднее житие Павлина.
+**Limits:** Не считать 386 год началом всего западного христианского пения; не выводить двуххорную структуру только из слов о восточном обычае.
+
+### CLM-PHOS-AMBROSIAN-MUSIC-TRANSMISSION-SCOPE — Историческое свидетельство о пении и поздняя нотная фиксация миланского обряда
+
+**Claim:** Bailey 2012 отмечает позднюю сохранность служебных книг миланского обряда: Manuale начала XI в., ординарий после 1126, нотированный антифонарий середины XII в. Поэтому свидетельства о пении IV века не удостоверяют тождество поздней записанной мелодии первоначальной.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-BAILEY-2012-AMBROSIAN-CHANT, SRC-PHOS-AUGUSTINE-CONF-IX7-LAT · **HOLDs:** none
+**Notes:** Не объявлять поздний напев подлинным напевом Амвросия без отдельной музыкально-рукописной аргументации.
+**Limits:** Аннотация статьи, не полная история гимнариев и нотных источников.
+
+### CLM-JEROME-EPH519-HEART-AND-WORD — Иероним: различение псалма, гимна и духовной песни; сердце и читаемые слова
+
+**Claim:** В комментарии на Еф 5:19 (PL 26:528b–529a) Иероним предлагает собственное краткое различение трёх форм: гимн прославляет силу и величие Бога, псалом имеет нравственно-назидательное назначение, духовная песнь размышляет о высшем порядке. Пение должно быть сердечным и исполненным знания Писания; театральная манера и голосовое украшательство не должны заслонять читаемые слова.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-JEROME-EPHESIOS-3-5-19-PL26, SRC-JEROME-EPHESIOS-BNF-CATALOG · **HOLDs:** none
+**Notes:** Прямой патристический комментарий к тексту, который лежит в основании SING-001; дополнительная историческая опора для SING-006
+**Limits:** Это экзегеза Иеронима, а не общепринятая античная классификация жанров и не запрет вокальной мелодии. В цифровом греческом слове есть повреждение; аппарат PL не воспроизведён
+
+### CLM-CASSIAN-EGYPT-PSALMODY-STRUCTURE — Кассиан: египетский распорядок псалмодии в общине
+
+**Claim:** В De institutis II.4–6, 10–12 Кассиан описывает египетский монастырский порядок: двенадцать псалмов на вечернем и ночном собрании, затем два чтения; в каждый момент один брат поёт, остальные слушают в молчании, а весь цикл распределяется между двумя, тремя или четырьмя братьями. После общего служения монахи возвращаются в кельи к частной молитве.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CASSIAN-INSTITUTES-II-CSEL17 · **HOLDs:** none
+**Notes:** Исторический материал для SING-003; для SING-007 — только как граница: II.12.3 сообщает о частной молитве в кельях, но не о пении вне собрания
+**Limits:** Кассиан пишет в 420-х о египетских монастырях и своём сравнении с практикой в Галлии; это не порядок всех раннехристианских собраний. Рассказ об ангеле — переданное предание; Этот текст не является свидетельством пения в кельях или вне общего собрания: там сообщается только о частной молитве
+
+### CLM-CASSIAN-PSALMODY-INTELLIGIBILITY — Кассиан: понятность псалма важнее объёма и спешки
+
+**Claim:** De institutis II.11 описывает псалмы, разделённые на две или три части с молитвами между ними. Кассиан противопоставляет десять стихов, пропетых с пониманием, целому псалму, произнесённому в смятённом уме; спешка певца скрывает смысл от слушателей.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CASSIAN-INSTITUTES-II-CSEL17 · **HOLDs:** none
+**Notes:** Особенно релевантно SING-006 «Слово прежде напева»; близко к акценту Иеронима на словах, а не голосовой демонстрации
+**Limits:** Это описание определённой египетской монастырской практики, не универсальная рубрика и не точная музыкальная нотация
+
+### CLM-CASSIAN-DOXOLOGY-EAST-GAUL — Кассиан: различие порядка славословия после псалма
+
+**Claim:** De institutis II.8 противопоставляет обычай, наблюдавшийся Кассианом «в этой области» — совместное пение Gloria Patri в конце псалма — восточному описанию: после псалма следует молчание и молитва певца, а тринитарное славословие завершает всю псалмодию. Толкование antiphona как всей псалмодии прямо дано в редакторском примечании NPNF 695.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CASSIAN-INSTITUTES-II-CSEL17, SRC-CASSIAN-NPNF-II8-NOTE695 · **HOLDs:** none
+**Notes:** Ценное раннее сравнительное свидетельство о различии локальных литургических порядков
+**Limits:** Не превращать «в этой области» в утверждение обо всём Западе и «не слышали на Востоке» в исчерпывающий обзор всех восточных традиций. Интерпретация antiphona как всей псалмодии опирается на редакторское примечание NPNF 695; это не универсальное значение слова в других текстах
+
+### CLM-AUGUSTINE-DE-MUSICA-VI-NUMBERS — Августин: временные числа, ритм и восхождение к неизменному равенству
+
+**Claim:** В De musica VI Августин анализирует временные числовые отношения звука, слухового восприятия, исполнения и памяти, затем выстраивает их иерархию по отношению к разумному суждению и вечному неизменному равенству. Это философия ритма, восприятия и души, а не прямое описание церковного богослужения.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-AUGUSTINE-DE-MUSICA-VI-PL32 · **HOLDs:** none
+**Notes:** Сохранить в отдельном теоретическом исследовательском направлении; не выдавать за доказательство конкретной литургической практики или богословского правила для SING
+**Limits:** Прочитана книга VI, не все шесть книг и не критический аппарат. Не делать из трактата выводов об инструментах, церковной мелодике или порядке собрания
+
+### CLM-IGNATIUS-CHORUS-UNITY — Игнатий: хоровой образ единства и общего пения общины
+
+**Claim:** В Ign. Eph. 4.1–2 и Rom. 2.2 община описана через музыкальный образ: пресвитерий настроен к епископу, как струны к лире; верующим предлагается стать хором, согласным в любви и единстве, и петь одним голосом Отцу через Иисуса Христа. James A. Kelhoffer истолковывает эти места как намеренную хоровую метафору, которую проясняют древнегреческие представления о гармонии, диссонансе и музыкальных ладах.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-IGNATIUS-EPHESIANS-LAKE-CCEL, SRC-IGNATIUS-ROMANS-LAKE-CCEL, SRC-WHY-WE-SING-KELHOFFER-CH7 · **HOLDs:** none
+**Notes:** Историческое дополнение к SING-003 и SING-004: единство общины и согласие верующих выражены образом хора и общего пения
+**Limits:** Это риторическая и богословская метафора, а не доказательство фактического состава хора, отдельного церковного хора, конкретной литургической практики, мелодии или лада; Kelhoffer прямо оставляет за пределами главы вопрос о том, какие лады и ноты музыканты фактически выбирали; реконструировать реальное звучание по этой метафоре нельзя; Перевод οἱ κατ’ ἄνδρα неоднозначен; Kelhoffer предварительно выбирает «каждый из вас», а не «каждый мужчина»; Цифровая транскрипция Lake/CCEL в Eph. IV.2 содержит ошибки; точное цитирование греческого текста требует сверки с критическим изданием
+
+### CLM-AUGUSTINE-HYMN-DEFINITION — Августин: хвала Богу посредством пения как определение гимна
+
+**Claim:** В Enarrationes in Psalmos 72.1 и 148.17 Августин различает три элемента гимна: пение, хвалу и Бога как её предмет. В 72.1 связывает пение хвалы с радостью и любовью к Прославляемому.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-AUGUSTINE-ENARR-PS72-1, SRC-AUGUSTINE-ENARR-PS148 · **HOLDs:** none
+**Notes:** Историческая рецепция для SING-001 и жанрового анализа древних гимнов
+**Limits:** Два места одного автора не являются независимыми свидетельствами двух общин; Это богословская дефиниция Августина, а не исчерпывающая лексикография греческого ὕμνος и не универсальная нормативная классификация; Цифровые транскрипции класса B1; печатные страницы и аппарат не сверены; не quote-safe
+
+### CLM-AUGUSTINE-PRAISE-LIFE-PS148 — Августин: хвала голосом, жизнью и делами
+
+**Claim:** В начале Enarratio in Psalmum 148 Августин связывает славословие с совестью, жизнью и поступками, предостерегает от произнесения Alleluia при сохранении злых дел и использует образ непрекращающейся хвалы праведной жизнью.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-AUGUSTINE-ENARR-PS148 · **HOLDs:** none
+**Notes:** Историческая параллель к SING-008, а также SING-004 в части взаимного призыва к славословию
+**Limits:** Образ хвалы жизнью не доказывает буквальное пение вне собрания; Историческая рецепция не заменяет экзегезу Писания; цифровая транскрипция класса B1, не quote-safe
+
+### CLM-CLEMENT-PAED-INSTRUMENTS-MEAL — Климент: инструменты при трапезе
+
+**Claim:** Paedagogus II.4.41–43 сочетает аллегорию инструментов Пс 150, критику музыки, возбуждающей страсти, и разрешение петь под кифару или лиру при благодарственной трапезе (§43.3).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CLEMENT-PAED-II4-STAEHLIN-DIGITAL · **HOLDs:** none
+**Notes:** SING-005, SING-007: приводить обе стороны свидетельства.
+**Limits:** Не доказательство всеобщего запрета или разрешения инструментов в церковном собрании; B1, не quote-safe.
+
+### CLM-CLEMENT-PAED-PSALM-SPIRITUAL-SONG — Климент: псалом и духовная песнь
+
+**Claim:** В Paedagogus II.4.43–44 Климент применяет Кол 3:16 к трапезе, называет псалом духовной песнью и связывает благодарение с повседневной жизнью, в том числе перед сном.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CLEMENT-PAED-II4-STAEHLIN-DIGITAL · **HOLDs:** none
+**Notes:** SING-001, SING-004, SING-006, SING-007.
+**Limits:** Не универсальная таксономия Павловых терминов; благодарение перед сном не обязательно буквальное пение; B1, не quote-safe.
+
+### CLM-ORIGEN-CELSUM-HYMNS-GOD-WORD — Ориген: адресат христианского гимна
+
+**Claim:** В Contra Celsum VIII.67 Ориген отвергает гимническое почитание Гелиоса и Афины и утверждает славословие Бога и Единородного Слова, используя образ небесного хора.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-ORIGEN-CONTRA-CELSUM-VIII67-BKV · **HOLDs:** none
+**Notes:** SING-001 и SING-008; контекст христологических гимнов.
+**Limits:** Не доказывает конкретный текст, мелодию или инструментарий; не переносить все богословские позиции Оригена в GB; B1, не quote-safe.
+
+### CLM-ORIGEN-PS80-PROPHET-INSTRUMENT — Ориген: пророк как инструмент Бога
+
+**Claim:** В Homilia II in Psalmum LXXX §1 Ориген сравнивает человека с настроенным инструментом, Бога с музыкантом, а пророка с орудием передачи Божьего слова.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-ORIGEN-HOM-PS80-II1-DYSINGER, SRC-ORIGEN-PSALM-HOMILIES-PERRONE-2022 · **HOLDs:** none
+**Notes:** SING-005 и SING-006: различать метафору и буквальное музыкальное свидетельство.
+**Limits:** Аннотация Perrone подтверждает историю атрибуции, не конкретный текст; метафора не решает вопрос литургических инструментов; B1, не quote-safe.
+
+### CLM-AUGUSTINE-NEW-SONG-CHARITY — Августин: новая песнь и любовь
+
+**Claim:** В Enarr. in Ps. 95.2 Августин отличает новую песнь любви Божией от ветхой песни плотского желания; связывает её с Ин 13:34 и созиданием единства. Образ песни сердца допускает молчание уст.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-AUGUSTINE-ENARR-PS95-2 · **HOLDs:** none
+**Notes:** SING-002, SING-004, SING-008: историческая рецепция.
+**Limits:** Не отменяет библейскую заповедь буквального пения и не определяет новизну мелодии; B1, не quote-safe.
+
+### CLM-AUGUSTINE-NEW-SONG-NEW-MAN — Августин: новый человек и новая песнь
+
+**Claim:** В Enarr. in Ps. 149.1–3 Августин связывает новую песнь с обновлением человека во Христе по благодати, Новым Заветом, любовью и миром общины.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-AUGUSTINE-ENARR-PS149-1-3 · **HOLDs:** none
+**Notes:** SING-002: историческая рецепция новизны.
+**Limits:** Не исчерпывает первоначальный смысл псалма; не переносить антираскольническую полемику и типологию Ветхого Завета в вероучение GB; B1, не quote-safe.
+
+### CLM-AQUINAS-Q91-SONG-INSTRUMENTS — Аквинат: вокальная хвала и ограничение инструментов
+
+**Claim:** В STh II-II q.91 a.2 Фома защищает пользу пения для благочестия. В obj.4 формулируется возражение о неупотреблении арф и псалтирей, а в ad4 он сам обосновывает ограничение таких инструментов, различая удовольствие и духовное расположение и приводя типологическое толкование Ветхого Завета.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-AQUINAS-ST-IIII-Q91-A2-NE · **HOLDs:** none
+**Notes:** SING-005: историческая богословская позиция, не нормативный аргумент вместо Писания.
+**Limits:** Английский перевод, без проверки латинского печатного текста; не универсальная статистика западных церквей.
+
+### CLM-LAODICEA-PSALMODY-CANONS — Лаодикия: правила 15, 17 и 59
+
+**Claim:** Правила Лаодикийского собора ограничивают церковное пение каноническими певцами, предусматривают чтения между псалмами и ограничивают употребление псалмов частного происхождения и неканонических книг.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-LAODICEA-CANONS-15-17-59-NPNF · **HOLDs:** none
+**Notes:** SING-008: историческая дисциплина церкви.
+**Limits:** Английский перевод, не сверенный с греческим критическим текстом; различать нормативный текст собора и фактическую практику.
+
+### CLM-LAODICEA-HEFELE-INTERPRETATION — Гефеле: интерпретации правил 15 и 59
+
+**Claim:** В комментарии к правилу 15 Гефеле предпочитает толкование Ван Эспена и Неандера об ограничении руководства пением, а не всего участия мирян. В комментарии к правилу 59 он приводит толкование Люфта о запрете неутверждённых гимнов, а не всякого небиблейского песнопения.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-LAODICEA-CANON15-HEFELE-NPNF, SRC-LAODICEA-CANON59-HEFELE-NPNF · **HOLDs:** none
+**Notes:** SING-008: не смешивать текст правила с позднейшей исторической интерпретацией.
+**Limits:** Атрибуция толкования проверена, но последующие практики и все приведённые историком примеры независимо не проверены.

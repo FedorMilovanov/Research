@@ -51,17 +51,29 @@ DESC_MIN = 3500
 DESC_MAX = 4600
 
 
-def description() -> str:
-    src = (SUNO / "DUTCH-005_YOUTUBE.md").read_text(encoding="utf-8")
-    section = src.split("## 2.", 1)[1]
-    body = re.search(r"```text\n(.*?)\n```", section, re.S)
-    if body is None:
-        raise SystemExit("DUTCH-005_YOUTUBE.md § 2 has no fenced description block")
-    return body.group(1)
+def description(work: str = "DUTCH-005", suno: Path | None = None) -> str:
+    directory = SUNO if suno is None else suno
+    src = (directory / f"{work}_YOUTUBE.md").read_text(encoding="utf-8")
+    sections = re.findall(r"(?ms)^## 2\.[^\n]*\n(.*?)(?=^## [^\n]+\n|\Z)", src)
+    if len(sections) != 1:
+        raise ValueError(f"{work}_YOUTUBE.md: expected exactly one section 2")
+    bodies = re.findall(r"\x60{3}text\n(.*?)\n\x60{3}", sections[0], re.S)
+    if not bodies or len(bodies[0]) <= 1000:
+        raise ValueError(f"{work}_YOUTUBE.md: missing or implausibly short description block")
+    if work == "DUTCH-005":
+        # The legacy card also has a short, fenced markup example after the
+        # actual description. Keep the old first-block contract, but reject
+        # a second plausible description rather than silently selecting it.
+        if any(len(block) > 1000 for block in bodies[1:]):
+            raise ValueError(f"{work}_YOUTUBE.md: ambiguous description blocks")
+    elif len(bodies) != 1:
+        raise ValueError(f"{work}_YOUTUBE.md: expected exactly one description block")
+    return bodies[0]
 
 
-def pinned() -> list[str]:
-    src = (SUNO / "DUTCH-005_PINNED.md").read_text(encoding="utf-8")
+def pinned(work: str = "DUTCH-005", suno: Path | None = None) -> list[str]:
+    directory = SUNO if suno is None else suno
+    src = (directory / f"{work}_PINNED.md").read_text(encoding="utf-8")
     return re.findall(r"```text\n(.*?)\n```", src, re.S)
 
 
@@ -195,6 +207,76 @@ def check_quoted_description_lengths(actual: int, problems: list[str]) -> None:
                     )
 
 
+# PHOS-001's live count sites. Exact, scoped patterns: missing/duplicate sites
+# are errors, never silently skipped or replaced with another work's counts.
+# Each pattern captures just the number(s), not the prose or historical reports.
+PHOS_COUNT_SITES = {
+    "PHOS-001_YOUTUBE.md": (
+        (r"(?m)^(\d+) знак\w*, \d+ жирных", (0,)),
+        (r"(?m)^- \[x\] (\d+) знак\w* внутри диапазона", (0,)),
+        (r"\*\*Закреп 1\*\* — (\d+) знак\w*", (1,)),
+        (r"\*\*Закреп 2\*\* — (\d+) знак\w*", (2,)),
+    ),
+    "PHOS-001_PINNED.md": (
+        (r"(?m)^## Закреп 1[^\n]*\n\n(\d+) знак\w*", (1,)),
+        (r"(?m)^## Закреп 2[^\n]*\n\n(\d+) знак\w*", (2,)),
+    ),
+    "STATUS_LEDGER.md": (
+        (r"Correction candidates: \x60PHOS-001_YOUTUBE\.md\x60 \((\d+) chars\) and \x60PHOS-001_PINNED\.md\x60 \((\d+)/(\d+) chars\)", (0, 1, 2)),
+    ),
+    "NEXT_STEPS.md": (
+        (r"(?m)^\| P7 \|[^\n]*?кандидат описания (\d+) знак\w*, двух закрепов (\d+)/(\d+);", (0, 1, 2)),
+    ),
+}
+PHOS_PIN_MAX = 1600
+
+
+def phos_counts(suno: Path | None = None) -> tuple[int, int, int]:
+    directory = SUNO if suno is None else suno
+    body = description("PHOS-001", directory)
+    pins = pinned("PHOS-001", directory)
+    if len(pins) != 2 or any(not p.strip() for p in pins):
+        raise ValueError("PHOS-001_PINNED.md: expected exactly two nonempty comments")
+    return (len(body), len(pins[0]), len(pins[1]))
+
+
+def rewrite_phos_counts(name: str, text: str, counts: tuple[int, int, int]) -> str:
+    """Replace only the named PHOS count sites; never modify fenced copy."""
+    for pattern, indices in PHOS_COUNT_SITES[name]:
+        matches = list(re.finditer(pattern, text))
+        if len(matches) != 1:
+            raise ValueError(f"{name}: expected exactly one PHOS count site {pattern!r}, found {len(matches)}")
+        match = matches[0]
+        if len(match.groups()) != len(indices):
+            raise ValueError(f"{name}: invalid count site {pattern!r}")
+        for group, index in reversed(list(enumerate(indices, 1))):
+            start, end = match.span(group)
+            text = text[:start] + str(counts[index]) + text[end:]
+    return text
+
+
+def check_phos_lengths(problems: list[str], suno: Path | None = None) -> None:
+    directory = SUNO if suno is None else suno
+    try:
+        counts = phos_counts(directory)
+        desc, p1, p2 = counts
+        print(f"PHOS-001: description {desc}; pinned comments {p1}/{p2} characters")
+        if not DESC_MIN <= desc <= DESC_MAX or desc > YT_LIMIT:
+            problems.append(f"PHOS-001: description {desc}, outside {DESC_MIN}-{DESC_MAX}")
+        for index, value in enumerate((p1, p2), 1):
+            if value > PHOS_PIN_MAX:
+                problems.append(f"PHOS-001: pinned comment {index} is {value}, over {PHOS_PIN_MAX}")
+        for name in PHOS_COUNT_SITES:
+            original = (directory / name).read_text(encoding="utf-8")
+            try:
+                if rewrite_phos_counts(name, original, counts) != original:
+                    problems.append(f"{name}: stale PHOS-001 copy length(s); run sync_copy_counts.py")
+            except ValueError as exc:
+                problems.append(str(exc))
+    except (OSError, ValueError) as exc:
+        problems.append(str(exc))
+
+
 def main() -> int:
     problems: list[str] = []
 
@@ -266,6 +348,8 @@ def main() -> int:
         )
     if tg_len > TG_LIMIT:
         problems.append(f"Telegram post is {tg_len} visible characters, over the {TG_LIMIT} limit")
+
+    check_phos_lengths(problems)
 
     for problem in problems:
         print(f"FAIL: {problem}")

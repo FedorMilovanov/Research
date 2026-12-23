@@ -706,12 +706,13 @@ The nine entries below were added after reading the 1676 printing directly, the 
 
 The Greek lane is registered in the same file as the Dutch one because it is the same project and the same evidence policy. The eleven records below support the Φῶς ἱλαρόν dossier; their full field set lives in `../data/source-registry-v1.json`.
 
-### SRC-PHOS-PRAVENC — «Свете тихий», Православная энциклопедия, т. 62, с. 54–55
+### SRC-PHOS-PRAVENC — «Свете тихий» — Православная энциклопедия, т. 62, с. 54–55 (свящ. Михаил Желтов)
 
 - URL: https://www.pravenc.ru/text/2662040.html
+- Source role/type: Scholarly encyclopaedia article on the hymn, its rite position, transmission and bibliography
 - Evidence class: B1 · Access: FULL_OBJECT_VERIFIED · Locator: EXACT_LOCATOR_VERIFIED · Rights: PERMISSION_REQUIRED · Publication: REFERENCE · HOLDs: RIGHTS_HOLD, ARCHIVE_HOLD
-- Supports: the hymn's fixed place in all post-iconoclast Byzantine monastic Vespers and its absence from the Hagia Sophia rite; its presence in the earliest Palestinian Horologia; the Sophronius ascription and why it is probably wrong (P. Lond. 2037B, 6th–7th c.); Basil, *De Spiritu Sancto* 73, as the earliest testimony, with the Trinitarian formula; the Athenogenes conflation; the three-part structure; the Φῶς ἀγαθόν parallel in Varro.
-- Limits: a secondary encyclopaedia article, not an edition. It does **not** ascribe the hymn to the *Apostolic Constitutions* — which is why that claim is under `EVIDENCE_HOLD`.
+- Supports: The hymn is a fixed part of Vespers in all post-iconoclast Byzantine monastic Typika and is not omitted even at Pascha, while the Hagia Sophia cathedral rite did not have it; It stands in the earliest Palestinian Horologia; many manuscripts and editions, including the modern Russian Horologion, ascribe it to Sophronius of Jerusalem; The attribution to Sophronius is probably wrong because the hymn already appears in a 6th–7th century papyrus, P. Lond. 2037B (Tripolitis 1970); Basil, De Spiritu Sancto 73, is understood by ancient and modern authors alike as referring to this hymn, and quotes the Trinitarian formula 'We praise Father and Son and the Holy Spirit of God'; The attribution to Athenogenes arose from conflating two distinct testimonies in Basil; The hymn falls into three parts: Christological, Trinitarian, and Christological again; The opening has a parallel in the ancient acclamation Φῶς ἀγαθόν before a lamp (Varro, De lingua Latina VI 4), a derivation some scholars reject
+- Limits: A secondary encyclopaedia article, not a critical edition: it reports the papyrus and the manuscript position without printing an apparatus; It does NOT ascribe the hymn to the Apostolic Constitutions; the widespread 'first recorded in the Apostolic Constitutions VIII.35' is therefore not supported by the source read here and is held open; The papyrus itself was not seen; only the article's report of it; W13: официальный каталог BL Papyrus 2037 B (P.Lond.Lit. 244, TM 65200, LDAB 6442) датирует фрагмент концом VII — началом VIII века; две фрагментарные строки. Более ранняя дата и вывод об авторстве Софрония здесь — позиция энциклопедии, не актуальная независимая проверка. См. SRC-PHOS-BL-PAP2037B-CATALOG.
 
 ### SRC-PHOS-BASIL-DSS — Basil of Caesarea, *De Spiritu Sancto* 29.73
 
@@ -1322,7 +1323,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Rights state: PUBLICATION_ELIGIBLE
 - Publication state: REFERENCE
 - HOLDs: 
-- Supports: Гл. 67, собрание в день солнца: «τῇ τοῦ ἡλίου λεγομένῃ ἡμέρᾳ … ἐπὶ τὸ αὐτὸ συνέλευσις γίνεται, καὶ τὰ ἀπομνημονεύματα τῶν ἀποστόλων ἢ τὰ συγγράμματα τῶν προφητῶν ἀναγινώσκεται, μέχρις ἐγχωρεῖ»; затем проповедь предстоятеля, «ἔπειτα ἀνιστάμεθα κοινῇ πάντες καὶ εὐχὰς πέμπομεν», приношение, молитва и благодарение предстоятеля, «καὶ ὁ λαὸς ἐπευφημεῖ λέγων τὸ Ἀμήν», раздача и посылание отсутствующим, добровольный сбор; Гл. 67, оговорка: «ὁ προεστὼς εὐχὰς ὁμοίως καὶ εὐχαριστίας, ὅση δύναμις αὐτῷ, ἀναπέμπει» — **по мере силы своей**; Гл. 65: при крещении предстоятель «αἶνον καὶ δόξαν τῷ πατρὶ τῶν ὅλων … ἀναπέμπει καὶ εὐχαριστίαν … ἐπὶ πολὺ ποιεῖται»; **Пения в описании собрания нет.** Подсчёт по всему файлу (68 глав, ~14 400 слов): ὕμνος — 1 раз (гл. 13, не в собрании); ψαλμός, ᾠδή, ᾄδω, μέλος — ни разу; εὐχαριστ- — 10; ἐπευφημέω — 3; Гл. 13, единственное ὕμνος: «ἐκείνῳ δὲ εὐχαρίστους ὄντας διὰ λόγου πομπὰς καὶ ὕμνους πέμπειν…»; там же «λόγῳ εὐχῆς καὶ εὐχαριστίας … ὅση δύναμις, αἰνοῦντες»; Гл. 67, объяснение дня: «ἐπειδὴ πρώτη ἐστὶν ἡμέρα, ἐν ᾗ ὁ θεὸς … κόσμον ἐποίησε, καὶ Ἰησοῦς Χριστὸς … τῇ αὐτῇ ἡμέρᾳ ἐκ νεκρῶν ἀνέστη»; Гл. 1: обращение к Антонину Пию с сыновьями, сенату и народу Рима; автор: «Ἰουστῖνος Πρίσκου τοῦ Βακχείου, τῶν ἀπὸ Φλαουΐας Νέας πόλεως τῆς Συρίας Παλαιστίνης»; Гл. 46: внутренний якорь датировки — «πρὸ ἐτῶν ἑκατὸν πεκτήκοντα [sic] γεγεννῆσθαι τὸν Χριστὸν λέγειν ἡμᾶς ἐπὶ Κυρηνίου»; гл. 34 — та же перепись при Квиринии; Все греческие цитаты в досье сверены с файлом программой (24 фрагмента, совпадение дословное)
+- Supports: Гл. 67, собрание в день солнца: «τῇ τοῦ ἡλίου λεγομένῃ ἡμέρᾳ … ἐπὶ τὸ αὐτὸ συνέλευσις γίνεται, καὶ τὰ ἀπομνημονεύματα τῶν ἀποστόλων ἢ τὰ συγγράμματα τῶν προφητῶν ἀναγινώσκεται, μέχρις ἐγχωρεῖ»; затем проповедь предстоятеля, «ἔπειτα ἀνιστάμεθα κοινῇ πάντες καὶ εὐχὰς πέμπομεν», приношение, молитва и благодарение предстоятеля, «καὶ ὁ λαὸς ἐπευφημεῖ λέγων τὸ Ἀμήν», раздача и посылание отсутствующим, добровольный сбор; Гл. 67, оговорка: «ὁ προεστὼς εὐχὰς ὁμοίως καὶ εὐχαριστίας, ὅση δύναμις αὐτῷ, ἀναπέμπει» — **по мере силы своей**; Гл. 65: при крещении предстоятель «αἶνον καὶ δόξαν τῷ πατρὶ τῶν ὅλων … ἀναπέμπει καὶ εὐχαριστίαν … ἐπὶ πολὺ ποιεῖται»; **Пение в описании собрания не названо; форма исполнения ответа «Аминь» неизвестна.** Подсчёт по всему файлу (68 глав, ~14 400 слов): ὕμνος — 1 раз (гл. 13, не в собрании); ψαλμός, ᾠδή, ᾄδω, μέλος — ни разу; εὐχαριστ- — 10; ἐπευφημέω — 3; Гл. 13, единственное ὕμνος: «ἐκείνῳ δὲ εὐχαρίστους ὄντας διὰ λόγου πομπὰς καὶ ὕμνους πέμπειν…»; там же «λόγῳ εὐχῆς καὶ εὐχαριστίας … ὅση δύναμις, αἰνοῦντες»; Гл. 67, объяснение дня: «ἐπειδὴ πρώτη ἐστὶν ἡμέρα, ἐν ᾗ ὁ θεὸς … κόσμον ἐποίησε, καὶ Ἰησοῦς Χριστὸς … τῇ αὐτῇ ἡμέρᾳ ἐκ νεκρῶν ἀνέστη»; Гл. 1: обращение к Антонину Пию с сыновьями, сенату и народу Рима; автор: «Ἰουστῖνος Πρίσκου τοῦ Βακχείου, τῶν ἀπὸ Φλαουΐας Νέας πόλεως τῆς Συρίας Παλαιστίνης»; Гл. 46: внутренний якорь датировки — «πρὸ ἐτῶν ἑκατὸν πεκτήκοντα [sic] γεγεννῆσθαι τὸν Χριστὸν λέγειν ἡμᾶς ἐπὶ Κυρηνίου»; гл. 34 — та же перепись при Квиринии; Все греческие цитаты в досье сверены с файлом программой (24 фрагмента, совпадение дословное)
 - Limits / caveats: Издание — Раушен, Florilegium Patristicum: учебная серия, не критическое издание (не Маркович, не PG 6). В тексте по меньшей мере две явные опечатки: «πεκτήκοντα» вместо πεντήκοντα (гл. 46) и «Φιλισόφῳ» вместо φιλοσόφῳ (гл. 1). Подсчёт слов сделан по этому файлу: если издание что-то сокращало, счёт неполон (по объёму текст цел — 68 глав, ~14 400 слов).
 
 ## SRC-PHOS-SERIES-JUSTIN-DATE-ECW — Early Christian Writings (Питер Кёрби), страница о Юстине Мученике — датировка 1 Апологии: 150–160 гг., надёжность датировки 5/5; Антонин Пий правил 138–161; внутренняя привязка — гл. 46 (150 лет от Рождества при Квиринии)
@@ -1455,7 +1456,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: RIGHTS_HOLD
-- Supports: Заголовок и выходные данные: «1786. Christian Hymn with Musical Notation. 29·6 × 5 cm. Late third century. Plate I»; **Дата с двумя якорями:** «is contained on the verso of a strip from an account of corn, mentioning several Oxyrhynchite villages and dating apparently from the first half of the third century, though later than the Constitutio Antoniniana, since some of the persons named are Aurelii» (значит, документ на лицевой стороне — после 212 г.); «The character of both scripts appears to point to a date in the latter part of the third century rather than the early decades of the fourth»; **Нотация на строке 1 почти утрачена:** «Only slight vestiges of the musical notation are visible above this line»; **Состояние текста по первым издателям:** «only its conclusion is preserved, and that very imperfectly, four lines out of the five being disfigured by large initial lacunae»; «The original extent of the hymn cannot be gauged from the recto»; **Метр:** «purely quantitative and uninfluenced by accent … the rhythm was apparently anapaestic and may be analysed as a series of dimeters, either acatalectic, catalectic, or brachycatalectic»; двойное ἀμήν в конце строки 5 — «extra metrum»; **Строй:** «These all occur in the Diatonic Hypolydian key of Alypius»; «As for the mode, there can be little doubt that it is the Hypophrygian or Iastian, as in the Epitaph of Seikilos and the Hymn to Nemesis of Mesomedes»; **Чтение строки 2:** «πρυτανηω: the word is somewhat unexpected and the mark of length on the second syllable is a difficulty, but this may possibly be connected with the fact that the η has been corrected from ν» — против τὰν ἠῶ у Cosgrove 2011; **Строка 3:** «Perhaps καὶ] ποταμῶν (sc. πηγαί, or something similar) … but the uncertainties are too many for a convincing restoration» — первоиздание не восстанавливает того, что восстанавливает Cosgrove; **Строка 5:** «the scanty vestiges well suit μόνῳ, but δ[ωτ]ῆ[ρι] is highly doubtful»; «In the preceding lacuna the musical notes indicate a loss of seven syllables»; **Литургическая параллель от первых издателей** (к строке 5): одиннадцатая молитва греческой утрени, Εὐχολόγιον τὸ μέγα — «ὅτι σε αἰνοῦσι πᾶσαι αἱ Δυνάμεις τῶν οὐρανῶν καὶ σοὶ τὴν δόξαν ἀναπέμπομεν τῷ Πατρὶ καὶ τῷ Υἱῷ καὶ τῷ ἁγίῳ Πνεύματι νῦν καὶ ἀεὶ …»; «A transcription in modern notation has been kindly supplied by Professor H. Stuart Jones» — транскрипция в современной нотации выполнена в самом издании 1922 г.; Формулировка статуса: «by far the most ancient piece of Church music extant, and may be placed among the earliest written relics of Christianity»
+- Supports: Заголовок и выходные данные: «1786. Christian Hymn with Musical Notation. 29·6 × 5 cm. Late third century. Plate I»; **Дата с двумя якорями:** «is contained on the verso of a strip from an account of corn, mentioning several Oxyrhynchite villages and dating apparently from the first half of the third century, though later than the Constitutio Antoniniana, since some of the persons named are Aurelii» (значит, документ на лицевой стороне — после 212 г.); «The character of both scripts appears to point to a date in the latter part of the third century rather than the early decades of the fourth»; **Нотация на строке 1 почти утрачена:** «Only slight vestiges of the musical notation are visible above this line»; **Состояние текста по первым издателям:** «only its conclusion is preserved, and that very imperfectly, four lines out of the five being disfigured by large initial lacunae»; «The original extent of the hymn cannot be gauged from the recto»; **Метр:** «purely quantitative and uninfluenced by accent … the rhythm was apparently anapaestic and may be analysed as a series of dimeters, either acatalectic, catalectic, or brachycatalectic»; двойное ἀμήν в конце строки 5 — «extra metrum»; **Строй:** «These all occur in the Diatonic Hypolydian key of Alypius»; «As for the mode, there can be little doubt that it is the Hypophrygian or Iastian, as in the Epitaph of Seikilos and the Hymn to Nemesis of Mesomedes»; **Чтение строки 2:** «πρυτανηω: the word is somewhat unexpected and the mark of length on the second syllable is a difficulty, but this may possibly be connected with the fact that the η has been corrected from ν» — против τὰν ἠῶ у Cosgrove 2011; **Строка 3:** «Perhaps καὶ] ποταμῶν (sc. πηγαί, or something similar) … but the uncertainties are too many for a convincing restoration» — первоиздание не восстанавливает того, что восстанавливает Cosgrove; **Строка 5:** «the scanty vestiges well suit μόνῳ, but δ[ωτ]ῆ[ρι] is highly doubtful»; «In the preceding lacuna the musical notes indicate a loss of seven syllables»; **Литургическая параллель от первых издателей** (к строке 5): одиннадцатая молитва греческой утрени, Εὐχολόγιον τὸ μέγα — «ὅτι σε αἰνοῦσι πᾶσαι αἱ Δυνάμεις τῶν οὐρανῶν καὶ σοὶ τὴν δόξαν ἀναπέμπομεν τῷ Πατρὶ καὶ τῷ Υἱῷ καὶ τῷ ἁγίῳ Πνεύματι νῦν καὶ ἀεὶ …»; «A transcription in modern notation has been kindly supplied by Professor H. Stuart Jones» — транскрипция в современной нотации выполнена в самом издании 1922 г.; Формулировка статуса: «by far the most ancient piece of Church music extant, and may be placed among the earliest written relics of Christianity»; Предисловие тома XV, цифровая страница 11 PDF Commons: №1786 и №1793 приобретены Гренфеллом покупкой в Оксиринхе зимой 1919–1920 гг. (индексированный текст скана; совпадает с текстом превью Biblia). Дата первоначального обнаружения не установлена.
 - Limits / caveats: Прочитан OCR-текст скана (tesseract, grc+eng), а не напечатанная страница: английский читается уверенно, греческий с искажениями, строка музыкальных знаков не распознана вовсе — восемь уверенно читаемых нот я по этой выдаче перечислить не могу. Расхождения с Cosgrove 2011 записаны по двум изданиям, а не по папирусу. Пластина I (P. Oxy. 15 pl. I) не видена.
 
 ## SRC-PHOS-OXY-TRANSCRIPTION-BRANNAN — Rick Brannan, «P.Oxy. 1786» в проекте Stuff Early Christians Read — транскрипция папируса по Grenfell & Hunt 1922, с. 23, с разметкой лакун (recto: строки 1–3)
@@ -1481,8 +1482,8 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: RIGHTS_HOLD
-- Supports: **Дата издания шире первоиздания:** шапка № 59 — «Third-fourth century AD»; комментарий — «written around the end of the third century AD on the verso of a list of grain deliveries from the first half of the century».; **Описание фрагмента:** «It is oriented at right angles to the recto text, using the height of the original sheet to accommodate lines whose length, approximately 30 cm., is exceptional even for a music manuscript. The right-hand margin is preserved. The left half of the first three lines is lost, but **the fourth line is complete save for one letter. From the beginning of the fifth line only the notation remains. This was the last line of the hymn, as is shown by a gap after the final word equivalent to about eight syllables**».; **Строй и ритмические знаки:** «The notation is Hypolydian … and the rhythmical symbols macron (diseme), leimma + macron, stigme, hyphen, and colon».; **Строка 2, аппарат текста:** «2 **πρυτανήω or ]υ ταν ηω** Hunt (1922), 24 f., [οὐ] τὰν δειλὰν ο]ὐ τὰν ἠώ Reinach (1922), 13, **οὐ νύκτα μ-, ο]ὐ τὰν ἠῶ West**». Издание печатает `]υ ταν ηω`.; **Довод от папируса:** «the double false quantity is highly suspect (especially in view of Synesius' correctly scanned πρύτανις). **The articulation ]ο ταν ηω is also favoured by the spacing between these letter-groups in the papyrus, which is lexical spacing, not syllabic**».; **Конец гимна и лакуна строки 5:** «**In line 5, above the initial lacuna in the text, there are musical notes corresponding to three anapaests** … Of the supplements proposed, only Pighi's αἶνος **[ἀεὶ καὶ δόξα θεῷ]** fits the rhythmic pattern presupposed by the notation».; **Спор о нотах:** аппарат нотации — расхождения Ханта (1922), Вагнера (1924), Пёльманна (1970), Уиннингтон-Инграма (1955) и Уэста, например «4 **0 West, C Hunt (1922)**, 24»; «**fi Z O O pap.** explained as fi Z O O by Winnington-Ingram (1955), 81»; «5 Q Wagner (1924), 203, 5Q Pöhlmann (1970), 106, 5 O Hunt (1922), 24».; **История изучения:** Виламовиц — анапесты, параллель у Месомеда; Крёнерт — близость к Синесию; Вагнер с помощью Ханта перепроверил чтения 1922 г.; Веллес выводил гимн из иудейской или сирийской гимнографии; Уиннингтон-Инграм (1955) — против Веллеса.; **Итог о происхождении:** «M. L. West has shown that **the text and the melody too can be fully accounted for from Hellenic models**. He has recollated the papyrus for the present edition».; **Метрика:** «One extraordinary feature is the appearance in two places of acephalic anapaestic metra, marked by a diseme leimma (2 σιγάτω, 3 ὑμνούντων). Another is the scansion of πατέρα χ᾿ υἱὸν χ᾿ ἅγιον πνεῦμα (4) as four anapaests, **Procrustean prosody imposed on the poet by the need to use the doxological formula**».; **Мелодия против ударения:** «Neither restoration yields a proper correspondence of melody and accent, though there are clear examples of divergence elsewhere in the hymn: 3 ποταμῶν, πᾶσαι (if not παγαί), ἡμῶν, 4 ἅγιον, ἀμήν, 5 ἀγαθῶν, ἀμήν».; **Начало строки 1 — современный центон:** «The same holds good for **E. Pöhlmann's anapaestic cento** for the lost beginning: [Σὲ πάτερ κόσμων, πάτερ αἰώνων] μέλπωμεν ὁμοῦ» (параллель: Clemens Alex. Paed. 3.101.3, ст. 59).; **Строка 3:** «The alternative supplement **ἐ[κ]λειπ[όντων] ῥ[ιπαὶ πνοιῶν, πηγαὶ] ποταμῶν** avoids this unattractive shift, while incorporating the cessation of the winds as a further characteristic element of the cosmic stillness topos»; в аппарате: «**πᾶσαι pap.**, παγαὶ Reinach (1922), 12».
-- Limits / caveats: Читан OCR-текст скана (ABBYY FineReader 11) из открытой коллекции Internet Archive, а не печатная страница: английский читается уверенно, греческий и строка нот — с искажениями, местами нечитаемо. Восемь знаков нотации я по этой выдаче перечислить не могу. Сверять цитату с печатной страницей не мог. Папирус не виден.
+- Supports: **Дата издания шире первоиздания:** шапка № 59 — «Third-fourth century AD»; комментарий — «written around the end of the third century AD on the verso of a list of grain deliveries from the first half of the century».; **Описание фрагмента:** «It is oriented at right angles to the recto text, using the height of the original sheet to accommodate lines whose length, approximately 30 cm., is exceptional even for a music manuscript. The right-hand margin is preserved. The left half of the first three lines is lost, but **the fourth line is complete save for one letter. From the beginning of the fifth line only the notation remains. This was the last line of the hymn, as is shown by a gap after the final word equivalent to about eight syllables**».; **Строй и ритмические знаки:** «The notation is Hypolydian … and the rhythmical symbols macron (diseme), leimma + macron, stigme, hyphen, and colon».; **Строка 2, аппарат текста:** «2 **πρυτανήω or ]υ ταν ηω** Hunt (1922), 24 f., [οὐ] τὰν δειλὰν ο]ὐ τὰν ἠώ Reinach (1922), 13, **οὐ νύκτα μ-, ο]ὐ τὰν ἠῶ West**». Издание печатает `]υ ταν ηω`.; **Довод от папируса:** «the double false quantity is highly suspect (especially in view of Synesius' correctly scanned πρύτανις). **The articulation ]ο ταν ηω is also favoured by the spacing between these letter-groups in the papyrus, which is lexical spacing, not syllabic**».; **Конец гимна и лакуна строки 5:** «**In line 5, above the initial lacuna in the text, there are musical notes corresponding to three anapaests** … Of the supplements proposed, only Pighi's αἶνος **[ἀεὶ καὶ δόξα θεῷ]** fits the rhythmic pattern presupposed by the notation».; **Спор о нотах:** аппарат нотации — расхождения Ханта (1922), Вагнера (1924), Пёльманна (1970), Уиннингтон-Инграма (1955) и Уэста, например «4 **0 West, C Hunt (1922)**, 24»; «**fi Z O O pap.** explained as fi Z O O by Winnington-Ingram (1955), 81»; «5 Q Wagner (1924), 203, 5Q Pöhlmann (1970), 106, 5 O Hunt (1922), 24».; **История изучения:** Виламовиц — анапесты, параллель у Месомеда; Крёнерт — близость к Синесию; Вагнер с помощью Ханта перепроверил чтения 1922 г.; Веллес выводил гимн из иудейской или сирийской гимнографии; Уиннингтон-Инграм (1955) — против Веллеса.; **Итог о происхождении:** «M. L. West has shown that **the text and the melody too can be fully accounted for from Hellenic models**. He has recollated the papyrus for the present edition».; **Метрика:** «One extraordinary feature is the appearance in two places of acephalic anapaestic metra, marked by a diseme leimma (2 σιγάτω, 3 ὑμνούντων). Another is the scansion of πατέρα χ᾿ υἱὸν χ᾿ ἅγιον πνεῦμα (4) as four anapaests, **Procrustean prosody imposed on the poet by the need to use the doxological formula**».; **Мелодия против ударения:** «Neither restoration yields a proper correspondence of melody and accent, though there are clear examples of divergence elsewhere in the hymn: 3 ποταμῶν, πᾶσαι (if not παγαί), ἡμῶν, 4 ἅγιον, ἀμήν, 5 ἀγαθῶν, ἀμήν».; **Начало строки 1 — современный центон:** «The same holds good for **E. Pöhlmann's anapaestic cento** for the lost beginning: [Σὲ πάτερ κόσμων, πάτερ αἰώνων] μέλπωμεν ὁμοῦ» (параллель: Clemens Alex. Paed. 3.101.3, ст. 59).; **Строка 3:** «The alternative supplement **ἐ[κ]λειπ[όντων] ῥ[ιπαὶ πνοιῶν, πηγαὶ] ποταμῶν** avoids this unattractive shift, while incorporating the cessation of the winds as a further characteristic element of the cosmic stillness topos»; в аппарате: «**πᾶσαι pap.**, παγαὶ Reinach (1922), 12».; W10 (2026-12-15): визуально просмотрена репродукция с. 191, №59 в G. Athanasopoulos, Scoring Sounds: the Visual Representation of Music in Cross-Cultural Perspective (University of Edinburgh, PhD, 2013), с. 53, Fig. 7, цифровая страница 54: https://era.ed.ac.uk/server/api/core/bitstreams/cb417de0-659b-45fd-b736-0824ceb49e42/content#page=54 . Слева знаки, справа современная транскрипция. Подпись рисунка ошибочно называет 1782; заголовок издания явно 1786. В финальном двойном ἀμήν видны четыре группы по 3+3+2+2 нот.
+- Limits / caveats: Первоначальное чтение с. 190–194 было по OCR скана. W10: визуально проверена репродукция с. 191 (Athanasopoulos 2013, рис. 7), не оригинальные печатные страницы 190, 192–194 и не аппарат целиком. Извлечённый фрагмент строки 5 согласуется с West 1992, с. 53, и Hagel 2016, с. 138; знаки всего папируса не коллированы. Репродукция и издательская нотация не очищены для копирования.
 
 ## SRC-PHOS-OXY-WIKIVERSITY-1000-SONGS — Страница «1000 Songs/Oxyrhynchus hymn fragment» на Викиверситете — текст гимна с делением на «Sung» (певшееся) и «Spoken» (произносившееся) и с центоном Пёльманна в строке 1
 
@@ -2275,3 +2276,587 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - HOLDs: ARCHIVE_HOLD, EVIDENCE_HOLD, RIGHTS_HOLD
 - Supports: IA item record описывает *Tomus Secundus*, Jenae: Mauke, 1842–1843; Google Books ID `sgFNAQAAMAAJ` указывает Band 2, Mauke, 1843 и открывает viewer PA564, а второй ID `HxoaAAAAYAAJ` каталогизирован как *Opera*, Volume 2, 1843, исходный экземпляр Harvard. IA `page_numbers` связывает leafNum 574 с p. 564; HathiTrust seq. 570 подписан `p.564`, и полнотекстовый просмотрщик возвращает встроенный скан. Google Books ID X6YwAAAAYAAJ identifies Opera, Band 2, 1843, original from Harvard University, digitized 18 November 2008; its PA564 viewer exposes signed image URLs for the target and neighboring pages. Independence from Harvard ID HxoaAAAAYAAJ is not established.
 - Limits / caveats: Google Books page-specific viewer для `sgFNAQAAMAAJ`, PA564, выдал подписанный image URL для целевой страницы и ссылки на PA563/PA565; прямой запрос изображения вернул HTTP 500. BookReaderImages для IA `..._0574.jp2` также вернул HTTP 500. Новый Google Books viewer query `HxoaAAAAYAAJ`, PA564, не загрузился (HTTP 500), а поиск IA metadata mirror для этого ID вернул пустой объект. Ранее проверенные IA IIIF/BookReader-маршруты не дали изображения. HathiTrust image object в ответе fetcher-а заменён на `Base64-Image-Removed`; печатный номер p. 564 и греческий текст не просмотрены визуально. HathiTrust `cgi/imgsrv/image` requests for `chi.56009280`, seq. 570, at `size=10000` and `size=1500` also returned HTTP 500. KBR/Belgica — каталоговый рекорд комплекта 1842–1846, не скан p. 564. Заглавный лист и права на файл изображения не проверены. Google Play Books readers for sgFNAQAAMAAJ and HxoaAAAAYAAJ at PA564 return extracted OCR/text only. Their footers disagree (`Page 564 of 642` versus `Page 566 of 642`); these are reader counters, not proof of the printed p. 564. No raster or visual reading was obtained; evidence/archive/rights holds remain. Direct PA564 image requests for X6YwAAAAYAAJ through books.google.de and books.googleusercontent.com returned HTTP 500. The separate HathiTrust cgi/imgsrv/download/pdf probe for Chicago seq. 570 returned “Failed to fetch page.” An image-search result for this ID was an unrelated music-book cover and was excluded. No p. 564 raster or reading was obtained; all holds remain. HathiTrust `cgi/imgsrv/image` for Chicago seq. 570 with `res=0` returned HTTP 500.
+
+<!-- Records present only in the #680 snapshot are retained below. -->
+
+## SRC-PHOS-SERIES-TERTULLIAN-APOL-39 — Tertullianus, Apologeticum 39.16–19 (Becker 1952/61, цифровая транскрипция Ulrich Harsch)
+
+- URL: https://www.tertullian.org/latin/apologeticum_becker.htm
+- Source role/type: Чтение латинского текста 39.16–19; редакция идентифицирована по индексу Tertullian Project.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: На агапе участникам предлагается петь Богу из Священного Писания либо от собственного дарования.
+- Limits / caveats: Не установлен текст гимна, импровизационный характер, мелодия или воскресный евхаристический чин. Современная транскрипция: не объявлять quote-safe без отдельной проверки редакции и прав.
+
+## SRC-PHOS-SERIES-TERTULLIAN-AD-UXOREM-II8 — Tertullianus, Ad uxorem II.8.7–8 (C. Munier, SC 273, 1980, цифровой текст)
+
+- URL: https://www.tertullian.org/latin/ad_uxorem_2.htm
+- Source role/type: Прочитан контекст II.8.6–9, редакция идентифицирована по индексу Tertullian Project.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Христианские супруги вместе молятся и побуждают друг друга петь Господу псалмы и гимны.
+- Limits / caveats: Описание идеала брака; не устанавливает точный репертуар, мелодию, литургический порядок или обязательный антифон. Современная транскрипция: не объявлять quote-safe без отдельной проверки редакции и прав.
+
+## SRC-PHOS-SERIES-TERTULLIAN-DE-ORATIONE-27 — Tertullianus, De oratione 27.1; 28.4 (The Latin Library)
+
+- URL: https://www.thelatinlibrary.com/tertullian/tertullian.oratione.shtml
+- Source role/type: Прочитаны главы 26–28; редакция цифрового текста пока не установлена.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Аллилуйя и псалмы с ответом присутствующих на окончания; молитва среди псалмов и гимнов.
+- Limits / caveats: Не установлен способ исполнения ответа, конкретные псалмы, день и место; сверить Diercks 1956 / Evans 1953. Современная транскрипция: не объявлять quote-safe без отдельной проверки редакции и прав.
+
+## SRC-PHOS-OXY-WEST-1992 — M. L. West, Analecta Musica, V. The Christian Hymn from Oxyrhynchus: Greek Musik or Syriac? ZPE 92 (1992), pp. 47–54
+
+- URL: https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1992/092pdf/092001.pdf
+- Source role/type: Научная статья; электронный PDF издательского архива
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: С. 47–54: Уэст обосновывает греческие музыкальные и литературные параллели вместо необходимого сирийского происхождения.; С. 53: осмотрена страница с сопоставлениями нотных фраз гимна, Berlin Paean и P. Oslo 1413. Это редакторские транскрипции, не фотография папируса.; W10: с. 53, нижний левый нотный пример, непосредственно просмотрен: финальное двойное ἀμήν имеет 10 нот в четырёх группах 3+3+2+2; тот же мелодический контур виден у Hagel 2016, с. 138.; W11: West 1992, с. 48, абзац 1 и прим. 91: над конечными гласными πατέρα и πνεῦμα стоят ноты с дисемой, после πνεῦμα — пауза с дисемой. По Уэсту, пауза метрически должна занимать четыре временные единицы, а записанная двухъединичная пауза привела к смещению помет arsis (по Winnington-Ingram 1955, с. 81). С. 51, прим. 104: паузы в начале и конце анапестических тактов имеют греческую параллель в P.Oxy. 3704 verso. С. 48: Уэст объясняет сохранение анапестического размера при использовании тринитарной формулы письменными стяжениями и ритмическими знаками.
+- Limits / caveats: Визуально проверены с. 53–54 (PDF индексы 54–55). Нотный пример финала сравнен с Hagel 2016 и репродукцией DAGM 59; это согласие редакций, не независимые рукописи. Аргумент Уэста не исключает всякое влияние иных традиций. Права на печатные примеры не установлены. W11: с. 48 и прим. 91 прочитаны по текстовому слою; запрошенный снимок этой страницы не загрузился. Визуально повторно проверена с. 53, не вся нотация строки 4. Winnington-Ingram 1955 непосредственно не прочитан; поправка длительности не является прочтением новых чернил.
+
+## SRC-PHOS-OXY-BARKER-2013 — Don Barker, review of C. H. Cosgrove, The Classical Review 63.1 (2013), pp. 95–97, DOI 10.1017/S0009840X12002521
+
+- URL: https://researchers.mq.edu.au/en/publications/an-ancient-christian-hymn-with-musical-notation-papyrus-oxyrhynch/
+- Source role/type: Академическая рецензия; библиографическая запись Macquarie University и доступный текст рецензии
+- Evidence class: B1
+- Access state: FULL_OBJECT_VERIFIED
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: С. 96: Баркера беспокоит неразрешённый вопрос, одной или разными руками выполнены текст и музыкальные знаки; сам он склоняется к двум рукам.; С. 97: по пересказу Баркера Косгроув предполагает, что сохранившаяся запись — копия, и критикует исключительно евхаристическую локализацию Вольбергса.; С. 97: Баркер ставит вопрос о недостаточной самостоятельной палеографической проверке датировки Косгроувом.
+- Limits / caveats: Рецензия прочитана по текстовой копии https://www.academia.edu/52597866/Book_review_An_ancient_Christian_hymn_with_musical_notation_papyrus_oxyrhynchus_1786_text_and_commentary ; запись университета подтверждает страницы и DOI. Это вторичный пересказ главы 6, не прямое чтение монографии и не самостоятельная экспертиза папируса. Copyright Cambridge UP 2013, лицензия не указана.
+
+## SRC-PHOS-OXY-HAGEL-2016 — Stefan Hagel, ‘Leading Notes’ in Ancient Near Eastern and Greek Music and Their Relation to Instrument Design, Studien zur Musikarchäologie X (2016), p. 138
+
+- URL: https://homepage.univie.ac.at/stefan.hagel/litoa/Hagel2016a.pdf
+- Source role/type: Научная статья, электронный авторский PDF; прочитан контекст на с. 137–139, скриншот с. 138 недоступен
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PERMISSION_REQUIRED
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: С. 138, DAGM 59: Hagel сопоставляет два сходных окончания в строках 2 и 5 и обозначает их Hypolydian.; Автор предполагает исполнение с лирой; это его историко-музыкальная гипотеза, не зафиксированный папирусом инструментарий.; W10: непосредственно просмотрен рисунок на печатной с. 138 (PDF индекс 7). В строке 5 знаки C O Z | Z I Z | O Φ | C Φ (C — лунарная сигма), 10 нот в четырёх слоговых группах. Современная транскрипция автора в данном регистре E–F♯–G | G–A–G | F♯–D | E–D. Последняя пара C–Φ опускается на целый тон; это не утверждение об абсолютной древней высоте.
+- Limits / caveats: Рисунок с. 138 визуально прочитан W10; до этого был доступен только текст. Нотная расшифровка редакторская, не собственная колляция с папирусом. Издательская страница содержит all rights reserved; рисунок, современную партитуру и её редакторские дополнения не копировать без разрешения. Исследовательские наблюдения над древним материалом не являются выпуском нотного издания.
+
+## SRC-PHOS-OXY-OXFORD-RECITAL — Ancient Music at Oxford, A Recital of Reconstructed and Reimagined Ancient Greek Music, programme notes, Trinitarian Hymn POxy. 1786
+
+- URL: https://ancientmusicoxford.site.ox.ac.uk/programme-notes
+- Source role/type: Официальная программа современного исполнения, прочитана 2026-12-15
+- Evidence class: A2
+- Access state: FULL_OBJECT_VERIFIED
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Организаторы прямо обозначают дополнения Стефана Хагеля и сопровождение хора на кифаре.; Памятник датируется концом III или возможным началом IV века в программе.
+- Limits / caveats: Первичное свидетельство только о современной программе, не о древнем звучании. Запись концерта не прослушана, партитура не приобретена, права не очищены.
+
+## SRC-PHOS-OXY-KAISIN-2019 — Mathilde Kaisin, Les papyrus littéraires grecs avec notations musicales provenant d’Oxyrhynque, mémoire de master, Université de Liège (2018–2019), pp. 60–65, 73, 83–84
+
+- URL: https://orbi.uliege.be/bitstream/2268/291934/1/M.%20Kaisin-TFE%20papyrus%20musicaux-%20Matheo.pdf
+- Source role/type: Магистерское исследование по папирологии; доступен текст PDF и точные печатные страницы, не визуальная сверка изображений
+- Evidence class: C
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: С. 61–62, 73: Кезен допускает одну руку текста и музыкальных знаков, в том числе из-за похожего начертания Φ; различная форма ε сама по себе не доказывает разные руки.; С. 63–65: выделены мелизматические участки, в том числе четыре ἀμήν; сообщается о кадансовом сочетании CΦ, дисеме над ρα слова πατέρα и leimma после πνεῦμα, а также о возможном сдвиге ритмической разметки от πᾶσαι в строке 4.; С. 84: приведены результаты подсчётов Косгроува (41% мелизмов и 65% соответствия Pitch Height Rule); знаменатель и методика в оригинальной книге ещё не проверены.
+- Limits / caveats: Контекстуальный исследовательский источник, не критическое издание и не самостоятельная основа quote-safe. Снимки страниц не загрузились. Таблица нотных знаков и графика ритмических знаков в извлечённом представлении могут быть искажены; не выдавать извлечённые буквы за проверенные знаки папируса. Авторская статистика Косгроува известна через Кезен, а не перепроверена. Права на графику не очищены.
+
+## SRC-EUSEBIUS-HE-GRC-II17 — Eusebius, Historia ecclesiastica II.17.9,13,21–23, Greek text, BKV Université de Fribourg
+
+- URL: https://bkv.unifr.ch/en/works/cpg-3495/compare/kklisiastik-stora/34/the-church-history-of-eusebius
+- Source role/type: Греческий текст с параллельным английским переводом; доступен индексированный контекст главы.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: II.17.21–22: Евсевий сопоставляет описанные Филоном обычаи с современными ему христианскими бдениями; ἀκροτελεύτια — окончания гимнов, которые остальные поют вместе (συνεξηχοῦσιν), слушая одного ведущего.
+- Limits / caveats: Редакция греческого цифрового текста и критический аппарат не проверены; вывод по индексированным параграфам. Не свидетельство апостольской практики.
+
+## SRC-EUSEBIUS-HE-GRC-V28 — Eusebius, Historia ecclesiastica V.28.4–6, Greek text (Bibleox; parallel Verbum)
+
+- URL: https://bibleox.com/grc/grc/w/1%CE%95%CE%9A%CE%9A%CE%9B%CE%97%CE%A3%CE%99%CE%91%CE%A3%CE%A4%CE%99%CE%9A%CE%97%CE%A3_%CE%99%CE%A3%CE%A4%CE%9F%CE%A1%CE%99%CE%91%CE%A3-5/
+- Source role/type: Индексированный греческий текст и контекст полемики против Артемона.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: V.28.5: ψαλμοί и ᾠδαί, написанные верующими, прославляют Христа как Бога. Автор цитируемого сочинения не назван.
+- Limits / caveats: Редакция не установлена; не прочитан аппарат. Дополнительный локатор https://legeverbum.com/en/r/greek-patristic/eusebius5/28 . Не выводить конкретное богослужение или названия гимнов.
+
+## SRC-EUSEBIUS-HE-GRC-VII30 — Eusebius, Historia ecclesiastica VII.30.10, Dindorf 4:336, Sophia Scriptura
+
+- URL: https://www.sophiascriptura.com/fathers/eusebius-historia/7-30-1/
+- Source role/type: Индексированный греческий текст цитируемого соборного письма.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: VII.30.10: прекращение псалмов, обращённых к Иисусу Христу, под предлогом их новизны; обвинение в организации пения женщин в честь самого Павла в церкви на Пасху.
+- Limits / caveats: Это обвинительный документ, цитируемый Евсевием, не нейтральное описание. Издание Dindorf обозначено сайтом; печатный лист не проверен.
+
+## SRC-EUSEBIUS-HE-GRC-VII24 — Eusebius, Historia ecclesiastica VII.24.4, Greek text, BKV Université de Fribourg
+
+- URL: https://bkv.unifr.ch/fr/works/cpg-3495/compare/kklisiastik-stora/217/the-church-history-of-eusebius
+- Source role/type: Индексированный греческий текст и контекст книги Дионисия О обетованиях.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: VII.24.4: Дионисий хвалит Непоса за веру, труд, занятие Писанием и πολλὴ ψαλμῳδία, которой братья радуются доныне.
+- Limits / caveats: Фраза не устанавливает, что Непос именно сочинил новый небиблейский текст; ни одного произведения не названо. Редакция и аппарат не проверены.
+
+## SRC-PHOS-PHILO-ROYSE-2009 — James R. Royse (with Adam Kamesar), The Works of Philo, Cambridge Companion to Philo (2009), p. 52
+
+- URL: https://www.cambridge.org/core/books/abs/cambridge-companion-to-philo/works-of-philo/DE1D7F0DC7CB82615E9F3B56D07A7100
+- Source role/type: Научный справочник; библиография издателя и индексированный текст страницы 52 копии.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Royse в 2009 характеризует признание авторства Филона и иудейского характера группы как научный консенсус, аргументируя рукописями, языком и стилем; историчность группы и степень идеализации остаются дискуссионными.
+- Limits / caveats: Страница прочитана по индексированному фрагменту https://www.academia.edu/96723506/The_Cambridge_Companion_to_Philo_Cambridge_University_Press . Монография целиком не прочитана; позиция датирована 2009 г.
+
+## SRC-PHOS-PHILO-TAYLOR-2003 — Joan E. Taylor, Jewish Women Philosophers of First-Century Alexandria: Philo’s ‘Therapeutae’ Reconsidered (Oxford, 2003), publisher abstracts
+
+- URL: https://academic.oup.com/book/6221
+- Source role/type: Издательская аннотация книги и глав, не полный текст.
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Исследование помещает группу в контекст иудейской философии Александрии I века, различает терапевтов и ессеев; подчёркивает риторический характер описания и особую роль женщин.
+- Limits / caveats: Читались только аннотации книги и главы Identity: The Name ‘Therapeutae’ and the Essenes https://academic.oup.com/book/6221/chapter-abstract/149844495 . Не приписывать автору выводы непрочитанных глав.
+
+### SRC-PHOS-BASIL-DSS-GRC — Basil, De Spiritu Sancto 29.73 — Greek text, Catholic Library, parallel English; Sophia Scriptura
+
+- URL: https://catholiclibrary.org/library/view?chunk.id=00000102&docId=%2FSynchronized-EN%2FBasilofCaesarea.DeSpirituSancto.en.html
+- Source role/type: Индексированный греческий текст с параллельным английским переводом
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Василий сообщает о неизвестном авторе светильничного благодарения и древней формуле народа: αἰνοῦμεν Πατέρα καὶ Υἱὸν καὶ ἅγιον Πνεῦμα Θεοῦ.; Следующее предложение упоминает гимн Афиногена как дополнительное свидетельство; тождество двух песнопений не установлено.
+- Limits: Прямое открытие Catholic Library не удалось; фрагмент доступен в индексированном тексте и подтверждается https://www.sophiascriptura.com/fathers/basil-spiritu-sancto/27-65/ . Не проверены критический аппарат и точная редакция; не доказано существование полного текста современного гимна в IV веке.
+
+### SRC-PHOS-BASIL-LETTER207-GRC — Basil, Epistula 207.3, Ad clericos Neocaesarienses (traditionally 375) — Greek and NPNF
+
+- URL: https://falsafa.ai/works/basil-of-caesarea-letters-31f35e/207-letter-207/original/
+- Source role/type: Индексированный греческий текст, сопоставлен с NPNF
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Ночное собрание для молитвы и исповедания, разделение на две группы, попеременная псалмодия (ἀντιψάλλουσιν ἀλλήλοις), затем ведущий и отвечающие, молитвы между псалмами, общий покаянный псалом на рассвете.; Василий защищает эти обычаи от критиков, ссылаясь на практики церквей других областей.
+- Limits: Сопоставление с https://www.newadvent.org/fathers/3202207.htm ; редакции греческого текста и аппарат не проверены. Универсальность — аргумент Василия в полемическом письме, не независимая перепись церквей. Мелодия и число певцов не известны. W24: непосредственно прочитан NPNF §3; https://romanletters.org/letters/basil_caesarea/207/ открыта как английская параллель (не независимый греческий свидетель), её метаданные c.369 расходятся с традиционной датой 375. Не решать датировку по этим метаданным.
+
+### SRC-PHOS-BASIL-HOM-PS1-GRC — Basil, Homilia in Psalmum primum, PG 29, 212–213 — Greek text and parallel English
+
+- URL: https://catholiclibrary.org/library/view?chunk.id=00000003&docId=Fathers-Synchronized-EN%2FBasilius_Caesariensis__Homiliae_super_Psalmos.en.html
+- Source role/type: Индексированный текст гомилии, параллельный перевод
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Мелодия помогает принять и запомнить содержание Писания; образ лекарства с мёдом. Василий говорит о пении псалмов дома и на площади и о его миротворческом, нравственном и общинном значении.
+- Limits: Сопоставлено с https://www.mignereadingroom.org/PG/29/in_psalmum_1/ и https://legeverbum.com/en/r/greek-patristic/pt-basil-psalmos/1 ; прямое открытие не удалось, не сверена печатная колонка или аппарат. Это богословская аргументация автора, не доказательство конкретного музыкального стиля. W24: ранее недоступный Catholic Library открыт; цифровая разметка PG 29:212–213 подтверждает контекст. Сверка печатных колонок остаётся открытой. Не переносить альтернативную маркировку PG 29:418 из Sophia Scriptura. Пение дома и перенос псаломских речений на площадь не доказывают определённую форму публичного исполнения.
+
+### SRC-PHOS-BL-PAP2037B-CATALOG — British Library, Papyrus 2037 B = P.Lond.Lit. 244; TM 65200; LDAB 6442, official catalogue
+
+- URL: https://searcharchives.bl.uk/catalog/040-002105404
+- Source role/type: Официальная каталожная запись фонда, индексированное описание части B
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Часть B — фрагмент вечернего гимна, конец VII — начало VIII века по каталогу; две фрагментарные строки, утрачены все поля, на обороте остатки протокола.; Номера: P.Lond.Lit. 244, TM 65200, LDAB 6442; Milne 1927 №244, Van Haelst 1976 №942, Tripolitis 1970, pp. 189–196.
+- Limits: Официальный каталог доступен в индексированном описании, прямое открытие записи не удалось; https://searcharchives.bl.uk/?q=040-002105404&sort=hierarchy подтверждает описание и недоступность изображений. Сам фрагмент не прочитан; это не полный шестистрочный текст. Датировка расходится с VI–VII вв. во вторичной литературе; не выдавать датировку каталога за собственную палеографическую экспертизу.
+
+### SRC-PHOS-HYMNARC-LAMPLIGHT — Chris Fenner, Lamplighting Hymn, Hymnology Archive (2018; rev. 2025-11-06), Fig. 1
+
+- URL: https://www.hymnologyarchive.com/lamplighting-hymn
+- Source role/type: Индексированный обзор и указатель фотографии
+- Evidence class: C · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Fig. 1 подписан как фрагмент Φῶς ἱλαρόν, British Library Papyrus 2037; фотография размещена с разрешения библиотеки. В обзоре дана более ранняя датировка VI–VII вв.; Библиографическая ссылка на A. Tripolitis, Vigiliae Christianae 24 (1970), pp. 189–196.
+- Limits: Фотография не осмотрена; разрешение владельца сайта не передаётся нашему проекту. Не использовать изображение в публичном продукте без отдельного разрешения. Обзор не является первичным свидетельством; сравнивать датировку с официальной записью BL.
+
+### SRC-PHOS-TRIPOLITIS-1970 — Antonia Tripolitis, Phos Hilaron: Ancient Hymn and Modern Enigma, Vigiliae Christianae 24.3 (1970), pp. 189–196
+
+- URL: https://doi.org/10.1163/157007270X00038
+- Source role/type: Научная статья; доступный OCR текстовой копии, с. 189–191
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: С. 189: Милн 1927, №244 (2037B), описал фрагмент двух строк; Сикутрис в Deutsche Literatur-Zeitung 49 (1928), col. 1508, идентифицировал гимн, но не дал реконструкции. Т. C. Skeat сверил для Триполитис спорные чтения.; С. 189–190: напечатан восстановленный текст с квадратными скобками, затем варианты чтений иных свидетелей; полный текст не является дипломатической транскрипцией папируса.
+- Limits: Прочитана выборка OCR https://www.scribd.com/document/744611508/Tripolitis-Phos-hilaron-Ancient-Hymn-and-Modern-Enigma-1970 ; греческие знаки OCR сильно искажены, снимок печатной страницы не проверен. Не цитировать OCR как дипломатический текст. Дата VI–VII в. передаёт Милна, не отменяет позднейшую датировку BL. Права на статью и фото не очищены.
+
+### SRC-PHOS-PINAKES-MS-WITNESSES — IRHT/CNRS Pinakes, Liturgica, Hymni, notices oeuvre 7303; Dumbarton Oaks MS 3 and Marciana gr. I.49
+
+- URL: https://pinakes.irht.cnrs.fr/notices/oeuvre/7303/
+- Source role/type: Официальный научный каталог рукописей, точные листы
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Dumbarton Oaks MS 3, 84v, около 1084 г.: заглавие ὕμνος λυχνικὸς ὁ κατὰ συνήθειαν, incipit Φῶς ἱλαρὸν ἁγίας δόξης, desinit διὸ ὁ κόσμος σὲ δοξάζει; указано издание Christ–Paranikas 1871, с. 40.; Marciana gr. I.49 (coll. 1213), 241v, XI век: Hymnus Phôs Hilaron.
+- Limits: Каталог прочитан; факсимиле листов не просмотрены, полный текст не коллирован. Инципит и десинит не удостоверяют отсутствие лакун или разночтений. Не отождествлять Marciana gr. I.49 с Marcianus 59 у Tripolitis без проверки сигнатур.
+
+### SRC-PHOS-DOAKS-MS3-CATALOG — Dumbarton Oaks, Psalter and New Testament, MS 3, official collection catalogue
+
+- URL: https://museum.doaks.org/objects-1/info/27038?page=35&query=Portfolios+%3D+%223671%22+and+Creation_Place2+%3D+%22Middle+Byzantine%22&sort=52
+- Source role/type: Официальная запись учреждения-хранителя
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Рукопись датируется 1084 г. по пасхальным таблицам; каталог указывает цифровое факсимиле.
+- Limits: Путь к факсимиле https://www.doaks.org/resources/manuscripts-in-the-byzantine-collection/psalter-and-new-testament не открылся в текущей сессии. Лист 84v не осмотрен. Права на фотографии отдельно.
+
+### SRC-PHOS-SINAI863-MATEOS-LOCATOR — J. Mateos, Un Horologion inédit de Saint-Sabas. Le Codex sinaïtique grec 863 (IXe siècle), Studi e testi 233 (1964), pp. 47–76 — bibliographic locator
+
+- URL: https://pinakes.irht.cnrs.fr/notices/bibliographie/V4RE8CF3/
+- Source role/type: Библиографическая запись Pinakes; сопоставлена с научной статьёй о найденной тетради
+- Evidence class: B1 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Sinai gr. 863, IX в., издан Матеосом в 1964 г.; исследование о найденной тетради отмечает важность издания для текста Φῶς ἱλαρόν.
+- Limits: Издание 47–76 не получено; статья Un fascicolo ritrovato dell’horologion Sinai gr. 863 доступна фрагментом https://www.academia.edu/2045507/Un_fascicolo_ritrovato_dell_horologion_Sinai_gr_863 ; Taft указывает pp. 56, 70–74 (https://azbyka.ru/otechnik/konfessii/liturgicheskij-leksikon/163). Не утверждать, что весь гимн на конкретном листе, до чтения издания. LOCATOR к изданию, не к листу гимна.
+
+### SRC-PHOS-PARPULOV-2010-PSALTERS — Georgi R. Parpulov, Psalters and Personal Piety in Byzantium, The Old Testament in Byzantium (2010), pp. 77–105, esp. 101–103
+
+- URL: https://www.academia.edu/1489609/Psalters_and_Personal_Piety_in_Byzantium
+- Source role/type: Научное описание состава рукописей
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: С. 101: Sinai gr. 30, ff. 396r–v: вечерний гимн с инципитом Φῶς ἱλαρόν, после песни Симеона и перед утренним гимном.; В том же описании Dumbarton Oaks MS 3 датирован 1083 г.; музей указывает около 1084 г.
+- Limits: Проверен текст описания, не снимки листов. Инципит и границы не дают полного текста и разночтений.
+
+### SRC-PHOS-LOC-SINAI30 — Library of Congress, Greek Manuscripts 30. Psalter
+
+- URL: https://www.loc.gov/item/0027107735A-ms/
+- Source role/type: Официальная каталожная запись цифровой коллекции микрофильмов
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Индексированная запись подтверждает существование цифрового объекта Sinai gr. 30.
+- Limits: Прямое открытие LOC не удалось; зеркало https://loc.getarchive.net/media/greek-manuscripts-30-psalter-e06b6e содержит кадр без проверенного номера листа. Не считать целевые листы прочитанными; права отдельно.
+
+### SRC-PHOS-PINAKES-SINAI30 — Pinakes, Sinai gr. 30, notice 58405
+
+- URL: https://pinakes-dev.irht.cnrs.fr/notices/cote/58405/
+- Source role/type: Индексированная запись научного каталога
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Псалтирь IX века, ff. 56–403v по записи; Kamil 30.
+- Limits: Прямое открытие записи не удалось; точные листы гимна установлены по Parpulov 2010, не по этому каталогу.
+
+### SRC-PHOS-PARENTI-2009-SINAI863 — Stefano Parenti, Un fascicolo ritrovato dell’horologion Sinai gr. 863 (IX secolo), OCP 75 (2009), 343–358
+
+- URL: https://www.academia.edu/2045507/Un_fascicolo_ritrovato_dell_horologion_Sinai_gr_863
+- Source role/type: Научная статья, релевантные фрагменты
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Основной кодекс отнесён к первой половине IX века; издание Mateos 1964 значимо для истории текста гимна.
+- Limits: Не заменяет чтение Mateos pp. 56, 70–74 и целевых листов. Новая тетрадь не удостоверяет полноту вечернего гимна.
+
+### SRC-PHOS-PARPULOV-2023-HOROLOGION — Georgi Parpulov, A New Fragment from the Horologion of Mar Saba, The Byzantine Review 5 (2023), pp. 1–7
+
+- URL: https://doi.org/10.17879/byzrev-2023-5160
+- Source role/type: Научная статья, текстовая публикация
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Дополнительная тетрадь Sinai New Finds Greek MF 33 отнесена к Sinai gr. 863 по кодикологии и почерку.
+- Limits: Текст статьи доступен также https://www.academia.edu/108811028/A_New_Fragment_from_the_Horologion_of_Mar_Saba . Не утверждать наличие нового текста вечернего гимна; снимки не коллированы.
+
+### SRC-PHOS-PAP2037B-PHOTO — British Library Papyrus 2037 B, photograph reproduced by Chris Fenner, Hymnology Archive, fig. 1
+
+- URL: https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1532023070575-CET5G8YYIXVXGLMIFY7W/PhosHilaron-BL.jpg
+- Source role/type: Опубликованная фотография фрагмента, визуально осмотрена
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Две повреждённые строки, утраченные края; во второй различима последовательность, соответствующая словам ἰδόντες φῶς ἑσπερινόν (без утверждения сохранности всех букв).
+- Limits: Фото осмотрено, не оригинал; точные границы лакун и букв требуют сопоставления с Tripolitis. Подпись https://www.hymnologyarchive.com/lamplighting-hymn указывает разрешение библиотеки для этой публикации, не для GB. Не копировать в Product.
+
+### SRC-PHOS-USSHER-1647-PRINT — James Ussher, De Romanae Ecclesiae symbolo apostolico vetere (London 1647), pp. 43–44, composite reproduction
+
+- URL: https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1532023471775-3KI0FYXYII0A05G3URSL/PhosHilaron-RmEcc1647.jpg
+- Source role/type: Визуально осмотренная репродукция греческого текста и латинского перевода
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Напечатан связный вечерний гимн с латинским переводом; в латинском тексте Spiritum Dei и sanctis vocibus.; На полях обозначены варианты; издание не заменяет проверку рукописей.
+- Limits: Осмотрен композит Hymnology Archive, не вся книга. Заявление об абсолютном первенстве печати требует самостоятельной проверки. Wikimedia Commons содержит отдельный скан издания с Public Domain Mark; право на конкретный композит не установлено.
+
+### SRC-PHOS-ROUTH-1846-TRANSCRIPTION — Martin Joseph Routh, Reliquiae sacrae, 2nd ed., vol. 3 (1846), p. 515, digital transcription via Sophia Scriptura
+
+- URL: https://www.sophiascriptura.com/fathers/hymnus-vespertinus/1/
+- Source role/type: Цифровая транскрипция, AI-assisted presentation; предварительный свидетель
+- Evidence class: C · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Цифровая греческая строка имеет τοῦ ἡλίου δύσιν, Πνεῦμα Θεοῦ, Ἄξιος εἶ, φωναῖς ὁσίαις в отличие от принятого текста §5.
+- Limits: Сайт прямо указывает генеративное происхождение перевода и отсутствие аппарата. Примечание на сайте не вполне согласуется с собственной транскрипцией фразы о закате. Печатный оригинал p. 515 не прочитан; не аттестовать чтения как точный текст Раута, не выводить дату вариантов.
+
+### SRC-PHOS-ROUTH-1846-PRINT-OCR — M. J. Routh, Reliquiae sacrae, editio altera, vol. III (Oxford, 1846), pp. 515–520, OCR of University of Toronto digitization
+
+- URL: https://www.scribd.com/document/67132984/Routh-Reliquiae-sacrae-sive-auctorum-fere-jam-perditorum-secundi-tertiique-saeculi-post-Christum-natum-quae-supersunt-1846-Volume-3
+- Source role/type: Историческое печатное издание, прочитанный текстовый слой, не визуальная страница
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: С. 515: латинский перевод содержит Spiritum Dei, Dignus es, sanctis vocibus; заголовок датирует сочинение II или III веком.; С. 516–517: цитируется Thomas Smith, Miscellanea (1686), p. 151; отрицается атрибуция Софронию и различаются вечерний гимн, вечерний псалом и молитва в Апостольских постановлениях.; С. 517–519: Роут основывает включение гимна на Василии и предполагает, что гимн не позднее Афиногена; это аргумент редактора, а не независимая рукописная датировка.
+- Limits: Латинский OCR читаем, греческий сильно повреждён. Не считать точные греческие варианты, страницу или аппарат визуально коллированными. Два дополнительных экземпляра локализованы https://play.google.com/store/books/details?id=D2kXAAAAIAAJ и https://play.google.com/store/books/details?id=w_cUAAAAQAAJ ; доступ к p. 515 через Google Books не получен. Исторический печатный текст не равнозначен рукописи; права на конкретное цифровое представление отдельно.
+
+### SRC-PHOS-SMOTHERS-1929 — Edgar R. Smothers, Φῶς ἱλαρόν, Recherches de Science Religieuse 19 (1929), pp. 266–283
+
+- URL: https://fr.scribd.com/document/744611610/Smothers-Phos-hilaron-RSR-19-1929-p266-283
+- Source role/type: Историческая научная статья с критическим аппаратом, текстовый слой
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: В разделе I автор оспаривает первенство Ussher и приводит Pelargus 1594 (тетрадь N, последний лист verso и далее) и Allatius 1645, pp. 179–181.; Раздел II сопоставляет текст Pitra, Christ и парижские Часословы; Paris grec 329, f. 55, XIII в., назван согласным с Pitra. Рукопись Paris grec 331 имеет неполную концовку по автору. Приведены варианты Bodleian и ватиканских свидетелей.
+- Limits: Прочитаны французский текст и фрагменты аппарата, греческий OCR повреждён; точные сигнатуры, страницы и варианты проверять по изображению. Библиографическая запись https://www.biblindex.org/en/work-editions/hymnus-lumen-hilare/recherches-de-science-religieuse-19 подтверждает издание; инициалы в записи отличаются от подписи самой статьи. Не считать все указанные рукописи самостоятельно прочитанными.
+
+### SRC-PHOS-PELARGUS-1594-CATALOG — Christophorus Pelargus, Enchiridion graecolatinum, Eichorn, 1594; bibliographic sale record, VD16 S 9307
+
+- URL: https://www.reiss-sohn.de/en/lots/9454-A187-175/
+- Source role/type: Каталожное описание исторического печатного экземпляра
+- Evidence class: C · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Книга 1594 года библиографически засвидетельствована; описание приводит формат и VD16 S 9307.
+- Limits: Не подтверждает непосредственно присутствие гимна. Локатор тетради N получен у Smothers, не из просмотренного экземпляра. Абсолютное первенство не установлено.
+
+### SRC-PHOS-ALLATIUS-1645-CATALOG — Leo Allatius, De templis Graecorum recentioribus ... nec non De Graecorum hodie quorundam opinationibus, Cologne, 1645
+
+- URL: https://www.nationaltrustcollections.org.uk/object/3093232
+- Source role/type: Каталог учреждения-хранителя исторического издания
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Подтверждает выход книги 1645 года; другие экземпляры локализованы в Onassis Library и Google Books.
+- Limits: Страницы 179–181 не прочитаны; p. 180 с цитатой гимна указана Smothers. Не путать с другим произведением Allatius 1648. https://library.onassis.org/en/collection-items/allatios-leon-de-templis-graecorum-recentioribus-ad-ioannem-morinum-de-narthece ; https://books.google.co.uk/books?id=uUysLFgjpzgC .
+
+### SRC-PHOS-PARIS329-PINAKES — IRHT/CNRS Pinakes, Paris, BNF, Grec 0329, diktyon 49901
+
+- URL: https://pinakes.irht.cnrs.fr/notices/cote/49901/
+- Source role/type: Научный каталог рукописи
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Рукопись содержит Horologium XIII в., ff. 1–116; каталог указывает Gallica microfilm.
+- Limits: Лист 55 гимна указан у Smothers, а не удостоверен этим каталогом; изображение не просмотрено.
+
+### SRC-PHOS-ATHANASIUS-MARCELLINUS-GRC — Athanasius of Alexandria, Epistula ad Marcellinum de interpretatione Psalmorum, traditional §§27–30; Via Patrum sections 14–16
+
+- URL: https://viapatrum.org/works/athanasius-epistula-marcellinum/16/
+- Source role/type: Двуязычный цифровой текст патристического сочинения, греческий контекст
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Греческий текст противопоставляет цель псалмодии простому благозвучию и описывает её связь с гармонией помыслов.; Автор призывает не переделывать слова Псалтири, а произносить и петь написанное. В §14 цифровой разбивки различает обычное чтение и протяжённое пение.
+- Limits: https://viapatrum.org/works/athanasius-epistula-marcellinum/14/ ; параллельный контекст https://catholiclibrary.org/library/view?chunk.id=00000025&docId=Fathers-Synchronized-EN%2FAthanasius_the_Great_of_Alexandria__Epistula_ad_Marcellinum_de_interpretatione_Psalmorum.en.html . Разбивка на 17 разделов на сайте отличается от традиционной. Критический аппарат и печатная страница не сверены. Не выводить из образного толкования инструментов универсальный запрет или разрешение; речь о псалмах, не обо всех внебиблейских гимнах. W24: открыт английский контекст PG 27:40–41, https://catholiclibrary.org/library/view?chunk.id=00000023&docId=Fathers-Synchronized-EN%2FAthanasius_the_Great_of_Alexandria__Epistula_ad_Marcellinum_de_interpretatione_Psalmorum.en.html , и PG 27:41–44 в ранее указанном chunk 25; содержание подтверждает имеющийся тезис. Не считать параллель самостоятельным рукописным свидетельством.
+
+### SRC-PHOS-AUGUSTINE-CONF-X33-LAT — Augustinus, Confessiones X.33.49–50, Latin CSEL text via Bibliothek der Kirchenväter, Fribourg
+
+- URL: https://bkv.unifr.ch/fr/works/cpl-251/compare/the-confessions-of-st-augustin-in-thirteen-books/178/aug-conf-csel
+- Source role/type: Латинский цифровой текст и параллельный перевод
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Августин признаёт пользу ясного, уместного пения священных слов, но осуждает в себе увлечение звучанием сильнее содержания.; Сдержанную псалмодию Афанасия он передаёт как услышанный рассказ, а не собственное наблюдение.
+- Limits: Сопоставлено с https://www.thelatinlibrary.com/augustine/conf10.shtml . Печатный аппарат не проверен. Августин описывает личную духовную борьбу, не устанавливает обязательный для всех темп, диапазон или стиль.
+
+### SRC-PHOS-PELARGUS-1594-EMORY — Emory University, Pitts Digital Image Archive, Enchiridion Græco Latinum, 1594, call number 1594Ench
+
+- URL: https://dia.pitts.emory.edu/book_details.cfm?ID=3583
+- Source role/type: Официальный каталог университетского экземпляра
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Издание 1594 г., греческий и латинский языки, без пагинации, 13 см; шифр 1594Ench.; Список https://dia.pitts.emory.edu/book_lists.cfm?ID=3583 содержит ровно два изображения Ornamental Title-Page Border.
+- Limits: Целевой лист тетради N не представлен в этом архиве изображений; полный экземпляр не прочитан. Не выводить первенство печати из каталога.
+
+### SRC-PHOS-CHRYSOSTOM-PS41-GRC — Ioannes Chrysostomus, Expositiones in Psalmos 41 (LXX; MT 42), PG 55, 155–167
+
+- URL: https://sophiascriptura.com/fathers/chrysostom-expositiones-psalmos/41-1/
+- Source role/type: Цифровой греческий текст, сопоставленный с параллельной публикацией
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: В начале толкования мелодия соединена с пророчеством ради усердного пения; автор напоминает об общем ответе собрания.; PG 55, 157: петь с разумением, чтобы слова не произносились при рассеянном уме; наставляет петь с семьёй до и после трапезы.; В конце толкования призывает сохранять припевы псалмов и упражняться в них дома.
+- Limits: Вторая часть https://sophiascriptura.com/fathers/chrysostom-expositiones-psalmos/41-5/ ; греческий OCR местами сильно повреждён. Параллельный греческий/английский текст PG 55, 157 https://catholiclibrary.org/library/view?chunk.id=00000253&docId=Fathers-Synchronized-EN%2FJohn_Chrysostom__Expositiones_in_Psalmos.en.html проверен; печатный лист и аппарат не сверены. Не превращать метафоры и пастырскую риторику в технические правила музыки.
+
+### SRC-PHOS-AMBROSE-AUXENTIUS34-LAT — Ambrosius, Sermo contra Auxentium de basilicis tradendis 34 (Ep. 75a.34), 386
+
+- URL: https://la.wikisource.org/wiki/Sermo_contra_Auxentium_de_basilicis_tradendis
+- Source role/type: Латинская цифровая транскрипция, издание не указано
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Амвросий отвечает на обвинение против его гимнов; говорит о ежедневном исповедании Троицы всем народом и возвещении Отца, Сына и Святого Духа в стихах.
+- Limits: Сопоставлено с латинской цитатой в PL 16, https://catholiclibrary.org/library/view?chunk.id=00001215&docId=Fathers-OR%2FPL.016.html и английским переводом https://www.tertullian.org/fathers/ambrose_letters_03_letters21_30.htm . Не выводить атрибуцию любого отдельного гимна или его мелодии из множественного числа hymnorum. Полемический контекст, критический аппарат не проверен.
+
+### SRC-PHOS-AUGUSTINE-CONF-IX7-LAT — Augustinus, Confessiones IX.7.15–16, CSEL, digital edition via Bibliothek der Kirchenväter
+
+- URL: https://bkv.unifr.ch/en/works/cpl-251/compare/the-confessions-of-st-augustin-in-thirteen-books/138/aug-conf-csel
+- Source role/type: Латинский текст и параллельный перевод
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: В контексте конфликта с Юстиной в Милане введено пение гимнов и псалмов по обычаю восточных областей для утешения народа; Августин описывает участие братьев и своей матери.; Автор сообщает о распространении практики за пределами Милана.
+- Limits: Не утверждает происхождение христианского пения вообще, не описывает точной мелодии или обязательного чередования двух хоров. Автобиографический ретроспективный рассказ; печатный аппарат не проверен.
+
+### SRC-PHOS-PAULINUS-VITA-AMBROSII13 — Paulinus Mediolanensis, Vita sancti Ambrosii 13, Latin digital text
+
+- URL: https://la.wikisource.org/wiki/Vita_Sancti_Ambrosii
+- Source role/type: Латинский цифровой текст жития
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Гл. 13 связывает начало празднования антифонов, гимнов и бдений в Милане с конфликтом вокруг базилики и сообщает о распространении обычая на Западе.
+- Limits: Более позднее житие; в прологе автор различает личные наблюдения и рассказы других. Не считать каждую деталь независимым свидетельством очевидца. Сверено с цитатой в Bailey 2012, прим. 17; критическое издание Pellegrino 1961, p. 68 не прочитано.
+
+### SRC-PHOS-BAILEY-2012-AMBROSIAN-CHANT — Terence Bailey, Ambrosian Mass chants before the Carolingian intervention, Plainsong & Medieval Music (2012)
+
+- URL: https://www.cambridge.org/core/journals/plainsong-and-medieval-music/article/abs/ambrosian-mass-chants-before-the-carolingian-intervention/437FC83764083BF10AC632BB55B410EB
+- Source role/type: Научная статья, аннотация и библиографические примечания
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Аннотация датирует древнейший сохранившийся Manuale началом XI в., древнейшую редакцию ординария временем после 1126, древнейший нотированный антифонарий серединой XII в.; Автор отмечает существенную переработку миланской литургии после франкского завоевания 774 г.; прим. 14–17 приводят Августина и Павлина.
+- Limits: Доступны аннотация и примечания, не весь текст. Даты конкретных книг не следует переносить на все нотные памятники амвросианских гимнов; поздняя фиксация не доказывает отсутствия раннего музыкального наследия.
+
+### SRC-JEROME-EPHESIOS-3-5-19-PL26 — Hieronymus, Commentarii in Epistolam ad Ephesios III.5.19, PL 26:528b–529a; digital Latin transcription
+
+- URL: https://sophiascriptura.com/fathers/jerome-commentarii-ephesios/3-5-16/
+- Source role/type: Первичный латинский комментарий, текст PL 26 в цифровой транскрипции
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: В §3.5.19 Иероним кратко различает псалом, гимн и духовную песнь; гимн определяет как прославление силы и величия Бога и Его дел; Призывает петь Господу умом/сердцем, а не театральным голосом; церковному певцу важны страх Божий, дела и знание Писания; «не голос певца, но слова, которые читаются»; Локатор PL 26:528b–529a, греческая лексема κακόφωνος в цифровом тексте повреждена и восстановлена редактором сайта
+- Limits: Цифровая страница включает Latin Migne PL 26 и машинный английский перевод Claude; цитировать латинский текст, не машинный перевод как научное издание. Критический аппарат и рукописные варианты не представлены. Иеронимова краткая экзегетическая классификация не является универсальной таксономией жанров.
+
+### SRC-JEROME-EPHESIOS-BNF-CATALOG — Bibliothèque nationale de France, notice d’autorité: Jérôme, Ad Ephesios, work date ca. 0388
+
+- URL: https://catalogue.bnf.fr/ark:/12148/cb144632676
+- Source role/type: Официальный авторитетный библиотечный каталог
+- Evidence class: A2 · Access: CATALOG_ONLY · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Каталог датирует сочинение приблизительно 388 годом и описывает его как комментарий к посланию Павла Ефесянам, основанный на Оригене
+- Limits: Каталог подтверждает библиографические сведения, но не содержание толкования и не точный год. Другие цифровые метаданные дают ca. 386; датировать точнее нельзя.
+
+### SRC-CASSIAN-INSTITUTES-II-CSEL17 — Ioannes Cassianus, De institutis coenobiorum II, CSEL 17 (M. Petschenig ed., Vienna, 1888), Latin text
+
+- URL: https://ancientlibrary.net/john-cassian-institutiones/2/
+- Source role/type: Цифровой латинский текст книги II из CSEL 17, с точными локаторами глав и параллельной справкой об издании
+- Evidence class: A2 · Access: FULL_OBJECT_VERIFIED · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: II.2: разные монастыри и области используют разное число псалмов; некоторые поют 20–30 с antiphonarum melodiis/modulationibus; II.4–6: египетский обычай — 12 псалмов на вечернем и ночном служении, затем два чтения; рассказ об ангельском установлении передан как монастырское предание; II.8: Кассиан противопоставляет обычай «этой области» — совместное Gloria Patri в конце псалма — восточному описанию: после псалма в молчании следует молитва; NPNF note 695 поясняет, что тринитарное славословие завершает всю псалмодию (antiphona); II.10–12: в каждый момент один брат поёт, остальные слушают в молчании; цикл из 12 псалмов распределяется между 2–4 братьями; псалмы разделяются на 2–3 части молитвами; 10 стихов с пониманием предпочтительнее целого псалма в смятённом уме; после общего служения монахи возвращаются в кельи к частной молитве; Справка цифрового издания датирует написание Institutes началом 420-х годов и сообщает, что труд был написан по просьбе Кастора, епископа Апта
+- Limits: Цифровая публикация сообщает, что латинский текст основан на CSEL 17 (Petschenig, 1888) и лицензирован CC BY-SA; критический аппарат не воспроизведён, а цифровая транскрипция в этой волне не сверялась построчно со сканом. Датировка началом 420-х дана справкой сайта, а не внутренней датировкой текста. Кассиан описывает египетский опыт и сравнивает его с практикой «в этой области»; это не универсальный порядок всех церквей. Термин antiphona в II.8 следует читать с оговоркой: NPNF note 695 толкует его как всю псалмодию богослужения, а не поздний отдельный антифон; это редакционная интерпретация перевода. Не смешивать antiphonarum melodiis из II.2 с конкретным египетским распорядком II.11–12. Ангельское происхождение числа 12 — переданное предание, не независимо проверяемое событие. II.12.3 сообщает о частной молитве в келье, но не о пении там.
+
+### SRC-AUGUSTINE-DE-MUSICA-VI-PL32 — Aurelius Augustinus, De musica, liber VI, PL 32; Latin text
+
+- URL: https://ancientlibrary.net/augustine-de-musica/6/
+- Source role/type: Первичный латинский философский диалог о ритме и числах
+- Evidence class: A2 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: VI.1.1: пять предшествующих книг о временных числах представлены как ступени от телесных ощущений к неизменной истине; VI.2–11: разбираются числовые отношения в звуке, восприятии, действии произносящего, памяти и суждении; временная ритмическая красота рассматривается в иерархии; VI.12–17: рассуждение переходит к вечным и неизменным числам/равенству и к их отношению к Богу
+- Limits: Доступен полный текст книги VI из шести; цифровой текст воспроизводит PL 32 (Migne, 1841), критический аппарат не сверен. Ресурс сообщает лицензию CC BY-NC-SA; применимость её условий к предполагаемому использованию не оценена, поэтому RIGHTS_HOLD сохраняется. Это философско-метрический трактат, не описание богослужебного пения, не нотный источник и не нормативное предписание о церковной музыке. Не выводить из него историческую практику, запрет/разрешение инструментов или конкретную мелодию.
+
+### SRC-CASSIAN-NPNF-II8-NOTE695 — John Cassian, Institutes II.8, NPNF II/11 (1894), translator's note 695 on antiphona
+
+- URL: https://ccel.org/ccel/schaff/npnf211/npnf211.iv.iii.ii.viii.html
+- Source role/type: Английский перевод и редакторское примечание к латинскому тексту
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Примечание 695 к De institutis II.8 поясняет, что antiphona в данном месте употреблено не в позднем узком смысле «антифон», а как обозначение всей псалмодии богослужения
+- Limits: Перевод и редакторское примечание серии NPNF II/11 (1894); это вторичная интерпретация термина, не самостоятельный первичный источник и не доказательство употребления antiphona в других текстах. Использовать только как экспликацию конкретного места II.8; права на цифровую копию не проверены.
+
+### SRC-IGNATIUS-EPHESIANS-LAKE-CCEL — Ignatius of Antioch, Epistula ad Ephesios IV.1–2, Greek text in Kirsopp Lake, The Apostolic Fathers, LCL 24 (1912), CCEL transcription
+
+- URL: https://www.ccel.org/l/lake/fathers/ignatius-ephesians.htm
+- Source role/type: Первичный греческий текст, цифровая транскрипция издания Kirsopp Lake
+- Evidence class: A2 · Access: FULL_OBJECT_VERIFIED · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: EVIDENCE_HOLD, RIGHTS_HOLD
+- Supports: IV.1: пресвитерий настроен к епископу, как струны к лире; Христос «поётся» в согласии и гармоничной любви общины; IV.2: верующим предлагается стать хором, согласным в единстве, и петь одним голосом Отцу через Иисуса Христа; В тексте присутствуют музыкальные термины χορὸς, σύμφωνοι, ὁμόνοια, ᾄδητε и φωνῇ μιᾷ
+- Limits: CCEL воспроизводит греческий текст Lake (1912), но в IV.2 видны ошибки цифровой транскрипции (например, γίνεθε и σύμωνοι); эту страницу нельзя использовать для точного цитирования или подсчёта словоформ без сверки с критическим изданием. Для нормализованного текста и обсуждения вариантов см. Kelhoffer, “Passing the Audition”, pp. 175–201. Критический аппарат на странице CCEL отсутствует; права на цифровую копию отдельно не проверены.
+
+### SRC-IGNATIUS-ROMANS-LAKE-CCEL — Ignatius of Antioch, Epistula ad Romanos II.2, Greek text in Kirsopp Lake, The Apostolic Fathers, LCL 24 (1912), CCEL transcription
+
+- URL: https://www.ccel.org/l/lake/fathers/ignatius-romans.htm
+- Source role/type: Первичный греческий текст, цифровая транскрипция издания Kirsopp Lake
+- Evidence class: A2 · Access: FULL_OBJECT_VERIFIED · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: II.2: Игнатий просит общину стать хором в любви и петь Отцу во Христе Иисусе; Пассаж соединяет χορὸς γενόμενοι с ᾄσητε и образами жертвенника и приношения
+- Limits: Цифровая страница воспроизводит греческий текст Lake (1912), но не критический аппарат. В порядке слов фразы «во Христе Иисусе» есть разночтения: Lake/CCEL даёт ἐν Χριστῷ Ἰησοῦ, а текст Kelhoffer — ἐν Ἰησοῦ Χριστῷ; аргумент о хоровом образе от этого не зависит. Права на цифровую копию отдельно не проверены.
+
+### SRC-WHY-WE-SING-KELHOFFER-CH7 — James A. Kelhoffer, “Passing the Audition: Mode and Harmony in Ignatius of Antioch’s Chorus (Eph. 4.2; Rom. 2.2),” in Why We Sing (Brill, e-book 2022 / print 2023), 175–201
+
+- URL: https://uu.diva-portal.org/smash/get/diva2%3A1735389/FULLTEXT01.pdf
+- Source role/type: Академическая глава в сборнике Brill, Vigiliae Christianae Supplements 177
+- Evidence class: B1 · Access: FULL_OBJECT_VERIFIED · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Глава 175–201 анализирует Ign. Eph. 4.2 и Rom. 2.2 как два связанных призыва образовать хор и петь в единстве; Автор рассматривает епископа как ведущего хора, а общину как хор; музыкальные термины истолковываются на фоне древнегреческих представлений о гармонии, диссонансе, ладах и интервалах; Разбирается неоднозначность οἱ κατ’ ἄνδρα: «каждый из вас» или «каждый мужчина»; автор предпочитает первый вариант, но обозначает решение как предварительное; Автор прямо оставляет за пределами исследования вопрос о том, какие лады и ноты музыканты фактически выбирали
+- Limits: Это современная академическая интерпретация риторического хорового образа, а не свидетельство реального состава хора, нотной записи, конкретной мелодии или фактического выбора лада в христианском собрании. Лицензия главы — CC BY-NC-ND 4.0; условия возможного использования для канала не оценены, поэтому RIGHTS_HOLD сохраняется. Библиографическая дата: DiVA record lists 2022; PDF copyright and print edition give 2023.
+
+### SRC-AUGUSTINE-ENARR-PS72-1 — Augustinus, Enarrationes in Psalmos 72.1 (LXX; MT 73), PL 36, digital Latin text
+
+- URL: https://ancientlibrary.net/augustine-enarrationes-in-psalmos-psalms-179/89/
+- Source role/type: Латинская цифровая транскрипция PL 36; прочитан контекст §1
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Августин определяет гимн посредством трёх составляющих: хвалы, Бога как её предмета и пения; Связывает пение хвалы с радостью и любовью к Прославляемому
+- Limits: Ресурс указывает Corpus Corporum, PL 36 (Migne, 1841), CC BY-NC-SA; применимость лицензии отдельно не проверена. Сопоставление https://www.tha.de/~harsch/Chronologia/Lspost04/Ambrosius/amb_hy00.html . Печатный оригинал и критический аппарат не сверены; не quote-safe по политике корпуса.
+
+### SRC-AUGUSTINE-ENARR-PS148 — Augustinus, Enarrationes in Psalmos 148, opening sermon and §17, PL 37, digital Latin text
+
+- URL: https://ancientlibrary.net/augustine-enarrationes-in-psalmos-psalms-80150/70/
+- Source role/type: Латинская цифровая транскрипция PL 37; прочитаны начало проповеди и §17
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: §17 повторяет трёхчастное определение гимна: пение, хвала и Бог как предмет хвалы; В начале проповеди Августин призывает к прославлению Бога не только голосом, но также совестью, жизнью и поступками
+- Limits: Ресурс указывает Corpus Corporum, PL 37 (Migne, 1841), CC BY-NC-SA, а в нижней части страницы также Perseus/CC BY-SA; происхождение и права конкретной цифровой транскрипции требуют уточнения. §17 сопоставлен с https://www.monumenta.ch/latein/a.php?apparat=&domain=&id=Augustinus%2C+Enarrationes+in+Psalmos%2C+148%2C++17&inframe=1&lang=0&nummer=&s=119309&sectio=17&string=&tabelle=Augustinus&target= . Печатный оригинал и критический аппарат не сверены; не quote-safe по политике корпуса. Образ хвалы жизнью не является свидетельством буквального домашнего пения.
+
+### SRC-CLEMENT-PAED-II4-STAEHLIN-DIGITAL — Clemens Alexandrinus, Paedagogus II.4.40–44, Stählin 1905, Greek digital transcription
+
+- URL: https://sophiascriptura.com/fathers/clement-paedagogus/2-4-40/
+- Source role/type: Греческая цифровая транскрипция; сопоставлена с ANF https://www.newadvent.org/fathers/02092.htm
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Аллегория инструментов Пс 150 и критика музыки пиршеств; II.4.43.3 допускает пение под кифару или лиру при трапезе; II.4.44: псалом назван духовной песнью
+- Limits: Английский перевод Sophia Scriptura машинный, не независимое свидетельство. Печатный аппарат не сверен, права не выяснены; не quote-safe. Контекст трапезы не тождествен литургическому собранию.
+
+### SRC-ORIGEN-CONTRA-CELSUM-VIII67-BKV — Origenes, Contra Celsum VIII.67, Bibliothek der Kirchenväter, Fribourg
+
+- URL: https://bkv.unifr.ch/fr/works/cpg-1476/compare/contra-celsum/629/origen-against-celsus
+- Source role/type: Греческий текст и английский перевод; прочитан §67
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Славословие Бога и Единородного Слова противопоставлено гимнам Гелиосу и Афине; Образ небесного хора
+- Limits: Печатная редакция и аппарат не сверены, права не выяснены; не quote-safe. Не описание реального хора или инструментария.
+
+### SRC-ORIGEN-HOM-PS80-II1-DYSINGER — Origenes, Homilia II in Psalmum LXXX, §1, Greek digital excerpt from Perrone et al. (2015)
+
+- URL: https://www.ldysinger.com/@texts/0250_origen/psalms/80_Psalm_80_Hom_2.htm
+- Source role/type: Греческий текст начала гомилии с английским переводом
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Люди и пророки уподобляются музыкальным инструментам Бога; Метафора передачи Божьего слова
+- Limits: Указано критическое издание 2015, начало §1 на с. 496–497; скан и аппарат не сверены. Не quote-safe. Метафора не решает вопрос литургических инструментов.
+
+### SRC-ORIGEN-PSALM-HOMILIES-PERRONE-2022 — Lorenzo Perrone, Origen’s New Homilies on the Psalms: An Assessment of Codex Monacensis Graecus 314, Oxford Handbook of Origen (2022), 562–576
+
+- URL: https://academic.oup.com/edited-volume/40575/chapter-abstract/348064859
+- Source role/type: Издательская аннотация академической главы
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Обнаружение в 2012 году 29 гомилий и их атрибуция Оригену после внешнего и внутреннего сопоставления
+- Limits: Прочитана только аннотация, не полная глава; не свидетельство конкретных чтений гомилии. Права не выяснены.
+
+### SRC-AUGUSTINE-ENARR-PS95-2 — Augustinus, Enarrationes in Psalmos 95.2 (LXX/Vulgate 95 = MT 96), Monumenta Latin text
+
+- URL: https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&inframe=1&lang=0&level=&links=&rumpfid=Augustinus%2C+Enarrationes+in+Psalmos%2C+095&tabelle=Augustinus&translation_links=1
+- Source role/type: Латинская цифровая транскрипция, прочитан §2
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Противопоставление плотского желания и любви Божией в истолковании новой песни; Прямая связь с Ин 13:34; образ новой песни сердца и созидания единства
+- Limits: Печатное издание и аппарат не сверены, права не выяснены; не quote-safe. Заголовок текущего текста IN PSALMUM XCV, соседний XCIV — навигация. Не брать английскую страницу New Advent 1801095.htm за параллель: там толкование LXX 94.
+
+### SRC-AUGUSTINE-ENARR-PS149-1-3 — Augustinus, Enarrationes in Psalmos 149.1–3, Monumenta Latin text
+
+- URL: https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&hilite_id=&id=&inframe=1&lang=1&level=3&links=&rumpfid=Augustinus%2C+Enarrationes+in+Psalmos%2C+149&satz=&string=&tabelle=Augustinus
+- Source role/type: Латинская цифровая транскрипция, сопоставлена с NPNF https://www.newadvent.org/fathers/1801149.htm
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Новая песнь связана с новым человеком, Новым Заветом, любовью, миром и единством; Обновление во Христе по благодати противопоставлено ветхости греха
+- Limits: Печатное издание и аппарат не сверены; права не выяснены; не quote-safe. Английская разбивка абзацев не гарантирует совпадения локаторов. Антираскольническая полемика и типология автора не заменяют историческую экзегезу псалма.
+
+### SRC-AQUINAS-ST-IIII-Q91-A2-NE — Thomas Aquinas, Summa Theologiae II-II q.91 a.2, English Dominican translation (1920), New Advent
+
+- URL: https://www.newadvent.org/summa/3091.htm
+- Source role/type: Английский перевод, цифровая публикация; прочитаны a.2, obj.4 и ad4, основной ответ
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Аквинат обосновывает пользу вокального пения для благочестия; отдельно возражает против некоторых инструментов, привлекая Аристотеля и типологию ВЗ
+- Limits: Текст английского перевода, не сверенный с латинским изданием и печатными страницами. Онлайн-редакция указывает copyright 2017; права не выяснены. Не всеобщая перепись практики XIII века; не quote-safe.
+
+### SRC-LAODICEA-CANONS-15-17-59-NPNF — Synod of Laodicea, canons 15, 17, 59, Henry Percival, NPNF II.14 (1900), New Advent
+
+- URL: https://www.newadvent.org/fathers/3806.htm
+- Source role/type: Цифровой английский перевод соборных правил
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Правило 15 ограничивает церковное пение каноническими певцами; правило 17 предусматривает чтения между псалмами; правило 59 ограничивает частные псалмы и неканонические книги
+- Limits: Прочитаны указанные правила и вводная справка, не греческий критический текст и не печатные страницы. Точная дата собора спорна; текст нормы не доказывает повсеместное исполнение. Права не выяснены.
+
+### SRC-LAODICEA-CANON15-HEFELE-NPNF — Hefele, note to Laodicea canon XV, NPNF II.14, Wikisource
+
+- URL: https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_1/Synod_of_Laodicea/Canons/Canon_XV
+- Source role/type: Исторический комментарий в цифровом воспроизведении NPNF
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Гефеле сопоставляет толкования Биния, Ван Эспена, Неандера и Бингема; предпочитает ограничение ведущих, а не всего участия мирян
+- Limits: Это позднейшее толкование правила, не его буквальный текст. Привлечённые Гефеле свидетельства Василия и Златоуста здесь отдельно не коллированы. Скан страницы и условия переиспользования не сверены.
+
+### SRC-LAODICEA-CANON59-HEFELE-NPNF — Hefele, note to Laodicea canon LIX, NPNF II.14, Wikisource
+
+- URL: https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/Additional_Canons_1/Synod_of_Laodicea/Canons/Canon_LIX
+- Source role/type: Исторический комментарий в цифровом воспроизведении NPNF
+- Evidence class: B1 · Access: PARTIAL_OBJECT · Locator: EXACT_LOCATOR_VERIFIED · Rights: RIGHTS_UNKNOWN · Publication: REFERENCE · HOLDs: RIGHTS_HOLD
+- Supports: Гефеле со ссылкой на Люфта толкует запрет частных псалмов как ограничение неутверждённых церковных гимнов
+- Limits: Историческая интерпретация, не буквальная формула канона и не доказательство допустимости всякого внебиблейского гимна. Примеры рецепции и печатные страницы отдельно не сверены; права не выяснены.

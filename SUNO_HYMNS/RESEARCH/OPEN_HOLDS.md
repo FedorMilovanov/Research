@@ -17,8 +17,8 @@
 |---|---|---|
 | `ARCHIVE_HOLD` | 33 | 31 |
 | `LOCATOR_HOLD` | 31 | 15 |
-| `EVIDENCE_HOLD` | 13 | 14 |
-| `RIGHTS_HOLD` | 160 | 43 |
+| `EVIDENCE_HOLD` | 14 | 14 |
+| `RIGHTS_HOLD` | 224 | 45 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -264,6 +264,8 @@
 
 - `SRC-HB-1938-PRINT` — Psalmen en Gezangen voor den Eeredienst (Hervormde Bundel, 1938) — printed object<br>
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-IGNATIUS-EPHESIANS-LAKE-CCEL` — Ignatius of Antioch, Epistula ad Ephesios IV.1–2, Greek text in Kirsopp Lake, The Apostolic Fathers, LCL 24 (1912), CCEL transcription<br>
+  доступ: `FULL_OBJECT_VERIFIED`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)<br>
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-SERIES-JUSTIN-ACTA-SANCTORUM-1675` — Acta Sanctorum, Aprilis tomus II (Antwerp, 1675), candidate print source for comparison with the project PDF<br>
@@ -347,6 +349,8 @@
 - `SRC-L-HERT-I-1673-34` — I. Hert-sterckte in Jehova, Op 1 Sam. 30:6 — critical-edition item 34<br>
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-L-SCHEPSELEN-51` — Schepselen niet en Jesus al — critical-edition item 51<br>
+  доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
+- `SRC-PHOS-OXY-HAGEL-2016` — Stefan Hagel, ‘Leading Notes’ in Ancient Near Eastern and Greek Music and Their Relation to Instrument Design, Studien zur Musikarchäologie X (2016), p. 138<br>
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-PHOS-SHOEMAKER-2008-KOLLYRIDIANS` — Stephen J. Shoemaker, «Epiphanius of Salamis, the Kollyridians, and the Early Dormition Narratives: The Cult of the Virgin in the Fourth Century», Journal of Early Christian Studies 16.3 (2008): 371–401, DOI 10.1353/earl.0.0185 — аннотация прочитана, полный текст за пейволлом<br>
   доступ: `LINK_ONLY`, права: `PERMISSION_REQUIRED`
