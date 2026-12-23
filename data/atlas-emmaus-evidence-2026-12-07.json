@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "authorityId": "ATLAS-EMMAUS-EVIDENCE-2026-12-07",
+  "status": "CANDIDATE_EVIDENCE_PACKET_NOT_CORPUS_AUTHORITY",
+  "placeId": "emmaus",
+  "dossierOwner": "БИБЛЕЙСКИЙ АТЛАС/GEO-DOSSIER-emmaus.md",
+  "authorityNote": "This file is a candidate evidence packet prepared in an isolated Arena branch. It is NOT a corpus authority, NOT a second source of truth for place ID 'emmaus', and it does not override GEO-DOSSIER-emmaus.md or БИБЛЕЙСКИЙ АТЛАС/00_CURRENT_AUTHORITY_2026-08-02.md. Merge/acceptance is an owner decision.",
+  "anchors": {
+    "researchHistoricalAnchor": "a6a6d2fb055557e3d0c4ada0ceffd55bed95b0c2",
+    "productHistoricalAnchor": "e522af445ec4b6ca684ed920853a364c346ada03",
+    "auditRepoHistoricalAnchor": "9ac5110d8c525382d8100fcec819f5090391e227",
+    "productReadAtHead": "e522af445ec4b6ca684ed920853a364c346ada03"
+  },
+  "claims": [
+    {
+      "id": "EMM-TXT-01",
+      "kind": "TEXTUAL_CRITICISM",
+      "statementRu": "Лк 24:13 содержит развилку ἑξήκοντα / ἑκατὸν ἑξήκοντα. Чтение «60» поддержано P75, A, B, D, L, W, Δ, Ψ, 070, f1, f13, византийской группой, it, vg, syr c/s/p/h, cop sa/bo, eth, slav, Августином. Чтение «160» поддержано א (Sinaiticus), N, K, Θ, Π, 079, 0211, рядом минускул, vg(mss), syr(pal), arm, geo и Иеронимом.",
+      "verificationState": "CONFIRMED_AGAINST_TWO_INDEPENDENT_APPARATUS_DERIVATIONS",
+      "evidenceClass": "B1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "COARSE_LOCATOR_ONLY",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "locators": [
+        "UBS4 / NA27 apparatus ad Luc 24:13 (witness lists as reproduced by two independent secondary derivations; critical edition itself not re-collated in this session)",
+        "Codex Sinaiticus (01), Luke 24:13: σταδιους εκατον εξηκοντα",
+        "Codex Vaticanus (B03), Luke 24:13: σταδιους εξηκοντα",
+        "Codex Bezae (D05), Luke 24:13: σταδιους εξηκοντα"
+      ],
+      "residualHold": "LOCATOR_HOLD",
+      "nextStepRu": "Сверить список свидетелей по печатному аппарату NA28/UBS5 или ECM Lucam и по цифровым изображениям P75, א, B в институциональных коллекциях (Vatican DIGIVATLIB, codexsinaiticus.org)."
+    },
+    {
+      "id": "EMM-TXT-02",
+      "kind": "TEXTUAL_CRITICISM_NEW",
+      "statementRu": "Заметка на поле у Лк 24:13 существует в ДВУХ рукописях и в РАЗНЫХ видах: (1) минускул 194 — «One should read 'one hundred and sixty', because this is what is in the exact texts, and in the confirmation of the truth by Origen»; (2) минускул 34 — ТА ЖЕ заметка, НО БЕЗ ИМЕНИ ОРИГЕНА. Греческий 194: «ἑκατὸν ἑξήκοντα λεκτέον· οὕτω γὰρ τὰ ἀκριβῆ περιέχουσι, καὶ ἡ τῆς Ὠρ. ἀλήθ. βεβαίωσις». Проверено прочитанным объектом (emmaus-nicopolis.org, FAQ 6, англ.), а не сниппетом.",
+      "verificationState": "PRIMARY_OBJECT_READ_FOR_ATTRIBUTION_SCOPE",
+      "evidenceClass": "C",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "locators": [
+        "Minuscule 194, marginal note ad Luc 24:13 — text and translation read in full at emmaus-nicopolis.org, FAQ 6 (English)",
+        "Minuscule 34 — same note WITHOUT the name of Origen, stated at the same place",
+        "Lagrange, Commentaire de l'Evangile de Luc (Paris 1921) p. 617; Meistermann, Guide de la Terre Sainte (1923) p. 14 — attributed the correction to Origen, cited there",
+        "Origen's commentary on Luke — LOST; stated explicitly at the same source"
+      ],
+      "residualHold": "EVIDENCE_HOLD",
+      "nextStepRu": "Закрыть в пользу (а) можно только найдя у самого Оригена место о числе стадиев Лк 24:13. Комментарий на Луку утрачен; остаются цитаты у позднейших авторов и латинские переводы. Без такого места (б) остаётся более экономным объяснением, а (а) — недоказанной.",
+      "whyItMattersRu": "Прежде: «единственный путь удревнить чтение 160 на столетие». В прежней форме неверно. Заметка документирует апелляцию позднейшего писца к авторитету Оригена, а не рукописное свидетельство. Удревнение до III в. возможно только при допущении (а), которого заметка не даёт, и которое нечем подкрепить: комментарий Оригена на Луку УТРАЧЕН.",
+      "noteRu": "ИСПРАВЛЕНО 2026-12-08 — два отдельных уточнения, оба по существу.\n1) СОСТАВ РУКОПИСЕЙ. Моя прежняя редакция говорила «маргинальная заметка в минускулах 34 и 194 ... его подтверждает Ориген». Это описывает 194 и НЕ описывает 34: в 34 имени Оригена нет. Значит атрибуция Оригену держится на ОДНОЙ рукописи, а не на двух — вдвое слабее, чем я записал.\n2) ЧТО ИМЕННО УТВЕРЖДАЕТСЯ. «ἡ τῆς Ὠρ. ἀλήθ. βεβαίωσις» = «подтверждение ИСТИНЫ — от Оригена», то есть апелляция к авторитету Оригена в пользу чтения. Это НЕ утверждение, что его рукописи читали 160. Отсюда два разных тезиса: (а) экземпляр(ы) Оригена содержали 160 — рукописная генеалогия, III в.; (б) Ориген доказывал, что верно 160 — экзегетическая традиция. Заметка совместима с (б), не даёт (а).",
+      "holdKind2026_12_08": "NOT_ACCESS_BOUND_BUT_INFERENCE_BOUND"
+    },
+    {
+      "id": "EMM-TXT-03",
+      "kind": "TEXTUAL_CRITICISM_NEW",
+      "statementRu": "Чтение «160» не является изолированной опиской одного скрипта: оно поддержано разными текстовыми семьями и традициями (александрийской в א, византийской в N/K/Π, кесарийской в Θ и ранних армянском/грузинском, палестинским сирийским, латинскими рукописями Вульгаты). Это исключает простое объяснение «случайная порча в одном кодексе» и требует объяснения через редакторскую/экзегетическую мотивацию.",
+      "verificationState": "CONFIRMED_SECONDARY",
+      "evidenceClass": "B1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "COARSE_LOCATOR_ONLY",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "residualHold": "LOCATOR_HOLD"
+    },
+    {
+      "id": "EMM-TXT-04",
+      "kind": "MECHANISM_ANALYSIS",
+      "statementRu": "Палеографически 60→160 объяснимо гомоиоарктоном (ἑκατὸν ἑξήκοντα: два слова на ἑ-), а 160→60 — гаплографией; в латинской традиции возможно гомоиотелевтон (stadiorum centum). Направление изменения по внутренним критериям НЕ решается однозначно: утрата ρ в числовой записи (ξ → ρξ) столь же вероятна, как и добавление.",
+      "verificationState": "REASONED_NOT_DECIDED",
+      "evidenceClass": "B1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "LOCATOR_MISSING",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "conclusionRu": "Тезис «переписчики механически превратили 160 в 60» недоказуем как единственное объяснение. Тезис «переписчики гармонизировали текст с локализацией» сильнее, но тоже вероятностный."
+    },
+    {
+      "id": "EMM-TXT-05",
+      "kind": "CHRONOLOGY_CORRELATION_NEW",
+      "statementRu": "Emmaus (Аялонская долина) получил статус πόλις и имя Νικόπολις в 221 г. н.э. при Элагабале, по ходатайству делегации во главе с Секстом Юлием Африканом (Иероним, Chronicon, AD 221: «urbs condita est»; EMM-SRC-06, A1). До этого у Птолемея (ок. 150 г.) и на Tabula Peutingeriana (отражающей II в.) город фигурирует как Emmaus/Amauante, а не Nicopolis. ЭТИ ДАННЫЕ НЕ ОПРОВЕРГАЮТ тезис «переписчик Синайского кодекса (IV в.) поставил 160, потому что знал Никополь»: между 221 г. и IV в. более ста лет, за которые локализация могла закрепиться. Дата 221 г. работает только против гипотезы «сам Лука знал Никополь», а не против гипотезы о переписчике. Вопрос остаётся ОТКРЫТЫМ, а не решённым.",
+      "verificationState": "CORRECTED_LOGIC_2026_12_08",
+      "evidenceClass": "B1",
+      "accessState": "CATALOG_ONLY",
+      "locatorState": "COARSE_LOCATOR_ONLY",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "locators": [
+        "Eusebius, Chronicon (Jerome's Latin version), 250th Olympiad (221 CE) — cited, not collated",
+        "Jerome, De viris illustribus 63 (393 CE) — cited, not collated",
+        "Chronicon Paschale, 223rd Olympiad — cited, not collated",
+        "Sozomen, Historia Ecclesiastica V.21 — cited, not collated",
+        "Tabula Peutingeriana; Ptolemy, Geographia (c. 150 CE)"
+      ],
+      "residualHold": "EVIDENCE_HOLD",
+      "nextStepRu": "Прочитать Chronicon ( Jerome) ad Olymp. 250, De viris illustribus 63 и Sozomen V.21 по изданиям, а не по цитатам; установить точную дату переименования и наличие христианской общины в Эммаусе до 221 г.",
+      "correctionNote2026_12_08": "ИСПРАВЛЕНО 2026-12-08. Прежняя редакция выводила из даты 221 г. опровержение тезиса о переписчике IV в. Это логическая ошибка: 221 < IV в., поэтому дата не является барьером для писца IV в., а наоборот благоприятна для него (имя официально 150+ лет). Опровергался не тот тезис, который был сформулирован. Класс B1 и accessState CATALOG_ONLY этого не ловили — они подтверждают провенанс данных, но не проверяют логику внутри утверждения."
+    },
+    {
+      "id": "EMM-GEO-01",
+      "kind": "GEOMETRY_CHECK",
+      "statementRu": "Гаверсиновые расстояния по дуге большого круга от Храмовой горы (31.7780 N, 35.2354 E) до координат кандидатов, зафиксированных в Product placements: Qalunya 6.9 км (~37.5 стадия по 185 м); Artas 10.9 км (~59); El-Qubeibeh 11.6 км (~62.6); Abu Ghosh 12.5 км (~67.7); Khirbet Khamasa 14.4 км (~78); Emmaus-Nicopolis 24.2 км (~131).",
+      "verificationState": "COMPUTED_REPRODUCIBLE",
+      "evidenceClass": "COMPUTED_FROM_PRODUCT_COORDINATES",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "caveatRu": "Дуга большого круга ≠ длина античной дороги. Для Никополя по римской дороге источники дают ~19 римских миль от Иерусалима (Itin. Burdigalense), то есть ~28–30 км, тогда как по прямой 24.2 км. Поэтому «160 стадий» для Никополя сходится по дороге, но НЕ сходится по прямой.",
+      "computed": {
+        "referencePoint": "Temple Mount (31.7780, 35.2354)",
+        "stadiumMetresPrimary": 185,
+        "stadiumMetresAlternate": 177.6,
+        "targets": {
+          "qalunya": {
+            "km": 6.93,
+            "stadia185": 37.5,
+            "stadia1776": 39.0
+          },
+          "artas": {
+            "km": 10.92,
+            "stadia185": 59.0,
+            "stadia1776": 61.5
+          },
+          "qubeibeh": {
+            "km": 11.58,
+            "stadia185": 62.6,
+            "stadia1776": 65.2
+          },
+          "abu-ghosh": {
+            "km": 12.52,
+            "stadia185": 67.7,
+            "stadia1776": 70.5
+          },
+          "khirbet-khamasa": {
+            "km": 14.43,
+            "stadia185": 78.0,
+            "stadia1776": 81.2
+          },
+          "emmaus-nicopolis": {
+            "km": 24.22,
+            "stadia185": 130.9,
+            "stadia1776": 136.4
+          }
+        },
+        "readingTargetsKm": {
+          "sixty": 11.1,
+          "oneHundredSixty": 29.6
+        }
+      },
+      "caveat2026_12_08": "ОГРАНИЧЕНИЕ, добавлено 2026-12-08. Все числа — расстояния по ДУГЕ БОЛЬШОГО КРУГА (прямая), а не по дорогам. Это имеет значение именно для Никополя: по прямым данным 24.2 км ≈ 131 стадий, что НЕ достигает 160 (≈29.6 км). По дорожным измерениям, приведённым в литературе и на сайте Emmaus-Nicopolis, расстояние Имвас→Иерусалим составляет 153 стадия южным путём (через Кириат-Йеарим) и 161 стадия северным (через Бет-Хорон), а оценка «XX миль» (Abel, Vincent & Abel 1932, p. 300–301) соответствует 160 стадиям. Следствие: тезис «160 стадий = Никополь» подтверждается ТОЛЬКО по дорогам, и это надо писать явно. Тезис «Никополь геометрически наилучший кандидат при чтении 160» в форме «по прямой» — НЕВЕРЕН; в форме «по дороге» — верен с оговоркой 153 против 161 в зависимости от маршрута.",
+      "metricNote2026_12_08": "GREAT_CIRCLE_NOT_ROAD_DISTANCE",
+      "symmetricCaveat2026_12_08": "Ошибка метрики симметрична. Ближние кандидаты тоже посчитаны по прямой: Qalunya 37.5 стадия, Artas 59, Кубейбе 62.6. Но 60 стадиев — дорожная величина, поэтому по дороге Qalunya вырастет (приблизится к 60), а Artas перешагнёт 60. Ни один кандидат не подтверждён и не опровергнут в режиме «по дороге». Числа по прямой годятся только для грубого отсева; Никополь при чтении 60 невозможен в любом случае (131 против 60 — разрыв слишком велик для дорожной поправки). Точная подгонка под 60/160 НЕ ВЫПОЛНЕНА и требует дорожного профиля.",
+      "fitState2026_12_08": "ROAD_FIT_DONE_PRIMARY_ITINERARIES",
+      "roadFit2026_12_08": "ДОРОЖНЫЙ ПРОФИЛЬ ПО ПЕРВИЧНЫМ ИТИНЕРАРИЯМ. Выполнено то, что было отмечено как NO_ROAD_DISTANCE_FIT_PERFORMED. Римская миля = 1478.5 м, стадий = 185 м, отношение 1 миля = 7.992 стадия (то есть практически 8:1).\n\n(1) ГЛАВНОЕ: 160 стадиев = 29.60 км = 20.02 римской мили. Расхождение с 20 милями — 0.16 стадия, то есть 30 метров. Значит «160» — это НЕ измеренное расстояние и НЕ результат порчи числа, а КРУГЛАЯ ИТИНЕРАРНАЯ ВЕЛИЧИНА «20 миль», переложенная в стадии по ходовому отношению 8:1.\n\n(2) Независимая мильная традиция описывает НИКОПОЛЬ КАК МЕСТО, а не евангельский текст: Птолемей — 20 миль от Иерусалима; Peutinger — 19 миль; оценка Abel (Vincent & Abel 1932, p. 300–301) — XX миль. 20 миль Птолемея и 160 стадиев совпадают до 30 метров.\n\n(3) Реальные дорожные маршруты (первичные итинерарии) НЕ дают 160: Bordeaux Pilgrim 333 г., северная дорога через Бет-Хорон — XXII мили = 32.5 км = 176 стадиев; Феодосий, южная дорога через Кириат-Йеарим — VIII + VIIII = 17 миль = 25.1 км = 136 стадиев. То есть 160 — не дорожное измерение, а круглая величина между двумя маршрутами (136 и 176).\n\n(4) Следствие для направления причинности (EMM-ARG-02): правка «160» кодирует расстояние до Никополя. Это не вывод из заметки 34/194, а независимый количественный результат. Правка сделана по МИЛЬНОЙ ТРАДИЦИИ, а не по обмеру дороги — потому что обмер дал бы 136 или 176. Это совпадает с оценкой Lagrange: 160 есть «критическое чтение, навязанное авторитетом учителя» — то есть книжная конъектура, а не запись измеренного маршрута.\n\n(5) Направление поправки «дорога > прямая» ПОДТВЕРДИЛОСЬ: моя прямая 24.2 км = 131 стадий; южная дорога 25.1 км (+0.9 км), северная 32.5 км (+8.3 км).",
+      "nearCandidates2026_12_08": "60 стадиев = 11.10 км = 7.5 римской мили. Прямые расстояния и дефицит до цели:\nQalunya 6.93 км = 37.5 стадия, дефицит +4.17 км (для короткого маршрута правка такого размера — 60 % — неправдоподобна, дорога столько не добавляет);\nArtas 10.92 км = 59.0 стадия, дефицит +0.18 км (дорожная поправка его перекрывает);\nEl-Qubeibeh 11.58 км = 62.6 стадия, перебор −0.48 км;\nAbu Ghosh 12.52 км = 67.7 стадия, перебор −1.42 км.\nПрежняя подача Qalunya как сильного кандидата по «60» НЕ ВЫДЕРЖИВАЕТ арифметики: по прямой он даёт 37.5 стадия, и до 60 его не дотянуть дорожной поправкой правдоподобного размера. Artas — единственный ближний кандидат, который попадает в 60 после правки.",
+      "stadionSensitivity2026_12_08": "КОНТРОЛЬ, которого не было: длина стадия не фиксирована. Никополь по прямой 24.22 км даёт 131 стадий при S=185 (стандарт), 154 при S=157.7 (Engels), 164 при S=148 (короткий). То есть при коротком стадии прямая САМА даёт около 160 и дорога не нужна. Вывод «нужен дорожный профиль» верен только при S=185. Твёрдый остаток: дорожные маршруты 160 не дают ни при каком правдоподобном стадии — 25.1 км и 32.5 км потребовали бы стадия 418 и 542 м, что абсурдно. Значит «160» во всех вариантах величина книжная (20 миль × 8, либо прямая при S≈148–152), а не пройденная.",
+      "candidateStadionTest2026_12_08": "Обратная задача: какую длину стадия требует кандидат, чтобы дать ровно 60?\nQalunya (6.93 км) -> 115.5 м: НЕВОЗМОЖНО при любой метрике, выбывает твёрдо.\nArtas (10.92 км) -> 182.0 м: в диапазоне 148–193, ПРОХОДИТ (самый чистый результат).\nEl-Qubeibeh (11.58 км) -> 193.0 м: верхняя граница.\nAbu Ghosh (12.52 км) -> 208.7 м: вне диапазона.\nОговорка: 60 по прямой подгоняет Artas, 60 по дорожной длине подгоняет el-Qubeibeh (дорога Иерусалим–Лодда–Кубейбе). Неоднозначность единицы, а не отсутствие кандидатов."
+    },
+    {
+      "id": "EMM-GEO-02",
+      "kind": "PRODUCT_GEOMETRY_DEFECT",
+      "statementRu": "В Product файл data/atlas/places/emmaus.json ставит маркер в placements.levant = (600, 793). Иерусалим — (623, 800) по data/atlas/places/jerusalem.json. При заявленном в data/atlas/coordinate-spaces.json kmPerUnit = 0.92 это 24.04 единицы ≈ 22.1 км. При этом топ-идентификацией в том же файле является Qalunya (6.9 км от Иерусалима), а второй идентификацией — Emmaus-Nicopolis (24.2 км). То есть точка на карте соответствует второму по весу кандидату и противоречит первому на ~15 км.",
+      "verificationState": "CONFIRMED_ON_PRODUCT_HEAD_",
+      "productHeadChecked": "e522af445ec4b6ca684ed920853a364c346ada03",
+      "productPaths": [
+        "data/atlas/places/emmaus.json",
+        "data/atlas/places/jerusalem.json",
+        "data/atlas/coordinate-spaces.json",
+        "data/atlas/places/_index.json",
+        "data/atlas/generated/labels-levant.json"
+      ],
+      "severityRu": "Средняя: маркер постоянный (не uncertainty-area), placed в 22 км при заявленном кандидате в 7 км.",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE"
+    },
+    {
+      "id": "EMM-PROD-03",
+      "kind": "PRODUCT_VOCABULARY_DEBT",
+      "statementRu": "Product продолжает использовать исторические обозначения уровней источников, отменённые корпусом Атласа: в data/atlas/places/emmaus.json источники имеют поле level:\"B\"; в data/atlas/events/maccabean-revolt.json стоит extraBiblical \"1 Макк 2 (… исторический источник уровня A)\". По БИБЛЕЙСКИЙ АТЛАС/README.md и data/repository-evidence-policy-v2.json исторические обозначения Level A/B/C/HOLD не используются; уровни 1 Макк этим полем не присваиваются.",
+      "verificationState": "CONFIRMED_ON_PRODUCT_HEAD",
+      "productHeadChecked": "e522af445ec4b6ca684ed920853a364c346ada03",
+      "scopeNoteRu": "Поле level встречается в 102 из 124 файлов data/atlas/places/*.json — это системный долг Product, а не дефект одного Эммауса.",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE"
+    },
+    {
+      "id": "EMM-PROD-04",
+      "kind": "PRODUCT_CONSISTENCY",
+      "statementRu": "Product расходится сам с собой и с Research: places-draft.json имеет needsReview:true и type:\"other\", тогда как places/emmaus.json — needsReview:false и type:\"city\"; Research-досье предлагает точку на Emmaus-Nicopolis со статусом candidate, а Product ставит Nicopolis в alternative, а Qalunya в candidate.",
+      "verificationState": "CONFIRMED_ON_PRODUCT_HEAD",
+      "productHeadChecked": "e522af445ec4b6ca684ed920853a364c346ada03",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE"
+    },
+    {
+      "id": "EMM-SRC-01",
+      "kind": "PRIMARY_TEXT",
+      "statementRu": "Евсевий, Onomasticon, статья «Emmaous»: «Дом Клеопы, упомянутого в Евангелии от Луки. Ныне это Никополь, знаменитый город Палестины». Локатор: K. 90:15; L. 262:28 (нумерация Klostermann / Lagarde). Комментарий Вольфа к этой статье прямо фиксирует несоответствие расстояния Луки и положения Никополя.",
+      "verificationState": "CONFIRMED_PRIMARY_READ",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "editionRead": "Eusebius of Caesarea, Onomasticon, trans. C. Umhau Wolf (1971), digitised at tertullian.org; entry text and notes 457 read directly from the digitised pages",
+      "cautionRu": "Прочитан английский перевод 1971 г. по цифровой публикации, а не греческий критический текст Klostermann. Для цитирования по-гречески нужен Klostermann (GCS) или Lagarde."
+    },
+    {
+      "id": "EMM-SRC-02",
+      "kind": "PRIMARY_TEXT",
+      "statementRu": "Иероним, Письмо 108 (К Евстохии, 404 г.), раздел 8: Паула «пришла в Никополь, некогда называвшийся Эммаусом, где Господь был узнан в преломлении хлеба; действием, которым Он посвятил дом Клеопы как церковь». Это самое раннее прямое утверждение о существовании церкви в доме Клеопы в Никополе.",
+      "verificationState": "CONFIRMED_PRIMARY_READ",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "editionRead": "Jerome, Letter 108 (To Eustochium), trans. W. H. Fremantle, Nicene and Post-Nicene Fathers ser. 2 vol. 6, read at newadvent.org; section 8 located by reading the travel narrative in sequence"
+    },
+    {
+      "id": "EMM-SRC-03",
+      "kind": "PRIMARY_TEXT_NEW",
+      "statementRu": "Иосиф Флавий, Иудейская война 7.217: ὀκτακοσίοις δὲ μόνοις ἀπὸ τῆς στρατιᾶς διαφειμένοις χωρίον ἔδωκεν εἰς κατοίκησιν, ὃ καλεῖται μὲν Ἀμμαοῦς, ἀπέχει δὲ τῶν Ἱεροσολύμων σταδίους τριάκοντα. То есть в критическом тексте (Niese) стоит «тридцать стадий» и «χωρίον» (место/field), а не πόλις. Досье приписывает Флавию «30 стадий (чтение ряда рукописей)» и попутно называет Абу-Гош «ветеранской колонией в 30 стадиях» — верно по существу, но не отделяет критический текст от рукописной развилки.",
+      "verificationState": "CONFIRMED_PRIMARY_READ",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "editionsRead": [
+        "Perseus Digital Library, Flavius Josephus, De bello Judaico libri vii, ed. B. Niese (1895), 7.217 (Greek)",
+        "Bibliotheca Augustana, Flavius Iosephus, Bellum Judaicum VII.6 [217] (Greek)"
+      ],
+      "noteRu": "Издания Уистона и часть английских изданий печатают «шестьдесят» (иногда с примечанием) — это редакторская унификация с Лк 24:13, а не рукописное чтение. Для Product это важно: нельзя цитировать «Иосиф: 60 стадий» без оговорки."
+    },
+    {
+      "id": "EMM-SRC-04",
+      "kind": "PRIMARY_TEXT_NEW",
+      "statementRu": "1 Макк использует РАЗНЫЕ греческие формы для одного и того же места: 3:40 παρενέβαλον πλησίον Ἐμμανοὺμ ἐν τῇ γῇ τῇ πεδινῇ; 3:57 κατὰ νότον Ἀμμαούς; 4:3 τὴν δύναμιν τοῦ βασιλέως τὴν ἐν Ἀμμαούς; 9:50 ᾠκοδόμησαν … τὴν Ἀμμαοὺς (укрепление). Рядом стоят Βαιθωρών (3:16, 3:24; 9:50) и Γαζηρών (4:15).",
+      "verificationState": "CONFIRMED_PRIMARY_READ",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "editionRead": "Septuaginta (Swete recension) 1 Maccabees 3–4 and 9, Greek text read at septuagint.bible",
+      "cautionRu": "Прочитана цифровая передача текста Свита, не фото факсимиле. Формы имён достаточно устойчивы, но при цитировании по буквам требуется сверка с критическим изданием (Hanhart, Göttingen)."
+    },
+    {
+      "id": "EMM-GEO-03",
+      "kind": "NEGATIVE_EVIDENCE",
+      "statementRu": "1 Макк 3–4 ставит лагерь Селевкидов «близ Эммаума в равнинной земле» и «к югу от Аммауса», а погоню Иуды — «до Газера (=Гезер) и до равнин Идумеи, Азота и Иамнии» (4:15). Гезер находится в Аялонской долине. Это независимая от Луки и от патристики географическая привязка имени «Эммаус/Аммаус» к Аялонской долине уже во II в. до н.э. — то есть топоним в Аялоне документирован ЗАДОЛГО до отождествления с Никополем.",
+      "verificationState": "CONFIRMED_INFERENCE_FROM_PRIMARY_TEXT",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "weightRu": "Это аргумент ЗА историческую реальность и древность имени в Аялоне, и он же ослабляет Argument 'Эммаус в Аялоне — поздняя христианская выдумка'. Он НЕ доказывает, что Лука имел в виду именно это место."
+    },
+    {
+      "id": "EMM-SRC-05",
+      "kind": "PRIMARY_TEXT",
+      "statementRu": "Мишна, Сукка 4:5: «מָקוֹם הָיָה לְמַטָּה מִירוּשָׁלַיִם וְנִקְרָא מוֹצָא» — «было место ниже Иерусалима, называемое Моца», куда спускались за вербами. Это единственное раввинистическое свидетельство о топониме Моца «ниже Иерусалима».",
+      "verificationState": "CONFIRMED_PRIMARY_READ",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "editionRead": "Mishnah Sukkah 4:5, Hebrew with translation, Sefaria",
+      "cautionRu": "Мишна НЕ называет Моцу «Эммаусом» и не даёт расстояния. Любое отождествление Моца = Эммаус Луки — реконструкция, а не чтение источника."
+    },
+    {
+      "id": "EMM-SRC-06",
+      "kind": "NEGATIVE_EVIDENCE",
+      "statementRu": "Иероним, Chronicon, AD 221 (год Авраама 2240, 250-я олимпиада), ЛАТИНСКИЙ ОРИГИНАЛ прочитан дословно: «In Palaestina Nicopolis, quae prius Emmaus vocabatur, urbs condita est, legationis industriam pro ea suscipiente Julio Africano scriptore Temporum». Три факта из одной строки: (1) переименование датировано именно 221 г.; (2) «quae prius Emmaus vocabatur» — имя Эммаус первично, Никополь вторично; (3) «urbs condita est» — ГОРОД БЫЛ ОСНОВАН, то есть до этого городом не был. Это независимо подтверждает Созомена V.21 («прежде был только селением») и снимает возражение «Никополь πόλις, а Лука говорит κώμη». Атрибуция посольства — Юлию Африкану, «scriptor Temporum».",
+      "verificationState": "CLOSED_A1_LATIN_ORIGINAL_READ",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "residualHold": "EVIDENCE_HOLD",
+      "nextStepRu": "Проверить по изданию Мишны (Kaufmann ms. / Albeck) и по талмудическим конкордансам, где именно засвидетельствовано קלוניא и с какой датировкой слоёв.",
+      "editionRead": "Jerome, Chronicon, anno Abrahae 2240 / Ol. CCL / AD 221, Latin text ed. tertullian.org (Pearse), http://www.tertullian.org/fathers/jerome_chronicle_06_latin_part2.htm, pp.296/297",
+      "noteRu": "Ранее этот пункт стоял как C / EVIDENCE_HOLD по цитатам из вторичных источников. Теперь прочитан латинский текст по изданию. Остаётся расхождение с Созоменом V.21, который относит переименование ко времени после 70 г.; оба свидетеля прочитаны дословно, и противоречие между ними не снято."
+    },
+    {
+      "id": "EMM-ARG-01",
+      "kind": "ARGUMENT_ANALYSIS",
+      "statementRu": "«60 стадий = дорога туда и обратно» — это не наблюдение из текста, а реконструкция. Лука пишет ἀπὸ Ἱερουσαλήμ («от Иерусалима»), что в обычном употреблении означает расстояние между пунктами, а не круговой путь. Реконструкция допустима только как гипотеза и не может быть основанием для повышения статуса Моцы/Колонии выше candidate.",
+      "verificationState": "CONFIRMED_ON_GREEK_PHRASE",
+      "evidenceClass": "B1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "COARSE_LOCATOR_ONLY",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE"
+    },
+    {
+      "id": "EMM-ARG-02",
+      "kind": "ARGUMENT_ANALYSIS",
+      "statementRu": "Тезис «Никополь не может быть Эммаусом, потому что 60 стадий» опирается на принятие чтения «60». Если верно «160», Никополь геометрически наилучший кандидат. Поэтому локализация Никополя и текстология Лк 24:13 — ОДНА задача, а не две. Досье это признаёт («двухэтажная дискуссия»), но не доводит до явного вывода: выбор локализации не может быть независим от выбора чтения.",
+      "verificationState": "CONFIRMED_LOGICAL_DEPENDENCE",
+      "evidenceClass": "COMPUTED",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "correctionNote2026_12_08": "УТОЧНЕНО. Формулировка «ОДНА задача, а не две» — слишком сильна и создаёт направление, которого нет. Если причинность идёт от локализации к тексту, то текстология НЕ независима от локализации, а является её следствием — тогда «одна задача» верно. Но обратное не следует: принятие чтения «160» НЕ требует принятия Никополя. Можно признавать «160» древним чтением и локализовать Эммаус иначе (напр. Моца/Колония), если считать, что «160» — искажение числа при отсутствии опоры на Никополь. Правильная формулировка: связь ОДНОНАПРАВЛЕННАЯ — локализация влияет на выбор чтения, но выбор чтения не решает локализацию в обратную сторону.",
+      "directionNote2026_12_08": "ONE_WAY_DEPENDENCE_NOT_MUTUAL",
+      "support2026_12_08": "НЕЗАВИСИМОЕ ПОДКРЕПЛЕНИЕ направления (локализация → чтение): Metzger, A Textual Commentary on the Greek New Testament, ad Luc 24:13 — чтение ἑκατὸν ἑξήκοντα «seems to have arisen in connection with patristic identification of Emmaus with 'Amwâs (mod. Nicopolis)». Это независимый от заметки 34/194 источник, подтверждающий именно однонаправленную связь: сначала отождествление, потом правка числа."
+    },
+    {
+      "id": "EMM-ARG-03",
+      "kind": "DATING_CORRECTION",
+      "statementRu": "ИСХОДНОЕ УТВЕРЖДЕНИЕ (отозвано): «отождествление Эммауса с Никополем невозможно ранее 221 г., поскольку до переименования отождествлять было не с чем». ОТОЗВАНО как датирующий барьер. Две причины. (1) Античные датировки переименования расходятся: Евсевий, Chronicon / Иероним, De viris illustribus 63 относят его к Элагабалу (221 г., через Юлия Африкана), а Созомен, Historia Ecclesiastica V.21 — «к римлянам после покорения Иерусалима и победы над иудеями», то есть после 70 г. (2) Даже при датировке 221 г. смена ИМЕНИ не создаёт ОТОЖДЕСТВЛЕНИЯ: Иероним пишет, что Африкан «получил поручение восстановить город Эммаус, который впоследствии был назван Никополем» — место уже называлось Эммаусом до переименования, и отождествление могло существовать раньше имени.",
+      "verificationState": "RETRACTED_AS_DATING_BARRIER_SELF_CORRECTION",
+      "evidenceClass": "B1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "COARSE_LOCATOR_ONLY",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "conclusionRu": "Что остаётся верным: формулировка «непрерывная традиция с древности» всё равно требует квалификации, потому что ПЕРВОЕ явное свидетельство отождествления — Евсевий (нач. IV в.); более раннего явного свидетеля не найдено, а Ориген остаётся непроверенной возможностью. Что отозвано: сам запрет «невозможно ранее 221 г.»."
+    },
+    {
+      "id": "EMM-NEG-01",
+      "kind": "NEGATIVE_EVIDENCE",
+      "statementRu": "Для Моцы/Колонии не найдено ни одного античного источника, называющего это место «Эммаусом» в римско-византийский период. Античные латинские рукописи Иосифа дают «Amassa/Amassada». Первое известное свидетельство о «Эммаусе в 30 стадиях» — Иоанн Мавропод, письмо 117 (1050 г.), то есть эпоха, contemporaneous с средневековыми греческими рукописями Иосифа. Это отрицательный контроль против использования Иосифа как независимого доказательства.",
+      "verificationState": "SECONDARY_REPORTED",
+      "evidenceClass": "C",
+      "accessState": "NOT_ACQUIRED",
+      "locatorState": "COARSE_LOCATOR_ONLY",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "residualHold": "EVIDENCE_HOLD",
+      "nextStepRu": "Прочитать письмо 117 Иоанна Мавропода по изданию (Lagrange / Karpozilos) и латинские рукописи Иосифа (Niese apparatus) напрямую."
+    },
+    {
+      "id": "EMM-PIN-01",
+      "kind": "DOSSIER_LABEL_CHECK",
+      "statementRu": "В досье таблица кандидатов подписана «Наш статус», но значения в ней (candidate, minor, alternative) местами расходятся с тем, что досье предписывает в разделе «Решение для Атласа» (Никополь — candidate). Кроме того досье не фиксирует «rejected» для Artas и Khirbet Khamasa, хотя Product их уже отверг — расхождение статусов между Research и Product не описано.",
+      "verificationState": "CONFIRMED_BY_SIDE_BY_SIDE_READ",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE"
+    },
+    {
+      "id": "EMM-SRC-07",
+      "kind": "PRIMARY_TEXT",
+      "statementRu": "Созомен, Historia Ecclesiastica V.21: «Есть ныне город Никополь в Палестине, который прежде был только селением и упомянут в божественной книге Евангелия под именем Эммаус. Имя Никополь дано этому месту римлянами после покорения Иерусалима и победы над иудеями. Тотчас за городом, где сходятся три дороги, — место, где Христос по воскресении простился с Клеопой и его спутником…» Два следствия, которых нет в досье: (а) Созомен прямо утверждает, что Никополь БЫЛ СЕЛЕНИЕМ до получения статуса города — это снимает возражение «Никополь πόλις, а Лука говорит κώμη»; (б) Созомен датирует переименование временем ПОСЛЕ 70 г., а не 221 г.",
+      "verificationState": "CONFIRMED_PRIMARY_READ",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "editionRead": "Sozomen, Ecclesiastical History, Book V, ch. 21, trans. C. D. Hartranft, NPNF ser. 2 vol. 2 (1890), p. 343, read at newadvent.org"
+    },
+    {
+      "id": "EMM-SRC-08",
+      "kind": "PRIMARY_TEXT",
+      "statementRu": "Иероним, De viris illustribus 63 (393 г.): «Юлий Африкан, чьи пять книг О хронологии ещё существуют, в правление Марка Аврелия Антонина, наследовавшего Макрину, получил поручение восстановить город Эммаус, который впоследствии был назван Никополем». Ключевая деталь: место названо Эммаусом УЖЕ в момент поручения; «Никополь» — последующее имя. Это первоисточник для датировки ок. 221 г.",
+      "verificationState": "CONFIRMED_PRIMARY_READ",
+      "evidenceClass": "A1",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "editionRead": "Jerome, De viris illustribus 63, trans. Ernest Cushing Richardson, NPNF ser. 2 vol. 3, read at newadvent.org"
+    },
+    {
+      "id": "EMM-ARG-04",
+      "kind": "SELF_CORRECTION",
+      "statementRu": "Зафиксированная собственная ошибка. В первой версии этого пакета утверждалось, что отождествление Эммауса с Никополем «невозможно ранее 221 г.», и на этом основании формулировка досье о «непрерывной традиции» объявлялась ошибочной. При проверке Созомена (V.21) и Иеронима (Vir. ill. 63) выяснилось, что (а) античные датировки переименования расходятся (после 70 г. vs 221 г.), и (б) смена имени не является условием отождествления. Утверждение отозвано. Сохраняется только более слабое и защитимое: первое ЯВНОЕ свидетельство отождествления — Евсевий (нач. IV в.); более раннего явного свидетеля не найдено.",
+      "verificationState": "SELF_CORRECTED_IN_PLACE",
+      "evidenceClass": "COMPUTED",
+      "accessState": "FULL_OBJECT_VERIFIED",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "PUBLICATION_ELIGIBLE",
+      "publicationState": "REFERENCE",
+      "whyRecordedRu": "Отрицательный результат и исправление собственной ошибки публикуются, а не скрываются."
+    }
+  ],
+  "summary": {
+    "confirmed": [
+      "EMM-TXT-01",
+      "EMM-GEO-01",
+      "EMM-SRC-01",
+      "EMM-SRC-02",
+      "EMM-SRC-03",
+      "EMM-SRC-04",
+      "EMM-GEO-03",
+      "EMM-SRC-05",
+      "EMM-ARG-02",
+      "EMM-ARG-03",
+      "EMM-PIN-01",
+      "EMM-GEO-02",
+      "EMM-PROD-03",
+      "EMM-PROD-04",
+      "EMM-SRC-06",
+      "EMM-ARG-01"
+    ],
+    "newKnowledge": [
+      "EMM-ARG-04",
+      "EMM-GEO-02",
+      "EMM-GEO-03",
+      "EMM-NEG-01",
+      "EMM-SRC-03",
+      "EMM-SRC-04",
+      "EMM-SRC-06",
+      "EMM-SRC-07",
+      "EMM-SRC-08",
+      "EMM-TXT-02",
+      "EMM-TXT-03",
+      "EMM-TXT-05"
+    ],
+    "heldUnconfirmed": [
+      "EMM-TXT-02",
+      "EMM-NEG-01"
+    ],
+    "noSingleAnswer": true,
+    "uncertaintyPreserved": "Neither 60 nor 160, neither Nicopolis nor Qalunya nor Qubeibeh nor Abu Ghosh can be established as certain from the evidence actually read in this session. The honest output is an ordered constraint set, not a point.",
+    "retracted": [
+      "EMM-ARG-03 (as a dating barrier)"
+    ],
+    "selfCorrections": [
+      "EMM-ARG-03 -> retracted; superseded by EMM-ARG-04"
+    ],
+    "closedHolds": [
+      "EMM-SRC-06 (221 CE dating: Latin original read)"
+    ],
+    "corrections": [
+      "EMM-TXT-05: логическая ошибка (221 г. как барьер для писца IV в.) исправлена; тезис остаётся открытым",
+      "EMM-TXT-02: имя Оригена — только в 194, не в 34; текст заметки прочитан как объект; тезис (а) ослаблен до (б)",
+      "EMM-ARG-02: связь однонаправленная (локализация→чтение), а не «одна задача»",
+      "EMM-GEO-01: добавлено ограничение «по прямой, не по дороге»; 160 стадий достигается только дорожным маршрутом",
+      "EMM-GEO-01: подгонка под 60/160 не выполнена; все числа по прямой годятся лишь для грубого отсева",
+      "ДОРОЖНЫЙ ПРОФИЛЬ ВЫПОЛНЕН: 160 стадиев = 20.02 рим. мили (30 м); это круглая итинерарная величина, а не обмер дороги (реально 136 юж. / 176 сев.); Qalunya по «60» не проходит (+4.17 км дефицита)",
+      "Добавлен контроль чувствительности к длине стадия; Qalunya выбывает твёрдо (требует стадия 115.5 м), Artas проходит (182.0 м)"
+    ]
+  },
+  "verification": {
+    "rootAuthorityValidator": "python -B scripts/validate_research_root_authority.py",
+    "packetValidator": "python -B scripts/validate_atlas_emmaus_evidence.py",
+    "geometryScript": "scripts/atlas_emmaus_geometry.py",
+    "readOnly": true
+  }
+}
