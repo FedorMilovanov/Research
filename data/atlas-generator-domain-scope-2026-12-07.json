@@ -1,0 +1,383 @@
+{
+  "repo": "/tmp/prod",
+  "n": 88,
+  "outlierThresholdU": 8.0,
+  "nCore": 70,
+  "nOutliers": 18,
+  "statedGenerator": {
+    "ax": 100.0,
+    "ay": -120.0,
+    "bx": 623.0,
+    "by": 800.0
+  },
+  "fits": {
+    "all": {
+      "ax": 99.20667785686987,
+      "ay": -117.62606410874824,
+      "bx": -2869.8783647851615,
+      "by": 4537.113360921212,
+      "median": 2.6838590495659043,
+      "n": 88
+    },
+    "core": {
+      "ax": 99.9526580182777,
+      "ay": -119.55647217468835,
+      "bx": -2897.806080303224,
+      "by": 4599.222165724837,
+      "median": 0.844551746854237,
+      "n": 70
+    },
+    "outliers": {
+      "ax": 97.99525836286875,
+      "ay": -110.95775135831936,
+      "bx": -2823.5460915264903,
+      "by": 4332.294767136378,
+      "median": 37.76505871781474,
+      "n": 18
+    }
+  },
+  "coreStats": {
+    "median": 0.52,
+    "p90": 4.33,
+    "max": 7.28
+  },
+  "hypothesisCentroid": {
+    "verdict": "REJECTED",
+    "markerCloserToCentroid": 8,
+    "tested": 15,
+    "rows": [
+      {
+        "id": "aaron-mount",
+        "to_geo_km": 55.64,
+        "to_centroid_km": 53.14
+      },
+      {
+        "id": "elim",
+        "to_geo_km": 106.71,
+        "to_centroid_km": 97.68
+      },
+      {
+        "id": "emmaus",
+        "to_geo_km": 17.23,
+        "to_centroid_km": 13.55
+      },
+      {
+        "id": "etham",
+        "to_geo_km": 28.03,
+        "to_centroid_km": 18.76
+      },
+      {
+        "id": "hovah",
+        "to_geo_km": 70.49,
+        "to_centroid_km": 11.51
+      },
+      {
+        "id": "kishon",
+        "to_geo_km": 20.98,
+        "to_centroid_km": 16.76
+      },
+      {
+        "id": "marah",
+        "to_geo_km": 92.3,
+        "to_centroid_km": 80.79
+      },
+      {
+        "id": "mount-sinai",
+        "to_geo_km": 103.53,
+        "to_centroid_km": 176.86
+      },
+      {
+        "id": "pihahiroth",
+        "to_geo_km": 19.17,
+        "to_centroid_km": 18.09
+      },
+      {
+        "id": "plains-moab",
+        "to_geo_km": 21.52,
+        "to_centroid_km": 21.97
+      },
+      {
+        "id": "rameses",
+        "to_geo_km": 79.07,
+        "to_centroid_km": 91.85
+      },
+      {
+        "id": "rephidim",
+        "to_geo_km": 46.67,
+        "to_centroid_km": 76.45
+      },
+      {
+        "id": "shur",
+        "to_geo_km": 13.65,
+        "to_centroid_km": 43.04
+      },
+      {
+        "id": "sodom",
+        "to_geo_km": 8.39,
+        "to_centroid_km": 31.25
+      },
+      {
+        "id": "succoth",
+        "to_geo_km": 38.82,
+        "to_centroid_km": 39.13
+      }
+    ]
+  },
+  "geoMatchesTopCandidate": {
+    "geo": 16,
+    "marker": 0,
+    "tested": 16,
+    "rows": [
+      {
+        "id": "aaron-mount",
+        "top": "Har Zin",
+        "marker_to_top_km": 55.6,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "egypt",
+        "top": "Ain Shams",
+        "marker_to_top_km": 53.6,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "elim",
+        "top": "Wadi Gharandal",
+        "marker_to_top_km": 106.7,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "emmaus",
+        "top": "Qalunya",
+        "marker_to_top_km": 17.2,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "etham",
+        "top": "Tell Abu Sefeh",
+        "marker_to_top_km": 28.0,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "hovah",
+        "top": "Hoba",
+        "marker_to_top_km": 70.5,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "kishon",
+        "top": "Kishon River",
+        "marker_to_top_km": 21.0,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "marah",
+        "top": "Ain Hawarah",
+        "marker_to_top_km": 92.3,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "mount-sinai",
+        "top": "Jebel Musa",
+        "marker_to_top_km": 103.5,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "pihahiroth",
+        "top": "plain near Jabal Jinayfah",
+        "marker_to_top_km": 19.2,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "plains-moab",
+        "top": "Tall el Hammam",
+        "marker_to_top_km": 21.5,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "rameses",
+        "top": "Qantir",
+        "marker_to_top_km": 79.1,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "rephidim",
+        "top": "Wadi Rufaiyil",
+        "marker_to_top_km": 46.7,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "shur",
+        "top": "Ar Ruwaysat",
+        "marker_to_top_km": 13.6,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "sodom",
+        "top": "south of the Lisan",
+        "marker_to_top_km": 8.4,
+        "geo_to_top_km": 0.0
+      },
+      {
+        "id": "succoth",
+        "top": "Tell el Maskhuta",
+        "marker_to_top_km": 38.8,
+        "geo_to_top_km": 0.0
+      }
+    ]
+  },
+  "residualByType": {
+    "mountain": {
+      "total": 7,
+      "outliers": 3,
+      "share": 42.9
+    },
+    "city": {
+      "total": 57,
+      "outliers": 5,
+      "share": 8.8
+    },
+    "region": {
+      "total": 5,
+      "outliers": 3,
+      "share": 60.0
+    },
+    "spring": {
+      "total": 4,
+      "outliers": 2,
+      "share": 50.0
+    },
+    "camp": {
+      "total": 4,
+      "outliers": 4,
+      "share": 100.0
+    },
+    "garden": {
+      "total": 1,
+      "outliers": 0,
+      "share": 0.0
+    },
+    "sanctuary": {
+      "total": 3,
+      "outliers": 0,
+      "share": 0.0
+    },
+    "structure": {
+      "total": 3,
+      "outliers": 0,
+      "share": 0.0
+    },
+    "river": {
+      "total": 1,
+      "outliers": 1,
+      "share": 100.0
+    },
+    "town": {
+      "total": 1,
+      "outliers": 0,
+      "share": 0.0
+    },
+    "lake": {
+      "total": 1,
+      "outliers": 0,
+      "share": 0.0
+    },
+    "valley": {
+      "total": 1,
+      "outliers": 0,
+      "share": 0.0
+    }
+  },
+  "outliers": [
+    {
+      "id": "elim",
+      "type": "spring",
+      "residualU": 111.87
+    },
+    {
+      "id": "mount-sinai",
+      "type": "mountain",
+      "residualU": 110.06
+    },
+    {
+      "id": "marah",
+      "type": "spring",
+      "residualU": 98.64
+    },
+    {
+      "id": "rameses",
+      "type": "city",
+      "residualU": 83.41
+    },
+    {
+      "id": "hovah",
+      "type": "region",
+      "residualU": 76.45
+    },
+    {
+      "id": "aaron-mount",
+      "type": "mountain",
+      "residualU": 60.23
+    },
+    {
+      "id": "egypt",
+      "type": "region",
+      "residualU": 58.16
+    },
+    {
+      "id": "rephidim",
+      "type": "camp",
+      "residualU": 48.01
+    },
+    {
+      "id": "succoth",
+      "type": "city",
+      "residualU": 41.22
+    },
+    {
+      "id": "etham",
+      "type": "camp",
+      "residualU": 30.37
+    },
+    {
+      "id": "hammam",
+      "type": "city",
+      "residualU": 25.21
+    },
+    {
+      "id": "plains-moab",
+      "type": "camp",
+      "residualU": 22.81
+    },
+    {
+      "id": "kishon",
+      "type": "river",
+      "residualU": 22.73
+    },
+    {
+      "id": "pihahiroth",
+      "type": "camp",
+      "residualU": 20.49
+    },
+    {
+      "id": "emmaus",
+      "type": "city",
+      "residualU": 18.25
+    },
+    {
+      "id": "shur",
+      "type": "region",
+      "residualU": 14.78
+    },
+    {
+      "id": "sodom",
+      "type": "city",
+      "residualU": 8.91
+    },
+    {
+      "id": "mount-beatitudes",
+      "type": "mountain",
+      "residualU": 8.73
+    }
+  ]
+}
