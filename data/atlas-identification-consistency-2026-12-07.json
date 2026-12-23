@@ -1,0 +1,626 @@
+{
+  "schemaVersion": 1,
+  "authorityId": "ATLAS-IDENTIFICATION-CONSISTENCY-2026-12-07",
+  "status": "READ_ONLY_SNAPSHOT_NOT_AUTHORITY",
+  "authorityNote": "Read-only measurement of a Product checkout. Not a corpus authority. Reproducible with scripts/atlas_identification_consistency.py.",
+  "productHeadChecked": "e522af445ec4b6ca684ed920853a364c346ada03",
+  "method": "Invert the similarity fit marker -> lat/lng, then measure distance from the predicted point to EVERY identification of that place rather than only the top-scored one. Classify: consistent / placed on lower-rated / orphan. Thresholds on-target 3 km, miss-top 5 km, declared as constants.",
+  "whyNewMethod": "Earlier revisions measured distance to the top identification and could not distinguish a marker sitting on a second-ranked candidate from a marker sitting on nothing. Those are different defects.",
+  "classification": {
+    "placedOnLowerRated": 3,
+    "orphan": 24,
+    "consistent": 57
+  },
+  "placedOnLowerRated": [
+    {
+      "id": "etham",
+      "type": "camp",
+      "n_identifications": 7,
+      "nearest": {
+        "label": "Ismailia",
+        "status": "rejected",
+        "score": -3,
+        "residual_km": 2.811551818651927
+      },
+      "top": {
+        "label": "Tell Abu Sefeh",
+        "status": "alternative",
+        "score": 135,
+        "residual_km": 30.131276274309226
+      },
+      "top_residual_km": 30.13,
+      "nearest_residual_km": 2.81
+    },
+    {
+      "id": "emmaus",
+      "type": "city",
+      "n_identifications": 6,
+      "nearest": {
+        "label": "Emmaus Nicopolis",
+        "status": "alternative",
+        "score": 240,
+        "residual_km": 1.2061172964045763
+      },
+      "top": {
+        "label": "Qalunya",
+        "status": "candidate",
+        "score": 338,
+        "residual_km": 17.34585419518052
+      },
+      "top_residual_km": 17.35,
+      "nearest_residual_km": 1.21
+    },
+    {
+      "id": "sodom",
+      "type": "city",
+      "n_identifications": 5,
+      "nearest": {
+        "label": "Numeira",
+        "status": "rejected",
+        "score": -24,
+        "residual_km": 2.2984239133883606
+      },
+      "top": {
+        "label": "south of the Lisan",
+        "status": "candidate",
+        "score": 250,
+        "residual_km": 9.350293264852864
+      },
+      "top_residual_km": 9.35,
+      "nearest_residual_km": 2.3
+    }
+  ],
+  "orphans": [
+    {
+      "id": "elim",
+      "type": "spring",
+      "n_identifications": 4,
+      "nearest": {
+        "label": "Wadi Gharandal",
+        "status": "primary",
+        "score": 533,
+        "residual_km": 102.20874219165395
+      },
+      "top": {
+        "label": "Wadi Gharandal",
+        "status": "primary",
+        "score": 533,
+        "residual_km": 102.20874219165395
+      },
+      "top_residual_km": 102.21,
+      "nearest_residual_km": 102.21
+    },
+    {
+      "id": "mount-sinai",
+      "type": "mountain",
+      "n_identifications": 14,
+      "nearest": {
+        "label": "Al Manifa",
+        "status": "rejected",
+        "score": -7,
+        "residual_km": 97.9191629124155
+      },
+      "top": {
+        "label": "Jebel Musa",
+        "status": "candidate",
+        "score": 465,
+        "residual_km": 107.95193690077579
+      },
+      "top_residual_km": 107.95,
+      "nearest_residual_km": 97.92
+    },
+    {
+      "id": "rameses",
+      "type": "city",
+      "n_identifications": 4,
+      "nearest": {
+        "label": "Tanis",
+        "status": "rejected",
+        "score": -206,
+        "residual_km": 74.97203599618256
+      },
+      "top": {
+        "label": "Qantir",
+        "status": "primary",
+        "score": 509,
+        "residual_km": 77.20531900282722
+      },
+      "top_residual_km": 77.21,
+      "nearest_residual_km": 74.97
+    },
+    {
+      "id": "marah",
+      "type": "spring",
+      "n_identifications": 4,
+      "nearest": {
+        "label": "Bir Mara",
+        "status": "alternative",
+        "score": 125,
+        "residual_km": 74.23524825409191
+      },
+      "top": {
+        "label": "Ain Hawarah",
+        "status": "candidate",
+        "score": 384,
+        "residual_km": 88.79819084427706
+      },
+      "top_residual_km": 88.8,
+      "nearest_residual_km": 74.24
+    },
+    {
+      "id": "paran",
+      "type": "region",
+      "n_identifications": 1,
+      "nearest": {
+        "label": "пустыня центрального/восточного Синая и северо-запада Аравии",
+        "status": "consensus",
+        "score": 800,
+        "residual_km": 63.02339076435444
+      },
+      "top": {
+        "label": "пустыня центрального/восточного Синая и северо-запада Аравии",
+        "status": "consensus",
+        "score": 800,
+        "residual_km": 63.02339076435444
+      },
+      "top_residual_km": 63.02,
+      "nearest_residual_km": 63.02
+    },
+    {
+      "id": "egypt",
+      "type": "region",
+      "n_identifications": 1,
+      "nearest": {
+        "label": "Ain Shams",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 52.23588230119979
+      },
+      "top": {
+        "label": "Ain Shams",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 52.23588230119979
+      },
+      "top_residual_km": 52.24,
+      "nearest_residual_km": 52.24
+    },
+    {
+      "id": "rephidim",
+      "type": "camp",
+      "n_identifications": 5,
+      "nearest": {
+        "label": "Wadi Rufaiyil",
+        "status": "candidate",
+        "score": 379,
+        "residual_km": 42.49780748174474
+      },
+      "top": {
+        "label": "Wadi Rufaiyil",
+        "status": "candidate",
+        "score": 379,
+        "residual_km": 42.49780748174474
+      },
+      "top_residual_km": 42.5,
+      "nearest_residual_km": 42.5
+    },
+    {
+      "id": "hovah",
+      "type": "region",
+      "n_identifications": 3,
+      "nearest": {
+        "label": "Tell el Salihiye",
+        "status": "minor",
+        "score": 58,
+        "residual_km": 35.74527308822605
+      },
+      "top": {
+        "label": "Hoba",
+        "status": "alternative",
+        "score": 158,
+        "residual_km": 70.64098199879787
+      },
+      "top_residual_km": 70.64,
+      "nearest_residual_km": 35.75
+    },
+    {
+      "id": "succoth",
+      "type": "city",
+      "n_identifications": 4,
+      "nearest": {
+        "label": "Tell er Retaba",
+        "status": "minor",
+        "score": 18,
+        "residual_km": 28.940946679570693
+      },
+      "top": {
+        "label": "Tell el Maskhuta",
+        "status": "alternative",
+        "score": 206,
+        "residual_km": 37.12053105783497
+      },
+      "top_residual_km": 37.12,
+      "nearest_residual_km": 28.94
+    },
+    {
+      "id": "kishon",
+      "type": "river",
+      "n_identifications": 2,
+      "nearest": {
+        "label": "Kishon River",
+        "status": "primary",
+        "score": 854,
+        "residual_km": 20.844089254660098
+      },
+      "top": {
+        "label": "Kishon River",
+        "status": "primary",
+        "score": 854,
+        "residual_km": 20.844089254660098
+      },
+      "top_residual_km": 20.84,
+      "nearest_residual_km": 20.84
+    },
+    {
+      "id": "plains-moab",
+      "type": "camp",
+      "n_identifications": 3,
+      "nearest": {
+        "label": "Tell Matabi",
+        "status": "rejected",
+        "score": -4,
+        "residual_km": 20.388201782634688
+      },
+      "top": {
+        "label": "Tall el Hammam",
+        "status": "primary",
+        "score": 511,
+        "residual_km": 21.223995156277866
+      },
+      "top_residual_km": 21.22,
+      "nearest_residual_km": 20.39
+    },
+    {
+      "id": "aaron-mount",
+      "type": "mountain",
+      "n_identifications": 5,
+      "nearest": {
+        "label": "Jebel Nebi Harun",
+        "status": "rejected",
+        "score": -86,
+        "residual_km": 19.81575349082347
+      },
+      "top": {
+        "label": "Har Zin",
+        "status": "candidate",
+        "score": 336,
+        "residual_km": 59.105282264005446
+      },
+      "top_residual_km": 59.11,
+      "nearest_residual_km": 19.82
+    },
+    {
+      "id": "pihahiroth",
+      "type": "camp",
+      "n_identifications": 14,
+      "nearest": {
+        "label": "plain near Jabal Jinayfah",
+        "status": "alternative",
+        "score": 103,
+        "residual_km": 17.13764837978508
+      },
+      "top": {
+        "label": "plain near Jabal Jinayfah",
+        "status": "alternative",
+        "score": 103,
+        "residual_km": 17.13764837978508
+      },
+      "top_residual_km": 17.14,
+      "nearest_residual_km": 17.14
+    },
+    {
+      "id": "shur",
+      "type": "region",
+      "n_identifications": 3,
+      "nearest": {
+        "label": "Ar Ruwaysat",
+        "status": "primary",
+        "score": 554,
+        "residual_km": 11.443982523944403
+      },
+      "top": {
+        "label": "Ar Ruwaysat",
+        "status": "primary",
+        "score": 554,
+        "residual_km": 11.443982523944403
+      },
+      "top_residual_km": 11.44,
+      "nearest_residual_km": 11.44
+    },
+    {
+      "id": "ur",
+      "type": "city",
+      "n_identifications": 4,
+      "nearest": {
+        "label": "Tell el Muqayyar",
+        "status": "primary",
+        "score": 703,
+        "residual_km": 9.30292639560117
+      },
+      "top": {
+        "label": "Tell el Muqayyar",
+        "status": "primary",
+        "score": 703,
+        "residual_km": 9.30292639560117
+      },
+      "top_residual_km": 9.3,
+      "nearest_residual_km": 9.3
+    },
+    {
+      "id": "lachish",
+      "type": "city",
+      "n_identifications": 1,
+      "nearest": {
+        "label": "Tell ed Duweir",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 8.113028745236315
+      },
+      "top": {
+        "label": "Tell ed Duweir",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 8.113028745236315
+      },
+      "top_residual_km": 8.11,
+      "nearest_residual_km": 8.11
+    },
+    {
+      "id": "tarsus",
+      "type": "city",
+      "n_identifications": 1,
+      "nearest": {
+        "label": "Tarsus",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 7.710830148848474
+      },
+      "top": {
+        "label": "Tarsus",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 7.710830148848474
+      },
+      "top_residual_km": 7.71,
+      "nearest_residual_km": 7.71
+    },
+    {
+      "id": "sorek",
+      "type": "valley",
+      "n_identifications": 1,
+      "nearest": {
+        "label": "Nahal Sorek",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 6.301249186359266
+      },
+      "top": {
+        "label": "Nahal Sorek",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 6.301249186359266
+      },
+      "top_residual_km": 6.3,
+      "nearest_residual_km": 6.3
+    },
+    {
+      "id": "antioch",
+      "type": "city",
+      "n_identifications": 1,
+      "nearest": {
+        "label": "Antioch on the Orontes",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 6.27763235497642
+      },
+      "top": {
+        "label": "Antioch on the Orontes",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 6.27763235497642
+      },
+      "top_residual_km": 6.28,
+      "nearest_residual_km": 6.28
+    },
+    {
+      "id": "carmel",
+      "type": "mountain",
+      "n_identifications": 1,
+      "nearest": {
+        "label": "Mount Carmel",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 6.226264440782634
+      },
+      "top": {
+        "label": "Mount Carmel",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 6.226264440782634
+      },
+      "top_residual_km": 6.23,
+      "nearest_residual_km": 6.23
+    },
+    {
+      "id": "babylon",
+      "type": "city",
+      "n_identifications": 1,
+      "nearest": {
+        "label": "Babylon",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 5.6403362261885395
+      },
+      "top": {
+        "label": "Babylon",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 5.6403362261885395
+      },
+      "top_residual_km": 5.64,
+      "nearest_residual_km": 5.64
+    },
+    {
+      "id": "capernaum",
+      "type": "city",
+      "n_identifications": 2,
+      "nearest": {
+        "label": "Khirbet Minyeh",
+        "status": "rejected",
+        "score": -18,
+        "residual_km": 5.070457263086518
+      },
+      "top": {
+        "label": "Tell Hum",
+        "status": "primary",
+        "score": 842,
+        "residual_km": 5.463160926024492
+      },
+      "top_residual_km": 5.46,
+      "nearest_residual_km": 5.07
+    },
+    {
+      "id": "mount-ebal",
+      "type": "mountain",
+      "n_identifications": 1,
+      "nearest": {
+        "label": "Mount Ebal",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 3.8198997888798343
+      },
+      "top": {
+        "label": "Mount Ebal",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 3.8198997888798343
+      },
+      "top_residual_km": 3.82,
+      "nearest_residual_km": 3.82
+    },
+    {
+      "id": "sea-galilee",
+      "type": "lake",
+      "n_identifications": 1,
+      "nearest": {
+        "label": "Sea of Galilee",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 3.02409028931779
+      },
+      "top": {
+        "label": "Sea of Galilee",
+        "status": "consensus",
+        "score": 1000,
+        "residual_km": 3.02409028931779
+      },
+      "top_residual_km": 3.02,
+      "nearest_residual_km": 3.02
+    }
+  ],
+  "selfTest": {
+    "scoreStrictlyMonotonicInStatus": false,
+    "scoreBands": {
+      "consensus": {
+        "n": 63,
+        "min": 800,
+        "max": 1000
+      },
+      "primary": {
+        "n": 22,
+        "min": 506,
+        "max": 889
+      },
+      "candidate": {
+        "n": 14,
+        "min": 250,
+        "max": 465
+      },
+      "alternative": {
+        "n": 18,
+        "min": 103,
+        "max": 240
+      },
+      "minor": {
+        "n": 77,
+        "min": 0,
+        "max": 99
+      },
+      "rejected": {
+        "n": 25,
+        "min": -206,
+        "max": -2
+      }
+    },
+    "overlaps": [
+      {
+        "higherStatus": "consensus",
+        "lowerStatus": "primary",
+        "higherMin": 800,
+        "lowerMax": 889
+      }
+    ],
+    "noteRu": "Одно перекрытие primary(до 889) / consensus(от 800). Сортировка по скору и по статусу могут дать разных победителей."
+  },
+  "reframedResultsRu": {
+    "emmaus": "Маркер стоит на Emmaus Nicopolis (1.21 км), а не на Qalunya (17.35 км). Рейтинг ставит Qalunya первой (338 против 240). Это конфликт placements.levant и identifications[].score внутри одного файла, а не смещение маркера в пустоту. Прежняя формулировка «смещён на 16–17 км» была верна арифметически и неверна по причине.",
+    "sodom": "Маркер стоит на Numeira (2.30 км) — идентификации со статусом rejected и скором -24. Самый резкий случай: размещение на кандидате, который реестр отверг.",
+    "etham": "Маркер стоит на Ismailia (2.81 км), статус rejected. Тот же класс, историческая ценность ниже."
+  },
+  "orphanBreakdownRu": "24 сироты: 11 — станции Исхода (идентификации заведомо спорны), 13 — остальные, преимущественно протяжённые объекты и места с крупным неструктурным смещением.",
+  "whatIsNotClaimedRu": "Не утверждается, что Никополь — верная локализация Эммауса, Numeira — настоящий Содом, Ismailia — настоящий Ефам. Скрипт называет обе стороны расхождения и не арбитрирует.",
+  "robustnessCrossCheck": {
+    "source": "scripts/atlas_placement_robustness.py",
+    "cleanSubsetMedianKm": 1.14,
+    "cleanSubsetSigmaKm": 0.75,
+    "noteRu": "Остаток подгонки ~1–2 км; порог 3 км взят с запасом. Фактические расстояния 1.21/2.30/2.81 км внутри шума, промахи 17–30 км — на порядок больше. Вывод устойчив к выбору порога."
+  },
+  "productHandoff": [
+    {
+      "priority": "P1",
+      "target": "emmaus",
+      "change": "Согласовать placements.levant с identifications",
+      "evidence": "маркер на Никополе 1.21 км; рейтинг на Qalunya 338 vs 240"
+    },
+    {
+      "priority": "P1",
+      "target": "sodom",
+      "change": "Маркер стоит на rejected-кандидате Numeira",
+      "evidence": "2.30 км, статус rejected, скор -24"
+    },
+    {
+      "priority": "P2",
+      "target": "etham",
+      "change": "Маркер на rejected Ismailia",
+      "evidence": "2.81 км"
+    },
+    {
+      "priority": "P2",
+      "target": "schema",
+      "change": "Определить, монотонен ли score по status",
+      "evidence": "перекрытие primary/consensus 800–889"
+    },
+    {
+      "priority": "P3",
+      "target": "13 orphans",
+      "change": "Разобрать вне кластера Исхода",
+      "evidence": "часть объясняется типом объекта"
+    }
+  ],
+  "scopeCaveats": [
+    "Обращение подгонки наследует её погрешность ~2 км.",
+    "Скрипт не арбитрирует, какое поле устарело.",
+    "21 место без идентификаций в тест не входит.",
+    "Product не изменялся."
+  ]
+}
