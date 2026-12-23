@@ -1,0 +1,16 @@
+diff --git a/projects/gb-is-my-strength/prototype/atlas-avraam/readings.py b/projects/gb-is-my-strength/prototype/atlas-avraam/readings.py
+--- a/projects/gb-is-my-strength/prototype/atlas-avraam/readings.py
++++ b/projects/gb-is-my-strength/prototype/atlas-avraam/readings.py
+@@ -120,4 +120,12 @@
+       ('hebron',0,'Внешний вид комплекса над пещерой Махпела, 23 марта 2007 года.','Eman · Public Domain')]
+     for key,n,caption,credit in credits:
+         places[key]['photos'][n].update(alt=caption,credit=credit)
++    # Candidate visible-credit corrections for the three W53 source-page conflicts.
++    # HOLD: apply only after an independent readback of the original file pages.
++    visible_credit_candidates=[
++      ('kadesh',0,'Benno Rothenberg / Meitar Collection / National Library of Israel / The Pritzker Family National Photography Collection · CC BY 4.0'),
++      ('kadesh',1,'Benno Rothenberg / Meitar Collection / National Library of Israel / The Pritzker Family National Photography Collection · CC BY 4.0'),
++      ('lahairoi',1,'Little Savage · own work · Public Domain')]
++    for key,index,credit in visible_credit_candidates:
++        places[key]['photos'][index]['credit']=credit
+     assert sum(len(p.get('photos',[])) for p in places.values())==38
