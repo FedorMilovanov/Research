@@ -30,8 +30,6 @@ VOWELS = "аеёиоуыэюяАЕЁИОУЫЭЮЯ"
 # метка на основе («бро́ня») — другое слово (бронь, бронирование).
 BAD_BRONYA = tuple("бро" + COMBINING + tail for tail in ("ня", "ни", "не", "ню", "ней", "нёй"))
 FORBIDDEN_PAIRS = ("…", "—!", "!—", "?—", "—?", "?!", "!?", "…—", "—…")
-# Цитата запрещённой формы допустима там, где рядом сказано, что она снята/неверна.
-EXCUSE_MARKERS = ("другое слово", "запрещ", "неверн", "снятое указание", "снят")
 
 
 def current_block(text: str, pos: int) -> str:
@@ -60,6 +58,18 @@ def check_blocks(text: str) -> tuple[list[str], dict[tuple[str, str], int]]:
             problems.append(f"{block}/{layer}: пустой блок")
         if len(body) > 1500:
             problems.append(f"{block}/{layer}: {len(body)} знаков > 1500")
+        for bad in BAD_BRONYA:
+            if bad in body:
+                problems.append(
+                    f"{block}/{layer}: запрещённое слово-двойник {bad!r} — "
+                    "для доспеха нужно броня́/брони́/броне́/броню́/броне́й"
+                )
+        for i, ch in enumerate(body):
+            if ch == COMBINING and (i == 0 or body[i - 1] not in VOWELS):
+                problems.append(
+                    f"{block}/{layer}: метка U+0301 не на гласной "
+                    f"({body[max(0, i - 12):i + 3]!r})"
+                )
         if layer == "tts_text":
             if re.search(r"[0-9]", body):
                 problems.append(f"{block}/{layer}: сырые цифры")
@@ -83,25 +93,19 @@ def check_blocks(text: str) -> tuple[list[str], dict[tuple[str, str], int]]:
 
 
 def check_stress(path: Path) -> list[str]:
-    """Метка U+0301 обязана стоять на гласной; «бро́ня»/«брон́я» запрещены."""
+    """Метка U+0301 обязана стоять на гласной. Без исключений и без «извинений»."""
     problems: list[str] = []
     lines = path.read_text(encoding="utf-8").splitlines()
     for no, line in enumerate(lines, 1):
-        # Цитата снятой формы допустима, если в строке сказано, что она неверна.
-        excused = any(marker.lower() in line.lower() for marker in EXCUSE_MARKERS)
+        # Исключений нет: строка не может «разрешить» себе плохую метку словами
+        # «запрещено» или «снято». Снятые формы описываются словами, не глифами.
         for i, ch in enumerate(line):
-            if ch != COMBINING or excused:
+            if ch != COMBINING:
                 continue
             if i == 0 or line[i - 1] not in VOWELS:
                 problems.append(
                     f"{path.name}:{no}: метка U+0301 не на гласной "
                     f"({line[max(0, i - 12):i + 3]!r})"
-                )
-        for bad in BAD_BRONYA:
-            if bad in line and not excused:
-                problems.append(
-                    f"{path.name}:{no}: искажённая форма «броня» {bad!r} — "
-                    "нужно броня́/брони́/броне́/броню́/броне́й"
                 )
     return problems
 

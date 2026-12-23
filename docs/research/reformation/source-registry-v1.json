@@ -2389,7 +2389,7 @@
       "documentYear": 2020,
       "title": "Cranach Digital Archive, Kritischer Katalog der Luther-Bildnisse, Bildnisgruppe 2: Martin Luther als 'Junker Joerg'",
       "evidenceClass": "B1",
-      "accessState": "FULL_OBJECT_VERIFIED",
+      "accessState": "PARTIAL_OBJECT",
       "locatorState": "EXACT_LOCATOR_VERIFIED",
       "rightsState": "RIGHTS_UNKNOWN",
       "publicationState": "REFERENCE",
@@ -2398,7 +2398,7 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://lucascranach.org/index.php/luther/portrait-2",
-      "verificationNote": "2026-12-22: read the catalogue text and notes; it calls the label 'Junker Joerg' anachronistic (Schwarz 2012, pp.209-213) and documents painted 'Junker Joerg' portraits by 1523; dendrochronology and Kaufmann's 1537 redating are reported as a scholarly dispute, not resolved here; this is art-historical apparatus, NOT a sixteenth-century source for the name or the sword",
+      "verificationNote": "2026-12-22: read the catalogue text and notes; it calls the label 'Junker Joerg' anachronistic (Schwarz 2012, pp.209-213) and documents painted 'Junker Joerg' portraits by 1523; dendrochronology and Kaufmann's 1537 redating are reported as a scholarly dispute, not resolved here; this is art-historical apparatus, NOT a sixteenth-century source for the name or the sword. Access corrected 2026-12-22 from a wrongly recorded FULL_OBJECT_VERIFIED to PARTIAL_OBJECT: only the group overview text and its notes were read, while the individual catalogue entries with plates, the printed 2020 catalogue volume and the paintings themselves were never inspected. The correction also restores the corpus-wide FULL_OBJECT_VERIFIED count to 6, where it stood before this record was added, and it is why this record no longer enters the dated 2026-11-18 rights-matrix selection (scripts/render_rights_matrix.py); the RIGHTS_HOLD itself is unchanged and still open",
       "checkedAt": "2026-12-22"
     },
     {
