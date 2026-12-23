@@ -1,8 +1,14 @@
 #!/usr/bin/env python3
-"""Проверка трёх текстовых слоёв пилота v2 в 15_invocavit_1522_scenario_v2_edit_plan.md.
+"""Проверка трёх текстовых слоёв пилота v2 и знаков ударения во всех досье.
 
-Читает файл, вынимает блоки display_text / source_text / tts_text и проверяет
-правила решения владельца для слоя синтеза. Ничего не пишет и не меняет.
+Две проверки:
+1. Блоки display_text / source_text / tts_text в
+   `15_invocavit_1522_scenario_v2_edit_plan.md` — правила слоя синтеза.
+2. Знаки ударения (U+0301) во **всех** `*.md` каталога `docs/research/reformation`:
+   метка обязана стоять на гласной, и запрещены искажённые формы слова «броня»
+   (`брон́я` — метка после «н»; `бро́ня` — ударение на основе, другое слово).
+
+Ничего не пишет и не меняет. Запуск: `python3 check_v2_text_layers.py`.
 """
 from __future__ import annotations
 
@@ -19,8 +25,13 @@ BLOCK_RE = re.compile(
 )
 HEADING_RE = re.compile(r"^### (9\.\d+\. Блок [A-Z0-9]+[^\n]*)", re.M)
 COMBINING = "\u0301"
-VOWELS = "аеёиоуыэюя"
+VOWELS = "аеёиоуыэюяАЕЁИОУЫЭЮЯ"
+# «броня» в значении «доспех» ударяется на окончание во всех падежах;
+# метка на основе («бро́ня») — другое слово (бронь, бронирование).
+BAD_BRONYA = tuple("бро" + COMBINING + tail for tail in ("ня", "ни", "не", "ню", "ней", "нёй"))
 FORBIDDEN_PAIRS = ("…", "—!", "!—", "?—", "—?", "?!", "!?", "…—", "—…")
+# Цитата запрещённой формы допустима там, где рядом сказано, что она снята/неверна.
+EXCUSE_MARKERS = ("другое слово", "запрещ", "неверн", "снятое указание", "снят")
 
 
 def current_block(text: str, pos: int) -> str:
@@ -31,7 +42,7 @@ def current_block(text: str, pos: int) -> str:
     return last
 
 
-def check(text: str) -> list[str]:
+def check_blocks(text: str) -> tuple[list[str], dict[tuple[str, str], int]]:
     problems: list[str] = []
     seen: set[tuple[str, str]] = set()
     lengths: dict[tuple[str, str], int] = {}
@@ -66,33 +77,58 @@ def check(text: str) -> list[str]:
             if re.search(r"[а-яё][A-Za-z]|[A-Za-z][а-яё]", body):
                 problems.append(f"{block}/{layer}: смесь кириллицы и латиницы в слове")
 
-        for i, ch in enumerate(body):
-            if ch != COMBINING:
-                continue
-            if i == 0 or body[i - 1].lower() not in VOWELS:
-                problems.append(
-                    f"{block}/{layer}: метка U+0301 не на гласной "
-                    f"({body[max(0, i - 12):i + 3]!r})"
-                )
-        if "бро" + COMBINING + "ня" in body:
-            problems.append(f"{block}/{layer}: запрещённая метка «бро́ня» (другое слово)")
     if not seen:
-        problems.append("в файле не найдено ни одного блока трёх слоёв")
+        problems.append("в плане не найдено ни одного блока трёх слоёв")
     return problems, lengths
 
 
+def check_stress(path: Path) -> list[str]:
+    """Метка U+0301 обязана стоять на гласной; «бро́ня»/«брон́я» запрещены."""
+    problems: list[str] = []
+    lines = path.read_text(encoding="utf-8").splitlines()
+    for no, line in enumerate(lines, 1):
+        # Цитата снятой формы допустима, если в строке сказано, что она неверна.
+        excused = any(marker.lower() in line.lower() for marker in EXCUSE_MARKERS)
+        for i, ch in enumerate(line):
+            if ch != COMBINING or excused:
+                continue
+            if i == 0 or line[i - 1] not in VOWELS:
+                problems.append(
+                    f"{path.name}:{no}: метка U+0301 не на гласной "
+                    f"({line[max(0, i - 12):i + 3]!r})"
+                )
+        for bad in BAD_BRONYA:
+            if bad in line and not excused:
+                problems.append(
+                    f"{path.name}:{no}: искажённая форма «броня» {bad!r} — "
+                    "нужно броня́/брони́/броне́/броню́/броне́й"
+                )
+    return problems
+
+
 def main() -> int:
-    text = PLAN.read_text(encoding="utf-8")
-    problems, lengths = check(text)
+    problems: list[str] = []
+    lengths: dict[tuple[str, str], int] = {}
+    if PLAN.exists():
+        problems += check_blocks(PLAN.read_text(encoding="utf-8"))[0]
+        lengths = check_blocks(PLAN.read_text(encoding="utf-8"))[1]
+    else:
+        problems.append(f"нет файла плана: {PLAN.name}")
+
+    md_files = sorted(p for p in HERE.glob("*.md"))
+    for path in md_files:
+        problems += check_stress(path)
+
     tts = {k: v for k, v in lengths.items() if k[1] == "tts_text"}
-    print(f"Файл: {PLAN.name}")
+    print(f"План: {PLAN.name}")
     print(f"Блоков tts_text: {len(tts)}; максимум знаков: {max(tts.values()) if tts else 0}")
+    print(f"Проверено файлов на ударения: {len(md_files)}")
     if problems:
         print("ПРОБЛЕМЫ:")
         for p in problems:
             print("  -", p)
         return 1
-    print("OK: все блоки проходят правила слоя синтеза")
+    print("OK: блоки проходят правила слоя синтеза, знаки ударения корректны")
     return 0
 
 
