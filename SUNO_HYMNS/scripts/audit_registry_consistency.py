@@ -19,6 +19,7 @@
 import json
 import pathlib
 import re
+import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -116,6 +117,15 @@ def main():
                 core = tok.strip(".,;:()«»\"'—–-")
                 if CYR.search(core) and LAT.search(core) and len(core) > 2:
                     notes.append(f"{doc.relative_to(ROOT)}:{i}: смешанная запись «{core}»")
+
+    # The generated HOLD mirror previously drifted while all other checks were green.
+    # Run the same renderer in read-only mode; do not introduce a second definition.
+    hold_check = subprocess.run(
+        [sys.executable, "-B", str(ROOT / "SUNO_HYMNS" / "scripts" / "render_hold_ledger.py"), "--check"],
+        check=False,
+    )
+    if hold_check.returncode:
+        problems.append("OPEN_HOLDS.md не соответствует реестрам")
 
     print(f"источников: {n_src}   претензий: {n_clm}")
     print(f"документов проверено: {len(docs) + len(list(ROOT.glob('SUNO_HYMNS/**/*.md')))}")
