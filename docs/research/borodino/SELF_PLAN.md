@@ -641,3 +641,8 @@ Sources: [TLFi/CNRTL, GROGNARD, § Étymologie et histoire](https://www.cnrtl.fr
 ### W31 — Cadet-Gassicourt quotation located in Larchey (1881)
 
 Loredan Larchey, *Dictionnaire historique d’argot*, Dentu, 1881, entry GROGNARD, explicitly attributes the following sentence to Cadet-Gassicourt: «On appelle grognard, à l’armée, les soldats qui ont déjà beaucoup de service et qui portent des moustaches.» [Transcription](https://fr.wikisource.org/wiki/Dictionnaire_historique_d%E2%80%99argot_/%C3%89dition_Dentu/1881/G). This is an intermediary quotation witness for BR-S247, not an independently verified passage in the 1818 original. It supports the broad veteran-soldier meaning, without establishing an exclusive Old Guard usage or a Borodino origin. Original page and context remain open. No duplicate source ID or participant-letter count increment.
+
+
+### W32 — chronology and manuscript/print distinction
+
+[Godlewski and Linden, Fondation Napoléon](https://www.napoleon.org/en/history-of-the-two-empires/articles/how-history-is-written-marechal-lannes-last-words-to-napoleon/) report that Cadet-Gassicourt's preliminary reflections date the manuscript to 1812, and document a substantial interpolation in the 1818 printed edition. This offers a possible explanation for TLFi's 1812 dating, not proof that the grognard passage was in the manuscript. Distinguish 1809 campaign, 1812 manuscript dating, 1818 publication. [TLFi](https://www.cnrtl.fr/definition/grognard). Original passage remains unlocated. No source count increment.
