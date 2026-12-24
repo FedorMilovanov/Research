@@ -165,24 +165,32 @@
 
 Открытые вопросы: LOCATOR_HOLD на полный текст Da Riva и Becking, на непосредственную сверку музейных карточек (масоретский текст WLC и греческая проекция BiblIndex теперь сверены, критический аппарат LXX остаётся вне заявленного объёма; русский Синодальный перечень сверен; RINBE 1/1, с. 115, прочитана текстовая проекция, визуальный снимок недоступен); ARCHIVE_HOLD на скачивание и readback оригинала фото; RIGHTS_HOLD на прорисовку Юрсы и прочие непроверенные изображения; PUBLICATION_HOLD до редакционной приёмки. Не использовать искусственные артефакты из дизайн-макетов как иллюстрации предметов. Не выдавать предложенный заголовок, подписи или byline за утверждённые финальные метаданные.
 
-## Downstream publication candidate
+## Downstream publication status — live in GB (verified 2026-12-24)
 
 - GB repository: `FedorMilovanov/gb-is-my-strength`.
-- Canonical successor PR: [#2542 — Библия — история и археология — первый выпуск](https://github.com/FedorMilovanov/gb-is-my-strength/pull/2542). Predecessor PR #2541 is closed as superseded; its branch is preserved as evidence.
-- Canonical article candidate: `/articles/nebo-sarsekim-jeremiah-39/`.
-- Department landing candidate: `/bible-history-archaeology/`.
-- The GB article is a reader-facing adaptation of this dossier, not a second research record. The current research document remains the canonical evidence map; future corrections should be made here first and then propagated to GB.
-- Publication status: DRAFT / CI IN PROGRESS on GB PR #2542; do not describe the article as live until the PR is merged and production is verified. The exact licensed BM 114789 photograph is stored locally in the GB successor branch; attribution and CC BY-SA 4.0 conditions are recorded in `public/images/archaeology/ATTRIBUTION.md`. The social preview uses the existing site-owned `images/og-preview-1200x630.webp` as a general editorial illustration, not as a photograph of the tablet; the authentic tablet image remains the displayed artifact and JSON-LD primary image. The route also depends on GB SYSTEM PR #2543, which introduces an explicit date source for indexable sitemap routes intentionally excluded from the search manifest.
+- Canonical successor PR: [#2542 — Библия — история и археология — первый выпуск](https://github.com/FedorMilovanov/gb-is-my-strength/pull/2542). **Merged 2026-12-12 12:38:48Z**, merge commit `6b98dcf97df5ef06dbf84057a84735780e2e2340`. Predecessor PR #2541 is superseded and remains historical evidence.
+- Current Product MAIN read on 2026-12-24: `1a9b1ecc492639e521ecacff04434e5443861110`.
+- Canonical article: [`/articles/nebo-sarsekim-jeremiah-39/`](https://gospod-bog.ru/articles/nebo-sarsekim-jeremiah-39/).
+- Department landing page: [`/bible-history-archaeology/`](https://gospod-bog.ru/bible-history-archaeology/).
 
-## Current GB integration blockers (2026-12-11)
+**Production readback (2026-12-24):** both public URLs were fetched successfully from `gospod-bog.ru`. The article returns its canonical title, article metadata dated 2026-12-11, section “Библия — история и археология”, and the complete reader-facing article body. The landing page returns its expected title and department introduction. The current Product route profile `data/route-profiles/articles-nebo-sarsekim-jeremiah-39.json` is blob `6441f542492dba4fe6be6b389817cea8533190ce` and records `currentStatus=production-dist`, `mdxStatus=canonical`, `legacyStatus=absent`, `migrationMode=strict-native`.
 
-The successor publication candidate is **GB PR #2542**; predecessor PR #2541 is retired and must not be reopened or treated as canonical.
+The earlier GB integration blockers below are historical and are no longer active blockers: the successor PR #2542 is merged, its owner-reported exact-head CI passed, the route profile records production-dist, and the live article and landing page are accessible. This confirms downstream Product publication. It does **not** by itself constitute separate editorial/scientific acceptance of this Research dossier, nor does it clear any evidence, locator, archive, rights or source HOLD in this document. The live server did not expose an independently verified deployment commit SHA in this readback; do not infer one from Product MAIN.
 
-1. **Native article rendering:** the exact-head Native Source Contract found no H1 and no Pagefind body. Read-only source tracing identified the cause: `NeboSarsekimArticlePage.astro` passes its entire body into `NeboSarsekimPageChrome.astro`, but the chrome component currently has no `<slot />`. Restore the slot once at the intended content position, then verify the built HTML rather than adding duplicate headings or a detached Pagefind marker.
-2. **Article search/RSS/sitemap rows:** the article is `searchManifestPolicy=include`, but it is not yet in `data/search-manifest.json`. The normalizer reports one deterministic `ADD` candidate. The authorized `autofix` job is skipped until the lane owner triggers it; generated manifest, RSS and sitemap files must not be hand-edited.
-3. **Department sitemap ownership:** `/bible-history-archaeology/` is intentionally excluded from the search manifest but included in the sitemap. The old sitemap normalizer incorrectly required a manifest row. GB SYSTEM PR #2543 provides the new `sitemapLastmod` contract; the department route must set an explicit timestamp before the route lane can pass Source Authority.
+The GB article is a reader-facing adaptation of this dossier, not a second research record. This Research document remains the canonical evidence map; future corrections should be made here first and then propagated to GB. The article and landing page are read-only production surfaces in this task.
 
-These are publication/integration blockers, not changes to the historical identification or the evidence grades in this dossier.
+The exact licensed BM 114789 photograph is stored in the GB successor branch as `public/images/archaeology/bm-114789-zunkir.jpg`; attribution and CC BY-SA 4.0 conditions are recorded in `public/images/archaeology/ATTRIBUTION.md`. The social preview uses the existing site-owned `images/og-preview-1200x630.webp` as a general editorial illustration, not as a photograph of the tablet; the authentic tablet image remains the displayed artifact and JSON-LD primary image.
+
+## Historical GB integration blockers — resolved by PR #2542 (2026-12-12)
+
+The following three items were the blockers recorded on 2026-12-11. They are retained here as history, not as open tasks:
+
+1. **Native article rendering:** the missing `<slot />` in `NeboSarsekimPageChrome.astro` was addressed in the successor publication work; the current live article returns its full reader-facing body, and the current route profile records strict native MDX with no legacy path.
+2. **Article search/RSS/sitemap rows:** the successor publication PR was merged with the repository's exact-head checks passing. This dossier no longer treats the old manifest/RSS/sitemap normalizer result as a current blocker. Any future regression must be established against current Product MAIN and generated projections, not by replaying the 2026-12-11 snapshot.
+3. **Department sitemap ownership:** the successor/system work was merged; the live department landing page is accessible. The former requirement for an explicit `sitemapLastmod` is historical, not an open blocker for this article.
+
+These were publication/integration blockers, not changes to the historical identification or the evidence grades in this dossier. The Research-level editorial and scholarly HOLDs remain separate and unchanged.
+
 ## Visual asset candidates for the department landing page
 
 These are future editorial teasers, not evidence for the BM 114789 identification. Each image has its own source and rights record; do not merge them into a collage.
