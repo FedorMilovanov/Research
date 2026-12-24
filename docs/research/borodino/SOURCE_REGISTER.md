@@ -617,3 +617,24 @@ No original manuscript acquired or collated. No publication rights cleared. LINK
 - Sauret, Otenin, Delaval, Boudousquié and Rattier already have related W9/W11 entries; compare exact author/date/edition before assigning any further IDs.
 
 No new manuscript binary acquired; no publication rights cleared. LINK_ONLY / RESEARCH_ONLY.
+
+
+## 38. BR-FR — W26–W28: плен, русская память и переписка Бертье · 2026-12-24
+
+| ID | Owner | Издание/объект и URL | Класс; access/read | Следующее действие |
+|---|---|---|---|---|
+| BR-S243 | HIST/LIFE/FR | Marie-Pierre Rey, «La Sibérie des soldats napoléoniens en exil», in *L’invention de la Sibérie*, Institut d’études slaves, 2014, pp.90–99, [study](https://www.academia.edu/100615290/L_invention_de_la_Sib%C3%A9rie_par_les_voyageurs_et_%C3%A9crivains_fran%C3%A7ais_XVIIIe_XIXe_si%C3%A8cles_) | B1 scholarly chapter; READ_EXCERPTS pp.95–99 and notes 18–34; W26 | cites Beulay's 1907 memoir about reading French novels aloud in Ufa in 1814; source of anecdote not collated. Ufa is not Siberia geographically. Beulay is already present in W13; this is a secondary interpretive source, not a new primary witness |
+| BR-S244 | HIST/LIFE/FR | Louis-Alexandre Berthier → Michel-Louis-Étienne Regnaud de Saint-Jean d’Angély, Moscow 19.09.1812, Osenat lot12, [catalogue excerpt](https://www.osenat.com/lot/119288/16442560-12-berthier-louis-alexandre-lettre-autographe-signee-a) | A1 derivative excerpt / C commercial autograph catalogue; READ_EXCERPTS of the provided quotation with ellipses/editorial additions; two-page autograph not independently inspected; W28 | Berthier thanks for congratulations on birth of daughter, promises help to recipient's son, claims army has bread and wine, and accuses Russians of fire. Those are the writer's assertions, not proof of supply or fire causation. Compare with Hubaille, Davout and Stroganov; do not treat cross-side correspondence as corroboration without independent verification |
+| BR-S245 | HIST/LIFE/FR | Jacques Godechot, «Lettres de conscrits de 1812 et 1813», *Annales historiques de la Révolution française* 210 (1972), p.627, [Persée](https://www.persee.fr/doc/ahrf_0003-4436_1972_num_210_1_4686?pageId=T1_627) | B1 scholarly edition/introduction; READ_EXCERPTS of p.627 and beginning of first letter only; pp.628–630 unavailable; W28 | editor lists 16 letters: nine Nicolas Florimond Pourcelle, four his younger brother, two brother's comrades, one Lucotte. First available letter starts 25.10.1812 in Paris and concerns Malet conspiracy; Pourcelle's Russian campaign participation is not established (service noted in 1813). Exclude from the 50 full participant-letter target; use only for French home-front reception |
+
+### W26–W28 deduplication and status
+
+- CADN 1AE/161 remains BR-S221; W26 adds provenance detail only. The Bassano/Maret 22.09.1812 letter is catalogued, not read. 724PO/1/12 is a distinct archival route to Paris correspondence, not the same letter; no new BR-S until exact document is inspected.
+- Vyazemsky's *Письма ветерана 1812 года* remains BR-S222: read excerpts from LETTRE XXI and preface, not all 30 letters; 1854 Crimean-War polemic, not a contemporary diary.
+- Beulay remains the underlying memoir source previously registered in the prisoner-corpus intake; BR-S243 is Rey's secondary interpretation, not a second Beulay witness.
+- D'Horrer's three documents remain BR-S219: two letters by the same author on 01.01.1813 are distinct documents but not independent authors; the Condé reply is a third separate document.
+- Stroganov №306–314 remain BR-S220, Russian commander writing in French. OCR not collated; preserve old-style/new-style date pairs. №311's music episode does not establish a French soldier audience or identify any melody.
+- Berthier's 19.09 letter is an excerpt from an autograph catalogue, not a complete letter transcription; do not confuse it with the separate official Bassano/Maret dispatch BR-S221.
+- Pourcelle's 1812–1813 conscript corpus is not a set of 16 letters from the Russian campaign; no participation in Borodino is established.
+
+No new manuscript binary acquired; no publication rights cleared. LINK_ONLY / RESEARCH_ONLY.
