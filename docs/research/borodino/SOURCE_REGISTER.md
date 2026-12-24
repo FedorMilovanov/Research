@@ -582,3 +582,20 @@ No new manuscript binaries acquired; no rights cleared. LINK_ONLY / RESEARCH_ONL
 - Gazo's unnamed French melodies in Yarensk establish a memoir's claim of musical practice, not a recoverable song list or proof of a particular tune. Do not use for SUNO repertoire without a named/verified text or melody.
 
 No manuscript binaries acquired; no publication rights cleared. LINK_ONLY / RESEARCH_ONLY.
+
+
+## 36. BR-FR — W24: Watier и походные библиотеки · 2026-12-24
+
+| ID | Owner | Издание/объект и URL | Класс; access/read | Следующее действие |
+|---|---|---|---|---|
+| BR-S239 | HIST/LIFE/FR | «Les livres à la guerre : les bibliothèques portatives de Napoléon Ier», BnF Experts, [PDF](https://experts.bnf.fr/sites/default/files/les_livres_a_la_guerre_les_bibliotheque.pdf), printed pp.317–318, 324–325; [HTML manifestation](https://www.academia.edu/2384005/_Les_livres_%C3%A0_la_guerre_les_biblioth%C3%A8ques_particuli%C3%A8res_de_Napol%C3%A9on_Ier_) | B1 scholarly study; READ_EXCERPTS of identified passages, not full study; screenshots of PDF indices 13/19 unavailable; W24 | separates portable library, dispatches and borrowed books. Citations: Napoleon → Barbier 07.05.1812; Méneval → Barbier 07.08 Vitebsk; Duroc → Leduc 27.08 Slavkovo and 11.09 Mojaïsk; Duroc → Barbier 30.09 Moscow; Fain → Barbier 26.02.1813. Archival references include BnF Ms. fr.6580 fol.101/104/110, but autographs not inspected. A reported 14-day delivery is one instance, not a general postal average. Do not claim every book was received or read; study itself says the complete list of books read by Napoleon in Russia cannot be established |
+| BR-S240 | HIST/LIFE/FR | *Mes campagnes (1792–1815)*, Pion des Loches, Firmin-Didot 1889, [Google Books catalogue](https://books.google.com/books?id=PdklCW0LCNkC), [Auxerre library catalogue](https://bm-auxerre.fr/index.php/notices/mes-campagnes-1792-1815-0) | A1 memoir as a potential primary edition; CATALOG_ONLY; W24 bibliographic lead, no passage read | BnF study refers to French books taken from Moscow palaces, but no specific Pion passage has been extracted. Obtain exact edition/page before making a claim about soldiers’ reading practices |
+
+### W24 cross-reference / deduplication
+
+- The three full available Watier text blocks (04.12.1812, 17.01.1813, and 21.01.1812) are part of the correspondence already represented by BR-S217. The 21.01.1812 letter is pre-campaign courtship correspondence and is not evidence from Russia; do not create a new source ID for it.
+- The two 04.12 and 17.01 blocks are already covered by BR-S217 and W20. Do not count the Master 2 dissertation and its repeated annex excerpts as separate primary witnesses.
+- Bergognié's 20.08.1812 book-carrying reference overlaps W8 L34; no new record. Stendhal's book-reading episode is an additional locator in the existing Stendhal family, not a new author.
+- Pion des Loches, Réguinot, and the unidentified Stettin letter remain bibliographic/index leads until a relevant page or text is read.
+
+No original manuscript acquired or collated. No publication rights cleared. LINK_ONLY / RESEARCH_ONLY.
