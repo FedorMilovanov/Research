@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "registryId": "SUNO-HYMNS-SOURCE-REGISTRY-V1",
- "asOf": "2026-11-03",
+ "asOf": "2026-12-13",
  "note": "Project-local source inventory. The repository root evidence policy remains controlling; source class and operational states are separate. For a historical source served through a modern digital presentation, evidenceClass describes the underlying source when stated, while accessState and rightsState describe what is actually accessed and can be reused.",
  "fields": [
   "evidenceClass",
@@ -2453,6 +2453,200 @@
    "limits": "Класс C: сетевой указатель, а не исследование. Арифметика «150 лет от 6 г. → 156 г.» — вывод сайта, а не моя проверка. Годы правления и имя отца Квириния я по этому источнику не проверял. Дата в самом тексте Апологии не названа."
   },
   {
+   "id": "SRC-PHOS-SERIES-JUSTIN-MINNS-PARVIS-2009",
+   "title": "Denis Minns and Paul Parvis (eds.), Justin, Philosopher and Martyr: Apologies (Oxford Early Christian Texts; Oxford University Press, 2009), pp. 58, 259",
+   "url": "https://books.google.com/books?id=TFsVDAAAQBAJ",
+   "type": "Критическое издание греческого текста и комментарий; Google Books даёт ограниченные сниппеты p. 259, а OUP/PagePlace-превью — введение о рукописной традиции, но не полный комментарий",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "На p. 259 официальный Google Books snippet подтверждает мнение редакторов, что крупное единое воскресное собрание маловероятно; другой snippet называет ἐπὶ τὸ αὐτὸ συνέλευσις плеонастическим и приводит параллели 1 Cor. 11:20, 14:23 и Barnabas 4.10.",
+    "На p. 259 отмечены текстовые трудности у начала 1 Apol. 67: неясный референт τούτων, возможные маргинальные пометы или повреждённое обсуждение агапы, а также возможный переписческий/редакторский ремонт; μετὰ ταῦτα могло быть пометой о месте вставки или возвращения фрагмента.",
+    "Фрагмент с p. 58 допускает, что ответ Иустина Рустика о месте встречи мог уклончиво относиться к месту преподавания, чтобы не указывать места христианского богослужения.",
+    "OUP/PagePlace-preview (все 8 доступных chunks): Minns–Parvis считают C потомком A, вероятно не менее чем через две ступени; отмечают грубые ошибки C в 1 Apol. 67.3 и 67.8 и зависимое чтение C без καὶ κράματος в 65.3.",
+    "Jon English Lee (2014), note 7 (https://founders.org/articles/where-is-the-sabbath-in-the-early-church-part-3/), локализует процитированную оценку вероятности собрания как Minns–Parvis p. 259 n. 3; это вторичный указатель локатора, не самостоятельная академическая оценка Shea."
+   ],
+   "limits": [
+    "Полные pp. 58, 259 и прим. 3 не прочитаны; Google Books прямо сообщает, что p. 259 не доступна для полного просмотра. Номер n. 3 подтверждён по вторичной цитате, а не по изображению страницы.",
+    "Превью Oxford University Press ограничено введением и не содержит комментария p. 259; текстологические наблюдения не устанавливают происхождение всего воскресного блока.",
+    "В доступных материалах нет прямой оценки гипотезы Shea; не превращать замечание о маловероятном масштабе или варианты рукописей в вывод об интерполяции.",
+    "Каталог BIS, повторно проверенный 2026-12-13, указывает экземпляр V 8=39583 в magasin Sorbonne как DISPONIBLE; это подтверждает только физический маршрут, не полный доступ к содержанию и не чтение p. 259/n. 3.",
+    "EBSCO ORBIS guest view (checked 2026-12-13) returns the local catbis.bis-sorbonne.fr record for the printed volume (ISBN 978-0-19-954250-5; V 8=39583), not a digital full-text object. The EBSCO Publications Finder query route returned a temporary server error; electronic availability or absence is not established. See dossier § 17. EBSCO ORBIS details record: https://research.ebsco.com/c/lkfw6d/search/details/djix33zion?q=Justin%20Philosopher%20and%20Martyr"
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-PAULING-TEI-2017",
+   "title": "Eastern Non-Interpolations, TEI transcriptions of 1 Apol. 65–67 in Parisinus gr. 450 and Ottobonianus gr. 274 (2017)",
+   "url": "https://enipolatio.hypotheses.org/772",
+   "type": "Публикационная страница двух рукописных TEI-транскрипций; сообщает имена файлов, охват и условия лицензии",
+   "evidenceClass": "B1",
+   "accessState": "LINK_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD"
+   ],
+   "supports": [
+    "Страница сообщает, что ZIP содержит Iust_Apol_65-67_parisinus.xml и Iust_Apol_65-67_ottobonianus.xml; охват Parisinus — fol. 236r, l. 22–238v, l. 4, Ottobonianus — fols. 1r–2r.",
+    "Указана лицензия CC BY-SA 2.0 Germany и MD5 ZIP 7c77da2f1abeec7ca0569f828f374e1e; WordPress REST metadata называет размер вложения 11 425 байт."
+   ],
+   "limits": [
+    "Запрос архива через доступный просмотрщик страницы вернул HTTP 500; байты не получены, MD5 не проверен, построчная сверка A/C не выполнялась. Новый публичный маршрут проверен: поиск репозиториев и истории изменений по проекту и именам файлов не выявил зеркала; интерфейс поиска по исходному коду в просмотрщике требует входа. Найденная коллекция текста Иустина основана на печатном Рашене 1911 г., а не на рукописных транскрипциях A/C, поэтому она не годится для этой колляции. Это ограниченный поиск, не доказательство отсутствия зеркала.",
+    "Метаданные и лицензия не сообщают, какие чтения содержатся в транскрипциях; их нельзя считать доказательством авторства воскресного блока. Лицензия относится к транскрипциям, не автоматически к изображениям рукописей."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-LAMPE-2003",
+   "title": "Peter Lampe, From Paul to Valentinus: Christians at Rome in the First Two Centuries (Fortress Press, 2003), p. 365",
+   "url": "https://books.google.com/books?id=s98K8snXyeUC&jscmd=SearchWithinVolume2&q=%22in+this+text+Justin+reports%22",
+   "type": "Монография по социальной истории римского христианства; официальный Google Books даёт только поисковые фрагменты с p. 365",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Официальные фрагменты Google Books с p. 365 говорят, что центральное собрание римского христианства в городе здесь «никак не предполагается»; Лампе понимает описание Юстина шире — как относящееся к христианам не только в Риме, но по всему миру, в городах и селениях.",
+    "Лампе характеризует 1 Apol. 67 как типовой воскресный чин домашней церковной общины, повторяемый во многих местах; сопоставляет его с Acta Justini 3 и Dial. 47.2, где речь идёт о домашних местах собрания.",
+    "В сниппете с p. 365 Лампе предостерегает от отождествления προεστώς с монархическим римским епископом, возглавляющим единое городское богослужение: это означало бы привнести в пассаж то, чего в нём нет."
+   ],
+   "limits": [
+    "Доступны только поисковые фрагменты официального Google Books по p. 365; полная страница 365 и соседняя p. 366 не прочитаны, контекст не проверен целиком.",
+    "Это независимая социально-историческая трактовка масштаба собрания; доступные фрагменты не показывают прямого ответа Shea и не дают вывода о происхождении или авторстве воскресного блока.",
+    "Права на воспроизведение фрагментов и публикационное использование отдельно не установлены.",
+    "Каталог BIS, повторно проверенный 2026-12-13, указывает экземпляр M 8=55794 в magasin Sorbonne как DISPONIBLE; это подтверждает только физический маршрут, не полный доступ к содержанию и не чтение pp. 365–366.",
+    "EBSCO ORBIS guest view (checked 2026-12-13) returns the local catbis.bis-sorbonne.fr record for the printed volume (ISBN 978-0-8006-2702-7; M 8=55794), not a digital full-text object. The EBSCO Publications Finder query route returned a temporary server error; electronic availability or absence is not established. See dossier § 17. EBSCO ORBIS details record: https://research.ebsco.com/c/lkfw6d/search/details/pp4pxloyyf?q=From%20Paul%20to%20Valentinus%20Peter%20Lampe"
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-REIF-1993",
+   "title": "Stefan C. Reif, Judaism and Hebrew Prayer: New Perspectives on Jewish Liturgical History (Cambridge: Cambridge University Press, 1993), cited locator p. 59 n. 12",
+   "url": "https://books.google.com/books?id=2CGKCuOL1c0C",
+   "type": "Библиографическая запись монографии и ограниченный просмотрщик Google Books; требуемый текст p. 59 n. 12 не получен",
+   "evidenceClass": "B1",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Библиографическая идентификация книги и оглавление: глава «The early liturgy of the synagogue» начинается на p. 53; содержание p. 59 n. 12 не установлено."
+   ],
+   "limits": [
+    "Просмотрщик Google Books сообщает, что p. 59 недоступна/ограничена лимитом; текст сноски не прочитан. Поиск по ограниченному превью для Justin, Justin Martyr и Apol. не дал результата, но не доказывает отсутствия упоминаний в книге.",
+    "Книга издана в 1993 г. и предшествует статье Shea (2001), поэтому не может быть ответом на её гипотезу. Cambridge Core и Internet Archive ранее также не дали нужную страницу."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-SHEA-2001",
+   "title": "William H. Shea, ‘Justin Martyr’s Sunday Worship Statement: A Forged Appendix’, Journal of the Adventist Theological Society 12/2 (Autumn 2001), 1–15",
+   "url": "https://digitalcommons.andrews.edu/jats/vol12/iss2/1/",
+   "type": "Полный текст статьи и PDF в Digital Commons Andrews University; авторский аргумент о возможной вставке воскресного блока после начальной доксологии 1 Apol. 67",
+   "evidenceClass": "B1",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Shea считает начальные строки 1 Apol. 67 продолжением описания в главах 65–66 и выдвигает гипотезу, что следующий воскресный блок является поздней вставкой; он связывает его с приложенными императорскими письмами и даёт предположительную датировку III–IV вв.",
+    "В качестве доводов Shea использует положение материала в конце Апологии, литературные связи глав 65–67, формулировки о днях недели и сопоставление с Dialogue with Trypho и Martyrdom of Justin."
+   ],
+   "limits": [
+    "Это полный текст исходной гипотезы, а не её независимая проверка; аргументы и предположительная датировка принадлежат Shea.",
+    "Статья сама по себе не устанавливает происхождение воскресного блока. Положение в конце текста и внутренняя литературная аргументация не равны раннему независимому рукописному свидетельству.",
+    "Права на повторное воспроизведение статьи отдельно не установлены.",
+    "The accessed article PDF and open Digital Commons record do not provide an individual review report, reviewer names, editorial decision, or recusal statement; that absence does not establish that the article was not reviewed."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-ECKHARDT-2020",
+   "title": "Benedikt Eckhardt, ‘Wine, Water and the Missing Symposium in Justin’s First Apology’, Vigiliae Christianae 74/5 (2020), 471–486",
+   "url": "https://www.pure.ed.ac.uk/ws/files/186138785/EckhardtVC2020WineWaterAndTheMissingSymposium.pdf",
+   "type": "Полный открытый текст статьи с разбором рукописей и ритуального контекста 1 Apol. 65–67; CC BY 4.0",
+   "evidenceClass": "B1",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [],
+   "supports": [
+    "Рассматривает передачу текста 1 Apol. 65–67, соотношение Parisinus Graecus 450 (A) и Ottobonianus Graecus 274 (O), а также варианты в 65.3, 67.3 и 67.8.",
+    "Объясняет, почему текстологические разночтения и реконструкция ритуала не дают автоматического вывода о происхождении всей главы 67.",
+    "В прочитанной статье прямой оценки гипотезы интерполяции Shea не обнаружено."
+   ],
+   "limits": [
+    "Статья посвящена истории передачи и интерпретации описания трапезы, а не прямому разбору тезиса Shea о поздней вставке.",
+    "P.Oxy. 78.5129 относится к 1 Apol. 50.12 и 51.4–5, а не к главе 67; рукописные варианты внутри 67 не устанавливают происхождение всего блока."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-WASSERMAN-2022",
+   "title": "Tommy Wasserman, ‘Liturgical Influences on the Text of the New Testament’, in Why We Sing: Music, Word, and Liturgy in Early Christianity (Brill, 2022), 49–79",
+   "url": "https://brill.com/display/book/9789004522053/BP000002.xml?language=en",
+   "type": "Полный текст главы, прочитанный по всем 25 частям веб-страницы издателя",
+   "evidenceClass": "B1",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Рассматривает 1 Apol. 67 как первое надёжное свидетельство регулярного литургического чтения Евангелий и обсуждает чтение, наставление, молитву и Евхаристию.",
+    "Упоминает возражение Clemens Leonhard о том, как классифицировать практику у Юстина; разногласие касается характера собрания и термина «литургическое чтение», а не происхождения главы 67.",
+    "Прямой оценки гипотезы Shea в прочитанной главе нет."
+   ],
+   "limits": [
+    "Современная литургическая интерпретация не является самостоятельным рукописным доказательством авторства.",
+    "Вывод о спонтанности молитвы из слов ‘to the best of his ability’ является интерпретацией; формула сама по себе не определяет, была ли молитва подготовлена или записана.",
+    "Условия повторного воспроизведения текста главы отдельно не установлены."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-LEONHARD-2018",
+   "title": "Clemens Leonhard, ‘No Liturgical Need for a Gospel in the Second Century’, in Das Neue Testament und sein Text im 2. Jahrhundert, ed. Jan Heilmann and Matthias Klinghardt, TANZ 61 (2018), 89–106",
+   "url": "https://elibrary.narr.digital/xibrary/10.24053-9783772056406",
+   "type": "Издательская страница книги и ограниченные поисковые фрагменты главы в Google Books; просмотрены сниппеты с локаторами pp. 95–101, не полный текст",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Фрагменты Google Books с pp. 95–101 показывают, что Leonhard оспаривает представление собрания Юстина как стандартизированной «Liturgy of the Word» и описывает группу Юстина в философском контексте; его тезис относится к классификации практики.",
+    "Доступные фрагменты не дают прямого разбора гипотезы Shea об интерполяции и не связывают спор о термине «литургия» с неподлинностью главы 67."
+   ],
+   "limits": [
+    "Прочитаны только поисковые фрагменты с отдельных страниц, не главы 89–106 целиком; отсутствие обсуждения Shea в этих фрагментах не доказывает, что его нет в полной главе.",
+    "Издательская eLibrary указывает Open/Free Access, но ссылки на главу сообщали об отсутствии прав доступа; PDF из репозитория Тюбингена завершался HTTP 500. Полный текст не получен.",
+    "Фрагментированная выдача Google Books не заменяет чтение статьи и не позволяет приписывать автору вывод об аутентичности главы. Проверенный поиск по книге: https://books.google.com/books?id=bCr1DwAAQBAJ&jscmd=SearchWithinVolume2&q=%22Justin%22."
+   ]
+  },
+  {
    "id": "SRC-PHOS-OXY-EDITIO-PRINCEPS-1922",
    "title": "Grenfell B. P. & Hunt A. S., The Oxyrhynchus Papyri, vol. XV (London, 1922), № 1786 «Christian Hymn with Musical Notation», с. 21–25 — editio princeps Оксиринхского гимна: описание, дата, транскрипция с нотами, построчный комментарий (скан Internet Archive, oxyrhynchuspapyr15gren)",
    "url": "https://archive.org/download/oxyrhynchuspapyr15gren/oxyrhynchuspapyr15gren_djvu.txt",
@@ -3282,6 +3476,497 @@
     "Древнейшее документальное свидетельство григорианского напева гимна"
    ],
    "limits": "Факсимиле не открывалось; между смертью Амвросия (397) и этим списком — около семисот лет, из которых четыреста без нотации вовсе."
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-OUP-METADATA-2009",
+   "title": "Oxford University Press, official product record for Denis Minns and Paul Parvis (eds.), Justin, Philosopher and Martyr: Apologies (2009)",
+   "url": "https://global.oup.com/academic/product/justin-philosopher-and-martyr-apologies-9780199542505?cc=us&lang=en",
+   "type": "Официальная карточка издателя; прочитаны доступные чанки страницы с библиографией и описанием критического издания",
+   "evidenceClass": "A3",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OUP identifies the title, editors Denis Minns and Paul Parvis, the Oxford Early Christian Texts series, publication date 11 October 2009, and print ISBN 9780199542505.",
+    "The publisher describes a critical Greek text of Justin’s Apologies with introduction, English translation, and textual commentary; the page offers an ebook but does not connect it to OSEO or a BIS license."
+   ],
+   "limits": "Получены и прочитаны только доступные чанки 0–2 из 5; релевантные метаданные находятся в них, но карточка не читалась целиком. Эта страница не доказывает включение книги в OSEO и не устанавливает институциональное право доступа. eISBN 9780191570841 взят из официального PagePlace preview URL, связанного с этим изданием, а не из прочитанных чанков этой карточки."
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-OSEO-SEARCH-2026",
+   "title": "Oxford Scholarly Editions Online — официальные ответы поиска по ISBN и точному заглавию Minns–Parvis (2026-12-13)",
+   "url": "https://www.oxfordscholarlyeditions.com/noresults?access=all&level=all&noresults=true&onlyPreferredWorks=true&pageSize=20&q=%22Justin%2C+Philosopher+and+Martyr%3A+Apologies%22&sort=relevance",
+   "type": "Официальные страницы результатов поиска OSEO; каждый указанный запрос открыт напрямую",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Официальная OSEO-страница возвращает “No Results” по печатному ISBN 9780199542505: https://www.oxfordscholarlyeditions.com/search?q=9780199542505.",
+    "Официальная OSEO-страница возвращает “No Results” по eISBN 9780191570841: https://www.oxfordscholarlyeditions.com/search?q=9780191570841.",
+    "Запрос точного заглавия в кавычках также возвращает “No Results”; запрос “Minns Parvis” даёт четыре упоминания в других изданиях, а не запись книги."
+   ],
+   "limits": "Это фиксирует только ответы конкретных запросов в публичном поиске OSEO на дату проверки. Отсутствие результата не доказывает, что книга отсутствует в OSEO или недоступна через иной путь: поиск может не индексировать метаданные ожидаемым образом. Не выводить из него ни отсутствие книги, ни BIS entitlement, ни модуль или локальный код SUB/PA."
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-OSEO-TITLELIST-2026",
+   "title": "Oxford Scholarly Editions Online, официальный полный title list (XLSX, October 2026)",
+   "url": "https://www.oxfordscholarlyeditions.com/fileasset/OSEO-Title-List-Oct-26.xlsx",
+   "type": "Официальный список изданий OSEO с доступом по модулям; title-list landing page: https://www.oxfordscholarlyeditions.com/page/18/title-lists",
+   "evidenceClass": "A3",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "EVIDENCE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "В предыдущем проходе накопительно получены все индексы чанков официального XLSX: 0–123 из 124; в просмотренном извлечении строка Minns–Parvis не установлена.",
+    "Официальная страница title lists называет файл October 2026 и предоставляет скачивание полного списка; сам XLSX в рабочую область не сохранён."
+   ],
+   "limits": "Извлечённые чанки не сохранены как локальный XLSX, контрольная сумма и структурированная строка книги не зафиксированы. “Запись не найдена в просмотренном извлечении” не равно доказанному отсутствию книги. Связка Minns–Parvis → OSEO module → BIS code SUB/PA не установлена."
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-BIS-OSEO-PAGE-2025",
+   "title": "BIS Sorbonne, «Oxford Scholarly Editions Online (OSEO)» — indexed resource-page excerpt, last modified 28 February 2025",
+   "url": "https://www.bis-sorbonne.fr/oxford-scholarlyeditions-online-oseo",
+   "type": "Официальная страница BIS об электронном ресурсе; содержание получено из поискового индексированного фрагмента, прямой fetch страницы не удался",
+   "evidenceClass": "C",
+   "accessState": "LINK_ONLY",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Индексированный фрагмент страницы указывает, что BIS предоставляет доступ к 16 сериям OSEO и называет тип приобретения «Achat pérenne BIS». Перечень включает Greek Prose, но не называет Justin, Oxford Early Christian Texts или Minns–Parvis.",
+    "Перечисленные серии: Aristotle; Greek Comedy; Greek Tragedy; Greek Poetry; Greek Prose; Herodotus; Homer; Latin Drama; Latin History; Latin Poetry; Latin Prose; Medieval Poetry; Medieval Prose; Plato; Shakespeare; Thucydides."
+   ],
+   "limits": "Прямой fetch страницы BIS завершился ошибкой; это поисковый фрагмент, не полностью прочитанная институциональная запись. Он описывает набор серий, а не заглавия внутри модуля, конкретный ISBN, доступ к этой книге или код SUB/PA. Не превращать отсутствие OECT/Justin в перечне серий в окончательное доказательство отсутствия книги в OSEO/BIS."
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-MUNIER-2010",
+   "title": "Charles Munier, «Justin, Philosopher and Martyr, Apologies», Revue des sciences religieuses 84/3 (2010), 401–413",
+   "url": "https://journals.openedition.org/rsr/335?lang=en",
+   "type": "Полный текст академической рецензии на издание Minns–Parvis; все доступные HTML-чанки прочитаны",
+   "evidenceClass": "B1",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PERMISSION_REQUIRED",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "В риторической схеме Munier 1 Apol. I.61–67 входит в раздел об обрядах внутри доказательной части I.13–68; это самостоятельное структурное прочтение, в котором глава 67 остаётся внутри корпуса аргументации.",
+    "Munier передаёт собственную более раннюю гипотезу, что 1 Apol. I.68.4–10 с рескриптом Адриана является добавлением к основному тексту; он не относит эту границу к воскресному блоку главы 67.",
+    "Полный текст рецензии не упоминает Shea (2001) и не разбирает его гипотезу об интерполяции главы 67 напрямую."
+   ],
+   "limits": "Рецензия посвящена редакционной реконструкции и общей структуре Apologies, а не происхождению Sunday-блока; её риторическое прочтение — вторичное суждение, не рукописное свидетельство. Издание OpenEdition маркирует текст CC BY-NC-ND 4.0; не переносить его формулировки в публичный материал без проверки условий использования."
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-MCIVER-2015",
+   "title": "Robert K. McIver, «When, Where, and Why Did the Change from Sabbath to Sunday Worship Take Place in the Early Church?», Andrews University Seminary Studies 53/1 (2015), 15–35",
+   "url": "https://digitalcommons.andrews.edu/auss/vol53/iss1/2/",
+   "type": "Полный текст академической статьи; прочитаны landing page и все 9 доступных PDF-чанков",
+   "evidenceClass": "B1",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "В разборе свидетельств II–III веков McIver цитирует 1 Apol. 67 и называет его ясным описанием еженедельного воскресного собрания; использует его как свидетельство встречи христиан в Риме в середине II века.",
+    "Полный текст статьи не обсуждает гипотезу Shea 2001 об интерполяции. Единственная найденная в статье сноска к Shea относится к другой работе (1966) о Sabbath в Epistle of Barnabas, а не к «Forged Appendix»."
+   ],
+   "limits": "Это независимое академическое использование 1 Apol. 67 в историческом аргументе, но не текстологический разбор происхождения главы и не прямой ответ Shea. Такое использование не устанавливает авторство блока и не заменяет анализа аргументации Shea. Статья имеет copyright notice 2015; условия повторного воспроизведения отдельно не установлены."
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-JATS-JOURNAL-POLICY-2026",
+   "title": "Adventist Theological Society, official description of the Journal of the Adventist Theological Society",
+   "url": "https://www.atsjats.org/journal",
+   "type": "Current official ATS description of JATS as a refereed, double-blind peer-reviewed scholarly journal",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "The official page describes JATS as a refereed (double-blind peer-reviewed) scholarly journal."
+   ],
+   "limits": [
+    "This is a current journal-level self-description, not an archival record of policy in 2001 or an article-specific record for Shea."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-JATS-WRITER-GUIDELINES-2026",
+   "title": "Adventist Theological Society, JATS Writer’s Guidelines and Submission Instructions",
+   "url": "https://www.atsjats.org/writers-guidelines",
+   "type": "Current official submission instructions for JATS",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "The guidelines state that all articles are blind reviewed by at least two reviewers."
+   ],
+   "limits": [
+    "These are current general instructions and do not document the review procedure for Shea’s 2001 article."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-JATS-CHRISTIAN-12-1-2001",
+   "title": "Ed Christian, “Genesis 1 as Vision: What Are the Implications?”, Journal of the Adventist Theological Society 12/1 (Spring 2001)",
+   "url": "http://archive.atsjats.org/JATS12.1-12Christian.pdf",
+   "type": "Article in JATS 12/1; the author/editor’s concluding biographical note reports the review of this article",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Christian states that his article was refereed by four ATS Old Testament scholars and was also submitted to ten additional ATS scholars for comment before publication; he identifies himself as JATS editor."
+   ],
+   "limits": [
+    "This direct statement concerns Christian’s own article in 12/1, not Shea’s article in 12/2, and does not establish uniform practice. Only the relevant opening and concluding chunks were inspected in this pass."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-JATS-PRESIDENT-9-1-2-1998",
+   "title": "Norman R. Gulley, President’s Page, Journal of the Adventist Theological Society 9/1–2 (1998)",
+   "url": "https://digitalcommons.andrews.edu/cgi/viewcontent.cgi?article=1333&context=jats",
+   "type": "President’s editorial page in the official digital archive of JATS",
+   "evidenceClass": "A1",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Gulley says that the Jerusalem Bible Conference papers and addresses included in the 1998 double issue were peer-reviewed by two or more referees.",
+    "Gulley records Ed Christian’s election as editor and William H. Shea’s appointment as associate editor."
+   ],
+   "limits": [
+    "The review statement refers to the specified 1998 conference materials. Editorial roles recorded in 1998 do not establish the procedure for Shea’s 2001 article or his role in its handling."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-JATS-EDITOR-PAGE-14-1-2003",
+   "title": "Ed Christian, “The Editor’s Page”, Journal of the Adventist Theological Society 14/1 (Spring 2003)",
+   "url": "https://www.andrews.edu/library/car/cardigital/Periodicals/Journal_of_the_Adventist_Theological_Society/2003/2003_01.pdf",
+   "type": "Editor’s page in the archived Spring 2003 issue, pp. 1–3; relevant note read",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Christian says that three independently submitted articles in that issue went through the usual double-blind review process."
+   ],
+   "limits": [
+    "This is evidence about those 2003 articles only; it does not establish how the 2001 Shea article was handled. Only the editor’s-page chunk was inspected, not the full issue."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-JATS-PRESIDENT-15-1-2004",
+   "title": "Jiří Moskala, President’s Page, Journal of the Adventist Theological Society 15/1 (Spring 2004)",
+   "url": "https://www.andrews.edu/library/car/cardigital/Periodicals/Journal_of_the_Adventist_Theological_Society/2004/2004_01.pdf",
+   "type": "President’s page in the archived Spring 2004 issue, pp. 1–5; relevant opening page read",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Moskala says Christian had served as JATS editor for six years and would move to other responsibilities."
+   ],
+   "limits": [
+    "This corroborates the editorial timeline, not the review process for any particular article. Only the opening-page chunk was inspected, not the full issue."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-DIGITAL-PATROLOGY-ACTA",
+   "title": "Digital Patrology (University of Aegean), Acta justini et septem sodalium (PDF; project credit © 2006; category label PG 06)",
+   "url": "https://greekdownloads3.files.wordpress.com/2014/09/acta-justini-et-septem-sodalium.pdf",
+   "type": "Standalone Greek text PDF from the project page; page labels collection PG 06 but cites no exact print edition, editor, or exemplar",
+   "evidenceClass": "B1",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "EVIDENCE_HOLD"
+   ],
+   "supports": [
+    "At the disputed Acta 3.3 passage, the PDF has the short A-like question ἢ εἰς τίνα τόπον, the location τοῦ Μυρτίνου βαλανείου, and the ending τὴν ἐκεῖ; it lacks B's disciples question and the B-style expansion found in PG 6:1568."
+   ],
+   "limits": [
+    "The PDF is not a facsimile, and no print source, editor, page/column, or manuscript base is identified. Its PG 06 label does not establish that it reproduces Migne's 1857 PG 6 text; the target passage differs from the scan-checked transcription of PG 6:1568. A-like wording here does not identify a specific printed edition."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-MIGNE-PG6-1567-RR",
+   "title": "Migne Reading Room, PG 6, cols. 1567–1571, The Martyrdom of Saint Justin and His Companions",
+   "url": "https://mignereadingroom.org/PG/6/mt/acta_martyrii_justini/",
+   "type": "Greek-Latin transcription/translation identified as read from the original Migne printing (1857); reader exposes p0820 for cols. 1567–1568 and p0821 for cols. 1569–1570",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "EVIDENCE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "The reader's col. 1568 transcription has the B-like wording ἢ εἰς ποῖον τόπον ἀθροίζεις τοὺς μαθητάς σου, the explanation that God is not circumscribed by place, τινὸς Μαρτίνου τοῦ Τιμιοτίνου βαλανείου, and the longer reference to ἄλλην τινὰ συνέλευσιν … τὴν ἐκείνου.",
+    "The reader marks this work as checked against the scanned page but still awaiting final review; PG 6's printing is identified as 1857."
+   ],
+   "limits": [
+    "The site says final review remains pending. Direct fetches of scan images p0820 and p0821 returned HTTP 500 in this pass, so the images were not independently inspected; this is a scan-based provisional transcription, not a new visual collation or critical edition."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-MUSURILLO-1972",
+   "title": "Herbert Musurillo (ed.), The Acts of the Christian Martyrs (Oxford Early Christian Texts; Clarendon Press, 1972), pp. 42–61",
+   "url": "https://archive.org/details/actsofchristianm0000musu",
+   "type": "Critical Greek text and English translation of recensions A, B, and C; the Internet Archive library copy is access-restricted, and the excerpt consulted was an OCR reproduction posted on Scribd",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Musurillo labels the three transmitted Greek forms A, B, and C (pp. 42–61); the A/B excerpts show the shorter versus expanded interrogation at 3.1–4, while C substantially recasts the scene."
+   ],
+   "limits": [
+    "The text was inspected through a third-party OCR/excerpt, not a page image or official full-text copy; Greek OCR was not visually collated. Use only as a preliminary reading aid, not as a final independent check of the variants."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-BAGHOS-2019",
+   "title": "Chris Baghos, The Apologetic and Literary Value of the Acts of Justin, Phronema 34/1 (2019), 25–54",
+   "url": "https://www.researchgate.net/publication/342303106_The_Apologetic_and_Literary_Value_of_the_Acts_of_Justin",
+   "type": "Secondary academic article; only indexed/search excerpts and notes were available in this pass, not the complete article",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Indexed excerpts report Baghos's summary of Bisbee: A may shorten a fuller prototype in Acta 3.1–4, whereas B preserves a fuller form there; elsewhere Bisbee concludes that B derives from A while noting a small set of readings suggestive of a separate tradition."
+   ],
+   "limits": [
+    "The full Baghos article was not obtained. Its account is secondary and does not substitute for direct reading of Bisbee's article/book or for visual collation of the Greek text."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-BISBEE-1983",
+   "title": "Gary A. Bisbee, The Acts of Justin Martyr: A Form-Critical Study, Second Century 3/3 (Fall 1983), 129–157",
+   "url": "https://www.proquest.com/openview/435975e637494e0245b6075c5cdbc30d/1?pq-origsite=gscholar&cbl=1819824",
+   "type": "Original academic article; ProQuest guest access exposes bibliographic metadata and a short preview, not the complete text",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "The article's title, author, journal issue, publication season, and page range are identified; the arguments on the relevant pages have not been read directly."
+   ],
+   "limits": [
+    "ProQuest's available preview directs readers to institutional access for the complete text. No full article or page-level argument was obtained; claims attributed to Bisbee in this dossier remain secondhand through Baghos."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-BISBEE-1988",
+   "title": "Gary A. Bisbee, Pre-Decian Acts of Martyrs and Commentarii (Harvard Dissertations in Religion 22; Philadelphia: Fortress Press, 1988)",
+   "url": "https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/volume/5E66ED3C8C2D1D12FF327C185434F440?pageNum=2",
+   "type": "Bibliographic listing/review reference for Bisbee's monograph, developed from a 1986 Harvard Divinity School dissertation; the book text has not been acquired",
+   "evidenceClass": "B1",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "EVIDENCE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Bibliographic identity is established. Baghos cites the book at pp. 100, 105, 111, and 115–117, but those passages were not checked against Bisbee's text."
+   ],
+   "limits": [
+    "No direct copy of the 1988 book or 1986 thesis was obtained. Catalogue and review metadata do not verify Bisbee's argument; direct access remains an open task."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-ACTA-SANCTORUM-1675",
+   "title": "Acta Sanctorum, Aprilis tomus II (Antwerp, 1675), candidate print source for comparison with the project PDF",
+   "url": "https://archive.org/details/ActaSanctorum11Aprilis2",
+   "type": "Public-domain scan record for the Bollandist April volume; included as a candidate printed witness, not as an established source of the PDF",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "EVIDENCE_HOLD"
+   ],
+   "supports": [
+    "Internet Archive metadata identifies a 1675 Antwerp printing of Acta Sanctorum, Aprilis II; the relevant Greek page has not been collated."
+   ],
+   "limits": [
+    "The OCR metadata detects Latin, not Greek, and no target page image was read. This is a lead for future comparison only; no claim is made that the Digital Patrology PDF derives from this edition."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-ECKHARDT-REVIEW-METADATA-2020",
+   "title": "University of Edinburgh Research Explorer record for Benedikt Eckhardt (2020), “Wine, Water and the Missing Symposium in Justin’s First Apology”",
+   "url": "https://www.research.ed.ac.uk/en/publications/wine-water-and-the-missing-symposium-in-justins-ifirst-apologyi/",
+   "type": "Official institutional research-output record and publication-type metadata for the article in Vigiliae Christianae 74/5",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "The institutional record labels the output “Contribution to journal › Article › peer-review” and identifies the 2020 article’s journal, volume, issue, and pages."
+   ],
+   "limits": [
+    "This is institutional publication metadata, not a referee report or an assessment of Shea’s article; Eckhardt does not discuss Shea’s interpolation hypothesis."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-ACTA-SANCTORUM-JUNII-I-1695",
+   "title": "Acta Sanctorum, Junii tomus I (1695), target p. 20",
+   "url": "https://books.google.de/books?id=h8k-AAAAcAAJ&pg=PA20#v=onepage&q&f=false",
+   "type": "Early printed edition represented by Google Books, DCO, and HathiTrust viewer/catalog records; target images not acquired",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "EVIDENCE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "The DCO landing page identifies Acta Sanctorum 06 Iunii Tomus 01 (1695); the Google Books viewer resolves PA20 and exposes image URLs for PA20/PA19/PA21. HathiTrust record 012466585 lists a Cornell full-view copy (June:v.1 1695), item coo.31924093166878; seq. 112 is labeled p. 20 and returns an inline scan-image object. Additional Google Books ID weIMRzdV9OcC is catalogued as a full-view 1695 volume from Complutense University of Madrid, and its PA20 viewer exposes image URLs; HathiTrust UCM items ucm.5320299056 and ucm.5320304639 have seq. 112 viewer routes. Viewer: https://babel.hathitrust.org/cgi/pt?id=coo.31924093166878&seq=112&view=1up; https://books.google.com/books?id=weIMRzdV9OcC&pg=PA20",
+    "Gallica record bpt6k6044j identifies *Acta sanctorum junii*, T. 1 (1695); its f20.item viewer links f20.highres/f20.medres. Additional Google Books ID E07c7XG67wMC also identifies a 1695 volume and exposes PA20/PA19/PA21 image URLs. These are metadata/viewer routes only.",
+    "Google Books ID Gy_drXYulPIC identifies a 985-page 1695 volume from the Complutense University of Madrid, digitized 11 May 2011; its PA20 viewer exposes a page-image URL. Independence from the other UCM IDs weIMRzdV9OcC and E07c7XG67wMC is not established.",
+    "A transient low-resolution image-search preview associated with the Google Books record visually showed a title leaf with Antverpiae and the date 1695. It was not retained; this is bibliographic identification only, not target p. 20 or evidence for its reading."
+   ],
+   "limits": [
+    "The direct Google Books PA20 image request for h8k-AAAAcAAJ returned HTTP 500 and the DCO PDF request returned HTTP 422. The approximately 216,242.565 KB PDF was not downloaded. HathiTrust's Cornell inline scan image was replaced by `Base64-Image-Removed` in the Agent Mode fetch result, so the title page, printed p. 20, and Greek text remain visually uninspected; the viewer's p. 20 label is not a collation result. The additional Google Books ID weIMRzdV9OcC direct PA20 image request also returned HTTP 500; UCM HathiTrust seq. 112 fetch results showed only navigation links. These records are not established as independent scans and do not verify p. 20. Rights in the digital image were not checked. This pass re-extracted a signed Google Books PA20 image URL for h8k-AAAAcAAJ, but the direct image request again returned HTTP 500. The separate IA object bub_gb_8xx1AlJJNoIC is dated 1741 and identifies a National Library of Naples copy; it is not the target 1695 Antwerp edition and is excluded as a witness. HathiTrust cgi/imgsrv image requests for Cornell seq. 112 at size=10000 and size=1500 also returned HTTP 500.",
+    "Gallica direct f20.highres/.medres/.lowres/.thumbnail and IIIF image requests returned HTTP 500/error; its manifest returned JSON metadata, not p. 20 pixels. The record states restricted use for microforms/reprints. For E07c7XG67wMC, four direct PA20 image requests returned HTTP 500; Play Books returns OCR/text only, and the Books record count (58 pages) disagrees with its reader footer (1067). Scan independence is not established; printed p. 20 and its text are not visually verified, and rights/evidence/archive holds remain.",
+    "Direct target-image requests for Gy_drXYulPIC PA20 through books.google.de and books.googleusercontent.com returned HTTP 500. The separate HathiTrust cgi/imgsrv/download/pdf route for Cornell seq. 112 returned “Failed to fetch page.” No p. 20 raster was obtained; title-page thumbnail does not lift EVIDENCE_HOLD, ARCHIVE_HOLD, or RIGHTS_HOLD.",
+    "HathiTrust `cgi/imgsrv/image` for Cornell seq. 112 with `res=0` returned HTTP 500."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-MIGNE-PG6-1857-SCAN",
+   "title": "Migne, Patrologia Graeca 6 (1857), target cols. 1567–1568",
+   "url": "https://books.google.de/books?id=NZLYAAAAMAAJ&pg=PA1567#v=onepage&q&f=false",
+   "type": "Printed volume represented by Google Books, Internet Archive, and HathiTrust viewer/catalog records; target images not acquired",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "EVIDENCE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Internet Archive and Google Books metadata identify PG VI with the stated 1857 date; Google Books viewers for IDs NZLYAAAAMAAJ and iQURAAAAYAAJ expose image URLs for PA1567/PA1565/PA1569, and the iQUR metadata lists Apud Garnier Fratres et J.-P. Migne Successores, 1857; the earlier HathiTrust seq. 790 maps to col. 1567; Migne Reading Room points to p0820 for cols. 1567–1568. A new HathiTrust full-view item uva.x004618221 is described as volume 6; seq. 830 is labeled p.1567, seq. 831 p.1569, and the viewer returns an inline scan-image object. Michigan HathiTrust item mdp.39015004289917 seq. 790 is also labeled p.1567 and returns an inline scan-image object. Viewer: https://babel.hathitrust.org/cgi/pt?id=uva.x004618221&seq=830&view=1up; https://babel.hathitrust.org/cgi/pt?id=mdp.39015004289917&seq=790&view=1up.",
+    "The IA PatrologiaGraeca collection listing identifies a Vol. 006 PDF (112.0 MB), CHOCR (87.4 MB), OCR text (9.8 MB), JP2 tar (2.3 GB), page_numbers.json, and scandata.xml. Its collection-level page-number JSON chunk 17 maps leafNum 824 to 1567, 825 to 1568, and 826 to 1569, all with confidence 0. ImageService3 info.json reports dimensions 3933 × 6258 for candidate _0824.jp2 and 3944 × 6265 for _0825.jp2. The older candidate `..._0820.jp2` has separate info.json dimensions 3943 × 6265. These are locator candidates, not visually checked pages or confirmation of the 1857 edition. The Wikimedia Commons PDF viewer exposes HTML routes for pages 820 and 821 and labels the PDF Public Domain/PD Mark 1.0.",
+    "A file-specific IA metadata lookup confirms the file entry `Patrologia Graeca Vol. 6.djvu` (not zero-padded), source=original, DjVu, 53,500,093 bytes, MD5 173dc73b701e8543ae63adbc3d429824, SHA1 c1d15fe2de9cb8bd1c75bc9550b6dd2f223871f0. This identifies a candidate file, not its printed page content or edition."
+   ],
+   "limits": [
+    "Direct Google Books image requests for PA1565, PA1567, and PA1569 returned HTTP 500 for NZLYAAAAMAAJ; image requests for iQURAAAAYAAJ on .de, .lt, .com, and .co.uk also returned HTTP 500, while its PA1568 viewer exposed inconsistent PA1561/PA1559/PA1563 locators. It is not established whether these IDs represent independent scans. HathiTrust scan-image objects for uva.x004618221 seq. 830 and mdp.39015004289917 seq. 790 were replaced by `Base64-Image-Removed` in the Agent Mode fetch result; viewer labels `p.1567` do not confirm the printed columns. The confidence-0 IA page map and file-number candidates `..._0820.jp2`, `_0824.jp2`, and `_0825.jp2` are not verified against printed pages. Direct JP2 fetch did not display an image; alternate BookReaderImages, reduced-size IIIF image, and IA `&ext=jpg` request for `_0824.jp2` failed (image endpoints returned HTTP 500). Previously tried IA IIIF/BookReader and Migne Reading Room image routes did not supply a visible image. The Commons page-820 thumbnail and earlier IA ImageService3 image response returned HTTP 500; info.json reports dimensions only, not page content. The direct IA PDF request returned HTTP 422; no target image was acquired locally. IA/Google Books metadata and a Scribd text extract indicate 1857, IA version2 OCR appears to read 1851, and the Commons file page has a metadata date of 1860; the imprint and target columns have not been visually checked, and the exact edition is unresolved. OCR, transcription, and page maps do not replace the facsimile. The Commons file page labels this PDF Public Domain/PD Mark 1.0; that platform statement has not been independently assessed, so the registry retains RIGHTS_UNKNOWN and RIGHTS_HOLD. A separate IA item patrologiae_cursus_completus_gr_vol_006_justin_et_al_version2 (Google Books NZLYAAAAMAAJ) has a different confidence-0 page map: leafNum 824–826 are labeled 1315–1317, unlike the collection-level copy mapping those leaves to 1567–1569. Do not transfer leaf locators between these digital objects. Direct BookReaderImages requests for the separate item pages _0823.jp2 and _0824.jp2 and its IIIF image request returned HTTP 500/error. HathiTrust cgi/imgsrv requests for Michigan seq. 790 at sizes 10000 and 1500 also returned HTTP 500.",
+    "The earlier `Vol. 006.djvu` filename is not found; the metadata-confirmed name is `Vol. 6.djvu`. `fetch_page` direct download and CA mirror requests returned HTTP 422, so the bytes were not received; this fetcher result does not establish server-side denial. The item file preview offered no preview. BookReaderImages requests for `_0000.jp2`, `_0820.jp2`, and `_0824.jp2` returned HTTP 500. Google Play PA1567 routes for NZLYAAAAMAAJ and iQURAAAAYAAJ returned OCR/text layers only; reader footers 779/907 and 784/916 are not printed-column locators. No target page was downloaded or locally rendered; OCR and maps remain non-evidentiary, with all holds unchanged.",
+    "A local-shell `curl --location --fail` request to the metadata-confirmed IA download URL failed during TLS with `curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL` (HTTP 000, 0 transferred bytes). `ddjvu`, `djvudump`, and `djvutxt` are not installed; the file was not saved or rendered locally.",
+    "The separate HathiTrust cgi/imgsrv/download/pdf probe for UVA seq. 830 returned “Failed to fetch page”; no PDF page or pixels were obtained.",
+    "HathiTrust `cgi/imgsrv/image` for UVA seq. 830 with `res=0` returned HTTP 500."
+   ]
+  },
+  {
+   "id": "SRC-PHOS-SERIES-JUSTIN-OTTO-TOMUS-II-1843",
+   "title": "Otto (ed.), S. Justini philosophi et martyris opera, Tomus Secundus (1843), target p. 564",
+   "url": "https://books.google.de/books?id=sgFNAQAAMAAJ&pg=PA564#v=onepage&q&f=false",
+   "type": "Printed second volume represented by Google Books, Internet Archive, and HathiTrust viewer/catalog records; target image not acquired",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "EVIDENCE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "The Internet Archive item identifies Tomus Secundus, Jenae: Mauke, 1842–1843; Google Books ID sgFNAQAAMAAJ labels Band 2, Mauke, 1843 and opens viewer PA564, while ID HxoaAAAAYAAJ is catalogued as Opera, Volume 2, 1843, original from Harvard. The IA page-number map associates leafNum 574 with p. 564. HathiTrust item chi.56009280 seq. 570 is labeled p.564 and returns an inline scan-image object. Viewer: https://babel.hathitrust.org/cgi/pt?id=chi.56009280&seq=570&view=1up; https://books.google.com/books?id=HxoaAAAAYAAJ&pg=PA564",
+    "Google Books ID X6YwAAAAYAAJ identifies Opera, Band 2, 1843, original from Harvard University, digitized 18 November 2008; its PA564 viewer exposes signed image URLs for the target and neighboring pages. Independence from Harvard ID HxoaAAAAYAAJ is not established."
+   ],
+   "limits": [
+    "The direct Google Books PA564 image and the IA BookReaderImages request for ..._0574.jp2 returned HTTP 500; the additional Google Books viewer query for HxoaAAAAYAAJ, PA564, also failed with HTTP 500, and the IA metadata mirror lookup for this ID returned an empty object. Previously tried IA IIIF/BookReader routes did not provide the target page. HathiTrust's inline seq.570 image was replaced by `Base64-Image-Removed` in the Agent Mode fetch result, so the printed page number and Greek text remain visually uninspected. Belgica is a catalog record for the 1842–1846 set, not a scan of p. 564. The title page and rights in the digital image were not checked. This pass re-opened the Google Books page-specific viewer for sgFNAQAAMAAJ, PA564; it exposed a signed image URL and neighboring PA563/PA565 links, but direct image retrieval again returned HTTP 500. HathiTrust cgi/imgsrv requests for chi.56009280 seq. 570 at sizes 10000 and 1500 also returned HTTP 500.",
+    "Google Play Books readers for sgFNAQAAMAAJ and HxoaAAAAYAAJ at PA564 return extracted OCR/text only. Their footers disagree (`Page 564 of 642` versus `Page 566 of 642`); these are reader counters, not proof of the printed p. 564. No raster or visual reading was obtained; evidence/archive/rights holds remain.",
+    "Direct PA564 image requests for X6YwAAAAYAAJ through books.google.de and books.googleusercontent.com returned HTTP 500. The separate HathiTrust cgi/imgsrv/download/pdf probe for Chicago seq. 570 returned “Failed to fetch page.” An image-search result for this ID was an unrelated music-book cover and was excluded. No p. 564 raster or reading was obtained; all holds remain.",
+    "HathiTrust `cgi/imgsrv/image` for Chicago seq. 570 with `res=0` returned HTTP 500."
+   ]
   },
   {
    "id": "SRC-PHOS-SERIES-TERTULLIAN-APOL-39",

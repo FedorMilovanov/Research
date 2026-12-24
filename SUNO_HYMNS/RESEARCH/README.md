@@ -71,6 +71,9 @@ Candidates in `DUTCH_HYMN_BACKLOG.md` are unrecorded as produced in the current 
 | `RHYME_PLAN_DUTCH-005.md` | what the Dutch rhyme does and what a rhymed Russian costs |
 | `CLAIM_LEDGER.md` | every historical claim, its status, its sources, its limits |
 | `SOURCE_REGISTER.md` | what each source is and what it cannot support |
+| `DOSSIER_SERIES_JUSTIN_APOL_67.md` | Justin's account of the Sunday assembly; scope limits on singing and the prayer formula |
+| `DOSSIER_SERIES_JUSTIN_APOL_67_AUDIT_2026-12-13.md` | independent cross-check of the Telegram post's quotations, dates and exclusions |
+| `SERIES_ANCIENT_HYMNS_ROADMAP.md` | comparative ancient-hymn evidence and current series state |
 | `DOSSIER_DUTCH-001…`, `DOSSIER_DUTCH-002…`, `DOSSIER_DUTCH-003…`, `DOSSIER_HERT_STERCKTE_I_II.md` | per-work dossiers |
 | `DOSSIER_SERIES_PATRISTIC_PSALMODY_JEROME_AUGUSTINE_CASSIAN.md` | W21–W22: Jerome, Cassian, Augustine and Ignatius; Kelhoffer's study of the choral metaphor — research only, not editorial acceptance |
 | `CANDIDATE_DUTCH-004_…`, `CANDIDATE_DUTCH-CAND-021_…` | activation dossiers for works that became DUTCH-004 and DUTCH-005 |

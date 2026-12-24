@@ -1,6 +1,6 @@
 # SUNO status ledger
 
-**Snapshot:** 2026-10-26 (publication pass). Status is based on the project registries and retained working notes, not a scan of the user's entire computer or channel.
+**Snapshot:** 2026-12-13 (addendum: JUSTIN-APOL-67; earlier entries were not re-verified). Status is based on the project registries and retained working notes, not a scan of the user's entire computer or channel.
 
 ## DUTCH-001 — «Всё сотворённое — ничто, Иисус — всё»
 
@@ -99,6 +99,16 @@
 - **Closed by the owner 2026-10-26:** the title **«Свет Отрадный»**; the suspended reference of the three genitive adjectives — «как в греческом»; and, on a later instruction («без православной стилистики, сделай ровнее»), the vocatives gave way to the nominative — «Иисус Христос», «Сын Божий». The Greek vocative case is therefore not transmitted, and with it the suspended reference of the three genitive adjectives: both are named losses, chosen for a level register. «Иисуса Христа» was rejected — as a genitive it would join the chain and make Christ a second name for the Father. The reading of ἱλαρόν as «отрадный» is the owner's choice; the dictionary-literal «радостный» is named in the translation dossier, not hidden.
 - **Open:** final take and arrangement approval; audio/visual QA and metadata, private backup, printed Greek collation, Papyrus 2037 B fragment and complete-text manuscript witness. The Apostolic Constitutions VIII.35–37 check is closed. No first generation required.
 - **Package:** `PHOS-001_PRODUCTION_PACKAGE.md`; research: `../RESEARCH/DOSSIER_PHOS-001_PHOS_HILARON.md`; translation decisions: `../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md`.
+
+## JUSTIN-APOL-67 — «Как дышала ранняя Церковь: воскресное собрание середины II века»
+
+- **Work type:** historical Telegram post; not a hymn or audio release.
+- **Source basis:** Justin Martyr, *First Apology* 67, with adjacent references to chapters 1, 13, 26, 65–66; the punishment claim cites *First Apology* 4 and the direct death-penalty quotation cites chapter 11; the final martyrdom account cites the *Martyrdom of Justin* 3–5. Audit: `../RESEARCH/DOSSIER_SERIES_JUSTIN_APOL_67_AUDIT_2026-12-13.md`; research dossier: `../RESEARCH/DOSSIER_SERIES_JUSTIN_APOL_67.md`.
+- **Copy:** `telegram_justin_apol67_plain.md`; copy page: `telegram_justin_apol67_plain.html`; generator: `../scripts/render_justin_apol67_html.py`.
+- **Length:** one standard Telegram message, **3495 visible Unicode code points** (3496 UTF-16 units), 601 code points / 600 UTF-16 units under Telegram's 4096-character limit. The seven Markdown `> ` quote prefixes are rendered as Telegram `<blockquote>` entities and excluded from the visible count; an additional blank line now precedes each quote for more breathing room. The copy remains a local draft, not published.
+- **Formatting count:** final copy has 16 bold spans and 8 italic spans, matching the owner's instruction in § 4. To align the supplied 19-span markup with that count, bold was removed from three repeated/internal accents («или», the second «Сколько он может», «Аминь»). The step-4 heading was also changed from «молитва без книги» to «молитва и благодарение» to avoid presenting an unsupported inference as fact; «Протокол сохранился» was changed to attribute the account to «Мученичество». One candle emoji remains.
+- **Research correction:** the earlier dossier/claim ledger/roadmap inference that `ὅση δύναμις αὐτῷ` proves an extemporaneous, unwritten prayer has been withdrawn. The phrase describes ability; Justin does not quote the prayer's wording. The audit and ledgers now state that neither reading from a book nor improvisation is established. The post attributes the punishment claim to Justin and cites *First Apology* 4; it now also quotes his direct statement in chapter 11 that confession of Christianity carries the death penalty. This is presented as Justin's claim, not a universal rule for the empire; the Ptolemy material remains in the research audit, not as a counterpoint in the post. The closing summary reports the Rusticus account directly from the *Martyrdom of Justin*.
+- **Status:** local draft, **not published**; no public URL or publication receipt. Do not mark `PUBLISHED_VERIFIED` without one.
 
 ## Adjacent works — keep out of the Dutch historical catalog
 

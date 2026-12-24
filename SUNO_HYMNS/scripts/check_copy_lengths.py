@@ -19,7 +19,7 @@ value:
 - every document that describes the present state of the copy must quote the current
   description length; the review log is exempt because it records the past;
 - Telegram: "Длина: **<N>** видимых знаков" in DUTCH-005_TELEGRAM.md, against the
-  post text with markup characters stripped;
+  post text with emphasis markers and Markdown blockquote prefixes stripped;
 - Telegram pages: the copy-ready HTML page built by ``render_telegram_html.py``
   carries its own copy of the words; its embedded text is measured against the
   same sentences in the .md, so a rebuilt page cannot drift from the file;
@@ -84,6 +84,12 @@ def telegram_visible() -> str:
     return re.sub(r"\*", "", src[start:end])
 
 
+def telegram_markup_visible(text: str) -> str:
+    """Strip Telegram emphasis and Markdown blockquote syntax for length checks."""
+    without_emphasis = text.replace("*", "")
+    return re.sub(r"(?m)^> ?", "", without_emphasis)
+
+
 def extra_telegram_posts() -> list[tuple[str, int, int | None]]:
     """Every other Telegram post file: (label, visible length, stated length).
 
@@ -92,7 +98,19 @@ def extra_telegram_posts() -> list[tuple[str, int, int | None]]:
     which is the point: a hand-typed length is a length waiting to go stale.
     """
     out: list[tuple[str, int, int | None]] = []
-    for path in sorted(SUNO.glob("*TELEGRAM*.md")):
+    # The published DUTCH-005 filename is upper-case, while some copy-ready
+    # page names follow a lower-case slug. Match the platform token without
+    # making case a hidden condition for the gate.
+    for path in sorted(
+        (
+            item
+            for item in SUNO.iterdir()
+            if item.is_file()
+            and item.suffix.lower() == ".md"
+            and "TELEGRAM" in item.name.upper()
+        ),
+        key=lambda item: item.name.casefold(),
+    ):
         if path.name == "DUTCH-005_TELEGRAM.md":
             continue
         src = path.read_text(encoding="utf-8")
@@ -102,7 +120,7 @@ def extra_telegram_posts() -> list[tuple[str, int, int | None]]:
             # the digits and the word that follows
             stated = re.search(rf"Сообщение {index}[^\n]*?(\d+)\*{{0,2}} знаков", src)
             out.append(
-                (label, len(re.sub(r"\*", "", block)), int(stated.group(1)) if stated else None)
+                (label, len(telegram_markup_visible(block)), int(stated.group(1)) if stated else None)
             )
     return out
 
@@ -117,7 +135,16 @@ def telegram_html_pages() -> list[tuple[str, int, int | None]]:
     and holds them to the same number.
     """
     out: list[tuple[str, int, int | None]] = []
-    for page in sorted(SUNO.glob("*TELEGRAM*.html")):
+    for page in sorted(
+        (
+            item
+            for item in SUNO.iterdir()
+            if item.is_file()
+            and item.suffix.lower() == ".html"
+            and "TELEGRAM" in item.name.upper()
+        ),
+        key=lambda item: item.name.casefold(),
+    ):
         src = page.read_text(encoding="utf-8")
         block = re.search(
             r'<script type="application/json" id="post-data">(.*?)</script>', src, re.S

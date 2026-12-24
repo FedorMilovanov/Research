@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "ledgerId": "SUNO-HYMNS-HISTORICAL-CLAIM-LEDGER-V1",
- "asOf": "2026-11-03",
+ "asOf": "2026-12-13",
  "claimStatusVocabulary": [
   "SUPPORTED_WITH_SCOPE_LIMITS",
   "SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION",
@@ -1320,7 +1320,7 @@
    "notes": [
     "Формулировка приведена по вторичной передаче с точной ссылкой на страницу.",
     "Проверка Евсевия, Ц. И. II, 17, и Филона (DOSSIER_SERIES_PHILON_THERAPEUTAE_WITNESS.md) показывает, как расходятся две половины критерия: у Φῶς ἱλαρόν и у Климента есть текст, но нет прямого свидетельства о пении в богослужении; у терапевтов есть подробное описание пения новых небиблейских гимнов в собрании, но не сохранилось ни одной строки. Практика без текста против текста без практики.",
-    "Третье звено той же проверки (Юстин, 1 Апология 67): подробное описание христианского собрания в Риме сер. II в. обходится без пения, но предстоятель слагает молитву и благодарение «ὅση δύναμις αὐτῷ» — по мере силы, то есть заново; текста опять не сохранилось (CLM-PHOS-SERIES-JUSTIN-EXTEMPORE)."
+    "Третье звено той же проверки (Юстин, 1 Апология 67): подробное описание христианского собрания в Риме сер. II в. не упоминает пение; предстоятель возсылает молитву и благодарение «ὅση δύναμις αὐτῷ» — «насколько есть сила/способность». Эта мера не устанавливает, читалась ли молитва или произносилась свободно; её слова Юстин не цитирует (CLM-PHOS-SERIES-JUSTIN-EXTEMPORE)."
    ],
    "limits": [
     "Smith 2011 не открывался целиком; LOCATOR_HOLD."
@@ -1654,7 +1654,8 @@
    ],
    "notes": [
     "Прежний вторичный пересказ теперь проверен по Apologeticum 39.16–19, редакция Becker.",
-    "de proprio ingenio не устанавливает обязательную импровизацию или использование на воскресной Евхаристии."
+    "de proprio ingenio не устанавливает обязательную импровизацию или использование на воскресной Евхаристии.",
+    "The chain from Tertullian through Bull to later encyclopaedias is historical context, not proof that Clement’s surviving hymn was sung at the agape."
    ],
    "holds": [],
    "limits": [
@@ -2251,7 +2252,8 @@
    ],
    "notes": [
     "Греческие локаторы уточнены W12: V.28.5 — γραφεῖσαι и θεολογοῦντες; VII.30.10 — παύσας и νεωτέρων ἀνδρῶν συγγράμματα; VII.24.4 — τῆς πολλῆς ψαλμῳδίας.",
-    "Для серии различать факт сочинения, свидетельство исполнения, идентификацию конкретного текста. PHOS-001 имеет свидетельство Василия о лампадном гимне; PHOS-002 — музыкальную нотацию и научную аргументацию о богослужебном контексте, но конкретный чин не установлен."
+    "Для серии различать факт сочинения, свидетельство исполнения, идентификацию конкретного текста. PHOS-001 имеет свидетельство Василия о лампадном гимне; PHOS-002 — музыкальную нотацию и научную аргументацию о богослужебном контексте, но конкретный чин не установлен.",
+    "Separately, Eusebius, H.E. V.28.4 lists Clement among writers before Victor; this is relevant to dating the Protreptic, not evidence that Clement’s hymn was sung in worship."
    ],
    "holds": [],
    "limits": [
@@ -2550,7 +2552,9 @@
    ],
    "notes": [
     "Сопоставить DVC 80: Филон употребляет два термина, Евсевий в II.17.22 один; нельзя автоматически переносить лексику или весь порядок из одного текста в другой.",
-    "Евсевий пишет в начале IV в.; его собственная характеристика современных обычаев отделяется от интерпретации Филона."
+    "Евсевий пишет в начале IV в.; его собственная характеристика современных обычаев отделяется от интерпретации Филона.",
+    "The comparison was also checked against Philo, De vita contemplativa 80: the parallel does not make Eusebius and Philo’s terminology interchangeable.",
+    "This is a case where Eusebius speaks about practice in his own time while the first-century setting is inferred; compare the separate Harnack/Clitus/Nepos discussion in the dossier."
    ],
    "holds": [],
    "limits": [
@@ -2646,7 +2650,8 @@
    ],
    "notes": [
     "Ответ народа «Ἀμήν» засвидетельствован; способ его исполнения не указан.",
-    "Иустин в гл. 13 упоминает гимны вообще; гл. 67 не устанавливает музыкальную практику или репертуар."
+    "Иустин в гл. 13 упоминает гимны вообще; гл. 67 не устанавливает музыкальную практику или репертуар.",
+    "Philo, De vita contemplativa 80, explicitly describes refrains; Justin 1 Apol. 67 names an “Amen” response but does not specify whether it was spoken or sung. The two forms should not be conflated."
    ],
    "holds": [],
    "limits": [
@@ -2658,18 +2663,22 @@
   },
   {
    "id": "CLM-PHOS-SERIES-JUSTIN-EXTEMPORE",
-   "topic": "Юстин: молитва и благодарение «по мере сил»; форма и происхождение текста не установлены",
-   "claim": "1 Апология 67.5: предстоятель возносит молитвы и благодарения ὅση δύναμις αὐτῷ — по мере своих сил. Гл. 13.1 и 65 дают сопоставимый контекст молитвы и хвалы. Выражение допускает свободную молитву, но не устанавливает импровизацию, небиблейское происхождение текста или отсутствие письменной фиксации. Точный текст молитвы Иустин не приводит; критерий идентификации конкретного внебиблейского гимна не выполнен.",
+   "topic": "Формула «ὅση δύναμις αὐτῷ» не доказывает экспромт; слова молитвы в Апологии не цитируются",
+   "claim": "В 1 Апологии 67 сказано: «ὁ προεστὼς εὐχὰς ὁμοίως καὶ εὐχαριστίας, **ὅση δύναμις αὐτῷ**, ἀναπέμπει» — предстоятель возсылает молитвы и благодарения **насколько есть у него сила/способность**; Преображенский переводит «сколько он может», ANF — “according to his ability”. В гл. 13 стоит та же мера: «ὅση δύναμις» («по мере сил»). В гл. 65 выражение «ἐπὶ πολὺ ποιεῖται» передано как «подробно совершает благодарение»; его не следует противопоставлять гл. 67. Ни одна из этих формул не сообщает, читалась ли молитва по книге, произносилась по памяти или свободно. Юстин не цитирует слов молитвы и благодарения в гл. 67, но это отсутствие цитаты не доказывает ни отсутствия письменного текста, ни его наличия.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-PHOS-SERIES-JUSTIN-APOL-I"
    ],
    "notes": [
+    "Вывод ограничен буквальным смыслом формулы и отсутствием цитаты молитвы в 1 Апологии 67. Сравнения с Плинием и Филоном не устанавливают способа произнесения молитвы у Юстина.",
     "Прежний категорический вывод заменён в соответствии с досье §6, §9, §13; историю сохраняет Git.",
     "Молитва и благодарение Иустина не равнозначны песне Плиния или гимнам Филона."
    ],
    "holds": [],
    "limits": [
+    "Чтение «ὅση δύναμις αὐτῷ» — по изданию Раушена; критического аппарата не видел.",
+    "Формула выражает меру способности, а не способ подготовки молитвы.",
+    "Дата (150–160) — по источнику класса C, с внутренней привязкой гл. 46 (CLM-PHOS-SERIES-JUSTIN-DATE).",
     "Чтение по изданию Раушена; критический аппарат не проверен.",
     "Формула описывает меру, а не способ составления молитвы."
    ],
@@ -2715,6 +2724,78 @@
     "Годы правления Антонина Пия взяты из того же источника класса C."
    ],
    "projectLevel": true
+  },
+  {
+   "id": "CLM-PHOS-SERIES-JUSTIN-67-PROVENANCE",
+   "topic": "Происхождение воскресного блока 1 Апологии 67: гипотеза интерполяции Shea остаётся на HOLD",
+   "claim": "**HOLD: происхождение воскресного блока 1 Apol. 67 не установлено.** Shea (2001) считает начальные строки главы завершением евхаристического описания и выдвигает гипотезу, что последующий воскресный блок был добавлен позднее. Дополнительная сверка использует законные фрагменты официального Google Books: Minns & Parvis (2009), pp. 58 и 259, и Lampe (2003), p. 365. Один ключевой тезис Minns–Parvis о маловероятности крупного единого собрания теперь подтверждён сниппетом p. 259; полный текст страницы и примечания 3 не получен. Полные pp. 365–366 Lampe также не прочитаны. Каталог BIS на 2026-12-13 показывает печатные экземпляры Minns–Parvis (V 8=39583) и Lampe (M 8=55794) как доступные в Magasin Sorbonne, но это подтверждает только физический маршрут: страницы не прочитаны. Официальное превью Oxford University Press уточняет зависимость и ошибки Ottobonianus (C) в главах 65–67; это относится к передаче текста, не к авторству. Лицензированные TEI-транскрипции A/C обнаружены, но ZIP не получен, checksum не проверен и колляция не выполнена. Предварительная оценка: географические замечания Minns–Parvis и Lampe ослабляют предпосылку Shea о едином большом городском собрании; комментарий Minns–Parvis выявляет текстовую трудность у начала главы, но она сама по себе не доказывает интерполяцию всего блока. Проверенные материалы не устанавливают авторство или дату III–IV вв. и не являются прямым ответом на гипотезу Shea. Munier (2010) даёт отдельное риторическое прочтение, включающее 1 Apol. I.61–67 в основную аргументацию, но не обсуждает интерполяцию 67; McIver (2015) использует 67 как свидетельство воскресной практики, но не рассматривает происхождение блока. Поэтому сама гипотеза Shea и её конкретные доводы о литературном положении, языке дня и параллелях с *Dialogue* / *Martyrdom* остаются без прямой оценки в проверенной литературе. Reif (1993), p. 59 n. 12, остаётся непроверенным; полный текст Leonhard (2018) также не получен. Новый текстовый тест показывает расхождение: PDF Digital Patrology даёт чтение типа A в Acta 3.3, тогда как предварительная, помеченная как сверенная с факсимиле транскрипция Migne PG 6:1568 даёт B-подобный текст; печатная основа PDF не установлена, и это не решает происхождение воскресного блока Апологии.",
+   "claimStatus": "EVIDENCE_HOLD",
+   "sourceIds": [
+    "SRC-PHOS-SERIES-JUSTIN-APOL-I",
+    "SRC-PHOS-SERIES-JUSTIN-SHEA-2001",
+    "SRC-PHOS-SERIES-JUSTIN-MINNS-PARVIS-2009",
+    "SRC-PHOS-SERIES-JUSTIN-PAULING-TEI-2017",
+    "SRC-PHOS-SERIES-JUSTIN-LAMPE-2003",
+    "SRC-PHOS-SERIES-JUSTIN-ECKHARDT-2020",
+    "SRC-PHOS-SERIES-JUSTIN-WASSERMAN-2022",
+    "SRC-PHOS-SERIES-JUSTIN-LEONHARD-2018",
+    "SRC-PHOS-SERIES-JUSTIN-REIF-1993",
+    "SRC-PHOS-SERIES-JUSTIN-MUNIER-2010",
+    "SRC-PHOS-SERIES-JUSTIN-MCIVER-2015",
+    "SRC-PHOS-SERIES-JUSTIN-DIGITAL-PATROLOGY-ACTA",
+    "SRC-PHOS-SERIES-JUSTIN-MIGNE-PG6-1567-RR",
+    "SRC-PHOS-SERIES-JUSTIN-MUSURILLO-1972",
+    "SRC-PHOS-SERIES-JUSTIN-BAGHOS-2019",
+    "SRC-PHOS-SERIES-JUSTIN-BISBEE-1983",
+    "SRC-PHOS-SERIES-JUSTIN-BISBEE-1988",
+    "SRC-PHOS-SERIES-JUSTIN-ACTA-SANCTORUM-1675",
+    "SRC-PHOS-SERIES-JUSTIN-ACTA-SANCTORUM-JUNII-I-1695",
+    "SRC-PHOS-SERIES-JUSTIN-MIGNE-PG6-1857-SCAN",
+    "SRC-PHOS-SERIES-JUSTIN-OTTO-TOMUS-II-1843",
+    "SRC-PHOS-SERIES-JUSTIN-ECKHARDT-REVIEW-METADATA-2020"
+   ],
+   "notes": [
+    "Targeted searches returned Shea’s own article, later repetitions and general discussion of Justin’s Sunday gathering; no direct independent scholarly reply was verified. Это ограниченный результат поиска, не доказательство отсутствия такой публикации.",
+    "Minns & Parvis (2009) provide independent commentary on the same text, not a reply to Shea: their observations concern phrase meaning/location, a possible evasive answer in the Martyrdom, and textual difficulties at the beginning of 1 Apol. 67.",
+    "Официальный Google Books snippet p. 259 прямо подтверждает предложение Minns–Parvis о малой вероятности одного крупного городского евхаристического собрания; полная страница и прим. 3 не прочитаны. Номер n. 3 указан во вторичной статье Jon English Lee (2014), note 7; это локаторная подсказка, не академическая оценка Shea.",
+    "Полное доступное OUP-превью (chunks 0–7) укрепляет вывод о зависимости Ottobonianus C от Parisinus A и фиксирует ошибки C в 67.3/67.8; это уточнение передачи текста, не авторства воскресного блока.",
+    "Pauling TEI-транскрипции опубликованы по CC BY-SA 2.0 Germany; WordPress указывает ZIP 11 425 байт и заявленный MD5 7c77da2f1abeec7ca0569f828f374e1e. ZIP не получен из-за HTTP 500 в доступном просмотрщике, checksum не проверен, колляция не выполнялась. Альтернативный публичный поиск репозиториев и истории изменений не выявил зеркала; интерфейс поиска по исходному коду в просмотрщике требует входа. Найденная коллекция Mallioch основана на Рашене 1911 г. и не заменяет транскрипции A/C.",
+    "Различать три вопроса: (1) как понимать «одно место» и масштаб собрания; (2) как передавался/редактировался текст глав 65–67; (3) кто написал воскресный блок. Lampe и M&P помогают по географическому масштабу, Leonhard — по классификации собрания, Wasserman — по литургической практике, Eckhardt — по передаче текста; доступные материалы не устанавливают ответ на третий.",
+    "Reif p. 59 n. 12 проверена только как библиографический lead; текст примечания не получен.",
+    "Lampe (2003), p. 365: official Google Books excerpts reject the central citywide Roman assembly reading and describe a general house-church Sunday pattern. This is an independent reading of scale, not shown in the checked excerpts to be a direct reply to Shea or evidence about authorship; only snippets were checked.",
+    "Каталог BIS повторно проверен 2026-12-13: экземпляры Minns–Parvis V 8=39583 и Lampe M 8=55794 находятся в Magasin Sorbonne и отмечены DISPONIBLE. Это подтверждает физический маршрут для чтения, но не доступ к содержанию страниц; маршрут BIS выбран для следующей проверки.",
+    "BIS online-access check (2026-12-13): EBSCO ORBIS guest-view exact-title searches expose local print-catalog records only; the EBSCO Publications Finder returned temporary errors, and the public OSEO keyword URL returned an unfiltered list. No full text was obtained; e-book presence or absence is not established. See dossier § 17.",
+    "Дополнительная адресная проверка 2026-12-13: полный текст Charles Munier (2010) помещает 1 Apol. I.61–67 в риторическую доказательную часть как обрядовый материал и отдельно передаёт его гипотезу о добавлении рескрипта в I.68.4–10; статью Shea 2001 он не обсуждает. Полный текст Robert K. McIver (2015) использует 1 Apol. 67 как ясное свидетельство еженедельного воскресного собрания, но не рассматривает интерполяцию; ссылка на Shea в его прим. 40 относится к статье 1966 г. о Barnabas. Это независимые академические позиции по соседним вопросам, не прямые ответы Shea и не доказательство авторства главы 67.",
+    "Прямая сверка § 3.3 *Acta Iustini*: PDF Digital Patrology (маркирован на странице как PG 06) передаёт A-подобную краткую форму; Migne Reading Room для PG 6, col. 1568 (печать 1857, транскрипция, отмеченная как проверенная по странице, но ещё не прошедшая финальное review) передаёт B-подобную расширенную форму. Это выявляет расхождение PDF с этим печатным местом, но не определяет реальный печатный протограф PDF.",
+    "Прямой визуальный просмотр сканов Migne p0820/p0821 не состоялся: запросы изображений завершились HTTP 500. Текстуальное сопоставление опирается на provisional scan-checked transcription Migne Reading Room и доступный PDF-текст Digital Patrology; не называть это самостоятельной визуальной колляцией.",
+    "Варианты A/B/C в *Acta* относятся к отдельному мартирологическому повествованию. A/B/C и несовпадение PDF/PG не дают свидетельства за или против авторства воскресного блока *1 Apol.* 67 и не датируют его.",
+    "Baghos (2019), по индексированным выдержкам, пересказывает Bisbee (1983/1988): A, возможно, сократила 3.1–4, B сохранила более раннюю форму в этом месте, но в целом B, по приведённой формуле, зависит от A. Полный текст Baghos и прямой текст Bisbee не получены; это не firsthand-контроль.",
+    "Direct Bisbee access rechecked: ProQuest shows bibliographic metadata and a short preview for the 1983 article, while the 1988 monograph/1986 thesis were located only through catalogue/review metadata. No full text was acquired, so the direct-Bisbee gap remains open.",
+    "Visual-scan follow-up (dossier §31, 2026-12-13): the Google Books viewers for the exact target pages expose image URLs, but direct image fetches returned HTTP 500; the DCO PDF request returned HTTP 422 and was not downloaded. No target image, printed locator, or disputed reading was visually checked; the provenance claim remains on EVIDENCE_HOLD/ARCHIVE_HOLD.",
+    "A further PG scan route identified the IA PatrologiaGraeca collection's Vol. 006 PDF/JP2 package and candidate page image `..._0820.jp2`; its ImageService3 info.json reports 3943 × 6265, but the image response and Commons page thumbnail returned HTTP 500, while the direct IA PDF request returned HTTP 422. The 1857 metadata conflicts with possible OCR 1851 and the Commons file-page metadata date 1860. A second Google Books ID, iQURAAAAYAAJ, also lists 1857 and exposes a PA1567 viewer, but image requests on multiple domains returned HTTP 500 and its independence from NZLYAAAAMAAJ is unconfirmed. No visual collation or edition confirmation follows; the claim remains on hold.",
+    "University of Edinburgh Research Explorer classifies Eckhardt’s 2020 output as a peer-reviewed journal article; this is institutional publication metadata, not a referee report and not evidence about Shea’s review process."
+   ],
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD"
+   ],
+   "limits": [
+    "Shea’s article is the source of the interpolation hypothesis, not independent confirmation.",
+    "Фрагменты Google Books с M&P pp. 58, 259 не заменяют полные страницы; p. 259 и прим. 3 не прочитаны целиком. Замечание о маловероятности единого большого собрания относится к масштабу/логистике и само по себе не доказывает интерполяцию.",
+    "No TEI ZIP was downloaded or checksum-verified, so no direct collation of the A/C transcriptions has been performed; manuscript variants remain evidence about transmission, not authorship.",
+    "Предположение M&P о повреждении/редакторском восстановлении относится к проблемному участку в начале главы и не является явным заключением о позднем авторстве всего воскресного блока.",
+    "Reif p. 59 n. 12 не прочитана; ограниченный поиск по превью не доказывает отсутствия упоминаний Юстина.",
+    "Late manuscript preservation and variants within chapter 67 do not by themselves prove either authenticity or interpolation; P.Oxy. 78.5129 is from 1 Apol. 50.12 and 51.4–5, not chapter 67.",
+    "The Leonhard chapter was accessed only through partial search snippets. The eLibrary access route and the Tübingen repository PDF did not provide the full article.",
+    "No conclusion is drawn about the origin, date, or author of the Sunday block.",
+    "Lampe p. 365 is represented by official Google Books snippets only; pp. 365–366 were not read in full (p. 366 was not verified), and this geographical interpretation does not establish authorship of the Sunday block.",
+    "The Digital Patrology PDF's exact printed basis remains unidentified. Its PG 06 label is not sufficient to attribute it to Migne PG 6:1568, because the target passage is A-like while the Migne Reading Room's provisional transcription of the 1857 print is B-like.",
+    "The Migne Reading Room says its transcription was checked against the scan but is awaiting final review. The scan image itself was not viewed here; direct p0820/p0821 image requests failed. The Musurillo excerpt was available only as an unverified Scribd OCR reproduction, not a critical-edition page image.",
+    "The Bisbee argument about Acta 3.1–4 is known here through Baghos's indexed secondary summary. The 1983 article and 1988 book were not obtained in full. Neither this summary nor the Acta variants decide the authorship or date of the Sunday block in 1 Apol. 67."
+   ],
+   "projectLevel": true,
+   "evidenceGap": "Прямой независимый академический разбор гипотезы Shea не установлен. Lampe pp. 365–366 не прочитаны полностью; доступны только фрагменты Google Books с p. 365. Minns & Parvis pp. 58, 259 доступны только фрагментами: один тезис на p. 259 подтверждён официальным сниппетом, но страница и прим. 3 целиком не прочитаны, а номер примечания локализован вторичной цитатой. TEI ZIP A/C не получен и не коллирован. Публичный поиск репозиториев и истории изменений не выявил зеркала; интерфейс поиска по исходному коду был закрыт входом, поэтому результат ограничен и не доказывает отсутствия копии. Reif p. 59 n. 12 не получена. Полная глава Leonhard (с. 89–106) и релевантные места/аппарат критического издания «Апологий» Юстина не прочитаны в полном объёме. BIS guest-view EBSCO ORBIS searches showed only print-catalog records; Publications Finder requests failed temporarily. OSEO now returns no results for the print ISBN, eISBN, and quoted book title, and the indexed BIS page lists 16 OSEO series, but neither result proves absence or identifies title-level access. Direct academic discussion of Shea remains unverified: Munier (2010) and McIver (2015) are indirect readings, not replies. A new text-level collation establishes an A-like Digital Patrology reading against the B-like Migne PG 6:1568 transcription, but not the PDF's actual print source. The scan-based Migne transcription awaits final review and its page image was not visually inspected; direct Bisbee (1983/1988) remains unavailable, with only Baghos's secondary summary. No inference about the Apology block's authorship or date follows.",
+   "nextCheck": "BIS EBSCO guest-view exact-title searches, checked 2026-12-13, returned local print-catalog records only; Publication Finder queries errored and the public OSEO search did not filter, so electronic access is unverified, not disproved. After BIS authentication or an on-site consultation, obtain the full text of Minns–Parvis p. 259, including n. 3, and Lampe pp. 365–366 with footnotes; these pages remain unread. For analysis, provide an exact transcription of the relevant paragraphs and notes or only such photographs of those target pages as BIS rules permit. Then assess geography separately from transmission and authorship; do not clear HOLD based only on a catalogue record. If still needed afterwards, return to lawful TEI A/C collation and direct academic reception of Shea. Reif p. 59 n. 12 remains a separate unchecked bibliographic lead. Do not repeat closed Google Books/ZIP requests or unauthenticated EBSCO/OSEO searches without new cause. Next textual step: compare the A-like Digital Patrology PDF with a verified scan of Acta Sanctorum, Aprilis II (1675), or another identified edition, before naming its printed basis. The Migne Reader's PG 6 transcript is marked checked against the scan but still awaits final review; images p0820/p0821 were not obtained here. Direct Bisbee access also remains open: seek a legitimate full-text library route for the 1983 article or 1988 book; no order/request was submitted. Keep EVIDENCE_HOLD and do not infer authorship/date of 1 Apol. 67 from the Acta variants."
   },
   {
    "id": "CLM-PHOS-OXY-EDITIO-PRINCEPS-CHECK",
@@ -3944,6 +4025,69 @@
    "limits": [
     "Решение принято по одной опубликованной передаче, не по критическому изданию проповеди; при появлении издания проверить."
    ]
+  },
+  {
+   "id": "CLM-PHOS-SERIES-JUSTIN-OSEO-ACCESS",
+   "topic": "Доступ к Minns–Parvis через OSEO/BIS: ISBN подтверждены, но item-level модуль и коды SUB/PA не установлены",
+   "claim": "**HOLD: электронный book-level доступ к Minns–Parvis через OSEO/BIS не подтверждён.** Официальная запись OUP идентифицирует критическое издание Denis Minns и Paul Parvis в серии Oxford Early Christian Texts; печатный ISBN — 9780199542505, а официальный PagePlace preview URL связан с eISBN 9780191570841. Прямые запросы OSEO по обоим ISBN и по точному заглавию в кавычках вернули “No Results”. В накопительном просмотре официального XLSX title list (chunks 0–123 из 124) строка Minns–Parvis не установлена, но локальный файл не сохранён. Индексированный BIS-список описывает 16 приобретённых серий OSEO и не называет ни этот том, ни Oxford Early Christian Texts; конкретная связь с модулем и кодами BIS SUB/PA не найдена. Это ограниченные поисковые результаты, не доказательство отсутствия книги или доступа. Физический BIS экземпляр V 8=39583 — отдельный печатный маршрут, не электронное entitlement.",
+   "claimStatus": "EVIDENCE_HOLD",
+   "sourceIds": [
+    "SRC-PHOS-SERIES-JUSTIN-OUP-METADATA-2009",
+    "SRC-PHOS-SERIES-JUSTIN-MINNS-PARVIS-2009",
+    "SRC-PHOS-SERIES-JUSTIN-OSEO-SEARCH-2026",
+    "SRC-PHOS-SERIES-JUSTIN-OSEO-TITLELIST-2026",
+    "SRC-PHOS-SERIES-JUSTIN-BIS-OSEO-PAGE-2025"
+   ],
+   "notes": [
+    "OUP product page confirms the print ISBN and the Oxford Early Christian Texts series; the eISBN is recorded from the official PagePlace preview route, not inferred from the BIS listing.",
+    "Exact OSEO query outcomes are recorded as search outcomes only. A broad full-text query such as “Justin Philosopher and Martyr” returns many unrelated works and is not an item-level title search.",
+    "BIS’s indexed resource page says “Achat pérenne BIS” at the collection level, but no ISBN-to-module mapping, title-specific license record, or local SUB/PA code has been found.",
+    "The printed BIS holding V 8=39583, listed as DISPONIBLE in the earlier catalogue check, does not establish digital OSEO access."
+   ],
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD"
+   ],
+   "limits": [
+    "A No Results response, a missing row in an extracted title list, or omission from a series-level BIS page is not proof that the book is absent from OSEO or inaccessible at BIS.",
+    "The October 2026 XLSX was read as 124 fetch chunks but was not saved as a local file; no checksum or structured row extraction was preserved.",
+    "The BIS OSEO page could not be fetched directly; its module list is known only from a search-indexed excerpt last modified 28 February 2025.",
+    "No specific Greek Prose or other OSEO module may be assigned to the book without a title-level publisher record; do not invent BIS SUB/PA codes."
+   ],
+   "projectLevel": true,
+   "evidenceGap": "Нет проверенной item-level записи, связывающей ISBN Minns–Parvis с OSEO DOI/title row, конкретным module, BIS acquisition record и локальными кодами SUB/PA. Текущие отрицательные запросы ограничены публичным поиском и не закрывают вопрос наличия/доступа.",
+   "nextCheck": "Получить авторитетную запись книги из OSEO или BIS, где явно связаны ISBN/DOI, конкретный модуль, способ доступа и коды SUB/PA. До этого не утверждать ни наличие, ни отсутствие электронного доступа; не выводить модуль из серии Oxford Early Christian Texts или общей подписки BIS."
+  },
+  {
+   "id": "CLM-PHOS-SERIES-JUSTIN-SHEA-PEER-REVIEW",
+   "topic": "Индивидуальная процедура рецензирования статьи Shea в JATS 12/2 (2001) не установлена",
+   "claim": "HOLD: официальные страницы JATS сейчас характеризуют журнал как refereed/double-blind peer-reviewed, а текущие инструкции требуют слепой рецензии минимум двумя рецензентами; опубликованные свидетельства близкого времени показывают рецензирование отдельных других статей. Однако доступные источники не документируют процедуру именно статьи Shea 2001 года. Её индивидуальный review status остаётся непроверенным; это не доказывает, что статья не рецензировалась.",
+   "claimStatus": "EVIDENCE_HOLD",
+   "sourceIds": [
+    "SRC-PHOS-SERIES-JUSTIN-SHEA-2001",
+    "SRC-PHOS-SERIES-JUSTIN-JATS-JOURNAL-POLICY-2026",
+    "SRC-PHOS-SERIES-JUSTIN-JATS-WRITER-GUIDELINES-2026",
+    "SRC-PHOS-SERIES-JUSTIN-JATS-CHRISTIAN-12-1-2001",
+    "SRC-PHOS-SERIES-JUSTIN-JATS-PRESIDENT-9-1-2-1998",
+    "SRC-PHOS-SERIES-JUSTIN-JATS-EDITOR-PAGE-14-1-2003",
+    "SRC-PHOS-SERIES-JUSTIN-JATS-PRESIDENT-15-1-2004"
+   ],
+   "notes": [
+    "Страница журнала и инструкции — общая текущая политика, не запись о конкретной статье 2001 года.",
+    "Ed Christian сообщает о рецензировании своей статьи в JATS 12/1 (2001) четырьмя исследователями и о дополнительных комментариях десяти коллег; это прямое свидетельство о его статье, не о Shea.",
+    "Заметка 1998 года сообщает о двух или более рецензентах для материалов Иерусалимской библейской конференции и называет Shea новым associate editor; это контекст, не документация обработки статьи 2001 года.",
+    "Заметка 2003 года сообщает об обычном double-blind review для трёх независимо поданных статей того выпуска; это не устанавливает процесс статьи Shea."
+   ],
+   "holds": [
+    "EVIDENCE_HOLD"
+   ],
+   "limits": [
+    "Не утверждать ни наличие, ни отсутствие рецензирования именно статьи Shea; не выводить число рецензентов, имена, редакторскую обработку или отвод из общих правил и редакторских ролей.",
+    "Отсутствие отчёта или упоминания процедуры в открытой карточке и тексте статьи не является доказательством отсутствия рецензирования."
+   ],
+   "projectLevel": true,
+   "evidenceGap": "В проверенной открытой карточке и полном тексте статьи Shea нет индивидуального редакционного решения, отчёта о рецензировании или списка рецензентов; отдельная запись о процессе этой статьи не получена.",
+   "nextCheck": "Если потребуется продолжить, проверить только доступные официальные архивные материалы или публичное подтверждение процедуры для статьи Shea; не запрашивать конфиденциальные рецензии и персональные данные рецензентов. До появления конкретного документа сохранять EVIDENCE_HOLD."
   },
   {
    "id": "CLM-PHOS-SERIES-TERTULLIAN-APOL-39",
