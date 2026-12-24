@@ -599,3 +599,21 @@ No manuscript binaries acquired; no publication rights cleared. LINK_ONLY / RESE
 - Pion des Loches, Réguinot, and the unidentified Stettin letter remain bibliographic/index leads until a relevant page or text is read.
 
 No original manuscript acquired or collated. No publication rights cleared. LINK_ONLY / RESEARCH_ONLY.
+
+
+## 37. BR-FR — W25: белорусская рукописная коллекция и переводная переписка · 2026-12-24
+
+| ID | Owner | Издание/объект и URL | Класс; access/read | Следующее действие |
+|---|---|---|---|---|
+| BR-S241 | POEM/HIST/FR | Anonymous, *Essai poétique de M D… ancien militaire, pendant sa captivité en Russie, après la Compagne de 1812*, National Library of Belarus MS 091/158; bibliographic locator and description in Kireeva/Steburako, [«Коллекция рукописей эпохи наполеоновских войн…»](https://www.borodino.ru/wp-content/uploads/2020/12/39_Kireeva_Steburako.pdf), printed p.521 | A3 manuscript catalogue/secondary collection description; CATALOG_ONLY; title, shelfmark and related 2014 study citation visually checked, poem text not obtained; W25 | high-priority literary source, but unknown author and unread verse. Locate Steburako, «Вайна 1812 г.: вершаныя мемуары палоннага французскага жаўнера», *Здабыткі* 16 (2014), pp.119–130; do not describe poem contents until read |
+| BR-S242 | HIST/LIFE/FR | Jonas De Neef, *Soldiers and Officers' Correspondence related to the Russian Campaign of 1812*, [Academia.edu](https://www.academia.edu/129262760/), pp.65–66 bibliography and selected English-translated extracts | B1 research compilation; READ_EXCERPTS of bibliography and selected English translations, not French originals; W25 | provides locator crosswalk for Sauret, Delaval, Otenin, Briant de Laubrière, Prévost, Boudousquié and Rattier; several overlap W9/W11. English translations are not full French primary-text reads; verify each cited edition/page and translation omissions before use |
+
+### W25 manuscript and translation controls
+
+- Soucy's NBB 091/4367 and Merle 096/157 remain BR-S218 and BR-S223. Kireeva/Steburako's 90-letter Soucy edition spans 1805–1812; it is not 90 letters from 1812. The 14.09.1812 letter is described as not preserved in the collection and must not be counted as read.
+- Merle's 164-page Commons PDF remains a digital file extent; catalogue physical extent is 53 leaves/pages. The manuscript text has not been read or acquired as a local binary. Old shelfmark 091/157 and current 096/157 are one object.
+- NBB 096/220 anonymous Moscow-campaign notes, 091/166 Lacroix diary, and 091/135 Quentin manuscript are catalogue leads in W25, not read documents; do not promote to primary-text claims.
+- The De Neef English translation excerpts for Briant, Thomassin and Ravard do not establish that the French originals have been read. Etchechoury's letters are represented by Spanish translations in the cited 2024 study; Russian-service participation and original French collation remain unestablished. Do not mix with Hubaille's independently published French letter.
+- Sauret, Otenin, Delaval, Boudousquié and Rattier already have related W9/W11 entries; compare exact author/date/edition before assigning any further IDs.
+
+No new manuscript binary acquired; no publication rights cleared. LINK_ONLY / RESEARCH_ONLY.
