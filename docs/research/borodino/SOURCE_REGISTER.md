@@ -802,3 +802,12 @@ No local image binary acquired; no manuscript visual collation; no new soldier-p
 - List no.20 provides independent evidence from a Guard horse-artillery officer that his squadron was held in reserve and did not fire, while De Vriès's squadron fought. Teste no.21 provides a general officer's first-person account and identifies aide-de-camp Mouchon's death at the first redoubt.
 - No original manuscript images visually collated in W51; no new local image binaries or rights clearance. RIGHTS_HOLD / PUBLICATION_HOLD remain.
 - The 1913 volume's contents page and Google Books metadata confirm the 440-page full-view edition, La Sabretache 1913. Keep the existing BR-S112 / BR-S113 edition records as the edition-level bibliographic witnesses; these new BR-S records identify individual letters and do not duplicate the book-level records.
+
+
+## 45. BR-FR — W52: Murat's second 7 September 1812 family letter · 2026-12-25
+
+| BR-S289 | HIST/LIFE/FR | Joachim Murat → daughter Letitia, 07.09.1812, «Quarante lettres de Joachim Murat à sa fille Laetitia», *Revue Napoléonienne*, vol. II, July 1908, pp.1–11, letter XXIV, [Project Murat transcription](https://projectmurat.blog/2019/11/24/forty-letters-to-letitia-part-three-xxi-xxx/) | A1 contemporary family letter as printed in 1908; complete short English translation READ; original French page/image and HathiTrust item not yet retrieved; W52 | Reports Murat is well and that «your father was preserved for you» after Borodino; asks daughter to thank God and sends embraces to family. Separate from BR-S279 (letter to son Achille). Not counted toward 50 fully read original-text letters until French source page is inspected; HathiTrust item/page and original autograph chain to be verified |
+
+- The 1908 Revue Napoléonienne series «Quarante lettres de Joachim Murat à sa fille Laetitia» identifies the letters as written in Murat's own hand; the modern Project Murat page provides a complete English translation of letter XXIV, dated 7 Sep 1812. The actual French printed page and HathiTrust stable item have not yet been opened; no manuscript image inspected.
+- Keep separate from BR-S279: Christie's describes another autograph signed Murat letter to son Achille from the battlefield on the same date. Separate addressees and objects; do not conflate.
+- No increment to the 50 fully read participant-letter target. RIGHTS_HOLD / PUBLICATION_HOLD remain.
