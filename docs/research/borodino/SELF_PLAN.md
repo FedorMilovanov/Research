@@ -782,3 +782,38 @@ The 400AP/6 dossier 3 online gallery contains 18 visible scan objects, IDs DAFAN
 The 06.02.1812 Defermon hit in the Joséphine keyword search was also inspected and excluded from the Borodino military corpus: it concerns funding for the Société de Charité Maternelle and only mentions Joséphine in a contextual note.
 
 **Counting:** register three additional full digital transcriptions (two private letters to Joséphine and one command letter to Eugène) as distinct records, but none count toward the 50 fully read soldier-participant letters. No manuscript images visually collated, no new scans locally acquired, no rights cleared. Maintain RIGHTS_HOLD / PUBLICATION_HOLD.
+
+
+### W46 — complete September 1812 Borodino correspondence search · 2026-12-25
+
+**Method:** Napoleonica *Correspondance générale* date-filtered to September 1812 and keyword searched for `Borodino` and `bataille`. The `Borodino` search returned five documents. The `bataille` search returned 26 documents. All 26 full digital transcriptions were inspected, including footnotes and source/provenance notes. One result (CG12-31659) concerned the separate Salamanca/Spain battle and was excluded. Other incidental hits about Moscow fire, occupation or public thanksgiving were not included in the core Borodino operational set unless directly tied to the battle's aftermath.
+
+**Core documents read in full and registered BR-S252–BR-S275:**
+- 2 Sep, CG12-31654 to Berthier: readiness audit before a general battle (troop counts, arms, ammunition, artillery, ambulances, surgeons, dressings, horse condition); source SHD 17 C 113 [C 19171].
+- 2 Sep, CG12-31662 to Eugène: rally troops, secure flour, reconnaissance and readiness; copy SHD 17 C 90, with a 1995 sale-catalogue excerpt also cited.
+- 3 Sep, CG12-31666 to Berthier: disorder in forage/supply is causing daily losses; sets command and protection requirements; SHD 17 C 113 [C 19176].
+- 3 Sep, CG12-31669 to Berthier: small depots for exhausted/unfit men and marching-battalion consolidation at Smolensk; SHD 17 C 113.
+- 6 Sep, CG12-31676 to Berthier: detailed battle plan for artillery and corps coordination; SHD 17 C 113 [C 19181].
+- 8 Sep, CG12-31677 to Cambacérès: Napoleon's report of the battle; unsigned expedition communicated by Musée des lettres et manuscrits, with Baron Fain's apostille that the Emperor ordered it dispatched without signature.
+- 8 Sep, CG12-31678 to Marie-Louise: letter explicitly written from the Borodino battlefield; autograph expedition, BnF NAF 12487(1).
+- 9 Sep, CG12-31680 to Berthier: reconnaissance, bridges, movements and guarding the battlefield; unsigned autograph expedition from Dépôt de la Guerre; note warns official Correspondance no.11985 is a print-number error (text appears between nos.19184 and 19186).
+- 9 Sep, CG12-31681 to Berthier: artillery caissons and consumption during the battle; copy expedition SHD 17 C 113.
+- 9 Sep, CG12-31684 to Francis I: report on the battle, strength and losses; copy expedition, Archives nationales, fonds Caulaincourt, 95 AP 12.
+- 9 Sep, CG12-31685 to Hogendorp: reinforcements and replacement of battle losses; expedition communicated by Hogendorp, published by Brotonne (1903).
+- 9 Sep, CG12-31686 to Maret: post-battle condition, ammunition consumption and losses; provenance traced through Sotheby's 1925 catalogue and later sales in 1952 and 1970, but only catalogue photograph/description is cited, not an independently inspected original.
+- 9 Sep, CG12-31687 to Marie-Louise: autograph expedition, BnF NAF 12487(1).
+- 10 Sep, CG12-31689 to Berthier: preserve artillery and establish a repair workshop and hospital at the abbey; official edition based on Dépôt de la Guerre expedition.
+- 10 Sep, CG12-31692 to Berthier: French rifles for wounded men and stragglers; SHD 17 C 113 [C 19192].
+- 10 Sep, CG12-31694 to Berthier: cavalry and corps movements, communications and security of the battlefield; SHD 17 C 113 [C 19194].
+- 10 Sep, CG12-31699 to Berthier: clothing and equipment for sick, wounded and stragglers so they can rejoin; SHD 17 C 113.
+- 10 Sep, CG12-31707 to the bishops: public thanksgiving after the Moskowa, published in *Moniteur universel* on 27 Sep after Bulletin 18; classify as public communication/propaganda, not private operational evidence.
+- 12 Sep, CG12-31718 to Berthier: post-battle wounded care, ambulances, hospital guards, bread and forage; SHD 17 C 113 [C 19202].
+- 16 Sep, CG12-31727 to Marie-Louise: Moscow reached after the battle; autograph expedition, BnF NAF 12487(1).
+- 21 Sep, CG12-31742 to Maret: artillery supply and ammunition after battle; expedition communicated by Bassano, official Correspondance no.19214.
+- 21 Sep, CG12-31743 to Marie-Louise: autograph expedition, BnF NAF 12487(1).
+- 23 Sep, CG12-31750 to Maret: recruitments and allied reinforcement after Moskowa/Moscow; expedition communicated by Bassano, official Correspondance no.19218.
+- 23 Sep, CG12-31751 to Marie-Louise: autograph expedition, BnF NAF 12487(1).
+
+**Important exclusions and limits:** CG12-31659 (2 Sep, Clarke) concerns the Battle of Salamanca in Spain, not Borodino. CG12-31736 (20 Sep, Alexander I) concerns the Moscow fire and diplomatic accusations; CG12-31739 (21 Sep, Berthier) concerns post-entry occupation/deployment; they are contextual follow-up, not part of the core 24-document battle dossier. Keyword results are search hits, not 26 Borodino documents. `Borodino` search has five hits; the wider `bataille` search includes unrelated contexts.
+
+**Evidence status:** all 24 registered entries are full digital transcriptions read in Napoleonica; their original objects vary between autograph expeditions, unsigned expeditions, archival copies and historical/auction catalogue witnesses. No manuscript image in this pass was visually collated. Use the source-specific provenance in each record; never treat all transcriptions as autographs. The five highest-priority image-level collation targets are CG12-31676 (battle plan), 31677 (battle report), 31678 (autograph letter from battlefield), 31680 (guarding battlefield), and 31718 (wounded/ambulance follow-up). No soldier-participant letters added; 50-letter target unchanged. Publication and rights holds remain.
