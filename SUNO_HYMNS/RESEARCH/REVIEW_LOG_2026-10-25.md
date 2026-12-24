@@ -667,3 +667,19 @@ Re-read every file touched in the last five commits, recomputed every number it 
 **Prompt capture, again.** DUTCH-001/002/003 lost their prompts and the loss is permanent. DUTCH-005 has just joined them: five directions exist in `DUTCH-005_STYLE.md`, and which one was actually sent is unknown. The file now says `NOT_CAPTURED` in those words, so the next agent does not mistake an authored prompt for a submitted one.
 
 **Cover.** Nine trials sit outside the repository and the owner has a cover. The asset manifest no longer says "no cover exists" — it says a cover exists and has no name here, and asks for the name and a checksum. That is the difference between a false statement and an honest gap.
+
+# Thirty-third pass — 2026-12-13 (Justin 1 Apology 67: source scope, copy count, and page)
+
+**The inference that did not follow.** The Justin dossier and its claim-ledger entry had treated `ὅση δύναμις αὐτῷ` («насколько есть сила/способность») as proof that the presider composed the prayer afresh and did not read it from a book. The Greek and the two translations give a measure of ability, not a method of preparation or delivery. Corrected § 6 of `DOSSIER_SERIES_JUSTIN_APOL_67.md`, both Justin claim records in `CLAIM_LEDGER.md` and the JSON mirror, and the series roadmap. The secure limit is narrower: Justin does not quote the prayer's wording in this passage; that silence proves neither a written nor an unwritten text.
+
+**Numbers remeasured from the copy.** The brief said 4067 visible characters; the gate's method (`len(text.replace("*", ""))`) gives 4089, or 4090 UTF-16 units because of the candle emoji. The post remains under 4096. The supplied markup contained 19 bold spans although § 4 directed 16; three nonessential/repeated bold wrappers («или», the second «Сколько он может», «Аминь») were removed. The step-4 heading was changed from «молитва без книги» to «молитва и благодарение», and «Протокол сохранился» was replaced with an attribution to the *Мученичество* rather than an assertion of an official transcript. Final markup: 16 bold spans, 8 italic spans.
+
+**Copy and gates.** Saved the Telegram copy and generated `telegram_justin_apol67_plain.html` from the Markdown source. `check_copy_lengths.py` previously searched only uppercase `TELEGRAM` filenames and silently missed this lowercase slug; discovery is now case-insensitive. Falsified the stated count (4088 vs. 4089) and verified that the gate fails on both the Markdown file and its HTML page; then restored the source and reran the gate. The five JSON registries share an `asOf` stamp, so all five dates were advanced together to satisfy the validator; their other data was not refreshed, and the status ledger says so. Registry validation and consistency audit pass. No publication was attempted; status remains a local draft.
+
+# Thirty-fourth pass — 2026-12-13 (Justin post: scope of the scene and negative claims)
+
+**The headline added a time the source does not give.** The Telegram title said «воскресное утро», while *1 Apol.* 67 names no time of day. The title now says «воскресное собрание середины II века», with a short scope note.
+
+**Silence was not evidence of absence.** The copy said there was no lectionary, no Gospel collection, no church building, and no creed or canon. Chapter 67 does not establish those negatives. They were removed; the post now describes what Justin does list and states that this is not a complete service order. The prayer formula is limited to ability, not treated as proof of an unwritten or improvised prayer. “Singing is not mentioned” remains distinct from “there was no singing.”
+
+**Final copy and count.** The message is 3495 Unicode code points (3496 UTF-16 units), 601/600 units below Telegram's 4096-character limit; markup is 16 bold and 8 italic spans. The copy-ready HTML was regenerated and checked against the Markdown source. No live Telegram insertion or publication was performed.

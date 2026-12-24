@@ -84,7 +84,7 @@ def render(sources, claims, today):
             out.append("**Источники**")
             out.append("")
             for s in sorted(ss, key=lambda x: x["id"]):
-                out.append(f"- `{s['id']}` — {s['title']}  ")
+                out.append(f"- `{s['id']}` — {s['title']}<br>")
                 out.append(f"  доступ: `{s['accessState']}`, локатор: `{s['locatorState']}`, "
                            f"права: `{s['rightsState']}`")
             out.append("")
@@ -92,7 +92,7 @@ def render(sources, claims, today):
             out.append("**Тезисы**")
             out.append("")
             for c in sorted(cc, key=lambda x: x["id"]):
-                out.append(f"- `{c['id']}` — {c['topic']}  ")
+                out.append(f"- `{c['id']}` — {c['topic']}<br>")
                 out.append(f"  статус: `{c['claimStatus']}`")
             out.append("")
 
@@ -107,7 +107,7 @@ def render(sources, claims, today):
                    "и при этом текст не прочитан полностью:")
         out.append("")
         for s in sorted(blocked, key=lambda x: x["id"]):
-            out.append(f"- `{s['id']}` — {s['title']}  ")
+            out.append(f"- `{s['id']}` — {s['title']}<br>")
             out.append(f"  доступ: `{s['accessState']}`, права: `{s['rightsState']}`")
         out.append("")
     else:
@@ -129,8 +129,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Проверить зеркало без записи")
     args = parser.parse_args()
-    sources = json.loads(SRC_JSON.read_text(encoding="utf-8"))["sources"]
-    claims = json.loads(CLM_JSON.read_text(encoding="utf-8"))["claims"]
+    source_doc = json.loads(SRC_JSON.read_text(encoding="utf-8"))
+    claim_doc = json.loads(CLM_JSON.read_text(encoding="utf-8"))
+    sources = source_doc["sources"]
+    claims = claim_doc["claims"]
+    snapshot_dates = {doc.get("asOf") for doc in (source_doc, claim_doc) if doc.get("asOf")}
+    if len(snapshot_dates) > 1:
+        raise ValueError(f"source/claim registry snapshot dates differ: {sorted(snapshot_dates)}")
+    today = next(iter(snapshot_dates), datetime.date.today().isoformat())
+    datetime.date.fromisoformat(today)
+
     if args.check:
         if not OUT.is_file():
             print("ERROR: OPEN_HOLDS.md missing")
@@ -152,8 +160,20 @@ def main():
             return 1
         print("OPEN_HOLDS.md matches registry renderer (read-only)")
         return 0
-    OUT.write_text(render(sources, claims, datetime.date.today().isoformat()), encoding="utf-8", newline="\n")
-    print(f"собрано: {OUT.relative_to(ROOT)}")
+    OUT.write_text(render(sources, claims, today), encoding="utf-8", newline="\n")
+    src_counts = {kind: 0 for kind, _ in HOLD_GLOSS}
+    clm_counts = {kind: 0 for kind, _ in HOLD_GLOSS}
+    for source in sources:
+        for hold in source.get("holds", []):
+            src_counts[hold] = src_counts.get(hold, 0) + 1
+    for claim in claims:
+        for hold in claim.get("holds", []):
+            clm_counts[hold] = clm_counts.get(hold, 0) + 1
+    print(f"собрано: {OUT.relative_to(ROOT)}; "
+          f"ARCHIVE={src_counts['ARCHIVE_HOLD']}/{clm_counts['ARCHIVE_HOLD']} "
+          f"LOCATOR={src_counts['LOCATOR_HOLD']}/{clm_counts['LOCATOR_HOLD']} "
+          f"EVIDENCE={src_counts['EVIDENCE_HOLD']}/{clm_counts['EVIDENCE_HOLD']} "
+          f"RIGHTS={src_counts['RIGHTS_HOLD']}/{clm_counts['RIGHTS_HOLD']}")
     return 0
 
 
