@@ -841,3 +841,19 @@ A near-contemporary biographical cross-check was located in Charles Mullié, *Bi
 This corroborates the core fact in Bessières's 8 September 1812 letter excerpt (BR-S276): his brother Bertrand was wounded in the shoulder at Borodino. The biographical entry adds «coup de mitraille» and «épaule gauche», whereas the letter says «légèrement à l'épaule». It is a secondary biographical account published in 1851, not a contemporaneous medical record; it supports but does not independently prove the exact wound mechanism or severity. The source does not establish that the 1851 author inspected a medical return. Do not silently harmonise «légère» with the later account of a grapeshot wound.
 
 This is a contextual corroboration record, not a letter and not part of the 50 fully read participant-letter target. Next seek Bertrand's service record, promotion/wound return, brigade report, or other contemporary medical/administrative document for the 1st cuirassier division. No original document image or service record yet acquired.
+
+
+### W49 — resolve the 32AP/17 numbering and identify Napoleon's letter to Bessières · 2026-12-25
+
+Re-opened the official Archives nationales XML-EAD for FRAN_IR_000641 and resolved the apparent numbering ambiguity in 32AP/17 / 283MI/6. The fonds entry is «Correspondance croisée du maréchal Bessières avec sa femme» (1805–1813). Under 32AP/17 (1812–1813) it describes two distinct, overlapping number sequences:
+
+1. Letters from the Maréchale Bessières to her husband, 19 March–16 December 1812, nos.125–134. A footnote attached to this sequence says: «N° 132 : lettre de Napoléon à Bessières. 17 novembre 1812.»
+2. Letters from Bessières to his wife, 13 January 1812–24 April 1813, nos.103–143.
+
+**Correction:** no.132 is specifically an inserted letter from Napoleon to Bessières within the Maréchale-to-husband sequence (nos.125–134). It is not no.132 of the separate Bessières-to-wife sequence (nos.103–143). The previous shorthand «piece 132» was ambiguous; this correction is now explicit. Source: official [FRAN_IR_000641 XML-EAD](https://www.siv.archives-nationales.culture.gouv.fr/siv/rechercheconsultation/consultation/ir/exportXML.action?irId=FRAN_IR_000641) and [Archives départementales du Lot catalogue PDF, p.36](https://archives.lot.fr/fichier/306119/546#page=36).
+
+**New primary-source lead:** 32AP/17 / 283MI/6, no.132, Napoleon to Bessières, 17 November 1812. Exact archival locator and date are verified in the finding aid; text/image not found in Napoleonica's online correspondence search, not yet read, and no scan acquired. It is distinct from Napoleonica record `maret_90` (Maret to Napoleon, Vilna, 17 Nov 1812) and must not be conflated. Register as BR-S278 / LOCATOR_VERIFIED / NOT_READ.
+
+**Relation to Bessières's Borodino letter:** the separate 103–143 sequence contains letters from Bessières to his wife across 13 Jan 1812–24 Apr 1813, but the finding aid gives no individual dates within that sequence. It may contain a letter dated 8 September 1812, but this is not established. Do not equate it with private auction volume III no.262. Request that the archive identify whether the 8 Sep letter is among 103–143 and supply its exact item number/folio, as well as a reproduction of no.132 (Napoleon to Bessières, 17 Nov).
+
+**Updated SLV request scope for 32AP/17:** ask for (a) no.132 in the Maréchale-to-marshal sequence, 17 Nov 1812, Napoleon to Bessières; (b) identification and possible reproduction of the Bessières-to-wife letter dated 8 Sep 1812 within nos.103–143; (c) if no.132 is not independently citable as a physical piece number, ask the archivist for the exact microfilm frame/folio locator. The 283MI/6 microfilm room rule remains; remote digitisation from microfilm is unconfirmed. No request submitted and no payment authorised.
