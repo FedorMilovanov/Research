@@ -646,3 +646,8 @@ Loredan Larchey, *Dictionnaire historique d’argot*, Dentu, 1881, entry GROGNAR
 ### W32 — chronology and manuscript/print distinction
 
 [Godlewski and Linden, Fondation Napoléon](https://www.napoleon.org/en/history-of-the-two-empires/articles/how-history-is-written-marechal-lannes-last-words-to-napoleon/) report that Cadet-Gassicourt's preliminary reflections date the manuscript to 1812, and document a substantial interpolation in the 1818 printed edition. This offers a possible explanation for TLFi's 1812 dating, not proof that the grognard passage was in the manuscript. Distinguish 1809 campaign, 1812 manuscript dating, 1818 publication. [TLFi](https://www.cnrtl.fr/definition/grognard). Original passage remains unlocated. No source count increment.
+
+
+### W33 — Bourgogne edition locator and translation control
+
+1910 Hachette sixth edition, Cottin/Hénault, chapter VI, printed p.109, heading Rectification nécessaire, confirms Smolensk and explicitly identifies the account as heard from others. [French scan text, PDF page 125](https://upload.wikimedia.org/wikisource/fr/d/da/M%C3%A9moires_du_sergent_Bourgogne_%281812-1813%29.pdf#page=125); [chapter transcription](https://fr.wikisource.org/wiki/M%C3%A9moires_du_Sergent_Bourgogne/06). English authorized translation pp.106–107 preserves the correction: [Gutenberg](https://www.gutenberg.org/files/59489/59489-h/59489-h.htm). Compare 1856 offprint printed p.105 OCR. These are one author/source family, not independent witnesses. Visual collation of 1856 pp.104–105 remains pending; no Borodino attribution or new letter count. No new BR-S identifier.
