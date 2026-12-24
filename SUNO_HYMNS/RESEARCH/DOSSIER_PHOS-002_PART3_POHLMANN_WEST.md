@@ -172,3 +172,5 @@ in the hymn: 3 ποταμῶν, πᾶσαι (if not παγαί), ἡμῶν, 4 �
 2. **Blumell & Wayment, *Christian Oxyrhynchus* (2015), № 87** и **Mihálykó, *The Christian
    Liturgical Papyri* (2019), с. 348, № 245** — новейший статус текста.
 3. **Снимок папируса** — снять `ARCHIVE_HOLD`; путь назван в части 2, § 6.
+
+**W10 (2026-12-15):** визуально доступна репродукция с. 191 DAGM 59 в Athanasopoulos 2013, с. 53, Fig. 7 ([PDF, цифровая с. 54](https://era.ed.ac.uk/server/api/core/bitstreams/cb417de0-659b-45fd-b736-0824ceb49e42/content#page=54)). Подпись 1782 — опечатка; заголовок 1786. В заключительном ἀμήν ἀμήν сверены группы 3+3+2+2 с Hagel 2016, с. 138, и West 1992, с. 53. См. основное досье §11 / CLM-PHOS-OXY-FINAL-AMEN-COLLATION. Не считать этим закрытым аппарат или самостоятельную колляцию рукописи.
