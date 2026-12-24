@@ -149,3 +149,5 @@ this line**». Стало быть, утверждение части 1 «нот
 4. **Blumell & Wayment, *Christian Oxyrhynchus* (2015), 87** и **Mihálykó, *The Christian
    Liturgical Papyri* (2019), с. 348, № 245** — новейший статус текста (оба названы в
    библиографии DCLP 64184).
+
+**Уточнение W08 (2026-12-15):** предисловие XV тома, [PDF, цифровая страница 11](https://upload.wikimedia.org/wikipedia/commons/1/13/The_Oxyrhynchus_papyri%2C_part_15._Bernard_Pyne_Grenfell%2C_Arthur_Surridge_Hunt._1922_%28IA_oxyrhynchuspapyr15gren%29.pdf#page=11), называет №1786 среди покупок Гренфелла зимой 1919–1920; дата первоначального обнаружения неизвестна. Доступен индексированный текст; скриншот не получен. См. основное досье §9 и CLM-PHOS-OXY-ACQUISITION-1919-20. Не повторять прежнюю дату 1918 как установленную.
