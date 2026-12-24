@@ -564,3 +564,21 @@ The church-music evidence is a chain of different source types: imperial instruc
 - Joséphine's four letters are civilian correspondence; do not add them to any count of participant letters. Eugène's two letters are a single family-edition source family, though two separate letter objects.
 
 No new manuscript binaries acquired; no rights cleared. LINK_ONLY / RESEARCH_ONLY.
+
+
+## 35. BR-FR — W23: самоцензура Даву, военнопленные и память о человечности · 2026-12-24
+
+| ID | Owner | Издание/объект и URL | Класс; access/read | Следующее действие |
+|---|---|---|---|---|
+| BR-S236 | HIST/LIFE/FR | Le Clerc → sister Aimée, letter dated 09.09.1812, printed note pp.169–170 in A.-L. d'Eckmühl, marquise de Blocqueville, *Le maréchal Davout…*, vol.III, *La Russie et Hambourg*, Didier 1880, [PDF](https://www.mediterranee-antique.fr/Fichiers_PdF/ABC/Blocqueville/Davout_3.pdf#page=176) | A1 published letter excerpt; READ_FULL of the complete available printed block through signature; not collated with autograph; W23 | separate author and addressee from Davout's letters in BR-S216. Reported family/marshal condition; publication in a selective family edition, completeness relative to original unknown |
+| BR-S237 | HIST/LIFE/FR | Pierre-Louis Valot de Beauvollier, memoir, in Alphonse de Beauchamp (ed.), *Mémoires secrets et inédits pour servir à l'histoire contemporaine*, Paris, Vernarel et Tenon 1825, vol.II, pp.1–87, [electronic text](https://fr.wikisource.org/wiki/M%C3%A9moires_secrets_et_in%C3%A9dits_pour_servir_%C3%A0_l%E2%80%99histoire_contemporaine/Tome_2/3), [BnF catalogue](https://catalogue.bnf.fr/ark:/12148/cb30071566c) | A1 retrospective memoir, READ_EXCERPTS of identified paragraphs on Borodino, prisoners, medical supply and treatment; not all 87 pages read; Wikisource text not checked against facsimile; W23 | attached to I Corps intendance. Author explicitly separates what he saw from hearsay and what he did not witness while in captivity. Royalist/Restoration context matters. His moral criticism of French treatment of Russian prisoners and praise of individual Russian aid are testimony/opinion, not statistical generalization; reported Kutuzov words are retrospective, not verbatim stenography |
+| BR-S238 | HIST/LIFE/FR | Jean Gazo, memoir, same Beauchamp 1825 collection, vol.II, pp.91–126, [electronic text](https://fr.wikisource.org/wiki/M%C3%A9moires_secrets_et_in%C3%A9dits_pour_servir_%C3%A0_l%E2%80%99histoire_contemporaine/Tome_2/4) | A1 retrospective memoir, READ_EXCERPTS of identified paragraphs on Borodino evacuation of wounded, Moscow fire, prisoners, labour and singing in Yarensk; Rostopchin's reply reproduced as a block in the same memoir; facsimile not collated; W23 | transport-park officer; reports wounded calling for relatives, his claimed rescue of three women in Moscow, aid to sick prisoners, and singing French melodies in captivity without naming repertoire. Self-presentation and accusations require independent corroboration; do not use numerical estimates or treat Rostopchin's reproduced reply as a separately authenticated original document. Reports death of his son in Vitebsk hospital |
+
+### W23 overlap and interpretation controls
+
+- Davout's letters of 08.09, 11.09, 17.09, 20.09, 22.09, 24.09, 27.09, 30.09, 02/04.10, 06.10, 13.10, 17.10, 11.11 and 12.11 expand the same family-edition correspondence already registered as BR-S216. The 20.09 letter repeats material already noted in W11; the 02/04.10 composite is not two proven separate letters; 06.10 is partial; 12.12 is absent from the accessible PDF. Do not assign new IDs per date.
+- SHD fonds Davout is an archival inventory, not inspection of original leaves. The 1885 edition in the BnF catalogue is bibliographically distinct from Blocqueville 1880; do not merge without collation.
+- Beauvollier and Gazo appear in the same 1825 edited volume, but are different authors and separate memoirs. The printed Rostopchin response is embedded in Gazo's account and is not an independently authenticated Russian document.
+- Gazo's unnamed French melodies in Yarensk establish a memoir's claim of musical practice, not a recoverable song list or proof of a particular tune. Do not use for SUNO repertoire without a named/verified text or melody.
+
+No manuscript binaries acquired; no publication rights cleared. LINK_ONLY / RESEARCH_ONLY.
