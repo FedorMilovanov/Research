@@ -14,7 +14,8 @@
 1. Корневые [AGENT_RULES.md](../AGENT_RULES.md), [CURRENT_AUTHORITY.md](../CURRENT_AUTHORITY.md) и [evidence policy](../data/repository-evidence-policy-v2.json).
 2. [SELF_PLAN_PROTOCOL](../docs/research/SELF_PLAN_PROTOCOL.md) и [SELF_PLAN](SELF_PLAN.md).
 3. [Карта редакционных тем и межкорпусных связей](03_EDITORIAL_CANDIDATES.md).
-4. Первые досье: [Виттенберг 1521](01_WITTENBERG_1521_DOSSIER.md), [Gloria и Лука 2:14](02_GLORIA_LUKE2_14_DOSSIER.md).
+4. [Сравнительное досье Saturnalia и Kalends](05_SATURNALIA_KALENDS_COMPARATIVE_DOSSIER.md) — римские зимние обычаи и пределы сравнений.
+5. Первые досье: [Виттенберг 1521](01_WITTENBERG_1521_DOSSIER.md), [Gloria и Лука 2:14](02_GLORIA_LUKE2_14_DOSSIER.md).
 
 ## Тематические области
 - Библейские тексты: Матфей 1–2, Лука 1–2, Иоанн 1, мессианские пророчества.
