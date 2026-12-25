@@ -63,6 +63,13 @@
 ### XX век, секуляризация и государственная политика
 21. Christopher Ferguson, “The Twentieth and Twenty-First Centuries,” *The Oxford Handbook of Christmas* (2020), pp. 51–64. Глобализация, национальная идентичность, войны, холодная война, коммерциализация и секуляризация. [Oxford Academic](https://doi.org/10.1093/oxfordhb/9780198831464.013.6)
 
+### Дополнительные внешние источники, найденные в следующем проходе
+22. Thomas C. Schmidt, “Calculating December 25 as the Birth of Jesus in Hippolytus’ Canon and Chronicon,” *Vigiliae Christianae* 69 (2015), pp. 542–563. Полный PDF доступен; аргументирует возможное знание даты Ипполитом около 235 года, но сам автор подчёркивает неокончательность реконструкции. [DOI](https://doi.org/10.1163/15700720-12341243)
+23. Steven Hijmans, “Sol Invictus, the Winter Solstice, and the Origins of Christmas,” *Mouseion* 3.3 (2003), pp. 377–398. Критика популярной версии о раннем и хорошо засвидетельствованном празднике Sol именно 25 декабря. [DOI](https://doi.org/10.1353/mou.2003.0038)
+24. *Chronography of 354*, *Depositio martyrum*, VIII Kal. Ian. — первичный латинский календарный текст с записью о рождении Христа в Вифлееме. [Транскрипция](https://catholiclibrary.org/library/view?chunk.id=00000012&docId=%2FFathers-EN%2FAnonymous.Chronographyof354.en.html)
+25. Bede, *De temporum ratione*, ch. 15 — раннее свидетельство об англосаксонских месяцах Giuli, расположенных вокруг зимнего солнцестояния; само по себе не подтверждает поздние детали Yule. [Текст и перевод](https://sedishcom.com/sources/bede-giuli-months/)
+26. Strasbourg Cathedral accounts, 1492, AVES 1OND85 fol. 92v — университет Вюрцбурга указывает на покупку девяти елей для девяти приходов в контексте встречи Нового года. Это важное раннее документальное свидетельство, но его интерпретацию как именно домашней украшенной ёлки нужно проверять отдельно. [University of Würzburg](https://www.uni-wuerzburg.de/en/news-and-events/einblick/single/news/medieval-architectural-history/)
+
 ## 3. Сравнительные темы: исследовать, а не заранее отождествлять
 
 | Тема | Что сравнивать | Главный риск |
