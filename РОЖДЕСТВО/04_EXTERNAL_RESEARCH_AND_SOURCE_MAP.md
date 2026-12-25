@@ -69,6 +69,7 @@
 24. *Chronography of 354*, *Depositio martyrum*, VIII Kal. Ian. — первичный латинский календарный текст с записью о рождении Христа в Вифлееме. [Транскрипция](https://catholiclibrary.org/library/view?chunk.id=00000012&docId=%2FFathers-EN%2FAnonymous.Chronographyof354.en.html)
 25. Bede, *De temporum ratione*, ch. 15 — раннее свидетельство об англосаксонских месяцах Giuli, расположенных вокруг зимнего солнцестояния; само по себе не подтверждает поздние детали Yule. [Текст и перевод](https://sedishcom.com/sources/bede-giuli-months/)
 26. Strasbourg Cathedral accounts, 1492, AVES 1OND85 fol. 92v — университет Вюрцбурга указывает на покупку девяти елей для девяти приходов в контексте встречи Нового года. Это важное раннее документальное свидетельство, но его интерпретацию как именно домашней украшенной ёлки нужно проверять отдельно. [University of Würzburg](https://www.uni-wuerzburg.de/en/news-and-events/einblick/single/news/medieval-architectural-history/)
+27. László Lukács, “Der Christbaum in den oberrheinischen Städten des 16./17. Jahrhunderts,” *Acta Ethnographica Hungarica* 59 (2), 2014, pp. 337–349, DOI 10.1556/AEthn.59.2014.2.6. Аннотация сообщает о правовых нормах на сбор хвойных ветвей и региональной истории деревьев; полный текст ограничен до 2034 года. [Repository record](https://real.mtak.hu/43105/).
 
 ## 3. Сравнительные темы: исследовать, а не заранее отождествлять
 
