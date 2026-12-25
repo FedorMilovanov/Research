@@ -967,3 +967,10 @@ A materially stronger primary-source lead than the recent retrospective Langlois
 **Count policy:** This is a diary, not a letter. It must not be added to the 50-letter target. Track separately as one high-value first-person participant diary, with only 4–7 September excerpt presently read via secondary translation. No original page image acquired and no rights cleared.
 
 Next: acquire 1912 no.239 pp.641–672 or the 1997 Teissèdre reprint; collate French text against the Russian translation, prioritising 4–7 September pp.653–660; verify the diary's original manuscript provenance and the identity/role of Pelleport-Burète in the publication apparatus. Do not duplicate Bonnet if the source appears under Pelleport's memoirs or the 1997 anthology.
+
+
+## W63 — Bonnet's exact publication title and access status · 2026-12-25
+
+The source is now identified at issue level by two independent bibliographic routes: the exact offprint title is *Journal du capitaine Bonnet du 18e de ligne, campagne de 1812*, Paris, Leroy et Cie, 1912, pp.641–672; it is explicitly an extract from *Carnet de la Sabretache*, 2e série, no.239, November 1912. A separate thematic index also lists the Bonnet journal under 1912 no.239. This removes ambiguity about whether no.239 is merely a bound annual-volume range: the Bonnet title itself is indexed there.
+
+The BnF digitised serial collection NUMP-1374 covers the period containing no.239 and the linked-data record lists a 1912 digital resource. However, the current retrieval session could not resolve the issue-level Gallica ARK or display pages 641–672. Therefore the exact bibliographic locator is confirmed, but the original French text remains unacquired and uncollated. Do not mark the source FULL_TEXT_READ, do not count it as a participant letter, and do not clear rights/publication HOLDs. The 1997 reprint is a separate possible acquisition path; do not purchase without owner approval.
