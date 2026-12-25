@@ -830,3 +830,10 @@ No new source IDs. Further cross-check for BR-S286/287: the BnF authority PDF fo
 - Source identification: *Carnet* analytical index lists the item in 1912 issue 236; USPU scholarly bibliography gives Saint-Himer, 3 Oct 1863, pp.507–512. HathiTrust record lists only 1910/1911 holdings and marks them limited/search-only; no 1912 full scan acquired. BnF links the serial's Gallica/HathiTrust reproduction records.
 - Identity evidence: Bibliothèque de l'Institut 2005 exhibition catalogue identifies Baron Félix-Hippolyte Larrey (1808–1895), son of Dominique-Jean, member of the Institut. Bapst 1889 CNAM digital text mentions Langlois notes/correspondence communicated by «M. le baron Larrey, de l'Institut».
 - Langlois campaign chronology from Napoleon.org biography: campaigns 1807–1815 listed as Dalmatia, Austria, Illyria, Spain, France and Belgium; Russian site-survey mission 1 Dec 1833–Oct 1834. Thus classify as later field-survey / memory witness, not Borodino combatant.
+
+
+### W60 — Geneanet scan lead for BR-S290 (1912 annual volume) · 2026-12-25
+
+For BR-S290, a digitised 1912 annual volume is catalogued by Geneanet Bibliothèque Généalogique, record `265317`: «Carnet de la Sabretache … 1912 (SER2,VOL11 = VOL21,N229) à VOL21,N240», 910 digital pages, French. The item page exposes a viewer route but states that consultation is reserved to Premium subscribers; direct viewer navigation from the retrieval environment failed. Mark DIGITAL_SCAN_CATALOGUED / PREMIUM_GATE / TEXT_NOT_READ. This is the first identified digitised holding for the actual 1912 volume; do not confuse it with HathiTrust's limited/search-only 1910 and 1911 holdings.
+
+Antiquarian catalogues describe the complete 1912 bound annual volume as 816 printed pages and issues 229–240. Geneanet's 910 is a digital-page count, not printed pagination. Langlois letter remains at printed pp.507–512, issue 236. No page image/OCR retrieved; no text read; no participant-letter count increment. Do not subscribe or pay without owner approval.
