@@ -10,6 +10,7 @@
 Корпус не является новой root authority. Он подчиняется корневым AGENT_RULES.md, CURRENT_AUTHORITY.md и repository evidence policy. Он использует результаты других исследовательских отделов через точные ссылки на их досье и реестры. Исходные корпуса сохраняют владение своими источниками, claims и HOLD: здесь не создаются дублирующие source IDs и не снимаются ограничения.
 
 ## Читать сначала
+1. [Внешняя исследовательская программа и карта источников](04_EXTERNAL_RESEARCH_AND_SOURCE_MAP.md) — книги, академические статьи, музеи, архивы, сезонные обычаи и сравнительная история.
 1. Корневые [AGENT_RULES.md](../AGENT_RULES.md), [CURRENT_AUTHORITY.md](../CURRENT_AUTHORITY.md) и [evidence policy](../data/repository-evidence-policy-v2.json).
 2. [SELF_PLAN_PROTOCOL](../docs/research/SELF_PLAN_PROTOCOL.md) и [SELF_PLAN](SELF_PLAN.md).
 3. [Карта редакционных тем и межкорпусных связей](03_EDITORIAL_CANDIDATES.md).
