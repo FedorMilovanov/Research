@@ -3366,7 +3366,6 @@
    "rightsState": "PUBLICATION_ELIGIBLE",
    "publicationState": "REFERENCE",
    "holds": [
-    "LOCATOR_HOLD",
     "ARCHIVE_HOLD"
    ],
    "supports": [
@@ -3376,9 +3375,9 @@
     "The Advent/Christmas section also prints 'O come, O come, Emmanuel', 'While shepherds watched', 'Lo! he comes in clouds descending' and 'Great God, what do I see and hear'"
    ],
    "limits": [
-    "Locator is the hymn number; the printed page numbers were not captured, hence LOCATOR_HOLD.",
-    "The exact composition of the three stanzas of hymn 43 was not transcribed and must be re-read before it is described.",
-    "The refrain wording of 'O come, O come, Emmanuel' was read without full confidence; that point stays open."
+    "Locator is the hymn number plus the leaf of the archive scan: hymn 36 (Veni Emmanuel) leaf 67, hymn 42 (Adeste) leaf 75, hymn 43 (Hark) leaves 77 and 79. The printed page numbers were not collated.",
+    "The OCR text layer is the source of every quotation; typographic and punctuation claims stay under ARCHIVE_HOLD.",
+    "Hymn 43 is printed twice, to two tones; the two printings were compared only in the first stanza and the closing refrain."
    ]
   },
   {
@@ -3476,6 +3475,56 @@
     "Read as OCR text of the scan plus the item's full-text index; the page images were not collated, so typographic claims stay under ARCHIVE_HOLD.",
     "The absence of Wesley's stanzas 8 and 10 was established by two negative full-text queries ('display thy', 'regain'), which is weaker than reading every line of the page: an OCR failure cannot be excluded with absolute certainty, though the eight stanzas transcribed in order leave no gap.",
     "The book is the 1753 first edition of the collection; later Whitefield editions (1754-1801) are not collated and may differ."
+   ]
+  },
+  {
+   "id": "SRC-CRIT-STILLENACHT-GESELLSCHAFT",
+   "title": "Stille-Nacht-Gesellschaft, 'Die Entstehung' (stillenacht.at/geschichtliches)",
+   "url": "https://www.stillenacht.at/geschichtliches",
+   "type": "Educational page of the society that keeps the Stille-Nacht archive, quoting the 1854 document",
+   "evidenceClass": "B1",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PERMISSION_REQUIRED",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD",
+    "LOCATOR_HOLD"
+   ],
+   "supports": [
+    "It quotes Gruber's 'Authentische Veranlassung' (30 December 1854) as describing the commission: a melody for two solo voices, with choir and guitar accompaniment",
+    "It states that at the first performance Mohr sang tenor and played the guitar while Gruber sang the bass",
+    "It records that Mohr's autograph (found in 1995) carries the inscriptions 'Text von Joseph Mohr mpia Coadjutor 1816' and 'Melodie von Fr: Xav: Gruber'",
+    "It cites Gassner (1968) and the 1995 Salzburg Museum facsimile as its literature"
+   ],
+   "limits": [
+    "A society page, not the document: the 1854 manuscript itself was not read, and the page gives the bass/baritone question one answer where de.wikipedia gives another.",
+    "Its text is protected; quote only the minimum needed.",
+    "It says nothing about the printed editions of 1833 and 1840."
+   ]
+  },
+  {
+   "id": "SRC-CRIT-NEWVERSION-1782",
+   "title": "A New Version of the Psalms of David, by N. Brady and N. Tate (1782)",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-new-version-of-the-psa_1782",
+   "type": "Primary printed psalter, checked by full-text search rather than read through",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD",
+    "ARCHIVE_HOLD"
+   ],
+   "supports": [
+    "The 1782 edition in this scan (239 leaves) contains neither 'welkin' nor 'herald angels': the Christmas hymn is not in it",
+    "Searches of the archive for a 'Supplement to the New Version' return editions of 1700, 1702, 1704 and 1717 only"
+   ],
+   "limits": [
+    "The check is negative and search-based: absence from the OCR index is strong but not absolute evidence.",
+    "The post speaks of 'supplements to the New Version'; this scan is the psalter itself, and no 1782 supplement was located, so the post's sentence cannot be tested on its own object.",
+    "The supplements that do exist (1700-1717) predate Wesley's hymn of 1739, which makes the post's chronology strained independently of the scan."
    ]
   }
  ]

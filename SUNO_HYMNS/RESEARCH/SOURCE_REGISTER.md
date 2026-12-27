@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 # CRIT-004 — источники рождественского цикла @hymnsforgod
 
-Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (обновлён 2026-12-27, волна 2). Класс C у двух энциклопедий — не случайность: они годятся для ориентации и для постановки вопроса, но не как единственная опора цитаты или датировки.
+Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–3, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
 
 ## SRC-CRIT-WATTS-1719 — Isaac Watts, The Psalms of David, imitated in the language of the New Testament (1719)
 
@@ -1896,14 +1896,14 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Locator state: EXACT_LOCATOR_VERIFIED
 - Rights state: PUBLICATION_ELIGIBLE
 - Publication state: REFERENCE
-- HOLDs: LOCATOR_HOLD, ARCHIVE_HOLD
+- HOLDs: ARCHIVE_HOLD
 - Supports: Hymn 42 'O come, all ye faithful' has four stanzas and the refrain 'O come, let us adore Him, Christ the Lord'
 - Supports: Hymn 42, stanza 2 carries the Nicene formula 'GOD of God, Light of Light ... Very God, Begotten, not created'
 - Supports: Hymn 43 'Hark! the herald-angels sing' is printed in three stanzas, far fewer than Wesley's ten
 - Supports: The Advent/Christmas section also prints 'O come, O come, Emmanuel', 'While shepherds watched', 'Lo! he comes in clouds descending' and 'Great God, what do I see and hear'
-- Limits / caveats: Locator is the hymn number; the printed page numbers were not captured, hence LOCATOR_HOLD.
-- Limits / caveats: The exact composition of the three stanzas of hymn 43 was not transcribed and must be re-read before it is described.
-- Limits / caveats: The refrain wording of 'O come, O come, Emmanuel' was read without full confidence; that point stays open.
+- Limits / caveats: Locator is the hymn number plus the leaf of the archive scan: hymn 36 (Veni Emmanuel) leaf 67, hymn 42 (Adeste) leaf 75, hymn 43 (Hark) leaves 77 and 79. The printed page numbers were not collated.
+- Limits / caveats: The OCR text layer is the source of every quotation; typographic and punctuation claims stay under ARCHIVE_HOLD.
+- Limits / caveats: Hymn 43 is printed twice, to two tones; the two printings were compared only in the first stanza and the closing refrain.
 
 ## SRC-CRIT-HYMNSFORGOD-CYCLE-V1 — The audited object: six posts and one long article of the @hymnsforgod Christmas cycle v1
 
@@ -1973,3 +1973,37 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Limits / caveats: Read as OCR text of the scan plus the item's full-text index; the page images were not collated, so typographic claims stay under ARCHIVE_HOLD.
 - Limits / caveats: The absence of Wesley's stanzas 8 and 10 was established by two negative full-text queries ('display thy', 'regain'), which is weaker than reading every line of the page: an OCR failure cannot be excluded with absolute certainty, though the eight stanzas transcribed in order leave no gap.
 - Limits / caveats: The book is the 1753 first edition of the collection; later Whitefield editions (1754-1801) are not collated and may differ.
+
+## SRC-CRIT-STILLENACHT-GESELLSCHAFT — Stille-Nacht-Gesellschaft, 'Die Entstehung' (stillenacht.at/geschichtliches)
+
+- URL: https://www.stillenacht.at/geschichtliches
+- Source role/type: Educational page of the society that keeps the Stille-Nacht archive, quoting the 1854 document
+- Evidence class: B1
+- Access state: FULL_OBJECT_VERIFIED
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PERMISSION_REQUIRED
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD, LOCATOR_HOLD
+- Supports: It quotes Gruber's 'Authentische Veranlassung' (30 December 1854) as describing the commission: a melody for two solo voices, with choir and guitar accompaniment
+- Supports: It states that at the first performance Mohr sang tenor and played the guitar while Gruber sang the bass
+- Supports: It records that Mohr's autograph (found in 1995) carries the inscriptions 'Text von Joseph Mohr mpia Coadjutor 1816' and 'Melodie von Fr: Xav: Gruber'
+- Supports: It cites Gassner (1968) and the 1995 Salzburg Museum facsimile as its literature
+- Limits / caveats: A society page, not the document: the 1854 manuscript itself was not read, and the page gives the bass/baritone question one answer where de.wikipedia gives another.
+- Limits / caveats: Its text is protected; quote only the minimum needed.
+- Limits / caveats: It says nothing about the printed editions of 1833 and 1840.
+
+## SRC-CRIT-NEWVERSION-1782 — A New Version of the Psalms of David, by N. Brady and N. Tate (1782)
+
+- URL: https://archive.org/details/bim_eighteenth-century_a-new-version-of-the-psa_1782
+- Source role/type: Primary printed psalter, checked by full-text search rather than read through
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: COARSE_LOCATOR_ONLY
+- Rights state: PUBLICATION_ELIGIBLE
+- Publication state: REFERENCE
+- HOLDs: LOCATOR_HOLD, ARCHIVE_HOLD
+- Supports: The 1782 edition in this scan (239 leaves) contains neither 'welkin' nor 'herald angels': the Christmas hymn is not in it
+- Supports: Searches of the archive for a 'Supplement to the New Version' return editions of 1700, 1702, 1704 and 1717 only
+- Limits / caveats: The check is negative and search-based: absence from the OCR index is strong but not absolute evidence.
+- Limits / caveats: The post speaks of 'supplements to the New Version'; this scan is the psalter itself, and no 1782 supplement was located, so the post's sentence cannot be tested on its own object.
+- Limits / caveats: The supplements that do exist (1700-1717) predate Wesley's hymn of 1739, which makes the post's chronology strained independently of the scan.
