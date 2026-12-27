@@ -2002,11 +2002,14 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Rights state: PUBLICATION_ELIGIBLE
 - Publication state: REFERENCE
 - HOLDs: LOCATOR_HOLD, ARCHIVE_HOLD
-- Supports: The 1782 edition in this scan (239 leaves) contains neither 'welkin' nor 'herald angels': the Christmas hymn is not in it
-- Supports: Searches of the archive for a 'Supplement to the New Version' return editions of 1700, 1702, 1704 and 1717 only
-- Limits / caveats: The check is negative and search-based: absence from the OCR index is strong but not absolute evidence.
-- Limits / caveats: The post speaks of 'supplements to the New Version'; this scan is the psalter itself, and no 1782 supplement was located, so the post's sentence cannot be tested on its own object.
-- Limits / caveats: The supplements that do exist (1700-1717) predate Wesley's hymn of 1739, which makes the post's chronology strained independently of the scan.
+- Supports: В этом скане (239 листов) гимна нет: поиск по тексту не находит ни «welkin», ни «herald angels»
+- Supports: Проверка по словам, которые были бы в приложении гимнов («Hymns»), даёт совпадения только внутри парафраз псалмов (страницы 54, 65, 94, 144, 151) — то есть в экземпляре один псалтырь, без раздела гимнов
+- Supports: Однотипный экземпляр 1784 г. (bim_eighteenth-century_a-new-version-of-the-psa_1784, 79 листов скана) гимна тоже не содержит
+- Supports: Дополнений к «New Version» за 1782 г. в archive.org не находится; существующие — 1700 (три варианта), 1702, 1704, 1717
+- Limits / caveats: Проверка отрицательная и поисковая: отсутствие в OCR-индексе — сильное, но не абсолютное свидетельство.
+- Limits / caveats: Пост говорит о «приложениях к New Version»; этот скан — сам псалтырь без приплетённого раздела, поэтому утверждение поста на нём не проверяется.
+- Limits / caveats: Hymnology Archive (SRC-CRIT-HA-HARK) прямо утверждает печать в части тиража с 1782 г. и приводит рисунок страницы; расхождение не разрешено — см. CLM-CRIT-004-HARK-1782-STANDARD-FORM.
+- Limits / caveats: Дополнения 1700–1717 старше гимна 1739 г., но это ничего не говорит об изданиях 1782 г. с приложением.
 
 ## SRC-CRIT-HA-HARK — Hymnology Archive, 'Hark how all the welkin rings' (ed. Bruce J. Fenner)
 
