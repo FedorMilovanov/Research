@@ -20,8 +20,8 @@
 ## C. Редакторская карта
 | ID | Вопрос | Исходный корпус | Состояние | Главный пробел |
 | --- | --- | --- | --- | --- |
-| XMAS-01 | Что известно о службе Карлштадта 25.12.1521 и контексте перемен? | Реформация C366–C371, REF-P99 | DOSSIER / DRAFT | Повторно проверить локаторы, издание Мюллера и контраргументы |
-| XMAS-02 | Как связаны Gloria и Лука 2:14? | SUNO_HYMNS PHOS-003 | DOSSIER / DRAFT | Аппарат, факсимиле, права и локаторы |
+| XMAS-01 | Что известно о службе Карлштадта 25.12.1521 и контексте перемен? | Реформация C366–C371, REF-P99 | SOURCE_REVIEW / PARTIAL_OBJECT | REF-P99 A2 read at exact locators; original archival leaves not inspected; read city articles 1–2 and pursue facsimile; preserve ARCHIVE/RIGHTS/PUBLICATION holds |
+| XMAS-02 | Как связаны Gloria и Лука 2:14? | SUNO_HYMNS PHOS-003; Apostolic Constitutions VII.47 (Funk 1905); Codex Alexandrinus Royal MS 1 D VII; Coogan 2019; Dufka 2024 | SOURCE_REVIEW / PARTIAL_OBJECT | Greek Funk text read digitally, compare print scan/apparatus; BL catalog exact, codex not page-by-page inspected; verify separate Syriac version if claimed; check Odes apparatus and rights |
 | XMAS-03 | Какие свидетельства позволяют датировать празднование 25 декабря и как объясняется выбор даты? | Chronography of 354; Mommsen MGH; Schmidt 2015; Nothaft 2012/2013; Hijmans 2003; Bradshaw 2020; Förster; Tyndale House 2026 | SOURCE_REVIEW / PARTIAL_OBJECT | Получить Nothaft 2013, Bradshaw 2020, Hijmans 2003 и Förster полностью; сверить рукописи Chronography of 354, Hippolytus Canon/Chronicon и De Pascha Computus; сохранить спорность вычислительной и History of Religions моделей |
 | XMAS-04 | Как ранняя церковь отмечала Рождество и Богоявление? | Ранняя церковь | QUEUED | География и точная хронология |
 | XMAS-05 | Как Кальвин рассуждал о церковных праздниках? | Реформация / Биографии | QUEUED | Проверить письмо 1551 года по критическому изданию |
