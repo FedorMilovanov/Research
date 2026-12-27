@@ -3308,23 +3308,28 @@
    "id": "SRC-HYMH004-UNESCO-BEWERBUNG",
    "title": "Bewerbungsformular für die Eintragung in die nationale Liste des immateriellen Kulturerbes, element \"Stille Nacht! - das Lied zur Weihnacht\" (file 430.doc)",
    "url": "https://www.unesco.at/fileadmin/Redaktion/Kultur/IKE/IKE-DB/files/430.doc",
-   "type": "Applicant's application dossier, linked from the inventory record; proprietary .doc format",
-   "evidenceClass": "C",
+   "type": "Applicant's official submission to the Austrian national inventory, with an expert glossary by Thomas Hochradner (file 430.doc)",
+   "evidenceClass": "A3",
    "accessState": "PARTIAL_OBJECT",
-   "locatorState": "COARSE_LOCATOR_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
    "rightsState": "PUBLICATION_ELIGIBLE",
    "publicationState": "REFERENCE",
    "holds": [
-    "PUBLICATION_HOLD",
-    "LOCATOR_HOLD"
+    "PUBLICATION_HOLD"
    ],
    "supports": [
-    "A search-index extract of the document contains the only wording seen in this wave that joins the Haydn attribution and the 1854 Berlin inquiry in one sentence: the Berlin chapel asked St Peter's for a copy \"da man es für ein Lied Michael Haydns hielt\"",
-    "The same extract dates the Friese print \"vermutlich\" to 1833 and describes it as printed without the names of the creators"
+    "The document now extracts as text and was read in part: section 1 (short description), section 4(a)-(b) (description and the chronology of the song), and the glossary by Thomas Hochradner (\"Authentische Veranlassung\", \"Autographen\", \"Legendenbildung\")",
+    "Under 1833: \"Vermutlich in diesem Jahr hat der Verlag A. R. Friese (Dresden und Leipzig) in dem Notenheft 'Vier ächte Tyroler Lieder' das Lied abgedruckt ... allerdings ohne die Namen der Schöpfer und erheblich verändert\"",
+    "In the glossary: in 1854 the Royal Court Music Chapel in Berlin turned to St Peter's in Salzburg \"da Johann Michael Haydn (1737-1806) als Autor vermutet worden war\"; the inquiry probably reached Gruber through his son Felix, then a choirboy at St Peter's",
+    "Under c.1860: Autograph VII \"befindet sich als Geschenk von F.X. Grubers Sohn Franz seit 1863 in der Musikaliensammlung des Salzburg-Museums\"",
+    "The first stanza structure of the Dresden print: the \"Ächte Tyroler Lied\", which appeared \"zwischen 1832 und 1834 in Dresden\", had only three stanzas, in the order 1, 6, 2",
+    "The glossary states that the frequent claim of an organ failure on Christmas Eve 1818 cannot be substantiated, and that of Gruber four autographs survive",
+    "The application itself says the \"Urfassung\" is unknown and the \"Originalfassung\" is a 20th-century mixed version"
    ],
    "limits": [
-    "The .doc itself was not opened: only a search-index extract was read. Class C: discovery lead, never quote-safe, never sole support",
-    "The applicant's chronology is the applicant's summary of the song's history, not a bibliographic description of any copy; treat as a lead that must be replaced by the Society's own pages or by a library record"
+    "Read chunks 0 and 2 of 8 (sections 1 and 4, plus the glossary); the documentation section 5, the recommendations and the appended facsimiles were not read",
+    "Class A3 for what the document is — the applicant's official submission to the national inventory. Its chronology and glossary remain an interested party's and an expert's secondary account of the song's history, so they are used here as corroboration, not as a primary witness for the 1833 print or for the autographs",
+    "Its dating of Autograph VII's arrival in the museum (\"seit 1863\") conflicts with the Society's own chronology (\"seit 1995\"); the conflict is recorded, not resolved"
    ]
   },
   {
@@ -3605,6 +3610,59 @@
    "limits": [
     "The page was NOT opened: the registered address comes from a search result, so the entry is LINK_ONLY with no locator. Class C",
     "It is a tourism-board text, not a research publication; the underlying claim (the Greis broadsheet as the oldest text print) belongs to the Stille Nacht research community and must be checked against the Society's own pages or the antiquarian record"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-KING-1885",
+   "title": "James King, Anglican Hymnology: being an account of the 325 standard hymns of the highest merit according to the verdict of the whole Anglican Church (London: Hatchards, 1885), Introduction pp. v-xi and chapter II index pp. 41-42",
+   "url": "https://archive.org/stream/anglicanhymnolog00kinguoft/anglicanhymnolog00kinguoft_djvu.txt",
+   "type": "Full text of the 1885 hymnological survey that produced the vote counts, with its own account of method",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The author \"collected and collated with much labour fifty-two representative Hymnals used in the Church of England at home and abroad\", including the Scottish Episcopal, American and Colonial churches and, in due proportion, the Ritualistic, High, Broad and Evangelical parties",
+    "The fifty-two were treated as a committee, each able to give one vote per approved hymn; two thousand hymns were tested; thirty marks and upwards made first rank, twenty and upwards second, fifteen and upwards third; the result was 105 first-rank, 110 second-rank and 110 third-rank hymns, 325 in all",
+    "\"of the twenty thousand hymns existing in the English language, not a single one is to be found in all the fifty-two Hymnals\"",
+    "The first-rank index (p. 41) puts \"All praise to Thee, my God, this night\" (Ken, 51), \"Hark! the herald angels sing\" (C. Wesley, 1739, 51), \"Lo! He comes with clouds descending\" (C. Wesley 1758 / Madan 1760, 51) and \"Rock of Ages, cleft for me\" (Toplady, 1776, 51) at orders 1-4, with \"Abide with me\" (Lyte, 49) at order 5",
+    "The four leading hymns are separated from the rest by two votes; the fifth already stands at 49",
+    "King does not use the phrase \"The Great Four\" anywhere in the introduction or in the first-rank index"
+   ],
+   "limits": [
+    "Read the introduction (pp. v-xi), the list of hymnals collated (pp. xiii ff.) and the first-rank index up to order 62 (pp. 41-42) of 67 text chunks; the body accounts of individual hymns were not read",
+    "Archive.org OCR full text, not a collation against a printed copy; the marks column is partly garbled by OCR (order 3 reads \"O-1\"), so the 51 for \"Lo! He comes\" is inferred from position and from Breed's independent statement that all four obtained 51",
+    "A 19th-century survey, not a modern study: its 52-book sample is its own construction and does not represent the Anglican Communion"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-MUSIKLAND-TIROL",
+   "title": "Musikland Tirol, \"Stille Nacht und Tirol\" (musikgeschichten.musikland-tirol.at)",
+   "url": "http://musikgeschichten.musikland-tirol.at/content/musikintirol/info/stille-nacht-und-tirol.html",
+   "type": "Regional music-history portal article on the song's route through the Zillertal and its first print, with a facsimile of the Dresden title page",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The Strassers appeared at the Leipzig Gewandhaus on 19 January 1832 and gave their own concert on 15 December 1832 in the hall of the Hotel de Pologne; the Leipzig Tageblatt review of 17 December 1832 records that they sang \"Stille Nacht\" on request",
+    "The Dresden publisher A. R. Friese, who was in the audience, had four of their songs taken down, including \"Stille Nacht\"",
+    "The collection appeared, \"vermutlich 1833\", first for four voices (Verlagsnummer 81) and later for voice with piano or guitar (Verlagsnummer 118), as \"Vier ächte Tyroler Lieder\"",
+    "Later reprints followed: G. W. Fink, Musikalischer Hausschatz der Deutschen (Leipzig, 1843); August Haertel, Deutsches Liederlexikon (Leipzig, 1865); Musikalischer Kinderfreund (Meissen, no date)",
+    "\"Stille Nacht\" passed as a Tyrolean folk song for decades; the Strassers reshaped the composed melody to their own taste"
+   ],
+   "limits": [
+    "Read chunk 0 of 2; the remainder was not read",
+    "A regional portal article, not a library record: the \"vermutlich 1833\" is an inference it repeats, and the Verlagsnummern are given without a bibliographic citation",
+    "The facsimile of the Dresden title page is an image on the page; it was not examined, so whether the sheet bears a year remains unknown"
    ]
   }
  ]

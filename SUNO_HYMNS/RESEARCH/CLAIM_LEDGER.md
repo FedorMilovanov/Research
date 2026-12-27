@@ -1963,10 +1963,10 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 | CLM | Что утверждается | Статус |
 |---|---|---|
 | CLM-HYMH004-SN-01 | автограф Мора, ок. 1820–1825, Salzburg Museum BIB HS 1814-97, опознан 1995 | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-SN-02 | Gruber-Autograph VII, ок. 1860, Salzburg Museum; **инвентарный номер не найден** | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
+| CLM-HYMH004-SN-02 | Gruber-Autograph VII, ок. 1860, Salzburg Museum; **номера нет**, и два документа расходятся в дате поступления (1863 против 1995) | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
 | CLM-HYMH004-SN-03 | восемь автографов создателей; I, III, VI утрачены | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-SN-04 | первопечать Friese, Дрезден [1833], без имён создателей, три строфы | SUPPORTED_WITH_SCOPE_LIMITS + EVIDENCE_HOLD |
-| CLM-HYMH004-SN-05 | атрибуция Михаилу Гайдну принадлежит запросу 1854 г., не принту | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-SN-04 | первопечать Friese, Дрезден, лист без даты: 1832 / «vermutlich 1833» / «1832–1834»; Verlagsnr. 81 (4 голоса) и 118 (голос + фп./гитара); без имён создателей, три строфы | SUPPORTED_WITH_SCOPE_LIMITS + EVIDENCE_HOLD |
+| CLM-HYMH004-SN-05 | атрибуция Михаилу Гайдну принадлежит запросу 1854 г., не принту (прочитано и в глоссарии Хохраднера) | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-SN-06 | какой принт первый **текстовый** (1838 против листка Greis) | EVIDENCE_HOLD |
 | CLM-HYMH004-SN-07 | Nationales Verzeichnis, «aufgenommen 2011», ID 275 | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-AF-01 | рукописи Уэйда 1746–1767; древнейший — «якобитский» ок. 1743/44 | SUPPORTED_WITH_SCOPE_LIMITS |
@@ -1979,7 +1979,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 | CLM-HYMH004-HK-03 | с. 24–25 первого выпуска 1753 | REPORTED_NOT_INDEPENDENTLY_VERIFIED |
 | CLM-HYMH004-HK-04 | Мадан 1760: «With th' angelic host proclaim…» | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-05 | приложение 1782 к Tate & Brady: рефрен и три восьмистрочные строфы | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-HK-06 | «The Great Four»: Кинг 1885, 52 сборника, четыре по 51 голосу; оборот у Breed 1903, с. 85 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-06 | «The Great Four»: Кинг 1885, 52 сборника, четыре по 51 голосу (индекс 1-го ранга, с. 41 — прочитано у Кинга); оборот у Breed 1903, с. 85 | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-OLT-01 | Брукс: Вифлеем 24.12.1865; текст конец 1868; служба 27.12.1868 | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-OLT-02 | первый **текстовый** принт — 1870, диоцез Огайо | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-OLT-03 | первый **нотный** принт — 1874, *The Church Porch*, имя ST. LOUIS | SUPPORTED_WITH_SCOPE_LIMITS |
@@ -1990,3 +1990,5 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 | CLM-HYMH004-JTW-01 | Уоттс 1719, первый из двух гимнов на Пс 98, парафраз ст. 4–9 | SUPPORTED_WITH_SCOPE_LIMITS |
 
 **Три поправки к проверяемым тезисам:** (1) Уайтфилд изменил не только вступление (HK-02); (2) у «O Little Town» текстовый принт 1870 старше нотного 1874 (OLT-02/03); (3) атрибуция Гайдну относится к запросу 1854 г., а не к принту 1832/[1833] (SN-05). Плюс методическая: ESTC не подтверждает рукописи — *Cantus Diversi* 1751 подтверждается только каталогом архива (AF-02).
+
+**Одно расхождение, не поправка:** дата поступления Autograph VII в Salzburg Museum. Хронология Общества — «seit 1995»; заявка 2011 — «als Geschenk von F.X. Grubers Sohn Franz seit 1863». Обе стороны прочитаны, обе могут быть верны в разных смыслах (лист пришёл в 1863, в Musikaliensammlung — в 1995), но ни один документ этого не говорит. Год не усреднять (SN-02).

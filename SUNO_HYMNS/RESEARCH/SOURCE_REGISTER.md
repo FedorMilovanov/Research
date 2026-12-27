@@ -1833,12 +1833,12 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 ## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
 
-Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 13 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
+Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 15 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
 
 | SRC | Что это | Класс | Доступ | Локатор | Права |
 |---|---|---|---|---|---|
 | SRC-HYMH004-UNESCO-AT-275 | запись Национального перечня Австрии, ID 275 (DE+EN) | A3 | полный | точный | PUBLICATION_ELIGIBLE |
-| SRC-HYMH004-UNESCO-BEWERBUNG | заявка на перечень (430.doc), читана экстрактом | C | частично | грубый | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-UNESCO-BEWERBUNG | заявка на перечень (430.doc): §1, §4(b) и глоссарий Хохраднера | A3 | частично (2 главы из 8) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-STILLENACHT-ZEITTAFEL | хронология Общества «Stille Nacht» | A3 | полный | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-STILLENACHT-TEXTMUSIK | описания автографов Мора и Грубера I–VII | A3 | полный | точный | PERMISSION_REQUIRED |
 | SRC-HYMH004-HA-SILENTNIGHT | Hymnology Archive, «Stille Nacht» (2023) | B1 | частично | точный | PUBLICATION_ELIGIBLE |
@@ -1848,6 +1848,8 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 | SRC-HYMH004-HA-ANGELS | Hymnology Archive, «Les anges dans nos campagnes» | B1 | частично | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-HA-JOY | Hymnology Archive, «Psalm 98 — Joy to the world» | B1 | частично | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-BREED-1903 | Breed, *History and Use of Hymns and Hymn-Tunes*, 1903, с. 81–86 | B1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-KING-1885 | King, *Anglican Hymnology*, 1885: введение с. v–xi, индекс 1-го ранга с. 41–42 | B1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-MUSIKLAND-TIROL | Musikland Tirol, «Stille Nacht und Tirol»: путь через Циллерталь, принт, Verlagsnr. | B1 | частично | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-BEATTIE-CAROLS | каталог Бити, item 01 (Уайтфилд 1753) | C | частично | грубый | RIGHTS_UNKNOWN |
 | SRC-HYMH004-SALZBURGERLAND-VERBREITUNG | SalzburgerLand, «Verbreitung» — только ссылка | C | ссылка | нет | RIGHTS_UNKNOWN |
 

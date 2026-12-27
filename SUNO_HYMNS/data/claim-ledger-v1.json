@@ -3950,17 +3950,18 @@
   {
    "id": "CLM-HYMH004-SN-02",
    "topic": "Silent Night: Gruber-Autograph VII",
-   "claim": "Gruber-Autograph VII is a separate, later autograph, undated and probably written c.1860, titled \"Kirchenlied / auf die / heilige Christnacht\", in D major, 6/8, for soprano and alto with \"stille Orgelbegleitung\", in six stanzas, held in the Musikaliensammlung of the Salzburg Museum. Its inventory number was not found.",
+   "claim": "Gruber-Autograph VII is a separate, later autograph, undated and probably written c.1860, titled \"Kirchenlied / auf die / heilige Christnacht\", in D major, 6/8, for soprano and alto with \"stille Orgelbegleitung\", in six stanzas, held in the Musikaliensammlung of the Salzburg Museum. Its inventory number was not found, and the two institutional accounts disagree about when it reached the museum.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-STILLENACHT-TEXTMUSIK",
     "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
-    "SRC-HYMH004-HA-SILENTNIGHT"
+    "SRC-HYMH004-HA-SILENTNIGHT",
+    "SRC-HYMH004-UNESCO-BEWERBUNG"
    ],
    "notes": [
-    "The two autographs are indeed different documents with different titles, keys of performance, scorings and dates: this part of the tested thesis holds.",
-    "The Society's chronology adds that Autograph VII has been in the Musikaliensammlung of the Salzburg Museum only since 1995.",
-    "The absence of the inventory number is recorded as LOCATOR_HOLD and as the single precise REQUEST_USER of this wave (see dossier section 8.2)."
+    "The two autographs are indeed different documents with different titles, scorings and dates: this part of the tested thesis holds.",
+    "CONFLICT, both sides read: the Society's chronology says Autograph VII \"befindet sich seit 1995 in der Musikaliensammlung des Salzburg-Museums\"; the 2011 application dossier says it has been in that collection \"als Geschenk von F.X. Grubers Sohn Franz seit 1863\". Both can be true only if the two sentences mean different things (arrival of the sheet in 1863; entry into the Musikaliensammlung, or its identification, in 1995), and neither document says which.",
+    "The absence of the inventory number remains the single precise REQUEST_USER of this wave (dossier section 8.2)."
    ],
    "holds": [
     "LOCATOR_HOLD",
@@ -3968,7 +3969,8 @@
    ],
    "limits": [
     "Three sources name the museum; none gives a fond or inventory number. \"Salzburg Museum\" alone is not an exact locator for a manuscript.",
-    "c.1860 is the holding organisation's estimate; the autograph bears no date."
+    "c.1860 is the holding organisation's estimate; the autograph bears no date.",
+    "Do not state the year of arrival (1863 or 1995) until the museum's accession record is read."
    ],
    "projectLevel": true
   },
@@ -3998,20 +4000,22 @@
   {
    "id": "CLM-HYMH004-SN-04",
    "topic": "Silent Night: the first print",
-   "claim": "The first print of the song is the songbook \"Vier ächte Tyroler Lieder\" of the publisher A. R. Friese (Dresden and Leipzig), containing the Strasser siblings' three-stanza version (stanzas 1, 6 and 2 of six) and naming neither the poet nor the composer. The year is not settled: the Society's chronology says 1832, the Hymnology Archive dates the print \"[1833]\" with the year supplied, and the application dossier says \"vermutlich\" 1833.",
+   "claim": "The first print of the song is the songbook \"Vier ächte Tyroler Lieder\" of the publisher A. R. Friese (Dresden and Leipzig), containing the Strasser siblings' three-stanza version (stanzas 1, 6 and 2 of six) and naming neither the poet nor the composer. The sheet is undated and the year is inferred: the Society's chronology says 1832, its own application dossier says \"Vermutlich\" 1833 and elsewhere \"zwischen 1832 und 1834 in Dresden\", the Tirol music-history portal says \"vermutlich 1833\" and gives the Verlagsnummern 81 (four voices) and 118 (voice with piano or guitar), and the Hymnology Archive prints \"[1833]\" with the year supplied.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
     "SRC-HYMH004-HA-SILENTNIGHT",
-    "SRC-HYMH004-UNESCO-BEWERBUNG"
+    "SRC-HYMH004-UNESCO-BEWERBUNG",
+    "SRC-HYMH004-MUSIKLAND-TIROL"
    ],
    "notes": [
-    "This is the music print: the title describes a setting for soprano solo or four voices with optional pianoforte, not a text-only publication. The text-only layer is a separate record (CLM-HYMH004-SN-06).",
+    "This is the music print: the title describes a setting for four voices or for voice with pianoforte or guitar, not a text-only publication. The text-only layer is a separate record (CLM-HYMH004-SN-06).",
     "The Strassers are named on the title as the performers whose version was taken down; that is not an attribution of authorship.",
+    "The route to the print is now read in detail: Gewandhaus 19 January 1832, own concert 15 December 1832 in the Hotel de Pologne, the Leipzig Tageblatt request and its review, and Friese in the audience.",
     "The 1836 Theomele reprint and the 1838 Catholic hymnal show how quickly the three-stanza form became the norm."
    ],
-   "evidenceGap": "No photograph of the title page was read, so it is unknown whether the print itself carries a year; the 1832/1833 divergence cannot be resolved from the sources read.",
-   "nextCheck": "Read a facsimile of the Friese title page (the Society's Zeittafel and the Hymnology Archive both print one); if the sheet is undated, record the print as \"[1832 or 1833]\" permanently.",
+   "evidenceGap": "Whether the printed sheet itself carries a year is unknown: no title-page image was examined, and the institutions themselves give 1832, \"vermutlich 1833\" and \"1832-1834\" for the same edition.",
+   "nextCheck": "Examine a title-page facsimile at full resolution (the Tirol portal and the Hymnology Archive each print one) or a library record with the imprint; then fix one form, most likely \"[1832-1834], generally cited as 1833\".",
    "holds": [
     "EVIDENCE_HOLD",
     "PUBLICATION_HOLD"
@@ -4026,7 +4030,7 @@
   {
    "id": "CLM-HYMH004-SN-05",
    "topic": "Silent Night: the Haydn attribution and the Berlin inquiry of 1854",
-   "claim": "The attribution to Michael Haydn does not belong to the first print, which is anonymous. It belongs to the inquiry of the Königlich-Preußische Hofkapelle Berlin, which in 1854 asked the Benedictine abbey of St Peter in Salzburg for a copy of the song because it was held to be a work of Michael Haydn; Gruber answered with the \"Authentische Veranlassung\" dated 30 December 1854.",
+   "claim": "The attribution to Michael Haydn does not belong to the first print, which is anonymous. It belongs to the inquiry of the Königlich-Preußische Hofkapelle Berlin, which in 1854 asked the Benedictine abbey of St Peter in Salzburg about the song's creators \"da Johann Michael Haydn (1737-1806) als Autor vermutet worden war\"; the inquiry probably reached Gruber through his son Felix, then a choirboy at St Peter's, and Gruber answered with the \"Authentische Veranlassung\" dated 30 December 1854.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
@@ -4034,16 +4038,16 @@
     "SRC-HYMH004-UNESCO-BEWERBUNG"
    ],
    "notes": [
-    "The Hymnology Archive states the reason for the inquiry explicitly: \"some in Berlin believed the music was a folk tune or it had been written by Michael Haydn\", and quotes the German text of Gruber's letter.",
-    "The Society's chronology records the inquiry and the letter but not the Haydn name; the Haydn name appears in the application dossier's extract and in the reference work.",
-    "The tested formulation that couples \"first print\" with \"Haydn attribution\" is therefore to be corrected, not rejected: both facts are real, but they are twelve to twenty years apart and belong to different documents."
+    "The Haydn name is now read in the applicant's own dossier, in the glossary contributed by the hymnologist Thomas Hochradner, and independently in the Hymnology Archive, which quotes Gruber's letter: \"some in Berlin believed the music was a folk tune or it had been written by Michael Haydn\".",
+    "The Society's chronology records the inquiry and the letter but not the Haydn name.",
+    "The tested formulation that couples \"first print\" with \"Haydn attribution\" is therefore to be corrected, not rejected: both facts are real, but they are twenty years apart and belong to different documents."
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
     "The letter itself (Stille-Nacht-Archiv, Keltenmuseum Hallein) was not read; the German quotation is the reference work's.",
-    "Whether \"some in Berlin\" means the court chapel, the king or the press is not established by the sources read."
+    "The chain \"inquiry -> son Felix -> Gruber\" is the glossary's, marked there with \"dürfte\" (probability), not documented in a read source."
    ],
    "projectLevel": true
   },
@@ -4316,22 +4320,25 @@
   {
    "id": "CLM-HYMH004-HK-06",
    "topic": "Hark! The Herald Angels Sing: \"The Great Four\"",
-   "claim": "The designation \"The Great Four\" rests on James King's Anglican Hymnology (London: Hatchards, 1885), which collated 52 representative Anglican hymnals: no hymn obtained all 52 votes, and four obtained 51 — Ken's \"All praise to thee, my God, this night\", Wesley's \"Hark! the Herald Angels Sing\", Cennick-Wesley's \"Lo! he comes with clouds descending\" and Toplady's \"Rock of Ages\". The phrase \"frequently referred to as The Great Four\" is used by Breed in 1903 (p. 85).",
+   "claim": "The designation \"The Great Four\" rests on James King's Anglican Hymnology (London: Hatchards, 1885), which collated 52 representative Anglican hymnals and gave each approved hymn one vote per hymnal: no hymn appeared in all 52, and four appeared in 51 - Ken's \"All praise to Thee, my God, this night\", Wesley's \"Hark! the herald angels sing\", Cennick-Wesley's \"Lo! He comes with clouds descending\" and Toplady's \"Rock of Ages\" - which King's own first-rank index prints as orders 1-4, with the fifth at 49. The phrase \"frequently referred to as The Great Four\" is Breed's, in 1903 (p. 85); King himself does not use it.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
+    "SRC-HYMH004-KING-1885",
     "SRC-HYMH004-BREED-1903"
    ],
    "notes": [
-    "The tested numbers 51/52 are exact, and the tested attribution of the term's currency to Breed 1903 is exact: Breed says the four are \"frequently referred to as The Great Four\", that is, the phrase was already in use and is not King's own coinage.",
-    "Breed adds that six further hymns received 49 votes, and quotes King's ranks (30+ first rank, 20+ second, 15+ third).",
-    "King's subtitle is \"Being an account of the 325 standard hymns of the highest merit, according to the verdict of the whole Anglican Church\"."
+    "The tested numbers 51/52 are now confirmed from King himself and from Breed, independently.",
+    "King's method and totals are read firsthand: 52 hymnals, 2,000 hymns tested, 30+/20+/15+ marks for the three ranks, 105 + 110 + 110 = 325 hymns.",
+    "\"Not a single one is to be found in all the fifty-two Hymnals\" is King's own sentence and is the sentence that makes \"51 of 52\" meaningful.",
+    "The tested attribution of the term's currency to Breed 1903 is exact; the tested implication that King coined it is not — King has no such phrase."
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "Breed 1903 was read directly; King 1885 was NOT read, so every King figure here is at second hand.",
-    "\"The whole Anglican Church\" in King's subtitle is his own claim about his 52-book sample, not a description of the Anglican Communion."
+    "King was read in archive.org OCR, introduction and first-rank index only; the body accounts were not read.",
+    "The marks column is partly garbled by OCR: Ken, Wesley (Hark) and Toplady read 51 cleanly, \"Lo! He comes\" is restored from position and from Breed.",
+    "King's 52-book sample is a 19th-century construction, not the Anglican Communion; his subtitle's \"whole Anglican Church\" is his own claim."
    ],
    "projectLevel": true
   },
