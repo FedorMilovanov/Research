@@ -88,11 +88,14 @@ Representative Poetry Online при University of Toronto Libraries фиксир
 | Средневековье | Жития и легенды на разных языках | Распространение и адаптация сюжетов о святом | Непрерывную прямую линию к современному Санте |
 | Раннее Новое время | Нидерландский Sinterklaas; Ян Стен, ок. 1667 | Существование локальных семейных практик и визуальных образов | Полную однородность нидерландских обычаев |
 | 1809/1812 | Washington Irving, *A History of New York* | Американскую литературную переработку голландского прошлого | Документальную достоверность всех деталей псевдоисторического повествования |
-| 1686 | Josiah King, *The Examination and Tryal of Old Father Christmas* | Ранний печатный образ персонифицированного Father Christmas | Полную историю персонажа до 1686 года |
-| 1821 | *Old Santeclaus*, annual edited/published by William Gilley; anonymous print, Moore attribution disputed | Reindeer, chimney-tops, Christmas Eve, stockings and gift-giving in print before 1823 | Uncontested Moore authorship |
-| 1823 | «A Visit from St. Nicholas», first published anonymously in *Troy Sentinel* | A major poetic consolidation of the sleigh/reindeer/night-visit motif | Sole origin of all Santa elements or uncontested authorship history |
+| 1645 | Pamphlet with the earliest reference to the name “Father Christmas” identified by LOC folklorist Stephen Winick | Evidence for the name in Civil War-era polemical print | Earlier origin of all Christmas personifications |
+| 1653 | *The Vindication of Christmas* | Personified Christmas returns after twelve years of exclusion; full pamphlet and cover are discussed by LOC | Proof that all later Father Christmas traits were already present |
+| 1658 | Josiah King, *The Examination and Tryall of Old Father Christmas* | First use of exact name in a title, according to LOC folklorist Winick; frontispiece reused in 1678 | First appearance of any personification of Christmas |
+| 1686 | Later edition of Josiah King’s *The Examination and Tryal of Old Father Christmas* | Surviving printed edition with complete title page and text transcription | First edition or first use of the title |
+| 1821 | *Old Santeclaus*, William Gilley annual; anonymous print | Reindeer, chimney-tops, Christmas Eve, stockings and gifts; LOC notes red coat, reindeer and sleigh in this anonymous poem | Uncontested Moore authorship or exclusive invention of all motifs |
+| 1823 | «A Visit from St. Nicholas», first published anonymously in *Troy Sentinel*; attributed to Henry Livingston Jr. by Don Foster, traditionally to Moore | A major poetic consolidation of the sleigh/reindeer/night-visit motif | Sole origin of all Santa elements or settled authorship |
 | 1836 | *The Book of Saint Nicholas* | Печатную англоязычную форму Санты с ночными подарками и дымоходом | То, что эти детали существовали в таком виде в Средневековье |
-| 1863 | Thomas Nast, *Harper’s Weekly*, 3 January, vol. VII, no. 314, p. 1; Met 29.88.4(7) | Precisely catalogued Civil War-era visual witness | That Nast invented the entire gift-giver tradition |
+| 1863 | Thomas Nast, *Harper’s Weekly*, 3 January, vol. VII, no. 314, p. 1; Met 29.88.4(7) | Precisely catalogued Civil War-era visual witness; Met curator credits Nast with a decisive modern visual synthesis | That Nast invented the entire gift-giver tradition or that no visual Santa existed before him |
 | 1930 | Fred Mizen, реклама Coca-Cola | Санта уже присутствует в рекламе бренда до Sundblom | Что Coca-Cola создала традицию |
 | 1931–1964 | Haddon Sundblom | Длительную кампанию по закреплению узнаваемого рекламного образа | Изобретение красного костюма или самого Санты |
 
@@ -101,8 +104,8 @@ Representative Poetry Online при University of Toronto Libraries фиксир
 1. «Санта-Клаус — это просто Николай Мирликийский под другим именем».
 2. «Sinterklaas и Father Christmas — один и тот же персонаж с древнейших времён».
 3. «Вашингтон Ирвинг документально описал реальную голландскую традицию без литературной обработки».
-4. «Клемент Мур изобрёл Санту» — поэма важна, но предшествующие источники уже существуют.
-5. «Томас Наст создал Санту с нуля».
+4. «Клемент Мур бесспорно написал поэму 1823 года» — текст впервые опубликован анонимно; атрибуция Livingston/Moore остаётся предметом отдельного спора.
+5. «Томас Наст создал Санту с нуля» — музейная интерпретация его роли как решающей в формировании современного визуального образа не означает, что он создал предшествующие традиции.
 6. «Coca-Cola придумала красный костюм».
 7. «Все современные страны получили Санту по одной и той же исторической цепочке».
 
@@ -125,16 +128,21 @@ Representative Poetry Online при University of Toronto Libraries фиксир
 - Ohio State University Libraries, “Santa Claus” and Thomas Nast portfolio. Страница коллекции обнаружена; требуется подробная проверка каталожных записей и изображений. https://library.osu.edu/thomas-nast/santa-claus
 - Metropolitan Museum of Art, Thomas Nast, *Santa Claus in Camp*, 3 January 1863, object 29.88.4(7), public domain: https://www.metmuseum.org/art/collection/search/429261
 - Library of Congress, *Santa Claus in camp*, 1863, call number Illus. in AP2.H32 1863 (Case Y): https://www.loc.gov/pictures/item/99400321/
+- Library of Congress Folklife Today, Stephen Winick, “In Comes I, Old Father Christmas,” including 1645/1653/1658 chronology and critique of a false 15th-century carol claim: https://blogs.loc.gov/folklife/2018/12/in-comes-i-old-father-christmas-surprising-history-of-a-christmas-icon/
+- RPO, *Account of a Visit from St. Nicholas*, 1823 anonymous printing and Livingston attribution argument: https://rpo.library.utoronto.ca/content/account-visit-st-nicholas-0
+- Cambridge Works of Ben Jonson, Martin Butler, “The Riddle of Jonson's Chronology Revisited,” especially 1615/1616 ambiguity and Dec. 1616/Jan. 1617: https://hcmc.uvic.ca/eol/cambridge/benjonson/essays/chronology_riddle_essay/
+- Uffe Holmsgaard Eriksen, “The great initiate of God's grace: A kontakion on Saint Nicholas,” *PNA* 35 (2021), pp. 114–118, on *Praxis de stratelatis*, *Vita per Michaëlem* and conflation with Nicholas of Sion: https://journals.lub.lu.se/pna/article/download/24075/21228/60190
 - University of Toronto Libraries, Representative Poetry Online, *Old Santeclaus* (1821; anonymous print and attribution caveat): https://rpo.library.utoronto.ca/content/old-santeclaus
 - American Antiquarian Society, Nissenbaum paper reproducing Josiah King's *The Examination and Tryal of Old Father Christmas* (1686): https://americanantiquarian.org/proceedings/44539478.pdf#page=17
 - Smithsonian Magazine, “A Civil War Cartoonist Created the Modern Image of Santa Claus as Union Propaganda.” Поисковый материал изучен; вторичный источник. https://www.smithsonianmag.com/history/civil-war-cartoonist-created-modern-image-santa-claus-union-propaganda-180971074/
 
 ### Access / locator / rights / publication
 
-- **Access:** PARTIAL_FULL_TEXT_READ — Utrecht University, Library of Congress и Coca-Cola history прочитаны; English Heritage, Smithsonian, OSU требуют полного чтения и проверки каталожных объектов.
-- **Locator:** PARTIAL — для ряда печатных объектов есть точные издания и даты; требуется проверить первичные публикации Moore, Irving, Nast и ранние английские изображения.
-- **Rights:** HOLD — не проверены права на воспроизведение музейных фотографий, рекламных оригиналов и журнальных иллюстраций.
-- **Publication:** HOLD — исследовательское досье не одобрено к публикации.
+- **Access:** PARTIAL_OBJECT — прочитаны полные тексты/транскрипции RPO 1821 и 1823, LOC Folklife Today, LOC catalogue record for Nast, Met object record, Cambridge Jonson text/chronology essay, PNA 35 extract, Longosz bibliography and Kountoura-Galake article. Utrecht University and Coca-Cola history pages were previously read; other listed sources remain secondary leads requiring independent checks.
+- **Locator:** COARSE_LOCATOR_ONLY — exact locators exist for RPO poem entries, Met 29.88.4(7), LOC call number Illus. in AP2.H32 1863 (Case Y), Cambridge Jonson text and PNA pp. 114–118; original archival/print copies for 1645/1653/1658, Irving 1809/1812, Coca-Cola 1930/1931 and several medieval manuscript witnesses still need full object-level collation.
+- **Rights:** RIGHTS_UNKNOWN — rights and reproduction conditions for museum, archive and advertising images are not fully established.
+- **Publication:** BLOCKED — research dossier only; no editorial or publication approval.
+- **Quote-safe:** BLOCKED — claims may not be quoted as verified historical fact until exact edition/version, locator and context are checked under the repository evidence policy.
 
 ## 9. Следующий исследовательский проход
 
