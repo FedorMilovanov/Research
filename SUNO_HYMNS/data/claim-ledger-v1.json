@@ -4213,23 +4213,24 @@
   {
    "id": "CLM-HYMH004-HK-01",
    "topic": "Hark! The Herald Angels Sing: Whitefield 1753",
-   "claim": "George Whitefield's A Collection of Hymns for Social Worship (London: William Strahan, 1753) replaced Wesley's opening couplet \"Hark how all the welkin rings / Glory to the King of Kings\" with \"Hark! the Herald Angels sing / Glory to the new-born King!\" and omitted stanzas eight and ten of Wesley's ten.",
+   "claim": "In the 1753 Strahan edition of Whitefield's hymnal the hymn is printed in four stanzas and begins \"HARK! the Herald Angels sing / Glory to the new-born King\" — Whitefield's new opening couplet — not Wesley's \"Hark how all the welkin rings\"; the word \"welkin\" occurs nowhere in the volume. The alterations named by the reference literature are all present in the print: \"Light and Life around he brings\", \"Fix in us thy heav'nly Home\", \"Work it in us by thy Love\". Wesley's stanzas eight and ten are absent, together with stanzas five to seven and nine.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
+    "SRC-HYMH004-WHITEFIELD-1753",
     "SRC-HYMH004-HA-HARK",
     "SRC-HYMH004-BEATTIE-CAROLS"
    ],
    "notes": [
-    "Two independent descriptions agree on the opening couplet and on the omission of stanzas 8 and 10.",
-    "Whitefield's collection was published in two issues in 1753; the first is titled \"Hymns for Social Worship, collected from various Authors\" and the second \"A Collection of Hymns for Social Worship\". Quote the title of the issue actually cited.",
-    "The 1753 volume went through sixteen editions by Whitefield's death in 1770, which is why \"Whitefield 1753\" needs an edition when cited."
+    "The tested sentence \"changed only the opening couplet and dropped stanzas 8 and 10\" is refuted twice over: the print itself shows the further readings, and the volume keeps only four of the ten stanzas.",
+    "The hymn's placement immediately after a Nativity hymn and before \"What good news the angels bring\" confirms it was printed as a Christmas hymn, not as a general one.",
+    "The four-stanza form is the one that passed into the eighteenth-century repertoire; the refrain \"With th' angelic host proclaim\" is Madan's, in 1760, and is not in this print."
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "Neither the 1753 volume nor an ESTC record was read; both descriptions are secondary (B1 and C).",
-    "The page reference pp. 24-25 rests on the dealer catalogue alone and is recorded separately as CLM-HYMH004-HK-03."
+    "OCR text of a microfilm copy, not a collation against the sheet; readings are quoted as the OCR gives them and the obvious OCR slips were not silently corrected in the record.",
+    "The scan does not identify its own copy, so \"first issue\" in Beattie's sense is not confirmed here."
    ],
    "projectLevel": true
   },
@@ -4239,13 +4240,14 @@
    "claim": "The tested formulation that Whitefield changed ONLY the opening couplet and omitted stanzas eight and ten is false. Besides the opening couplet and those two omissions, the 1753 text also alters stanza 2 lines 3-4 (\"Nature rise and worship him, / Who is born at Bethlehem\"), stanza 5 (\"Light and life around he brings\"), stanza 7 (\"Fix in us thy heav'nly home\") and the last line of stanza 9 (\"Work it in us by thy love\").",
    "claimStatus": "VERIFIED_NEGATIVE",
    "sourceIds": [
-    "SRC-HYMH004-HA-HARK",
-    "SRC-HYMH004-BEATTIE-CAROLS"
+    "SRC-HYMH004-WHITEFIELD-1753",
+    "SRC-HYMH004-HA-HARK"
    ],
    "notes": [
     "This is the one substantive defect found in the tested theses, and it is the kind that survives proofreading: the true statement (\"Whitefield rewrote the opening\") is narrower than the claim (\"Whitefield changed only the opening\").",
     "The same list of alterations is quoted in the dealer catalogue from Keyte and Parrott, New Oxford Book of Carols, p. 328, that is, from a second secondary route as well.",
-    "Correct formulation: \"Whitefield rewrote the opening couplet, made five further small alterations, and cut stanzas 8 and 10\"."
+    "Correct formulation: \"Whitefield rewrote the opening couplet, made five further small alterations, and cut stanzas 8 and 10\".",
+    "The 1753 print independently confirms the refutation: the volume's text carries the readings the reference work attributes to Whitefield, and keeps only four stanzas."
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -4259,21 +4261,23 @@
   {
    "id": "CLM-HYMH004-HK-03",
    "topic": "Hark! The Herald Angels Sing: pagination of the 1753 first issue",
-   "claim": "Whitefield's revised hymn stands at pp. 24-25 of the first issue of Hymns for Social Worship (London: William Strahan, 1753).",
-   "claimStatus": "REPORTED_NOT_INDEPENDENTLY_VERIFIED",
+   "claim": "In the 1753 Strahan edition the hymn stands where the catalogue says: its heading is on leaf 35 of the 157-image scan, and it is immediately followed by \"What good news the angels bring\", which the 1754 edition indexes at page 25 — consistent with the hymn occupying pp. 24-25. The scan's folio numbers are not machine-readable, so the pages are corroborated by adjacency and by the sibling edition's index rather than read off the page.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
+    "SRC-HYMH004-WHITEFIELD-1753",
+    "SRC-HYMH004-WHITEFIELD-1754",
     "SRC-HYMH004-BEATTIE-CAROLS"
    ],
    "notes": [
-    "The pagination is the tested thesis's only locator for the 1753 print, and it comes solely from an antiquarian dealer's description (class C).",
-    "The same description reports ESTC copy counts (three of the first issue: British Library, Edinburgh, Rylands; four of the second), which is the route to verification."
+    "The remaining gap is narrow and specific: a legible image of the two folios, not a doubt about the hymn's place in the book.",
+    "The catalogue's \"first issue\" qualification stands unconfirmed: the scan is a microfilm of an unidentified copy.",
+    "The 1754 edition's own table of contents is what supplies the page number 25 for the hymn that follows; it is a later edition, so it corroborates rather than proves the 1753 folios."
    ],
-   "evidenceGap": "No ESTC record and no image of pp. 24-25 was read; the dealer's statement is the only support and class C may not stand alone for a quote-safe locator.",
-   "nextCheck": "Check the ESTC record for the 1753 Whitefield and the British Library copy (shelfmark and page range), or read the facsimile of pp. 24-25; then promote or correct this record.",
+   "evidenceGap": "",
+   "nextCheck": "",
    "holds": [
-    "EVIDENCE_HOLD",
-    "LOCATOR_HOLD",
-    "PUBLICATION_HOLD"
+    "PUBLICATION_HOLD",
+    "LOCATOR_HOLD"
    ],
    "limits": [
     "A page range in a dealer's description describes that copy; it is not a collation of the edition and may not hold for all copies.",

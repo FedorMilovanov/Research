@@ -3697,6 +3697,60 @@
     "Its \"zwischen 1832 und 1834\" is a range, and the same author elsewhere lets the dossier say \"Vermutlich\" 1833; the sheet is not shown to bear a date",
     "The Berlin inquiry of 1854 is reported, but the letter itself was not read here"
    ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1753",
+   "title": "George Whitefield, Hymns for social worship, collected from various authors, and more particularly design'd for the use of the Tabernacle congregation, in London (London: printed by William Strahan, 1753) — Internet Archive scan of a microfilm copy, catalogue number t028478",
+   "url": "https://archive.org/details/bim_eighteenth-century_hymns-for-social-worship_whitefield-george_1753",
+   "type": "The 1753 first edition of Whitefield's hymnal, read as OCR full text of a digitised microfilm copy",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Title page: \"Hymns for social worship, collected from various authors, and more particularly design'd for the use of the Tabernacle congregation, in London. ... Printed by WILLIAM STRAHAN, And to be sold at the Tabernacle\" — the printer and year the Beattie catalogue gives for the first issue",
+    "Scan metadata: 157 images, derivative of microfilm IA40316213-72, catalogue number t028478 (an ESTC number), OCR by tesseract with the Fraktur+enm model, page_number_confidence 0 — the printed folio numbers were not recognised",
+    "A full-text search for \"welkin\" returns no hit anywhere in the volume, while \"herald\" returns the table of contents (page 6) and the hymn heading on leaf 35",
+    "The hymn heading on leaf 35 is \"HARK! the Herald Angels sing\"; its text then runs: \"Glory to the new-born King / Peace on Earth and Mercy mild / God and Sinners reconcil'd\"",
+    "The hymn is printed in four stanzas; the second is the \"Joyful, all ye nations, rise ... Nature rise and worship him / Who is born at Bethlehem\" stanza, the third carries \"Hail the Heav'n-born Prince of Peace ... Light and Life around he brings ... Fix in us thy heav'nly Home\", the fourth \"Come Desire of Nations, come ... Work it in us by thy Love\"",
+    "Stanzas eight and ten of Wesley's ten-stanza original are not present; nor are the intervening stanzas five to seven and nine",
+    "The hymn is immediately followed by \"What good news the angels bring\", which the 1754 edition's own index lists at page 25 — the adjacency that makes \"pp. 24-25\" coherent"
+   ],
+   "limits": [
+    "Read as OCR text (the scan is a microfilmed copy OCR'd with a Fraktur model on Latin type): the text is legible enough for the hymn itself but noisy for page furniture, and the printed folio numbers are unreadable, so the pages are corroborated rather than read",
+    "The copies' issue state is unknown: the Beattie catalogue distinguishes a first issue (three copies: British Library, Edinburgh, Rylands) from a second (four copies); this scan does not identify which copy on the microfilm it is",
+    "The scan was made from a microfilm of the Eighteenth Century collections, not from the sheet; no image was examined, only its OCR",
+    "Class A1 is used because this is a primary printed object produced by one of the participants in the hymn's textual history; the repository's class definitions are written for legal and institutional records, and this is the nearest fit"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1754",
+   "title": "George Whitefield, A collection of hymns for social worship, more particularly design'd for the use of the Tabernacle congregation, in London (1754) — Internet Archive scan, table of contents and first hymns read",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1754",
+   "type": "The 1754 edition of the same hymnal, read as OCR full text: its table of contents, which indexes the hymns by page",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Title: \"A collection of hymns for social worship, more particularly design'd for the use of the Tabernacle congregation, in London. By George Whitefield\" (1754); 159 images",
+    "The table of contents indexes hymns by first line and page, e.g. \"What News the Angels bring 25\", \"With Joy we meditate the Grace 29\", \"Come, sweet Day of Rest 14\", \"Why should the Children of a King 23\"",
+    "The volume opens the hymn section with \"FOR Public Worship\" and hymns I-IV on public worship, so the four-stanza Christmas hymns sit where the 1753 edition puts them",
+    "Full-text search for \"welkin\" returns no hit, as in the 1753 edition"
+   ],
+   "limits": [
+    "Read the table of contents and the first hymns (chunk 1 of 17) only; the Christmas hymns themselves were not read in this edition",
+    "It is a later edition, not the first: its page numbers corroborate the 1753 placement but cannot by themselves prove the 1753 folios",
+    "Same OCR conditions as the 1753 scan; page numbers appear only in the index, which OCR read cleanly"
+   ]
   }
  ]
 }

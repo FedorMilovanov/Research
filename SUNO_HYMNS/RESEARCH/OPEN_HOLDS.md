@@ -17,7 +17,7 @@
 |---|---|---|
 | `ARCHIVE_HOLD` | 17 | 29 |
 | `LOCATOR_HOLD` | 32 | 18 |
-| `EVIDENCE_HOLD` | 5 | 14 |
+| `EVIDENCE_HOLD` | 5 | 13 |
 | `RIGHTS_HOLD` | 136 | 43 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
@@ -204,7 +204,7 @@
 - `CLM-HYMH004-AF-02` — Adeste fideles: what "Cantus Diversi 1751" is  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-HK-03` — Hark! The Herald Angels Sing: pagination of the 1753 first issue  
-  статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-SN-02` — Silent Night: Gruber-Autograph VII  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-CLEM-NEXT-READING-2` — Следующее чтение: список уточнён до семи позиций с точными локаторами  
@@ -265,8 +265,6 @@
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-HERT-II-DATE-1674` — Date of II. Hert-sterckte in Jehova  
   статус: `EVIDENCE_HOLD`
-- `CLM-HYMH004-HK-03` — Hark! The Herald Angels Sing: pagination of the 1753 first issue  
-  статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
 - `CLM-HYMH004-SN-04` — Silent Night: the first print  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-SN-06` — Silent Night: which print is the first TEXT-only print  
