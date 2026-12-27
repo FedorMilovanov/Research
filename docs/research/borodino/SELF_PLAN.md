@@ -1022,3 +1022,14 @@ Exact metadata endpoints:
 This confirms the official image services exist at metadata level; it does not mean the page-image binaries have been retrieved or visually inspected. The 5e/6e numeral discrepancy remains open and the source remains IMAGE_COLLATION_PENDING. No participant-letter count change (Bonnet is a diary), no source count increment, no rights/publication HOLD release, no purchase, merge or publication.
 
 Next: retrieve and visually inspect the full-page binaries for f698–f701 through an image-capable route; if automated binary access remains blocked, use the public Gallica viewer/manual browser route and preserve page-by-page visual evidence.
+
+
+## W68 — Bonnet page-image collation completed · 2026-12-27
+
+The four BnF Gallica views f698–f701 (printed pp.658–661) were opened and visually inspected in the viewer. On p.658 the printed original reads «la 5me division passa»; the digit is 5, not 6. Gallica's machine OCR (estimated 82.8% recognition) misread it as 6…, while Vasiliev's Russian «5-я дивизия» agrees with the printed page. The 5e/6e discrepancy is RESOLVED_BY_PAGE_IMAGE. Preserve the diplomatic printed form 5me in quotations.
+
+The p.660 image confirms Bonnet's own report of 34 officers wounded, 7 killed and 36 men absent at the roll-call in his company. Do not generalise these diary figures to whole-regiment losses. Pages 659–661 were visually checked for continuity of the excerpt. The viewer-rendered scans were read but no binary files were downloaded into the project archive; the full journal pp.641–672 remains unread/uncollated.
+
+Bonnet remains BR-S291, a diary rather than a participant letter; the 50-letter count does not change. RIGHTS_HOLD and PUBLICATION_HOLD remain. No purchase, merge, Product write or publication.
+
+**Next bounded step:** resume the four French participant-letter page-image collations and the strict 50 fully-read participant-letter count. Do not repeat the resolved Bonnet numeral check.
