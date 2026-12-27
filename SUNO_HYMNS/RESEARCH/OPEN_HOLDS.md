@@ -15,10 +15,10 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 23 | 35 |
-| `LOCATOR_HOLD` | 35 | 29 |
+| `ARCHIVE_HOLD` | 23 | 39 |
+| `LOCATOR_HOLD` | 35 | 26 |
 | `EVIDENCE_HOLD` | 6 | 21 |
-| `RIGHTS_HOLD` | 134 | 45 |
+| `RIGHTS_HOLD` | 136 | 46 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -75,13 +75,21 @@
 
 **Тезисы**
 
+- `CLM-CRIT-004-ADESTE-1846-VS-1852` — Adeste: «первая известная публикация 1846» против «Мюррей ввёл начало в 1852»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-ADESTE-AM-1861-TEXT` — Adeste: точный печатный текст 1861 года  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-AM-1861-SHALL-COME` — Veni Emmanuel: A&M 1861 и припев «shall come to thee»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-HARK-1782-EDITION-NEGATIVE` — Hark: в «New Version» 1782 года гимна нет  
   статус: `VERIFIED_NEGATIVE`
+- `CLM-CRIT-004-HARK-1782-STANDARD-FORM` — Hark: «С 1782 года… в ставшей стандартной форме с припевом»  
+  статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-HARK-AM-1861-DROP-7-9` — Hark: кто усек текст дальше — сборник, а не Уайтфилд  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-HARK-KING-SURVEY` — Hark: «51 из 52 сборников» и «великая четвёрка»  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-HARK-WHITEFIELD-FULL-SCOPE` — Hark: объём правки Уайтфилда (перечень целиком)  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-HARK-WHITEFIELD-OMISSIONS` — Hark: «Уайтфилд опустил восьмой и десятый куплеты»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
@@ -223,8 +231,6 @@
 
 **Тезисы**
 
-- `CLM-CRIT-004-ADESTE-1846-VS-1852` — Adeste: «первая известная публикация 1846» против «Мюррей ввёл начало в 1852»  
-  статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ADESTE-WEBBE-FIRST` — Adeste: «ноты с латинским текстом впервые опубликовал Веббе (1782)»  
   статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ANGES-CE-CHANT` — Les Anges: «Redit leur chant» вместо «Redit ce chant»  
@@ -233,13 +239,9 @@
   статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ANGES-ROCHE-1805` — Les Anges: «традиционная песнь с неизвестным автором»  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
-- `CLM-CRIT-004-HARK-1782-STANDARD-FORM` — Hark: «С 1782 года… в ставшей стандартной форме с припевом»  
-  статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-HARK-WESLEY-TEXT` — Hark: текст 1739 года и подстрочник поста  
   статус: `VERIFIED_NEGATIVE`
 - `CLM-CRIT-004-NEALE-FIRST` — Veni Emmanuel: «первый опубликованный поэтический английский перевод»  
-  статус: `EVIDENCE_HOLD`
-- `CLM-CRIT-004-OLT-FOREST-GREEN` — O Little Town: «Forest Green, собранную Ральфом Воэном Уильямсом»  
   статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-SILENT-1833-EDITION` — Silent Night: первое издание и происхождение трёх строф  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
@@ -303,8 +305,6 @@
 
 - `CLM-CAND-006-CRUYCE` — Candidate DUTCH-CAND-006: 't Cruyce van een christen, item 57  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
-- `CLM-CRIT-004-ADESTE-1846-VS-1852` — Adeste: «первая известная публикация 1846» против «Мюррей ввёл начало в 1852»  
-  статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ADESTE-WEBBE-FIRST` — Adeste: «ноты с латинским текстом впервые опубликовал Веббе (1782)»  
   статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ANGES-MELISMA-IRIS` — Les Anges: «шестнадцать нот» в мелизме и имя «Iris»  
@@ -313,12 +313,14 @@
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-HARK-1782-STANDARD-FORM` — Hark: «С 1782 года… в ставшей стандартной форме с припевом»  
   статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-HARK-TRUNCATION-DATING` — Hark: когда исчезли строфы 7–10  
+  статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-JOY-PREPARE-ROOM` — Joy: «prepare Him room — отсылка к Лк 2:7»  
   статус: `VERIFIED_NEGATIVE`
 - `CLM-CRIT-004-NEALE-FIRST` — Veni Emmanuel: «первый опубликованный поэтический английский перевод»  
   статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-OLT-FOREST-GREEN` — O Little Town: «Forest Green, собранную Ральфом Воэном Уильямсом»  
-  статус: `EVIDENCE_HOLD`
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-RU-TEXT-ATTRIBUTION` — Русский песенный текст: атрибуция и права  
   статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
 - `CLM-CRIT-004-SILENT-BASS-VS-BARITONE` — Silent Night: «Грубер — басом» против «баритон»  
@@ -351,6 +353,10 @@
 - `SRC-AFR-L271` — Afrikaans Lied 271 — modern source-chain page  
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-AFR-L276` — Afrikaans Lied 276 — modern source-chain page  
+  доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
+- `SRC-CRIT-HA-ADESTE` — Hymnology Archive, 'Adeste fideles' (ed. Bruce J. Fenner)  
+  доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
+- `SRC-CRIT-HA-HARK` — Hymnology Archive, 'Hark how all the welkin rings' (ed. Bruce J. Fenner)  
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-ENSIE-VANDALE-1898` — Groot woordenboek der Nederlandsche taal (Van Dale, 1898) on Ensie  
   доступ: `LINK_ONLY`, права: `PERMISSION_REQUIRED`

@@ -222,3 +222,13 @@ catalogues was rewritten within the same session, and part 11 carries a pointer 
 - **Five stanzas** still carry calque-shaped openings (3, 5, 6, 8, 9) — the next editorial pass, and it needs the DBNL gloss for `crijgelijck`, `der deugden leven`, `enckel schijn`, `slijck`, `veerdig`/`genoegen`, `wakkerheyd`, `Menschen seden`.
 - **Nothing has been generated.** No audio, no approved cover, no stanza signed off. Production state `LYRIC_DRAFT`.
 - **Cover:** ten candidate rounds produced a chosen look (golden cathedral, figure with open arms, organ, host of angels) but no approved file; the images live outside the repository at `/home/user/images/dutch-005/` and are **not** in `ASSET_MANIFEST.md` yet.
+
+---
+
+## 6. Guards from CRIT-004 (Christmas cycle red team)
+
+1. **Absence from an archive is not absence of the edition.** Three times in CRIT-004 a negative result in archive.org was written up as a fact about the world (the 1782 appendix to the *New Version*, Oakeley's 1846 *Sacred Hymns and Anthems*, the 1874/1878 Chadwick books). Two of them were wrong. Formulate negatively only about what was held in hand: «в доступных мне экземплярах не найдено», never «не существует».
+2. **A secondary source that contradicts my negative result is a finding, not an obstacle.** When Hymnology Archive quoted the 1782 printing with a reproduced page, the honest move was to withdraw my verdict (`CONFLICT`/`EVIDENCE_HOLD`), not to defend the search.
+3. **Two true statements can look like a contradiction.** «Перевод Окли, 1846» and «Мюррей ввёл “O come, all ye faithful”, 1852» describe a translation and a revision, not rival claims about one date. Before declaring `КОНФЛИКТ`, ask whether the two sentences have the same object.
+4. **Numbers from surveys need a leaf, not a reputation.** «51 из 52» became checkable in one fetch of King 1885 (first-rank index, p. 41); until then it was a rumour with a bibliography attached. The same number, once checked, also showed that 51 is the maximum (King: no hymn is in all 52) — which changes what the number means.
+5. **Cross-agent work: confirm, then correct yourself in public.** The parallel dossier HYMH-004 supplied two confirmations (the King collation, the Whitefield scope) and exposed two of my own errors. Both corrections are recorded in the dossier (§4.9) and in the review comment on PR #702, with the same weight as the findings against the posts.

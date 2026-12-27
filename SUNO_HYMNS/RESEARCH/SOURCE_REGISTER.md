@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 # CRIT-004 — источники рождественского цикла @hymnsforgod
 
-Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–3, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
+Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–4, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» и у страниц Hymnology Archive — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
 
 ## SRC-CRIT-WATTS-1719 — Isaac Watts, The Psalms of David, imitated in the language of the New Testament (1719)
 
@@ -2007,3 +2007,59 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Limits / caveats: The check is negative and search-based: absence from the OCR index is strong but not absolute evidence.
 - Limits / caveats: The post speaks of 'supplements to the New Version'; this scan is the psalter itself, and no 1782 supplement was located, so the post's sentence cannot be tested on its own object.
 - Limits / caveats: The supplements that do exist (1700-1717) predate Wesley's hymn of 1739, which makes the post's chronology strained independently of the scan.
+
+## SRC-CRIT-HA-HARK — Hymnology Archive, 'Hark how all the welkin rings' (ed. Bruce J. Fenner)
+
+- URL: https://www.hymnologyarchive.com/hark-the-herald-angels
+- Source role/type: Specialist hymnological reference page: text, development and tunes, with reproductions
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PERMISSION_REQUIRED
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Wesley 1739 printed 'Hark how all the Welkin rings / Glory to the King of Kings'; the second edition of 1739 changed stanza 5 to 'Hail the heaven-born Prince of Peace'
+- Supports: Whitefield 1753 altered the opening couplet and also stanza 2, lines 3-4, stanza 5 ('Light and life around he brings'), stanza 7 ('Fix in us thy heav'nly home'), omitted stanzas 8 and 10 and changed the last line of stanza 9 ('Work it in us by thy love')
+- Supports: Madan 1760 introduced 'With th' angelic host proclaim, / Christ is born in Bethlehem'; John Wesley's Pocket Hymn Book (1787) made Madan's version the official Wesleyan text
+- Supports: It states that from 1782 some editions of the New Version of the Psalms printed the hymn with the first two lines repeated as a refrain after every stanza, and reduced it to three stanzas of eight lines (figure 6 reproduces the 1782 page)
+- Supports: Hymns Ancient and Modern (1861) popularised 'Pleased as man with men to dwell'; in 1904 it reverted to 'welkin rings' and in 1906 returned to 'herald angels'
+- Limits / caveats: A secondary reference page: its 1782 statement rests on a reproduced title page and was not verified against an original edition in my hands.
+- Limits / caveats: Read in full through the text/development section; the tunes section was read only in part.
+- Limits / caveats: Protected text: quote the minimum.
+
+## SRC-CRIT-HA-ADESTE — Hymnology Archive, 'Adeste fideles' (ed. Bruce J. Fenner)
+
+- URL: https://www.hymnologyarchive.com/adeste-fideles
+- Source role/type: Specialist hymnological reference page on one hymn: Latin text, manuscripts, tunes, translations
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PERMISSION_REQUIRED
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: The Latin stanza quotes the Nicene Creed almost verbatim, replacing 'incarnatus est de Spiritu Sancto ex Maria Virgine' with 'gestant puellae viscera' and keeping 'Deum verum, genitum non factum'
+- Supports: Borderies wrote three replacement stanzas for Wade's last three, first printed in Office de Saint Omer (1822); an anonymous Magi stanza entered the canon via Thesaurus Animae Christianae (1857)
+- Supports: Webbe printed the tune with the Latin text in 1782 (Essay on the Church Plain Chant, part 2) and again in 1792
+- Supports: Oakeley's translation 'Ye faithful, approach ye' was written about 1841; the earliest documented printing is 1846, Sacred Hymns and Anthems (Leeds: G. Crawshaw)
+- Supports: Murray's A Hymnal for Use in the English Church (1852) introduced the opening line 'O come, all ye faithful'
+- Supports: Oakeley followed Wade by using Creed text verbatim; 'Lo, He abhors not the Virgin's womb' renders Te Deum's 'non horruisti Virginis uterum' and answered gnosticism
+- Limits / caveats: A secondary reference page; no manuscript, no 1846 and no 1852 copy was read by me, and neither 1846 nor 1852 is available in archive.org.
+- Limits / caveats: Read in the sections on authorship, the Creed, manuscripts, tunes, Portuguese-hymn history, additional Latin text and English translations; the remaining chunks (apparatus and link lists) were not read.
+- Limits / caveats: Protected text: quote the minimum.
+
+## SRC-CRIT-KING-1885 — James King, Anglican Hymnology (London: Hatchards, 1885)
+
+- URL: https://archive.org/details/anglicanhymnolog00kinguoft
+- Source role/type: Primary printed survey of hymnals, read in the OCR text layer
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PUBLICATION_ELIGIBLE
+- Publication state: REFERENCE
+- HOLDs: —
+- Supports: Method: fifty-two representative hymnals (1863-1885) were treated as a committee of voters over two thousand hymns; ranks are 30+ marks (first), 20-29 (second), 15-19 (third), giving 105 + 110 + 110 = 325 standard hymns (Introduction, pp. viii-xi)
+- Supports: King states that no hymn is found in all fifty-two hymnals, so 51 is the maximum
+- Supports: Index of First Rank Hymns (p. 41): no. 1 'All praise to Thee, my God, this night' 51; no. 2 'Hark! the herald angels sing' (C. Wesley, 1739) 51; no. 3 'Lo! He comes with clouds descending' 51; no. 4 'Rock of Ages' 51
+- Limits / caveats: I read the front matter, the introduction and the first-rank index; the individual hymn accounts and the second/third-rank indexes were not read.
+- Limits / caveats: Marks are King's own collation of his fifty-two books; they are not a statement about the whole of hymnody.
+- Limits / caveats: The term 'great four' does not occur in what I read.
