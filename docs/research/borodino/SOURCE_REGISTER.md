@@ -876,3 +876,10 @@ The passage matches A.A. Vasiliev's translation and his exact original locator *
 Important numeral discrepancy: Vasiliev's Russian translation reads «5-я дивизия» for the 5 September formation; Gallica OCR of the French numeral is ambiguous (appears like «6e»/«5e»). Do not silently normalize it. The original scan image must be inspected to settle the reading. The 7 September text separately identifies the 10th Division deployed ahead and Bonnet's own 18th Line / 11th Division position; do not conflate these formations.
 
 The diary remains a diary, not a letter; no increment to the 50 fully-read participant-letter target. Only four OCR pages have been read; the full French diary/article pp.641–672 is not yet read or visually collated. Rights/publication HOLDs remain. No purchase, scan binary acquisition, merge or Product publication.
+
+
+### W66 — Bonnet Gallica image API route (27.12.2026)
+
+Official BnF IIIF documentation was located and the exact info.json for Gallica view 698 (ark:/12148/bpt6k1153662/f698) was retrieved. It reports 1749 × 2481 px and preferred formats WebP/JPEG. The corresponding official IIIF Image v3 URL pattern for a full-page image is recorded in SELF_PLAN. The image binary itself could not be retrieved through the current fetch/download interfaces; legacy Gallica highres was bot-blocked and the official precomputed image request returned empty content. Therefore no visual inspection has occurred; do not resolve the French 5e/6e numeral from OCR alone.
+
+Only view 698 metadata is confirmed; views 699–701 remain untested. Bonnet remains BR-S291, a diary, not a letter; no BR-S ID or fully-read participant-letter count increment. RIGHTS_HOLD and PUBLICATION_HOLD remain. No purchase, merge, or publication.
