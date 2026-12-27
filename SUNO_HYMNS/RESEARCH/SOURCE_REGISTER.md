@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 # CRIT-004 — источники рождественского цикла @hymnsforgod
 
-Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–6, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» и у страниц Hymnology Archive — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
+Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–7, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» и у страниц Hymnology Archive — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
 
 ## SRC-CRIT-WATTS-1719 — Isaac Watts, The Psalms of David, imitated in the language of the New Testament (1719)
 
@@ -2088,3 +2088,22 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Limits / caveats: A society page, not the manuscripts: the autographs were not read, only this transcription.
 - Limits / caveats: It reproduces the text of Autograph VII only; the reading of Mohr's autograph (in particular whether it has 'hochheilige') is not given here.
 - Limits / caveats: Protected text: quote the minimum.
+
+## SRC-CRIT-BROOKS-1903 — Phillips Brooks, *Christmas Songs and Easter Carols* (New York: E. P. Dutton, 1904; copyright 1903)
+
+- URL: https://archive.org/details/christmassongsea00broo
+- Source role/type: Primary printed text of the poems, read in the OCR text layer (posthumous collected edition)
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PUBLICATION_ELIGIBLE
+- Publication state: REFERENCE
+- HOLDs: ARCHIVE_HOLD
+- Supports: The carol is printed under the heading 'O Little Town of Bethlehem' and begins 'How still we see thee lie!' — the town is addressed, the seeing is the congregation's
+- Supports: Line 3-4 read 'Above thy deep and dreamless sleep / The silent hours go by' — 'hours', not 'stars'
+- Supports: Line 5 reads 'Yet in thy dark street shineth' — singular 'street'
+- Supports: The carol has five stanzas in this printing (the fourth, 'Where children pure and happy', being the one hymnals usually drop)
+- Supports: 'And gathered all above' stands in stanza 2, as in the hymnals
+- Limits / caveats: A posthumous collected edition of 1903/1904, not the first printing of 1868/1874: it witnesses Brooks's text as his literary executors printed it, not the first appearance.
+- Limits / caveats: Read in the OCR text layer; page numbers visible only as bracketed running numbers ([12], [13]).
+- Limits / caveats: The variants 'silent stars' and 'dark streets' do occur in hymnals; this scan cannot decide which reading is 'original', only which one Brooks's own collection prints.

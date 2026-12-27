@@ -15,7 +15,7 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 23 | 43 |
+| `ARCHIVE_HOLD` | 24 | 45 |
 | `LOCATOR_HOLD` | 35 | 25 |
 | `EVIDENCE_HOLD` | 6 | 20 |
 | `RIGHTS_HOLD` | 137 | 48 |
@@ -27,6 +27,8 @@
 **Источники**
 
 - `SRC-CRIT-AM-1861` — Hymns Ancient and Modern (Novello, 1861)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-BROOKS-1903` — Phillips Brooks, *Christmas Songs and Easter Carols* (New York: E. P. Dutton, 1904; copyright 1903)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-CRIT-NEALE-1851` — J. M. Neale, Mediaeval Hymns and Sequences (1851)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
@@ -100,6 +102,10 @@
 - `CLM-CRIT-004-HARK-WHITEFIELD-OMISSIONS` — Hark: «Уайтфилд опустил восьмой и десятый куплеты»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-NEALE-1851` — Veni Emmanuel: текст Нила 1851 года  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-OLT-BROOKS-1903-TEXT` — O Little Town: что печатает сборник самого Брукса (1903/1904)  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-OLT-LITERAL-DEFECTS-CONFIRMED` — O Little Town: две правки подстрочника подтверждены печатью  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-SILENT-HOCHHEILIG` — Silent Night: «пресвятая пара» как перевод «hochheilige Paar»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`

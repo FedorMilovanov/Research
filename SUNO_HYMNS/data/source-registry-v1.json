@@ -3633,6 +3633,32 @@
     "It reproduces the text of Autograph VII only; the reading of Mohr's autograph (in particular whether it has 'hochheilige') is not given here.",
     "Protected text: quote the minimum."
    ]
+  },
+  {
+   "id": "SRC-CRIT-BROOKS-1903",
+   "title": "Phillips Brooks, *Christmas Songs and Easter Carols* (New York: E. P. Dutton, 1904; copyright 1903)",
+   "url": "https://archive.org/details/christmassongsea00broo",
+   "type": "Primary printed text of the poems, read in the OCR text layer (posthumous collected edition)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD"
+   ],
+   "supports": [
+    "The carol is printed under the heading 'O Little Town of Bethlehem' and begins 'How still we see thee lie!' — the town is addressed, the seeing is the congregation's",
+    "Line 3-4 read 'Above thy deep and dreamless sleep / The silent hours go by' — 'hours', not 'stars'",
+    "Line 5 reads 'Yet in thy dark street shineth' — singular 'street'",
+    "The carol has five stanzas in this printing (the fourth, 'Where children pure and happy', being the one hymnals usually drop)",
+    "'And gathered all above' stands in stanza 2, as in the hymnals"
+   ],
+   "limits": [
+    "A posthumous collected edition of 1903/1904, not the first printing of 1868/1874: it witnesses Brooks's text as his literary executors printed it, not the first appearance.",
+    "Read in the OCR text layer; page numbers visible only as bracketed running numbers ([12], [13]).",
+    "The variants 'silent stars' and 'dark streets' do occur in hymnals; this scan cannot decide which reading is 'original', only which one Brooks's own collection prints."
+   ]
   }
  ]
 }
