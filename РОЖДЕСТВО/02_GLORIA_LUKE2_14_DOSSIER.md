@@ -67,7 +67,7 @@
 - Rahlfs–Hanhart, *Septuaginta*, Odes 14 (2006) — printed text read in PHOS-003; critical apparatus not read.
 - *Apostolic Constitutions* VII.47 in ANF 7 — English translation read in PHOS-003; now compared with the Greek text in Funk's edition.
 
-**Access:** PARTIAL_OBJECT. Greek text of Funk VII.47.1–3 read in a digital transcription; the 1905 scan and apparatus not yet collated. Codex Alexandrinus is CATALOG_CHECKED only, not page-by-page inspected.
+**Access:** PARTIAL_OBJECT. Greek text of Funk VII.47.1–3 read in a digital transcription; the 1905 scan and apparatus not yet collated. Codex Alexandrinus is CATALOG_ONLY; its catalogue record is checked, but the manuscript has not been inspected page-by-page.
 **Locator:** EXACT_LOCATOR_VERIFIED for Funk I:454–456 and BL catalogue record; COARSE_LOCATOR_ONLY for manuscript image inspection.
 **Rights:** RIGHTS_UNKNOWN for facsimile reproduction; the digitized catalogue and text transcriptions do not automatically grant image rights.
 **Publication:** BLOCKED. The note remains a research dossier and does not change PHOS-003's owner-controlled state.
