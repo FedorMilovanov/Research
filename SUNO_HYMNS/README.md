@@ -53,6 +53,7 @@ The root Research authority and evidence policy remain controlling. Nothing in t
 - **RESEARCH/OPEN_HOLDS.md** — generated inventory of every unresolved HOLD: what is promised but not yet read, located or cleared. Rebuild it after any registry change.
 - **RESEARCH/RESEARCH_LANE_NOT_FOR_SINGING.md** — the research lane: hymns that are studied and written about but never sung. Its charter, the confession frame of the channel, the PHOS-004 card and the running journal.
 - **RESEARCH/DOSSIER_PHOS-004_INDEX.md** — table of contents for the *Sub tuum praesidium* dossier (parts 1–7): witnesses, dating, Epiphanius, the Dormition apocrypha.
+- **RESEARCH/DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md** — the red-team dossier on the *other* channel's Christmas cycle: what the primary prints refute, what they merely narrow, and what survived (CRIT lane, not a singing approval).
 - **RESEARCH/DOSSIER_PHOS-0*.md**, **RESEARCH/DOSSIER_SERIES_*.md** — ancient-hymn dossiers and the series background on Clement, Pliny, Justin and Philo.
 - **RESEARCH/SONGBOOK_REGISTER.md** — publication editions and the actual access layer.
 - **RESEARCH/GENRE_AND_CLASSIFICATION.md** — controlled distinctions between psalms, devotional songs, sonnets, later adaptations and modern settings.

@@ -1,6 +1,6 @@
 # OPEN_HOLDS — открытые HOLD-ы реестров SUNO_HYMNS
 
-Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-11-15. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
+Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-12-27. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
 
 Смысл сводки: HOLD — это обещание, которое ещё не исполнено. Список ниже — перечень того, что в текстах рубрики **нельзя** выдавать за проверенное.
 
@@ -15,10 +15,10 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 17 | 29 |
-| `LOCATOR_HOLD` | 31 | 15 |
-| `EVIDENCE_HOLD` | 4 | 11 |
-| `RIGHTS_HOLD` | 133 | 43 |
+| `ARCHIVE_HOLD` | 21 | 32 |
+| `LOCATOR_HOLD` | 34 | 27 |
+| `EVIDENCE_HOLD` | 6 | 23 |
+| `RIGHTS_HOLD` | 133 | 44 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -26,6 +26,14 @@
 
 **Источники**
 
+- `SRC-CRIT-AM-1861` — Hymns Ancient and Modern (Novello, 1861)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-NEALE-1851` — J. M. Neale, Mediaeval Hymns and Sequences (1851)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-WATTS-1719` — Isaac Watts, The Psalms of David, imitated in the language of the New Testament (1719)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-WESLEY-1739` — John Wesley, Hymns and Sacred Poems (1739), 'Hymn for Christmas-Day'  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-ENSIE-VANDALE-1898` — Groot woordenboek der Nederlandsche taal (Van Dale, 1898) on Ensie  
   доступ: `LINK_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PERMISSION_REQUIRED`
 - `SRC-GTB-WNT-INTERFACE` — Geïntegreerde Taalbank — WNT/MNW/VMNW search interface  
@@ -63,6 +71,12 @@
 
 **Тезисы**
 
+- `CLM-CRIT-004-HARK-WHITEFIELD-OMISSIONS` — Hark: «Уайтфилд опустил восьмой и десятый куплеты»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-NEALE-1851` — Veni Emmanuel: текст Нила 1851 года  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-SILENT-BASS-VS-BARITONE` — Silent Night: «Грубер — басом» против «баритон»  
+  статус: `EVIDENCE_HOLD`
 - `CLM-NL-LIEDERENBANK-OFFLINE` — Access state of the Dutch Song Database  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-AUTHORSHIP` — Authorship  
@@ -126,6 +140,12 @@
 
 **Источники**
 
+- `SRC-CRIT-AM-1861` — Hymns Ancient and Modern (Novello, 1861)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-NEALE-1851` — J. M. Neale, Mediaeval Hymns and Sequences (1851)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-WESLEY-1739` — John Wesley, Hymns and Sacred Poems (1739), 'Hymn for Christmas-Day'  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-HB-1938-PRINT` — Psalmen en Gezangen voor den Eeredienst (Hervormde Bundel, 1938) — printed object  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)  
@@ -191,6 +211,30 @@
 
 **Тезисы**
 
+- `CLM-CRIT-004-ADESTE-1846-VS-1852` — Adeste: «первая известная публикация 1846» против «Мюррей ввёл начало в 1852»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-ADESTE-WEBBE-FIRST` — Adeste: «ноты с латинским текстом впервые опубликовал Веббе (1782)»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-AM-1861-SHALL-COME` — Veni Emmanuel: A&M 1861 и припев «shall come to thee»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-ANGES-CE-CHANT` — Les Anges: «Redit leur chant» вместо «Redit ce chant»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-ANGES-MELISMA-IRIS` — Les Anges: «шестнадцать нот» в мелизме и имя «Iris»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-ANGES-ROCHE-1805` — Les Anges: «традиционная песнь с неизвестным автором»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-HARK-1782-STANDARD-FORM` — Hark: «С 1782 года… в ставшей стандартной форме с припевом»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-HARK-WESLEY-TEXT` — Hark: текст 1739 года и подстрочник поста  
+  статус: `VERIFIED_NEGATIVE`
+- `CLM-CRIT-004-NEALE-FIRST` — Veni Emmanuel: «первый опубликованный поэтический английский перевод»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-OLT-FOREST-GREEN` — O Little Town: «Forest Green, собранную Ральфом Воэном Уильямсом»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-SILENT-1833-EDITION` — Silent Night: первое издание и происхождение трёх строф  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-SILENT-HAYDN-ATTRIBUTION` — Silent Night: приписывание авторства Михаилу Гайдну  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-DUTCH-001-DATE` — Date attributed to Schepselen niet en Jesus al  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-DUTCH-001-TITLE-TUNE` — Schepselen niet en Jesus al title and tune  
@@ -226,6 +270,10 @@
 
 **Источники**
 
+- `SRC-CRIT-LES-ANGES-FRWIKI` — fr.wikipedia, 'Les Anges dans nos campagnes' (Histoire, Un noël languedocien)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-STILLE-NACHT-DEWIKI` — de.wikipedia, 'Stille Nacht, heilige Nacht' (sections Entstehung, Verbreitung, Frühe Drucke, Authentische Veranlassung)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-HB-1938-PRINT` — Psalmen en Gezangen voor den Eeredienst (Hervormde Bundel, 1938) — printed object  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)  
@@ -239,6 +287,30 @@
 
 - `CLM-CAND-006-CRUYCE` — Candidate DUTCH-CAND-006: 't Cruyce van een christen, item 57  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-ADESTE-1846-VS-1852` — Adeste: «первая известная публикация 1846» против «Мюррей ввёл начало в 1852»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-ADESTE-WEBBE-FIRST` — Adeste: «ноты с латинским текстом впервые опубликовал Веббе (1782)»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-AM-1861-SHALL-COME` — Veni Emmanuel: A&M 1861 и припев «shall come to thee»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-ANGES-MELISMA-IRIS` — Les Anges: «шестнадцать нот» в мелизме и имя «Iris»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-ANGES-ROCHE-1805` — Les Anges: «традиционная песнь с неизвестным автором»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-HARK-1782-STANDARD-FORM` — Hark: «С 1782 года… в ставшей стандартной форме с припевом»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-HARK-WHITEFIELD-OMISSIONS` — Hark: «Уайтфилд опустил восьмой и десятый куплеты»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-JOY-PREPARE-ROOM` — Joy: «prepare Him room — отсылка к Лк 2:7»  
+  статус: `VERIFIED_NEGATIVE`
+- `CLM-CRIT-004-NEALE-FIRST` — Veni Emmanuel: «первый опубликованный поэтический английский перевод»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-OLT-FOREST-GREEN` — O Little Town: «Forest Green, собранную Ральфом Воэном Уильямсом»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-RU-TEXT-ATTRIBUTION` — Русский песенный текст: атрибуция и права  
+  статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
+- `CLM-CRIT-004-SILENT-BASS-VS-BARITONE` — Silent Night: «Грубер — басом» против «баритон»  
+  статус: `EVIDENCE_HOLD`
 - `CLM-DUTCH-002-STANZAS-14-7-5` — DUTCH-002: stanza counts across the three forms  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-DUTCH-003-SONNET-DRAMATURGY` — DUTCH-003: the sonnet's structure, turn and closing line  

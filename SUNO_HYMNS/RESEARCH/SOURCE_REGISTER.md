@@ -1828,3 +1828,129 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - HOLDs: LOCATOR_HOLD, RIGHTS_HOLD
 - Supports: Древнейшее документальное свидетельство григорианского напева гимна
 - Limits / caveats: Факсимиле не открывалось; между смертью Амвросия (397) и этим списком — около семисот лет, из которых четыреста без нотации вовсе.
+
+---
+
+# CRIT-004 — источники рождественского цикла @hymnsforgod
+
+Добавлено 2026-12-27 разбором `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md`. Класс C у двух энциклопедий — не случайность: они годятся для ориентации и для постановки вопроса, но не как единственная опора цитаты или датировки.
+
+## SRC-CRIT-WATTS-1719 — Isaac Watts, The Psalms of David, imitated in the language of the New Testament (1719)
+
+- URL: https://archive.org/stream/chrtwimi00watt
+- Source role/type: Primary printed hymnbook, read in the OCR text layer of the archive scan
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PUBLICATION_ELIGIBLE
+- Publication state: REFERENCE
+- HOLDs: ARCHIVE_HOLD
+- Supports: Psalm XCVIII is printed in two parts; the Second Part is headed 'The Messiah's Coming and Kingdom' and has four stanzas
+- Supports: The four stanzas include 'Joy to the World, the Lord is come', 'Let every Heart prepare him Room', 'No more let Sins and Sorrows grow, Nor Thorns infest the Ground' and 'He rules the World with Truth and Grace'
+- Supports: Watts's own note says that in these two hymns he has 'fully exprest what I esteem to be the first and chief Sense of the holy Scriptures'
+- Supports: The printed hymn contains no manger, no inn and no Bethlehem
+- Limits / caveats: Read as OCR text on printed pp. 250-257; page images were not collated, so punctuation and spelling claims beyond the quoted lines stay under ARCHIVE_HOLD.
+- Limits / caveats: The volume's own psalm numbering is 98 (Hebrew/English), not 97; the post's 'Ps 97 (English 98)' inverts the source's own label.
+
+## SRC-CRIT-WESLEY-1739 — John Wesley, Hymns and Sacred Poems (1739), 'Hymn for Christmas-Day'
+
+- URL: https://archive.org/stream/bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1739
+- Source role/type: Primary printed hymnbook, read in the OCR text layer of the archive scan
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: COARSE_LOCATOR_ONLY
+- Rights state: PUBLICATION_ELIGIBLE
+- Publication state: REFERENCE
+- HOLDs: LOCATOR_HOLD, ARCHIVE_HOLD
+- Supports: The 'Hymn for Christmas-Day' has ten four-line stanzas
+- Supports: Stanza 1 reads 'Hark how all the Welkin rings / Glory to the King of Kings' and closes 'God and sinners reconcil'd'
+- Supports: The wording 'Hark! the herald angels sing / Glory to the new-born King' is not in the 1739 text
+- Supports: Stanzas 7-10 are about the Desire of Nations, the second Adam and mystic union, not about Luke 2
+- Supports: A separate 'Hymn for the Epiphany' precedes the Christmas hymn
+- Limits / caveats: Read in the OCR text layer (chunk 18); printed page numbers were not captured, so the locator is the hymn title, not a page.
+- Limits / caveats: OCR spelling is unreliable for punctuation; the quoted lines are short and unambiguous.
+
+## SRC-CRIT-NEALE-1851 — J. M. Neale, Mediaeval Hymns and Sequences (1851)
+
+- URL: https://archive.org/stream/mediaevalhymnsse00neal
+- Source role/type: Primary printed collection of translated hymns, read in the OCR text layer
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PUBLICATION_ELIGIBLE
+- Publication state: REFERENCE
+- HOLDs: ARCHIVE_HOLD, LOCATOR_HOLD
+- Supports: Veni, Veni Emmanuel is printed in five stanzas (Emmanuel, Rod of Jesse, true East, Key of David, Ruler and Lord) with the refrain 'Rejoice! rejoice! Emmanuel / Is born for thee, O Israel!'
+- Supports: Adoro te devote is printed in seven stanzas with a note that it was never in public use in the mediaeval Church but appended as a private devotion
+- Supports: Ecce tempus est vernale carries a note that it was published by Du Meril from a thirteenth-century manuscript and borrows one line from Fortunatus's Pange lingua
+- Supports: Caelos ascendit hodie is printed in six quatrains with Alleluia
+- Limits / caveats: Read as OCR text on pp. 119-125; the volume's own editorial notes on earlier publication of the translations were not collated, so no claim about Neale's publication history is supported by this source.
+- Limits / caveats: Page images were not checked: typography and punctuation claims remain under ARCHIVE_HOLD.
+
+## SRC-CRIT-AM-1861 — Hymns Ancient and Modern (Novello, 1861)
+
+- URL: https://archive.org/stream/hymnsancientmode00unse
+- Source role/type: Primary printed hymnal with tunes, read in the OCR text layer
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PUBLICATION_ELIGIBLE
+- Publication state: REFERENCE
+- HOLDs: LOCATOR_HOLD, ARCHIVE_HOLD
+- Supports: Hymn 42 'O come, all ye faithful' has four stanzas and the refrain 'O come, let us adore Him, Christ the Lord'
+- Supports: Hymn 42, stanza 2 carries the Nicene formula 'GOD of God, Light of Light ... Very God, Begotten, not created'
+- Supports: Hymn 43 'Hark! the herald-angels sing' is printed in three stanzas, far fewer than Wesley's ten
+- Supports: The Advent/Christmas section also prints 'O come, O come, Emmanuel', 'While shepherds watched', 'Lo! he comes in clouds descending' and 'Great God, what do I see and hear'
+- Limits / caveats: Locator is the hymn number; the printed page numbers were not captured, hence LOCATOR_HOLD.
+- Limits / caveats: The exact composition of the three stanzas of hymn 43 was not transcribed and must be re-read before it is described.
+- Limits / caveats: The refrain wording of 'O come, O come, Emmanuel' was read without full confidence; that point stays open.
+
+## SRC-CRIT-HYMNSFORGOD-CYCLE-V1 — The audited object: six posts and one long article of the @hymnsforgod Christmas cycle v1
+
+- URL: https://github.com/FedorMilovanov/video-channel-manager/tree/main/content/telegram/hymnsforgod/cycle-2027-01-christmas
+- Source role/type: The Russian publication candidate under review (another channel's release branch)
+- Evidence class: A1
+- Access state: FULL_OBJECT_VERIFIED
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: STORAGE_ONLY
+- Publication state: REFERENCE
+- HOLDs: PUBLICATION_HOLD
+- Supports: The six post files and the long article are byte-identical to the sha256 values recorded in the cycle manifest (all seven hashes recomputed and matched)
+- Supports: Each post carries history, literal_translation and word_notes fields in Russian, plus a telegram_html_text
+- Supports: The joy-to-the-world post prints 'поток благословений его' with a lowercase pronoun for God
+- Limits / caveats: This is the object of criticism, not evidence about the past: its own statements about 1739, 1818, 1846 and 1874 have no evidential force.
+- Limits / caveats: Stored for review only. Publication happens in the other channel under its own receipts; quotes here are kept to the minimum needed to identify the defect.
+
+## SRC-CRIT-STILLE-NACHT-DEWIKI — de.wikipedia, 'Stille Nacht, heilige Nacht' (sections Entstehung, Verbreitung, Frühe Drucke, Authentische Veranlassung)
+
+- URL: https://de.wikipedia.org/wiki/Stille_Nacht,_heilige_Nacht
+- Source role/type: Secondary reference article
+- Evidence class: C
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PUBLICATION_ELIGIBLE
+- Publication state: REFERENCE
+- HOLDs: EVIDENCE_HOLD
+- Supports: The first print is the 1833 Dresden leaflet 'Vier ächte Tyroler-Lieder' by A. R. Friese, followed by a songbook of the same title in 1840
+- Supports: The Dresden first print already uses the three-stanza form, built from stanzas 1, 6 and 2 of the six-stanza manuscript
+- Supports: Until 1854 the song was taken for a Tyrolean folk tune and was wrongly ascribed to Michael Haydn
+- Supports: Gruber wrote the 'Authentische Veranlassung' in 1854 after the Berlin court chapel asked Salzburg for a copy
+- Limits / caveats: A secondary encyclopedia, not a witness: every date and every stanza list needs the manuscript or the printed leaflet before it is quoted as established.
+- Limits / caveats: The article does not print the hymn text in the read chunks, so the German wording could not be collated from it.
+- Limits / caveats: It reports Gruber's part in the first performance as baritone; this is in conflict with the post's 'bass' and is not itself decisive.
+
+## SRC-CRIT-LES-ANGES-FRWIKI — fr.wikipedia, 'Les Anges dans nos campagnes' (Histoire, Un noël languedocien)
+
+- URL: https://fr.wikipedia.org/wiki/Les_Anges_dans_nos_campagnes
+- Source role/type: Secondary reference article
+- Evidence class: C
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PUBLICATION_ELIGIBLE
+- Publication state: REFERENCE
+- HOLDs: EVIDENCE_HOLD
+- Supports: The stanza as printed in the 1842 recension reads 'Et l'écho de nos montagnes / Redit ce chant mélodieux', with the Gloria refrain repeated
+- Supports: The modern text was published in 1842; the older layer is the 'Noël du Gloria in Excelsis' of père Roche, Marseille 1805, in twelve stanzas, reprinted in 1810, 1829, 1853 and 1877
+- Supports: Roche's first stanza reads 'J'entends, là sur ces collines', and an 1818 variant by Auguste Seguin at Montpellier reworks the first of six stanzas
+- Limits / caveats: A secondary encyclopedia quoting a songbook it does not reproduce: 'ce chant' must be collated against the 1842 Choix de cantiques before the post's 'leur chant' is declared a substitution rather than a variant.
+- Limits / caveats: The article does not date the English paraphrase or name a translator, so it supports nothing about Chadwick.
