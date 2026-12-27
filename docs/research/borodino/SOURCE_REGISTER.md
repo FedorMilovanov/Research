@@ -888,3 +888,18 @@ Only view 698 metadata is confirmed; views 699–701 remain untested. Bonnet rem
 ### W67 — Bonnet Gallica views 698–701 metadata complete (27.12.2026)
 
 Official BnF IIIF Image v3 `info.json` was retrieved individually for f698, f699, f700 and f701. All four report 1749 × 2481 px, max area 4,339,269, WebP/JPEG preferred, level2. This closes the metadata lookup only; it does **not** close visual collation. The image binaries remain unacquired through the current retrieval route. Do not resolve the French 5e/6e numeral from OCR alone. Bonnet remains BR-S291 (diary, not participant letter); no increment to the 50-letter target. RIGHTS_HOLD and PUBLICATION_HOLD remain. No purchase, merge or publication.
+
+
+## W68 — visual collation of Bonnet Gallica views f698–f701; 5me/6e resolved · 2026-12-27
+
+The BnF Gallica viewer was opened through an image-capable browser route. The four original page views f698, f699, f700 and f701 were individually rendered and visually inspected; their printed page numbers are 658, 659, 660 and 661 respectively. The scan was readable at viewer resolution; the disputed line on p.658 was additionally enlarged in a focused crop.
+
+**Resolution:** the original French print reads **«la 5me division passa»** (the digit is 5, with the printed ordinal abbreviation me), not 6e. Gallica's machine OCR for this page (estimated 82.8% recognition) misread the numeral as 6…; the Russian translation in Vasiliev reading «5-я дивизия» agrees with the printed original. The 5e/6e discrepancy is therefore **RESOLVED_BY_PAGE_IMAGE**; retain the diplomatic reading 5me when quoting the original rather than silently modernising it.
+
+The p.660 image also visibly confirms the diary's own report of 34 officers wounded, 7 killed and 36 men absent at the roll-call in Bonnet's company. These remain the diarist's reported figures with that stated scope; they are not whole-regiment totals or independently verified casualty statistics. Pages 659–661 were inspected for continuity of the four-page excerpt; this does not constitute a complete reading of the diary.
+
+**Access boundary:** the page scans were rendered and visually read in the Gallica viewer; no original binary file was downloaded into the project archive or retained as a new artifact. The French OCR remains a secondary aid, not the controlling witness for the corrected numeral.
+
+Bonnet remains BR-S291, a participant diary, not a participant letter; no increment to the 50-letter target. Only the four-page excerpt pp.658–661 has now been visually collated. The full journal pp.641–672 remains unread/uncollated. RIGHTS_HOLD and PUBLICATION_HOLD remain unchanged. No purchase, merge, Product write or publication.
+
+Next: continue the four French participant-letter page-image collations and the strict 50 fully-read participant-letter count; do not repeat Bonnet's resolved numeral check.
