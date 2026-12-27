@@ -33,6 +33,7 @@
 | XMAS-17 | Как A Christmas Carol участвовала в преобразовании викторианского семейного Рождества? | Dickens first edition; British Library; Waters; Storey | SOURCE_DISCOVERY / PARTIAL_SECONDARY_REVIEW | Прочитать Waters и Storey полностью; получить парламентский отчёт о детском труде; сверить первое издание и письма Диккенса |
 | XMAS-18 | Как частная рождественская открытка 1843 года стала массовой практикой? | V&A MSL/1987/3293; дневник Henry Cole; LOC | SOURCE_DISCOVERY / PARTIAL_OBJECT_VERIFICATION | Осмотреть обе стороны объекта; найти дневник и объявление Athenaeum; проверить почтовые тарифы и динамику рынка |
 | XMAS-19 | Как различались святки, колядование, христославление и ряженье в конкретных славянских регионах? | Полевые материалы Коми; Виноградова 1982; этнографические публикации; архивы | SOURCE_REVIEW / PARTIAL_FULL_TEXT_READ | Полностью прочитать Виноградову; проверить первичные публикации Шейна, Бессонова, Карского, Еленской и Косич; прочитать новые этнолингвистические статьи |
+| XMAS-20 | Как формировались Sinterklaas, Father Christmas и американский Santa Claus? | Utrecht University; LOC; English Heritage; Irving; Moore; Nast; Smithsonian; Coca-Cola archives | SOURCE_REVIEW / PARTIAL_PRIMARY_OBJECT_REVIEW | Проверить ранние жития Николая, голландские и английские источники, первые издания Irving/Moore, оригинал Harper's Weekly 03.01.1863 и рекламу 1930–1931 годов |
 
 ## D. Ближайший рабочий горизонт
 1. Сверить XMAS-01 с актуальным claim register и первоисточниковым изданием.
