@@ -16,9 +16,9 @@
 | Вид | У источников | У тезисов |
 |---|---|---|
 | `ARCHIVE_HOLD` | 17 | 29 |
-| `LOCATOR_HOLD` | 34 | 17 |
+| `LOCATOR_HOLD` | 36 | 17 |
 | `EVIDENCE_HOLD` | 5 | 12 |
-| `RIGHTS_HOLD` | 141 | 43 |
+| `RIGHTS_HOLD` | 144 | 43 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -134,8 +134,12 @@
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-OTM-001-HACC-JOY` — The Hymns and Carols of Christmas — Joy To The World (Original Version by Watts, 1719)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-OTM-001-HYMNARCH-ADESTE` — Hymnology Archive — Adeste Fideles (Stonyhurst College MS C vii 7, Cantus Diversi, 1751, pp. 181–183; Dom John Stephan, 1947)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-OTM-001-HYMNARY-JOY` — Hymnary.org — Joy to the World (Isaac Watts, Psalms of David Imitated, 1719, Psalm 98, Part 2)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-OTM-001-WATTS-1719-IA` — Isaac Watts, The Psalms of David Imitated in the Language of the New Testament (London: J. Clark, R. Ford, R. Cruttenden, 1719), p. 253 (Archive.org leaf n287)  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-PHOS-AZBYKA` — Азбука веры, статья «Свете Тихий» — церковнославянский текст, русский перевод, толкование  
   доступ: `PARTIAL_OBJECT`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-BASIL-DATE` — Новая католическая энциклопедия, статья «Basil, St.» — датировка трактата De Spiritu Sancto  
