@@ -15,10 +15,10 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 23 | 42 |
+| `ARCHIVE_HOLD` | 23 | 43 |
 | `LOCATOR_HOLD` | 35 | 25 |
 | `EVIDENCE_HOLD` | 6 | 20 |
-| `RIGHTS_HOLD` | 136 | 46 |
+| `RIGHTS_HOLD` | 137 | 48 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -100,6 +100,8 @@
 - `CLM-CRIT-004-HARK-WHITEFIELD-OMISSIONS` — Hark: «Уайтфилд опустил восьмой и десятый куплеты»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-NEALE-1851` — Veni Emmanuel: текст Нила 1851 года  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-SILENT-HOCHHEILIG` — Silent Night: «пресвятая пара» как перевод «hochheilige Paar»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-NL-LIEDERENBANK-OFFLINE` — Access state of the Dutch Song Database  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`

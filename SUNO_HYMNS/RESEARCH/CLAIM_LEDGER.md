@@ -1957,7 +1957,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 # CRIT-004 — рождественский цикл @hymnsforgod: тезисы разбора
 
-Карточка разбора: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md`; лист правок — Приложение A там же. Разбор не является одобрением: ни один гимн цикла не переводится в очередь на пение. Находки, снятые самим разбором (A9 в первой редакции, «бас против баритона», «конфликт 1846/1852»), — записаны в §4.7–4.11.
+Карточка разбора: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md`; лист правок — Приложение A там же. Разбор не является одобрением: ни один гимн цикла не переводится в очередь на пение. Находки, снятые самим разбором (A9 в первой редакции, «бас против баритона», «конфликт 1846/1852»), — записаны в §4.7–4.12.
 
 ### CLM-CRIT-004-POSTS-SHA — Объект разбора — именно релиз-кандидат, а не рабочая копия
 
@@ -2097,13 +2097,14 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-CRIT-004-SILENT-HOCHHEILIG — Silent Night: «пресвятая пара» как перевод «hochheilige Paar»
 
-**Claim:** Немецкое «hochheilig» — усилительное сложение («высоко-святая чета»); русское «пресвятая» — устойчивый эпитет Богородицы и Троицы, поэтому перевод переносит на Марию и Иосифа богородичный регистр и вводит в текст оттенок, которого в оригинале нет.
+**Claim:** Пост печатает «Nur das traute, hochheilige Paar» и переводит «пресвятая пара». Транскрипция Автографа VII (ок. 1860) у Общества «Тихой ночи» читает «Nur das traute heilige Paar» — без «hoch»; в печати и в обиходе ходит форма с «hochheilige».
 
-**Review state:** RESEARCH_OPEN · **Sources:** SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
-**Notes:** Это редакционное суждение, а не факт: решение о слове за владельцем.
-**Notes:** Безопасная замена: «святая, драгоценная чета» — сохраняет и «traute», и «hochheilig», не занимая богородичной лексики.
-**Notes:** В связке с альтернативой «Мария с Младенцем» (см. CLM-CRIT-004-SILENT-PAAR-ALTERNATIVE) это создаёт впечатление, что гимн допускает богородичное чтение.
-**HOLDs:** —
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-STILLENACHT-TEXTMUSIK, SRC-CRIT-STILLE-NACHT-DEWIKI, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
+**Notes:** Две вещи разного порядка. (1) Текстовая: пост не называет редакцию, а версии расходятся — «heilige» в Автографе VII против «hochheilige» в посте. Это тот же класс, что A4 у «Hark».
+**Notes:** (2) Лексическая: «hochheilig» буквально «высокосвященный», и «пресвятая» — допустимая передача; но по-русски «Пресвятая» — титул Богородицы, и словосочетание «пресвятая пара» тянет за собой этот титул, которого в немецком определении нет.
+**Notes:** Правка: назвать редакцию и заменить «пресвятая пара» на «святая чета» / «святая пара» — тогда русский не добавляет того, чего нет в источнике.
+**Notes:** Открытым остаётся, что читает автограф Мора (1820–1825): в транскрипции Общества он не приведён. Это адрес для следующей волны, а не основание для вердикта.
+**HOLDs:** ARCHIVE_HOLD
 
 ### CLM-CRIT-004-SILENT-PAAR-ALTERNATIVE — Silent Night: альтернативное чтение «Мария с Младенцем»
 
@@ -2376,3 +2377,22 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Notes:** Для статьи: пример того, как перевод теологизирует оригинал, — и предупреждение не приписывать эту формулу самому гимну.
 **Notes:** Класс: находка в защиту объекта; в лист правок не идёт.
 **HOLDs:** ARCHIVE_HOLD
+
+### CLM-CRIT-004-SILENT-URSCHRIFT-CHOIR — Silent Night: Urschrift 1818 — два солиста И хор
+
+**Claim:** По реестру Общества «Тихой ночи», Urschrift Грубера от 24 декабря 1818 г. написана «für zwei Solostimmen und Chor, mit Gitarrebegleitung» — два солиста, хор и гитара (автограф утрачен).
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-CRIT-STILLENACHT-TEXTMUSIK, SRC-CRIT-STILLENACHT-GESELLSCHAFT · **Level:** project
+**Notes:** Это усиливает W6: пост описывает только дуэт, но и заказ 1854 г., и сама Urschrift включают хор.
+**Notes:** Формулировка для поста без спора о премьере: «написано для двух солистов и хора с гитарой» — так у Общества.
+**Notes:** Оговорка: автограф утрачен, известен по описанию Общества и по литературе (Gassner 1968; Denkmäler der Musik in Salzburg, 1987).
+**HOLDs:** RIGHTS_HOLD
+
+### CLM-CRIT-004-SILENT-AUTOGRAPH-DATES — Silent Night: даты автографов в посте
+
+**Claim:** Пост: автограф Мора «около 1820–1825» (найден в 1995), автографы Грубера «несколько, в том числе около 1860». Реестр Общества даёт то же: Мор — «undatiert, vermutlich zwischen 1820 und 1825»; Автограф VII — «undatiert, vermutlich um 1860».
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-CRIT-STILLENACHT-TEXTMUSIK, SRC-CRIT-STILLENACHT-GESELLSCHAFT · **Level:** project
+**Notes:** Утверждение поста подтвердилось; правки не требует.
+**Notes:** Расхождение «1863 против 1995» в параллельном досье HYMH-004 относится к другому вопросу (датировка/заявка Автографа VII), а не к этим двум датам; путать нельзя.
+**HOLDs:** RIGHTS_HOLD

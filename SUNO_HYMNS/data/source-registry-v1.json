@@ -3608,6 +3608,31 @@
     "Marks are King's own collation of his fifty-two books; they are not a statement about the whole of hymnody.",
     "The term 'great four' does not occur in what I read."
    ]
+  },
+  {
+   "id": "SRC-CRIT-STILLENACHT-TEXTMUSIK",
+   "title": "Stille-Nacht-Gesellschaft, 'Texte & Noten' (stillenacht.at/text-und-musik)",
+   "url": "https://www.stillenacht.at/text-und-musik",
+   "type": "Educational page of the society that keeps the Stille-Nacht archive: transcription of Autograph VII and a register of the autographs",
+   "evidenceClass": "B1",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PERMISSION_REQUIRED",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Autograph VII (Hallein, um 1860; Salzburg Museum) reads: 'Stille Nacht! Heilige Nacht! / Alles schläft; einsam wacht / Nur das traute heilige Paar. / Holder Knab im lockigten Haar, / Schlafe in himmlischer Ruh!' — six stanzas",
+    "The register gives Gruber-Autograph I as the Urschrift of 24 December 1818, D major, 6/8, 'für zwei Solostimmen und Chor, mit Gitarrebegleitung' (lost)",
+    "Mohr's autograph is undated, probably 1820-1825, titled 'Weynachts Lied', six stanzas, Salzburg Museum; the 1995 Salzburg Museum facsimile is cited among the literature",
+    "Gruber-Autograph II (probably 1854) has five stanzas with the third missing; Autograph V (about 1845) has one stanza; Autograph IV (12 Dec 1836) is a full score"
+   ],
+   "limits": [
+    "A society page, not the manuscripts: the autographs were not read, only this transcription.",
+    "It reproduces the text of Autograph VII only; the reading of Mohr's autograph (in particular whether it has 'hochheilige') is not given here.",
+    "Protected text: quote the minimum."
+   ]
   }
  ]
 }

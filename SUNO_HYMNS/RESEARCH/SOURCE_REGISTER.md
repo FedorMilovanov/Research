@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 # CRIT-004 — источники рождественского цикла @hymnsforgod
 
-Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–5, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» и у страниц Hymnology Archive — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
+Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–6, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» и у страниц Hymnology Archive — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
 
 ## SRC-CRIT-WATTS-1719 — Isaac Watts, The Psalms of David, imitated in the language of the New Testament (1719)
 
@@ -2070,3 +2070,21 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Limits / caveats: I read the front matter, the introduction and the first-rank index; the individual hymn accounts and the second/third-rank indexes were not read.
 - Limits / caveats: Marks are King's own collation of his fifty-two books; they are not a statement about the whole of hymnody.
 - Limits / caveats: The term 'great four' does not occur in what I read.
+
+## SRC-CRIT-STILLENACHT-TEXTMUSIK — Stille-Nacht-Gesellschaft, 'Texte & Noten' (stillenacht.at/text-und-musik)
+
+- URL: https://www.stillenacht.at/text-und-musik
+- Source role/type: Educational page of the society that keeps the Stille-Nacht archive: transcription of Autograph VII and a register of the autographs
+- Evidence class: B1
+- Access state: FULL_OBJECT_VERIFIED
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PERMISSION_REQUIRED
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Autograph VII (Hallein, um 1860; Salzburg Museum) reads: 'Stille Nacht! Heilige Nacht! / Alles schläft; einsam wacht / Nur das traute heilige Paar. / Holder Knab im lockigten Haar, / Schlafe in himmlischer Ruh!' — six stanzas
+- Supports: The register gives Gruber-Autograph I as the Urschrift of 24 December 1818, D major, 6/8, 'für zwei Solostimmen und Chor, mit Gitarrebegleitung' (lost)
+- Supports: Mohr's autograph is undated, probably 1820-1825, titled 'Weynachts Lied', six stanzas, Salzburg Museum; the 1995 Salzburg Museum facsimile is cited among the literature
+- Supports: Gruber-Autograph II (probably 1854) has five stanzas with the third missing; Autograph V (about 1845) has one stanza; Autograph IV (12 Dec 1836) is a full score
+- Limits / caveats: A society page, not the manuscripts: the autographs were not read, only this transcription.
+- Limits / caveats: It reproduces the text of Autograph VII only; the reading of Mohr's autograph (in particular whether it has 'hochheilige') is not given here.
+- Limits / caveats: Protected text: quote the minimum.
