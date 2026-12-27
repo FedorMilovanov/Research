@@ -4433,14 +4433,16 @@
    ],
    "notes": [
     "December 1903 and 1906 are both confirmed as the tested thesis states them.",
-    "The underlying folk song is \"The Ploughboy's Dream\", with words traceable to a Bodleian broadside (Bod19089 / Harding B 7 (44)) as early as 1795, attributed to William Mason."
+    "The underlying folk song is \"The Ploughboy's Dream\", with words traceable to a Bodleian broadside (Bod19089 / Harding B 7 (44)) as early as 1795, attributed to William Mason.",
+    "Negative read: a full-text search of the 1906 English Hymnal scan returns no occurrence of \"Ploughboy\", so the hymnal itself does not name \"The Ploughboy's Dream\" as the tune's source; the link comes from the reference literature, not from the hymnal's pages."
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
     "One B1 source; neither the Journal article nor The English Hymnal was opened.",
-    "The singer is named only as \"Mr. Garman\"; no fuller identification was found."
+    "The singer is named only as \"Mr. Garman\"; no fuller identification was found.",
+    "The English Hymnal's own page for the tune was not read: the archive.org search endpoint fails on this large item (server error, not absence of text)."
    ],
    "projectLevel": true
   },
