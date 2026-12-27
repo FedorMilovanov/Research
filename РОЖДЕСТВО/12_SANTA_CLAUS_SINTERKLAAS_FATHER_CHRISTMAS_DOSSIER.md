@@ -34,7 +34,7 @@
 
 Father Christmas нельзя считать простым английским переводом Sinterklaas. Английский персонифицированный образ Рождества имеет собственную историю и связан с представлениями о праздничном изобилии, гостеприимстве, пире и общественном веселье. В XIX веке этот персонаж постепенно сближался с образом детского дарителя подарков.
 
-English Heritage в своём историческом обзоре описывает сосуществование и постепенное сближение Father Christmas и Saint Nicholas/Sinterklaas. Для полноценной статьи необходимо проверить ранние английские изображения и тексты, включая аллегорические и театральные материалы XVII века, а затем проследить викторианскую трансформацию. Не приписывать Father Christmas все свойства Санты без конкретного источника.
+English Heritage в своём историческом обзоре описывает сосуществование и постепенное сближение Father Christmas и Saint Nicholas/Sinterklaas. Дополнительный ранний печатный свидетель — Josiah King, *The Examination and Tryal of Old Father Christmas* (London, 1686): титульная страница и фронтиспис воспроизведены в статье Stephen W. Nissenbaum для American Antiquarian Society. Это визуальный первичный объект, пока доступный здесь через репродукцию; полный текст памфлета ещё нужно прочитать. Для полноценной статьи необходимо проверить ранние английские изображения и тексты, включая аллегорические и театральные материалы XVII века, а затем проследить викторианскую трансформацию. Не приписывать Father Christmas все свойства Санты без конкретного источника.
 
 ## 4. Американская трансформация: Нью-Йорк и печатная культура
 
@@ -46,11 +46,19 @@ English Heritage в своём историческом обзоре описы�
 
 Библиотека Конгресса фиксирует печатные материалы, позволяющие проследить развитие американского Santa Claus. В издании *The Book of Saint Nicholas* (Нью-Йорк, 1836; перевод с нидерландского) святой уже описывается как весёлый, упитанный персонаж, который ночью едет по улицам, поднимается по дымоходам и оставляет подарки детям. Важно, что это печатная литературная версия, а не независимое свидетельство о средневековом культе.
 
-Клемент Кларк Мур, «A Visit from St. Nicholas» (обычно «’Twas the Night Before Christmas»), опубликованная в 1823 году, закрепила важные элементы поэтического образа: ночное посещение, сани, олени и узнаваемый характер дарителя. Для окончательной редакции требуется сверить оригинальную публикацию 1823 года, последующие редакции и атрибуцию текста.
+### Более ранний печатный свидетель: *Old Santeclaus* (1821)
+
+Representative Poetry Online при University of Toronto Libraries фиксирует *Old Santeclaus* в ежегоднике William Gilley, *New-Year's Present to the Little Ones from Five to Twelve* (1821). Текст уже содержит оленей, движение над крышами и дымоходами, рождественский вечер, чулки и подарки детям. Это важное свидетельство до знаменитой поэмы 1823 года: ряд мотивов, часто связываемых исключительно с Moore, существовал в печати к 1821 году.
+
+**Оговорка об авторстве:** RPO приводит Clement Clarke Moore как автора, но отдельно указывает на аргументацию Don Foster, *Author Unknown: On the Trial of Anonymous* (2000), pp. 221–275. Первоначальная публикация была анонимной; авторство Moore нельзя подавать как бесспорное без разбора этой атрибуции.
+
+Источник: https://rpo.library.utoronto.ca/content/old-santeclaus
+
+Клемент Кларк Мур традиционно считается автором «A Visit from St. Nicholas» (обычно «’Twas the Night Before Christmas»), впервые напечатанной анонимно в *Troy Sentinel* 23 декабря 1823 года. Поэма закрепила важные элементы литературного образа: ночное посещение, сани, олени и узнаваемый характер дарителя. Для окончательной редакции требуется сверить оригинальную публикацию 1823 года, последующие редакции и историю атрибуции текста.
 
 ### Thomas Nast
 
-Иллюстрация Томаса Наста «Santa Claus in Camp», опубликованная в *Harper’s Weekly* 3 января 1863 года, показывает Санту в контексте Гражданской войны США. Библиотека Университета штата Огайо хранит тематическую коллекцию работ Наста; Smithsonian Magazine объясняет, как художник использовал Санту для рождественских и политических образов. Наст не «создал Санту из ничего»: он развивал уже существовавший литературный и фольклорный образ и в течение десятилетий менял его визуальные черты.
+Иллюстрация Томаса Наста «Santa Claus in Camp» опубликована в *Harper’s Weekly* 3 января 1863 года (Vol. VII, no. 314, p. 1; Met object 29.88.4(7)). Каталог Метрополитен-музея фиксирует дату, издателя, технику и музейный номер. Библиотека Конгресса также каталогизирует изображение как иллюстрацию к *Harper’s Weekly*, vol. 7 (1863 Jan. 3), p. 1, call number Illus. in AP2.H32 1863 (Case Y). Наст не «создал Санту из ничего»: его изображение соединяло уже существовавшие европейские традиции Николая и немецкие народные образы эльфов. Точнее говорить о формировании узнаваемой американской визуальной версии.
 
 ## 5. Coca-Cola: стандартизация, а не изобретение
 
@@ -68,9 +76,11 @@ English Heritage в своём историческом обзоре описы�
 | Средневековье | Жития и легенды на разных языках | Распространение и адаптация сюжетов о святом | Непрерывную прямую линию к современному Санте |
 | Раннее Новое время | Нидерландский Sinterklaas; Ян Стен, ок. 1667 | Существование локальных семейных практик и визуальных образов | Полную однородность нидерландских обычаев |
 | 1809/1812 | Washington Irving, *A History of New York* | Американскую литературную переработку голландского прошлого | Документальную достоверность всех деталей псевдоисторического повествования |
-| 1823 | Moore, «A Visit from St. Nicholas» | Влияние поэзии на литературный образ | Единственное происхождение всех элементов образа |
+| 1686 | Josiah King, *The Examination and Tryal of Old Father Christmas* | Ранний печатный образ персонифицированного Father Christmas | Полную историю персонажа до 1686 года |
+| 1821 | *Old Santeclaus*, annual edited/published by William Gilley; anonymous print, Moore attribution disputed | Reindeer, chimney-tops, Christmas Eve, stockings and gift-giving in print before 1823 | Uncontested Moore authorship |
+| 1823 | «A Visit from St. Nicholas», first published anonymously in *Troy Sentinel* | A major poetic consolidation of the sleigh/reindeer/night-visit motif | Sole origin of all Santa elements or uncontested authorship history |
 | 1836 | *The Book of Saint Nicholas* | Печатную англоязычную форму Санты с ночными подарками и дымоходом | То, что эти детали существовали в таком виде в Средневековье |
-| 1863 | Thomas Nast, *Harper’s Weekly* | Важный этап визуального оформления американского Санты | Что Наст был первым художником, изображавшим Санту |
+| 1863 | Thomas Nast, *Harper’s Weekly*, 3 January, vol. VII, no. 314, p. 1; Met 29.88.4(7) | Precisely catalogued Civil War-era visual witness | That Nast invented the entire gift-giver tradition |
 | 1930 | Fred Mizen, реклама Coca-Cola | Санта уже присутствует в рекламе бренда до Sundblom | Что Coca-Cola создала традицию |
 | 1931–1964 | Haddon Sundblom | Длительную кампанию по закреплению узнаваемого рекламного образа | Изобретение красного костюма или самого Санты |
 
@@ -94,6 +104,10 @@ English Heritage в своём историческом обзоре описы�
 - The Coca-Cola Company, “Haddon Sundblom and the Coca-Cola Santas.” Страница прочитана; корпоративный источник по рекламной кампании 1920–1960-х годов. https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas.html
 - Smithsonian National Museum of American History, “How Santa brought Coca-Cola in from the cold.” Поисковый материал изучен; полная страница не открылась в этом проходе. https://www.americanhistory.si.edu/explore/stories/how-santa-brought-coca-cola-cold
 - Ohio State University Libraries, “Santa Claus” and Thomas Nast portfolio. Страница коллекции обнаружена; требуется подробная проверка каталожных записей и изображений. https://library.osu.edu/thomas-nast/santa-claus
+- Metropolitan Museum of Art, Thomas Nast, *Santa Claus in Camp*, 3 January 1863, object 29.88.4(7), public domain: https://www.metmuseum.org/art/collection/search/429261
+- Library of Congress, *Santa Claus in camp*, 1863, call number Illus. in AP2.H32 1863 (Case Y): https://www.loc.gov/pictures/item/99400321/
+- University of Toronto Libraries, Representative Poetry Online, *Old Santeclaus* (1821; anonymous print and attribution caveat): https://rpo.library.utoronto.ca/content/old-santeclaus
+- American Antiquarian Society, Nissenbaum paper reproducing Josiah King's *The Examination and Tryal of Old Father Christmas* (1686): https://americanantiquarian.org/proceedings/44539478.pdf#page=17
 - Smithsonian Magazine, “A Civil War Cartoonist Created the Modern Image of Santa Claus as Union Propaganda.” Поисковый материал изучен; вторичный источник. https://www.smithsonianmag.com/history/civil-war-cartoonist-created-modern-image-santa-claus-union-propaganda-180971074/
 
 ### Access / locator / rights / publication
