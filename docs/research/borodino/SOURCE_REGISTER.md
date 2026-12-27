@@ -883,3 +883,8 @@ The diary remains a diary, not a letter; no increment to the 50 fully-read parti
 Official BnF IIIF documentation was located and the exact info.json for Gallica view 698 (ark:/12148/bpt6k1153662/f698) was retrieved. It reports 1749 × 2481 px and preferred formats WebP/JPEG. The corresponding official IIIF Image v3 URL pattern for a full-page image is recorded in SELF_PLAN. The image binary itself could not be retrieved through the current fetch/download interfaces; legacy Gallica highres was bot-blocked and the official precomputed image request returned empty content. Therefore no visual inspection has occurred; do not resolve the French 5e/6e numeral from OCR alone.
 
 Only view 698 metadata is confirmed; views 699–701 remain untested. Bonnet remains BR-S291, a diary, not a letter; no BR-S ID or fully-read participant-letter count increment. RIGHTS_HOLD and PUBLICATION_HOLD remain. No purchase, merge, or publication.
+
+
+### W67 — Bonnet Gallica views 698–701 metadata complete (27.12.2026)
+
+Official BnF IIIF Image v3 `info.json` was retrieved individually for f698, f699, f700 and f701. All four report 1749 × 2481 px, max area 4,339,269, WebP/JPEG preferred, level2. This closes the metadata lookup only; it does **not** close visual collation. The image binaries remain unacquired through the current retrieval route. Do not resolve the French 5e/6e numeral from OCR alone. Bonnet remains BR-S291 (diary, not participant letter); no increment to the 50-letter target. RIGHTS_HOLD and PUBLICATION_HOLD remain. No purchase, merge or publication.
