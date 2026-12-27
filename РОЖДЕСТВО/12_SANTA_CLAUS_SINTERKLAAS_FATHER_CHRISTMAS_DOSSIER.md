@@ -99,6 +99,22 @@ Representative Poetry Online при University of Toronto Libraries фиксир
 | 1930 | Fred Mizen, реклама Coca-Cola | Санта уже присутствует в рекламе бренда до Sundblom | Что Coca-Cola создала традицию |
 | 1931–1964 | Haddon Sundblom | Длительную кампанию по закреплению узнаваемого рекламного образа | Изобретение красного костюма или самого Санты |
 
+## 6A. Claim-level evidence ledger (working, not quote-safe)
+
+| Claim | Best located witness | Source class | Access state | Locator state | Publication state |
+| --- | --- | --- | --- | --- | --- |
+| The earliest known narrative source about Nicholas of Myra is *Praxis de stratelatis*, attested no later than 580 | U. H. Eriksen, *PNA* 35, pp. 114–118, with reference to Eustratios and Anrich | B1 (scholarly analysis) | PARTIAL_OBJECT | EXACT_LOCATOR_VERIFIED | BLOCKED |
+| The three-daughters gift story appears in *Vita per Michaëlem*, early ninth century | Eriksen, *PNA* 35, p. 114–115, citing Anrich I, 111–139 | B1 (scholarly analysis) | PARTIAL_OBJECT | EXACT_LOCATOR_VERIFIED | BLOCKED |
+| Nicholas of Myra and Nicholas of Sion were conflated in later tradition | Eriksen, *PNA* 35, pp. 114, 118; *Vita Compilata* ca. 900 | B1 (scholarly analysis) | PARTIAL_OBJECT | EXACT_LOCATOR_VERIFIED | BLOCKED |
+| The exact name Father Christmas appears in seventeenth-century print; King’s title is dated 1658 | LOC Folklife Today, Stephen Winick; digitized King edition title page | A2 (institutional publication / primary-text reproduction) | PARTIAL_OBJECT | COARSE_LOCATOR_ONLY | BLOCKED |
+| *Old Santeclaus* was printed in 1821; text includes reindeer, chimneys, Christmas Eve and stockings | RPO, University of Toronto Libraries, original text transcript | A2 (institutional primary-text publication) | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | BLOCKED |
+| *A Visit from St. Nicholas* first appeared anonymously in 1823 | RPO, University of Toronto Libraries, poem record and transcript | A2 (institutional primary-text publication) | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | BLOCKED |
+| Livingston is a proposed author of the 1823 poem; Moore is the traditional attribution | Don Foster argument as summarized by RPO; attribution remains contested | B1 (secondary argument) | PARTIAL_OBJECT | COARSE_LOCATOR_ONLY | BLOCKED |
+| Nast’s *Santa Claus in Camp* appeared in *Harper’s Weekly*, 3 January 1863, p. 1 | LOC catalogue; Met object 29.88.4(7) | A2 (institutional object records) | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | BLOCKED |
+| Jonson’s *Christmas, His Masque* has conflicting dating evidence; folio 1616, Folger manuscript 1615, probable season Dec. 1616/Jan. 1617 | Cambridge Works of Ben Jonson, Martin Butler chronology essay | B1 (scholarly analysis) | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | BLOCKED |
+
+**Policy note:** source class, access, locator and publication are independent dimensions. A2 does not automatically make a historical interpretation quote-safe; B1 cannot be the sole support for a disputed quote-safe claim. This ledger records the best current locator and the remaining hold, not an approval to publish.
+
 ## 7. Что нельзя утверждать без дальнейшей проверки
 
 1. «Санта-Клаус — это просто Николай Мирликийский под другим именем».
