@@ -1007,3 +1007,18 @@ Official documentation: https://api.bnf.fr/fr/acceder-aux-images-et-aux-manifest
 Bounded result: page 698 metadata is confirmed; pages 699–701 have not yet been individually queried through info.json. Do not infer their dimensions or image retrieval success from page 698. The original scan remains IMAGE_COLLATION_PENDING. The French OCR 5e/6e numeral discrepancy remains unresolved. No source count change, no participant-letter count increment (Bonnet is a diary), no rights/publication HOLD release, no purchase, no merge.
 
 Next: retrieve image binaries for views 698–701 through an ordinary browser or another permitted image-capable route; inspect the full page images at readable resolution; record page-by-page findings and uncertainty before editing the transcription.
+
+
+## W67 — BnF IIIF metadata verified for all four Bonnet views · 2026-12-27
+
+A second official BnF IIIF Image v3 metadata pass successfully queried views 699, 700 and 701 individually. All three return the same declared image service geometry as view 698: 1749 × 2481 px, max area 4,339,269, preferred formats WebP/JPEG, profile level2. Therefore metadata is now confirmed for all four requested views (f698–f701), not inferred from one page.
+
+Exact metadata endpoints:
+- https://openapi.bnf.fr/image/iiif/gallica/1.0.0/image/v3/ark:/12148/bpt6k1153662/f698/info.json
+- https://openapi.bnf.fr/image/iiif/gallica/1.0.0/image/v3/ark:/12148/bpt6k1153662/f699/info.json
+- https://openapi.bnf.fr/image/iiif/gallica/1.0.0/image/v3/ark:/12148/bpt6k1153662/f700/info.json
+- https://openapi.bnf.fr/image/iiif/gallica/1.0.0/image/v3/ark:/12148/bpt6k1153662/f701/info.json
+
+This confirms the official image services exist at metadata level; it does not mean the page-image binaries have been retrieved or visually inspected. The 5e/6e numeral discrepancy remains open and the source remains IMAGE_COLLATION_PENDING. No participant-letter count change (Bonnet is a diary), no source count increment, no rights/publication HOLD release, no purchase, merge or publication.
+
+Next: retrieve and visually inspect the full-page binaries for f698–f701 through an image-capable route; if automated binary access remains blocked, use the public Gallica viewer/manual browser route and preserve page-by-page visual evidence.
