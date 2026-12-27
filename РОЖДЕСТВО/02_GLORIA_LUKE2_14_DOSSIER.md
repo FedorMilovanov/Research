@@ -18,7 +18,7 @@
 - Греческий текст славословия в издании Од (Rahlfs–Hanhart) — прочитан.
 - Греческий богослужебный текст — прочитан.
 - Coogan 2019, раздел о рукописной традиции Од — прочитан.
-- «Апостольские постановления» VII.47 — английский перевод ANF был прочитан в PHOS-003; в этой волне найден и проверен греческий текст по цифровой транскрипции из Funk 1905, I:454–456. Это греческий текст сирийского по происхождению церковного устава, а не сирийскоязычный рукописный свидетель; критический аппарат Funk и печатный скан ещё не сличены.
+- «Апостольские постановления» VII.47 — английский перевод ANF был прочитан в PHOS-003; в этой волне найден и проверен греческий текст по цифровой транскрипции из Funk 1905, I:454–456. Это греческий текст сирийского по происхождению церковного устава, а не сирийскоязычный рукописный свидетель. Его ранняя версия направлена к Отцу и обращается к Нему через «великого первосвященника»; в ней отсутствуют некоторые формулы позднейшего византийского текста, включая явное упоминание Святого Духа. Критический аппарат Funk и печатный скан ещё не сличены.
 - Codex Alexandrinus, British Library Royal MS 1 D VII — каталог прямо перечисляет на ff. 44r–48v четырнадцать Од, последняя — `Ὕμνος Ἑωθινὸς` (Gloria). Это каталожное описание, а не просмотр рукописи по листам; доступ к оригиналу ограничен.
 - Rahlfs–Hanhart, Odes 14 — печатный греческий текст прочитан ранее; аппарат критического издания не прочитан.
 - Coogan 2019, §§16.1–16.2 — прочитаны в исходном PHOS-003; издание Од опирается на шесть рукописей и в основном следует A, но это не заменяет факсимиле.
@@ -57,6 +57,20 @@
 При сопоставлении греческих текстов обнаруживается небольшое, но важное различие. В критическом тексте Евангелия от Луки читается εὐδοκίας, тогда как богослужебная форма Gloria содержит εὐδοκία. Это разные падежные формы одного слова, и переводчик должен учитывать, какой именно текст он передаёт.
 
 История этого гимна напоминает, что христианская литургия не только сохраняла библейские слова, но и развивала их в молитвенное исповедание. При этом точность требует различать евангельский стих, древнюю рукописную традицию и позднейшую богослужебную редакцию.
+
+## Источники и состояние чтения
+
+- *Apostolic Constitutions* VII.47, Greek text in F. X. Funk, *Didascalia et Constitutiones Apostolorum*, vol. I (Paderborn, 1905), pp. 454–456. Digital transcription of the Greek text with OCR corrections: https://sophiascriptura.com/p/constitutiones-apostolorum/7-47-1. The site's English translation is machine-generated; it is not used as a substitute for the Greek. A digitized scan record for Funk's 1905 edition is available through Princeton Theological Seminary's Theological Commons: https://commons.ptsem.edu/id/didascaliaetcons00funk.
+- British Library, Codex Alexandrinus, Royal MS 1 D VII, record 040-002353448; Odes ff. 44r–48v, including the final Ὕμνος Ἑωθινὸς: https://searcharchives.bl.uk/catalog/040-002353448.
+- Vlastimil Dufka, “The Hymn Gloria and Its Place in the Celebration of the Eucharist,” *Religions* 15(1), 95 (11 January 2024), especially §§3.1–3.3: https://doi.org/10.3390/rel15010095.
+- Coogan 2019, Oxford Research Archive, *The Odes*, §§16.1–16.2 — read in the underlying PHOS-003 dossier; link and full bibliographic details remain in its source registry.
+- Rahlfs–Hanhart, *Septuaginta*, Odes 14 (2006) — printed text read in PHOS-003; critical apparatus not read.
+- *Apostolic Constitutions* VII.47 in ANF 7 — English translation read in PHOS-003; now compared with the Greek text in Funk's edition.
+
+**Access:** PARTIAL_OBJECT. Greek text of Funk VII.47.1–3 read in a digital transcription; the 1905 scan and apparatus not yet collated. Codex Alexandrinus is CATALOG_CHECKED only, not page-by-page inspected.
+**Locator:** EXACT_LOCATOR_VERIFIED for Funk I:454–456 and BL catalogue record; COARSE_LOCATOR_ONLY for manuscript image inspection.
+**Rights:** RIGHTS_UNKNOWN for facsimile reproduction; the digitized catalogue and text transcriptions do not automatically grant image rights.
+**Publication:** BLOCKED. The note remains a research dossier and does not change PHOS-003's owner-controlled state.
 
 ## Следующая проверка
 1. Найти и прочитать аппарат Rahlfs–Hanhart для соответствующих мест Од.
