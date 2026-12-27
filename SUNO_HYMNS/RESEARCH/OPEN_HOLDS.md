@@ -1,6 +1,6 @@
 # OPEN_HOLDS — открытые HOLD-ы реестров SUNO_HYMNS
 
-Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-11-15. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
+Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-12-27. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
 
 Смысл сводки: HOLD — это обещание, которое ещё не исполнено. Список ниже — перечень того, что в текстах рубрики **нельзя** выдавать за проверенное.
 
@@ -16,9 +16,9 @@
 | Вид | У источников | У тезисов |
 |---|---|---|
 | `ARCHIVE_HOLD` | 17 | 29 |
-| `LOCATOR_HOLD` | 31 | 15 |
-| `EVIDENCE_HOLD` | 4 | 11 |
-| `RIGHTS_HOLD` | 133 | 43 |
+| `LOCATOR_HOLD` | 33 | 18 |
+| `EVIDENCE_HOLD` | 5 | 14 |
+| `RIGHTS_HOLD` | 136 | 43 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -128,6 +128,10 @@
 
 - `SRC-HB-1938-PRINT` — Psalmen en Gezangen voor den Eeredienst (Hervormde Bundel, 1938) — printed object  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-HYMH004-BEATTIE-CAROLS` — Simon Beattie, catalogue "Christmas carols", item 01: Whitefield, Hymns for Social Worship (London: William Strahan, 1753)  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-HYMH004-UNESCO-BEWERBUNG` — Bewerbungsformular für die Eintragung in die nationale Liste des immateriellen Kulturerbes, element "Stille Nacht! - das Lied zur Weihnacht" (file 430.doc)  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-AZBYKA` — Азбука веры, статья «Свете Тихий» — церковнославянский текст, русский перевод, толкование  
@@ -199,6 +203,12 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-DUTCH-004-TEXT` — DUTCH-004 source text and title  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-HYMH004-AF-02` — Adeste fideles: what "Cantus Diversi 1751" is  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-HYMH004-HK-03` — Hark! The Herald Angels Sing: pagination of the 1753 first issue  
+  статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
+- `CLM-HYMH004-SN-02` — Silent Night: Gruber-Autograph VII  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-CLEM-NEXT-READING-2` — Следующее чтение: список уточнён до семи позиций с точными локаторами  
   статус: `RESEARCH_OPEN`
 - `CLM-PHOS-CLEM-PAPYRUS-SEARCH` — Папирусный свидетель гимна: прямой поиск  
@@ -228,6 +238,8 @@
 
 - `SRC-HB-1938-PRINT` — Psalmen en Gezangen voor den Eeredienst (Hervormde Bundel, 1938) — printed object  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-HYMH004-SALZBURGERLAND-VERBREITUNG` — SalzburgerLand (SalzburgerLand Tourismus), "Verbreitung" — page on the spread of "Stille Nacht"  
+  доступ: `LINK_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-AUG372` — Проповедь 372 «На Рождество Господне», приписываемая Августину, — цитата шестой строфы с именем Амвросия  
@@ -254,6 +266,12 @@
 - `CLM-HEERLIJCKHEYD-RECEPTION` — Transmission of 'Heerlijckheyds Loff' and the 1938 trap  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-HERT-II-DATE-1674` — Date of II. Hert-sterckte in Jehova  
+  статус: `EVIDENCE_HOLD`
+- `CLM-HYMH004-HK-03` — Hark! The Herald Angels Sing: pagination of the 1753 first issue  
+  статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
+- `CLM-HYMH004-SN-04` — Silent Night: the first print  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-HYMH004-SN-06` — Silent Night: which print is the first TEXT-only print  
   статус: `EVIDENCE_HOLD`
 - `CLM-REES-MEDITATIEN-1674` — The four-poem Rees group and the 1674 pamphlet  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`

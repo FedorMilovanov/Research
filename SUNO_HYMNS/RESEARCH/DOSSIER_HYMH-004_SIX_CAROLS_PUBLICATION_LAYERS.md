@@ -1,0 +1,246 @@
+# HYMH-004 — Шесть рождественских гимнов: рукопись / текстовый принт / нотный принт
+
+**Карточка:** HYMH-004 (направление `HYMH-`, история гимнографии после древности).
+**Номер не выдуман:** в плане `GLOBAL_AUDIT_AND_HYMNS_DEPARTMENT_PLAN_2026-10-28.md` § 4.2 за HYMH-001 (Женевская Псалтирь), HYMH-002 (нидерландский лейн) и HYMH-003 (разведка русского евангельского пения) закреплены другие темы; ни одной из этих карточек в `SUNO_HYMNS/RESEARCH/` и в реестрах нет — `grep HYMH` по репозиторию до этой волны давал только строку плана. HYMH-004 — первая свободная карточка и первая открытая.
+**Дата волны:** 2026-12-27. **Ветка:** `arena/e4e86950-research`. **Писатель:** один (эта волна).
+**Границы:** только публикационная история текста и мелодии по слоям. Музыкальная сторона «Angels» (GLORIA/IRIS) и «Joy» (ANTIOCH/COMFORT, Мейсон 1836) — лейн `MUS-`, здесь не разбирается и не оспаривается.
+
+---
+
+## 1. Кейс / объект
+
+Шесть рождественских гимнов англо-(немецко-)язычного протестантского и католического обихода, у каждого из которых публикационная история регулярно описывается сплющенно: «написан в N году, опубликован в M году». Сплющивание скрывает три разных события, которые обязаны оставаться раздельными:
+
+1. **рукопись** (автограф или список) — существует, но не опубликована;
+2. **текстовый принт** — текст издан без нот;
+3. **нотный принт** — текст и мелодия изданы вместе.
+
+У пяти из шести гимнов эти три слоя не совпадают по году, а у «Silent Night» и «O Little Town» порядок слоёв обратный привычному (нотный принт раньше текстового в одном случае и позже в другом).
+
+| Гимн | Рукопись | Текстовый принт | Нотный принт |
+|---|---|---|---|
+| Silent Night (Stille Nacht, GWV 145) | автограф Мора ок. 1820–1825, Зальцбург; автографы Грубера I–VII (I, III, VI утрачены) | 1838, *Katholisches Gesang- und Gebetbuch* (Лейпциг), без атрибуции (B1) | A. R. Friese, Дрезден [1833] — первопечать, без имён создателей (B1/A3) |
+| Adeste Fideles | Уэйд, списки 1746–1767; ключевой — Stonyhurst MS C vii 7 (1751), pp. 181–183 | *The Evening Office of the Church* (1760), четыре строфы | Webbe, *An Essay on the Church Plain Chant*, Part Second (Лондон: Coghlan, 1782) |
+| Hark! The Herald Angels Sing | авторского автографа в цепочке нет (печатный гимн Уэсли) | *Hymns and Sacred Poems* (1739); Уайтфилд (1753); Мадан (1760); приложение к Tate & Brady (1782) | *A Collection of Hymns and Sacred Poems* (Дублин, 1749) с напевом SALISBURY |
+| O Little Town of Bethlehem | недатированная рукопись в архиве Holy Trinity, Филадельфия | *Sunday School Service and Hymn Book* (диоцез Огайо; NY: Dutton, 1870) | *The Church Porch* (NY: Dutton, 1874): текст + ST. LOUIS Реднера |
+| Angels We Have Heard on High (текст) | не заявлена | франц.: *Noëls français et provençaux* (Марсель: Mossy, 1805), только текст; англ.: *Holy Family Hymns* (1860), *Crown of Jesus* (1862) | вне этого лейна (`MUS-`) |
+| Joy to the World (текст) | не заявлена | Watts, *The Psalms of David Imitated* (1719), парафраз Пс 98:4–9 | вне этого лейна (`MUS-`) |
+
+---
+
+## 2. Проверяемый вопрос
+
+Проверяются шесть наборов тезисов, полученных как задание (далее «проверяемый тезис»). Для каждого тезиса вопрос один: **подтверждается ли он прочитанным источником, и в какой именно формулировке**. Отдельно проверяется, не путает ли тезис слои (рукопись / текст / ноты) и не приписывает ли принту то, что относится к позднейшему запросу или к позднейшей редакции.
+
+Проверяемые тезисы в исходной формулировке:
+
+1. **Silent Night.** Два разных автографа (Мор ок. 1820–1825, найден 1995; Gruber Autograph VII ок. 1860, Salzburg Museum; шифры); первый принт Friese ок. 1833 без создателей, атрибуция Гайдну, запрос 1854 в Берлин; UNESCO 2011, ID 275 — национальный перечень Австрии, процитировать формулировку.
+2. **Adeste.** Рукописи Уэйда 1749–1767; Cantus Diversi 1751 = Stonyhurst MS C vii 7 (рукопись, подтверждение по каталогу/ESTC); первый печатный текст — Evening Office 1760; первая музыка — Webbe 1782/1792; слои Оукли ок. 1841 → печать 1846 → Murray 1852 → Baker HA&M 1861.
+3. **Hark.** Уайтфилд 1753 (*Hymns for Social Worship*, с. 24–25) изменил **только** начальное двустишие и опустил куплеты 8, 10 (каталог Бити первого издания); Мадан 1760; приложение 1782 к Tate & Brady; «Great Four» — Кинг 1885 (51/52), термин через Breed 1903.
+4. **O Little Town.** Брукс, конец 1868, после Вифлеема 24.12.1865, для богослужения 27.12.1868; ST LOUIS напечатана 1874 (*Church Porch*); FOREST GREEN собрана дек. 1903, English Hymnal 1906.
+5. **Angels (только текст).** Французский текст 1805 (Roche, только текст); Чедвик *Holy Family Hymns* 1860; ред. *Crown of Jesus* 1862.
+6. **Joy (только текст).** Уоттс 1719, парафраз Пс 98, ч. 2, ст. 4–9.
+
+**Критерий успеха волны:** по каждому тезису либо назван прочитанный источник с точным локатором, либо поставлен типизированный HOLD с точным маршрутом; ни один тезис не остаётся «вероятно верным» без пометки.
+
+---
+
+## 3. Первичные источники и локаторы
+
+Ниже — только то, что **действительно прочитано** в этой волне. Класс источника по корневой политике: `A3` — официальный институциональный документ организации-держателя элемента; `B1` — качественная вторичная опора; `C` — поисковая зацепка, не quote-safe. Ни один спорный тезис не опирается на B1 в одиночку: там, где B1 единственный, стоит `LOCATOR_HOLD` или `EVIDENCE_HOLD` и это сказано в § 7.
+
+### 3.1 Silent Night
+
+- **SRC-HYMH004-STILLENACHT-TEXTMUSIK** (A3) — `https://www.stillenacht.at/text-und-musik`, раздел «"Stille Nacht!"-Fassungen aus der Hand der Schöpfer (Autographen)». Прочитано целиком. Дословно: «**Mohr-Autograph** Undatiert, vermutlich zwischen 1820 und 1825 entstanden; unter dem Titel: "Weynachts Lied", D-Dur, 6/8-Takt, für zwei Singstimmen, mit Gitarrebegleitung; sechs Strophen; Salzburg Museum, Stadt Salzburg»; «**Gruber-Autograph VII** Undatiert, vermutlich um 1860; unter dem Titel: "Kirchenlied / auf die / heilige Christnacht."; D-Dur, 6/8-Takt, für Sopran und Alt mit "stiller Orgelbegleitung"; sechs Strophen; Salzburg Museum, Stadt Salzburg». Там же перечень I–VII: I (24.12.1818) и III, VI — «verschollen»; II, IV, V — Stille-Nacht-Archiv Hallein.
+- **SRC-HYMH004-STILLENACHT-ZEITTAFEL** (A3) — `https://www.stillenacht.at/forschung/zeittafel`. Прочитана целиком (2 чанка, чанк 1). Дословно по 1832: «In diesem Jahr hat der Verlag A. R. Friese (Dresden und Leipzig) in dem Notenheft "Vier ächte Tyroler Lieder" das Lied abgedruckt, und zwar unter dem Titel "Stille Nacht!", allerdings **ohne die Namen der Schöpfer und erheblich verändert**». По 1854: «Nachforschung der Königlich-Preußischen Hofkapelle Berlin in der Benediktinerabtei St. Peter zu Salzburg nach den Schöpfern des Liedes. Gruber verfasst darauf hin die "Authentische Veranlassung", die mit 30. Dezember 1854 datiert ist». По 1995: «Das einzige Autograph aus der Hand von Joseph Mohr wird in Salzburg identifiziert und am 8. Dezember präsentiert».
+- **SRC-HYMH004-HA-SILENTNIGHT** (B1) — Chris Fenner, «Stille Nacht / Silent Night», Hymnology Archive, 17.11.2023, `https://www.hymnologyarchive.com/stille-nacht-silent-night`, чанк 0. Прочитано. Ключевое: «On 30 December 1854, Gruber wrote a letter explaining the genesis of the song, in response to an inquiry from Emperor Friedrich Wilhelm IV, because some in Berlin believed the music was a folk tune or it had been written by **Michael Haydn**»; шифр автографа Мора: «One surviving manuscript by Joseph Mohr is held by the Salzburg Museum (**BIB HS 1814-97**), believed to have been made ca. 1820–1825»; первопечать: «*Vier ächte Tyroler-Lieder für Sopran-Solo oder für vier Stimmen mit willkührlicher Begleitung des Piano-Forte. Gesungen von den Geschwistern Strasser aus dem Zillerthale* (Dresden, [1833])» — квадратные скобки у самого автора, то есть год **приписан**, на издании не проставлен; строфы в версии Штрассеров — 1, 6, 2; текстовый принт: «*Katholisches Gesang- und Gebetbuch …* (Leipzig, 1838) text only, unattributed, using the same three stanzas».
+- **SRC-HYMH004-UNESCO-AT-275** (A3) — Австрийская комиссия ЮНЕСКО, запись Национального перечня. Прочитаны обе языковые версии:
+  - DE: `https://www.unesco.at/kultur/immaterielles-kulturerbe/verzeichnis/element/stille-nacht-das-lied-zur-weihnacht` — заголовок дословно: «**Stille Nacht - das Lied zur Weihnacht    Gesellschaftliche Praktiken in ganz Österreich, aufgenommen 2011**»; внизу страницы «**ID: 275**».
+  - EN: `https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/silent-night-the-christmas-carol` — «"Silent Night" - the Christmas carol    Social practices throughout Austria, inscribed 2011», «ID: 275».
+- **SRC-HYMH004-UNESCO-BEWERBUNG** (C) — `Bewerbungsformular` (файл `430.doc` со страницы перечня). **Не открыт**: прочитан только текстовый экстракт поисковой выдачи. В нём — единственная встреченная формулировка, связывающая атрибуцию с Гайдном и запрос 1854 в одном предложении: «…suchte im Erzstift St. Peter in Salzburg um eine Abschrift des Liedes an, da man es für ein Lied Michael Haydns hielt». Используется как зацепка, не как опора.
+
+### 3.2 Adeste Fideles
+
+- **SRC-HYMH004-HA-ADESTE** (B1) — Chris Fenner, «Adeste fideles», Hymnology Archive, 30.11.2020, ред. 29.10.2022, `https://www.hymnologyarchive.com/adeste-fideles`, чанки 0, 2, 3, 4, 5, 6, 7. Прочитано.
+  - Списки Уэйда, раздел III: Clongowes Wood College MS (1746, местонахождение неизвестно); Glasgow, **GB 247 MS Euing R.d.90², pp. 48–50** (1750); Durham, *Vesperale Novum* (1750, ранее Woodchester); **Stonyhurst College, *Cantus Diversi* (1751), MS C vii 7, pp. 181–183**; Smith College, *Vesperale Novum* (1754), **783.2 V636**; Emory, *Graduale Romanum* (1756), **MSS 072**; Emory, *Vesperinus* (1757), **MSS 073**; St. Edmund's College, *Antiphonae et Lamentationes Jeremiae* (1760), pp. 207–208; St. Edmund's, *Graduale* (1760); Stanbrook Abbey, *Cantus Diversi* (1761); St. Edmund's, *Heptenstall Vesperal* (1767). Плюс «Jacobite MS» ок. 1743/44 — утрачен.
+  - Про Stonyhurst дословно: «This manuscript, titled *Cantus Diversi* and dated 1751, **is held in the Archives of Stonyhurst College**, Lancashire, England… a single page of this manuscript was reproduced by Stephan in his 1947 study».
+  - Текстовый принт: «"Adeste fideles" was first published in *The Evening Office of the Church, in Latin and English, Containing the Vespers or Even-Song, for All Sundays and Festivals of Obligation* (1760), **text only, in four stanzas**».
+  - Нотный принт: «Webbe included "Adeste fideles" in *An Essay on the Church Plain Chant*, *Part Second* (London: J.P. Coghlan, **1782**)… Most importantly, Webbe regularized Wade's melody into a proper duple measure»; повторно — *A Collection of Motetts or Antiphons* (London: T. Jones, 1792), четырёхголосно.
+  - Слои Оукли: «He has kindly informed us that he wrote his translation when he was at Margaret Chapel, **about 1841**» (со ссылкой на Джозайю Миллера, 1869); «it appeared as early as **1846** in *Sacred Hymns and Anthems* (Leeds: G. Crawshaw, 1846)»; «Oakeley's text has been better known through a revision made for *A Hymnal for Use in the English Church* (London: John & Charles Mozley, **1852**), edited by **Francis H. Murray**… introduced the opening line "O come, all ye faithful"»; «When this hymn was adopted into *Hymns Ancient & Modern* (**1861**), editor **Henry Baker**… used Oakeley's text as a basis, substituted Murray's first line».
+- Контрдовод внутри того же разбора (не отдельная запись реестра): позиция Беннета Зона об авторстве Уэйда, используемая в § 4.5.
+
+### 3.3 Hark! The Herald Angels Sing
+
+- **SRC-HYMH004-HA-HARK** (B1) — Chris Fenner, «Hark how all the welkin rings», Hymnology Archive, `https://www.hymnologyarchive.com/hark-the-herald-angels`, чанк 0. Прочитано. Ключевое: «In 1753… he compiled his own hymnal, *A Collection of Hymns for Social Worship*… Whitefield made **other alterations as well**, including the second stanza, lines 3–4, the fifth stanza, "Light and life *around* he brings," the seventh stanza, "Fix in us thy *heav'nly* home," the omission of stanzas eight and ten, and a change in the last line of nine, "*Work it in us by* thy love"»; Мадан 1760: «borrowed Whitefield's opening lines but kept the rest of Wesley's wording, except in the second stanza, where he introduced the lines "With th' angelic host proclaim, / Christ is born in Bethlehem!"»; 1782: «Starting in 1782, some editions of the *New Version of the Psalms of David* printed this hymn with the first two lines repeated as a refrain after every stanza»; нотный принт: «"Hark, how all the welkin rings" was first published with music in *A Collection of Hymns and Sacred Poems* (Dublin: S. Powell, **1749**), set to SALISBURY».
+- **SRC-HYMH004-BREED-1903** (B1) — David R. Breed, *The History and Use of Hymns and Hymn-Tunes* (NY — Chicago — Toronto: Fleming H. Revell, 1903), полный текст `https://archive.org/stream/historyandusehym007965mbp/historyandusehym007965mbp_djvu.txt`, **глава VI «The Best Hymns», с. 82–85** (прочитаны с. 81–86 в одном чанке). Дословно: «*Anglican Hymnology*, by Rev. James King, M.A. London, Hatchards, Piccadilly, **1885**»; «he "collected and collated with much labor **fifty-two** representative hymnals used in the Church of England at home and abroad"»; «In this examination **not a single hymn received the votes of all the hymnals!**»; «Four of these stand at the head of the list, greatly distinguished in that they obtain **fifty-one votes** within one vote of unanimity. They are therefore frequently referred to as **The Great Four**»; список: «1. All Praise to thee, my God, this night. Bp. Ken. 2. Hark! the Herald Angels Sing. C. Wesley. 3. Lo! he comes with clouds descending. Cennick-Wesley. 4. Rock of Ages, cleft for me. Toplady»; далее шесть гимнов с 49 голосами.
+- **SRC-HYMH004-BEATTIE-CAROLS** (C) — Simon Beattie, каталог *Christmas carols*, item 01 (Whitefield, *Hymns for Social Worship*, London: William Strahan, 1753), `https://simonbeattie.co.uk/wp-content/uploads/2010/09/Christmas-Carols.pdf`, чанк 0. Прочитано. Дословно: «First edition, first issue, very rare… **the first appearance of Whitefield's iconic revision** of 'Hark, how all the welkin rings': as well as cutting a number of verses, Whitefield altered the first lines… (**pp. 24–5 here**)»; «ESTC records only three copies of the first issue (British Library, Edinburgh, Rylands), and four of the second».
+
+### 3.4 O Little Town of Bethlehem
+
+- **SRC-HYMH004-HA-OLT** (B1) — Chris Fenner, «O little town of Bethlehem», Hymnology Archive, 3.04.2019, ред. 2.12.2019, `https://www.hymnologyarchive.com/o-little-town-of-bethlehem`, чанки 0–1. Прочитано. Ключевое: посещение Вифлеема — «a service lasting from the late hours of Christmas Eve through early hours of Christmas morning, **1865**»; «Brooks wrote his hymn in **late 1868** for the Sunday service on **27 December 1868**»; «An undated manuscript of the carol is held in the archives of the Holy Trinity Church, Philadelphia»; текстовый принт: «The text of the hymn was first published in *The Sunday School Service and Hymn Book, arranged by the Sunday School Committee of the Diocese of Ohio* (NY: E.P. Dutton & Co., **1870**)»; нотный принт: «Brooks' text and Redner's tune were first published together in William R. Huntington's *The Church Porch: A Service Book and Hymnal for Sunday Schools* (NY: E.P. Dutton, **1874**), with Lewis Redner's tune dubbed ST. LOUIS»; FOREST GREEN: «transcribed by Ralph Vaughan Williams… from a Mr. Garman in the village of Forest Green, Surrey, England, in **December of 1903**»; «adopted into *The English Hymnal* (Oxford: University Press, **1906**)».
+
+### 3.5 Angels We Have Heard on High (текстовая сторона)
+
+- **SRC-HYMH004-HA-ANGELS** (B1) — Chris Fenner, «Les anges dans nos campagnes», Hymnology Archive, `https://www.hymnologyarchive.com/angels-we-have-heard-on-high`, чанк 0. Прочитано. Ключевое: «first published in *Noëls français et provençaux* (Marseille: Jean Mossy, **1805**), edited by Révérend Père **Roche**, **text only**… begins "J'Entends là sur ces collines / Les Anges descendus des Cieux"… a tune indication for "Cherche-moi, etc." which has not yet been identified. Roche's version extends to **twelve stanzas**»; «entered English hymnody via a translation by **James Chadwick**… first printed in *The Holy Family Hymns* (London: Richardson & Son, **1860**)»; «Chadwick's text was adopted into *The Crown of Jesus: A Complete Catholic Manual of Devotion, Doctrine, and Instruction* (London: Richardson & Son, **1862**), and **revised by an unknown hand**».
+
+### 3.6 Joy to the World (текстовая сторона)
+
+- **SRC-HYMH004-HA-JOY** (B1) — Chris Fenner, «Psalm 98 — Joy to the world», Hymnology Archive, `https://www.hymnologyarchive.com/joy-to-the-world`, чанк 0. Прочитано. Ключевое: «culminating in *The Psalms of David Imitated in the Language of the New Testament* (**1719**)… Psalm 98 is an example… giving us "Joy to the world, the Lord is come"»; «In these two hymns which I have formed out of the 98th Psalm…» (примечание самого Уоттса); «In his paraphrase, **covering Psalm 98:4–9**, Watts captured the sense of calling on all earth and nature to praise the King»; и ограничение от Дэвида Мьюзика: «Watts probably did not intend for this text to be used as a Christmas hymn».
+
+---
+
+## 4. Ответы, отрицания и альтернативные объяснения
+
+Здесь — только то, что меняет формулировку. Четыре пункта — найденные дефекты тезисов, один — открытый контрдовод.
+
+### 4.1 Hark: «изменил только начальное двустишие» — **неверно**
+
+Проверяемый тезис утверждает, что Уайтфилд в 1753 г. изменил **только** начальное двустишие и опустил куплеты 8 и 10. Прочитанный разбор перечисляет, помимо вступительного двустишия и опущения 8-го и 10-го, ещё пять вмешательств: куплет 2, строки 3–4 («Nature rise and worship him, / Who is born at Bethlehem»); куплет 5 — «Light and life **around** he brings»; куплет 7 — «Fix in us thy **heav'nly** home»; куплет 9, последняя строка — «**Work it in us by** thy love» (B1, HA-HARK; то же перечисление цитируется у Бити со ссылкой на Keyte, *New Oxford Book of Carols*, p. 328). Формулировка «только двустишие» подлежит замене; сам факт опущения 8-го и 10-го подтверждается. Статус: `VERIFIED_NEGATIVE` для тезиса в узкой формулировке.
+
+### 4.2 O Little Town: «ST LOUIS напечатана 1874» смешивает слои, и текст напечатан раньше
+
+Тезис называет 1874 (*Church Porch*) как точку печати. Прочитано обратное по порядку слоёв: **текст** впервые напечатан в 1870 г. (*Sunday School Service and Hymn Book*, диоцез Огайо, NY: Dutton), а 1874 — это первый **совместный** принт текста и напева Реднера, где напев и получил имя ST. LOUIS (его дал У. Р. Хантингтон). Значит 1874 — дата **нотного** принта, а не первой публикации гимна. Дополнительно: до *Church Porch* текст расходился листовками, которые печатал книготорговец Ричард Макколи (год в источнике не назван).
+
+### 4.3 Silent Night: атрибуция Гайдну принадлежит запросу 1854 г., а не первопечати
+
+Проверяемый тезис ставит «атрибуцию Гайдну» в один ряд с первым принтом. Прочитано: принт Фризе вышел **без имён создателей** (A3, Zeittafel: «ohne die Namen der Schöpfer und erheblich verändert»; B1, HA-SILENTNIGHT: перепечатка 1838 г. «text only, unattributed»). Атрибуция Михаилу Гайдну возникает в **Берлине в 1854 г.**: «in response to an inquiry from Emperor Friedrich Wilhelm IV, because some in Berlin believed the music was a folk tune or it had been written by Michael Haydn» (B1), и это же следует из зацепки в заявке на перечень (C). Правильная связка: принт — анонимен; атрибуция — предмет запроса 1854 г., ответом на который стала «Authentische Veranlassung» Грубера от 30.12.1854.
+
+Дополнительно: **год первопечати не установлен**. Общество «Stille Nacht» в своей хронологии ставит 1832, разбор Hymnology Archive — «Dresden, [1833]», то есть год приписан. Печать без даты на издании + расхождение 1832/1833 = честная формула «1832 или 1833, издание не датировано».
+
+### 4.4 Adeste: «Cantus Diversi 1751 — печать» — распространённая ошибка; это рукопись
+
+Проверяемый тезис требует подтвердить, что *Cantus Diversi* 1751 — **рукопись** Stonyhurst MS C vii 7. Прочитанное подтверждает именно это: «This manuscript, titled *Cantus Diversi* and dated 1751, is held in the Archives of Stonyhurst College… a single page of this manuscript was reproduced by Stephan in his 1947 study» (B1). При этом популярная литература называет *Cantus Diversi* «published compilation» и «first printed source» — противоречие, которое снимается только различением рукописи и принта.
+
+**Методическое следствие (важнее самого факта):** ESTC — каталог **печатных** книг; рукопись он подтвердить не может по определению. Требование «подтверждение по каталогу/ESTC» невыполнимо в этой части; подтверждать нужно по каталожному описанию архивa Stonyhurst (или по опубликованному воспроизведению). Это записано как `LOCATOR_HOLD`.
+
+### 4.5 Открытый контрдовод по Уэйду (не снят)
+
+Тот же разбор, который связывает *Adeste* с Уэйдом, приводит и позицию Беннета Зона: «Wade was not credited as the composer in the printed sources of the tune while he was still alive», и допускает авторство «someone known to Wade personally, such as Stephen Paxton». Значит формула «Уэйд — автор текста и напева» остаётся `SUPPORTED_WITH_SCOPE_LIMITS`, а не установленным фактом. Собственная работа Зона (1996, 1999) в этой волне **не читалась** — только цитаты в пересказе.
+
+---
+
+## 5. Анализ и границы допустимой формулировки
+
+1. **Слой фиксируется отдельным предложением.** Допустимо: «текст впервые издан в 1870 г. (Огайо), текст с напевом — в 1874 г. (*The Church Porch*)». Недопустимо: «гимн опубликован в 1874 г.» — это стирает слой.
+2. **Год, приписанный издателем, помечается.** Для Фризе: «[1833]» в квадратных скобках, с примечанием «1832 по хронологии Общества, 1833 по разбору Hymnology Archive; издание не датировано». Печатать «1833» без скобок — выдавать гипотезу за выходные данные.
+3. **Анонимность принта и позднейшая атрибуция — два разных события.** «Первопечать вышла без имён» и «в 1854 г. в Берлине считали автором Михаила Гайдна» не склеиваются в «принт приписал гимн Гайдну».
+4. **53-я позиция «Great Four».** Числа Кинга проверены по Breed 1903: опрошено 52 сборника, ни один гимн не собрал всех голосов, четыре собрали 51. Формулировка «51 из 52» верна; «единогласно» — нет. Термин «The Great Four» засвидетельствован у Breed (1903, с. 85) как **уже бытующий** оборот, а не как термин Кинга; приписывать термин Кингу нельзя.
+5. **Уэйд: кто автор — не установлено.** Допустимая формула: «*Adeste fideles* впервые засвидетельствован в рукописях Уэйда; атрибуция текста и напева Уэйду — общепринятая, но оспариваемая (Зон)».
+6. **Границы B1.** Всё, что в этом досье утверждается о печатных изданиях XVI–XIX вв., прочитано по вторичным разборам с воспроизведениями титульных листов; сами издания (кроме Breed 1903 в полном тексте) не открывались. Отсюда: `PROMOTE` не ставится ни одной записи, `PUBLICATION_HOLD` остаётся, а «проверено» в этом досье означает «прочитано в названном источнике с локатором», не «сверено с оригиналом».
+7. **Что тезисы НЕ утверждают и что здесь не проверялось:** музыкальная история «Joy» (ANTIOCH/COMFORT, Мейсон 1836) и «Angels» (GLORIA/IRIS, 1842, «W.M.») прочитана по тем же страницам, но **не включена** в выводы: это лейн `MUS-`. Мелодия Мендельсона/Каммингса 1855 г. для «Hark» там же. Никаких выводов по этим линиям досье не делает.
+
+---
+
+## 6. Хронология
+
+Только датированные события, по слоям; в скобках — класс опоры.
+
+| Год | Гимн | Слой | Событие | Опора |
+|---|---|---|---|---|
+| 1719 | Joy | текст | Watts, *The Psalms of David Imitated*: «Joy to the world» как второй гимн на Пс 98, парафраз ст. 4–9 | B1 |
+| 1739 | Hark | текст | *Hymns and Sacred Poems*: «Hark how all the welkin rings», десять четырёхстрочных строф | B1 |
+| ок. 1743/44 | Adeste | рукопись | «Jacobite MS» — древнейший список; ныне утрачен | B1 |
+| 1746 | Adeste | рукопись | Clongowes Wood College MS (местонахождение неизвестно) | B1 |
+| 1749 | Hark | ноты | *A Collection of Hymns and Sacred Poems* (Дублин): первый принт с напевом SALISBURY | B1 |
+| 1750 | Adeste | рукопись | Glasgow, GB 247 MS Euing R.d.90², pp. 48–50; Durham, *Vesperale Novum* (быв. Woodchester) | B1 |
+| **1751** | Adeste | **рукопись** | **Stonyhurst College, *Cantus Diversi*, MS C vii 7, pp. 181–183** — не печать | B1 |
+| 1753 | Hark | текст | Whitefield, *Hymns for Social Worship* (Strahan): новое вступление + правки + опущены 8 и 10; с. 24–25 (C) | B1 (правки), C (страницы) |
+| 1754 | Adeste | рукопись | Smith College, *Vesperale Novum*, 783.2 V636 | B1 |
+| 1756 | Adeste | рукопись | Emory, *Graduale Romanum*, MSS 072 — уже двудольный ритм | B1 |
+| 1757 | Adeste | рукопись | Emory, *Vesperinus*, MSS 073 | B1 |
+| 1760 | Adeste | **текст** | *The Evening Office of the Church*: первый принт, **только текст**, четыре строфы | B1 |
+| 1760 | Hark | текст | Madan, *A Collection of Psalms and Hymns*: вступление Уайтфилда + новая концовка 2-й строфы | B1 |
+| 1760 | Adeste | рукопись | St. Edmund's, *Antiphonae* pp. 207–208; *Graduale* | B1 |
+| 1761 | Adeste | рукопись | Stanbrook Abbey, *Cantus Diversi* | B1 |
+| 1767 | Adeste | рукопись | St. Edmund's, *Heptenstall Vesperal* | B1 |
+| 1782 | Hark | текст | Приложение к Tate & Brady, *New Version*: вступление как рефрен после каждой строфы | B1 |
+| 1782 | Adeste | **ноты** | Webbe, *An Essay on the Church Plain Chant*, Part Second (Coghlan): первый нотный принт, двудольный размер | B1 |
+| 1792 | Adeste | ноты | Webbe, *A Collection of Motetts or Antiphons*: четырёхголосная версия | B1 |
+| 1805 | Angels | текст | *Noëls français et provençaux* (Марсель: Mossy), ред. Roche: только текст, 12 строф | B1 |
+| 1816 | Silent Night | — | Мор пишет текст в Мариапфарре | A3 |
+| 1818 | Silent Night | — | 24.12: первое исполнение; автограф I Грубера (утрачен) | A3 |
+| ок. 1820–1825 | Silent Night | **рукопись** | Автограф Мора, «Weynachts Lied» (Salzburg Museum, BIB HS 1814-97) | A3+B1 |
+| 1827–1832 | Silent Night | **текст** | Листок Greis (Steyr), «Vier schöne neue Weihnachtslieder» — заявлен древнейшим текстовым принтом; **не прочитано** | C |
+| 1832 / [1833] | Silent Night | **ноты** | A. R. Friese, *Vier ächte Tyroler Lieder*: первопечать, **без имён создателей**, три строфы (1, 6, 2) | A3+B1 |
+| 1836 | Silent Night | ноты | *Theomele*, 2-е изд. (Гютерсло): упрощённое сопровождение | B1 |
+| 1838 | Silent Night | **текст** | *Katholisches Gesang- und Gebetbuch* (Лейпциг): только текст, без атрибуции | B1 |
+| ок. 1841 | Adeste | текст | Оукли переводит в Margaret Chapel (по его сообщению Миллеру, 1869) | B1 |
+| 1846 | Adeste | текст | *Sacred Hymns and Anthems* (Лидс: Кроушо): первая засвидетельствованная печать перевода | B1 |
+| 1852 | Adeste | текст | Мюррей, *A Hymnal for Use in the English Church*: «O come, all ye faithful» | B1 |
+| 1854 | Silent Night | — | 30.12: запрос Берлинской придворной капеллы в St. Peter; «Authentische Veranlassung» Грубера; в Берлине считали автором М. Гайдна | A3+B1 |
+| 1860 | Angels | текст | Чедвик, *The Holy Family Hymns* (Лондон: Richardson & Son) | B1 |
+| ок. 1860 | Silent Night | **рукопись** | Gruber-Autograph VII, «Kirchenlied auf die heilige Christnacht» (Salzburg Museum) | A3 |
+| 1861 | Adeste | текст | *Hymns Ancient & Modern*: Бейкер сводит Оукли + первая строка Мюррея | B1 |
+| 1862 | Angels | текст | *The Crown of Jesus* (Richardson & Son): правка Чедвика неизвестным лицом | B1 |
+| 24.12.1865 | O Little Town | — | Брукс на службе в Вифлееме (с вечера 24-го до утра 25-го) | B1 |
+| конец 1868 | O Little Town | — | Брукс пишет гимн для воскресной службы **27.12.1868** | B1 |
+| 1870 | O Little Town | **текст** | *Sunday School Service and Hymn Book* (диоцез Огайо; NY: Dutton): первый принт текста, пять строф | B1 |
+| 1874 | O Little Town | **ноты** | *The Church Porch* (NY: Dutton): текст + напев Реднера, имя ST. LOUIS | B1 |
+| 1885 | Hark | — | Кинг, *Anglican Hymnology*: 52 сборника, четыре гимна по 51 голосу | B1 (по Breed) |
+| дек. 1903 | O Little Town | ноты | Вон Уильямс записывает FOREST GREEN от мистера Гармана в Forest Green (Суррей) | B1 |
+| 1903 | Hark | — | Breed, *The History and Use of Hymns and Hymn-Tunes*, с. 85: оборот «The Great Four» | B1 (прочитано) |
+| 1906 | O Little Town | ноты | *The English Hymnal* (Oxford): FOREST GREEN под этот текст | B1 |
+| 1995 | Silent Night | архив | автограф Мора опознан в Зальцбурге, представлен 8.12.1995 | A3 |
+| 2011 | Silent Night | — | 22.03.2011: внесён в Национальный перечень Австрии; запись «aufgenommen 2011», ID 275 | A3 |
+
+---
+
+## 7. Права, архив и публикационные HOLD
+
+**Права на тексты гимнов.** Сами тексты (Мор 1816/1818, Уэсли 1739, Уоттс 1719, Брукс 1868, Реднер 1868, французский Roche 1805, Чедвик 1860) — общественное достояние. Это **не** распространяется на современные научные редакции, факсимиле, сканы и набор нот (в частности, на *Denkmäler der Musik in Salzburg*, Bd. 4, Comes Verlag, откуда взяты факсимиле на сайте Общества): там права отдельные.
+
+**Права на прочитанные страницы.** Все источники этой волны — открытые веб-страницы и полный текст 1903 г.; цитирование коротких фрагментов с атрибуцией допустимо, перенос в продукт — нет.
+
+**Что удерживается (HOLD):**
+
+| HOLD | На что | Почему |
+|---|---|---|
+| `PUBLICATION_HOLD` | все записи волны | Research closure ≠ publication approval. Ни один тезис не получает `PROMOTE`; лейн `HYMH-` исследовательский. |
+| `LOCATOR_HOLD` | Gruber-Autograph VII | Место хранения названо («Salzburg Museum»), **инвентарный номер не найден**. У автографа Мора шифр есть (`BIB HS 1814-97`), у Грубера VII — нет. |
+| `LOCATOR_HOLD` | Stonyhurst MS C vii 7 | Каталожное описание архива Stonyhurst не открывалось; опора — воспроизведение у Stephan (1947) в пересказе B1. ESTC здесь неприменим (§ 4.4). |
+| `EVIDENCE_HOLD` | первопечать Silent Night: 1832 vs 1833 | Издание не датировано; два институциональных источника расходятся. Нужна фотография титульного листа. |
+| `EVIDENCE_HOLD` | «древнейший текстовый принт» Silent Night (листок Greis, 1827–1832) | Заявление встречено только в поисковой выдаче (C), страница не открывалась; на выводы не влияет, но и не подтверждено. |
+| `EVIDENCE_HOLD` | с. 24–25 первого выпуска Уайтфилда 1753 | Пагинация известна только по каталогу Бити (C); ESTC-запись и копия Британской библиотеки не сверены. |
+| `RIGHTS_HOLD` | факсимиле автографов с сайта Общества | Издатель факсимиле — Comes Verlag; цитировать изображения нельзя. |
+
+`GOOGLE_DRIVE`: в этой волне ничего не загружалось и не требуется; копий в Drive нет, ID не выдумывались.
+
+---
+
+## 8. Следующее проверяемое действие
+
+### 8.1 Журнал поисковых проходов (обязательная дисциплина)
+
+Всего 11 адресных проходов. Каждый назван заранее: CLAIM, нужный документ/локатор, какое решение он способен изменить, критерий остановки. Пустых проходов два (§ 8.1, № 6 и № 9) — по ним STOP_DISCOVERY и один точный запрос.
+
+| № | CLAIM ID | Что искал (документ/локатор) | Что могло измениться | Критерий остановки | Итог |
+|---|---|---|---|---|---|
+| 1 | CLM-HYMH004-SN-07 | запись Национального перечня Австрии, ID 275, дословная формулировка | вся формулировка тезиса 1 о UNESCO | страница перечня открыта, ID и строка статуса прочитаны | **закрыто** (DE+EN) |
+| 2 | CLM-HYMH004-SN-01, -02, -03 | описания автографов Мора и Грубера VII + шифры | доказанность «двух разных автографов» и локаторов | найдены датировка, формат, место хранения | **частично**: шифр Мора есть, шифр Грубера VII отсутствует |
+| 3 | CLM-HYMH004-SN-04, -05 | первопечать Фризе: год, анонимность, атрибуция | формулировка «1833» и «атрибуция Гайдну» | найдено описание издания и его отношение к Гайдну | **закрыто с поправкой** (1832/1833; Гайдн — 1854) |
+| 4 | CLM-HYMH004-SN-06 | более ранний текстовый принт (листок Greis) | порядок слоёв у Silent Night | найден текст листка или его библиографическое описание | **пусто** → HOLD |
+| 5 | CLM-HYMH004-AF-01, -02 | списки Уэйда и статус *Cantus Diversi* 1751 | рукопись это или печать; шифр | найдено каталожное описание или воспроизведение | **закрыто по существу** (рукопись, MS C vii 7), каталог архива не открыт |
+| 6 | CLM-HYMH004-AF-02 (шифр) | каталог архива Stonyhurst / запись ESTC | подтверждение шифра внешним каталогом | каталог открыт и содержит запись | **пусто**: ESTC рукописей не описывает; сайт архива не дал записи → STOP_DISCOVERY, `LOCATOR_HOLD` |
+| 7 | CLM-HYMH004-AF-03, -04, -05 | Evening Office 1760; Webbe 1782/1792; цепочка Оукли | разделение текстового и нотного принта; даты 1841/1846/1852/1861 | каждый слой назван отдельным изданием с локатором | **закрыто** |
+| 8 | CLM-HYMH004-HK-01, -02, -04, -05 | состав правок Уайтфилда 1753; Мадан 1760; приложение 1782 | верность формулы «только двустишие» | найдено полное перечисление правок | **закрыто с опровержением** (§ 4.1) |
+| 9 | CLM-HYMH004-HK-03 | с. 24–25 первого выпуска 1753 (ESTC, копия BL) | пагинация тезиса 3 | запись ESTC или изображение страниц прочитаны | **пусто** (только каталог Бити, C) → HOLD |
+| 10 | CLM-HYMH004-HK-06 | Кинг 1885 и Breed 1903, с. 85 | числа «51/52» и авторство термина «Great Four» | прочитан раздел Breed о методе Кинга | **закрыто** (Breed прочитан; Кинг — по Breed) |
+| 11 | CLM-HYMH004-OLT-01…-04, -ANG-01…-03, -JTW-01 | Брукс 1868/1870/1874, FOREST GREEN 1903/1906, Roche 1805, Чедвик 1860/1862, Уоттс 1719 | порядок слоёв и даты шести тезисов | каждый слой назван изданием с локатором | **закрыто**, один слой поправлен (1870) |
+
+**STOP_DISCOVERY** объявлен по двум вопросам: (а) инвентарный номер Gruber-Autograph VII; (б) пагинация первого выпуска Уайтфилда. Дальше не ищу — ниже точный запрос.
+
+### 8.2 Один точный REQUEST_USER
+
+> **Нужно:** фотографии или факсимиле двух листов, легально полученные вами (библиотека, музей, межбиблиотечный заказ), — **1)** Gruber-Autograph VII, «Kirchenlied auf die heilige Christnacht», Musikaliensammlung Salzburg Museum: лист целиком **вместе с инвентарным номером/шифром** на обороте или на конверте; **2)** Whitefield, *Hymns for Social Worship* (London: William Strahan, 1753), первое издание, с. 24–25 (копия British Library, ESTC).
+> **Зачем:** пункт 1 снимает единственный `LOCATOR_HOLD` по автографу (сейчас назван только музей, не фонд); пункт 2 закрывает пагинацию тезиса 3 и переводит запись из `REPORTED_NOT_INDEPENDENTLY_VERIFIED` в проверенную.
+> **Формат:** JPEG/PNG или PDF, 300 dpi, без обрезки полей. Если недоступно — достаточно номера фонда из письма музея.
+
+### 8.3 Следующий шаг после этой волны
+
+1. **Читать Зона самим** (Bennett Zon, «The Origin of *Adeste fideles*», *Early Music* 24 (1996), и гл. «The Works of John Francis Wade» в *The English Plainchant Revival*, 1999) — это единственный способ вывести `CLM-HYMH004-AF-01/02` из зависимости от одного B1-пересказа.
+2. **Сверить с. 328 Keyte & Parrott** (*New Oxford Book of Carols*, 1992) — там же перечисление правок Уайтфилда; сейчас оно известно из вторых рук (двух).
+3. **Проверить Кинга 1885 собой** (Hatchards; archive.org `anglicanhymnolog00kinguoft`), чтобы числа 52/51 не висели на Breed.
+4. **Австристика:** открыть `Bewerbungsformular` (430.doc) и `Expertise Hochradner` (432.doc) как файлы — там ожидаются ссылки на GWV 145 и на *Denkmäler der Musik in Salzburg*, Bd. 4, и, возможно, шифр автографа VII.
+5. Только после (1)–(4) — думать о читательском тексте. Продуктового использования нет: лейн `HYMH-` исследовательский, `PUBLICATION_HOLD` не снят.
+
+**Итог волны по существу:** пять из шести наборов тезисов подтверждаются в прочитанных источниках; один (Hark, «только двустишие») **опровергнут**; в двух наборах исправлен порядок слоёв или адресат атрибуции (O Little Town — 1870 раньше 1874; Silent Night — Гайдн относится к 1854 г.); одна методическая ошибка задания снята (ESTC не подтверждает рукописи).

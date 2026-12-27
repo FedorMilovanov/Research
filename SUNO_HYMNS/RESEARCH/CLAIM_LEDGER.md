@@ -1953,3 +1953,40 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Limits:** Язык исполнения (латынь или русский) и объём (семь или восемь строф) не решены — за владельцем.
 **Limits:** Латинский текст не сверен по критическому изданию.
 
+
+---
+
+## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
+
+26 тезисов, ID от `CLM-HYMH004-SN-01` до `CLM-HYMH004-JTW-01`, все `projectLevel: true`. Полные поля (`notes`, `limits`, `evidenceGap`, `nextCheck`, `holds`) — в `data/claim-ledger-v1.json`. Компактный вид:
+
+| CLM | Что утверждается | Статус |
+|---|---|---|
+| CLM-HYMH004-SN-01 | автограф Мора, ок. 1820–1825, Salzburg Museum BIB HS 1814-97, опознан 1995 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-SN-02 | Gruber-Autograph VII, ок. 1860, Salzburg Museum; **инвентарный номер не найден** | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
+| CLM-HYMH004-SN-03 | восемь автографов создателей; I, III, VI утрачены | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-SN-04 | первопечать Friese, Дрезден [1833], без имён создателей, три строфы | SUPPORTED_WITH_SCOPE_LIMITS + EVIDENCE_HOLD |
+| CLM-HYMH004-SN-05 | атрибуция Михаилу Гайдну принадлежит запросу 1854 г., не принту | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-SN-06 | какой принт первый **текстовый** (1838 против листка Greis) | EVIDENCE_HOLD |
+| CLM-HYMH004-SN-07 | Nationales Verzeichnis, «aufgenommen 2011», ID 275 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-01 | рукописи Уэйда 1746–1767; древнейший — «якобитский» ок. 1743/44 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-02 | *Cantus Diversi* 1751 — **рукопись** Stonyhurst MS C vii 7, pp. 181–183 | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
+| CLM-HYMH004-AF-03 | первый печатный текст — *Evening Office of the Church*, 1760, четыре строфы | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-04 | первая музыка — Webbe 1782; 1792 — второе издание, не альтернатива | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-05 | Оукли ок. 1841 → печать 1846 → Мюррей 1852 → Бейкер HA&M 1861 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-01 | Уайтфилд 1753: новое вступление и опущение строф 8 и 10 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-02 | тезис «изменил **только** вступление» — **неверен**: ещё пять правок | VERIFIED_NEGATIVE |
+| CLM-HYMH004-HK-03 | с. 24–25 первого выпуска 1753 | REPORTED_NOT_INDEPENDENTLY_VERIFIED |
+| CLM-HYMH004-HK-04 | Мадан 1760: «With th' angelic host proclaim…» | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-05 | приложение 1782 к Tate & Brady: рефрен и три восьмистрочные строфы | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-06 | «The Great Four»: Кинг 1885, 52 сборника, четыре по 51 голосу; оборот у Breed 1903, с. 85 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-OLT-01 | Брукс: Вифлеем 24.12.1865; текст конец 1868; служба 27.12.1868 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-OLT-02 | первый **текстовый** принт — 1870, диоцез Огайо | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-OLT-03 | первый **нотный** принт — 1874, *The Church Porch*, имя ST. LOUIS | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-OLT-04 | FOREST GREEN собрана дек. 1903, *English Hymnal* 1906 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-ANG-01 | франц. текст 1805 (Roche), только текст, 12 строф | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-ANG-02 | Чедвик, *Holy Family Hymns* 1860, ямбический | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-ANG-03 | *Crown of Jesus* 1862, правка неизвестным лицом | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-JTW-01 | Уоттс 1719, первый из двух гимнов на Пс 98, парафраз ст. 4–9 | SUPPORTED_WITH_SCOPE_LIMITS |
+
+**Три поправки к проверяемым тезисам:** (1) Уайтфилд изменил не только вступление (HK-02); (2) у «O Little Town» текстовый принт 1870 старше нотного 1874 (OLT-02/03); (3) атрибуция Гайдну относится к запросу 1854 г., а не к принту 1832/[1833] (SN-05). Плюс методическая: ESTC не подтверждает рукописи — *Cantus Diversi* 1751 подтверждается только каталогом архива (AF-02).

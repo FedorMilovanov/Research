@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "registryId": "SUNO-HYMNS-SOURCE-REGISTRY-V1",
- "asOf": "2026-11-03",
+ "asOf": "2026-12-27",
  "note": "Project-local source inventory. The repository root evidence policy remains controlling; source class and operational states are separate. For a historical source served through a modern digital presentation, evidenceClass describes the underlying source when stated, while accessState and rightsState describe what is actually accessed and can be reused.",
  "fields": [
   "evidenceClass",
@@ -3279,6 +3279,333 @@
     "Древнейшее документальное свидетельство григорианского напева гимна"
    ],
    "limits": "Факсимиле не открывалось; между смертью Амвросия (397) и этим списком — около семисот лет, из которых четыреста без нотации вовсе."
+  },
+  {
+   "id": "SRC-HYMH004-UNESCO-AT-275",
+   "title": "Österreichische UNESCO-Kommission, Nationales Verzeichnis des Immateriellen Kulturerbes, element \"Stille Nacht - das Lied zur Weihnacht\" / \"Silent Night\" - the Christmas carol, ID 275",
+   "url": "https://www.unesco.at/kultur/immaterielles-kulturerbe/verzeichnis/element/stille-nacht-das-lied-zur-weihnacht",
+   "type": "Official inventory record of the Austrian national list of intangible cultural heritage (German and English versions of the same record)",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The German record reads \"Stille Nacht - das Lied zur Weihnacht\", classified \"Gesellschaftliche Praktiken in ganz Österreich\", status \"aufgenommen 2011\"; the page prints \"ID: 275\"",
+    "The English version of the same record reads \"'Silent Night' - the Christmas carol\", \"Social practices throughout Austria, inscribed 2011\", \"ID: 275\"",
+    "The record itself dates the song to 1818 (composition) and the text to 1816 in Mariapfarr, and states that the song was repeatedly re-arranged and re-copied",
+    "The record is a national inventory entry of Austria, not an inscription on the UNESCO international Representative List"
+   ],
+   "limits": [
+    "Read 2026-12-27 in both language versions of the element page; the applicant's dossier (Bewerbungsformular, 430.doc) and the two expert reports were NOT read as documents",
+    "The record is an official statement of the inventory fact (element, region, year, ID). It is not a bibliographic source for the 1832/1833 print or for the autographs and cannot be used as one."
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-UNESCO-BEWERBUNG",
+   "title": "Bewerbungsformular für die Eintragung in die nationale Liste des immateriellen Kulturerbes, element \"Stille Nacht! - das Lied zur Weihnacht\" (file 430.doc)",
+   "url": "https://www.unesco.at/fileadmin/Redaktion/Kultur/IKE/IKE-DB/files/430.doc",
+   "type": "Applicant's application dossier, linked from the inventory record; proprietary .doc format",
+   "evidenceClass": "C",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD",
+    "LOCATOR_HOLD"
+   ],
+   "supports": [
+    "A search-index extract of the document contains the only wording seen in this wave that joins the Haydn attribution and the 1854 Berlin inquiry in one sentence: the Berlin chapel asked St Peter's for a copy \"da man es für ein Lied Michael Haydns hielt\"",
+    "The same extract dates the Friese print \"vermutlich\" to 1833 and describes it as printed without the names of the creators"
+   ],
+   "limits": [
+    "The .doc itself was not opened: only a search-index extract was read. Class C: discovery lead, never quote-safe, never sole support",
+    "The applicant's chronology is the applicant's summary of the song's history, not a bibliographic description of any copy; treat as a lead that must be replaced by the Society's own pages or by a library record"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
+   "title": "Stille Nacht Gesellschaft, Zeittafel (chronology of the song)",
+   "url": "https://www.stillenacht.at/forschung/zeittafel",
+   "type": "Institutional chronology published by the organisation that holds the element and its archive",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Under 1832: the publisher A. R. Friese (Dresden and Leipzig) printed the song in the songbook \"Vier ächte Tyroler Lieder\" under the title \"Stille Nacht!\", \"allerdings ohne die Namen der Schöpfer und erheblich verändert\"",
+    "Under 1854: the inquiry of the Königlich-Preußische Hofkapelle Berlin at the Benedictine abbey of St Peter in Salzburg after the song's creators; Gruber then wrote the \"Authentische Veranlassung\", dated 30 December 1854",
+    "Under 1995: the only autograph in Mohr's hand was identified in Salzburg and presented on 8 December 1995",
+    "Under 1818, 1830, 1836, c.1845, 1854, c.1860: the state of the Gruber autographs I-VII, with I, III and VI recorded as lost"
+   ],
+   "limits": [
+    "This is the holding institution's own chronology: authoritative for what the archive holds and for the Society's own dating, but not a bibliographic description of a printed copy",
+    "It gives 1832 for the Friese print where the Hymnology Archive gives \"[1833]\"; the discrepancy is recorded as a conflict, not resolved here"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-STILLENACHT-TEXTMUSIK",
+   "title": "Stille Nacht Gesellschaft, \"Texte & Noten\" — descriptions of the autographs of Mohr and Gruber (Autograph I-VII and the Mohr autograph)",
+   "url": "https://www.stillenacht.at/text-und-musik",
+   "type": "Institutional description of the autographs, with facsimile images from Denkmäler der Musik in Salzburg, Bd. 4 (Comes Verlag)",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PERMISSION_REQUIRED",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "The Mohr autograph is undated, probably written between 1820 and 1825, titled \"Weynachts Lied\", D major, 6/8, for two voices with guitar, six stanzas, Salzburg Museum",
+    "Gruber-Autograph VII is undated, probably c.1860, titled \"Kirchenlied / auf die / heilige Christnacht\", D major, 6/8, for soprano and alto with \"stille Orgelbegleitung\", six stanzas, Salzburg Museum",
+    "Eight autograph copies of the creators are known in total, including Gruber's lost original of 24 December 1818",
+    "Gruber-Autograph II is the only one lacking the third stanza"
+   ],
+   "limits": [
+    "The text of the page is readable, but the facsimile images belong to a copyrighted print series (Denkmäler der Musik in Salzburg, Bd. 4, Comes Verlag): the images may not be reused",
+    "The page names the museum but gives no inventory number for Gruber-Autograph VII; it is the only source read in this wave that names the Mohr autograph's holding at all, and the shelfmark itself comes from the Hymnology Archive"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-HA-SILENTNIGHT",
+   "title": "Chris Fenner, \"Stille Nacht / Silent Night\", Hymnology Archive, 17 November 2023",
+   "url": "https://www.hymnologyarchive.com/stille-nacht-silent-night",
+   "type": "Scholarly reference article with reproductions of title pages and of the Mohr autograph",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Gruber's letter of 30 December 1854 answers an inquiry from Friedrich Wilhelm IV because some in Berlin believed the music was a folk tune or had been written by Michael Haydn (with the German text of the letter quoted)",
+    "The Mohr autograph is held by the Salzburg Museum as BIB HS 1814-97, believed to be c.1820-1825",
+    "The first print is \"Vier ächte Tyroler-Lieder ... Gesungen von den Geschwistern Strasser aus dem Zillerthale\" (Dresden, [1833]); the bracketed year is the author's own supplied date",
+    "The Strasser print carries three stanzas only, being 1, 6 and 2 of the six; the 1838 Katholisches Gesang- und Gebetbuch (Leipzig) reprints the text only, unattributed, with the same three stanzas",
+    "The Society lists seven Gruber autographs, three lost (I, III, VI), three at the Stille Nacht Archiv Hallein (II, IV, V) and one at the Salzburg Museum (VII)"
+   ],
+   "limits": [
+    "Read chunk 0 of 3 (the sections on origins, the autographs and early German publication); the tune sections were not read",
+    "A reference work, not a peer-reviewed study; its evidence is the reproductions it prints, which this wave did not open at full resolution",
+    "It supplies the Mohr shelfmark but not an inventory number for Gruber-Autograph VII"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-HA-ADESTE",
+   "title": "Chris Fenner, \"Adeste fideles\", Hymnology Archive, 30 November 2020, rev. 29 October 2022",
+   "url": "https://www.hymnologyarchive.com/adeste-fideles",
+   "type": "Scholarly reference article with shelfmark-level descriptions of the Wade manuscripts and reproductions of the 1760, 1782, 1792, 1846, 1852 and 1861 prints",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Dated Wade copies containing Adeste fideles: Clongowes Wood College MS (1746, now lost), Glasgow GB 247 MS Euing R.d.90^2 pp. 48-50 (1750), Durham Vesperale Novum (1750), Stonyhurst MS C vii 7 pp. 181-183 (1751), Smith College 783.2 V636 (1754), Emory MSS 072 (1756) and MSS 073 (1757), St Edmund's Antiphonae pp. 207-208 and Graduale (both 1760), Stanbrook Cantus Diversi (1761), St Edmund's Heptenstall Vesperal (1767); the undated Jacobite MS is c.1743/44 and lost",
+    "Cantus Diversi 1751 is a manuscript held in the Archives of Stonyhurst College, MS C vii 7, pp. 181-183, one page of which was reproduced by Dom John Stephan in 1947",
+    "The text was first published in The Evening Office of the Church (1760), text only, in four stanzas, in parallel Latin and English",
+    "The first two musical printings were Samuel Webbe's An Essay on the Church Plain Chant, Part Second (London: J.P. Coghlan, 1782), which regularized the melody into duple measure, and A Collection of Motetts or Antiphons (London: T. Jones, 1792)",
+    "Oakeley wrote his translation at Margaret Chapel about 1841 (his own report to Josiah Miller, 1869); it was printed as early as 1846 in Sacred Hymns and Anthems (Leeds: G. Crawshaw); Murray's revision in A Hymnal for Use in the English Church (London: Mozley, 1852) introduced \"O come, all ye faithful\"; Baker used Oakeley's text with Murray's first line in Hymns Ancient & Modern (1861)",
+    "The article reports Zon's caveat that Wade was not credited as the tune's composer in the printed sources of his lifetime, and Zon's hypothesis of another author known to Wade"
+   ],
+   "limits": [
+    "Read chunks 0, 2, 3, 4, 5, 6 and 7 of 10; the sections on the Portuguese-hymn reception beyond 1800 and on the tune's later history were only partly read",
+    "Zon's own articles (1996, 1999) are quoted here at second hand and were not read in this wave",
+    "A reference work, not a peer-reviewed study; the shelfmarks are as it prints them, and no archive catalogue was opened to confirm them"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-HA-HARK",
+   "title": "Chris Fenner, \"Hark how all the welkin rings\", Hymnology Archive",
+   "url": "https://www.hymnologyarchive.com/hark-the-herald-angels",
+   "type": "Scholarly reference article with reproductions of the 1739, 1753, 1760, 1782 and 1861 prints",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Whitefield's 1753 A Collection of Hymns for Social Worship altered the opening couplet AND the second stanza lines 3-4, \"around\" in stanza five, \"heav'nly\" in stanza seven, the last line of stanza nine, and omitted stanzas eight and ten",
+    "Madan's 1760 A Collection of Psalms and Hymns borrowed Whitefield's opening lines and introduced \"With th' angelic host proclaim, / Christ is born in Bethlehem!\"",
+    "From 1782 some editions of the New Version of the Psalms of David printed the first two lines as a refrain after every stanza and reduced the text to three eight-line stanzas",
+    "The hymn was first published with music in A Collection of Hymns and Sacred Poems (Dublin: S. Powell, 1749), set to SALISBURY",
+    "\"Pleased as man with men to dwell\" appeared as early as 1810 in Kempthorne's Select Portions and was popularized by Hymns Ancient & Modern (1861)"
+   ],
+   "limits": [
+    "Read chunk 0 of 3 (text origins and development, plus the start of the tune section); the tune sections after SALISBURY were not read",
+    "It gives the year and the alterations but no page numbers for the 1753 volume",
+    "The hymn's music history (Mendelssohn, Cummings 1855, Willcocks 1961) is outside this card's text lane and was not assessed"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-HA-OLT",
+   "title": "Chris Fenner, \"O little town of Bethlehem\", Hymnology Archive, 3 April 2019, rev. 2 December 2019",
+   "url": "https://www.hymnologyarchive.com/o-little-town-of-bethlehem",
+   "type": "Scholarly reference article with reproductions of the 1870, 1874, 1896 and 1906 prints",
+   "evidenceClass": "B1",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Brooks attended a service in the Church of the Nativity in Bethlehem from the late hours of Christmas Eve through the early hours of Christmas morning, 1865",
+    "Brooks wrote the hymn in late 1868 for the Sunday service on 27 December 1868; Redner supplied the tune",
+    "An undated manuscript of the carol is held in the archives of Holy Trinity Church, Philadelphia",
+    "The text was first published in The Sunday School Service and Hymn Book of the Diocese of Ohio (New York: E.P. Dutton, 1870), in five stanzas of eight lines",
+    "Brooks's text and Redner's tune were first published together in Huntington's The Church Porch (New York: E.P. Dutton, 1874); Huntington named the tune ST. LOUIS",
+    "FOREST GREEN was transcribed by Vaughan Williams from a Mr. Garman at Forest Green, Surrey, in December 1903 and adopted for this text in The English Hymnal (Oxford, 1906)"
+   ],
+   "limits": [
+    "Read both chunks in full",
+    "The Redner recollection and the Huntington naming are quoted from Louis F. Benson's Studies of Familiar Hymns (1903), pp. 4-6 and 12, which this wave did not open",
+    "The hymn's music history beyond the two tunes named here is outside this card's text lane"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-HA-ANGELS",
+   "title": "Chris Fenner, \"Les anges dans nos campagnes\", Hymnology Archive",
+   "url": "https://www.hymnologyarchive.com/angels-we-have-heard-on-high",
+   "type": "Scholarly reference article with reproductions of the 1805, 1818, 1842, 1860 and 1862 prints",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The French carol was first published in Noëls français et provençaux (Marseille: Jean Mossy, 1805), edited by Révérend Père Roche, text only, beginning \"J'Entends là sur ces collines\", in twelve stanzas, with a tune direction (\"Cherche-moi\") not yet identified",
+    "Chadwick's English translation was first printed in The Holy Family Hymns (London: Richardson & Son, 1860) and was iambic, where the familiar version is trochaic",
+    "Chadwick's text was adopted into The Crown of Jesus (London: Richardson & Son, 1862) and revised by an unknown hand"
+   ],
+   "limits": [
+    "Read chunk 0 of 3 (French origins and the English translation); the remaining variants were not read",
+    "Read for the text lane only: the tune material (the 1842 Choix de cantiques setting credited to \"W.M.\", Lambillotte, GLORIA/IRIS) was seen but is not assessed here — it belongs to the MUS- lane",
+    "The article is a reference work, not a peer-reviewed study; Roche's authorship is reported by it as uncertain (following James Eggert)"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-HA-JOY",
+   "title": "Chris Fenner, \"Psalm 98 — Joy to the world\", Hymnology Archive",
+   "url": "https://www.hymnologyarchive.com/joy-to-the-world",
+   "type": "Scholarly reference article with a reproduction of the 1719 first edition",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Watts published The Psalms of David Imitated in the Language of the New Testament in 1719 and formed two hymns on Psalm 98, the first being \"Joy to the world, the Lord is come\"",
+    "Watts's paraphrase covers Psalm 98:4-9",
+    "In his own note Watts says he formed these two hymns out of the 98th Psalm and that he took the first and chief sense of Scripture in this and the 96th Psalm",
+    "David W. Music's reading, quoted by the article, holds that Watts probably did not intend the text as a Christmas hymn"
+   ],
+   "limits": [
+    "Read chunk 0 of 3 (background, analysis and the start of the tune section)",
+    "Read for the text lane only: ANTIOCH, COMFORT and the attribution history of the tune (Mason, Handel) are outside this card and are not assessed",
+    "The 1719 edition itself was not opened; the analysis is the article's, with its quotations from Daw, Stackhouse, Marshall and Music"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-BREED-1903",
+   "title": "David R. Breed, The History and Use of Hymns and Hymn-Tunes (New York, Chicago, Toronto: Fleming H. Revell, 1903), chapter VI \"The Best Hymns\", pp. 82-85",
+   "url": "https://archive.org/stream/historyandusehym007965mbp/historyandusehym007965mbp_djvu.txt",
+   "type": "Full text of a 1903 handbook of hymnology (public domain), with its account of King's Anglican Hymnology",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "James King's Anglican Hymnology (London: Hatchards, 1885) collated 52 representative hymnals used in the Church of England at home and abroad",
+    "In King's examination not a single hymn received the votes of all the hymnals",
+    "Four hymns obtained fifty-one votes, within one vote of unanimity, and are \"frequently referred to as The Great Four\": Ken's \"All praise to thee, my God, this night\", Wesley's \"Hark! the Herald Angels Sing\", Cennick-Wesley's \"Lo! he comes with clouds descending\", and Toplady's \"Rock of Ages, cleft for me\"",
+    "Six further hymns obtained forty-nine votes",
+    "The term \"The Great Four\" is used in 1903 as an existing designation, not coined there as King's own label"
+   ],
+   "limits": [
+    "Read pp. 81-86 of the full text; the rest of the book was not read",
+    "This is the OCR full text of the archive.org copy, not a collation against a printed copy; King's own book was not read, so all King figures here are at second hand",
+    "The archive.org item is the copy of the 1903 edition (with a 1934 foreword in the same scan); page numbers cited are the printed ones visible in the text"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-BEATTIE-CAROLS",
+   "title": "Simon Beattie, catalogue \"Christmas carols\", item 01: Whitefield, Hymns for Social Worship (London: William Strahan, 1753)",
+   "url": "https://simonbeattie.co.uk/wp-content/uploads/2010/09/Christmas-Carols.pdf",
+   "type": "Antiquarian bookseller's descriptive catalogue (commercial), citing ESTC and Keyte's New Oxford Book of Carols",
+   "evidenceClass": "C",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD",
+    "LOCATOR_HOLD"
+   ],
+   "supports": [
+    "The catalogue describes a first edition, first issue of Whitefield's Hymns for Social Worship (London: William Strahan, 1753) and places Whitefield's revised opening at pp. 24-5 of that copy",
+    "It reports that ESTC records three copies of the first issue (British Library, Edinburgh, Rylands) and four of the second (Bodley, University College of Swansea, Morgan, Library of Congress)",
+    "It quotes Keyte (New Oxford Book of Carols, p. 328) on the omission of verses 8 and 10 and the substitution in verse 5"
+   ],
+   "limits": [
+    "A commercial catalogue: class C. It is a discovery lead and a bibliographic report, never sole support and never quote-safe",
+    "Neither the ESTC record nor the British Library copy was consulted; the pagination is therefore reported, not verified",
+    "The rights in the catalogue's own descriptions and images are unknown"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-SALZBURGERLAND-VERBREITUNG",
+   "title": "SalzburgerLand (SalzburgerLand Tourismus), \"Verbreitung\" — page on the spread of \"Stille Nacht\"",
+   "url": "https://www.salzburgerland.com/de/verbreitung/",
+   "type": "Tourism-board web page repeating the Stille Nacht research chronology, including the 2016 find of a Greis broadsheet",
+   "evidenceClass": "C",
+   "accessState": "LINK_ONLY",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD",
+    "PUBLICATION_HOLD",
+    "EVIDENCE_HOLD"
+   ],
+   "supports": [
+    "A link is registered because a search-index extract of the page dates a Joseph Greis broadsheet \"Vier schöne neue Weihnachtslieder\" (Steyr) to 1827-1832 and calls it the earliest text print of the song",
+    "The same extract places the Friese print between 1832 and 1834 and the Berlin inquiry of 1854 in the Michael Haydn context"
+   ],
+   "limits": [
+    "The page was NOT opened: the registered address comes from a search result, so the entry is LINK_ONLY with no locator. Class C",
+    "It is a tourism-board text, not a research publication; the underlying claim (the Greis broadsheet as the oldest text print) belongs to the Stille Nacht research community and must be checked against the Society's own pages or the antiquarian record"
+   ]
   }
  ]
 }
