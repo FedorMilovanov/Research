@@ -74,14 +74,26 @@ Migne Reading Room предоставляет греческий текст, п�
 
 ## 5. Yule / jól — отдельная исследовательская линия
 
-Yule нельзя автоматически считать скандинавским названием Saturnalia или доказанным источником всех рождественских обычаев. Следует отдельно собрать:
-- ранние англосаксонские календарные свидетельства у Беды;
-- древнескандинавские упоминания jól в сагах и скальдической поэзии;
-- даты, длительность и социальный контекст пиршеств;
-- поздние средневековые и раннемодерные описания;
-- историю перехода термина Yule в христианские языки и календарь.
+Yule / jól — отдельная исследовательская линия; её нельзя автоматически считать скандинавским названием Saturnalia или доказанным источником всех рождественских обычаев. В этой волне прочитаны Bede, *De temporum ratione* ch. 15, и соответствующие разделы докторской диссертации Martina Ceolin (University of Iceland, 2020).
 
-Пока не найдено и не прочитано точное первичное свидетельство, не приписывать конкретному обычаю «древнескандинавское происхождение».
+### Bede, *De temporum ratione* 15: Giuli и Modranicht
+Bede сообщает, что древние англы называли оба зимних месяца — соответствующие приблизительно декабрю и январю — *Giuli*. Он пишет, что год начинался за восемь дней до январских календ (25 декабря), а ночь, которую христиане теперь почитают, ранее называлась *Modranicht* («ночь матерей»). При этом Bede сам оговаривает: причина названия и ночных церемоний ему известна лишь предположительно (*ob causam, ut suspicamur*). В конце главы он связывает *Giuli* с поворотом солнца к удлинению дня.
+
+**Что это доказывает:** в начале VIII века Bede сохранял сведения об англосаксонских названиях двух зимних месяцев и о прежнем названии ночи, совпадавшей с христианским Рождеством в его календарной системе.
+
+**Чего это не доказывает:** что англы праздновали единый фестиваль с названием Yule именно 25 декабря; что *Modranicht* был праздником богини-матери; что все рождественские практики произошли из этого обряда. Bede — христианский автор, пишущий ретроспективно, а не очевидец дохристианского обряда.
+
+### Древнескандинавское jól и рассказ о Хаконе
+Snorri Sturluson, *Hákonar saga góða*, ch. 13, рассказывает, что король Хакон установил празднование jól в то же время, когда его отмечали христиане; ранее, по рассказу саги, праздник начинался в ночь *hǫkunótt* в середине зимы и продолжался три ночи. Это свидетельство содержится в средневековой саге, а не в современном событию документе. Нельзя превращать её сообщение в точный календарный факт без проверки текстовой истории, датировки и параллельного рассказа *Ágrip af Nóregskonunga sǫgum* (около 1190 года).
+
+### Современная академическая проверка
+Martina Ceolin, *The Multiple Facets of Time: Reckoning, Representing, and Understanding Time in Medieval Iceland* (PhD dissertation, University of Iceland, 2020), pp. 24–28, 33–37, 127–129, отмечает:
+- реконструкция дохристианского скандинавского календаря остаётся спорной; даже существование единой лунно-солнечной или недельной системы доказать трудно;
+- названия *ýlir* и *jólmánuðr* имеют параллели в Скандинавии, но их точная этимология и календарные границы не всегда ясны;
+- сведения о «слиянии» jól и Рождества приходят через средневековые тексты, включая Snorri и *Ágrip*, а не через прямые записи дохристианской эпохи;
+- календарные системы и праздничные даты менялись при христианизации и последующей синхронизации с юлианским календарём.
+
+Следовательно, корректно говорить о средневековых свидетельствах сезонного праздника jól и о поздних рассказах о его календарном сближении с христианским Рождеством. Прямую непрерывную линию от дохристианского обряда к каждому современному рождественскому обычаю эти источники не устанавливают.
 
 ## 6. Важные ограничения
 
@@ -106,9 +118,12 @@ Yule нельзя автоматически считать скандинавс
 - Libanius, *Oratio* 9, Greek text and edition details: https://eulogikon.org/works/libanius-antioch-orations-oration-9-swk-cr
 - John Chrysostom, *Homilia in Kalendas*, Greek text and translation, PG 48.953–962: https://www.mignereadingroom.org/PG/48/in_kalendas/953-962
 - Maria Veronese, “Asterius of Amaseia Between Libanius and John Chrysostom on the Kalends of January,” *Religions* 16(7), 873 (5 July 2025), full open-access article: https://doi.org/10.3390/rel16070873
+- Bede, *De temporum ratione*, ch. 15, Latin text, Bibliotheca Augustana: https://www.tha.de/~harsch/Chronologia/Lspost08/Bede/bed_ra15.html
+- Martina Ceolin, *The Multiple Facets of Time: Reckoning, Representing, and Understanding Time in Medieval Iceland* (PhD dissertation, University of Iceland, 2020), especially pp. 24–28, 33–37, 127–129: https://iris.unive.it/retrieve/handle/10278/3734893/223777/Martina_Ceolin_Multiple_Facets_vFINAL.docx.pdf
+- *Hákonar saga góða*, ch. 13, Old Norse text and edition locator (gateway; verify against critical edition): https://sedishcom.com/entries/jol/jol/
 - Seneca's English translation (Gummere), Ep. 18: https://classicalliberalarts.com/resources/SENECA_EPISTLES_1.pdf
 
-**Access:** PARTIAL_OBJECT — full text read for Seneca Ep. 18, Libanius Oration 9, Chrysostom's homily and Veronese 2025; Macrobius I.10 read in a digital Latin text, critical apparatus not checked; Martial, Pliny and Cambridge Kalends chapter not yet read.
+**Access:** PARTIAL_OBJECT — full text read for Seneca Ep. 18, Libanius Oration 9, Chrysostom's homily, Veronese 2025, Bede ch. 15 and Ceolin 2020 sections; Macrobius I.10 read in a digital Latin text, critical apparatus not checked; Martial, Pliny and Cambridge Kalends chapter not yet read.
 **Locator:** EXACT_LOCATOR_VERIFIED for the texts/sections above; COARSE_LOCATOR_ONLY for the uninspected Martial, Pliny and Cambridge chapter leads.
 **Rights:** RIGHTS_UNKNOWN for some reproductions and translations; the Veronese article is open access, but check license before reuse.
 **Publication:** BLOCKED — research dossier only; no publication approval.
