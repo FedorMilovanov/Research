@@ -994,3 +994,16 @@ This changes access status from secondary-translation-only to **FRENCH_OCR_TEXT_
 The French OCR of the 5 September division numeral is ambiguous (looks like 6e/5e), whereas Vasiliev's Russian translation reads 5-я дивизия. Keep the discrepancy open until image inspection. The 7 September narrative separately mentions the 10th Division ahead and Bonnet's 18th Line/11th Division; do not merge these formations.
 
 Next: visually inspect Gallica page images 698–701, resolve the 5e/6e numeral and OCR uncertainties, then read the remaining Bonnet pages if the full 32-page journal is accessible. The diary remains excluded from the 50-letter count. No purchase, merge, or publication without owner approval.
+
+
+## W66 — BnF official IIIF access route tested for Bonnet pp.657–660 · 2026-12-27
+
+The prior Gallica page-view route was insufficient for image retrieval: the legacy f698.highres endpoint was blocked by the automated retrieval path. A fresh check of the BnF's official API documentation identified the supported precomputed-image and IIIF Image v3 endpoints. The exact IIIF info.json for ark:/12148/bpt6k1153662/f698 was successfully retrieved and reports 1749 × 2481 px, max area 4,339,269 pixels, with webp and jpg preferred formats. The official image route is therefore technically resolvable at metadata level; the image binary itself was not returned by the available fetch/download interfaces (empty content / inaccessible), so this is not a visual collation.
+
+Tested metadata URL: https://openapi.bnf.fr/image/iiif/gallica/1.0.0/image/v3/ark:/12148/bpt6k1153662/f698/info.json
+Image request pattern: https://openapi.bnf.fr/image/iiif/gallica/1.0.0/image/v3/ark:/12148/bpt6k1153662/f698/full/max/0/default.jpg
+Official documentation: https://api.bnf.fr/fr/acceder-aux-images-et-aux-manifestes-iiif-de-gallica (IIIF Image v3, info.json, full-image and region request syntax); https://api.bnf.fr/fr/rechercher-et-recuperer-le-texte-des-documents-gallica (view-level OCR endpoints and quotas).
+
+Bounded result: page 698 metadata is confirmed; pages 699–701 have not yet been individually queried through info.json. Do not infer their dimensions or image retrieval success from page 698. The original scan remains IMAGE_COLLATION_PENDING. The French OCR 5e/6e numeral discrepancy remains unresolved. No source count change, no participant-letter count increment (Bonnet is a diary), no rights/publication HOLD release, no purchase, no merge.
+
+Next: retrieve image binaries for views 698–701 through an ordinary browser or another permitted image-capable route; inspect the full page images at readable resolution; record page-by-page findings and uncertainty before editing the transcription.
