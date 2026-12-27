@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 ## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
 
-Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 15 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
+Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 16 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
 
 | SRC | Что это | Класс | Доступ | Локатор | Права |
 |---|---|---|---|---|---|
@@ -1850,6 +1850,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 | SRC-HYMH004-BREED-1903 | Breed, *History and Use of Hymns and Hymn-Tunes*, 1903, с. 81–86 | B1 | частично | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-KING-1885 | King, *Anglican Hymnology*, 1885: введение с. v–xi, индекс 1-го ранга с. 41–42 | B1 | частично | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-MUSIKLAND-TIROL | Musikland Tirol, «Stille Nacht und Tirol»: путь через Циллерталь, принт, Verlagsnr. | B1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-HOCHRADNER-EXPERTISE | экспертиза Хохраднера (Mozarteum), 30.12.2010, `432.doc` — читана целиком | A3 | полный | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-BEATTIE-CAROLS | каталог Бити, item 01 (Уайтфилд 1753) | C | частично | грубый | RIGHTS_UNKNOWN |
 | SRC-HYMH004-SALZBURGERLAND-VERBREITUNG | SalzburgerLand, «Verbreitung» — только ссылка | C | ссылка | нет | RIGHTS_UNKNOWN |
 

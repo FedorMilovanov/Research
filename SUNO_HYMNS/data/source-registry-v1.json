@@ -3664,6 +3664,39 @@
     "A regional portal article, not a library record: the \"vermutlich 1833\" is an inference it repeats, and the Verlagsnummern are given without a bibliographic citation",
     "The facsimile of the Dresden title page is an image on the page; it was not examined, so whether the sheet bears a year remains unknown"
    ]
+  },
+  {
+   "id": "SRC-HYMH004-HOCHRADNER-EXPERTISE",
+   "title": "Thomas Hochradner (Universität Mozarteum Salzburg), Empfehlung zur Aufnahme des Elementes \"Weihnachtslied aus Salzburg 'Stille Nacht! Heilige Nacht!'\" in die nationale Liste, Salzburg, 30.12.2010 (file 432.doc)",
+   "url": "https://www.unesco.at/fileadmin/Redaktion/Kultur/IKE/IKE-DB/files/432.doc",
+   "type": "Expert recommendation accompanying the Austrian national-inventory submission, by a professor of musicology; a concise scholarly account of the song's documented history",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Dated Salzburg, 30 December 2010, addressed to Michael Neureiter as president of the Stille-Nacht-Gesellschaft; read in full (single chunk)",
+    "\"Von Mohr ist ein Autograph des Liedes, von Gruber sind deren vier erhalten. Hinzu kommen diverse Abschriften\"",
+    "All autographs stand in D major; the single exception is Gruber's 1836 orchestral arrangement for the Hallein parish church, transposed to E flat because of the woodwind",
+    "The organ-failure story is rejected: \"In Dokumenten deutet jedoch nichts auf eine defekte Orgel hin\"; the guitar was chosen because the song was performed before the crib at the end of the service",
+    "The Strassers exhibited as glovers at the Leipzig New Year fair in 1831 and returned in December of the following year, singing the song at the request of an anonymous reader's letter in the Leipziger Tageblatt",
+    "\"Ihre ... Fassung erschien zwischen 1832 und 1834 bei August Robert Friese in Dresden als »ächtes Tyroler-Lied« erstmals im Druck\", in C major, with three of the six stanzas kept and reordered as 1, 6, 2",
+    "The revised form that later displaced the original goes back essentially to Johann Hinrich Wichern; its most audible difference is that the final line begins on the ninth instead of the seventh",
+    "Prints called the song a \"Tirolerlied\" or gave no origin at all; the authors' names had been entirely forgotten",
+    "In 1854 the Royal Court Music Chapel in Berlin asked St Peter's in Salzburg who had written the song, \"wobei man ... offenbar an den eng mit St. Peter verbundenen Komponisten Johann Michael Haydn dachte\"; Gruber learned of it \"vermutlich\" because his younger son Felix was then a choirboy at St Peter's",
+    "Of the Authentische Veranlassung, \"Konzept und Reinschrift\" both survive in the Stille-Nacht-Archiv of the Keltenmuseum Hallein",
+    "The 1818 performance: Mohr sang the upper voice, Gruber the lower, the choir (perhaps the congregation) repeated the closing line, Mohr accompanied on the guitar"
+   ],
+   "limits": [
+    "An expert statement inside an application dossier (A3 as a document), not a peer-reviewed study and not a library record",
+    "It gives no inventory number for any autograph, so it does not close the LOCATOR_HOLD on Autograph VII",
+    "Its \"zwischen 1832 und 1834\" is a range, and the same author elsewhere lets the dossier say \"Vermutlich\" 1833; the sheet is not shown to bear a date",
+    "The Berlin inquiry of 1854 is reported, but the letter itself was not read here"
+   ]
   }
  ]
 }

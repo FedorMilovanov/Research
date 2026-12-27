@@ -3956,12 +3956,14 @@
     "SRC-HYMH004-STILLENACHT-TEXTMUSIK",
     "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
     "SRC-HYMH004-HA-SILENTNIGHT",
-    "SRC-HYMH004-UNESCO-BEWERBUNG"
+    "SRC-HYMH004-UNESCO-BEWERBUNG",
+    "SRC-HYMH004-HOCHRADNER-EXPERTISE"
    ],
    "notes": [
     "The two autographs are indeed different documents with different titles, scorings and dates: this part of the tested thesis holds.",
     "CONFLICT, both sides read: the Society's chronology says Autograph VII \"befindet sich seit 1995 in der Musikaliensammlung des Salzburg-Museums\"; the 2011 application dossier says it has been in that collection \"als Geschenk von F.X. Grubers Sohn Franz seit 1863\". Both can be true only if the two sentences mean different things (arrival of the sheet in 1863; entry into the Musikaliensammlung, or its identification, in 1995), and neither document says which.",
-    "The absence of the inventory number remains the single precise REQUEST_USER of this wave (dossier section 8.2)."
+    "The absence of the inventory number remains the single precise REQUEST_USER of this wave (dossier section 8.2).",
+    "The expert recommendation (30.12.2010) describes the autograph set without any signature either; it names no fond and no number, so it neither closes nor widens the gap."
    ],
    "holds": [
     "LOCATOR_HOLD",
@@ -3977,44 +3979,46 @@
   {
    "id": "CLM-HYMH004-SN-03",
    "topic": "Silent Night: the autograph corpus",
-   "claim": "Including Gruber's lost original of 24 December 1818, eight autograph copies by the song's creators are known; of the seven Gruber autographs, I, III and VI are lost, II, IV and V are in the Stille Nacht Archiv in Hallein, and VII is in the Salzburg Museum. Autograph II is the only one lacking the third stanza.",
+   "claim": "Of the song's authorial manuscripts, one is by Mohr and four by Gruber survive, all of them in D major except Gruber's 1836 Hallein orchestral arrangement in E flat; in the Society's numbering the autographs are I-VII, of which I (the 1818 'Urschrift'), III and VI are lost, while abstract copies by other hands also survive. Of Gruber's 'Authentische Veranlassung' both the draft and the fair copy are preserved in the Stille-Nacht-Archiv of the Keltenmuseum Hallein.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-STILLENACHT-TEXTMUSIK",
-    "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
-    "SRC-HYMH004-HA-SILENTNIGHT"
+    "SRC-HYMH004-UNESCO-BEWERBUNG",
+    "SRC-HYMH004-HOCHRADNER-EXPERTISE"
    ],
    "notes": [
-    "Gassner's numbering I-VII and Hochradner's a-g are two rival systems; this record uses Gassner because the holding organisation does.",
-    "The Hallein copies (II, IV, V) were not consulted in this wave."
+    "Two independent institutional texts give the same count — \"vier Autographen\" by Gruber — which matches the Society's seven numbered minus the three it lists as lost.",
+    "The D-major statement and its single E-flat exception are from the expert recommendation and are the cleanest short description of the surviving set.",
+    "\"Acht Autographen\" in common speech means the seven numbered Gruber items plus Mohr's; only five physical sheets survive."
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "The count \"eight\" is the Society's; the Hymnology Archive counts seven Gruber copies plus the Mohr autograph, which is the same total differently stated. Say \"eight copies by the creators\", not \"eight Gruber autographs\".",
-    "The Hallein archive's holdings are known only from the Society's list, not from the archive's catalogue."
+    "The autographs themselves were not examined; all four sources describe them from the holding institution.",
+    "The draft and fair copy of the Authentische Veranlassung are named by the expert; the archive's catalogue was not consulted."
    ],
    "projectLevel": true
   },
   {
    "id": "CLM-HYMH004-SN-04",
    "topic": "Silent Night: the first print",
-   "claim": "The first print of the song is the songbook \"Vier ächte Tyroler Lieder\" of the publisher A. R. Friese (Dresden and Leipzig), containing the Strasser siblings' three-stanza version (stanzas 1, 6 and 2 of six) and naming neither the poet nor the composer. The sheet is undated and the year is inferred: the Society's chronology says 1832, its own application dossier says \"Vermutlich\" 1833 and elsewhere \"zwischen 1832 und 1834 in Dresden\", the Tirol music-history portal says \"vermutlich 1833\" and gives the Verlagsnummern 81 (four voices) and 118 (voice with piano or guitar), and the Hymnology Archive prints \"[1833]\" with the year supplied.",
+   "claim": "The first print of the song is the songbook \"Vier ächte Tyroler Lieder\" of August Robert Friese (Dresden and Leipzig), containing the Strasser siblings' three-stanza version in C major (stanzas 1, 6 and 2 of six) and naming neither the poet nor the composer; prints of the period called the song a \"Tirolerlied\" or gave no origin at all. The sheet is undated and the year is inferred: the Society's chronology says 1832, its application dossier \"Vermutlich\" 1833 and elsewhere \"zwischen 1832 und 1834\", the musicologist's recommendation \"zwischen 1832 und 1834 bei August Robert Friese in Dresden\", the Tirol music-history portal \"vermutlich 1833\" with the Verlagsnummern 81 (four voices) and 118 (voice with piano or guitar), and the Hymnology Archive prints \"[1833]\" with the year supplied.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
     "SRC-HYMH004-HA-SILENTNIGHT",
     "SRC-HYMH004-UNESCO-BEWERBUNG",
-    "SRC-HYMH004-MUSIKLAND-TIROL"
+    "SRC-HYMH004-MUSIKLAND-TIROL",
+    "SRC-HYMH004-HOCHRADNER-EXPERTISE"
    ],
    "notes": [
     "This is the music print: the title describes a setting for four voices or for voice with pianoforte or guitar, not a text-only publication. The text-only layer is a separate record (CLM-HYMH004-SN-06).",
     "The Strassers are named on the title as the performers whose version was taken down; that is not an attribution of authorship.",
-    "The route to the print is now read in detail: Gewandhaus 19 January 1832, own concert 15 December 1832 in the Hotel de Pologne, the Leipzig Tageblatt request and its review, and Friese in the audience.",
-    "The 1836 Theomele reprint and the 1838 Catholic hymnal show how quickly the three-stanza form became the norm."
+    "C major and the reduced three stanzas were kept in later reprints; the form that in the end displaced the original is essentially Wichern's revision, recognisable by the final line beginning on the ninth rather than the seventh.",
+    "The route to the print is now read in detail: Gewandhaus 19 January 1832, own concert 15 December 1832 in the Hotel de Pologne, the Leipzig Tageblatt reader's request and its review, and Friese in the audience. The expert dates the Strassers' Leipzig fair appearance to 1831 and their return to December of the following year."
    ],
-   "evidenceGap": "Whether the printed sheet itself carries a year is unknown: no title-page image was examined, and the institutions themselves give 1832, \"vermutlich 1833\" and \"1832-1834\" for the same edition.",
+   "evidenceGap": "Whether the printed sheet itself carries a year is unknown and there is no consensus to fall back on: five read sources give 1832, \"vermutlich 1833\", \"1832-1834\" (twice, once by the musicologist) and \"[1833]\".",
    "nextCheck": "Examine a title-page facsimile at full resolution (the Tirol portal and the Hymnology Archive each print one) or a library record with the imprint; then fix one form, most likely \"[1832-1834], generally cited as 1833\".",
    "holds": [
     "EVIDENCE_HOLD",
@@ -4035,10 +4039,11 @@
    "sourceIds": [
     "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
     "SRC-HYMH004-HA-SILENTNIGHT",
-    "SRC-HYMH004-UNESCO-BEWERBUNG"
+    "SRC-HYMH004-UNESCO-BEWERBUNG",
+    "SRC-HYMH004-HOCHRADNER-EXPERTISE"
    ],
    "notes": [
-    "The Haydn name is now read in the applicant's own dossier, in the glossary contributed by the hymnologist Thomas Hochradner, and independently in the Hymnology Archive, which quotes Gruber's letter: \"some in Berlin believed the music was a folk tune or it had been written by Michael Haydn\".",
+    "The Haydn name is now read three times: in the applicant's glossary (Hochradner), in Hochradner's own recommendation (\"offenbar an den eng mit St. Peter verbundenen Komponisten Johann Michael Haydn dachte\"), and in the Hymnology Archive, which quotes Gruber's letter.",
     "The Society's chronology records the inquiry and the letter but not the Haydn name.",
     "The tested formulation that couples \"first print\" with \"Haydn attribution\" is therefore to be corrected, not rejected: both facts are real, but they are twenty years apart and belong to different documents."
    ],
@@ -4046,8 +4051,8 @@
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "The letter itself (Stille-Nacht-Archiv, Keltenmuseum Hallein) was not read; the German quotation is the reference work's.",
-    "The chain \"inquiry -> son Felix -> Gruber\" is the glossary's, marked there with \"dürfte\" (probability), not documented in a read source."
+    "The letter itself (Stille-Nacht-Archiv, Keltenmuseum Hallein) was not read; the German quotations are the expert's and the reference work's.",
+    "The chain \"inquiry -> son Felix -> Gruber\" is marked in both German texts with \"dürfte\"/\"vermutlich\", not documented in a read source."
    ],
    "projectLevel": true
   },

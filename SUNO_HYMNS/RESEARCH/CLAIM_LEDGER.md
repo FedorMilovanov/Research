@@ -1964,9 +1964,9 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 |---|---|---|
 | CLM-HYMH004-SN-01 | автограф Мора, ок. 1820–1825, Salzburg Museum BIB HS 1814-97, опознан 1995 | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-SN-02 | Gruber-Autograph VII, ок. 1860, Salzburg Museum; **номера нет**, и два документа расходятся в дате поступления (1863 против 1995) | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
-| CLM-HYMH004-SN-03 | восемь автографов создателей; I, III, VI утрачены | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-SN-04 | первопечать Friese, Дрезден, лист без даты: 1832 / «vermutlich 1833» / «1832–1834»; Verlagsnr. 81 (4 голоса) и 118 (голос + фп./гитара); без имён создателей, три строфы | SUPPORTED_WITH_SCOPE_LIMITS + EVIDENCE_HOLD |
-| CLM-HYMH004-SN-05 | атрибуция Михаилу Гайдну принадлежит запросу 1854 г., не принту (прочитано и в глоссарии Хохраднера) | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-SN-03 | один автограф Мора + четыре Грубера (все в D-dur, кроме Es-dur 1836); I, III, VI утрачены; «Authentische Veranlassung» — концепт и беловик в Hallein | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-SN-04 | первопечать **August Robert Friese**, Дрезден, лист без даты: 1832 / «vermutlich 1833» / «1832–1834» (дважды, в т.ч. у музыковеда); Verlagsnr. 81 (4 голоса) и 118 (голос + фп./гитара); C-dur, без имён создателей, три строфы 1/6/2 | SUPPORTED_WITH_SCOPE_LIMITS + EVIDENCE_HOLD |
+| CLM-HYMH004-SN-05 | атрибуция Михаилу Гайдну принадлежит запросу 1854 г., не принту (глоссарий Хохраднера, его же экспертиза, HA) | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-SN-06 | какой принт первый **текстовый** (1838 против листка Greis) | EVIDENCE_HOLD |
 | CLM-HYMH004-SN-07 | Nationales Verzeichnis, «aufgenommen 2011», ID 275 | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-AF-01 | рукописи Уэйда 1746–1767; древнейший — «якобитский» ок. 1743/44 | SUPPORTED_WITH_SCOPE_LIMITS |
