@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 ## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
 
-Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 18 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
+Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 20 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
 
 | SRC | Что это | Класс | Доступ | Локатор | Права |
 |---|---|---|---|---|---|
@@ -1853,6 +1853,8 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 | SRC-HYMH004-HOCHRADNER-EXPERTISE | экспертиза Хохраднера (Mozarteum), 30.12.2010, `432.doc` — читана целиком | A3 | полный | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-WHITEFIELD-1753 | Уайтфилд, *Hymns for social worship*, Strahan 1753 — скан (ESTC t028478), гимн на листе 35 | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-WHITEFIELD-1754 | Уайтфилд, *A collection of hymns…* 1754 — указатель с пагинацией («What News the Angels bring 25») | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-ZON-1996 | Zon, «The origin of *Adeste fideles*», *Early Music* 24/2 (1996), с. 279–288 — читано извлечением Gale | C | частично | точный | PERMISSION_REQUIRED |
+| SRC-HYMH004-STONYHURST-CATALOGUE-2024 | *A Descriptive Catalogue of the Early Modern MSS*, Stonyhurst 2024, раздел C VII на с. 158 | A3 | только каталог | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-BEATTIE-CAROLS | каталог Бити, item 01 (Уайтфилд 1753) | C | частично | грубый | RIGHTS_UNKNOWN |
 | SRC-HYMH004-SALZBURGERLAND-VERBREITUNG | SalzburgerLand, «Verbreitung» — только ссылка | C | ссылка | нет | RIGHTS_UNKNOWN |
 

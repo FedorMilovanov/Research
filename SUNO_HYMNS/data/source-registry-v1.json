@@ -3751,6 +3751,58 @@
     "It is a later edition, not the first: its page numbers corroborate the 1753 placement but cannot by themselves prove the 1753 folios",
     "Same OCR conditions as the 1753 scan; page numbers appear only in the index, which OCR read cleanly"
    ]
+  },
+  {
+   "id": "SRC-HYMH004-ZON-1996",
+   "title": "Bennett Zon, \"The origin of 'Adeste fideles'\", Early Music 24/2 (Oxford University Press, May 1996), pp. 279-288, doi:10.1093/earlyj/XXIV.2.279",
+   "url": "https://go.gale.com/ps/i.do?id=GALE%7CA18378884&v=2.1&it=r&p=AONE",
+   "type": "The standard modern study of the hymn's origin; read here only as the search-engine extract of the Gale Academic OneFile record, which reproduces long verbatim passages",
+   "evidenceClass": "C",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PERMISSION_REQUIRED",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Wade's manuscripts listed with current locations, among them \"Cantus Diversi (1751) [Lancashire, Stonyhurst College Archives, Ms. C VII ...]\" — an independent confirmation of the shelfmark",
+    "\"The earliest versions of Adeste fideles appear in the following manuscripts: (1) Modus Intonandi Gloria Patri (1750); (2) Vesperale Novum (1750); (3) Cantus Diversi (1751); (4) Vesperale Novum (1754); (5) Antiphonae (1760); (6) Cantus Diversi (1761); (7) The Heptenstall Vesperal\" — the earliest dated witnesses begin in 1750",
+    "\"Stephan judges that the first manuscript to include Adeste dates from around 1745\" — the undated manuscript reproduced in Stephan's 1947 article",
+    "\"the well-known duple-metred tune first found in print in An Essay on the Church Plain Chant (1782)\" — an independent statement of the first printed music",
+    "\"Wade ascribes authorship to no tune in any of his volumes\" — the compiler never names himself as author",
+    "Wade's manuscripts \"point to England instead\" of Douai, and their Masses carry foreign embassy chapel headings (Missa Sardonica, Hyspanica, Italica, Portugallis, Polonica)"
+   ],
+   "limits": [
+    "Not the article itself: only a search-engine extract of the Gale record, whose text is verbatim but partial. The article must be opened before anything here is quoted in a product.",
+    "Class C accordingly: context and corroboration, never the sole support of a claim.",
+    "The extract merges the article's body with Gale's own abstract and keywords; the sentence boundaries inside it cannot be relied on."
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-STONYHURST-CATALOGUE-2024",
+   "title": "Joseph Reed (College Archives Manager), A Descriptive Catalogue of the Early Modern MSS (c.1550-1799), Stonyhurst College, 2024 — section C VII, p. 158",
+   "url": "https://resources.finalsite.net/images/v1727290122/stonyhurstacuk/yqslnccom1sg2lzbtljt/EarlyModernMSSCatalogueStonyhurst.pdf",
+   "type": "The holding institution's own descriptive catalogue; read only as its front matter and table of contents, which fix where section C VII begins",
+   "evidenceClass": "A3",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD",
+    "LOCATOR_HOLD"
+   ],
+   "supports": [
+    "\"A Descriptive Catalogue of the Early Modern MSS (c1550-1799) by Joseph Reed, College Archives Manager, 2024\" — an institutional finding aid for exactly the class of manuscript in question",
+    "Its table of contents places the C VII section at p. 158, so the shelfmark has a named catalogue and a page",
+    "The catalogue's stated conventions: each entry gives shelfmark, title, notes (author, constituent items, provenance), binding, hands, extent, dimensions, date; entries record whether a manuscript was present at Stonyhurst by the mid-19th century via the 1850s catalogue B I 5"
+   ],
+   "limits": [
+    "The entry for C VII 7 itself was not read: the PDF is longer than the reader parses, and the search extract surfaced only the front matter and contents",
+    "So the shelfmark has a catalogue address, not yet a catalogue description; LOCATOR_HOLD is narrowed, not lifted"
+   ]
   }
  ]
 }

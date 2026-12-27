@@ -4105,43 +4105,48 @@
   {
    "id": "CLM-HYMH004-AF-01",
    "topic": "Adeste fideles: the Wade manuscripts",
-   "claim": "The hymn is transmitted in manuscript copies made by John Francis Wade. The dated copies run from 1746 (Clongowes Wood College, now lost) through 1750 (Glasgow GB 247 MS Euing R.d.90^2 pp. 48-50; Durham Vesperale Novum), 1751 (Stonyhurst), 1754 (Smith College 783.2 V636), 1756 and 1757 (Emory MSS 072 and 073), 1760 (two at St Edmund's College), 1761 (Stanbrook) and 1767 (St Edmund's Heptenstall Vesperal). An undated \"Jacobite\" copy, c.1743/44, is the oldest known and is now lost.",
+   "claim": "The hymn survives first in John Francis Wade's manuscript collections, not in print. His dated witnesses run from 1749 to 1767 (Cantus Diversi 1749, Royal College of Music; Modus Intonandi Gloria Patri 1750, Glasgow; Vesperale Novum 1750; Cantus Diversi 1751, Stonyhurst; Vesperale Novum 1754, Smith College; Emory 1756/57; Antiphonae 1760; Cantus Diversi 1761; Heptenstal 1767), while the single oldest copy is an undated manuscript reproduced by Stephan in 1947 and now lost. Its date is given differently by different authorities: \"around 1745\" in Zon's account of Stephan's judgement, \"c.1743/44\" in the reference literature.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
-    "SRC-HYMH004-HA-ADESTE"
+    "SRC-HYMH004-HA-ADESTE",
+    "SRC-HYMH004-ZON-1996"
    ],
    "notes": [
-    "The tested range \"1749-1767\" is close but not exact: the earliest dated copy read here is 1746 and the earliest copy of all is the undated Jacobite one of c.1743/44. 1749 is the date of a Cantus Diversi listed by Zon (Royal College of Music MS 2030), which this wave did not read.",
-    "The direction of development the descriptions give is consistent: triple metre in the earliest copies, duple from 1756, and increasingly word-based barring from 1760."
+    "The spread of dates for the lost copy is the one genuinely live disagreement in this claim and is recorded as such, not averaged.",
+    "Zon's own list of \"the earliest versions\" starts in 1750, because he lists only dated manuscripts; the undated Jacobite copy sits outside that list.",
+    "Wade ascribes authorship to no tune in any of his volumes (Zon), which is why the attribution question cannot be settled from the manuscripts alone."
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "Single B1 source for every shelfmark; Zon's and Stephan's studies were not read.",
-    "Two copies are recorded as lost and one as missing since 2019; shelfmarks for lost copies describe the record, not a holding."
+    "Zon is read only through a search-engine extract of the Gale record (class C); the article itself was not opened.",
+    "None of the manuscripts was examined; all locations and dates are second-hand."
    ],
    "projectLevel": true
   },
   {
    "id": "CLM-HYMH004-AF-02",
    "topic": "Adeste fideles: what \"Cantus Diversi 1751\" is",
-   "claim": "\"Cantus Diversi\" dated 1751 is a MANUSCRIPT, not a printed book: it is Stonyhurst College Archives, MS C vii 7, pp. 181-183, written for Nicholas King, in triple metre, with the refrain already revised to \"Venite adoremus\"; one page was reproduced by Dom John Stephan in his 1947 study.",
+   "claim": "The \"Cantus Diversi\" of 1751 is a manuscript, not a printed book: Stonyhurst College Archives, MS C vii 7, pp. 181-183, made probably for Nicholas King, in triple metre, with the refrain already revised to \"Venite adoremus\". The shelfmark is confirmed independently by Zon (1996) and by the reference literature, and the holding institution's 2024 descriptive catalogue places its C VII section at p. 158 — but that catalogue's entry has not been read.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
-    "SRC-HYMH004-HA-ADESTE"
+    "SRC-HYMH004-HA-ADESTE",
+    "SRC-HYMH004-ZON-1996",
+    "SRC-HYMH004-STONYHURST-CATALOGUE-2024"
    ],
    "notes": [
-    "This corrects a widely repeated error that Wade \"published\" Cantus Diversi as a printed compilation and that it is the first printed source of Adeste fideles. The first printed text is the Evening Office of 1760 (CLM-HYMH004-AF-03); the first printed music is Webbe 1782 (CLM-HYMH004-AF-04).",
-    "Methodological consequence: ESTC catalogues printed books, so it cannot confirm a manuscript by definition. The tested requirement \"confirmation via catalogue/ESTC\" is unfulfillable in this part; confirmation must come from the Stonyhurst archive catalogue or from the published reproduction."
+    "The manuscript/print confusion is the single most common error about this hymn: ESTC cannot settle it, because ESTC catalogues printed books.",
+    "Zon's list places this manuscript third among the earliest dated witnesses, after the two 1750 volumes.",
+    "Stephan's inference that the copy was made for the English College at Lisbon is doubted by the reference literature, which reads the embassy-chapel headings in the same volume as evidence of London use."
    ],
    "holds": [
     "LOCATOR_HOLD",
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "The Stonyhurst archive catalogue was not opened; the shelfmark and pagination are as the reference work prints them and as Stephan reproduced them in 1947.",
-    "That the volume was made for Nicholas King rests on Grattan Flood and Lightwood as reported by the reference work, not on a document read here."
+    "The manuscript and the catalogue entry were not examined; pages 181-183 are the reference literature's, not a collation.",
+    "Zon's extract prints the shelfmark truncated (\"Ms. C VII\"), so the final \"7\" rests on the reference literature."
    ],
    "projectLevel": true
   },
@@ -4172,12 +4177,14 @@
    "claim": "The first two musical printings were both edited by Samuel Webbe: An Essay on the Church Plain Chant, Part Second (London: J.P. Coghlan, 1782), which used all four stanzas for melody and bass and regularized Wade's melody into duple measure, and A Collection of Motetts or Antiphons (London: T. Jones, 1792), in a four-part arrangement.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
-    "SRC-HYMH004-HA-ADESTE"
+    "SRC-HYMH004-HA-ADESTE",
+    "SRC-HYMH004-ZON-1996"
    ],
    "notes": [
     "This settles 1782 as the music print; 1792 is a second, four-part publication, not an alternative first date.",
     "A subscription preview of the 1782 book, with the melody on a five-line staff, appeared in The Laity's Directory for 1781, dated 15 November 1780; that preview is a prospectus, not the first music print.",
-    "The tested alternative \"Webbe 1782/1792\" is thus not a choice: 1782 first, 1792 second."
+    "The tested alternative \"Webbe 1782/1792\" is thus not a choice: 1782 first, 1792 second.",
+    "Zon independently states that the well-known duple-metre form of the tune is \"first found in print in An Essay on the Church Plain Chant (1782)\", which corroborates Webbe 1782 as the music print and separates it from the 1792 Motetts."
    ],
    "holds": [
     "PUBLICATION_HOLD"

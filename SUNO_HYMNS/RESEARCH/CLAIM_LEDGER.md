@@ -1969,8 +1969,8 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 | CLM-HYMH004-SN-05 | атрибуция Михаилу Гайдну принадлежит запросу 1854 г., не принту (глоссарий Хохраднера, его же экспертиза, HA) | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-SN-06 | какой принт первый **текстовый** (1838 против листка Greis) | EVIDENCE_HOLD |
 | CLM-HYMH004-SN-07 | Nationales Verzeichnis, «aufgenommen 2011», ID 275 | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-AF-01 | рукописи Уэйда 1746–1767; древнейший — «якобитский» ок. 1743/44 | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-AF-02 | *Cantus Diversi* 1751 — **рукопись** Stonyhurst MS C vii 7, pp. 181–183 | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
+| CLM-HYMH004-AF-01 | рукописи Уэйда 1749–1767 (датированные с 1750); древнейший — утраченный безымянный список, датируемый **по-разному**: «around 1745» (Зон о Стефане) против «ок. 1743/44» (справочная литература) | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-02 | *Cantus Diversi* 1751 — **рукопись** Stonyhurst MS C vii 7, pp. 181–183; шифр подтверждён Зоном, каталог 2024 г. ставит раздел C VII на с. 158, но сама запись не прочитана | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
 | CLM-HYMH004-AF-03 | первый печатный текст — *Evening Office of the Church*, 1760, четыре строфы | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-AF-04 | первая музыка — Webbe 1782; 1792 — второе издание, не альтернатива | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-AF-05 | Оукли ок. 1841 → печать 1846 → Мюррей 1852 → Бейкер HA&M 1861 | SUPPORTED_WITH_SCOPE_LIMITS |
