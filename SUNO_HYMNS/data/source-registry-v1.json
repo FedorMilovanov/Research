@@ -3451,6 +3451,32 @@
     "A secondary encyclopedia quoting a songbook it does not reproduce: 'ce chant' must be collated against the 1842 Choix de cantiques before the post's 'leur chant' is declared a substitution rather than a variant.",
     "The article does not date the English paraphrase or name a translator, so it supports nothing about Chadwick."
    ]
+  },
+  {
+   "id": "SRC-CRIT-WHITEFIELD-1753",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (London: William Strahan, 1753)",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1753",
+   "type": "Primary printed hymnal, read in the OCR text layer plus the item's search-inside index",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD"
+   ],
+   "supports": [
+    "Hymn XXXI, 'Christ's Birth', prints eight four-line stanzas under the incipit 'Hark! the Herald Angels sing'",
+    "Its stanzas are Wesley's 1-7 and 9; Wesley's stanzas 8 ('Now display thy saving Pow'r') and 10 ('Let us Thee, tho' lost, regain') are absent",
+    "Whitefield also rewrites the second couplet of stanza 2 ('Nature rise and worship him, Who is born at Bethlehem' for Wesley's 'Universal Nature say, Christ, the Lord, is born to Day')",
+    "Stanza 9 ends 'Work it in us by thy Love' where Wesley has 'Reinstatest us in thy Love'",
+    "The preface states the hymns were 'so altered in some Particulars, that I think all may safely concur in singing them' and that three or four stanzas with a doxology suffice"
+   ],
+   "limits": [
+    "Read as OCR text of the scan plus the item's full-text index; the page images were not collated, so typographic claims stay under ARCHIVE_HOLD.",
+    "The absence of Wesley's stanzas 8 and 10 was established by two negative full-text queries ('display thy', 'regain'), which is weaker than reading every line of the page: an OCR failure cannot be excluded with absolute certainty, though the eight stanzas transcribed in order leave no gap.",
+    "The book is the 1753 first edition of the collection; later Whitefield editions (1754-1801) are not collated and may differ."
+   ]
   }
  ]
 }

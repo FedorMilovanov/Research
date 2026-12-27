@@ -1957,7 +1957,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 # CRIT-004 — рождественский цикл @hymnsforgod: тезисы разбора
 
-Карточка разбора: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md`. Разбор не является одобрением: ни один гимн цикла не переводится в очередь на пение.
+Карточка разбора: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md`, лист правок — Приложение A там же. Разбор не является одобрением: ни один гимн цикла не переводится в очередь на пение.
 
 ### CLM-CRIT-004-POSTS-SHA — Объект разбора — именно релиз-кандидат, а не рабочая копия
 
@@ -2021,24 +2021,23 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-CRIT-004-HARK-WHITEFIELD-OMISSIONS — Hark: «Уайтфилд опустил восьмой и десятый куплеты»
 
-**Claim:** Точное утверждение об усечении текста Уайтфилдом в 1753 году ничем не подтверждено: сборник Уайтфилда не читался. При этом A&M 1861 печатает гимн в трёх строфах, то есть к 1861 году текст был усечён церковным сборником независимо от того, что сделал Уайтфилд.
+**Claim:** Сборник Уайтфилда 1753 года печатает «Hark! the Herald Angels sing» как гимн XXXI «Christ's Birth» в восьми четырёхстишиях: это строфы Уэсли 1–7 и 9, а строфы 8 («Now display thy saving Pow'r») и 10 («Let us Thee, tho' lost, regain») отсутствуют. Утверждение поста «опустил восьмой и десятый куплеты» подтверждается первоисточником.
 
-**Review state:** EVIDENCE_HOLD · **Sources:** SRC-CRIT-WESLEY-1739, SRC-CRIT-AM-1861, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
-**Notes:** Альтернативное объяснение, которого в посте нет: утрата строф 7–10 документирована в A&M 1861, и это более поздний и лучше проверяемый механизм, чем личная правка Уайтфилда.
-**Notes:** Пока сборник 1753 г. не прочитан, формулировка поста остаётся непроверенным точным фактом.
-**Evidence gap:** Сборник Джорджа Уайтфилда 1753 г. не найден в доступных архивах и не читался.
-**Next check:** Найти «Hymns and Spiritual Songs» (Уайтфилд, 1753) и сверить состав строф «Hark».
-**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-WHITEFIELD-1753, SRC-CRIT-WESLEY-1739, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
+**Notes:** Но правка Уайтфилда шире, чем сказано в посте: он переписал и второй двустишие строфы 2 («Nature rise and worship him, Who is born at Bethlehem» вместо «Universal Nature say, Christ, the Lord, is born to Day»), и последнюю строку строфы 9 («Work it in us by thy Love»).
+**Notes:** Отсутствие строф 8 и 10 установлено двумя отрицательными запросами по распознанному тексту; порядок восьми выписанных строф разрыва не оставляет.
+**Notes:** Это снимает EVIDENCE_HOLD с самого «точного факта» карточки: он оказался верным.
+**HOLDs:** ARCHIVE_HOLD
 
 ### CLM-CRIT-004-HARK-1782-STANDARD-FORM — Hark: «С 1782 года… в ставшей стандартной форме с припевом»
 
-**Claim:** Хронологический дефект: «ставшая стандартной форма с припевом» — итог XIX века, а не состояние 1782 года; в прочитанном A&M 1861 припева, который пост приписывает стандарту, не видно, хотя состав строф гимна 43 я не транскрибировал.
+**Claim:** Хронологический дефект остаётся только в датировке: припев «Hark! the herald-angels sing / Glory to the new-born King» в печатной форме есть (A&M 1861 повторяет его после каждой из трёх сдвоенных строф), но приписывать эту форму 1782 году не на чем — дополнения к «New Version» того года не читаны.
 
 **Review state:** EVIDENCE_HOLD · **Sources:** SRC-CRIT-AM-1861, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
-**Notes:** Требует двух действий: прочитать дополнения к «New Version» 1782 г. и перечитать A&M 1861, гимн 43, целиком (состав строф и наличие припева). Отсутствие припева в A&M 1861 — впечатление чтения, а не установленный факт: поэтому пункт остаётся открытым, а не превращается в опровержение.
-**Notes:** До этого утверждение нельзя печатать: оно соединяет дату XVIII в. с итогом XIX в.
-**Evidence gap:** Дополнения к «New Version» Тейта и Брейди 1782 г. не читаны; A&M 1861, гимн 43, прочитан без транскрипции строф.
-**Next check:** Перечитать A&M 1861, гимн 43, целиком; затем найти печать 1782 г.
+**Notes:** Поправка к моему собственному первому чтению: впечатление «припева нет» было неверным, припев в A&M 1861 есть.
+**Notes:** Ставится под сомнение не существование формы, а её дата: «ставшая стандартной» — характеристика XIX в.
+**Evidence gap:** Дополнения к «New Version» Тейта и Брейди 1782 г. не приобретены.
+**Next check:** Найти печать 1782 г. и проверить, есть ли там «Hark» и в какой форме.
 **HOLDs:** EVIDENCE_HOLD, LOCATOR_HOLD
 
 ### CLM-CRIT-004-HARK-KING-SURVEY — Hark: «51 из 52 сборников» и «великая четвёрка»
@@ -2124,6 +2123,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** EVIDENCE_HOLD · **Sources:** SRC-CRIT-HYMNSFORGOD-CYCLE-V1, SRC-CRIT-STILLE-NACHT-DEWIKI · **Level:** project
 **Notes:** Конфликт неразрешён и не должен решаться голосованием источников: одна буква в «Authentische Veranlassung» закрывает вопрос.
 **Notes:** До чтения документа в тексте допустимо «Грубер — вторым голосом».
+**Notes:** Справочная статья добавляет: Грубер пел вторую партию. Безопасная формулировка на сегодня — «Грубер вёл второй голос».
 **Evidence gap:** «Authentische Veranlassung» Грубера (1854) не читана.
 **Next check:** Найти факсимиле «Authentische Veranlassung» и прочитать описание первого исполнения.
 **HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD
@@ -2220,14 +2220,13 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-CRIT-004-AM-1861-SHALL-COME — Veni Emmanuel: A&M 1861 и припев «shall come to thee»
 
-**Claim:** Статья утверждает, что A&M 1861 даёт припев «shall come to thee, O Israel»; при чтении гимна 42–43 и адвентского раздела печатный текст Veni Emmanuel был найден, но припев прочитан не с полной уверенностью, поэтому утверждение остаётся непроверенным.
+**Claim:** A&M 1861 печатает «O come, O come, Emmanuel» в пяти строфах с припевом «Rejoice! Rejoice! Emmanuel / Shall come to thee, O Israel!» — утверждение статьи подтверждено чтением гимна.
 
-**Review state:** EVIDENCE_HOLD · **Sources:** SRC-CRIT-AM-1861, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
-**Notes:** Это тот случай, когда честнее признать неполное чтение, чем подтвердить удобную формулу.
-**Notes:** Пункт важен: на этом припеве держится вся линия статьи о смене «родится» на «придёт».
-**Evidence gap:** Припев A&M 1861 прочитан фрагментарно, OCR неоднозначен.
-**Next check:** Перечитать гимн O come, O come, Emmanuel в A&M 1861 по образам страниц и выписать припев дословно.
-**HOLDs:** EVIDENCE_HOLD, LOCATOR_HOLD
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-AM-1861, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
+**Notes:** Пятая строфа A&M иная, чем у Нила 1851: «O come, O come, Thou Lord of Might, / Who to Thy tribes, on Sinai's height…» — то есть сборник вернул в текст материал антифона, которого у Нила в 1851 г. не было.
+**Notes:** Это усиливает тезис статьи о переработке текста в Англии, а не ослабляет его; но правка не сводится к припеву.
+**Notes:** Проверено по OCR-тексту; страницы не сверялись.
+**HOLDs:** ARCHIVE_HOLD
 
 ### CLM-CRIT-004-RU-TEXT-ATTRIBUTION — Русский песенный текст: атрибуция и права
 
@@ -2247,3 +2246,34 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Notes:** Рабочие формулы: «семистрофный текст известен по Cäcilia (1874); более ранних печатных свидетелей мы не нашли»; «известный полный перевод — Нокс, 1939»; «во многих общинах».
 **Notes:** Ни одна из трёх формулировок не является ложью — все три являются превосходными степенями без локатора.
 **HOLDs:** —
+
+### CLM-CRIT-004-HARK-AM-1861-DROP-7-9 — Hark: кто усек текст дальше — сборник, а не Уайтфилд
+
+**Claim:** A&M 1861 печатает «Hark! the herald-angels sing» тремя сдвоенными строфами: это строфы Уэсли 1–2, 3–4 и 5–6 с припевом после каждой; строфы 7–10 (Desire of Nations, saving Pow'r, Second Adam, «tho' lost, regain») в сборнике отсутствуют, хотя у Уайтфилда 1753 г. строфы 7 и 9 ещё стоят.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-AM-1861, SRC-CRIT-WHITEFIELD-1753, SRC-CRIT-WESLEY-1739 · **Level:** project
+**Notes:** Отсюда точное разделение потерь: строфы 8 и 10 убрал Уайтфилд в 1753 г., строфы 7 и 9 ушли позже, в церковных сборниках XIX в. Пост приписывает всю потерю Уайтфилду.
+**Notes:** Это альтернативное объяснение, которого в объекте нет, и оно опирается на две прочитанные печати.
+**Notes:** A&M 1861 даёт гимн в двух напевах (First Tone и Second Tone) — печатная форма закреплена за богослужением, а не за концертом.
+**HOLDs:** ARCHIVE_HOLD
+
+### CLM-CRIT-004-ADESTE-AM-1861-TEXT — Adeste: точный печатный текст 1861 года
+
+**Claim:** A&M 1861, гимн 42 («Let us now go even unto Bethlehem»), даёт четыре строфы с припевом «O come, let us adore Him, Christ the Lord» после каждой; вторая строфа — «GOD of GOD, LIGHT of LIGHT, / Lo! He abhors not the Virgin's womb; / Very GOD, Begotten, not created», четвёртая — «Yea, LORD, we greet Thee, / Born this happy morning; / Jesu, to Thee be glory given; / Word of the FATHER, Now in flesh appearing».
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-AM-1861, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
+**Notes:** Гимн несёт две никейские формулы, а не одну: «Begotten, not created» во второй строфе и «Word of the Father, now in flesh appearing» в четвёртой.
+**Notes:** Русский пост приводит только первую строфу, поэтому обе формулы в тексте поста отсутствуют — это и есть доктринальный пропуск.
+**Notes:** Латинская печать того же текста не читалась; утверждение держится на английском свидетеле 1861 г.
+**HOLDs:** ARCHIVE_HOLD
+
+### CLM-CRIT-004-SILENT-FIRST-PERFORMANCE — Silent Night: обстоятельства первого исполнения и объём текста
+
+**Claim:** Справочная статья описывает первое исполнение 24 декабря 1818 г. как дуэт: Мор (тенор, первая партия, гитара) и Грубер (баритон, вторая партия), напев в ре мажоре, вероятно на паралитургической службе у яслей; автограф Мора датируют примерно 1823 годом (найден в 1995 г.), а в общеизвестной форме поются первая, вторая и последняя строфы из шести.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-CRIT-STILLE-NACHT-DEWIKI, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
+**Notes:** Пост в остальном совпадает с этим описанием (Мариапфарр 1816, Оберндорф 1818, гитара, автограф Мора найден в 1995 г.).
+**Notes:** Расхождение одно и оно прямое: пост даёт Груберу бас, статья — баритон и вторую партию. Решает документ 1854 г.
+**Notes:** Уточнение по составу: трёхстрофная дрезденская форма 1833 г. брала строфы 1, 6 и 2, а общеизвестная форма поёт 1, 2 и последнюю — то есть «стандарт» менялся дважды.
+**Notes:** Опора вторичная; для печати нужен автограф или «Authentische Veranlassung».
+**HOLDs:** LOCATOR_HOLD

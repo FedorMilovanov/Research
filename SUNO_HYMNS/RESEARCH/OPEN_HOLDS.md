@@ -15,9 +15,9 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 21 | 32 |
+| `ARCHIVE_HOLD` | 22 | 35 |
 | `LOCATOR_HOLD` | 34 | 27 |
-| `EVIDENCE_HOLD` | 6 | 23 |
+| `EVIDENCE_HOLD` | 6 | 21 |
 | `RIGHTS_HOLD` | 133 | 44 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
@@ -34,6 +34,8 @@
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-CRIT-WESLEY-1739` — John Wesley, Hymns and Sacred Poems (1739), 'Hymn for Christmas-Day'  
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-WHITEFIELD-1753` — George Whitefield, A Collection of Hymns for Social Worship (London: William Strahan, 1753)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-ENSIE-VANDALE-1898` — Groot woordenboek der Nederlandsche taal (Van Dale, 1898) on Ensie  
   доступ: `LINK_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PERMISSION_REQUIRED`
 - `SRC-GTB-WNT-INTERFACE` — Geïntegreerde Taalbank — WNT/MNW/VMNW search interface  
@@ -71,8 +73,14 @@
 
 **Тезисы**
 
+- `CLM-CRIT-004-ADESTE-AM-1861-TEXT` — Adeste: точный печатный текст 1861 года  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-AM-1861-SHALL-COME` — Veni Emmanuel: A&M 1861 и припев «shall come to thee»  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-HARK-AM-1861-DROP-7-9` — Hark: кто усек текст дальше — сборник, а не Уайтфилд  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-HARK-WHITEFIELD-OMISSIONS` — Hark: «Уайтфилд опустил восьмой и десятый куплеты»  
-  статус: `EVIDENCE_HOLD`
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-NEALE-1851` — Veni Emmanuel: текст Нила 1851 года  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-SILENT-BASS-VS-BARITONE` — Silent Night: «Грубер — басом» против «баритон»  
@@ -215,8 +223,6 @@
   статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ADESTE-WEBBE-FIRST` — Adeste: «ноты с латинским текстом впервые опубликовал Веббе (1782)»  
   статус: `EVIDENCE_HOLD`
-- `CLM-CRIT-004-AM-1861-SHALL-COME` — Veni Emmanuel: A&M 1861 и припев «shall come to thee»  
-  статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ANGES-CE-CHANT` — Les Anges: «Redit leur chant» вместо «Redit ce chant»  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-ANGES-MELISMA-IRIS` — Les Anges: «шестнадцать нот» в мелизме и имя «Iris»  
@@ -232,6 +238,8 @@
 - `CLM-CRIT-004-OLT-FOREST-GREEN` — O Little Town: «Forest Green, собранную Ральфом Воэном Уильямсом»  
   статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-SILENT-1833-EDITION` — Silent Night: первое издание и происхождение трёх строф  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-SILENT-FIRST-PERFORMANCE` — Silent Night: обстоятельства первого исполнения и объём текста  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-SILENT-HAYDN-ATTRIBUTION` — Silent Night: приписывание авторства Михаилу Гайдну  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
@@ -291,15 +299,11 @@
   статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ADESTE-WEBBE-FIRST` — Adeste: «ноты с латинским текстом впервые опубликовал Веббе (1782)»  
   статус: `EVIDENCE_HOLD`
-- `CLM-CRIT-004-AM-1861-SHALL-COME` — Veni Emmanuel: A&M 1861 и припев «shall come to thee»  
-  статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ANGES-MELISMA-IRIS` — Les Anges: «шестнадцать нот» в мелизме и имя «Iris»  
   статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ANGES-ROCHE-1805` — Les Anges: «традиционная песнь с неизвестным автором»  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-HARK-1782-STANDARD-FORM` — Hark: «С 1782 года… в ставшей стандартной форме с припевом»  
-  статус: `EVIDENCE_HOLD`
-- `CLM-CRIT-004-HARK-WHITEFIELD-OMISSIONS` — Hark: «Уайтфилд опустил восьмой и десятый куплеты»  
   статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-JOY-PREPARE-ROOM` — Joy: «prepare Him room — отсылка к Лк 2:7»  
   статус: `VERIFIED_NEGATIVE`

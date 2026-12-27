@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 # CRIT-004 — источники рождественского цикла @hymnsforgod
 
-Добавлено 2026-12-27 разбором `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md`. Класс C у двух энциклопедий — не случайность: они годятся для ориентации и для постановки вопроса, но не как единственная опора цитаты или датировки.
+Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (обновлён 2026-12-27, волна 2). Класс C у двух энциклопедий — не случайность: они годятся для ориентации и для постановки вопроса, но не как единственная опора цитаты или датировки.
 
 ## SRC-CRIT-WATTS-1719 — Isaac Watts, The Psalms of David, imitated in the language of the New Testament (1719)
 
@@ -1954,3 +1954,22 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Supports: Roche's first stanza reads 'J'entends, là sur ces collines', and an 1818 variant by Auguste Seguin at Montpellier reworks the first of six stanzas
 - Limits / caveats: A secondary encyclopedia quoting a songbook it does not reproduce: 'ce chant' must be collated against the 1842 Choix de cantiques before the post's 'leur chant' is declared a substitution rather than a variant.
 - Limits / caveats: The article does not date the English paraphrase or name a translator, so it supports nothing about Chadwick.
+
+## SRC-CRIT-WHITEFIELD-1753 — George Whitefield, A Collection of Hymns for Social Worship (London: William Strahan, 1753)
+
+- URL: https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1753
+- Source role/type: Primary printed hymnal, read in the OCR text layer plus the item's search-inside index
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PUBLICATION_ELIGIBLE
+- Publication state: REFERENCE
+- HOLDs: ARCHIVE_HOLD
+- Supports: Hymn XXXI, 'Christ's Birth', prints eight four-line stanzas under the incipit 'Hark! the Herald Angels sing'
+- Supports: Its stanzas are Wesley's 1-7 and 9; Wesley's stanzas 8 ('Now display thy saving Pow'r') and 10 ('Let us Thee, tho' lost, regain') are absent
+- Supports: Whitefield also rewrites the second couplet of stanza 2 ('Nature rise and worship him, Who is born at Bethlehem' for Wesley's 'Universal Nature say, Christ, the Lord, is born to Day')
+- Supports: Stanza 9 ends 'Work it in us by thy Love' where Wesley has 'Reinstatest us in thy Love'
+- Supports: The preface states the hymns were 'so altered in some Particulars, that I think all may safely concur in singing them' and that three or four stanzas with a doxology suffice
+- Limits / caveats: Read as OCR text of the scan plus the item's full-text index; the page images were not collated, so typographic claims stay under ARCHIVE_HOLD.
+- Limits / caveats: The absence of Wesley's stanzas 8 and 10 was established by two negative full-text queries ('display thy', 'regain'), which is weaker than reading every line of the page: an OCR failure cannot be excluded with absolute certainty, though the eight stanzas transcribed in order leave no gap.
+- Limits / caveats: The book is the 1753 first edition of the collection; later Whitefield editions (1754-1801) are not collated and may differ.
