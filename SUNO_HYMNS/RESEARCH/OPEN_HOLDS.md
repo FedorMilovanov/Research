@@ -15,9 +15,9 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 23 | 39 |
-| `LOCATOR_HOLD` | 35 | 26 |
-| `EVIDENCE_HOLD` | 6 | 21 |
+| `ARCHIVE_HOLD` | 23 | 42 |
+| `LOCATOR_HOLD` | 35 | 25 |
+| `EVIDENCE_HOLD` | 6 | 20 |
 | `RIGHTS_HOLD` | 136 | 46 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
@@ -75,9 +75,15 @@
 
 **Тезисы**
 
+- `CLM-CRIT-004-ADESTE-1760-ENGLISH-TRINITARIAN` — Adeste: первый английский перевод усилил «Dominum» до «Three in One»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-ADESTE-1846-VS-1852` — Adeste: «первая известная публикация 1846» против «Мюррей ввёл начало в 1852»  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-ADESTE-AM-1861-TEXT` — Adeste: точный печатный текст 1861 года  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-ADESTE-REFRAIN-VARIANT` — Adeste: «venite adorate» в рукописях против «venite adoremus» в печати  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-ADESTE-WEBBE-FIRST` — Adeste: «ноты с латинским текстом впервые опубликовал Веббе (1782)»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-AM-1861-SHALL-COME` — Veni Emmanuel: A&M 1861 и припев «shall come to thee»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
@@ -231,8 +237,6 @@
 
 **Тезисы**
 
-- `CLM-CRIT-004-ADESTE-WEBBE-FIRST` — Adeste: «ноты с латинским текстом впервые опубликовал Веббе (1782)»  
-  статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ANGES-CE-CHANT` — Les Anges: «Redit leur chant» вместо «Redit ce chant»  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-ANGES-MELISMA-IRIS` — Les Anges: «шестнадцать нот» в мелизме и имя «Iris»  
@@ -305,8 +309,6 @@
 
 - `CLM-CAND-006-CRUYCE` — Candidate DUTCH-CAND-006: 't Cruyce van een christen, item 57  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
-- `CLM-CRIT-004-ADESTE-WEBBE-FIRST` — Adeste: «ноты с латинским текстом впервые опубликовал Веббе (1782)»  
-  статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ANGES-MELISMA-IRIS` — Les Anges: «шестнадцать нот» в мелизме и имя «Iris»  
   статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ANGES-ROCHE-1805` — Les Anges: «традиционная песнь с неизвестным автором»  

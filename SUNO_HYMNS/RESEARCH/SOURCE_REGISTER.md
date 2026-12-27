@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 # CRIT-004 — источники рождественского цикла @hymnsforgod
 
-Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–4, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» и у страниц Hymnology Archive — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
+Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–5, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» и у страниц Hymnology Archive — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
 
 ## SRC-CRIT-WATTS-1719 — Isaac Watts, The Psalms of David, imitated in the language of the New Testament (1719)
 
@@ -2040,6 +2040,10 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Rights state: PERMISSION_REQUIRED
 - Publication state: REFERENCE
 - HOLDs: RIGHTS_HOLD
+- Supports: Ранее печати 1782 г.: мелодия с одной строфой напечатана в проспекте издания в *The Laity's Directory* с датой на странице 15 ноября 1780 г.
+- Supports: *The Evening Office of the Church* (1760) — первая публикация текста, четыре строфы, латынь и прозаический английский в две колонки; английский перевод вольный (например, «Dominum» → «Three in One»); издание 1773 г. помечено «Printed for J.F.W.»
+- Supports: Ранние рукописи дают в припеве «venite adorate», а не литургически привычное «venite adoremus»
+- Supports: Зон (в передаче HA) различает два императива: «adeste» — «draw near / be at hand», «venite» — «come»
 - Supports: The Latin stanza quotes the Nicene Creed almost verbatim, replacing 'incarnatus est de Spiritu Sancto ex Maria Virgine' with 'gestant puellae viscera' and keeping 'Deum verum, genitum non factum'
 - Supports: Borderies wrote three replacement stanzas for Wade's last three, first printed in Office de Saint Omer (1822); an anonymous Magi stanza entered the canon via Thesaurus Animae Christianae (1857)
 - Supports: Webbe printed the tune with the Latin text in 1782 (Essay on the Church Plain Chant, part 2) and again in 1792
