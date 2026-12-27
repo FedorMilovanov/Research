@@ -37,7 +37,7 @@
 
 ### B. Гипотеза истории религий / влияния римского солнечного календаря
 
-Эта модель связывает выбор 25 декабря с римской символикой зимнего солнцестояния и культом Sol Invictus. В календаре 354 года рядом с христианскими датами присутствует запись о *Natalis Invicti*; исследователи спорят о том, что именно она свидетельствует о дате и статусе праздника Sol.
+Эта модель связывает выбор 25 декабря с римской символикой зимнего солнцестояния и культом Sol Invictus. В другой части того же корпуса — *Philocalian Calendar* (Part VI) — на 25 декабря стоит запись *N·INVICTI*. Это совпадение календарной даты важно для истории религий, но само по себе не доказывает прямое заимствование. Schmidt отмечает, что идентификация и подлинность этой записи также обсуждаются в научной литературе; её нельзя без оговорки переводить как бесспорно установленный «день рождения Sol Invictus».
 
 В популярном изложении гипотезу часто упрощают до формулы «христиане взяли Рождество у Сатурналий». Это неточно: Saturnalia официально приходились на 17 декабря, а не 25 декабря. Обсуждение Sol Invictus и зимнего солнцестояния — отдельная проблема, не тождественная Saturnalia.
 
@@ -82,6 +82,19 @@ Paul F. Bradshaw, “The Dating of Christmas: The Early Church,” в *The Oxfor
 
 Источник: [Oxford Academic, Bradshaw 2020](https://doi.org/10.1093/oxfordhb/9780198831464.013.2).
 
+## 6A. Claim-level evidence ledger
+
+| Claim | Current best support | Source class | Access | Locator | Publication |
+| --- | --- | --- | --- | --- | --- |
+| The *Depositio martyrum* records Christ's birth on 25 December | Mommsen, MGH *Chronica Minora* I (1892), p. 71, line 2; Schmidt 2015, p. 543 | A2 primary text / B1 corroboration | PARTIAL_OBJECT | EXACT_LOCATOR_VERIFIED | BLOCKED |
+| The 25 December entry is commonly treated as authentic, but interpolation has been argued | Schmidt 2015, p. 543 n. 2; Förster 2000 | B1 | PARTIAL_OBJECT | EXACT_LOCATOR_VERIFIED for Schmidt; COARSE for Förster | BLOCKED |
+| The *Philocalian Calendar* records *N·INVICTI* on 25 December | Mommsen, MGH edition, Part VI; Schmidt 2015, pp. 544–545 | A2 primary text / B1 analysis | PARTIAL_OBJECT | EXACT_LOCATOR_VERIFIED | BLOCKED |
+| Hippolytus may have inferred 25 December from Christian chronological calculations | Schmidt 2015, pp. 542–563 | B1 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | BLOCKED |
+| The Hippolytus argument is not conclusive because of textual, lexical and chronological uncertainties | Schmidt 2015, especially pp. 549–561 | B1 | FULL_OBJECT_VERIFIED | EXACT_LOCATOR_VERIFIED | BLOCKED |
+| Sol Invictus influence and calculation theory remain competing scholarly explanations | Nothaft 2012/2013; Hijmans 2003; Bradshaw 2020 | B1 | PARTIAL_OBJECT | COARSE_LOCATOR_ONLY | BLOCKED |
+
+**Policy note:** a fully read secondary article remains B1 and cannot by itself turn a disputed historical reconstruction into a quote-safe claim. The manuscript witnesses and critical editions must be checked separately.
+
 ## 7. Что можно утверждать на текущем этапе
 
 **Подтверждается доступными источниками:**
@@ -118,14 +131,14 @@ Paul F. Bradshaw, “The Dating of Christmas: The Early Church,” в *The Oxfor
 
 | Источник | Тип | Что реально проверено в этом проходе | Статус |
 | --- | --- | --- | --- |
-| *Chronography of 354*, *Depositio martyrum* | Первичный календарный текст | Латинская запись 25 декабря в цифровой транскрипции | Текстовый фрагмент прочитан; рукопись/критический аппарат не проверены |
-| Schmidt 2015, “Calculating December 25…” | Рецензируемая академическая статья, *Vigiliae Christianae* 69, pp. 542–563 | Полный PDF прочитан; проверены аргументы, рукописная передача, лексическая реконструкция и собственные оговорки автора | FULL_OBJECT_VERIFIED; вывод остаётся гипотезой, не установленным фактом |
-| Nothaft 2013, “Early Christian Chronology…” | Академическая статья, *Questions Liturgiques* 94, pp. 247–265 | Полная библиографическая запись и аннотация Peeters | PARTIAL_OBJECT; полный текст не прочитан |
-| Nothaft 2012, “The Origins of the Christmas Date…” | Академическая статья | Аннотация/страница издателя | Полный текст не прочитан |
-| Bradshaw 2020, “The Dating of Christmas…” | Академическая глава | Аннотация и библиографические сведения | Полный текст не прочитан |
-| Hijmans 2003, “Sol Invictus…” | Академическая статья, *Mouseion* 3.3, pp. 377–398 | Аннотация и библиографическая запись ResearchGate | PARTIAL_OBJECT; полный текст не прочитан |
-| *Popular Culture and the End of Antiquity…*, ch. 6 | Академическая глава | Страница Cambridge и описание аргумента | PARTIAL_OBJECT; полный текст главы не прочитан |
-| Tyndale House, “Who stole Christmas Day?” (30 Nov. 2026) | Интервью исследователя Thomas C. Schmidt | Полная доступная страница прочитана; пересказывает аргументы Schmidt о двух гипотезах и Hippolytus | PARTIAL_OBJECT; вторичный институциональный материал, не замена статье 2015 года |
+| *Chronography of 354*, *Depositio martyrum* | A2 — первичный календарный текст в критическом издании MGH | Латинская запись 25 декабря; Mommsen 1892, p. 71, line 2; цифровая транскрипция сверена | PARTIAL_OBJECT / EXACT_LOCATOR_VERIFIED / RIGHTS_UNKNOWN / BLOCKED — рукопись и критический аппарат ещё не сверены |
+| Schmidt 2015, “Calculating December 25…” | B1 — рецензируемая академическая статья, *Vigiliae Christianae* 69, pp. 542–563 | Полный PDF прочитан; проверены аргументы, рукописная передача, лексическая реконструкция и собственные оговорки автора | FULL_OBJECT_VERIFIED / EXACT_LOCATOR_VERIFIED / RIGHTS_UNKNOWN / BLOCKED — гипотеза, не quote-safe факт |
+| Nothaft 2013, “Early Christian Chronology…” | B1 — академическая статья, *Questions Liturgiques* 94, pp. 247–265 | Полная библиографическая запись и аннотация Peeters | PARTIAL_OBJECT / COARSE_LOCATOR_ONLY / RIGHTS_UNKNOWN / BLOCKED — полный текст не прочитан |
+| Nothaft 2012, “The Origins of the Christmas Date…” | B1 — академическая статья, *Church History* 81, pp. 903–911 | Аннотация Cambridge Core прочитана | PARTIAL_OBJECT / COARSE_LOCATOR_ONLY / RIGHTS_UNKNOWN / BLOCKED — полный текст не прочитан |
+| Bradshaw 2020, “The Dating of Christmas…” | B1 — академическая глава, *The Oxford Handbook of Christmas*, pp. 3–14 | Аннотация и библиографические сведения | PARTIAL_OBJECT / COARSE_LOCATOR_ONLY / RIGHTS_UNKNOWN / BLOCKED — полный текст не прочитан |
+| Hijmans 2003, “Sol Invictus…” | B1 — академическая статья, *Mouseion* 3.3, pp. 377–398 | Аннотация и библиографическая запись ResearchGate | PARTIAL_OBJECT / COARSE_LOCATOR_ONLY / RIGHTS_UNKNOWN / BLOCKED — полный текст не прочитан |
+| *Popular Culture and the End of Antiquity…*, ch. 6 | B1 — академическая глава | Страница Cambridge и описание аргумента | PARTIAL_OBJECT / COARSE_LOCATOR_ONLY / RIGHTS_UNKNOWN / BLOCKED — полный текст главы не прочитан |
+| Tyndale House, “Who stole Christmas Day?” (30 Nov. 2026) | B1 — институциональное интервью исследователя Thomas C. Schmidt | Полная доступная страница прочитана; пересказывает аргументы Schmidt о двух гипотезах и Hippolytus | PARTIAL_OBJECT / COARSE_LOCATOR_ONLY / RIGHTS_UNKNOWN / BLOCKED — вторичный материал, не замена статье 2015 года |
 
 ## 10. Следующие действия
 
@@ -138,4 +151,7 @@ Paul F. Bradshaw, “The Dating of Christmas: The Early Church,” в *The Oxfor
 7. Построить таблицу региональных свидетельств 6 января и 25 декабря: место, дата, текст, рукопись/издание, степень уверенности.
 8. Независимый редактор должен проверить, что статья не выдаёт исследовательскую гипотезу за установленный факт.
 
-**Publication state:** BLOCKED. Этот материал — исследовательское досье и черновик, не готовая публикация. Evidence/access/locator/rights states remain independent; full manuscript-level verification and source-quorum review are outstanding.
+**Access:** PARTIAL_OBJECT for the overall dossier; Schmidt 2015 is FULL_OBJECT_VERIFIED as an article, but its ancient textual witnesses are not independently collated.
+**Locator:** EXACT_LOCATOR_VERIFIED for the published article pages and the MGH entry; COARSE_LOCATOR_ONLY for several secondary leads.
+**Rights:** RIGHTS_UNKNOWN for reproducing images and some editions.
+**Publication:** BLOCKED. This is a research dossier, not an approved article. Evidence/access/locator/rights states remain independent; manuscript-level verification and source-quorum review are outstanding.
