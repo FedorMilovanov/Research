@@ -6538,6 +6538,30 @@
     "«Psalteriolum cantionum catholicarum» в перечне отсутствует: ни в разделе бревиариев и миссалов, ни в «subsidia litteraria»"
    ],
    "limits": "Читался OCR-слой (интернет-архив, скан Google). Просмотрены разделы о рукописях, печатных миссалах и «subsidia litteraria» (с. VII–XXIV, номера I–XVII); список мог продолжаться в невидимой части разворота, поэтому вывод «Псалтериолума в перечне нет» держится на прочитанном тексте, а не на полнотекстовом поиске по тому."
+  },
+  {
+   "id": "SRC-PHOS-VE-GREEN-1885",
+   "title": "Everard Green, F.S.A., «On the words “O Sapientia” in the Kalendar», *Archaeologia* 49 (London: Society of Antiquaries, 1885), с. 217–240 (читано, 1884 г., 11 декабря)",
+   "url": "https://archive.org/details/archaeologiaopt149sociuoft",
+   "type": "Статья в трудах Общества антиквариев: история великих «O»-антифонов, их число по церквам, календарные заметки, акростих",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "с. 223, прим. a — первое найденное печатное обсуждение акростиха: «If the first letter after each O, of the Gregorian O's, is read in the inverse order, that is upwards, the words Ero cras are formed», с напечатанной колонкой букв S-A-R-C-O-R-E → «Ero Cras»",
+    "Там же: акростих «gives not a little colouring to the words “cras” and “crastina”, which occur eighteen times in the Breviary Services for the Vigil of Christmas»",
+    "с. 220–221 — число «O» по церквам: семь (Рим, Лион, Тулон, Прага; бенедиктинцы, картузианцы, цистерцианцы, норбертинцы, францисканцы, доминиканцы, кармелиты), восемь (Анжер, Лангр, Суассон, Труа, Безансон, Байё, Реймс, Орлеан, Руан, Париж, Санта-Джустина в Падуе), девять (Сиена, Кутанс, Отён, Вьен, Тур, Фрежюс, Лизьё, Ле-Ман, Амьен, Аррас, Авранш, Санс, Осер), двенадцать (Чивидале, Аквилея, Бамберг, Фрайзинг, Аугсбург, Льеж, Констанц, Регенсбург, Зальцбург)",
+    "с. 221 — датировка: «very certain that they date from before the year 804 A.D., as one of them, O Clavis David, is mentioned in the life of Alcuin»; атрибуция Григорию — по Одерику Сиенскому (1213): «has tantum septem posuit Gregorius in antiphonario»",
+    "с. 224 — восьмой антифон «O Virgo Virginum» из Мецкого антифонария у Амалария (до 820); Пием V исключён, в 1725 возвращён как антифон праздника Expectatio",
+    "с. 221 — замечание о современной ему практике: восемь «O», «in an English form», с 1852 г. попадают в английские гимнники",
+    "с. 222, прим. a — ссылка на староанглийский метрический перевод восьми великих «O» Сарумского бревиария в приложении (E)"
+   ],
+   "limits": "Читался OCR-слой (скан Internet Archive, UofT). Прочитаны с. 217–225; дальше статья продолжается (приложения с текстами и переводом). Числа по церквам даны так, как их печатает Грин: это его сводка по бревиариям, а не наши собственные подсчёты. RIGHTS_HOLD на перепечатку изображения сохраняется."
   }
  ]
 }
