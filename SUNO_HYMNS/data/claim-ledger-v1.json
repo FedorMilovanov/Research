@@ -4355,7 +4355,7 @@
   {
    "id": "CLM-HYMH004-HK-01",
    "topic": "Hark! The Herald Angels Sing: Whitefield 1753",
-   "claim": "In the 1753 Strahan edition of Whitefield's hymnal the hymn is printed in four stanzas and begins \"HARK! the Herald Angels sing / Glory to the new-born King\" — Whitefield's new opening couplet — not Wesley's \"Hark how all the welkin rings\"; the word \"welkin\" occurs nowhere in the volume. The alterations named by the reference literature are all present in the print: \"Light and Life around he brings\", \"Fix in us thy heav'nly Home\", \"Work it in us by thy Love\". Wesley's stanzas eight and ten are absent, together with stanzas five to seven and nine.",
+   "claim": "In the 1753 Strahan edition of Whitefield's hymnal the hymn stands as hymn XXXI, \"Christ's Birth\", in EIGHT four-line stanzas — Wesley's ten minus the eighth and the tenth — and begins \"HARK! the Herald Angels sing / Glory to the new-born King\", Whitefield's new opening couplet, not Wesley's \"Hark how all the welkin rings\"; the word \"welkin\" occurs nowhere in the volume. Whitefield also rewrote the second stanza's closing couplet to \"Nature rise and worship him, / Who is born at Bethlehem\" — so Wesley's \"With th' angelic host proclaim\" is NOT in this print. The readings the reference literature names are all present: \"Light and Life around he brings\", \"Fix in us thy heav'nly Home\", \"Work it in us by thy Love\".",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-WHITEFIELD-1753",
@@ -4363,16 +4363,18 @@
     "SRC-HYMH004-BEATTIE-CAROLS"
    ],
    "notes": [
-    "The tested sentence \"changed only the opening couplet and dropped stanzas 8 and 10\" is refuted twice over: the print itself shows the further readings, and the volume keeps only four of the ten stanzas.",
-    "The hymn's placement immediately after a Nativity hymn and before \"What good news the angels bring\" confirms it was printed as a Christmas hymn, not as a general one.",
-    "The four-stanza form is the one that passed into the eighteenth-century repertoire; the refrain \"With th' angelic host proclaim\" is Madan's, in 1760, and is not in this print."
+    "Corrected on 2026-12-28: an earlier reading of this same scan recorded four stanzas; the page carries eight. The error was mine, not the source's, and it was caught by cross-checking the parallel CRIT-004 red team (PR #705), which had read the same page and reached the eight-stanza count.",
+    "The tested sentence \"changed only the opening couplet and dropped stanzas 8 and 10\" is therefore HALF right: the drop of 8 and 10 is confirmed in the print, and the \"only\" is refuted by the further readings listed above, one of which (stanza 2) is a substantive rewrite, not a stylistic touch.",
+    "The hymn's placement immediately after \"Christ's Birth\" (hymn XXX) and before \"What good news the angels bring\" confirms it was printed as a Christmas hymn.",
+    "Consequence for the next layer: because Whitefield removed \"With th' angelic host proclaim\", that line is not Whitefield's but Wesley's, and it re-enters with Madan in 1760 — which changes how the modern text's descent must be told (see CLM-HYMH004-HK-04)."
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "OCR text of a microfilm copy, not a collation against the sheet; readings are quoted as the OCR gives them and the obvious OCR slips were not silently corrected in the record.",
-    "The scan does not identify its own copy, so \"first issue\" in Beattie's sense is not confirmed here."
+    "OCR text of a microfilmed copy, not a collation against the sheet; readings are quoted as the OCR gives them and the obvious OCR slips were not repaired.",
+    "The scan's page_number_confidence is 0, so the printed pages 24-25 are cited from the reference literature, not from the scan's own numbering.",
+    "Whether this copy is the first or the second issue was not determined."
    ],
    "projectLevel": true
   },
@@ -4430,23 +4432,24 @@
   {
    "id": "CLM-HYMH004-HK-04",
    "topic": "Hark! The Herald Angels Sing: Madan 1760",
-   "claim": "Madan's collection of 1760 prints the hymn with Whitefield's opening kept and a new line in the second stanza, \"With th' angelic Host proclaim, / Christ is born in Bethlehem!\" — the reading that became universal. It runs in six numbered stanzas without a refrain, and normalises Whitefield's \"Light and Life around he brings\" back to \"to all he brings\".",
+   "claim": "Madan's collection of 1760 prints the hymn in six numbered stanzas with Whitefield's opening kept, RESTORES Wesley's second-stanza couplet \"With th' angelic host proclaim, / Christ is born in Bethlehem!\" (which Whitefield had replaced with \"Nature rise and worship him\"), and reads \"Light and Life to all he brings\" where Whitefield's print has \"around he brings\".",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-MADAN-1760",
     "SRC-HYMH004-HA-HARK"
    ],
    "notes": [
-    "The tested attribution of the line to Madan 1760 is confirmed in the print itself, not only in the reference literature.",
-    "The refrain repeated after every stanza is not in this print; the reference literature dates that practice to the 1782 use in Tate & Brady's New Version.",
-    "The 1760 book keeps Whitefield's four-stanza shape, so the shortening is Whitefield's, not Madan's."
+    "Corrected on 2026-12-28: \"angelic host\" is Wesley's own line of 1739, not a Madan invention. What Madan did in 1760 was put it back after Whitefield had removed it — the print of 1760 is the layer where the line returns.",
+    "The refrain repeated after every stanza is not in this print; the reference literature dates that practice to the 1782 use in the New Version.",
+    "The 1760 book keeps Whitefield's opening and runs to six stanzas, not Whitefield's eight."
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
     "Read as OCR of a microfilmed copy; the second stanza's opening words are partly illegible in the OCR (\"Joyful all ye ... rise\") and were not guessed in the claim.",
-    "The book's index and preface were not read."
+    "The book's index and preface were not read.",
+    "Wesley's 1739 wording is taken from the reference literature and from Whitefield's own print by contrast; the 1739 volume itself was not read here."
    ],
    "projectLevel": true
   },
