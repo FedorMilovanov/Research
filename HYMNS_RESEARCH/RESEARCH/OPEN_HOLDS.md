@@ -15,10 +15,10 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 55 | 64 |
-| `LOCATOR_HOLD` | 75 | 54 |
+| `ARCHIVE_HOLD` | 55 | 65 |
+| `LOCATOR_HOLD` | 75 | 55 |
 | `EVIDENCE_HOLD` | 25 | 41 |
-| `RIGHTS_HOLD` | 227 | 76 |
+| `RIGHTS_HOLD` | 236 | 76 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -139,6 +139,8 @@
 
 **Тезисы**
 
+- `CLM-HF-CHURCH-I-CENT` — «Церковь пела с I века» — не подтверждено  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-MUS-ADESTE-AUTHORSHIP` — Adeste Fideles — attribution is not proof  
   статус: `EVIDENCE_HOLD`
 - `CLM-MUS-ADESTE-LATER` — Adeste Fideles — later arrangements and tune names  
@@ -432,6 +434,8 @@
 - `CLM-DUTCH-003-SONNET-DRAMATURGY` — DUTCH-003: the sonnet's structure, turn and closing line  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-DUTCH-004-TEXT` — DUTCH-004 source text and title  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-HF-GLORIA-EUDOKIA` — Лк 2:14: εὐδοκίας (крит.) vs εὐδοκία (богосл.)  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-AF-02` — Adeste fideles: what "Cantus Diversi 1751" is  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
