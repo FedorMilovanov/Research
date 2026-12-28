@@ -3182,3 +3182,8 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 - `CLM-PHOS-VE-ANTIPHON-COUNT`: числа 7 / 8 / 9 / 12 по церквам — из сводки Грина (с. 220–221), а не из Феннера.
 - `CLM-PHOS-VE-ANTIPHONS-DATING`: две печатные опоры вместо «конвенции» — «до 804 г.» (O Clavis David в житии Алкуина) и атрибуция Григорию по Одерику Сиенскому (1213).
 
+## PHOS-009: новая претензия — «O»-питансы (2026-12-28)
+
+- `CLM-PHOS-VE-O-PITANCES` (`SUPPORTED_WITH_SCOPE_LIMITS`, A1): великое «O» как уставной повод к угощению — «De faciendo O» (собор Св. Павла), сарумский статут 1224 г., «Rites of Durham» («figs and reysinges»), девять питансовых дней в Бери-Сент-Эдмундс. Оговорка: уставы читались в цитатах Грина.
+- Дополнены `supports`/`limits` у `SRC-PHOS-VE-GREEN-1885`.
+

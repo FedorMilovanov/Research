@@ -6776,6 +6776,22 @@
     "Scope limits: the sampling covers one quoted line per stanza-level feature, not a line-by-line collation; two editions (1758, 1761) have gaps (see their source records) and nothing is claimed about the editions between the sampled years. The editions of 1790-1800 in the same family were not read.",
     "Extended 2026-12-28 (pass 42) with the editions of 1795 and 1800, which close the ladder: both keep the words, and 1800 supplies the only paratextual change found in the series - the heading \"XXXI. Names of the holy Child\" instead of \"The Same\". Scope limits unchanged: one quoted line per feature, OCR-level access, no page images; the 1790 edition and the two 1798 copies were not read."
    ]
+  },
+  {
+   "id": "CLM-PHOS-VE-O-PITANCES",
+   "topic": "Великие «O» были и уставным поводом к трапезе — «De faciendo O»",
+   "claim": "В позднесредневековых уставах запевание великого «O» связано с угощением: статут собора Св. Павла «De faciendo O» обязывает нового резидента запеть свой «O» и угостить хор; сарумский статут 1224 г. переносит выпивку из частных домов в общее место «in inceptione antiphonarum … quæ incipiunt per O»; в Дареме — «a sollemne banquett of figs and reysinges»; в Бери-Сент-Эдмундс девять питансовых дней. Это быт, а не происхождение текста.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "level": "series",
+   "projectLevel": false,
+   "sourceIds": [
+    "SRC-PHOS-VE-GREEN-1885"
+   ],
+   "notes": [
+    "2026-12-28, A1: Everard Green, Archaeologia 49 (1885), с. 233–234; уставы цитируются по печатным изданиям (Surtees Society 1842 для Дарема; статуты Сарума и Св. Павла)."
+   ],
+   "holds": [],
+   "limits": "Средневековые уставы читались в цитатах Грина, а не в оригиналах. Формулировка «питансы» — латинско-английская практика, не римская."
   }
  ]
 }
