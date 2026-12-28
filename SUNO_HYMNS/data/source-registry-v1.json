@@ -3281,6 +3281,332 @@
    "limits": "Факсимиле не открывалось; между смертью Амвросия (397) и этим списком — около семисот лет, из которых четыреста без нотации вовсе."
   },
   {
+   "id": "SRC-OTM-001-HYMNARY-JOY",
+   "title": "Hymnary.org — Joy to the World (Isaac Watts, Psalms of David Imitated, 1719, Psalm 98, Part 2)",
+   "url": "https://hymnary.org/text/joy_to_the_world_the_lord_is_come",
+   "type": "Справочный архив гимнологии",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-001",
+    "Joy to the World = Psalm 98 Part 2 (1719)"
+   ],
+   "limits": "Вторичный справочник (цитирует Psalter Hymnal Handbook); факсимиле издания 1719 г. не просмотрено."
+  },
+  {
+   "id": "SRC-OTM-001-CAROLS-ADESTE",
+   "title": "carols.dbs.org — Adeste Fideles (John Francis Wade, 1751)",
+   "url": "https://carols.dbs.org/adeste-fideles/",
+   "type": "Электронный текст гимна",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-001",
+    "Adeste Fideles refrain Venite adoremus"
+   ],
+   "limits": "Электронная публикация текста; рукопись 1751 г. не сверена напрямую."
+  },
+  {
+   "id": "SRC-OTM-001-CHR-ADESTE",
+   "title": "Christian Pure — O Come, All Ye Faithful (цитирует Dictionary of Hymnology, 1907)",
+   "url": "https://christianpure.com/learn/o-come-all-ye-faithful/",
+   "type": "Популярно-справочная статья с цитатой словаря 1907 г.",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-001",
+    "Venite adoremus = Ps 95:6 KJV / Ps 94:6 Vulgate-Douay"
+   ],
+   "limits": "Вторичная статья; приведено для фиксации ссылки на Dictionary of Hymnology (1907)."
+  },
+  {
+   "id": "SRC-OTM-001-BIBLEHUB-PS96-ST",
+   "title": "BibleHub — Псалтирь 96 (Синодальный перевод, 1876) с двойной нумерацией 96 (95:1–13)",
+   "url": "https://biblehub.com/st/psalms/96.htm",
+   "type": "Библейский текст (перевод)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [],
+   "supports": [
+    "OTM-001",
+    "MT/Eng Ps 96 = LXX/Synodal Ps 95"
+   ],
+   "limits": "Русский перевод; коллация древнееврейских рукописей не заявляется."
+  },
+  {
+   "id": "SRC-OTM-001-VULGATE-PS90-106",
+   "title": "Classical Liberal Arts — Vulgate Psalms 90–106 (Ps 94, 95, 97)",
+   "url": "https://classicalliberalarts.com/library/vulgate/psalms-90-106/",
+   "type": "Библейский текст (Вульгата)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [],
+   "supports": [
+    "OTM-001",
+    "Vulgate Cantate Domino canticum novum Ps 95:1 and 97:1"
+   ],
+   "limits": "Электронная публикация Вульгаты; прочитаны только нужные псалмы (94, 95, 97)."
+  },
+  {
+   "id": "SRC-OTM-001-CHABAD-PS96",
+   "title": "Chabad.org — Tehillim / Psalms Chapter 96 (иврит + английский перевод + Раши)",
+   "url": "https://www.chabad.org/library/bible_cdo/aid/16317/jewish/Chapter-96.htm",
+   "type": "Библейский текст с параллельным переводом",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-001",
+    "Hebrew shir chadash Ps 96:1"
+   ],
+   "limits": "Иврит читается только с параллельным английским переводом (оговорка отдела)."
+  },
+  {
+   "id": "SRC-OTM-001-UMC-CAROLS",
+   "title": "UMC.org — Christmas carols: Above all sing spiritually (Hark! & Angels We Have Heard on High)",
+   "url": "https://www.umc.org/en/content/christmas-carols-above-all-sing-spiritually",
+   "type": "Церковно-справочный обзор",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-001",
+    "Hark! and Angels = Luke 2:14"
+   ],
+   "limits": "Краткая популярная справка."
+  },
+  {
+   "id": "SRC-OTM-001-COOK-TITLES",
+   "title": "Stephen Cook — Titles of Psalms (6), Mikra: Biblical studies (2015)",
+   "url": "https://stephencook.com.au/2015/10/13/titles-of-psalms-6/",
+   "type": "Библеистический обзор",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-001",
+    "Hebrew psalm superscriptions uncertainty"
+   ],
+   "limits": "Вторичный обзор по вопросу утраты смысла терминов до LXX/Кумрана."
+  },
+  {
+   "id": "SRC-OTM-001-HACC-JOY",
+   "title": "The Hymns and Carols of Christmas — Joy To The World (Original Version by Watts, 1719)",
+   "url": "https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/joy_to_the_world-2.htm",
+   "type": "Электронный текст гимна",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-001",
+    "Joy to the World original 4 stanzas (Watts, 1719)"
+   ],
+   "limits": "Вторичная электронная публикация; факсимиле издания Уоттса 1719 г. не просмотрено."
+  },
+  {
+   "id": "SRC-OTM-001-NEON-ANGELS",
+   "title": "Neon Music — Angels We Have Heard on High Meaning: Gloria Explained",
+   "url": "https://neonmusic.co.uk/angels-we-have-heard-on-high-meaning",
+   "type": "Популярно-справочная статья",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-001",
+    "Gloria in excelsis (liturgical) vs in altissimis (Vulgate Luke 2:14)"
+   ],
+   "limits": "Популярная статья; текстологический нюанс сверён как ориентир."
+  },
+  {
+   "id": "SRC-OTM-001-WATTS-1719-IA",
+   "title": "Isaac Watts, The Psalms of David Imitated in the Language of the New Testament (London: J. Clark, R. Ford, R. Cruttenden, 1719), p. 253 (Archive.org leaf n287)",
+   "url": "https://archive.org/details/chrtwimi00watt/page/n287",
+   "type": "Оцифрованное первоиздание (каталожная и библиографическая фиксация)",
+   "evidenceClass": "A1",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD"
+   ],
+   "supports": [
+    "OTM-001",
+    "Joy to the World first printing 1719, p. 253, Psalm XCVIII Part II"
+   ],
+   "limits": "Указаны точная печатная страница (253) и лист Archive.org (n287) по Wikidata Q1192264 и музейной записи; визуальная сверка скана страницы ещё не выполнена."
+  },
+  {
+   "id": "SRC-OTM-001-HYMNARCH-ADESTE",
+   "title": "Hymnology Archive — Adeste Fideles (Stonyhurst College MS C vii 7, Cantus Diversi, 1751, pp. 181–183; Dom John Stephan, 1947)",
+   "url": "https://www.hymnologyarchive.com/adeste-fideles",
+   "type": "Академико-справочный архив рукописей гимнов",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-001",
+    "Stonyhurst MS C vii 7 (1751) Venite adoremus revision"
+   ],
+   "limits": "Вторичное описание рукописи с опорой на Dom John Stephan (1947); оригинал Stonyhurst MS C vii 7 не открыт напрямую."
+  },
+  {
+   "id": "SRC-OTM-001-VANROOY-2022",
+   "title": "H. F. van Rooy, The headings of the Psalms in Aquila, Theodotion and Symmachus, HTS Teologiese Studies / Theological Studies (2022)",
+   "url": "https://hts.org.za/index.php/hts/article/view/7460/21911",
+   "type": "Рецензируемая академическая статья",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-001",
+    "lamnatseach 55x MT -> eis to telos LXX (Pietersma 2013a:197); Ps 98/97 LXX adds David"
+   ],
+   "limits": "Прочитаны релевантные выдержки о לַמְנַצֵּחַ и надписании Пс 98 (97)."
+  },
+  {
+   "id": "SRC-OTM-001-TGC-SUPERSCRIPTIONS",
+   "title": "Themelios (TGC) — Reading Psalm Superscriptions through the Centuries (2023; Wilson, VanGemeren)",
+   "url": "https://www.thegospelcoalition.org/themelios/article/reading-psalm-superscriptions-through-the-centuries/",
+   "type": "Богословско-академический обзор",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-001",
+    "MT 34 vs LXX 17 psalms lacking superscription; genre/authorship distribution"
+   ],
+   "limits": "Вторичный обзор; цитирует VanGemeren и Wilson."
+  },
+  {
+   "id": "SRC-OTM-002-BST-1CHR25",
+   "title": "Bible Study Tools — 1 Chronicles 25:1–7 (NIV)",
+   "url": "https://www.biblestudytools.com/1-chronicles/passage/?q=1+chronicles+25%3A1-7",
+   "type": "Библейский текст (перевод)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-002",
+    "Asaph, Heman, Jeduthun; 24 courses; 288 musicians"
+   ],
+   "limits": "Английский перевод NIV; сверка с критическим еврейским текстом (BHS) не выполнена."
+  },
+  {
+   "id": "SRC-OTM-002-SEFARIA-TAMID74",
+   "title": "Sefaria — Mishnah Tamid 7:4 (Shir Shel Yom, Psalm of the Day)",
+   "url": "https://www.sefaria.org/Sheet.21361",
+   "type": "Позднеантичный литургический источник (перевод и лист)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-002",
+    "Seven daily psalms of the Second Temple (24, 48, 82, 94, 81, 93, 92)"
+   ],
+   "limits": "Учебный лист Sefaria (цитирует Jewish Bible Quarterly); критическое издание Мишны не открыто."
+  },
+  {
+   "id": "SRC-OTM-002-MJL-DAILY-PSALMS",
+   "title": "My Jewish Learning — Psalms for Every Day of the Week (Rabbi Peretz Rodman, 2022)",
+   "url": "https://www.myjewishlearning.com/article/psalms-for-every-day-of-the-week/",
+   "type": "Вторичный справочный обзор",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-002",
+    "Mishnah Tamid 7:4 and Talmud Rosh Hashanah 31a summary"
+   ],
+   "limits": "Популярно-образовательная статья."
+  },
+  {
    "id": "SRC-HYMH004-UNESCO-AT-275",
    "title": "Österreichische UNESCO-Kommission, Nationales Verzeichnis des Immateriellen Kulturerbes, element \"Stille Nacht - das Lied zur Weihnacht\" / \"Silent Night\" - the Christmas carol, ID 275",
    "url": "https://www.unesco.at/kultur/immaterielles-kulturerbe/verzeichnis/element/stille-nacht-das-lied-zur-weihnacht",
