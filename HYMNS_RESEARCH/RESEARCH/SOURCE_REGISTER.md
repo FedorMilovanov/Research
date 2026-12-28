@@ -2433,7 +2433,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - `SRC-OTM-002-SEFARIA-TAMID74` — Sefaria — Mishnah Tamid 7:4 (Shir Shel Yom, Psalm of the Day) (A1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: LOCATOR_HOLD, RIGHTS_HOLD). URL: https://www.sefaria.org/Sheet.21361
 - `SRC-OTM-002-MJL-DAILY-PSALMS` — My Jewish Learning — Psalms for Every Day of the Week (Rabbi Peretz Rodman, 2022) (B1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: RIGHTS_HOLD). URL: https://www.myjewishlearning.com/article/psalms-for-every-day-of-the-week/
 
-## PHOS-009: пополнение 2026-12-28 — свидетель 1693 г., запись 1715 г., приложение «Sirenes», Берджерт 1921
+## PHOS-009: пополнение 2026-12-28 — страница 1693 г. прочитана (MDZ), запись 1715 г., приложение «Sirenes», Берджерт 1921
 
 ## SRC-PHOS-VE-TRIPLEX-1693-SCAN — Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009
 
@@ -2445,8 +2445,8 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
-- Supports: Сборник 1693 г. существует и оцифрован целиком: издание Deierlein, 409 с., экземпляр Баварской государственной библиотеки, оцифровано 9 июля 2009 — метаданные записи Google Books; Место гимна — «с. 244» — по указанию участника обсуждения Википедии, найденному поиском внутри скана; третья сторона, не проверено; Феннер воспроизводит страницу 1693 г. (Fig. 4a) с припевом «Gaude, gaude, Emmanuel, est natus pro te, Israel» — то же чтение, что он даёт для 1710 г.
-- Limits / caveats: Страница не открыта. Список «Common terms and phrases» OCR-слоя скана содержит «eſt», но это не чтение припева: слово «est» стоит в латинской книге почти на каждой странице. Дату, издателя и объём подтверждают только метаданные Google; титул не сверялся.
+- Supports: Сборник 1693 г. существует и оцифрован целиком: издание Deierlein, 409 с., экземпляр Баварской государственной библиотеки, оцифровано 9 июля 2009 — метаданные записи Google Books; Место гимна — «с. 244» — по указанию участника обсуждения Википедии, найденному поиском внутри скана; третья сторона, не проверено; Феннер воспроизводит страницу 1693 г. (Fig. 4a) с припевом «Gaude, gaude, Emmanuel, est natus pro te, Israel» — то же чтение, что он даёт для 1710 г.; Тот же экземпляр оцифрован в MDZ с постраничным OCR — страница 244 прочитана там (см. SRC-PHOS-VE-MDZ-1693-OCR); у Google текстового маршрута нет
+- Limits / caveats: Страница читалась не в гугловском скане: `output=text` → HTTP 500, страница издания отдаёт только паспорт книги. Запись оставлена как второй адрес того же экземпляра.
 
 ## SRC-PHOS-VE-PSALTERIOLUM-1715-GB — Запись Google Books об издании Psalteriolum Cantionum Catholicarum (Fromart, 1715), 324 с. — без просмотра текста
 
@@ -2487,6 +2487,20 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - HOLDs: ARCHIVE_HOLD, RIGHTS_HOLD
 - Supports: Довод против намеренности акростиха: «no ecclesiastical writer of that age [the early Middle Ages] is known to have pointed out the acrostic in question» (с. 63) — в передаче Феннера; Схема соответствия строк «Christ I» и антифонов (с. 51), включая добавочные «O Hierusalem», «O Virgo virginum», «O Rex Pacifice», «O mundi Domina»
 - Limits / caveats: Монография не открывалась: и схема, и фраза об акростихе известны только по цитате у Феннера (B1). Прямая проверка сняла бы зависимость от одного вторичного свидетеля.
+
+## SRC-PHOS-VE-MDZ-1693-OCR — MDZ / Bayerische Staatsbibliothek, `bsb10261880` — *Triplex Horologium Iuventutis studiosae* (Monasterii Westphaliae: Deierlein, 1693), экземпляр Asc. 1437, 460 сканов, постраничный OCR через IIIF
+
+- URL: https://www.digitale-sammlungen.de/en/view/bsb10261880
+- Secondary URL: https://api.digitale-sammlungen.de/ocr/bsb10261880/276
+- Source role/type: Печатный первоисточник; постраничный OCR (hOCR) и IIIF-изображения
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: С. 244 = гимн № 2 раздела «Cantiones Sacrae. Pro Adventu»: «Veni, veni Emmanuel. Captivum solve Israël … Gaude gaude Emmanuel, Est natus pro te Israel» — прочитано 2026-12-28; Пять строф в порядке Emmanuel → Jesse → Oriens → Clavis David → Adonai; Sapientia и Rex gentium отсутствуют; припев целиком только в строфе 1, далее «Gaude, gaude, &c.»; Каждая строфа начинается словом «Veni» — акростиха S-A-R-C-O-R-E в напечатанном гимне нет; Каталожные данные BSB: Dirckinck, Johann (1641–1716), Monasterii Westphaliae: Deierlein, 1693, шифр Asc. 1437, 460 сканов
+- Limits / caveats: Прочитан машинный OCR, а не изображение: в той же строке OCR путает соседние слова («Jeffè» вм. «Jesse», «cludecelica» вм. «reclude caelica»), поэтому чтение припева требует глазной сверки. Права на перепечатку изображения/OCR не проверялись.
 
 ## MUS-004 — sources added 2026-12-27
 
