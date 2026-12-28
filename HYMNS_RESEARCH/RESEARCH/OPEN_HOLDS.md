@@ -15,10 +15,10 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 38 | 55 |
+| `ARCHIVE_HOLD` | 38 | 56 |
 | `LOCATOR_HOLD` | 57 | 39 |
 | `EVIDENCE_HOLD` | 10 | 27 |
-| `RIGHTS_HOLD` | 197 | 54 |
+| `RIGHTS_HOLD` | 197 | 55 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -130,6 +130,8 @@
 - `CLM-CRIT-004-HARK-WHITEFIELD-OMISSIONS` — Hark: «Уайтфилд опустил восьмой и десятый куплеты»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-NEALE-1851` — Veni Emmanuel: текст Нила 1851 года  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-NEALE-ANTIPHON-VERSIFICATION` — Veni Emmanuel: «перевод» или версификация антифонов — говорит сам переводчик  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-OLT-BROOKS-1903-TEXT` — O Little Town: что печатает сборник самого Брукса (1903/1904)  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`

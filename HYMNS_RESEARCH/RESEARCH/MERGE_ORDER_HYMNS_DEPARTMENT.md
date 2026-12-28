@@ -124,6 +124,8 @@ python3 SUNO_HYMNS/scripts/check_revision_consistency.py
 (`SRC-PHOS-VE-HYMNSFORGOD-ARTICLE`) вошёл в реестр, а правило файла требует снять запись. Следующие
 внешние ID появятся, только если документы сошлются на невлитые полосы.
 
-Числа проверены на слитом дереве: `validate` — 248/307, 5 псевдонимов, 243 свидетеля; `audit` —
-«ПРОБЛЕМ НЕТ»; `OPEN_HOLDS` пересобран (ARCHIVE=38/55 LOCATOR=57/39 EVIDENCE=10/27 RIGHTS=197/54);
-`validate_department_layout.py --check` — PASS.
+Числа проверены на слитом дереве: `validate` — 248 источников, 5 псевдонимов, 243 свидетеля,
+**310 тезисов** (307 на момент слияния + 3 тезиса волны 21 в `#705`); `audit` — «ПРОБЛЕМ НЕТ»;
+`OPEN_HOLDS` пересобран (ARCHIVE=38/56 LOCATOR=57/39 EVIDENCE=10/27 RIGHTS=197/55);
+`validate_department_layout.py --check` — PASS. Числа держателей зависят от числа тезисов: сверять
+`render_hold_ledger.py`, а не строку выше.

@@ -2211,12 +2211,14 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-CRIT-004-NEALE-1851 — Veni Emmanuel: текст Нила 1851 года
 
-**Claim:** У Нила в 1851 году гимн напечатан в пяти строфах (Эммануил, Жезл Иессея, Восток, Ключ Давидов, Владыка) с припевом «Rejoice! rejoice! Emmanuel / Is born for thee, O Israel!» — то есть припев первой редакции говорит о рождении «для тебя», как и утверждает статья.
+**Claim:** У Нила в 1851 году гимн напечатан в пяти строфах (Emmanuel, «Rod of Jesse», «the true East», «Key of the House of David», «Ruler and Lord» — Синай и Закон), каждая начинается «Draw nigh, draw nigh», с припевом «Rejoice! rejoice! Emmanuel / Is born for thee, O Israel!» — то есть припев первой редакции говорит о рождении «для тебя», как и утверждает статья.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-NEALE-1851, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-NEALE-1851, SRC-CRIT-AM-1861, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
 **Notes:** Это центральное текстовое утверждение статьи и оно устояло при чтении первоисточника.
 **Notes:** Проверено по OCR-тексту стр. 119–120; образы страниц не сверялись.
 **Notes:** История изданий Нила этим источником не покрывается.
+**Notes:** Волна 21 (2026-12-28): страница перечитана, инципиты зафиксированы дословно; пятая строфа — «Ruler and Lord, draw nigh, draw nigh! / Who to Thy flock in Sinai / Didst give, of ancient times, Thy Law, / In cloud and majesty and awe». Это снимает резервацию строки 28 листа правок.
+**Notes:** Слова «O come» в тексте 1851 г. нет: формула «O come, O come» — редакция сборника 1861 г.
 **HOLDs:** ARCHIVE_HOLD
 
 ### CLM-CRIT-004-NEALE-FIRST — Veni Emmanuel: «первый опубликованный поэтический английский перевод»
@@ -2235,7 +2237,8 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Claim:** A&M 1861 печатает «O come, O come, Emmanuel» в пяти строфах с припевом «Rejoice! Rejoice! Emmanuel / Shall come to thee, O Israel!» — утверждение статьи подтверждено чтением гимна.
 
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-AM-1861, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
-**Notes:** Пятая строфа A&M иная, чем у Нила 1851: «O come, O come, Thou Lord of Might, / Who to Thy tribes, on Sinai's height…» — то есть сборник вернул в текст материал антифона, которого у Нила в 1851 г. не было.
+**Notes:** Пятая строфа A&M — переписанная пятая строфа Нила, а не восполнение: у Нила «Ruler and Lord, draw nigh, draw nigh! / Who to Thy flock in Sinai / Didst give, of ancient times, Thy Law, / In cloud and majesty and awe»; у A&M «O come, O come, Thou Lord of Might, / Who to Thy tribes, on Sinai's height…».
+**Notes:** Исправление волны 21: здесь стояло неверное суждение, будто сборник «вернул в текст материал антифона, которого у Нила в 1851 г. не было». Страница 1851 г. это опровергает: антифон Adonai (Синай и Закон) у Нила есть. Потерянными остаются только Sapientia и Rex gentium — их дописал Коффин в 1916 г.
 **Notes:** Это усиливает тезис статьи о переработке текста в Англии, а не ослабляет его; но правка не сводится к припеву.
 **Notes:** Проверено по OCR-тексту; страницы не сверялись.
 **HOLDs:** ARCHIVE_HOLD
@@ -2875,3 +2878,34 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Notes:** Уэслиева строка не «изъята и возвращена»: у Мэдена она не восстановлена, а заменена другой («angelic host» вместо «universal nature»); поэтому формулы «Мадан вернул уэслиевскую строку» неверны.
 **Notes:** Проверка понадобилась из-за расхождения с соседней ветвью HYMH-004 (PR #702, §4.1а): там утверждается, что строка — Уэсли, а Мэден её восстановил; в их разборе пометка «прочитано в принте» стоит у 1753 и 1760, но не у 1739.
 **Notes:** Следствие для поста: формулировка «её нет ни у Уэсли, ни у Уайтфилда; она вошла через редакцию Мэдена (1760)» — верна и опирается на два первичных состояния текста.
+
+### CLM-CRIT-004-NEALE-ANTIPHON-VERSIFICATION — Veni Emmanuel: «перевод» или версификация антифонов
+
+**Claim:** Нил сам называет свой текст версификацией рождественских антифонов, а не переводом одного латинского гимна: в сборнике 1851 г. перед гимном стоит его примечание «This Advent Hymn is little more than a versification of some of the Christmas antiphons commonly called the O's». Значит формула «Ниле перевёл латинский гимн “Veni, Emmanuel”» неточна в обе стороны: и потому, что латинская основа — центон антифонов, и потому, что сам английский текст представлен как версификация, а не как филологический перевод.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-NEALE-1851, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-DANIEL-1844-APPENDIX · **Level:** project
+**Notes:** Примечание прочитано в OCR-слое с. 119 (archive.org, mediaevalhymnsse00neal), волна 21.
+**Notes:** Это моё чтение страницы 1851 г.; тезис PHOS-009 о пятистрофной латинской основе (Даниэль 1844) не присвоен, а использован как второй конец сверки.
+**Notes:** Практическое следствие для статьи: где речь о «переводе», уместнее «английская стихотворная версия антифонов», а вопрос «насколько точно переведено» ставится к латинскому центону, а не к несуществующему единому оригиналу.
+**HOLDs:** ARCHIVE_HOLD
+
+### CLM-CRIT-004-NEALE-MISSING-ANTIPHONS-TWO — Пятистрофная основа: каких антифонов нет
+
+**Claim:** В пятистрофной основе отсутствуют ровно два антифона — Sapientia и Rex gentium: у Нила 1851 г. использованы Emmanuel, Radix Jesse, Oriens, Clavis David и Adonai («Ruler and Lord», Синай и Закон), а в A&M 1861 г. те же пять антифонов идут в том же порядке, с той же пятой строфой в качестве редакции ниловской. Следовательно, две строфы, которые в 1916 г. дал по-английски Генри Слоун Коффин, — не «пропущенные при переводе», а отсутствовавшие в самой основе: их не было ни в латыни пятистрофной формы, ни у Нила, ни в A&M.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-NEALE-1851, SRC-CRIT-AM-1861, SRC-PHOS-VE-COFFIN-1916-SCAN, SRC-PHOS-VE-DANIEL-1844-APPENDIX · **Level:** project
+**Notes:** Волна 21: набор и порядок строф сверены по странице 1851 г.; A&M 1861 сверен ранее (гимн 36).
+**Notes:** Это подтверждение тезиса соседней полосы (`CLM-PHOS-VE-COFFIN-SCOPE`) с другой стороны — со стороны английского ряда. Тезис остаётся их.
+**Notes:** Практическое следствие: русский текст из трёх строф не «потерял» пять строф латинского гимна — он построен на трёхстрофной английской редакции, а двух антифонов не было и в английской основе до 1916 г.
+**HOLDs:** нет
+
+### CLM-CRIT-004-REFRAIN-TENSE-CHAIN — Припев Эммануила: nascetur → Is born → Shall come → «придёт»
+
+**Claim:** Время припева менялось на каждом шаге цепочки: латинская форма — «Nascetur pro te, Israel» (будущее, «родится»; Даниэль 1844, Псалтериолум 1710); Нил 1851 — «Is born for thee» (настоящее); A&M 1861 — «Shall come to thee» (уже не рождение, а пришествие); русский текст — «придёт» (по чтению PHOS-009). То есть русский припев не является русской вольностью: он воспроизводит английскую форму 1861 г. вместе с её смысловым сдвигом от рождения к пришествию. Следствие для статьи: причинное объяснение «припев “придёт” вместо “родится”, поэтому нет строф Sapientia и Rex gentium» неверно дважды — и логически (число строф не следует из глагола), и по атрибуции (сдвиг глагола сделан в Англии в 1861 г., а не в русском тексте).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-NEALE-1851, SRC-CRIT-AM-1861, SRC-PHOS-VE-DANIEL-1844-APPENDIX, SRC-PHOS-VE-PSALTERIOLUM, SRC-PHOS-VE-HOLYCHORDS-31471 · **Level:** project
+**Notes:** Это моя находка (волна 21), а не находка объекта: в постах и статье цикла такого сопоставления нет.
+**Notes:** Оговорка против поспешного вывода об ошибке Нила: латинская традиция знает и вариант настоящего времени («est natus»), поэтому «Is born» может отражать вариант, а не сдвиг; PHOS-009 держит оба чтения в `SRC-PHOS-VE-PSALTERIOLUM`.
+**Notes:** Тезис соседа `CLM-PHOS-VE-RU-DERIVATION-FIX` остаётся их; здесь он подтверждён с другой стороны и не переписан.
+**Notes:** Русское чтение «придёт» взято из реестра PHOS-009 (две сетевые передачи русского текста), мной не перепроверялось; русский текст под RIGHTS_HOLD, в очередь на пение не переносится.
+**HOLDs:** RIGHTS_HOLD
