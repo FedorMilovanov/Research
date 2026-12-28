@@ -6159,6 +6159,33 @@
     "This is a second copy of the same edition: its agreement with SRC-HYMH004-WHITEFIELD-1753 (where the hymn also begins on leaf 35) shows that the two scans share the edition's pagination; it does not settle which issue either copy belongs to",
     "Read through full-text search and the page-number file only; the page images were not examined"
    ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1764",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1764) — archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1764, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1764",
+   "type": "Primary print, an edition eleven years after 1753 — the same collection revised and enlarged",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 33 carries the heading \"HYMN XXXI. The ſame. ARK! the Herald-Angels ſi[ng] / Glory to the new-born King\" — Whitefield's 1753 opening couplet, eleven years on, printed as hymn XXXI and headed \"The same\", i.e. as the companion of the preceding nativity hymn",
+    "Leaf 33 also carries \"Joyful all Nations riſe, / Join the Triumphs of the Skies; Nature riſe and worſhip [him]\", the second-stanza couplet that Whitefield had substituted for Wesley's \"Universal Nature say\"",
+    "Leaf 34 carries \"1 Mild he lays his Glory by, / Born that Men no more may die\", unchanged from 1753",
+    "The word \"welkin\" returns no match anywhere in the volume, and the phrase \"angelic host\" returns no match either: neither Wesley's 1739 text nor Madan's 1760 couplet is printed in this collection",
+    "The only occurrences of \"Hark\" are the contents page (leaf 5) and the hymn itself (leaf 33) — there is no second, parallel version of the text in the book"
+   ],
+   "limits": [
+    "Read through the full-text index (quoted phrase searches with page coordinates), not through the page images; the OCR is noisy and the heading is partly broken (\"ſi\" for \"ſing\")",
+    "The item's page-number map is empty (its overall confidence is 0, every entry null), so the locator is the leaf, not a printed page; the printed page of this leaf is not established",
+    "Three quoted phrases and two single words were checked; the rest of the hymn's stanzas were not collated line by line against 1753, so \"unchanged\" is asserted only for the lines actually read",
+    "This is one later edition among the twenty-odd Whitefield-family scans; nothing is claimed here about the editions after 1764"
+   ]
   }
  ]
 }
