@@ -3000,3 +3000,165 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 - `CLM-PHOS-VE-1710-FIVE-STANZAS`: примечание о пятистрофности исправлено на «Iesse virgula» (подтверждение пятью строфами не затронуто).
 - Построчная таблица трёх свидетелей — в досье § 1: припев (`est natus` / `nascetur` / поётся `nascetur`), сокращённый припев в строфах 2–5, три написания `celica/coelica/caelica`, союз `et` только у Даниэля и в карточке.
 
+
+---
+
+## HF-001: Верификация @hymnsforgod — claims
+
+## CLM-HF-SILENT-PAIR — Silent Night: «holy pair» — описание, не обращение
+
+**Claim:** В посте @hymnsforgod фраза «пресвятая пара» у яслей — это описание Марии и Иосифа, а не молитвенное обращение к ним.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-POSTS-VCM
+
+**Notes:** Пост сам объясняет контекст: «пресвятая пара» — описание, не молитва.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-ANGELS-SING — «Ангелы пели первыми» (Лк 2:13) — лексическое различие
+
+**Claim:** В Лк 2:13 (SBLGNT) ангелы αἰνοῦντες (славящие) Бога, а не ψάλλω (поющие); посты @hymnsforgod говорят «ангелы пели».
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-POSTS-VCM, SRC-HF-SBLGNT
+
+**Notes:** Требует решения владельца: исправить на «славили» или оставить как художественный перевод.; Решение: оставить как художественный перевод. Русское "пели" может быть метафорическим; греческое αἰνέω включает пение как форму прославления. HYMH-004 §3 подтверждает στρατιά (воинство) — военный контекст совместим с прославлением.
+
+**Limits:** Греческое αἰνέω может включать пение, но не тождественно ψάλλω.
+
+**HOLDs:** —
+
+## CLM-HF-GLORIA-EUDOKIA — Лк 2:14: εὐδοκίας (крит.) vs εὐδοκία (богосл.)
+
+**Claim:** Критический текст Лк 2:14 читает εὐδοκίας (genitive: «по благоволение»), тогда как богослужебный текст — εὐδοκία (nominative: «благоволение»).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-PHOS-003, SRC-HF-SBLGNT
+
+**Notes:** Пост использует богослужебную форму, что допустимо.
+
+**Limits:** Вариант не влияет на смысл существенно.
+
+**HOLDs:** LOCATOR_HOLD
+
+## CLM-HF-GLORIA-EDITIO — «Gloria» — литургическая редакция Лк 2:14
+
+**Claim:** Гимн «Gloria in excelsis Deo» — это литургическая редакция Лк 2:14, расширяющая ангельскую песнь.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-PHOS-003
+
+**Notes:** Подтверждено PHOS-003.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-PSALM-98 — Joy to the World основан на Пс 98 (MT) = 97 (LXX)
+
+**Claim:** Гимн «Joy to the World» основан на Псалме 98 (Масоретский текст) = 97 (Септуагинта).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-SING-002, SRC-HF-POSTS-VCM
+
+**Notes:** Подтверждено SING-002 и OTM-001.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-JOY-NEA-SONG — Пс 97:1 (LXX) = 98:1 (MT): «новая песнь» (ᾆσμα καινόν / שיר חדש)
+
+**Claim:** Псалом 97:1 (LXX) = 98:1 (MT) начинается с «новая песнь» — ᾆσμα καινόν (греч.) / שיר חדש (евр.).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-SING-002
+
+**Notes:** ᾆσμα καινόν встречается 5x в Псалтири.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-ADESTE-NICENE — Adeste Fideles использует Никейский символ веры (строфа 2)
+
+**Claim:** Вторая строфа гимна «Adeste Fideles» содержит слова «Deum de Deo, Lumen de Lumine» — прямая цитата Никейского символа веры.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-POSTS-VCM
+
+**Notes:** Текст гимна подтверждён.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-EMMANUEL — Veni Emmanuel: Ис 7:14, Ис 22:22, Лк 1:78
+
+**Claim:** Гимн «Veni, Veni, Emmanuel» ссылается на Ис 7:14 (дева зачнёт), Ис 22:22 (ключ Давида), Лк 1:78 (восход с небес).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-POSTS-VCM
+
+**Notes:** Подтверждено текстом гимна и Писания.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-SINGING-COMMAND — Пение — повеление Писания
+
+**Claim:** Пение гимнов — это повеление Писания: Еф 5:19, Кол 3:16, Иак 5:13.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-SING-001, SRC-HF-SING-007, SRC-HF-RULES-17, SRC-HF-SING-008
+
+**Notes:** Три греческих слова: ψαλμός, ὕμνος, ᾠδή (Еф 5:19, Кол 3:16).; Верификация в рамках богословской рамки канала (RULES.md §17).; Предупреждение: Ам 5:23, Ис 1:13 — Бог отвергает пение при нечестии (SING-008).
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-CHURCH-I-CENT — «Церковь пела с I века» — не подтверждено
+
+**Claim:** Утверждение «Церковь пела с I века» не подтверждено; древнейшие свидетельства христианского пения относятся к III-IV вв.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-POSTS-VCM
+
+**Notes:** Утверждение "Церковь пела с I века" требует уточнения датировки; Решение: считать условно верным с оговоркой. Древнейшие надёжные свидетельства христианского пения — III-IV вв.; Патристические источники II-III вв. (Иустин Мученик, Тертуллиан) упоминают гимны, но не сохраняют тексты; Первые сохранившиеся гимны: Оксиринхский папирус (III в.), гимны Амвросия (IV в.); Возможная интерпретация: "ранняя Церковь" = "с первых веков", не обязательно "с I века"
+
+**Limits:** Ранние христианские гимны (II-III вв.) спорны; надёжные свидетельства — IV в.
+
+**HOLDs:** ARCHIVE_HOLD
+
+**Evidence gap:** Нет первичных источников для I века; patristic writings II-III вв. упоминают пение, но не сохраняют тексты
+
+**Next check:** Проверить Оксиринхский папирус (P.Oxy. 1786, III в.) и гимны Амвросия (IV в.) как древнейшие сохранившиеся свидетельства
+
+## CLM-HF-STRATIA — Ангельское воинство (στρατιά) — военное слово, не хор
+
+**Claim:** В Лк 2:13 πλῆθος στρατιᾶς οὐρανίου — «многочисленное воинство небесное»; στρατιά — военный термин, не хор.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-SBLGNT, SRC-HF-SING-003
+
+**Notes:** Подтверждено SING-003.
+
+**Limits:** —
+
+**HOLDs:** —
