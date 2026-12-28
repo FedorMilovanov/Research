@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "registryId": "SUNO-HYMNS-SOURCE-REGISTRY-V1",
- "asOf": "2026-12-27",
+ "asOf": "2026-12-28",
  "note": "Project-local source inventory. The repository root evidence policy remains controlling; source class and operational states are separate. For a historical source served through a modern digital presentation, evidenceClass describes the underlying source when stated, while accessState and rightsState describe what is actually accessed and can be reused.",
  "fields": [
   "evidenceClass",
@@ -5229,6 +5229,91 @@
     "Only the leaves carrying the hymn and the phrase matches were read, not the whole volume",
     "This is the volume of 1739; the second edition of the same year differs in one reading (\"heaven-born\" for \"heav'nly\") and was not read"
    ]
+  },
+  {
+   "id": "SRC-PHOS-VE-TRIPLEX-1693-SCAN",
+   "title": "Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009",
+   "url": "https://www.google.com/books/edition/Triplex_Horologium_Iuventutis_studiosae/bJI8AAAAcAAJ",
+   "type": "Печатный первоисточник 1693 г.; скан в полном доступе (просмотр и скачивание)",
+   "evidenceClass": "A1",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Сборник 1693 г. существует и оцифрован целиком: издание Deierlein, 409 с., экземпляр Баварской государственной библиотеки, оцифровано 9 июля 2009 — метаданные записи Google Books",
+    "Место гимна — «с. 244» — по указанию участника обсуждения Википедии, найденному поиском внутри скана; третья сторона, не проверено",
+    "Феннер воспроизводит страницу 1693 г. (Fig. 4a) с припевом «Gaude, gaude, Emmanuel, est natus pro te, Israel» — то же чтение, что он даёт для 1710 г."
+   ],
+   "limits": "Страница не открыта. Список «Common terms and phrases» OCR-слоя скана содержит «eſt», но это не чтение припева: слово «est» стоит в латинской книге почти на каждой странице. Дату, издателя и объём подтверждают только метаданные Google; титул не сверялся."
+  },
+  {
+   "id": "SRC-PHOS-VE-PSALTERIOLUM-1715-GB",
+   "title": "Запись Google Books об издании Psalteriolum Cantionum Catholicarum (Fromart, 1715), 324 с. — без просмотра текста",
+   "url": "https://books.google.com/books/about/Psalteriolum_Cantionum_Catholicarum.html?id=TxXvcQAACAAJ",
+   "type": "Каталожная запись (метаданные); текст не просматривается",
+   "evidenceClass": "C",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "EVIDENCE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Третья дата рядом с «1710» (Duhr 1913, Феннер) и «1718, 8-е изд.» (Хамахер 1960): каталог Google датирует экземпляр 1715 г., типография Fromart, 324 с.",
+    "Значит изданий конца 1710-х было несколько, и вопрос «какое видел Феннер» датой из каталога не решается"
+   ],
+   "limits": "Дата взята из метаданных каталога; ни титула, ни страницы, ни оглавления нет. Как свидетельство о тексте запись бесполезна; как каталожный знак — полезна."
+  },
+  {
+   "id": "SRC-PHOS-VE-SIRENES-1715-VD18",
+   "title": "Sirenes, sive Hymnodia Sacra (Mainz: Mayerus, 1715), 142 с. — VD18 digital, Staatsbibliothek zu Berlin, Public Domain; приложение к Triplex Horologium",
+   "url": "http://resolver.staatsbibliothek-berlin.de/SBB000066C300010000",
+   "secondaryUrl": "https://www.deutsche-digitale-bibliothek.de/item/ZZSDREGTKXF6RELP3GWX7NEIGVT5OXJE",
+   "type": "Печатный сборник-приложение (Auctuarium Sirenum), оцифрован",
+   "evidenceClass": "A1",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Титул Psalteriolum 1710 г. (Duhr 1913) обещает в конце «Novum et notabile Auctuarium Sirenum selectarum»: у сборника было отдельно печатавшееся приложение",
+    "Запись VD18 описывает «Sirenes» как самостоятельный сборник (Майнц, 1715), связанный с Triplex Horologium, — то есть это не гимн и не Псалтериолум",
+    "Публичная метка прав в VD18 (Public Domain Mark) относится к оцифровке, а не к правам на текст; потому RIGHTS_UNKNOWN"
+   ],
+   "limits": "Содержимое не читалось. Записано ради одной цели: чтобы следующий агент не принял «Sirenes» за источник гимна и не потратил на неё поиск."
+  },
+  {
+   "id": "SRC-PHOS-VE-BURGERT-1921",
+   "title": "Edward Burgert, The Dependence of Part I of Cynewulf's Christ upon the Antiphonary (Washington, D.C.: Catholic University of America, 1921), с. 51, 62–63",
+   "url": "https://books.google.com/books?id=qbILAAAAYAAJ",
+   "type": "Монография о зависимости поэмы Киневульфа от антифонария; известна по цитатам у Феннера",
+   "evidenceClass": "A1",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Довод против намеренности акростиха: «no ecclesiastical writer of that age [the early Middle Ages] is known to have pointed out the acrostic in question» (с. 63) — в передаче Феннера",
+    "Схема соответствия строк «Christ I» и антифонов (с. 51), включая добавочные «O Hierusalem», «O Virgo virginum», «O Rex Pacifice», «O mundi Domina»"
+   ],
+   "limits": "Монография не открывалась: и схема, и фраза об акростихе известны только по цитате у Феннера (B1). Прямая проверка сняла бы зависимость от одного вторичного свидетеля."
   }
  ]
 }

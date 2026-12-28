@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "catalogId": "SUNO-HYMNS-TRACK-CATALOG-V1",
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-28",
   "scope": "Project-local inventory based on conversation records; not an exhaustive scan of the owner's computer, local storage or public channels.",
   "stateBoundary": "Production state and public publication status are separate. This catalog does not replace the root Research evidence policy.",
   "statusVocabulary": {
@@ -933,7 +933,10 @@
         "CLM-PHOS-VE-MOHR-REFRAIN-CONFLICT",
         "CLM-PHOS-VE-TENEBRAS-VARIANT",
         "CLM-PHOS-VE-DANIEL-INDEX-336",
-        "CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED"
+        "CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED",
+        "CLM-PHOS-VE-ACROSTIC-ERO-CRAS",
+        "CLM-PHOS-VE-TRIPLEX-1693-ADDRESS",
+        "CLM-PHOS-VE-PSALTERIOLUM-1715-RECORD"
       ],
       "qaStatus": "OPEN",
       "textChainNote": "The card is the inverse of PHOS-008 on the two things the series is built on. There the singing of the hymn is witnessed and the melody is lost; here the melody is written down and there is no witness of this Latin text being sung before 1856. What we can prove is narrower than the popular account and, in a way, better: the antiphons are old, the versification is 17th-century, the tune is a funeral trope found in 1966, and the hymn as the world sings it is a 1856–1861 Anglo-Catholic construction. Singing the Latin five stanzas means singing a text whose own tradition of singing must be dated honestly in the caption.",
