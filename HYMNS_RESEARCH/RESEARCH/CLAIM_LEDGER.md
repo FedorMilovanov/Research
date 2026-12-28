@@ -2034,16 +2034,15 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-CRIT-004-HARK-1782-STANDARD-FORM — Hark: «С 1782 года… в ставшей стандартной форме с припевом»
 
-**Claim:** Пост утверждает, что с 1782 года гимн печатался в приложениях к «New Version» с первыми двумя строками как рефреном после каждой строфы. Hymnology Archive прямо это говорит («starting in 1782, some editions…»), с воспроизведением страницы 1782 года и указанием на сокращение до трёх сдвоенных строф; мой полный поиск по экземпляру «New Version» 1782 года гимна не находит.
+**Claim:** Пост: «с 1782 года гимн печатался… в дополнениях к “New Version”… в ставшей стандартной форме с припевом». Hymnology Archive говорит буквально: «Starting in 1782, some editions of the New Version of the Psalms of David printed this hymn with the first two lines repeated as a refrain after every stanza», и там же — о сокращении «to three stanzas of eight lines, a form still utilized in modern hymnals». То есть существо верно (1782, припев, три сдвоенные строфы, форма дожила до наших гимнников), а неверно одно слово: речь о самих изданиях псалтыря, а не о «дополнениях/приложениях» к нему. Мой отрицательный результат по экземпляру 1782 г. этому не противоречит: печать — в части тиража.
 
-**Review state:** EVIDENCE_HOLD · **Sources:** SRC-CRIT-NEWVERSION-1782, SRC-CRIT-HA-HARK, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
-**Notes:** Вердикт «ОПРОВЕРГНУТО» снят: B1 описывает часть тиража («some editions»), а мой отрицательный результат относится к экземпляру без приплетённого раздела гимнов. Это не противоречие, а разные объекты.
-**Notes:** Разрешается только находкой издания 1782 года с приложенным разделом гимнов (ESTC / Eighteenth Century Collections / библиотечные каталоги).
-**Notes:** До этого правка поста (убрать «с 1782 года») не обоснована: утверждение опирается на источник, который я не перепроверил первично, но и не опроверг.
-**Notes:** Поправка к моему первому чтению A&M 1861 (припева нет) остаётся в силе: припев есть.
-**Evidence gap:** Не найдено ни одного издания 1782 г. с гимном; дополнения 1782 г. не существуют или не оцифрованы.
-**Next check:** Искать не «дополнения 1782 г.», а первую печать гимна с припевом: обзоры сборников 1780–1830 гг. по указателю первых строк.
-**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-HA-HARK, SRC-CRIT-NEWVERSION-1782, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
+**Notes:** Волна 23: страница B1 прочитана целиком, а не по цитате; слово «дополнения» — вставка автора поста и снято из листа правок (A.1, стр. 3).
+**Notes:** Мой прежний вердикт «анахронизм: ставшая стандартной форма — итог XIX в.» тоже неверен и снят: по B1 эта форма засвидетельствована уже в 1782 г. и дожила до современных гимнников.
+**Notes:** Отрицательный результат по конкретному экземпляру 1782 г. сохраняется отдельным тезисом (`CLM-CRIT-004-HARK-1782-EDITION-NEGATIVE`): он говорит о другом объекте.
+**Notes:** Соседняя полоса (HYMH-004, `CLM-HYMH004-HK-05`) держала тот же тезис с оговоркой «no copy of the 1782 New Version was opened»; теперь такой экземпляр открыт и он отрицательный — это подтверждает формулировку «часть изданий». Тезис остаётся их.
+**Next check:** Найти конкретное издание 1782 г. с гимном (ESTC/ECCO, Bodleian/BL), чтобы заменить «часть изданий» локатором.
+**HOLDs:** PUBLICATION_HOLD
 
 ### CLM-CRIT-004-HARK-KING-SURVEY — Hark: «51 из 52 сборников» и «великая четвёрка»
 
@@ -2326,14 +2325,13 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-CRIT-004-HARK-TRUNCATION-DATING — Hark: когда исчезли строфы 7–10
 
-**Claim:** Сокращение до трёх сдвоенных строф (Уэсли 1–6; строфы 7–10 отсутствуют) я относил к церковным сборникам XIX века (A&M 1861). По Hymnology Archive та же форма засвидетельствована уже в изданиях 1782 года.
+**Claim:** Сокращение до трёх сдвоенных строф я относил к церковным сборникам XIX века (A&M 1861). По Hymnology Archive эта форма засвидетельствована уже в изданиях 1782 года и «still utilized in modern hymnals». Значит усечение двухступенчатое: XVIII век (часть изданий «New Version») и XIX век (A&M 1861 и позднейшие), и приписывать его одному XIX веку нельзя.
 
-**Review state:** EVIDENCE_HOLD · **Sources:** SRC-CRIT-AM-1861, SRC-CRIT-HA-HARK · **Level:** project
-**Notes:** Если B1 прав, второй этап усечения — XVIII век, а не XIX; мой разбор в §4.7 п. 3 требует поправки.
-**Notes:** Связано с CLM-CRIT-004-HARK-1782-STANDARD-FORM: оба вопроса решает один и тот же экземпляр 1782 г. с приложением.
-**Evidence gap:** Обе датировки опираются на разные объекты: у меня — A&M 1861, у Hymnology Archive — издания 1782 г. Первичного экземпляра 1782 г. с приложением нет.
-**Next check:** Найти издание «New Version» 1782 г. с приплетённым разделом гимнов (ESTC, Eighteenth Century Collections Online, каталоги Bodleian/BL) и посмотреть, из скольких строф состоит гимн и есть ли рефрен.
-**HOLDs:** EVIDENCE_HOLD
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-CRIT-AM-1861, SRC-CRIT-HA-HARK · **Level:** project
+**Notes:** Волна 23: вопрос закрыт в пользу B1; мой разбор в §4.7 п. 3 поправлен.
+**Notes:** Первичного экземпляра 1782 г. с гимном по-прежнему нет; проверено только, что в экземпляре без гимна его нет.
+**Notes:** A&M 1861 (A1) остаётся независимым свидетельством второй ступени: три сдвоенные строфы с припевом.
+**HOLDs:** нет
 
 ### CLM-CRIT-004-ADESTE-LATIN-STRATA — Adeste: слои латинского текста
 
@@ -2964,3 +2962,24 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Next check:** Сверить запись 1715 г. с VD18/VD17 и с каталогом Bibliothek Sankt Georgen или Erzbischöfliche Diözesanbibliothek Köln.
 **Limits:** Ни титула, ни страницы: запись полезна только как указание, что изданий конца 1710-х несколько.
 **HOLDs:** ARCHIVE_HOLD, EVIDENCE_HOLD, RIGHTS_HOLD
+
+### CLM-CRIT-004-HARK-1787-POCKET — Hark: 1787 год — «официальная уэслианская редакция» по B1
+
+**Claim:** По Hymnology Archive, Уэсли не включил гимн в «Collection of Hymns for the Use of the People Called Methodists» (1780), а в переработанном «A Pocket Hymn Book» (1787) ввёл его в четырёх строфах по восемь строк, соединив начало Уайтфилда с текстом Мэдена, — «effectively making Madan's version the official Wesleyan text». То есть к 1787 году редакция Мэдена стала уэслианской, и «стандартная форма» имеет две ступени: печать с припевом в части изданий «New Version» (1782) и уэслианское принятие редакции Мэдена (1787).
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-CRIT-HA-HARK · **Level:** project
+**Notes:** Волна 23; цитата и датировка — B1, экземпляр «A Pocket Hymn Book» 1787 г. не читался.
+**Notes:** Это не находка объекта: в посте 1787 год не упоминается; факт нужен для хронологии досье и для будущей правки, если владелец захочет уточнить историю формы.
+**Notes:** Не отменяет A10: «51 из 52» у Кинга 1885 г. остаётся верным.
+**HOLDs:** EVIDENCE_HOLD
+
+### CLM-CRIT-004-WESLEY-1739-EDITIONS — Wesley 1739: какой экземпляр я читал и на какой странице
+
+**Claim:** Скан, по которому я читал «Hymn for Christmas-Day», — второе издание «Hymns and Sacred Poems» 1739 года (титул: «The second edition. 1739»); гимн стоит на с. 146–147, за ним на с. 148 идёт «Hymn for the Epiphany». Транскрипция RPO, по которой сверялись контрстроки Уэсли, — третье издание. Первого издания нет ни в одном из моих свидетельств. Во втором издании первая строка пятой строфы читается «Hail the Heaven-born Prince of Peace»; по B1 это правка Уэсли относительно первого издания.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-WESLEY-1739, SRC-CRIT-RPO-WESLEY-1739, SRC-CRIT-HA-HARK · **Level:** project
+**Notes:** Волна 23 закрыла LOCATOR_HOLD: колонцифры зафиксированы по колонтитулам OCR-слоя.
+**Notes:** Исправлена моя же ошибка в реестре: там стояло, что «Hymn for the Epiphany» идёт перед рождественским гимном; он идёт после (с. 148).
+**Notes:** Практическое следствие: формулы «у Уэсли 1739» надо понимать как «во 2-м/3-м издании 1739 г.»; для различий между изданиями (ст. 5, строка 1) это существенно, для остальных вердиктов — нет.
+**Notes:** Первое издание — открытый адрес, а не утверждение: если оно понадобится, искать по ESTC/ECCO.
+**HOLDs:** ARCHIVE_HOLD

@@ -16,8 +16,8 @@
 | Вид | У источников | У тезисов |
 |---|---|---|
 | `ARCHIVE_HOLD` | 42 | 56 |
-| `LOCATOR_HOLD` | 58 | 39 |
-| `EVIDENCE_HOLD` | 11 | 27 |
+| `LOCATOR_HOLD` | 57 | 39 |
+| `EVIDENCE_HOLD` | 11 | 26 |
 | `RIGHTS_HOLD` | 201 | 56 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
@@ -36,8 +36,8 @@
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-CRIT-WATTS-1719` — Isaac Watts, The Psalms of David, imitated in the language of the New Testament (1719)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
-- `SRC-CRIT-WESLEY-1739` — John Wesley, Hymns and Sacred Poems (1739), 'Hymn for Christmas-Day'  
-  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-WESLEY-1739` — John Wesley and Charles Wesley, Hymns and Sacred Poems (London, 1739; the scan collated is the second edition), 'Hymn for Christmas-Day'  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-CRIT-WHITEFIELD-1753` — George Whitefield, A Collection of Hymns for Social Worship (London: William Strahan, 1753)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-ENSIE-VANDALE-1898` — Groot woordenboek der Nederlandsche taal (Van Dale, 1898) on Ensie  
@@ -127,8 +127,6 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-HARK-1782-EDITION-NEGATIVE` — Hark: в «New Version» 1782 года гимна нет  
   статус: `VERIFIED_NEGATIVE`
-- `CLM-CRIT-004-HARK-1782-STANDARD-FORM` — Hark: «С 1782 года… в ставшей стандартной форме с припевом»  
-  статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-HARK-AM-1861-DROP-7-9` — Hark: кто усек текст дальше — сборник, а не Уайтфилд  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-HARK-KING-SURVEY` — Hark: «51 из 52 сборников» и «великая четвёрка»  
@@ -148,6 +146,8 @@
 - `CLM-CRIT-004-SILENT-1833-EDITION` — Silent Night: первое издание — 1832, а не 1833  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-SILENT-HOCHHEILIG` — Silent Night: «пресвятая пара» как перевод «hochheilige Paar»  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-WESLEY-1739-EDITIONS` — Wesley 1739: какой экземпляр я читал и на какой странице  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-NL-LIEDERENBANK-OFFLINE` — Access state of the Dutch Song Database  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
@@ -236,8 +236,6 @@
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-CRIT-STILLENACHT-GESELLSCHAFT` — Stille-Nacht-Gesellschaft, 'Die Entstehung' (stillenacht.at/geschichtliches)  
   доступ: `FULL_OBJECT_VERIFIED`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PERMISSION_REQUIRED`
-- `SRC-CRIT-WESLEY-1739` — John Wesley, Hymns and Sacred Poems (1739), 'Hymn for Christmas-Day'  
-  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-HB-1938-PRINT` — Psalmen en Gezangen voor den Eeredienst (Hervormde Bundel, 1938) — printed object  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-HYMH004-BEATTIE-CAROLS` — Simon Beattie, catalogue "Christmas carols", item 01: Whitefield, Hymns for Social Worship (London: William Strahan, 1753)  
@@ -463,10 +461,8 @@
   статус: `EVIDENCE_HOLD`
 - `CLM-CRIT-004-ANGES-ROCHE-1805` — Les Anges: «традиционная песнь с неизвестным автором»  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
-- `CLM-CRIT-004-HARK-1782-STANDARD-FORM` — Hark: «С 1782 года… в ставшей стандартной форме с припевом»  
-  статус: `EVIDENCE_HOLD`
-- `CLM-CRIT-004-HARK-TRUNCATION-DATING` — Hark: когда исчезли строфы 7–10  
-  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-HARK-1787-POCKET` — Hark: 1787 год — «официальная уэслианская редакция» по B1  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-JOY-PREPARE-ROOM` — Joy: «prepare Him room — отсылка к Лк 2:7»  
   статус: `VERIFIED_NEGATIVE`
 - `CLM-CRIT-004-NEALE-FIRST` — Veni Emmanuel: «первый опубликованный поэтический английский перевод»  

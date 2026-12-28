@@ -211,12 +211,19 @@
     "Whitefield 1753 altered the opening couplet and also stanza 2, lines 3-4, stanza 5 ('Light and life around he brings'), stanza 7 ('Fix in us thy heav'nly home'), omitted stanzas 8 and 10 and changed the last line of stanza 9 ('Work it in us by thy love')",
     "Madan 1760 introduced 'With th' angelic host proclaim, / Christ is born in Bethlehem'; John Wesley's Pocket Hymn Book (1787) made Madan's version the official Wesleyan text",
     "It states that from 1782 some editions of the New Version of the Psalms printed the hymn with the first two lines repeated as a refrain after every stanza, and reduced it to three stanzas of eight lines (figure 6 reproduces the 1782 page)",
-    "Hymns Ancient and Modern (1861) popularised 'Pleased as man with men to dwell'; in 1904 it reverted to 'welkin rings' and in 1906 returned to 'herald angels'"
+    "Hymns Ancient and Modern (1861) popularised 'Pleased as man with men to dwell'; in 1904 it reverted to 'welkin rings' and in 1906 returned to 'herald angels'",
+    "Verbatim on the 1782 step: 'Starting in 1782, some editions of the New Version of the Psalms of David printed this hymn with the first two lines repeated as a refrain after every stanza' - with the reduction 'to three stanzas of eight lines, a form still utilized in modern hymnals' (Fig. 6 reproduces the 1782 page). Nothing is said about a supplement or appendix volume",
+    "In the second edition of Hymns and Sacred Poems (1739) Wesley changed the first line of stanza five to 'Hail the heaven-born Prince of Peace'",
+    "In 1787 Wesley's revised A Pocket Hymn Book took the hymn in four eight-line stanzas with Whitefield's opening and Madan's text, 'effectively making Madan's version the official Wesleyan text'",
+    "The familiar 'Pleased as man with men to dwell' appears as early as 1810 in John Kempthorne's Select Portions of Psalms",
+    "In 1904 the editors of Hymns A&M restored 'welkin rings' and in the 1906 edition reverted"
    ],
    "limits": [
     "A secondary reference page: its 1782 statement rests on a reproduced title page and was not verified against an original edition in my hands.",
     "Read in full through the text/development section; the tunes section was read only in part.",
-    "Protected text: quote the minimum."
+    "Protected text: quote the minimum.",
+    "The 1782 sentence carries no footnote of its own (the two footnotes cover Watson on 'welkin' and Dudley-Smith on the 1904/1906 episode), so the 1782 statement is the page's own assertion with a figure, not a citation to a bibliographic source.",
+    "Page images were not examined: the figure is described, not read."
    ]
   },
   {
@@ -335,7 +342,8 @@
     "В этом скане (239 листов) гимна нет: поиск по тексту не находит ни «welkin», ни «herald angels»",
     "Проверка по словам, которые были бы в приложении гимнов («Hymns»), даёт совпадения только внутри парафраз псалмов (страницы 54, 65, 94, 144, 151) — то есть в экземпляре один псалтырь, без раздела гимнов",
     "Однотипный экземпляр 1784 г. (bim_eighteenth-century_a-new-version-of-the-psa_1784, 79 листов скана) гимна тоже не содержит",
-    "Дополнений к «New Version» за 1782 г. в archive.org не находится; существующие — 1700 (три варианта), 1702, 1704, 1717"
+    "Дополнений к «New Version» за 1782 г. в archive.org не находится; существующие — 1700 (три варианта), 1702, 1704, 1717",
+    "Complementary to HYMH-004's record (CLM-HYMH004-HK-05), which states that no copy of the 1782 New Version was opened: this is such a copy, and it lacks the hymn, which is consistent with the 1782 printing belonging to 'some editions' only"
    ],
    "limits": [
     "Проверка отрицательная и поисковая: отсутствие в OCR-индексе — сильное, но не абсолютное свидетельство.",
@@ -498,28 +506,31 @@
   },
   {
    "id": "SRC-CRIT-WESLEY-1739",
-   "title": "John Wesley, Hymns and Sacred Poems (1739), 'Hymn for Christmas-Day'",
+   "title": "John Wesley and Charles Wesley, Hymns and Sacred Poems (London, 1739; the scan collated is the second edition), 'Hymn for Christmas-Day'",
    "url": "https://archive.org/stream/bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1739",
    "type": "Primary printed hymnbook, read in the OCR text layer of the archive scan",
    "evidenceClass": "A1",
    "accessState": "PARTIAL_OBJECT",
-   "locatorState": "COARSE_LOCATOR_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
    "rightsState": "PUBLICATION_ELIGIBLE",
    "publicationState": "REFERENCE",
    "holds": [
-    "LOCATOR_HOLD",
     "ARCHIVE_HOLD"
    ],
    "supports": [
+    "The 'Hymn for Christmas-Day' stands on pages 146-147 (JPEG 2000 text layer: running heads '146 HYMNS AND SACRED POEMS.', 'Hymns and Sacred Poems. 147')",
     "The 'Hymn for Christmas-Day' has ten four-line stanzas",
     "Stanza 1 reads 'Hark how all the Welkin rings / Glory to the King of Kings' and closes 'God and sinners reconcil'd'",
     "The wording 'Hark! the herald angels sing / Glory to the new-born King' is not in the 1739 text",
+    "Stanza 2, lines 7-8 read 'Universal Nature say / Christ, the Lord, is born to Day!' - the counter-line to Whitefield's 'Nature rise and worship him'",
     "Stanzas 7-10 are about the Desire of Nations, the second Adam and mystic union, not about Luke 2",
-    "A separate 'Hymn for the Epiphany' precedes the Christmas hymn"
+    "The 'Hymn for the Epiphany' FOLLOWS the Christmas hymn (p. 148), it does not precede it",
+    "Stanza 5, line 1 reads 'Hail the Heaven-born Prince of Peace' - the second-edition wording, which the Hymnology Archive identifies as Wesley's own change from the first edition"
    ],
    "limits": [
-    "Read in the OCR text layer (chunk 18); printed page numbers were not captured, so the locator is the hymn title, not a page.",
-    "OCR spelling is unreliable for punctuation; the quoted lines are short and unambiguous."
+    "Read in the OCR text layer; printed page numbers were captured in wave 23 (pp. 146-147) but page images were not collated, so ARCHIVE_HOLD stands for typography and punctuation.",
+    "The scan is the SECOND edition of 1739, as its own title page says ('The second edition. 1739'); the first edition was not collated. The RPO transcription used for the Wesley counter-lines is of the third edition.",
+    "OCR spelling is unreliable for long-s and punctuation; the quoted lines are short and unambiguous."
    ]
   },
   {
