@@ -237,6 +237,11 @@ def main(argv: list[str]) -> int:
     elif not write and not (ROOT / map_document).is_file():
         fail(f"mapDocument does not exist: {map_document}")
 
+    entrypoint = ROOT / "CURRENT_AUTHORITY.md"
+    entrypoint_text = entrypoint.read_text(encoding="utf-8") if entrypoint.is_file() else ""
+    if f"({map_document})" not in entrypoint_text:
+        fail(f"CURRENT_AUTHORITY.md must link {map_document} so the map is reachable from the entrypoint")
+
     if errors:
         print(f"Research department layout: FAIL ({len(errors)})", file=sys.stderr)
         for error in errors:
