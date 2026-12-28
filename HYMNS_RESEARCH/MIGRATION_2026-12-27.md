@@ -70,6 +70,32 @@ audit_registry_consistency: 0 расхождений, документов пр�
 check_title_separator, check_copy_lengths, check_youtube_markup, check_revision_consistency, sync_copy_counts --check — OK
 ```
 
+(Счёт в этом блоке — состояние на момент переезда; актуальные числа см. ниже и в самом валидаторе.)
+
+## 5a. Перенос работы соседнего агента (PR #703, 2026-12-27)
+
+Пока ветка с переездом не была влита, в `main` успел войти PR #703 (OTM-001/OTM-002) — он писал
+в старые пути. При ребейзе его работа перенесена целиком, ничего не отброшено:
+
+- `SUNO_HYMNS/RESEARCH/OTM-001_CHRISTMAS_PSALMS.md` → `HYMNS_RESEARCH/RESEARCH/OTM-001_CHRISTMAS_PSALMS.md`;
+- `SUNO_HYMNS/RESEARCH/OTM-002_TEMPLE_SINGING_LEVITES.md` → `HYMNS_RESEARCH/RESEARCH/OTM-002_TEMPLE_SINGING_LEVITES.md`;
+- 19 источников `SRC-OTM-*` и 6 тезисов `CLM-OTM-*` слиты в реестры объединением по `id`
+  (не перезаписью файла): реестр источников 187 → 204, тезисов 224 → 230;
+- блоки `## OTM-001` и `## OTM-002` в `SOURCE_REGISTER.md` и `CLAIM_LEDGER.md` добавлены в зеркала;
+- `OPEN_HOLDS.md` пересобран генератором, а не правлен руками.
+
+Правило на будущее: если ветка соседа писала в `SUNO_HYMNS/RESEARCH` до переезда — содержимое
+переносится в `HYMNS_RESEARCH/RESEARCH` **и** сливается в реестры по `id`, а не копированием файла.
+
+## 5b. Состояние после слияния
+
+```
+HYMNS_RESEARCH registry validation passed: 204 sources, 7 authors, 9 tracks, 230 claims, 9 songbooks.
+audit_registry_consistency: 0 расхождений, документов проверено 220
+hold ledger: ARCHIVE=31/38 LOCATOR=51/27 EVIDENCE=7/17 RIGHTS=187/48
+check_title_separator, check_copy_lengths, check_youtube_markup, check_revision_consistency, sync_copy_counts --check, validate_research_root_authority — OK
+```
+
 ## 6. Что теперь нельзя
 
 - Держать второй экземпляр реестров или `OPEN_HOLDS.md` в `SUNO_HYMNS`.
