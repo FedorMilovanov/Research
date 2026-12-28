@@ -138,6 +138,10 @@ def main():
                     expected = n_clm
                 else:
                     expected = n_src
+                if len(num) == 4 and 1500 <= n <= 2099:
+                    continue  # год перед словом («1674 source») — не счётчик записей
+                if num.startswith("0"):
+                    continue  # обрывок ID («002 source» из …-002)
                 if n != expected and not HISTORICAL_RE.search(line):
                     notes.append(
                         f"{doc.relative_to(ROOT)}:{i}: названо «{num} {word}», "

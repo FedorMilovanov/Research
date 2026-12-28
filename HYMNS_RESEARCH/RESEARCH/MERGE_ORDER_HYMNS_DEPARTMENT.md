@@ -32,7 +32,12 @@
 |---|---|---|---|
 | main (`51ce226`) | 204 | 230 | validate passed, audit чист |
 | + #702 (влито, `763842d`) | **231** | **260** | validate passed, audit чист; мои новые ID на месте |
-| + #705 поверх | **247** | **306** | validate passed (в пробном клоне) |
+| + #705 поверх | **247** | **306** | validate passed, audit «ПРОБЛЕМ НЕТ»; OPEN_HOLDS пересобран: ARCHIVE=38/55 LOCATOR=57/39 EVIDENCE=10/27 RIGHTS=196/54 |
+
+Слияние «#702 + #705» доведено до конца в пробном клоне: 12 конфликтов снято объединением по ID,
+`handoff/hymnsforgod-crit004` перенесён в `HYMNS_RESEARCH/handoff/`, досье `DOSSIER_CRIT-004` git
+перенёс сам. Осталось единственное замечание аудита — внешний ID `SRC-PHOS-VE-HYMNSFORGOD-ARTICLE`
+объявлен, но ни один документ на него не ссылается: запись можно снять ещё в #705.
 
 Сложение: 204 (main) + 27 записей, которых в main не было из #702 (среди них три сегодняшних:
 `SRC-HYMH004-MADAN-1774`, `SRC-HYMH004-LK214-EUDOKIAS`, `SRC-HYMH004-STILLENACHT-GREIS-2017`;
