@@ -5013,8 +5013,9 @@
     "The catalogue's stated conventions: each entry gives shelfmark, title, notes (author, constituent items, provenance), binding, hands, extent, dimensions, date; entries record whether a manuscript was present at Stonyhurst by the mid-19th century via the 1850s catalogue B I 5"
    ],
    "limits": [
-    "The entry for C VII 7 itself was not read: the PDF is longer than the reader parses, and the search extract surfaced only the front matter and contents",
-    "So the shelfmark has a catalogue address, not yet a catalogue description; LOCATOR_HOLD is narrowed, not lifted"
+    "The entry for C VII 7 itself was not read, and the reason is now measured rather than guessed: the PDF reader returns only the first 32 pages of the catalogue (the text stops at A II 32, p. 32), while section C VII begins at p. 158",
+    "So the shelfmark has a catalogue address, not yet a catalogue description; LOCATOR_HOLD is narrowed, not lifted",
+    "The reader's page window is the limit, not the catalogue's availability: the file itself is public and complete, and a reader that can open p. 158 would settle the entry in one pass"
    ]
   },
   {
