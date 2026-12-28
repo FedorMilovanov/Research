@@ -331,6 +331,50 @@ def check_candidates(
         )
 
 
+def check_source_aliases(aliases_doc: dict[str, Any], source_ids: set[str], errors: list[str]) -> int:
+    """Псевдонимы источников: один свидетель — одна запись.
+
+    Соседние ветви регистрируют одну и ту же страницу под своими ID. После слияния в main
+    такие пары надо не удалять (на них уже написаны тезисы), а объявлять: alias → canonical.
+    Гейт проверяет, что связь вообще осмысленна: обе записи существуют, цепочек нет,
+    дубликатов нет, canonical сам не псевдоним.
+    """
+    aliases = aliases_doc.get("aliases")
+    if aliases is None:
+        errors.append("source-aliases: поле aliases отсутствует")
+        return 0
+    if not isinstance(aliases, list):
+        errors.append("source-aliases: aliases must be an array")
+        return 0
+    by_alias: dict[str, str] = {}
+    for entry in aliases:
+        if not isinstance(entry, dict):
+            errors.append("source-aliases: every item must be an object")
+            continue
+        alias = entry.get("alias")
+        canonical = entry.get("canonical")
+        if not isinstance(alias, str) or not alias or not isinstance(canonical, str) or not canonical:
+            errors.append("source-aliases: every item needs non-empty alias and canonical")
+            continue
+        if alias == canonical:
+            errors.append(f"source-aliases: {alias} is its own canonical")
+            continue
+        if alias in by_alias:
+            errors.append(f"source-aliases: duplicate alias entry {alias}")
+            continue
+        by_alias[alias] = canonical
+        if alias not in source_ids:
+            errors.append(f"source-aliases: alias {alias} is not in the source registry")
+        if canonical not in source_ids:
+            errors.append(f"source-aliases: canonical {canonical} is not in the source registry")
+    for alias, canonical in by_alias.items():
+        if canonical in by_alias:
+            errors.append(
+                f"source-aliases: chain not allowed, {alias} -> {canonical} -> {by_alias[canonical]}"
+            )
+    return len(by_alias)
+
+
 def main() -> int:
     errors: list[str] = []
     sources_doc = load_json("data/source-registry-v1.json", errors)
@@ -338,6 +382,7 @@ def main() -> int:
     tracks_doc = load_json("data/track-catalog-v1.json", errors)
     claims_doc = load_json("data/claim-ledger-v1.json", errors)
     songbooks_doc = load_json("data/songbook-registry-v1.json", errors)
+    aliases_doc = load_json("data/source-aliases-v1.json", errors)
 
     sources = sources_doc.get("sources", [])
     authors = authors_doc.get("authors", [])
@@ -353,6 +398,8 @@ def main() -> int:
 
     if set(claims_doc.get("claimStatusVocabulary", [])) != CLAIM_STATES:
         errors.append("claim ledger: claimStatusVocabulary differs from its allowed state set")
+
+    alias_count = check_source_aliases(aliases_doc, source_ids, errors)
 
     check_source_states(sources, errors)
     check_refs(authors, "sourceIds", source_ids, "author", errors)
@@ -381,6 +428,7 @@ def main() -> int:
             ("author-registry", authors_doc),
             ("claim-ledger", claims_doc),
             ("songbook-registry", songbooks_doc),
+            ("source-aliases", aliases_doc),
         )
     }
     if len(set(as_of.values())) != 1:
@@ -445,7 +493,8 @@ def main() -> int:
     print(
         "SUNO_HYMNS registry validation passed: "
         f"{len(source_ids)} sources, {len(author_ids)} authors, {len(track_ids)} tracks, "
-        f"{len(claim_ids)} claims, {len(songbook_ids)} songbooks. Read-only."
+        f"{len(claim_ids)} claims, {len(songbook_ids)} songbooks, "
+        f"{alias_count} source aliases ({len(source_ids) - alias_count} distinct witnesses). Read-only."
     )
     return 0
 

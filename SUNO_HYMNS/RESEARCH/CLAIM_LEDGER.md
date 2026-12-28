@@ -2146,6 +2146,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Notes:** Сборник 1840 г. («Vier ächte Tiroler Lieder») в прочитанной части хронологии не упоминается — остаётся на уровне C, в правку не идёт.
 **Notes:** Де-вики даёт [1833]; расхождение литературы записано, а не сглажено.
 **HOLDs:** ARCHIVE_HOLD
+**Notes:** Год и место: в хронологии Общества («stillenacht.at/forschung/zeittafel») запись стоит под 1832 и «Leipzig», а издатель назван «A. R. Friese (Dresden und Leipzig)»; другие прочитанные источники (заявка Общества 2011, Musikland Tirol) говорят «vermutlich 1833». #702 (HYMH-004, §4.3) настаивает, что лист не датирован и что усреднять в «1833» нельзя. Пост следует хронологии (1832, Лейпциг); если нужна осторожность — формула «1832 [иногда 1833], Дрезден и Лейпциг». См. handoff/main-integration/LANE_INDEX.md, §4, пункт 3.
 
 ### CLM-CRIT-004-SILENT-HAYDN-ATTRIBUTION — Silent Night: приписывание авторства Михаилу Гайдну
 
@@ -2441,3 +2442,13 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 - `CLM-OTM-002-LEVITES-288` (`SUPPORTED_WITH_SCOPE_LIMITS`, HOLD: EVIDENCE_HOLD, LOCATOR_HOLD) — В 1 Пар 25:1–7 описаны три певческих клана (Асаф, Еман, Идифун/Едуфун), 24 череды и 288 обученных музыкантов. В 2 Пар 29:25–26 разграничены роли: левиты с кимвалами, псалтирями и гуслями (nevel, kinnor), священники с трубами (chatsotsrot). Источники: `SRC-OTM-002-BST-1CHR25`.
 - `CLM-OTM-002-SHIR-SHEL-YOM` (`SUPPORTED_WITH_SCOPE_LIMITS`, HOLD: LOCATOR_HOLD) — Мишна (Tamid 7:4, кодификация ок. 200 г. н. э.) приписывает Второму храму семидневный цикл ежедневных псалмов (Shir Shel Yom): Вс — Пс 24 (23), Пн — Пс 48 (47), Вт — Пс 82 (81), Ср — Пс 94 (93), Чт — Пс 81 (80), Пт — Пс 93 (92), Суббота — Пс 92 (91). Источники: `SRC-OTM-002-SEFARIA-TAMID74`, `SRC-OTM-002-MJL-DAILY-PSALMS`.
+
+### CLM-CRIT-004-HARK-ANGELIC-HOST-MADAN — Hark: кому принадлежит строка «With th' angelic host proclaim»
+
+**Claim:** Строка «With th' angelic host proclaim, / Christ is born in Bethlehem» введена Мартином Мэденом (1760). У Уэсли 1739 г. на этом месте — «Universal nature say, / "Christ the Lord is born to-day!"»; у Уайтфилда 1753 г. — «Nature rise and worship him, / Who is born at Bethlehem».
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-RPO-WESLEY-1739, SRC-CRIT-WHITEFIELD-1753, SRC-CRIT-HA-HARK · **Level:** project
+**Notes:** Три состояния прочитаны независимо: 1739 — по научной транскрипции RPO (ст. 2, строки 7–8); 1753 — по скану сборника Уайтфилда (HYMN XXXI, ст. 2, строки 3–4); 1760 — по Hymnology Archive, которая прямо называет Мэдена.
+**Notes:** Уэслиева строка не «изъята и возвращена»: у Мэдена она не восстановлена, а заменена другой («angelic host» вместо «universal nature»); поэтому формулы «Мадан вернул уэслиевскую строку» неверны.
+**Notes:** Проверка понадобилась из-за расхождения с соседней ветвью HYMH-004 (PR #702, §4.1а): там утверждается, что строка — Уэсли, а Мэден её восстановил; в их разборе пометка «прочитано в принте» стоит у 1753 и 1760, но не у 1739.
+**Notes:** Следствие для поста: формулировка «её нет ни у Уэсли, ни у Уайтфилда; она вошла через редакцию Мэдена (1760)» — верна и опирается на два первичных состояния текста.

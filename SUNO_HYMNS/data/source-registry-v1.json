@@ -4012,6 +4012,31 @@
     "Mishnah Tamid 7:4 and Talmud Rosh Hashanah 31a summary"
    ],
    "limits": "Популярно-образовательная статья."
+  },
+  {
+   "id": "SRC-CRIT-RPO-WESLEY-1739",
+   "title": "Representative Poetry Online (University of Toronto), 'For Christmas Day' — Charles Wesley, Hymns and Sacred Poems, 3rd edn (London: W. Strahan, 1739)",
+   "url": "https://rpo.library.utoronto.ca/content/christmas-day",
+   "type": "Scholarly transcription of the 1739 text with line numbers and editor's notes (RPO poem editor N. J. Endicott)",
+   "evidenceClass": "B1",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PERMISSION_REQUIRED",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Wesley 1739, stanza 2, lines 7-8: 'Universal nature say, / \"Christ the Lord is born to-day!\"' — that is, the later 'With th' angelic host proclaim / Christ is born in Bethlehem' is not Wesley's line",
+    "Wesley 1739, stanza 5, line 19: 'Light and life to all he brings'; stanza 7, line 26: 'Fix in us thy humble home'; stanza 9, lines 33 and 36: 'Adam's likeness, Lord, efface' / 'Reinstate us in thy love'",
+    "The 1739 hymn has ten four-line stanzas and no refrain",
+    "Copy described: 'LU62 W516hsS Wesleyana Victoria College Library'; the edition transcribed is the third of 1739"
+   ],
+   "limits": [
+    "A modern scholarly transcription, not a scan of the 1739 page: I read the RPO text, not the printed book.",
+    "RPO numbers the lines; the stanza numbers in this dossier are my own count from those lines.",
+    "The page does not itself discuss Whitefield or Madan: the attribution of the altered lines is not from RPO."
+   ]
   }
  ]
 }

@@ -2150,3 +2150,21 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - `SRC-OTM-002-BST-1CHR25` — Bible Study Tools — 1 Chronicles 25:1–7 (NIV) (A1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: LOCATOR_HOLD, RIGHTS_HOLD). URL: https://www.biblestudytools.com/1-chronicles/passage/?q=1+chronicles+25%3A1-7
 - `SRC-OTM-002-SEFARIA-TAMID74` — Sefaria — Mishnah Tamid 7:4 (Shir Shel Yom, Psalm of the Day) (A1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: LOCATOR_HOLD, RIGHTS_HOLD). URL: https://www.sefaria.org/Sheet.21361
 - `SRC-OTM-002-MJL-DAILY-PSALMS` — My Jewish Learning — Psalms for Every Day of the Week (Rabbi Peretz Rodman, 2022) (B1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: RIGHTS_HOLD). URL: https://www.myjewishlearning.com/article/psalms-for-every-day-of-the-week/
+
+## SRC-CRIT-RPO-WESLEY-1739 — Representative Poetry Online (Univ. of Toronto), 'For Christmas Day' (Wesley, *Hymns and Sacred Poems*, 3rd edn, 1739)
+
+- URL: https://rpo.library.utoronto.ca/content/christmas-day
+- Source role/type: Scholarly transcription of the 1739 text with line numbers and editor's notes (RPO poem editor N. J. Endicott)
+- Evidence class: B1
+- Access state: FULL_OBJECT_VERIFIED
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PERMISSION_REQUIRED
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Wesley 1739, stanza 2, lines 7-8: 'Universal nature say, / "Christ the Lord is born to-day!"' — the later 'With th' angelic host proclaim / Christ is born in Bethlehem' is not Wesley's line
+- Supports: Wesley 1739, stanza 5, line 19: 'Light and life to all he brings'; stanza 7, line 26: 'Fix in us thy humble home'; stanza 9, lines 33 and 36: 'Adam's likeness, Lord, efface' / 'Reinstate us in thy love'
+- Supports: The 1739 hymn has ten four-line stanzas and no refrain
+- Supports: Copy described as 'LU62 W516hsS Wesleyana Victoria College Library'; the edition transcribed is the third of 1739
+- Limits / caveats: A modern scholarly transcription, not a scan of the 1739 page: read the RPO text, not the printed book.
+- Limits / caveats: RPO numbers the lines; the stanza numbers used in the dossier are my own count from those lines.
+- Limits / caveats: The page does not itself discuss Whitefield or Madan; the attribution of the altered lines is not from RPO.
