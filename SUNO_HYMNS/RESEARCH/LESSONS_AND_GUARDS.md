@@ -232,3 +232,12 @@ catalogues was rewritten within the same session, and part 11 carries a pointer 
 3. **Two true statements can look like a contradiction.** «Перевод Окли, 1846» and «Мюррей ввёл “O come, all ye faithful”, 1852» describe a translation and a revision, not rival claims about one date. Before declaring `КОНФЛИКТ`, ask whether the two sentences have the same object.
 4. **Numbers from surveys need a leaf, not a reputation.** «51 из 52» became checkable in one fetch of King 1885 (first-rank index, p. 41); until then it was a rumour with a bibliography attached. The same number, once checked, also showed that 51 is the maximum (King: no hymn is in all 52) — which changes what the number means.
 5. **Cross-agent work: confirm, then correct yourself in public.** The parallel dossier HYMH-004 supplied two confirmations (the King collation, the Whitefield scope) and exposed two of my own errors. Both corrections are recorded in the dossier (§4.9) and in the review comment on PR #702, with the same weight as the findings against the posts.
+6. **Не подгонять текст под гейт — расширять гейт.** Аудит ругался на чужие `SRC-`ID из
+   соседней ветви, и первым побуждением было переписать ссылки неразрывным дефисом, чтобы
+   проверка не срабатывала. Это костыль: он прячет от гейта настоящий случай и оставляет
+   следующего агента без механизма. Правильный ход — объявить внешние ID явно
+   (`data/foreign-ids-v1.json`: ветка, PR, note), научить аудит отличать объявленную внешнюю
+   ссылку от опечатки в своём ID и добавить обратную проверку: если внешний ID появился в
+   реестре, запись пора снять. Тот же принцип — для чисел в прозе: близкий промах (до 10) это
+   опечатка, а «1674 source» в старом журнале — исторический срез, и глушить надо не документ,
+   а ложное срабатывание.

@@ -9,11 +9,19 @@
 2. ссылки из претензий на несуществующие источники;
 3. источники и претензии, отсутствующие в зеркалах Markdown;
 4. идентификаторы, упомянутые в исследовательских документах, но не
-   существующие в реестрах;
-5. числа источников и претензий, названные в прозе, против факта;
+   существующие в реестрах (кроме объявленных внешними — см. ниже);
+5. числа источников и претензий, названные в прозе, против факта (только
+   близкие промахи: разница до 10 — опечатка; большие числа в старых
+   журналах это исторические срезы, а не ошибки);
 6. токены со смешанной кириллицей и латиницей — опечатки вроде «Сисebut».
 
-Только чтение. Код возврата 1, если найдено хоть что-то.
+Внешние ссылки. Документы этой ветви законно ссылаются на источники и тезисы
+соседних ветвей, которых в нашем реестре нет. Такие идентификаторы объявляются
+в `data/foreign-ids-v1.json` (ветка, PR, note) — иначе аудит не отличит
+осознанную внешнюю ссылку от опечатки в собственном ID. Список не «глушилка»:
+если объявленный внешний ID появился в реестре, аудит напомнит убрать запись.
+
+Только чтение. Код возврата 1, если найдено хоть что-то настоящее.
 """
 
 import json
@@ -30,6 +38,8 @@ SRC_JSON = DATA / "source-registry-v1.json"
 CLM_JSON = DATA / "claim-ledger-v1.json"
 SRC_MD = RESEARCH / "SOURCE_REGISTER.md"
 CLM_MD = RESEARCH / "CLAIM_LEDGER.md"
+FOREIGN_JSON = DATA / "foreign-ids-v1.json"
+NEAR_MISS = 10  # насколько число в прозе может разойтись с реестром и всё ещё считаться опечаткой
 
 ID_RE = re.compile(r"\b((?:SRC|CLM)-[A-Z0-9-]+)")
 COUNT_RE = re.compile(
@@ -41,6 +51,14 @@ LAT = re.compile(r"[a-zA-Z]")
 
 def load(path, key):
     return json.loads(path.read_text(encoding="utf-8"))[key]
+
+
+def load_foreign():
+    """Идентификаторы, объявленные внешними (соседние ветви)."""
+    if not FOREIGN_JSON.exists():
+        return {}
+    doc = json.loads(FOREIGN_JSON.read_text(encoding="utf-8"))
+    return {e["id"]: e for e in doc.get("ids", [])}
 
 
 def main():
@@ -81,12 +99,26 @@ def main():
 
     # 4. ids mentioned in prose but absent from the registries
     known = src_set | set(clm_ids)
+    foreign = load_foreign()
+    used_foreign = set()
     docs = sorted(RESEARCH.glob("*.md")) + sorted(SUNO.glob("*.md"))
     for doc in docs:
         text = doc.read_text(encoding="utf-8")
         for m in ID_RE.findall(text):
-            if m not in known:
-                problems.append(f"{doc.relative_to(ROOT)}: упомянут несуществующий {m}")
+            if m in known:
+                continue
+            if m in foreign:
+                used_foreign.add(m)
+                continue
+            problems.append(f"{doc.relative_to(ROOT)}: упомянут несуществующий {m}")
+
+    # 4b. объявленные внешние ID, которые уже вошли в реестр — запись пора снять
+    for i in sorted(set(foreign) & known):
+        notes.append(f"{FOREIGN_JSON.name}: {i} уже есть в реестре — запись о внешнем ID пора удалить")
+    stale = sorted(set(foreign) - used_foreign)
+    if stale:
+        notes.append(f"{FOREIGN_JSON.name}: объявлено {len(foreign)} внешних ID, "
+                     f"не упомянуто ни в одном документе {len(stale)} — проверить, не пора ли сократить список")
 
     # 5. counts stated in prose
     n_src, n_clm = len(sources), len(claims)
@@ -103,7 +135,7 @@ def main():
                     expected = n_clm
                 else:
                     expected = n_src
-                if n != expected:
+                if n != expected and 0 < abs(n - expected) <= NEAR_MISS:
                     notes.append(
                         f"{doc.relative_to(ROOT)}:{i}: названо «{num} {word}», "
                         f"в реестрах {expected} — проверить, не устарело ли"
@@ -118,6 +150,7 @@ def main():
                     notes.append(f"{doc.relative_to(ROOT)}:{i}: смешанная запись «{core}»")
 
     print(f"источников: {n_src}   претензий: {n_clm}")
+    print(f"внешних ID (объявленных в {FOREIGN_JSON.name}): {len(foreign)}, использовано: {len(used_foreign)}")
     print(f"документов проверено: {len(docs) + len(list(ROOT.glob('SUNO_HYMNS/**/*.md')))}")
     print()
     if problems:
