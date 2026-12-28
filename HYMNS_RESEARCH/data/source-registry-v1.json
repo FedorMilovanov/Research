@@ -5202,6 +5202,739 @@
     "\"Earliest known\" means exactly that: no earlier text print is known to this institution, which is not the same as no earlier print existing",
     "The Society is an interested party in the song's local history; its claim was not checked against the antiquarian's catalogue or the Volksliedarchiv's record"
    ]
+  },
+  {
+   "id": "SRC-MUS-STILLE-HISTORY",
+   "title": "Stille-Nacht-Gesellschaft — History of the Song",
+   "url": "https://www.stillenacht.at/en/history-of-the-song",
+   "type": "Official institutional history and description of the song autographs",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Text by Joseph Mohr in 1816; melody by Franz Xaver Gruber in 1818; premiere on 24 December 1818 in Oberndorf",
+    "Gruber's Authentic Account and the explicitly labeled supposition about a broken organ"
+   ],
+   "limits": [
+    "The page describes the history and autographs; it is not a note-for-note collation of the manuscripts.",
+    "The official page must not be used to turn the broken-organ anecdote into an established fact."
+   ]
+  },
+  {
+   "id": "SRC-MUS-STILLE-NOTATION",
+   "title": "Stille-Nacht-Gesellschaft — Texte & Noten and autograph descriptions",
+   "url": "https://www.stillenacht.at/text-und-musik",
+   "type": "Official institutional notation page and descriptions of the surviving autographs",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Mohr autograph: undated, probably c.1820–1825, D major, 6/8, two singing voices with guitar, six stanzas",
+    "Gruber VII: undated, probably c.1860, D major, 6/8, soprano/alto with quiet organ, six stanzas",
+    "Gruber I: dated 24 December 1818 and lost"
+   ],
+   "limits": [
+    "These are institutional descriptions of different autographs, not a complete facsimile collation.",
+    "Gruber VII cannot be substituted for the lost Gruber I without a documented witness.",
+    "Same-URL role-specific overlap with SRC-HYMH004-STILLENACHT-TEXTMUSIK; this is not independent corroboration and no shared record is rewritten."
+   ]
+  },
+  {
+   "id": "SRC-MUS-STILLE-MOHR-IMAGE",
+   "title": "Mohr autograph image lead — mohr_autograph.jpg",
+   "url": "https://www.stillenacht.at/text-und-musik",
+   "type": "Historical image URL discovery lead; direct image not acquired; untracked local renditions are not provenance-verified",
+   "evidenceClass": "C",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "BLOCKED",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Discovery lead only; no direct historical image inspection or visual collation is claimed"
+   ],
+   "limits": [
+    "The registered direct historical image URL was not fetched or byte-verified; the complete object and exact page/folio were not acquired.",
+    "The untracked image-search corpus contains filename/content mismatches and cannot establish provenance or a visual claim.",
+    "The official notation page was read as a textual institutional description; this does not make the autograph image a verified source object.",
+    "Same-URL role-specific overlap with SRC-HYMH004-STILLENACHT-TEXTMUSIK; this is not independent corroboration and no shared record is rewritten."
+   ]
+  },
+  {
+   "id": "SRC-MUS-STILLE-GRUBER7-IMAGE",
+   "title": "Gruber autograph VII image lead — gruber_autograph7.jpg",
+   "url": "https://www.stillenacht.at/text-und-musik",
+   "type": "Historical image URL discovery lead; direct image not acquired; untracked local renditions are not provenance-verified",
+   "evidenceClass": "C",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "BLOCKED",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Discovery lead only; no direct historical image inspection or visual collation is claimed"
+   ],
+   "limits": [
+    "The registered direct historical image URL was not fetched or byte-verified; the complete object and exact page/folio were not acquired.",
+    "The untracked image-search corpus contains filename/content mismatches and cannot establish provenance or a visual claim.",
+    "The official notation page was read as a textual institutional description; this does not make the autograph image a verified source object.",
+    "Same-URL role-specific overlap with SRC-HYMH004-STILLENACHT-TEXTMUSIK; this is not independent corroboration and no shared record is rewritten."
+   ]
+  },
+  {
+   "id": "SRC-MUS-ADESTE-HYMNA",
+   "title": "Hymnology Archive — Adeste Fideles",
+   "url": "https://www.hymnologyarchive.com/adeste-fideles",
+   "type": "Secondary hymnological history with links to primary figures",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "1760 text-only publication; Laity's Directory preview dated 15 November 1780 for 1781",
+    "Webbe 1782 two-part melody/bass arrangement with C/F clefs and regularized duple meter",
+    "Webbe 1792 four-part setting with solo/chorus repetition and cumulative refrain",
+    "Hymnology credits John Francis Wade on the basis of manuscripts signed by him, while recording that the John Reading attribution was discredited and that another composer remains possible",
+    "Early manuscripts show triple meter and notation variations; Webbe regularized the melody into duple meter",
+    "Later transmission includes Greatorex (1797), the 1799 Portuguese/Portugal New publications, and Monk settings in 1861 and 1875",
+    "The 1760 publication is described as four stanzas, text only",
+    "Hymnology reports Oakeley's translation around 1841 and an early publication as early as 1846; Murray's 1852 edition introduced the opening line 'O come, all ye faithful'"
+   ],
+   "limits": [
+    "Secondary descriptions, not a substitute for collating the linked primary scans.",
+    "The page labels the 1782 music G major while stating that it was notated in F major; both details require the original page.",
+    "Attribution and notation claims are secondary descriptions until signed manuscripts and edition pages are collated.",
+    "The primary Oakeley 1846 and Murray 1852 pages were not collated; the 1846 date is a secondary description, not a verified first-publication date.",
+    "Same-URL role-specific overlap with SRC-HYMH004-HA-ADESTE, SRC-OTM-001-HYMNARCH-ADESTE; this is not independent corroboration and no shared record is rewritten.",
+    "Footnote 28 reports Novello attributing the words to John Reading in 1680, whereas Church Porch OCR reads \"Reading, 1692\"; both are preserved as conflicting attribution/date witnesses, not normalized.",
+    "The article discusses Cantus Diversi (1749, 1751, 1761) in its manuscript history; 1751 is not thereby established as a first-print publication date."
+   ]
+  },
+  {
+   "id": "SRC-MUS-WEBBE-1782-IMAGE",
+   "title": "Samuel Webbe — An Essay on the Church Plain Chant, Part Second (1782), figure 12",
+   "url": "https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1606421855019-L3BYZ9F6CVQ33O2XBW48/Webbe-EssayPlainChant-Pt2-1782-15.jpg",
+   "type": "Historical image URL discovery lead; direct image not acquired; untracked local renditions are not provenance-verified",
+   "evidenceClass": "C",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "BLOCKED",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Discovery lead only; no direct historical image inspection or visual collation is claimed"
+   ],
+   "limits": [
+    "The registered direct historical image URL was not fetched or byte-verified; the complete object and exact page/folio were not acquired.",
+    "The untracked image-search corpus contains filename/content mismatches and cannot establish provenance or a visual claim."
+   ]
+  },
+  {
+   "id": "SRC-MUS-WEBBE-1792-IMAGE",
+   "title": "Samuel Webbe — A Collection of Motetts or Antiphons (1792), figure 13",
+   "url": "https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1606425104179-C4JY241MT8CZX8PL0ELM/Webbe-CollectionofMotetts-1792-105.jpg",
+   "type": "Historical image URL discovery lead; direct image not acquired; untracked local renditions are not provenance-verified",
+   "evidenceClass": "C",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "BLOCKED",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Discovery lead only; no direct historical image inspection or visual collation is claimed"
+   ],
+   "limits": [
+    "The registered direct historical image URL was not fetched or byte-verified; the complete object and exact page/folio were not acquired.",
+    "The untracked image-search corpus contains filename/content mismatches and cannot establish provenance or a visual claim."
+   ]
+  },
+  {
+   "id": "SRC-MUS-HARK-HYMNA",
+   "title": "Hymnology Archive — Hark how all the welkin rings / Hark! the herald angels sing",
+   "url": "https://www.hymnologyarchive.com/hark-the-herald-angels",
+   "type": "Secondary hymnological history with links to primary figures",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "SALISBURY first published with music in 1749",
+    "Mendelssohn Festgesang WoO 9 (1840), Cummings adaptation, 1857 and 1861 transmission",
+    "Hymnology dates Cummings's J.J. Ewer & Co. sheet music to 1856",
+    "Charles Wesley's 1739 text, Whitefield's 1753 alterations, Madan's 1760 version and John Wesley's 1787 revision",
+    "Felix Mendelssohn-Bartholdy composed the music; William Cummings was the later adapter",
+    "The separate We'll Walk in the Light tradition includes Crosby/Doane (1880), Elderkin (1890) and Simpson-Currenton (2001)"
+   ],
+   "limits": [
+    "Secondary descriptions; the original score pages were not all collated.",
+    "A shared direction or text does not establish a shared tune.",
+    "Same-URL role-specific overlap with SRC-HYMH004-HA-HARK; this is not independent corroboration and no shared record is rewritten."
+   ]
+  },
+  {
+   "id": "SRC-MUS-CUMMINGS-1856-IMAGE",
+   "title": "William H. Cummings — Hark the herald angels sing, J.J. Ewer & Co. (1856), figure 10",
+   "url": "https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1545332401258-XWT6M7F27OWEXOA3J6PA/H_1187_b_%2814%29_0001a.jpg",
+   "type": "Primary sheet-music figure linked by Hymnology Archive; title page not acquired",
+   "evidenceClass": "C",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "BLOCKED",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Discovery lead for the 1856 Ewer title page and imprint"
+   ],
+   "limits": [
+    "The title page was not opened.",
+    "A modern score or later arrangement cannot establish the first sheet-music date."
+   ]
+  },
+  {
+   "id": "SRC-MUS-CUMMINGS-IMSLP",
+   "title": "IMSLP — Hark! The Herald Angels Sing (Cummings, William Hayman)",
+   "url": "https://imslp.org/wiki/Hark!_The_Herald_Angels_Sing_(Cummings,_William_Hayman)",
+   "type": "Community score-library catalog and metadata page",
+   "evidenceClass": "C",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Discovery lead showing a composition-year field of 1855 and later arrangements"
+   ],
+   "limits": [
+    "The page is not a verified 1855 title page or first-publication record.",
+    "Later arrangements and metadata must not be used to settle the 1855/1856 conflict."
+   ]
+  },
+  {
+   "id": "SRC-MUS-OLITTLE-HYMNA",
+   "title": "Hymnology Archive — O little town of Bethlehem",
+   "url": "https://www.hymnologyarchive.com/o-little-town-of-bethlehem",
+   "type": "Secondary hymnological history with links to primary figures",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "ST. LOUIS by Lewis Henry Redner and its publication in The Church Porch (1874)",
+    "FOREST GREEN transcribed by Ralph Vaughan Williams from Mr Garman in December 1903",
+    "FOREST GREEN in The English Hymnal (1906), no. 15, p. 24",
+    "Phillips Brooks wrote the text in late 1868 for the 27 December service; it was first published in 1870 in five stanzas",
+    "Lewis Henry Redner composed ST. LOUIS for the text in 1868; text and tune first appeared together in The Church Porch (1874), which omitted the original fourth stanza",
+    "FOREST GREEN is associated with The Ploughboy's Dream, whose words are traceable to a 1795 Bodleian broadside; the transcription was printed in 1906, pp. 203–204",
+    "Henry Walford Davies's CHRISTMAS CAROL is a separate tune first published in Worship Song (1905)",
+    "Brooks's 1904 revised text was adopted into The English Hymnal (1906); earlier British treasury transmissions appeared in 1896"
+   ],
+   "limits": [
+    "Secondary descriptions; complete 1874 and 1906 facsimiles were not acquired.",
+    "The page also describes a third tune, CHRISTMAS CAROL, which is outside the two-tune distinction used here.",
+    "Same-URL role-specific overlap with SRC-HYMH004-HA-OLT; this is not independent corroboration and no shared record is rewritten."
+   ]
+  },
+  {
+   "id": "SRC-MUS-CHURCH-PORCH-1874-IMAGE",
+   "title": "William R. Huntington — The Church Porch (1874), figure 2 / ST. LOUIS no. 43",
+   "url": "https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1554236257221-OKULRD07P7KUBIFHF1S9/churchporchservi00hunt_orig_0113a.jpg",
+   "type": "Primary hymnal figure linked by Hymnology Archive; not acquired",
+   "evidenceClass": "C",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "BLOCKED",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Discovery lead for the 1874 ST. LOUIS printing and exact page"
+   ],
+   "limits": [
+    "The figure was not opened and no complete facsimile was acquired.",
+    "It cannot verify the incipit, all voices, repeats or note-for-note agreement."
+   ]
+  },
+  {
+   "id": "SRC-MUS-ENGLISH-HYMNAL-1906-IMAGE",
+   "title": "The English Hymnal (1906) — FOREST GREEN, no. 15, p. 24",
+   "url": "https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1554304013859-NAE63X0E44J2RWLD8AOQ/OLittleTown-EnglishHymnal1906_001a.jpg",
+   "type": "Historical image URL discovery lead; direct image not acquired; untracked local renditions are not provenance-verified",
+   "evidenceClass": "C",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "BLOCKED",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Discovery lead only; no direct historical image inspection or visual collation is claimed"
+   ],
+   "limits": [
+    "The registered direct historical image URL was not fetched or byte-verified; the complete object and exact page/folio were not acquired.",
+    "The untracked image-search corpus contains filename/content mismatches and cannot establish provenance or a visual claim.",
+    "An untracked local file visually resembles p. 24/no. 15 FOREST GREEN, but its provenance and bytes are not verified against the registered URL; it is not used as visual source evidence."
+   ]
+  },
+  {
+   "id": "SRC-MUS-HYMNARY-ST-LOUIS",
+   "title": "Hymnary — ST. LOUIS / Lewis Henry Redner",
+   "url": "https://hymnary.org/tune/st_louis_redner",
+   "type": "Secondary modern tune record and score/media leads",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Modern ST. LOUIS metadata and incipit lead for comparison with FOREST GREEN"
+   ],
+   "limits": [
+    "Modern transcription and metadata are not the 1874 historical facsimile.",
+    "The person blurb contains a conflicting 1894 date and is not used as the publication-date basis.",
+    "The Hymnary composer biography says the text and tune were first published in 1894 in The Church Porch, conflicting with Hymnology and the 1874 Church Porch OCR; this modern biography is not used to settle the date."
+   ]
+  },
+  {
+   "id": "SRC-MUS-HYMNARY-FOREST-GREEN",
+   "title": "Hymnary — FOREST GREEN / English",
+   "url": "https://hymnary.org/tune/forest_green_english",
+   "type": "Secondary modern tune record and score/media leads",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Modern FOREST GREEN metadata and incipit lead for comparison with ST. LOUIS"
+   ],
+   "limits": [
+    "Modern transcription and metadata are not the 1906 historical facsimile.",
+    "Some MusicXML routes returned license/residency gates; no unrestricted historical score was acquired."
+   ]
+  },
+  {
+   "id": "SRC-MUS-ANGELS-REALMS-HYMNA",
+   "title": "Hymnology Archive — Angels, from the realms of glory",
+   "url": "https://www.hymnologyarchive.com/angels-from-the-realms-of-glory",
+   "type": "Secondary hymnological history with links to primary figures",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Montgomery text in The Iris on 24 December 1816 without a tune recommendation",
+    "Henry Smart REGENT SQUARE (1866) and US pairing by 1871",
+    "IRIS(GLORIA)/Montgomery pairing through The Oxford Book of Carols (1928), Martin Shaw and Songs of Praise (1931)",
+    "James Montgomery's text first appeared in The Iris on 24 December 1816 as The Nativity, signed J.M., in five stanzas",
+    "Thomas Cotterill's 1819 collection is described as the first hymnal appearance; Montgomery revised the text in 1825 and the revised version appeared in Original Hymns (1853)",
+    "TUNE 585b (JUDGMENT) is Christian Ignatius Latrobe's 1790 tune, not a tune recommended by Montgomery"
+   ],
+   "limits": [
+    "Secondary descriptions; the newspaper, tunebook and carol-book scans were not collated.",
+    "The later IRIS pairing must not be transferred back to Montgomery's first publication."
+   ]
+  },
+  {
+   "id": "SRC-MUS-ANGELS-HEARD-HYMNA",
+   "title": "Hymnology Archive — Angels we have heard on high / Les anges dans nos campagnes",
+   "url": "https://www.hymnologyarchive.com/angels-we-have-heard-on-high",
+   "type": "Secondary hymnological history with links to primary figures",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Roche 1805 text-only publication with Cherche-moi indication",
+    "Choix de cantiques sur des airs nouveaux (1842), W.M. and Louis Lambillotte arrangement descriptions",
+    "Chadwick English text in 1860, revision in 1862 and music in 1864",
+    "Roche's 1805 version has twelve stanzas and the Cherche-moi indication; Roche is the first known publisher, but authorship is not definitively established",
+    "The 1818 variant has six stanzas; the 1842 Choix version has ten stanzas; Eggert's Wulfran Moreau identification is a hypothesis and may concern the three-voice arrangement rather than the melody",
+    "Chadwick's 1860 translation was iambic; the 1862 Crown of Jesus revised it and Hémy's 1864 music supplied one vocal line with chordal accompaniment",
+    "Charles Hutchins's 1891 harmonization was extended by Edward Shippen Barnes for the 1937 New Church Hymnal",
+    "An alternate melody of unknown origin appeared in the Rennes collection of 1869 and must not be identified with GLORIA without collation"
+   ],
+   "limits": [
+    "Secondary descriptions; the 1842 Choix scan was not directly verified.",
+    "An image-search lead identified as Paris 1855 is not evidence for the requested 1842 publication.",
+    "Same-URL role-specific overlap with SRC-HYMH004-HA-ANGELS; this is not independent corroboration and no shared record is rewritten."
+   ]
+  },
+  {
+   "id": "SRC-MUS-CHOIX-1842-IMAGE",
+   "title": "Choix de cantiques sur des airs nouveaux (1842), figure 3",
+   "url": "https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1576007875420-MSIXKSXNRXO5RDDVHSW8/368_o-1_Lambillotte1842-9.jpg",
+   "type": "Historical image URL discovery lead; direct image not acquired; untracked local renditions are not provenance-verified",
+   "evidenceClass": "C",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "BLOCKED",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Discovery lead only; no direct historical image inspection or visual collation is claimed"
+   ],
+   "limits": [
+    "The registered direct historical image URL was not fetched or byte-verified; the complete object and exact page/folio were not acquired.",
+    "The untracked image-search corpus contains filename/content mismatches and cannot establish provenance or a visual claim.",
+    "An untracked local lead resembling Paris 1855 is not a verified copy of the requested 1842 witness."
+   ]
+  },
+  {
+   "id": "SRC-MUS-HYMNARY-GLORIA",
+   "title": "Hymnary — GLORIA / French tune and score-media leads",
+   "url": "https://hymnary.org/tune/gloria_french",
+   "type": "Secondary modern tune record and score/media endpoints",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Modern GLORIA metadata, incipit and score/media leads for further checking"
+   ],
+   "limits": [
+    "Modern score/XML is not a historical facsimile and does not verify 16 notes on the first Glo- in bars 9–12.",
+    "A count requires an identified edition, bar numbering, voices, refrain, ties and chords."
+   ]
+  },
+  {
+   "id": "SRC-MUS-JOY-HYMNA",
+   "title": "Hymnology Archive — Joy to the world",
+   "url": "https://www.hymnologyarchive.com/joy-to-the-world",
+   "type": "Secondary hymnological history with links to primary figures",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Isaac Watts text printed in 1719",
+    "Early British COMFORT transmission through Rider, Hawkes, Clark and Holford",
+    "Mason 1836 arrangement and later printings in Carmina Sacra (1841) and National Psalmist (1848)",
+    "Rider's version carries the curious ascription “Partly from J. Leach”",
+    "Mason's 1848 editorial note says the tune is republished from Carmina Sacra in an improved form"
+   ],
+   "limits": [
+    "Secondary descriptions; early prints and Mason's 1836 figure were not all directly collated.",
+    "Resemblance to Messiah is not evidence of Handel's authorship.",
+    "Same-URL role-specific overlap with SRC-HYMH004-HA-JOY; this is not independent corroboration and no shared record is rewritten."
+   ]
+  },
+  {
+   "id": "SRC-MUS-MASON-1836-IMAGE",
+   "title": "Lowell Mason — Occasional Psalm and Hymn Tunes, No. 3 (1836), figure 6",
+   "url": "https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1544732718837-M5TAJWTHIRB4M7P1SB9S/occasionalpsalmh00maso_orig_0076.jpg",
+   "type": "Primary-print figure linked by Hymnology Archive; not acquired",
+   "evidenceClass": "C",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "BLOCKED",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Discovery lead for the 1836 title page, No. 3, arranged-from-Handel wording and original ending"
+   ],
+   "limits": [
+    "The direct 1836 figure was not opened.",
+    "The inspected later Mason scan cannot verify this 1836 impression.",
+    "Untracked local Mason-named images are not a verified copy of this 1836 impression or of the later 1848 edition."
+   ]
+  },
+  {
+   "id": "SRC-MUS-MASON-1848-IMAGE",
+   "title": "Lowell Mason — The National Psalmist (1848), ANTIOCH figure 7",
+   "url": "https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1544732999791-21Z61GRA7XLPEVYEZFOS/ANTIOCH-NationalPsalmist-1848_001a.jpg",
+   "type": "Historical image URL discovery lead; direct image not acquired; untracked local renditions are not provenance-verified",
+   "evidenceClass": "C",
+   "accessState": "NOT_ACQUIRED",
+   "locatorState": "LOCATOR_MISSING",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "BLOCKED",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Discovery lead only; no direct historical image inspection or visual collation is claimed"
+   ],
+   "limits": [
+    "The registered direct historical image URL was not fetched or byte-verified; the complete object and exact page/folio were not acquired.",
+    "The untracked image-search corpus contains filename/content mismatches and cannot establish provenance or a visual claim.",
+    "Untracked local files resembling a p. 132 score do not establish the 1848 edition, provenance, original ending, or bytes against the registered URL; they are not used as visual source evidence."
+   ]
+  },
+  {
+   "id": "SRC-MUS-HYMNARY-ANTIOCH",
+   "title": "Hymnary — ANTIOCH / Handel attribution record",
+   "url": "https://hymnary.org/tune/antioch_handel",
+   "type": "Secondary modern tune record and attribution lead",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Modern ANTIOCH metadata and the Handel attribution label as a discovery lead"
+   ],
+   "limits": [
+    "An attribution label is not proof of Handel's authorship.",
+    "Modern metadata cannot replace a catalogue of Handel's works or a note-for-note comparison.",
+    "The modern record labels Handel (1742) as composer and cites Messiah, while the historical OCR says Arranged from Handel and Hymnology reports the tune was not found among Handel's works; this attribution conflict remains open."
+   ]
+  },
+  {
+   "id": "SRC-MUS-DNAH-6445",
+   "title": "Hymnary node 6445 — archived DNAH methodology post",
+   "url": "https://hymnary.org/node/6445",
+   "type": "Archived Hymnary HTML post read through the Wayback capture dated 2024-01-14; underlying DNAH table not acquired",
+   "evidenceClass": "C",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "BLOCKED",
+   "holds": [
+    "EVIDENCE_HOLD",
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Archived node 6445, item 01, read in full: hplantin's post dated 1 December 2009 reports Joy to the world! (1,387)",
+    "The post states that the count is the number of North American hymnals in which the hymn was published before 1979 according to DNAH, plus about 40 hymnals published since then"
+   ],
+   "limits": [
+    "The live direct node and underlying DNAH table were not acquired; archived HTML text was read, but no byte-verified local capture is held",
+    "CCEL node 6443 is a related mirror saying as of 1978, not independent verification; the count is not a current worldwide total",
+    "The C-class contextual source is not quote-safe; the exact archived node/item locator does not verify the underlying DNAH table"
+   ],
+   "secondaryUrl": "https://web.archive.org/web/20240114141137/https://hymnary.org/node/6445"
+  },
+  {
+   "id": "SRC-MUS-CHURCH-PORCH-1874-OCR",
+   "title": "William R. Huntington, The Church Porch (1874) — Internet Archive digitized object and OCR",
+   "url": "https://archive.org/details/churchporchservi00hunt",
+   "secondaryUrl": "https://archive.org/download/churchporchservi00hunt/churchporchservi00hunt_djvu.txt",
+   "type": "Digitized historical hymnbook; title-page, index and page-level OCR inspected; not a complete visual facsimile collation; textual OCR/page-map locator only, not visual page verification",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Title-page imprint: New York, E. P. Dutton & Company, 1874; compiled and edited by William R. Huntington",
+    "Index of first lines: 'O little town of Bethlehem' points to hymn 43",
+    "OCR of No. 43 reads ST. LOUIS and L. H. Redner and exposes four numbered stanza blocks; its reading order is not reliable (the OCR emits block 4 before block 3)",
+    "OCR of No. 35 reads 'Reading, 1692' for ADESTE FIDELES; this is a later attribution in an 1874 witness, not proof of a 1692 composition"
+   ],
+   "limits": [
+    "OCR is not a substitute for visual inspection of the score; no note-for-note collation, incipit verification or complete facsimile was acquired",
+    "The four numbered blocks do not by themselves prove stanza order, the omitted-stanza history, the 1868 manuscript, the 1870 first text publication or Redner’s composition date",
+    "The No. 35 Reading attribution does not resolve the Wade/Reading/other-composer dispute; the early manuscripts remain unread",
+    "Rights for storing and reusing the digitized object remain unknown",
+    "The exact locator is the hymn/section number in OCR; the printed page number and visual score locator were not independently verified.",
+    "The named hymn/leaf/page locator is verified only in the OCR/page-map layer; visual printed-page verification remains open and LOCATOR_HOLD is retained."
+   ],
+   "printedPages": "title page; index; hymn No. 43; No. 35 for the later Adeste attribution"
+  },
+  {
+   "id": "SRC-MUS-MASON-1836-OCR",
+   "title": "Lowell Mason, Occasional Psalm and Hymn Tunes, No. 3 — Internet Archive digitized object and OCR",
+   "url": "https://archive.org/details/occasionalpsalmh00maso/page/70/mode/2up",
+   "secondaryUrl": "https://archive.org/download/occasionalpsalmh00maso/occasionalpsalmh00maso_djvu.txt",
+   "type": "Digitized historical tunebook; No. 3 title/copyright leaf and printed p. 70 OCR inspected; catalog metadata separately records 1837; textual OCR/page-map locator only, not visual page verification",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "The No. 3 title/copyright leaf states “Entered according to Act of Congress, in the year 1836”",
+    "Printed p. 70 OCR reads “No. 73. ANTIOCH. C.M. Arranged from Handel. Ch. Ps. Ps. 98, 2d pt.” and presents Joy to the world with the tune",
+    "Internet Archive catalog metadata separately gives publication date 1837; this conflict is retained rather than silently normalized"
+   ],
+   "limits": [
+    "OCR and metadata do not prove Handel’s authorship or note-for-note identity with later ANTIOCH settings",
+    "The complete visual score, original ending and full facsimile collation were not acquired; the 1836/1837 publication-date conflict remains open",
+    "Rights for storing and reusing the digitized object remain unknown",
+    "The p. 70/No. 73 locator is an OCR reading; visual page verification remains open.",
+    "The named hymn/leaf/page locator is verified only in the OCR/page-map layer; visual printed-page verification remains open and LOCATOR_HOLD is retained."
+   ],
+   "printedPages": "No. 3 title/copyright leaf; printed p. 70, No. 73 ANTIOCH"
+  },
+  {
+   "id": "SRC-MUS-MODERN-PSALMIST-1839-CATALOG",
+   "title": "Lowell Mason, The Modern Psalmist (1839) — Morgan Library catalog record 113753",
+   "url": "https://www.themorgan.org/music-manuscripts-and-printed-music/113753",
+   "type": "Institutional library catalog record; bibliographic metadata and a note about ANTIOCH, not a page image",
+   "evidenceClass": "B1",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Catalog record 113753 identifies Lowell Mason’s The Modern Psalmist, published in Boston by J.H. Wilkins and R.B. Carter in 1839",
+    "The catalog note says that the volume includes ANTIOCH on printed p. 144 and describes that printing as once thought to be the first printing of the music and words together for Joy to the world"
+   ],
+   "limits": [
+    "The record is metadata, not the 1839 title page, p. 144 score, or a complete facsimile; the page image was not acquired",
+    "The note’s “once thought” wording is not proof of first publication, authorship, or note-for-note identity",
+    "Rights for storing and reusing any underlying page image remain unknown"
+   ],
+   "printedPages": "Catalog record 113753; its note refers to ANTIOCH on printed p. 144, whose image was not acquired"
+  },
+  {
+   "id": "SRC-MUS-WATTS-1719-OCR",
+   "title": "Isaac Watts, The Psalms of David (1719) — Internet Archive digitized object and OCR",
+   "url": "https://archive.org/details/chrtwimi00watt",
+   "secondaryUrl": "https://archive.org/download/chrtwimi00watt/chrtwimi00watt_djvu.txt",
+   "type": "Digitized historical hymnbook; catalog metadata, title-page PDF text, page-number map and Psalm XCVIII OCR inspected; not a complete visual facsimile collation; textual OCR/page-map locator only, not visual page verification",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Internet Archive catalog metadata and title-page PDF text identify the London 1719 imprint for J. Clark, R. Ford and R. Cruttenden",
+    "The OCR of printed p. 253 (leafNum 289 in chrtwimi00watt) reads Psalm XCVIII. Second Part and presents Joy to the World, the Lord is come with four stanza passages; the OCR does not reliably preserve every stanza numeral",
+    "The OCR heading reading is “The Mediant Coming and Kingdom”; its spelling is retained as an OCR observation, not normalized without the facsimile",
+    "The independent page-number map associates leafNum 289 with pageNumber 253"
+   ],
+   "limits": [
+    "OCR, PDF text and the page-number map are textual access layers, not visual inspection of the printed page",
+    "No complete visual page/PDF or note-for-note collation was acquired; the Hymnology Fig. 1 image URL is only a discovery lead",
+    "The OCR does not establish a Christmas occasion, ANTIOCH, or the later text+tune pairing",
+    "Rights for storing and reusing the digitized object remain unknown",
+    "The exact printed-page/leaf locator is an OCR/page-map reading; visual page verification remains open.",
+    "The named hymn/leaf/page locator is verified only in the OCR/page-map layer; visual printed-page verification remains open and LOCATOR_HOLD is retained."
+   ],
+   "printedPages": "title page; printed p. 253 (leafNum 289), Psalm XCVIII, Second Part"
   }
  ]
 }
