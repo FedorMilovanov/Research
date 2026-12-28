@@ -12,7 +12,8 @@
 
 | Файл | Что это |
 |---|---|
-| `0001-hymnsforgod-crit004-corrections.patch` | `git format-patch` одного коммита `046004e`, 14 файлов, sha256 `f9d343bf…3e9423f` |
+| `0001-content-hymnsforgod-CRIT-004-red-team-corrections-re.patch` | `git format-patch`, 269611 байт, sha256 `35a8d4f3…a82d28e` |
+| `0002-content-hymnsforgod-hark-fuller-list-of-Whitefield-s.patch` | `git format-patch`, 52703 байт, sha256 `87dcc37c…28227b8` |
 | `rebuild_hymnsforgod_cycle_release.py` | копия нового `scripts/rebuild_hymnsforgod_cycle_release.py` (для чтения без распаковки патча) |
 | `test_hymnsforgod_cycle_release_seal.py` | копия нового `tests/test_hymnsforgod_cycle_release_seal.py` |
 
@@ -65,8 +66,8 @@ git push -u origin arena/hymnsforgod-crit004-corrections && gh pr create --fill
 
 | | было | стало |
 |---|---|---|
-| candidate | `sha256:ff4aebe9d5556d40a4d738deae96c6ad23317ab7775c40e157ceb530973bf33d` | `sha256:7a9fac4e824582c720ca1c8528ef2065b971742da45df6bd38b83f84a968dffd` |
-| release digest | `sha256:08307a7517bad86390724362dee796483712245cb0fd87e9cf5946b369dcd038` | `sha256:584df8e1d6a5e71d249b06a4c371b398371125b0ca7dd90bc36475bfdfcf2594` |
+| candidate | `sha256:ff4aebe9d5556d40a4d738deae96c6ad23317ab7775c40e157ceb530973bf33d` | `sha256:01ec4fbda4f1e7ac01e34b5b43a88caf14b56c885f02a748c44723c5d5051046` |
+| release digest | `sha256:08307a7517bad86390724362dee796483712245cb0fd87e9cf5946b369dcd038` | `sha256:831b7e8fd62325c149354eaefd6e3ac307a3dbc8f26f7c026b892913419c334d` |
 
 Обновлены: оба `manifest.json` (хеши постов, `release.digest`, `release.candidate_digest`), оба
 `release-2027.json`, `RELEASE_DIGEST` в `.github/workflows/hymnsforgod-scheduled-poster.yml` (3 места).
@@ -93,3 +94,27 @@ git push -u origin arena/hymnsforgod-crit004-corrections && gh pr create --fill
 - `pytest tests/test_mutation_boundary_register.py tests/test_lordchrist_workflow_post_proof_hardening.py
   tests/test_telegram_dispatch_claim.py` вместе с новым тестом — 120 тестов, все зелёные.
 - `ruff check` и `ruff format --check` — чисто; YAML воркфлоу парсится.
+
+## Самопроверка артефакта (2026-12-28)
+
+Патч проверен не в том дереве, где сделан, а на **двух свежих клонах** VCM (`--depth 1`):
+
+- `git am` двух патчей — чисто, без конфликтов;
+- `scripts/rebuild_hymnsforgod_cycle_release.py --verify` — `OK` для обоих каталогов цикла;
+- `pytest tests/test_hymnsforgod_cycle_release_seal.py` — 5 тестов;
+- вместе с `mutation_boundary_register`, `workflow_post_proof_hardening`, `dispatch_claim` — 120 тестов;
+- `ruff check` — чисто.
+
+И отдельно — проверка на читателя: из запакованного `html_text` шести постов выборочно сверены 14
+фрагментов правок (все на месте) и 5 фрагментов старого текста (ни одного не осталось). То есть
+правки доходят до публикации, а не только до исходников.
+
+## Одна правка, найденная самопроверкой
+
+Проверяя соседнюю ветвь `HYMH-004` (PR #702), увидел их исправление собственной ошибки: у Уайтфилда
+1753 г. **восемь** строф, а не четыре. Пошёл перечитать страницу — гимн XXXI целиком, — и обнаружил,
+что мой собственный перечень правок Уайтфилда был неполон: я писал «строки 3–4 второй строфы и
+строка 4 девятой», а там ещё «Light and Life **around** he brings» (у Уэсли «Light and life **to
+all** he brings»), «heav'nly Home» вместо «humble home» и переписаны первая и четвёртая строки
+девятой строфы. Исправлено вторым патчем; пересборка и пломба — по новой. Это ровно тот класс
+дефекта (НЕПОЛНО), который я ставлю посту, поэтому и записан как моя ошибка, а не как мелочь.

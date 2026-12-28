@@ -1,0 +1,1487 @@
+From 42528f71d352ffd2d4ebe522a4e52ea97dd70094 Mon Sep 17 00:00:00 2001
+From: FedorMilovanov <258225528+FedorMilovanov@users.noreply.github.com>
+Date: Mon, 28 Dec 2026 01:05:56 +0000
+Subject: [PATCH 1/2] content(hymnsforgod): CRIT-004 red-team corrections +
+ rebuildable release seal
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Corrections from the CRIT-004 dossier (Research PR #705): 21 text fixes across the six
+Christmas-cycle posts and 4 in the Veni-Emmanuel article. Every fix cites the dossier verdict
+that proves the defect; the owner's open editorial choices (A.2 in the dossier) are left untouched.
+
+Text (posts)
+- joy: Lk 2:7 allusion removed (Ps 98 is the source), «поток благословений его» fixed (§7),
+  1387-collection figure marked as reported, not collated.
+- hark: Whitefield's revision described as a revision (st. 2 ll. 3-4, st. 9 l. 4), King's index
+  named (first rank, p. 41; 51 is the maximum), edition stated in the translation note.
+- o-little-town: «мы видим» restored, «dreamless» translated honestly, hymnal edition named.
+- silent-night: guitar+choir origin, first print 1832 (Friese, «Vier ächte Tyroler Lieder»),
+  the «Мария с Младенцем» alternative removed, word-note corrected to the sleeping Child.
+- angels: «redit ce chant» (was «leur»), 1842 Paris edition and the Roche 1805 layer named as
+  second-hand, «sixteen notes» softened.
+- adeste: Webbe 1780 prospectus instead of «впервые 1782», «adeste» distinguished from «venite»,
+  «строго доказана» replaced by «документально надёжнее всего».
+
+Text (article)
+- superlatives softened: «каждый Адвент», «первый опубликованный», «первым полным», Cäcilia 1874.
+
+Seal
+- New scripts/rebuild_hymnsforgod_cycle_release.py rebuilds the sealed release from the post
+  sources with render_message_payload (the transport's own function). Its --verify reproduced the
+  live seal exactly before any edit (candidate ff4aebe9…, digest 08307a75…), so the rebuild path
+  is the reviewed pipeline, not a re-derivation of hashes.
+- Release re-sealed: candidate 7a9fac4e…, digest 584df8e1…; both cycle manifests updated;
+  RELEASE_DIGEST in .github/workflows/hymnsforgod-scheduled-poster.yml updated (3 places).
+- tests/test_hymnsforgod_cycle_release_seal.py locks the invariant: release == rebuild(posts),
+  manifests track the release, workflow asserts the live digest.
+
+Verification: pytest seal + mutation-boundary + workflow post-proof + dispatch-claim suites —
+120 passed; ruff check/format clean.
+---
+ .../hymnsforgod-scheduled-poster.yml          |   6 +-
+ .../hymnsforgod-veni-emmanuel-big-article.md  |   8 +-
+ .../cycle-2027-01-christmas/manifest.json     |  18 +-
+ .../posts/hymnsforgod-adeste-fideles.json     |   6 +-
+ .../hymnsforgod-angels-we-have-heard.json     |  10 +-
+ .../posts/hymnsforgod-hark-herald-angels.json |   8 +-
+ .../posts/hymnsforgod-joy-to-the-world.json   |  10 +-
+ .../posts/hymnsforgod-o-little-town.json      |   8 +-
+ .../posts/hymnsforgod-silent-night-1818.json  |  10 +-
+ .../cycle-2027-01-christmas/release-2027.json | 112 ++++-----
+ .../cycle-2027-01-redated/manifest.json       |  18 +-
+ .../cycle-2027-01-redated/release-2027.json   | 112 ++++-----
+ scripts/rebuild_hymnsforgod_cycle_release.py  | 238 ++++++++++++++++++
+ tests/test_hymnsforgod_cycle_release_seal.py  |  66 +++++
+ 14 files changed, 467 insertions(+), 163 deletions(-)
+ create mode 100644 scripts/rebuild_hymnsforgod_cycle_release.py
+ create mode 100644 tests/test_hymnsforgod_cycle_release_seal.py
+
+diff --git a/.github/workflows/hymnsforgod-scheduled-poster.yml b/.github/workflows/hymnsforgod-scheduled-poster.yml
+index 620f053..188b829 100644
+--- a/.github/workflows/hymnsforgod-scheduled-poster.yml
++++ b/.github/workflows/hymnsforgod-scheduled-poster.yml
+@@ -58,7 +58,7 @@ jobs:
+       PROFILE_PATH: content/telegram/channels/hymnsforgod.json
+       BINDING_PATH: content/telegram/channels/hymnsforgod-target-binding.json
+       RELEASE_PATH: content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+-      RELEASE_DIGEST: sha256:08307a7517bad86390724362dee796483712245cb0fd87e9cf5946b369dcd038
++      RELEASE_DIGEST: sha256:584df8e1d6a5e71d249b06a4c371b398371125b0ca7dd90bc36475bfdfcf2594
+       STATE_DIR: .state/lordchrist
+       RELEASE_RELATIVE_DIR: content/telegram/hymnsforgod/cycle-2027-01-redated-v2
+       LEDGER_RELATIVE_PATH: content/telegram/hymnsforgod/cycle-2027-01-redated-v2/ledger.json
+@@ -172,7 +172,7 @@ jobs:
+       PROFILE_PATH: content/telegram/channels/hymnsforgod.json
+       BINDING_PATH: content/telegram/channels/hymnsforgod-target-binding.json
+       RELEASE_PATH: content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+-      RELEASE_DIGEST: sha256:08307a7517bad86390724362dee796483712245cb0fd87e9cf5946b369dcd038
++      RELEASE_DIGEST: sha256:584df8e1d6a5e71d249b06a4c371b398371125b0ca7dd90bc36475bfdfcf2594
+       STATE_BRANCH: state/lordchrist-telegram
+       RELEASE_RELATIVE_DIR: content/telegram/hymnsforgod/cycle-2027-01-redated-v2
+       ENVELOPE_PATH: .runtime/hymns-dispatch.json
+@@ -446,7 +446,7 @@ jobs:
+       PROFILE_PATH: content/telegram/channels/hymnsforgod.json
+       BINDING_PATH: content/telegram/channels/hymnsforgod-target-binding.json
+       RELEASE_PATH: content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+-      RELEASE_DIGEST: sha256:08307a7517bad86390724362dee796483712245cb0fd87e9cf5946b369dcd038
++      RELEASE_DIGEST: sha256:584df8e1d6a5e71d249b06a4c371b398371125b0ca7dd90bc36475bfdfcf2594
+       STATE_BRANCH: state/lordchrist-telegram
+       RELEASE_RELATIVE_DIR: content/telegram/hymnsforgod/cycle-2027-01-redated-v2
+       ENVELOPE_PATH: .runtime/hymns-dispatch.json
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md b/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md
+index fb18157..f5235e8 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md
+@@ -1,6 +1,6 @@
+ # ПРИДИ, ПРИДИ, ЭММАНУИЛ
+ 
+-*Гимн, который поют каждый Адвент, написан на латыни, его мелодия — из похоронной процессии, а русский текст — перевод перевода. Как так вышло.*
++*Гимн, без которого не обходится адвентское пение во многих общинах, написан на латыни, его мелодия — из похоронной процессии, а русский текст — перевод перевода. Как так вышло.*
+ 
+ Есть песни, которые знают все, даже не зная, откуда они. «Приди, приди, Эммануил» звучит в церквях, на рождественских концертах и в домашних посиделках в десятках языков. А если спросить, на каком языке она написана и кто её написал, ответ будет честным: на латыни — и неизвестно.
+ 
+@@ -34,7 +34,7 @@
+ 
+ В 1844 году немецкий гимнолог Герман Адальберт Даниэль включил латинский текст в свою энциклопедию *Thesaurus Hymnologicus* — именно оттуда гимн узнал Джон Мейсон Нил, будущий английский переводчик.
+ 
+-Важно: в этой ранней пятистрофной версии строф только пять, и первой идёт не Sapientia, а **Emmanuel** — последний из семи антифонов становится первой строфой гимна. Двух антифонов — Sapientia и Rex gentium — в тексте нет. Они добавлены позже: полный семистрофный латинский текст в порядке антифонов (от Sapientia к Emmanuel) впервые появился у Йозефа Германа Мора в *Cäcilia* (1874) и был повторён в его *Cantiones Sacrae* (1878). Именно тогда изменён и припев: вместо «Emmanuel родится для тебя, Израиль» стало «о Израиль, скоро придёт Эммануил» (*Mox veniet Emmanuel*). Долгое время гимн считали средневековым; доказательств этому нет, автор неизвестен.
++Важно: в этой ранней пятистрофной версии строф только пять, и первой идёт не Sapientia, а **Emmanuel** — последний из семи антифонов становится первой строфой гимна. Двух антифонов — Sapientia и Rex gentium — в тексте нет. Они добавлены позже: полный семистрофный латинский текст в порядке антифонов (от Sapientia к Emmanuel) известен по *Cäcilia* Йозефа Германа Мора (1874); более ранних печатных свидетелей мы не нашли и был повторён в его *Cantiones Sacrae* (1878). Именно тогда изменён и припев: вместо «Emmanuel родится для тебя, Израиль» стало «о Израиль, скоро придёт Эммануил» (*Mox veniet Emmanuel*). Долгое время гимн считали средневековым; доказательств этому нет, автор неизвестен.
+ 
+ ## Что говорит латинский текст
+ 
+@@ -65,11 +65,11 @@
+ 
+ ## Английский поворот: от «родится для тебя» к «придёт к тебе»
+ 
+-Перелом случился в Англии викторианской эпохи. Джон Мейсон Нил, опираясь на латинский текст в издании Германа Даниэля *Thesaurus Hymnologicus* (1844), в 1851 году выполнил первый опубликованный поэтический английский перевод — он начинался словами «Draw nigh, draw nigh, Emmanuel» («Приблизься, приблизься, Эммануил»). В этой первой редакции припев звучал точно по латыни: «Эммануил родится для тебя, о Израиль» (*Is born for thee, O Israel*); в следующей редакции для *Hymnal Noted* (1855) Нил писал уже *shall be born*.
++Перелом случился в Англии викторианской эпохи. Джон Мейсон Нил, опираясь на латинский текст в издании Германа Даниэля *Thesaurus Hymnologicus* (1844), в 1851 году выполнил поэтический английский перевод, получивший широкое хождение — он начинался словами «Draw nigh, draw nigh, Emmanuel» («Приблизься, приблизься, Эммануил»). В этой первой редакции припев звучал точно по латыни: «Эммануил родится для тебя, о Израиль» (*Is born for thee, O Israel*); в следующей редакции для *Hymnal Noted* (1855) Нил писал уже *shall be born*.
+ 
+ Но в *Hymns Ancient & Modern* (1861) — сборнике, который стал стандартом для англиканских церквей империи, — текст был пересмотрен (правки часто приписывают Генри Уильяму Бейкеру), и знакомая нам сегодня версия начинается уже с «O come, O come, Emmanuel» («Приди, приди, Эммануил») — а в припеве вместо «родится для тебя» стоит «придёт к тебе» (*shall come to thee, O Israel*). Обращение к Израилю сохранено, но обещание смягчено: рождение «для тебя» заменено пришествием «к тебе».
+ 
+-Две недостающие строфы получили широкие английские переводы только в XX веке. Генри Слоун Коффин в 1916 году перевёл Sapientia («Премудрость с высоты») и Rex gentium — в виде строфы о «Желанном народов» (*Desire of nations*). Первым полным английским семистрофным переводом всех антифонов, выполненным одним автором, стал перевод Рональда Нокса в *Westminster Hymnal* (1939).
++Две недостающие строфы получили широкие английские переводы только в XX веке. Генри Слоун Коффин в 1916 году перевёл Sapientia («Премудрость с высоты») и Rex gentium — в виде строфы о «Желанном народов» (*Desire of nations*). Известный полный английский семистрофный перевод всех антифонов, выполненный одним автором, — перевод Рональда Нокса в *Westminster Hymnal* (1939).
+ 
+ ## Русский текст: перевод с перевода
+ 
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/manifest.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/manifest.json
+index 5b6e7d2..e145c8a 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/manifest.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/manifest.json
+@@ -12,32 +12,32 @@
+     {
+       "publication_id": "hymnsforgod-silent-night-1818",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json",
+-      "sha256": "sha256:cf5f9a154dd902e57556a7049a763f283f20d2fe4ce6b44f8100d67f722936a1"
++      "sha256": "sha256:882b5ae72e5e0f8532f5667cc0ed384737ae53926118e291103e26a90297ea24"
+     },
+     {
+       "publication_id": "hymnsforgod-adeste-fideles",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-adeste-fideles.json",
+-      "sha256": "sha256:9434324ddfd81edad0f5678a574a7c7aac3db7844d1cc2bf79b7b7676b390965"
++      "sha256": "sha256:dab64eebe98a545ad01c8dc1ef4009d90ee33b9a55d6170e9de2c7cbf6c0e2e2"
+     },
+     {
+       "publication_id": "hymnsforgod-hark-herald-angels",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-hark-herald-angels.json",
+-      "sha256": "sha256:734c5b652c55c5248f967760fed8ba3acf11c6ac9dc4b7c5d879bdb43d744fe5"
++      "sha256": "sha256:3f9e67d1cbf12b0c624f0b52eb5b26c5b5b09b22c8bfc75654f548edee2f6524"
+     },
+     {
+       "publication_id": "hymnsforgod-o-little-town",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-o-little-town.json",
+-      "sha256": "sha256:161925f3a1b7ca9ef1c9c6014a2883da74785760189fe78da719ef9eeb4fc2c8"
++      "sha256": "sha256:4aa86088b7ce44493eb5c8884975d0bf9508bb7bb55119f5827a007192da3539"
+     },
+     {
+       "publication_id": "hymnsforgod-angels-we-have-heard",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-angels-we-have-heard.json",
+-      "sha256": "sha256:60c3268e8bbcbd721385d06d84684e70e2ad2ecfc1faf493e3c475789d64fa03"
++      "sha256": "sha256:d5ae96037e96da366f2d7e4e2a98edf4c2c3d343f311b3eaacb2e0f776327377"
+     },
+     {
+       "publication_id": "hymnsforgod-joy-to-the-world",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-joy-to-the-world.json",
+-      "sha256": "sha256:2f6613a98aff3434dbda561d847f8ce54eb9442d4d97cbcf9c36fc9f3f7e0fef"
++      "sha256": "sha256:15fe05c12f732dcbdff3faef1d26d04d02f1f9df233589925190ab3c41ac68a3"
+     }
+   ],
+   "big_articles": [
+@@ -53,11 +53,11 @@
+   ],
+   "release": {
+     "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json",
+-    "digest": "sha256:08307a7517bad86390724362dee796483712245cb0fd87e9cf5946b369dcd038",
+-    "candidate_digest": "sha256:ff4aebe9d5556d40a4d738deae96c6ad23317ab7775c40e157ceb530973bf33d",
++    "digest": "sha256:584df8e1d6a5e71d249b06a4c371b398371125b0ca7dd90bc36475bfdfcf2594",
++    "candidate_digest": "sha256:7a9fac4e824582c720ca1c8528ef2065b971742da45df6bd38b83f84a968dffd",
+     "poster_workflow": ".github/workflows/hymnsforgod-scheduled-poster.yml",
+     "first_publication_id": "hymnsforgod-silent-night-1818",
+     "first_slot_msk": "2026-12-28T19:30:00+03:00",
+-    "note": "Authorized by the agent under MAX SOLO; first send is the manual canary, then scheduled lane. Re-dated 2026-12-27: original 2027-01-07 first slot made the canary window unreachable (window opens at slot start); all six slots shifted to daily 19:30 MSK from 2026-12-27. Fact-corrected and re-authorized 2026-12-27 after the external audit corrections report; fresh ledger initialization required for this corrected release. Re-dated +1 day on 2026-12-27 evening: the 2026-12-27 first slot crossed its 360-minute freshness deadline (22:30Z) while merge/CI completed, so all six slots shifted to 2026-12-28..2027-01-02 to preserve every post; the pre-correction and 2026-12-27 digests must not be dispatched; fresh ledger required for this digest. Protected-state ledger for this digest lives under cycle-2027-01-redated-v2/; the earlier redated state dir holds the superseded-digest ledger and never dispatched."
++    "note": "Authorized by the agent under MAX SOLO; first send is the manual canary, then scheduled lane. Re-dated 2026-12-27: original 2027-01-07 first slot made the canary window unreachable (window opens at slot start); all six slots shifted to daily 19:30 MSK from 2026-12-27. Fact-corrected and re-authorized 2026-12-27 after the external audit corrections report; fresh ledger initialization required for this corrected release. Re-dated +1 day on 2026-12-27 evening: the 2026-12-27 first slot crossed its 360-minute freshness deadline (22:30Z) while merge/CI completed, so all six slots shifted to 2026-12-28..2027-01-02 to preserve every post; the pre-correction and 2026-12-27 digests must not be dispatched; fresh ledger required for this digest. Protected-state ledger for this digest lives under cycle-2027-01-redated-v2/; the earlier redated state dir holds the superseded-digest ledger and never dispatched. Re-sealed 2026-12-28 after the CRIT-004 red-team review of the cycle (Research PR #705, SUNY_HYMNS dossier §4.1–§4.16): 21 text corrections across the six posts + 4 in the big article; release rebuilt with scripts/rebuild_hymnsforgod_cycle_release.py, which reproduces the previous seal byte for byte (--verify). The superseded digest sha256:08307a7517bad86390724362dee796483712245cb0fd87e9cf5946b369dcd038 must not be dispatched; a fresh ledger is required for the new digest. Freshness: the poster refuses a slot whose authorization is older than 360 minutes, so re-authorize (or re-date) before the first dispatch if this merges early."
+   }
+ }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-adeste-fideles.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-adeste-fideles.json
+index e208c11..0042739 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-adeste-fideles.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-adeste-fideles.json
+@@ -9,7 +9,7 @@
+     "Мф 2:11"
+   ],
+   "history": [
+-    "Латинский гимн сохранился в рукописях английского католика Джона Фрэнсиса Уэйда 1740-х — 1751 годов (одна из них хранится в колледже Стонихёрст в Ланкашире); текст при Уэйде был напечатан в «Evening Office» (1760), а ноты с латинским текстом впервые опубликовал Сэмюэл Веббе (1782). Авторство в разное время приписывали разным лицам — от Бонавентуры XIII века до португальского короля Иоанна IV и цистерцианских монахов. Уэйда обычно называют автором текста и музыки, хотя строго доказана прежде всего его роль переписчика самых ранних копий.",
++    "Латинский гимн сохранился в рукописях английского католика Джона Фрэнсиса Уэйда 1740-х — 1751 годов (одна из них хранится в колледже Стонихёрст в Ланкашире); текст при Уэйде был напечатан в «Evening Office» (1760), а ноты напечатал Сэмюэл Веббе: мелодия со строфой появилась в проспекте «The Laity's Directory» с датой 15 ноября 1780 года, полный текст — в его сборнике 1782 года. Авторство в разное время приписывали разным лицам — от Бонавентуры XIII века до португальского короля Иоанна IV и цистерцианских монахов. Уэйда обычно называют автором текста и музыки, хотя документально надёжнее всего засвидетельствована его роль переписчика самых ранних копий.",
+     "Английский перевод священника Фредерика Оукли был написан около 1841 года (первая известная публикация — 1846); современное начало «O Come, All Ye Faithful» ввёл Фрэнсис Мюррей в 1852 году, а форму, разошедшуюся по англоязычному миру, закрепил сборник «Hymns Ancient & Modern» (1861)."
+   ],
+   "literal_translation": {
+@@ -25,7 +25,7 @@
+       "Узрите рождённого Царя ангелов:",
+       "Придите, поклонимся Господу."
+     ],
+-    "note": "Буквальный перевод с латыни: «fideles» — верные, верующие; «adoremus» — поклонимся в обожании (ср. Мф 2:11, где волхвы «падши поклонились Ему»)."
++    "note": "Буквальный перевод с латыни: «fideles» — верные, верующие; «adeste» — предстаньте, приступите (не то же, что «venite» — придите: в ранних рукописях стоит «venite adorate»); «adoremus» — поклонимся, воздадим поклонение (ср. Мф 2:11, где волхвы «падши поклонились Ему»)."
+   },
+   "word_notes": [
+     {
+@@ -40,7 +40,7 @@
+   "sources": [
+     "https://en.wikipedia.org/wiki/Adeste_Fideles"
+   ],
+-  "telegram_html_text": "<b>🎵 Придите, верные</b>\n<i>Adeste Fideles</i> · мелодия: приписывается Дж. Ф. Уэйду\n\n<b>История гимна</b>\nЛатинский гимн сохранился в рукописях английского католика Джона Фрэнсиса Уэйда 1740-х — 1751 годов (одна из них хранится в колледже Стонихёрст в Ланкашире); текст при Уэйде был напечатан в «Evening Office» (1760), а ноты с латинским текстом впервые опубликовал Сэмюэл Веббе (1782). Авторство в разное время приписывали разным лицам — от Бонавентуры XIII века до португальского короля Иоанна IV и цистерцианских монахов. Уэйда обычно называют автором текста и музыки, хотя строго доказана прежде всего его роль переписчика самых ранних копий.\n\nАнглийский перевод священника Фредерика Оукли был написан около 1841 года (первая известная публикация — 1846); современное начало «O Come, All Ye Faithful» ввёл Фрэнсис Мюррей в 1852 году, а форму, разошедшуюся по англоязычному миру, закрепил сборник «Hymns Ancient & Modern» (1861).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Adeste fideles, laeti triumphantes,<br>Venite, venite in Bethlehem.<br>Natum videte Regem angelorum:<br>Venite adoremus Dominum.</i>\nПридите, верные, радостно торжествующие,<br>Идите, идите в Вифлеем.<br>Узрите рождённого Царя ангелов:<br>Придите, поклонимся Господу.\n\nБуквальный перевод с латыни: «fideles» — верные, верующие; «adoremus» — поклонимся в обожании (ср. Мф 2:11, где волхвы «падши поклонились Ему»).\n\n<b>Разбор слов</b>\n• <b>Natum videte</b> — «Узрите рождённого» — призыв не просто идти смотреть, а увидеть в Младенце Царя ангелов.\n• <b>Bethlehem</b> — Город назван прямо: движение гимна — от хора верных к яслям, как пастухи в Лк 2:15: «пойдём в Вифлеем и посмотрим». \n\n📖 Лк 2:15, Мф 2:11",
++  "telegram_html_text": "<b>🎵 Придите, верные</b>\n<i>Adeste Fideles</i> · мелодия: приписывается Дж. Ф. Уэйду\n\n<b>История гимна</b>\nЛатинский гимн сохранился в рукописях английского католика Джона Фрэнсиса Уэйда 1740-х — 1751 годов (одна из них хранится в колледже Стонихёрст в Ланкашире); текст при Уэйде был напечатан в «Evening Office» (1760), а ноты напечатал Сэмюэл Веббе: мелодия со строфой появилась в проспекте «The Laity's Directory» с датой 15 ноября 1780 года, полный текст — в его сборнике 1782 года. Авторство в разное время приписывали разным лицам — от Бонавентуры XIII века до португальского короля Иоанна IV и цистерцианских монахов. Уэйда обычно называют автором текста и музыки, хотя документально надёжнее всего засвидетельствована его роль переписчика самых ранних копий.\n\nАнглийский перевод священника Фредерика Оукли был написан около 1841 года (первая известная публикация — 1846); современное начало «O Come, All Ye Faithful» ввёл Фрэнсис Мюррей в 1852 году, а форму, разошедшуюся по англоязычному миру, закрепил сборник «Hymns Ancient & Modern» (1861).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Adeste fideles, laeti triumphantes,<br>Venite, venite in Bethlehem.<br>Natum videte Regem angelorum:<br>Venite adoremus Dominum.</i>\nПридите, верные, радостно торжествующие,<br>Идите, идите в Вифлеем.<br>Узрите рождённого Царя ангелов:<br>Придите, поклонимся Господу.\n\nБуквальный перевод с латыни: «fideles» — верные, верующие; «adeste» — предстаньте, приступите (не то же, что «venite» — придите: в ранних рукописях стоит «venite adorate»); «adoremus» — поклонимся, воздадим поклонение (ср. Мф 2:11, где волхвы «падши поклонились Ему»).\n\n<b>Разбор слов</b>\n• <b>Natum videte</b> — «Узрите рождённого» — призыв не просто идти смотреть, а увидеть в Младенце Царя ангелов.\n• <b>Bethlehem</b> — Город назван прямо: движение гимна — от хора верных к яслям, как пастухи в Лк 2:15: «пойдём в Вифлеем и посмотрим». \n\n📖 Лк 2:15, Мф 2:11",
+   "schema_name": "video-channel-manager.hymns-post",
+   "schema_version": 1
+ }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-angels-we-have-heard.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-angels-we-have-heard.json
+index b99a4b0..7c4493a 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-angels-we-have-heard.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-angels-we-have-heard.json
+@@ -9,22 +9,22 @@
+     "Лк 2:14"
+   ],
+   "history": [
+-    "«Les Anges dans nos campagnes» («Ангелы на наших полях») — традиционная французская рождественская песнь с неизвестным автором; английский парафраз выполнил Джеймс Чедвик (впервые напечатан в 1860 году, в знакомой редакции — 1862). Сюжет — явление пастухам в Лк 2:8–20.",
+-    "Самая запоминающаяся черта мелодии «Gloria» — припев «Gloria in excelsis Deo», где первый слог «Glo-» в «Gloria» растянут на шестнадцать нот плавной мелизмы вверх и вниз. В английских сборниках та же мелодия бытует и под именем «Iris» — по ассоциации с гимном Джеймса Монтгомери «Angels from the Realms of Glory» (был напечатан в его газете «Iris» в 1816 году)."
++    "«Les Anges dans nos campagnes» («Ангелы на наших полях») — традиционная французская рождественская песнь с неустановленным автором (печатная редакция — Париж, 1842, «Choix de cantiques»; старший слой, по вторичным данным, — «Noël du Gloria in Excelsis» аббата Роша, 1805); английский парафраз выполнил Джеймс Чедвик (впервые напечатан в 1860 году, в знакомой редакции — 1862). Сюжет — явление пастухам в Лк 2:8–20.",
++    "Самая запоминающаяся черта мелодии «Gloria» — припев «Gloria in excelsis Deo», где первый слог «Glo-» в «Gloria» растянут на множество нот плавной мелизмы вверх и вниз (по распространённому описанию — на шестнадцать). В английских сборниках та же мелодия бытует и под именем «Iris» — по ассоциации с гимном Джеймса Монтгомери «Angels from the Realms of Glory» (был напечатан в его газете «Iris» в 1816 году)."
+   ],
+   "literal_translation": {
+     "original_lines": [
+       "Les anges dans nos campagnes",
+       "Ont entonné l'hymne des cieux,",
+       "Et l'écho de nos montagnes",
+-      "Redit leur chant mélodieux:",
++      "Redit ce chant mélodieux:",
+       "Gloria in excelsis Deo!"
+     ],
+     "literal_lines_ru": [
+       "Ангелы в наших полях",
+       "Запели гимн небес,",
+       "И эхо наших гор",
+-      "Повторяет их мелодичную песнь:",
++      "Повторяет этот мелодичный напев:",
+       "Слава в вышних Богу!"
+     ],
+     "note": "Буквальный перевод с французского; припев на латыни — «Gloria in excelsis Deo» (Лк 2:14 в латинской традиции)."
+@@ -42,7 +42,7 @@
+   "sources": [
+     "https://en.wikipedia.org/wiki/Angels_We_Have_Heard_on_High"
+   ],
+-  "telegram_html_text": "<b>🎵 Ангелы, к нам весть дошла</b>\n<i>Les Anges dans nos campagnes</i> · мелодия: «Gloria», аранж. Э. Ш. Барнса\n\n<b>История гимна</b>\n«Les Anges dans nos campagnes» («Ангелы на наших полях») — традиционная французская рождественская песнь с неизвестным автором; английский парафраз выполнил Джеймс Чедвик (впервые напечатан в 1860 году, в знакомой редакции — 1862). Сюжет — явление пастухам в Лк 2:8–20.\n\nСамая запоминающаяся черта мелодии «Gloria» — припев «Gloria in excelsis Deo», где первый слог «Glo-» в «Gloria» растянут на шестнадцать нот плавной мелизмы вверх и вниз. В английских сборниках та же мелодия бытует и под именем «Iris» — по ассоциации с гимном Джеймса Монтгомери «Angels from the Realms of Glory» (был напечатан в его газете «Iris» в 1816 году).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Les anges dans nos campagnes<br>Ont entonné l'hymne des cieux,<br>Et l'écho de nos montagnes<br>Redit leur chant mélodieux:<br>Gloria in excelsis Deo!</i>\nАнгелы в наших полях<br>Запели гимн небес,<br>И эхо наших гор<br>Повторяет их мелодичную песнь:<br>Слава в вышних Богу!\n\nБуквальный перевод с французского; припев на латыни — «Gloria in excelsis Deo» (Лк 2:14 в латинской традиции).\n\n<b>Разбор слов</b>\n• <b>campagnes</b> — «Поля, сельские просторы» — песнь пастухов, а не города: действие у Вифлеемских полей (Лк 2:8).\n• <b>melisma</b> — Распев одного слога на много нот в «Gloria» — голос, который «не может остановиться» на слове «слава».\n\n📖 Лк 2:8–14, Лк 2:14",
++  "telegram_html_text": "<b>🎵 Ангелы, к нам весть дошла</b>\n<i>Les Anges dans nos campagnes</i> · мелодия: «Gloria», аранж. Э. Ш. Барнса\n\n<b>История гимна</b>\n«Les Anges dans nos campagnes» («Ангелы на наших полях») — традиционная французская рождественская песнь с неустановленным автором (печатная редакция — Париж, 1842, «Choix de cantiques»; старший слой, по вторичным данным, — «Noël du Gloria in Excelsis» аббата Роша, 1805); английский парафраз выполнил Джеймс Чедвик (впервые напечатан в 1860 году, в знакомой редакции — 1862). Сюжет — явление пастухам в Лк 2:8–20.\n\nСамая запоминающаяся черта мелодии «Gloria» — припев «Gloria in excelsis Deo», где первый слог «Glo-» в «Gloria» растянут на множество нот плавной мелизмы вверх и вниз (по распространённому описанию — на шестнадцать). В английских сборниках та же мелодия бытует и под именем «Iris» — по ассоциации с гимном Джеймса Монтгомери «Angels from the Realms of Glory» (был напечатан в его газете «Iris» в 1816 году).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Les anges dans nos campagnes<br>Ont entonné l'hymne des cieux,<br>Et l'écho de nos montagnes<br>Redit ce chant mélodieux:<br>Gloria in excelsis Deo!</i>\nАнгелы в наших полях<br>Запели гимн небес,<br>И эхо наших гор<br>Повторяет этот мелодичный напев:<br>Слава в вышних Богу!\n\nБуквальный перевод с французского; припев на латыни — «Gloria in excelsis Deo» (Лк 2:14 в латинской традиции).\n\n<b>Разбор слов</b>\n• <b>campagnes</b> — «Поля, сельские просторы» — песнь пастухов, а не города: действие у Вифлеемских полей (Лк 2:8).\n• <b>melisma</b> — Распев одного слога на много нот в «Gloria» — голос, который «не может остановиться» на слове «слава».\n\n📖 Лк 2:8–14, Лк 2:14",
+   "schema_name": "video-channel-manager.hymns-post",
+   "schema_version": 1
+ }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-hark-herald-angels.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-hark-herald-angels.json
+index db3da8d..4c50e97 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-hark-herald-angels.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-hark-herald-angels.json
+@@ -9,8 +9,8 @@
+     "Лк 2:14"
+   ],
+   "history": [
+-    "Текст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты.",
+-    "Современную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке он оказался в так называемой «великой четвёрке» англиканских гимнов (по опросу Джеймса Кинга 1885 года она была в 51 из 52 сборников)."
++    "Текст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты; правки есть и во второй строфе (строки 3–4), и в девятой (строка 4), так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.",
++    "Современную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн."
+   ],
+   "literal_translation": {
+     "original_lines": [
+@@ -25,7 +25,7 @@
+       "Мир на земле и милость кроткая,",
+       "Бог и грешники примирились!"
+     ],
+-    "note": "Буквальный перевод с английского: «herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд."
++    "note": "Буквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд."
+   },
+   "word_notes": [
+     {
+@@ -40,7 +40,7 @@
+   "sources": [
+     "https://en.wikipedia.org/wiki/Hark!_The_Herald_Angels_Sing"
+   ],
+-  "telegram_html_text": "<b>🎵 Слушайте! Ангелы вещают</b>\n<i>Hark! The Herald Angels Sing</i> · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\n<b>История гимна</b>\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке он оказался в так называемой «великой четвёрке» англиканских гимнов (по опросу Джеймса Кинга 1885 года она была в 51 из 52 сборников).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Hark! the herald angels sing,<br>Glory to the new-born King;<br>Peace on earth, and mercy mild,<br>God and sinners reconciled!</i>\nСлушайте! Ангелы-вестники поют:<br>Слава новорождённому Царю;<br>Мир на земле и милость кроткая,<br>Бог и грешники примирились!\n\nБуквальный перевод с английского: «herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\n<b>Разбор слов</b>\n• <b>reconciled</b> — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• <b>welkin</b> — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
++  "telegram_html_text": "<b>🎵 Слушайте! Ангелы вещают</b>\n<i>Hark! The Herald Angels Sing</i> · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\n<b>История гимна</b>\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты; правки есть и во второй строфе (строки 3–4), и в девятой (строка 4), так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Hark! the herald angels sing,<br>Glory to the new-born King;<br>Peace on earth, and mercy mild,<br>God and sinners reconciled!</i>\nСлушайте! Ангелы-вестники поют:<br>Слава новорождённому Царю;<br>Мир на земле и милость кроткая,<br>Бог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\n<b>Разбор слов</b>\n• <b>reconciled</b> — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• <b>welkin</b> — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
+   "schema_name": "video-channel-manager.hymns-post",
+   "schema_version": 1
+ }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-joy-to-the-world.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-joy-to-the-world.json
+index 4168379..b14d666 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-joy-to-the-world.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-joy-to-the-world.json
+@@ -10,7 +10,7 @@
+   ],
+   "history": [
+     "Айзек Уоттс написал гимн в 1719 году («Пришествие и Царство Мессии») в книге «Псалмы Давида, подражаемые языком Нового Завета». Этот текст — вторая часть парафраза Псалма 97 (в английской нумерации — 98), озаглавленная «Пришествие и Царство Мессии»; Уоттс читал псалмы как пророчества о приближении Христа и Его царстве. Третий куплет при этом отсылает не к псалму, а к Быт 3:17–19 — проклятию земли.",
+-    "Мелодия «Antioch» появилась раньше Мейсона: её ранняя форма «Comfort» печаталась уже в 1832/33 годах; Лоуэлл Мейсон адаптировал её и первым соединил с словами Уоттса в 1836 году («arranged from Handel» — «в аранжировке Генделя»), а в современном виде она закрепилась в его издании 1848 года. У Генделя такой мелодии не находится — атрибуция считается случайным сходством с «Мессией». С XX века «Joy to the World» — самый публикуемый рождественский гимн Северной Америки: по подсчёту Dictionary of North American Hymnology к декабрю 2009 года он вошёл в 1387 североамериканских сборников."
++    "Мелодия «Antioch» появилась раньше Мейсона: её ранняя форма «Comfort» печаталась уже в 1832/33 годах; Лоуэлл Мейсон адаптировал её и первым соединил с словами Уоттса в 1836 году («arranged from Handel» — «в аранжировке Генделя»), а в современном виде она закрепилась в его издании 1848 года. У Генделя такой мелодии не находится — атрибуция считается случайным сходством с «Мессией». С XX века «Joy to the World» — самый публикуемый рождественский гимн Северной Америки: по данным Dictionary of North American Hymnology он вошёл в 1387 североамериканских сборников — цифра известна по пересказам, сводка не сверена."
+   ],
+   "literal_translation": {
+     "original_lines": [
+@@ -30,10 +30,10 @@
+       "И небо, и природа поют.",
+       "Больше не дадим грехам и скорбям расти,",
+       "И терниям завладевать землёй;",
+-      "Он приходит, чтобы поток благословений его",
+-      "Тек далеко, как простирается проклятие."
++      "Он приходит, чтобы поток Его благословений",
++      "Тёк далеко, как простирается проклятие."
+     ],
+-    "note": "Буквальный перевод с английского: «prepare Him room» — «приготовьте Ему место» (отсылка к тому, что в Вифлееме места не нашлось, Лк 2:7); «far as the curse is found» — мера благословения измерена мерой проклятия."
++    "note": "Буквальный перевод с английского: «prepare Him room» — «приготовьте Ему место»: речь о сердце, а не о постоялом дворе — рождественской сцены с яслями в гимне нет, строка держится на Пс 98; «far as the curse is found» — мера благословения измерена мерой проклятия."
+   },
+   "word_notes": [
+     {
+@@ -48,7 +48,7 @@
+   "sources": [
+     "https://en.wikipedia.org/wiki/Joy_to_the_World"
+   ],
+-  "telegram_html_text": "<b>🎵 Радуйся, мир!</b>\n<i>Joy to the World</i> · мелодия: «Antioch» (ранняя форма — «Comfort», 1832/33; аранж. Лоуэлла Мейсона, 1836/1848)\n\n<b>История гимна</b>\nАйзек Уоттс написал гимн в 1719 году («Пришествие и Царство Мессии») в книге «Псалмы Давида, подражаемые языком Нового Завета». Этот текст — вторая часть парафраза Псалма 97 (в английской нумерации — 98), озаглавленная «Пришествие и Царство Мессии»; Уоттс читал псалмы как пророчества о приближении Христа и Его царстве. Третий куплет при этом отсылает не к псалму, а к Быт 3:17–19 — проклятию земли.\n\nМелодия «Antioch» появилась раньше Мейсона: её ранняя форма «Comfort» печаталась уже в 1832/33 годах; Лоуэлл Мейсон адаптировал её и первым соединил с словами Уоттса в 1836 году («arranged from Handel» — «в аранжировке Генделя»), а в современном виде она закрепилась в его издании 1848 года. У Генделя такой мелодии не находится — атрибуция считается случайным сходством с «Мессией». С XX века «Joy to the World» — самый публикуемый рождественский гимн Северной Америки: по подсчёту Dictionary of North American Hymnology к декабрю 2009 года он вошёл в 1387 североамериканских сборников.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Joy to the world; the Lord is come!<br>Let Earth receive her King;<br>Let every heart prepare Him room,<br>And heaven and nature sing.<br>No more let sins and sorrows grow,<br>Nor thorns infest the ground;<br>He comes to make His blessings flow<br>Far as the curse is found.</i>\nРадость миру: Господь пришёл!<br>Пусть земля примет своего Царя;<br>Пусть каждое сердце приготовит Ему место,<br>И небо, и природа поют.<br>Больше не дадим грехам и скорбям расти,<br>И терниям завладевать землёй;<br>Он приходит, чтобы поток благословений его<br>Тек далеко, как простирается проклятие.\n\nБуквальный перевод с английского: «prepare Him room» — «приготовьте Ему место» (отсылка к тому, что в Вифлееме места не нашлось, Лк 2:7); «far as the curse is found» — мера благословения измерена мерой проклятия.\n\n<b>Разбор слов</b>\n• <b>nature</b> — «Природа» в гимне поёт вместе с небом: Уоттс читает Пс 97 как радость всего творения (ср. Рим 8:19–22).\n• <b>thorns</b> — Тернии третьего куплета — из Быт 3:18: благословение Христа дотягивается ровно до границы проклятия.\n\n📖 Пс 97, Быт 3:17–19",
++  "telegram_html_text": "<b>🎵 Радуйся, мир!</b>\n<i>Joy to the World</i> · мелодия: «Antioch» (ранняя форма — «Comfort», 1832/33; аранж. Лоуэлла Мейсона, 1836/1848)\n\n<b>История гимна</b>\nАйзек Уоттс написал гимн в 1719 году («Пришествие и Царство Мессии») в книге «Псалмы Давида, подражаемые языком Нового Завета». Этот текст — вторая часть парафраза Псалма 97 (в английской нумерации — 98), озаглавленная «Пришествие и Царство Мессии»; Уоттс читал псалмы как пророчества о приближении Христа и Его царстве. Третий куплет при этом отсылает не к псалму, а к Быт 3:17–19 — проклятию земли.\n\nМелодия «Antioch» появилась раньше Мейсона: её ранняя форма «Comfort» печаталась уже в 1832/33 годах; Лоуэлл Мейсон адаптировал её и первым соединил с словами Уоттса в 1836 году («arranged from Handel» — «в аранжировке Генделя»), а в современном виде она закрепилась в его издании 1848 года. У Генделя такой мелодии не находится — атрибуция считается случайным сходством с «Мессией». С XX века «Joy to the World» — самый публикуемый рождественский гимн Северной Америки: по данным Dictionary of North American Hymnology он вошёл в 1387 североамериканских сборников — цифра известна по пересказам, сводка не сверена.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Joy to the world; the Lord is come!<br>Let Earth receive her King;<br>Let every heart prepare Him room,<br>And heaven and nature sing.<br>No more let sins and sorrows grow,<br>Nor thorns infest the ground;<br>He comes to make His blessings flow<br>Far as the curse is found.</i>\nРадость миру: Господь пришёл!<br>Пусть земля примет своего Царя;<br>Пусть каждое сердце приготовит Ему место,<br>И небо, и природа поют.<br>Больше не дадим грехам и скорбям расти,<br>И терниям завладевать землёй;<br>Он приходит, чтобы поток Его благословений<br>Тёк далеко, как простирается проклятие.\n\nБуквальный перевод с английского: «prepare Him room» — «приготовьте Ему место»: речь о сердце, а не о постоялом дворе — рождественской сцены с яслями в гимне нет, строка держится на Пс 98; «far as the curse is found» — мера благословения измерена мерой проклятия.\n\n<b>Разбор слов</b>\n• <b>nature</b> — «Природа» в гимне поёт вместе с небом: Уоттс читает Пс 97 как радость всего творения (ср. Рим 8:19–22).\n• <b>thorns</b> — Тернии третьего куплета — из Быт 3:18: благословение Христа дотягивается ровно до границы проклятия.\n\n📖 Пс 97, Быт 3:17–19",
+   "schema_name": "video-channel-manager.hymns-post",
+   "schema_version": 1
+ }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-o-little-town.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-o-little-town.json
+index 9fe3e43..4f1811f 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-o-little-town.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-o-little-town.json
+@@ -25,15 +25,15 @@
+     ],
+     "literal_lines_ru": [
+       "О малый город Вифлеем,",
+-      "Как тихо ты лежишь!",
+-      "Над твоим глубоким и безмятежным сном",
++      "Как тихо мы видим тебя лежащим!",
++      "Над твоим глубоким сном без сновидений",
+       "Плывут молчаливые звёзды;",
+       "Но в твоих тёмных улицах сияет",
+       "Вечный Свет;",
+       "Надежды и страхи всех лет",
+       "Сегодня ночью встретились в тебе."
+     ],
+-    "note": "Буквальный перевод с английского: «dreamless sleep» — сон без сновидений, глубокий покой; «thee» — архаичное «тебе/тебя»."
++    "note": "Буквальный перевод с английского; текст дан в гимновой редакции: у Брукса в сборнике Dutton (1903) — «The silent hours go by» и «in thy dark street», формы «stars» и «streets» сложились в гимновых изданиях. «Dreamless sleep» — сон без сновидений; «thee» — архаичное «тебе/тебя»."
+   },
+   "word_notes": [
+     {
+@@ -48,7 +48,7 @@
+   "sources": [
+     "https://en.wikipedia.org/wiki/O_Little_Town_of_Bethlehem"
+   ],
+-  "telegram_html_text": "<b>🎵 О малый град Вифлеем</b>\n<i>O Little Town of Bethlehem</i> · мелодия: «St. Louis» Л. Реднера; в Британии — «Forest Green» (В. Уильямс)\n\n<b>История гимна</b>\nТекст написал епископальный священник Филлипс Брукс в 1868 году — через три года после поездки в Вифлеем в 1865-м, впечатления от которой он сохранил. Органист Льюис Реднер сочинил мелодию «St. Louis» в большой спешке перед рождественским воскресным богослужением; в Англии и Ирландии гимн поют на мелодию «Forest Green», собранную Ральфом Воэном Уильямсом и опубликованную в «English Hymnal» 1906 года.\n\nГимн основан на Мих 5:2 («а ты, Вифлеем-Ефрафа, мал ли еси между тысячами Иудиными...»). Первоначальный четвёртый куплет в большинстве сборников опускается.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>O little town of Bethlehem,<br>How still we see thee lie!<br>Above thy deep and dreamless sleep<br>The silent stars go by;<br>Yet in thy dark streets shineth<br>The Everlasting Light;<br>The hopes and fears of all the years<br>Are met in thee tonight.</i>\nО малый город Вифлеем,<br>Как тихо ты лежишь!<br>Над твоим глубоким и безмятежным сном<br>Плывут молчаливые звёзды;<br>Но в твоих тёмных улицах сияет<br>Вечный Свет;<br>Надежды и страхи всех лет<br>Сегодня ночью встретились в тебе.\n\nБуквальный перевод с английского: «dreamless sleep» — сон без сновидений, глубокий покой; «thee» — архаичное «тебе/тебя».\n\n<b>Разбор слов</b>\n• <b>Everlasting Light</b> — Вечный Свет сияет именно в тёмных улицах: контраст малого города и вечности — сердце гимна (ср. Ин 1:9).\n• <b>hopes and fears</b> — «Надежды и страхи всех лет встретились в тебе» — в Вифлееме сходятся ожидания веков.\n\n📖 Мих 5:2, Лк 2:7",
++  "telegram_html_text": "<b>🎵 О малый град Вифлеем</b>\n<i>O Little Town of Bethlehem</i> · мелодия: «St. Louis» Л. Реднера; в Британии — «Forest Green» (В. Уильямс)\n\n<b>История гимна</b>\nТекст написал епископальный священник Филлипс Брукс в 1868 году — через три года после поездки в Вифлеем в 1865-м, впечатления от которой он сохранил. Органист Льюис Реднер сочинил мелодию «St. Louis» в большой спешке перед рождественским воскресным богослужением; в Англии и Ирландии гимн поют на мелодию «Forest Green», собранную Ральфом Воэном Уильямсом и опубликованную в «English Hymnal» 1906 года.\n\nГимн основан на Мих 5:2 («а ты, Вифлеем-Ефрафа, мал ли еси между тысячами Иудиными...»). Первоначальный четвёртый куплет в большинстве сборников опускается.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>O little town of Bethlehem,<br>How still we see thee lie!<br>Above thy deep and dreamless sleep<br>The silent stars go by;<br>Yet in thy dark streets shineth<br>The Everlasting Light;<br>The hopes and fears of all the years<br>Are met in thee tonight.</i>\nО малый город Вифлеем,<br>Как тихо мы видим тебя лежащим!<br>Над твоим глубоким сном без сновидений<br>Плывут молчаливые звёзды;<br>Но в твоих тёмных улицах сияет<br>Вечный Свет;<br>Надежды и страхи всех лет<br>Сегодня ночью встретились в тебе.\n\nБуквальный перевод с английского; текст дан в гимновой редакции: у Брукса в сборнике Dutton (1903) — «The silent hours go by» и «in thy dark street», формы «stars» и «streets» сложились в гимновых изданиях. «Dreamless sleep» — сон без сновидений; «thee» — архаичное «тебе/тебя».\n\n<b>Разбор слов</b>\n• <b>Everlasting Light</b> — Вечный Свет сияет именно в тёмных улицах: контраст малого города и вечности — сердце гимна (ср. Ин 1:9).\n• <b>hopes and fears</b> — «Надежды и страхи всех лет встретились в тебе» — в Вифлееме сходятся ожидания веков.\n\n📖 Мих 5:2, Лк 2:7",
+   "schema_name": "video-channel-manager.hymns-post",
+   "schema_version": 1
+ }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json
+index 2c6385d..cdeb36c 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json
+@@ -9,8 +9,8 @@
+     "Лк 2:8–14"
+   ],
+   "history": [
+-    "Слова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. Впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара.",
+-    "В печать песнь вышла около 1833 года в сборнике тирольских песен — без имён авторов; позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия."
++    "Слова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. Впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; сама песнь написана для двух солистов и хора с гитарой — так и заказ 1854 года, и утраченная Urschrift 1818-го.",
++    "В печать песнь вышла в 1832 году в Лейпциге: издатель A. R. Friese напечатал её в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия."
+   ],
+   "literal_translation": {
+     "original_lines": [
+@@ -29,7 +29,7 @@
+       "Спи в небесном покое,",
+       "Спи в небесном покое."
+     ],
+-    "note": "Буквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей обычно понимают как Марию и Иосифа, хотя слово допускает и чтение «Мария с Младенцем» (ср. Лк 2:7)."
++    "note": "Буквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar»."
+   },
+   "word_notes": [
+     {
+@@ -38,13 +38,13 @@
+     },
+     {
+       "word": "himmlischer Ruh",
+-      "note": "«небесный покой» Младенца — покой, который принесён людям, а не только тишина вокруг яслей."
++      "note": "«небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка."
+     }
+   ],
+   "sources": [
+     "https://en.wikipedia.org/wiki/Silent_Night"
+   ],
+-  "telegram_html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. Впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара.\n\nВ печать песнь вышла около 1833 года в сборнике тирольских песен — без имён авторов; позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!<br>Alles schläft, einsam wacht<br>Nur das traute, hochheilige Paar.<br>Holder Knabe im lockigen Haar,<br>Schlafe in himmlischer Ruh,<br>Schlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!<br>Всё спит; в одиночестве бодрствует<br>Лишь милая, пресвятая пара.<br>Милое дитя с кудрявыми волосами —<br>Спи в небесном покое,<br>Спи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей обычно понимают как Марию и Иосифа, хотя слово допускает и чтение «Мария с Младенцем» (ср. Лк 2:7).\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» Младенца — покой, который принесён людям, а не только тишина вокруг яслей.\n\n📖 Лк 2:7, Лк 2:8–14",
++  "telegram_html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. Впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; сама песнь написана для двух солистов и хора с гитарой — так и заказ 1854 года, и утраченная Urschrift 1818-го.\n\nВ печать песнь вышла в 1832 году в Лейпциге: издатель A. R. Friese напечатал её в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!<br>Alles schläft, einsam wacht<br>Nur das traute, hochheilige Paar.<br>Holder Knabe im lockigen Haar,<br>Schlafe in himmlischer Ruh,<br>Schlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!<br>Всё спит; в одиночестве бодрствует<br>Лишь милая, пресвятая пара.<br>Милое дитя с кудрявыми волосами —<br>Спи в небесном покое,<br>Спи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+   "schema_name": "video-channel-manager.hymns-post",
+   "schema_version": 1
+ }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json
+index cd0cb82..1c06ed3 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json
+@@ -12,16 +12,16 @@
+   "bot_id": 8716602202,
+   "bot_username": "preaching_mp3_bot",
+   "release_authorized": true,
+-  "reviewed_candidate_sha256": "sha256:ff4aebe9d5556d40a4d738deae96c6ad23317ab7775c40e157ceb530973bf33d",
++  "reviewed_candidate_sha256": "sha256:7a9fac4e824582c720ca1c8528ef2065b971742da45df6bd38b83f84a968dffd",
+   "reviewed_publication_id": null,
+-  "reviewed_by": "arena-agent-full-key-20261227",
+-  "reviewed_at": "2026-12-27T22:33:39.065351Z",
++  "reviewed_by": "arena-agent-crit004-corrections-20261227",
++  "reviewed_at": "2026-12-28T01:04:47.176517Z",
+   "items": [
+     {
+       "sequence": 1,
+       "publication_id": "hymnsforgod-silent-night-1818",
+       "scheduled_at": "2026-12-28T19:30:00+03:00",
+-      "source_sha256": "sha256:cf5f9a154dd902e57556a7049a763f283f20d2fe4ce6b44f8100d67f722936a1",
++      "source_sha256": "sha256:882b5ae72e5e0f8532f5667cc0ed384737ae53926118e291103e26a90297ea24",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -29,9 +29,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-silent-night-1818",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:ad2356532bc11820c5d736c83dc95a50163aabd155fc04aaf7b88e2757691229",
+-        "html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. Впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара.\n\nВ печать песнь вышла около 1833 года в сборнике тирольских песен — без имён авторов; позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей обычно понимают как Марию и Иосифа, хотя слово допускает и чтение «Мария с Младенцем» (ср. Лк 2:7).\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» Младенца — покой, который принесён людям, а не только тишина вокруг яслей.\n\n📖 Лк 2:7, Лк 2:8–14",
+-        "expected_plain_text": "🎵 Тихая ночь\nStille Nacht, heilige Nacht · мелодия: Ф. Грубер, 1818\n\nИстория гимна\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. Впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара.\n\nВ печать песнь вышла около 1833 года в сборнике тирольских песен — без имён авторов; позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\nБуквальный перевод (не песнопевческий)\nStille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей обычно понимают как Марию и Иосифа, хотя слово допускает и чтение «Мария с Младенцем» (ср. Лк 2:7).\n\nРазбор слов\n• Stille Nacht — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• himmlischer Ruh — «небесный покой» Младенца — покой, который принесён людям, а не только тишина вокруг яслей.\n\n📖 Лк 2:7, Лк 2:8–14",
++        "provider_payload_sha256": "sha256:ea024008b122a6ffd97a324116f23b22543503d63548c744e228342dd6870c1e",
++        "html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. Впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; сама песнь написана для двух солистов и хора с гитарой — так и заказ 1854 года, и утраченная Urschrift 1818-го.\n\nВ печать песнь вышла в 1832 году в Лейпциге: издатель A. R. Friese напечатал её в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
++        "expected_plain_text": "🎵 Тихая ночь\nStille Nacht, heilige Nacht · мелодия: Ф. Грубер, 1818\n\nИстория гимна\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. Впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; сама песнь написана для двух солистов и хора с гитарой — так и заказ 1854 года, и утраченная Urschrift 1818-го.\n\nВ печать песнь вышла в 1832 году в Лейпциге: издатель A. R. Friese напечатал её в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\nБуквальный перевод (не песнопевческий)\nStille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\nРазбор слов\n• Stille Nacht — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• himmlischer Ruh — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -53,31 +53,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 751,
++            "offset": 950,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 790,
++            "offset": 989,
+             "length": 177,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1348,
++            "offset": 1667,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1362,
++            "offset": 1681,
+             "length": 12,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1498,
++            "offset": 1817,
+             "length": 15,
+             "url": null
+           }
+@@ -90,7 +90,7 @@
+       "sequence": 2,
+       "publication_id": "hymnsforgod-adeste-fideles",
+       "scheduled_at": "2026-12-29T19:30:00+03:00",
+-      "source_sha256": "sha256:9434324ddfd81edad0f5678a574a7c7aac3db7844d1cc2bf79b7b7676b390965",
++      "source_sha256": "sha256:dab64eebe98a545ad01c8dc1ef4009d90ee33b9a55d6170e9de2c7cbf6c0e2e2",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -98,9 +98,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-adeste-fideles",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:003438e9c25886e07010a185ca575a78c5a8e407dfb306bb3e41a6bf9984d2d9",
+-        "html_text": "<b>🎵 Придите, верные</b>\n<i>Adeste Fideles</i> · мелодия: приписывается Дж. Ф. Уэйду\n\n<b>История гимна</b>\nЛатинский гимн сохранился в рукописях английского католика Джона Фрэнсиса Уэйда 1740-х — 1751 годов (одна из них хранится в колледже Стонихёрст в Ланкашире); текст при Уэйде был напечатан в «Evening Office» (1760), а ноты с латинским текстом впервые опубликовал Сэмюэл Веббе (1782). Авторство в разное время приписывали разным лицам — от Бонавентуры XIII века до португальского короля Иоанна IV и цистерцианских монахов. Уэйда обычно называют автором текста и музыки, хотя строго доказана прежде всего его роль переписчика самых ранних копий.\n\nАнглийский перевод священника Фредерика Оукли был написан около 1841 года (первая известная публикация — 1846); современное начало «O Come, All Ye Faithful» ввёл Фрэнсис Мюррей в 1852 году, а форму, разошедшуюся по англоязычному миру, закрепил сборник «Hymns Ancient & Modern» (1861).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Adeste fideles, laeti triumphantes,\nVenite, venite in Bethlehem.\nNatum videte Regem angelorum:\nVenite adoremus Dominum.</i>\nПридите, верные, радостно торжествующие,\nИдите, идите в Вифлеем.\nУзрите рождённого Царя ангелов:\nПридите, поклонимся Господу.\n\nБуквальный перевод с латыни: «fideles» — верные, верующие; «adoremus» — поклонимся в обожании (ср. Мф 2:11, где волхвы «падши поклонились Ему»).\n\n<b>Разбор слов</b>\n• <b>Natum videte</b> — «Узрите рождённого» — призыв не просто идти смотреть, а увидеть в Младенце Царя ангелов.\n• <b>Bethlehem</b> — Город назван прямо: движение гимна — от хора верных к яслям, как пастухи в Лк 2:15: «пойдём в Вифлеем и посмотрим». \n\n📖 Лк 2:15, Мф 2:11",
+-        "expected_plain_text": "🎵 Придите, верные\nAdeste Fideles · мелодия: приписывается Дж. Ф. Уэйду\n\nИстория гимна\nЛатинский гимн сохранился в рукописях английского католика Джона Фрэнсиса Уэйда 1740-х — 1751 годов (одна из них хранится в колледже Стонихёрст в Ланкашире); текст при Уэйде был напечатан в «Evening Office» (1760), а ноты с латинским текстом впервые опубликовал Сэмюэл Веббе (1782). Авторство в разное время приписывали разным лицам — от Бонавентуры XIII века до португальского короля Иоанна IV и цистерцианских монахов. Уэйда обычно называют автором текста и музыки, хотя строго доказана прежде всего его роль переписчика самых ранних копий.\n\nАнглийский перевод священника Фредерика Оукли был написан около 1841 года (первая известная публикация — 1846); современное начало «O Come, All Ye Faithful» ввёл Фрэнсис Мюррей в 1852 году, а форму, разошедшуюся по англоязычному миру, закрепил сборник «Hymns Ancient & Modern» (1861).\n\nБуквальный перевод (не песнопевческий)\nAdeste fideles, laeti triumphantes,\nVenite, venite in Bethlehem.\nNatum videte Regem angelorum:\nVenite adoremus Dominum.\nПридите, верные, радостно торжествующие,\nИдите, идите в Вифлеем.\nУзрите рождённого Царя ангелов:\nПридите, поклонимся Господу.\n\nБуквальный перевод с латыни: «fideles» — верные, верующие; «adoremus» — поклонимся в обожании (ср. Мф 2:11, где волхвы «падши поклонились Ему»).\n\nРазбор слов\n• Natum videte — «Узрите рождённого» — призыв не просто идти смотреть, а увидеть в Младенце Царя ангелов.\n• Bethlehem — Город назван прямо: движение гимна — от хора верных к яслям, как пастухи в Лк 2:15: «пойдём в Вифлеем и посмотрим». \n\n📖 Лк 2:15, Мф 2:11",
++        "provider_payload_sha256": "sha256:f371328e107f9269e08d7bff358df87de1f0713a020dda8e05ee364aea1ac88c",
++        "html_text": "<b>🎵 Придите, верные</b>\n<i>Adeste Fideles</i> · мелодия: приписывается Дж. Ф. Уэйду\n\n<b>История гимна</b>\nЛатинский гимн сохранился в рукописях английского католика Джона Фрэнсиса Уэйда 1740-х — 1751 годов (одна из них хранится в колледже Стонихёрст в Ланкашире); текст при Уэйде был напечатан в «Evening Office» (1760), а ноты напечатал Сэмюэл Веббе: мелодия со строфой появилась в проспекте «The Laity's Directory» с датой 15 ноября 1780 года, полный текст — в его сборнике 1782 года. Авторство в разное время приписывали разным лицам — от Бонавентуры XIII века до португальского короля Иоанна IV и цистерцианских монахов. Уэйда обычно называют автором текста и музыки, хотя документально надёжнее всего засвидетельствована его роль переписчика самых ранних копий.\n\nАнглийский перевод священника Фредерика Оукли был написан около 1841 года (первая известная публикация — 1846); современное начало «O Come, All Ye Faithful» ввёл Фрэнсис Мюррей в 1852 году, а форму, разошедшуюся по англоязычному миру, закрепил сборник «Hymns Ancient & Modern» (1861).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Adeste fideles, laeti triumphantes,\nVenite, venite in Bethlehem.\nNatum videte Regem angelorum:\nVenite adoremus Dominum.</i>\nПридите, верные, радостно торжествующие,\nИдите, идите в Вифлеем.\nУзрите рождённого Царя ангелов:\nПридите, поклонимся Господу.\n\nБуквальный перевод с латыни: «fideles» — верные, верующие; «adeste» — предстаньте, приступите (не то же, что «venite» — придите: в ранних рукописях стоит «venite adorate»); «adoremus» — поклонимся, воздадим поклонение (ср. Мф 2:11, где волхвы «падши поклонились Ему»).\n\n<b>Разбор слов</b>\n• <b>Natum videte</b> — «Узрите рождённого» — призыв не просто идти смотреть, а увидеть в Младенце Царя ангелов.\n• <b>Bethlehem</b> — Город назван прямо: движение гимна — от хора верных к яслям, как пастухи в Лк 2:15: «пойдём в Вифлеем и посмотрим». \n\n📖 Лк 2:15, Мф 2:11",
++        "expected_plain_text": "🎵 Придите, верные\nAdeste Fideles · мелодия: приписывается Дж. Ф. Уэйду\n\nИстория гимна\nЛатинский гимн сохранился в рукописях английского католика Джона Фрэнсиса Уэйда 1740-х — 1751 годов (одна из них хранится в колледже Стонихёрст в Ланкашире); текст при Уэйде был напечатан в «Evening Office» (1760), а ноты напечатал Сэмюэл Веббе: мелодия со строфой появилась в проспекте «The Laity's Directory» с датой 15 ноября 1780 года, полный текст — в его сборнике 1782 года. Авторство в разное время приписывали разным лицам — от Бонавентуры XIII века до португальского короля Иоанна IV и цистерцианских монахов. Уэйда обычно называют автором текста и музыки, хотя документально надёжнее всего засвидетельствована его роль переписчика самых ранних копий.\n\nАнглийский перевод священника Фредерика Оукли был написан около 1841 года (первая известная публикация — 1846); современное начало «O Come, All Ye Faithful» ввёл Фрэнсис Мюррей в 1852 году, а форму, разошедшуюся по англоязычному миру, закрепил сборник «Hymns Ancient & Modern» (1861).\n\nБуквальный перевод (не песнопевческий)\nAdeste fideles, laeti triumphantes,\nVenite, venite in Bethlehem.\nNatum videte Regem angelorum:\nVenite adoremus Dominum.\nПридите, верные, радостно торжествующие,\nИдите, идите в Вифлеем.\nУзрите рождённого Царя ангелов:\nПридите, поклонимся Господу.\n\nБуквальный перевод с латыни: «fideles» — верные, верующие; «adeste» — предстаньте, приступите (не то же, что «venite» — придите: в ранних рукописях стоит «venite adorate»); «adoremus» — поклонимся, воздадим поклонение (ср. Мф 2:11, где волхвы «падши поклонились Ему»).\n\nРазбор слов\n• Natum videte — «Узрите рождённого» — призыв не просто идти смотреть, а увидеть в Младенце Царя ангелов.\n• Bethlehem — Город назван прямо: движение гимна — от хора верных к яслям, как пастухи в Лк 2:15: «пойдём в Вифлеем и посмотрим». \n\n📖 Лк 2:15, Мф 2:11",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -122,31 +122,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 917,
++            "offset": 1035,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 956,
++            "offset": 1074,
+             "length": 119,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1349,
++            "offset": 1591,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1363,
++            "offset": 1605,
+             "length": 12,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1469,
++            "offset": 1711,
+             "length": 9,
+             "url": null
+           }
+@@ -159,7 +159,7 @@
+       "sequence": 3,
+       "publication_id": "hymnsforgod-hark-herald-angels",
+       "scheduled_at": "2026-12-30T19:30:00+03:00",
+-      "source_sha256": "sha256:734c5b652c55c5248f967760fed8ba3acf11c6ac9dc4b7c5d879bdb43d744fe5",
++      "source_sha256": "sha256:3f9e67d1cbf12b0c624f0b52eb5b26c5b5b09b22c8bfc75654f548edee2f6524",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -167,9 +167,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-hark-herald-angels",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:3ea43d2d1c1aaf38f5915e7533b8424d0ea57f7b2b6fbb5aa173f1e85fa23f3a",
+-        "html_text": "<b>🎵 Слушайте! Ангелы вещают</b>\n<i>Hark! The Herald Angels Sing</i> · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\n<b>История гимна</b>\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке он оказался в так называемой «великой четвёрке» англиканских гимнов (по опросу Джеймса Кинга 1885 года она была в 51 из 52 сборников).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Hark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!</i>\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского: «herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\n<b>Разбор слов</b>\n• <b>reconciled</b> — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• <b>welkin</b> — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
+-        "expected_plain_text": "🎵 Слушайте! Ангелы вещают\nHark! The Herald Angels Sing · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\nИстория гимна\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке он оказался в так называемой «великой четвёрке» англиканских гимнов (по опросу Джеймса Кинга 1885 года она была в 51 из 52 сборников).\n\nБуквальный перевод (не песнопевческий)\nHark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского: «herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\nРазбор слов\n• reconciled — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• welkin — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
++        "provider_payload_sha256": "sha256:f7009823958105e921231b4cf8378d0b90326a2503eab747382125acca7c427d",
++        "html_text": "<b>🎵 Слушайте! Ангелы вещают</b>\n<i>Hark! The Herald Angels Sing</i> · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\n<b>История гимна</b>\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты; правки есть и во второй строфе (строки 3–4), и в девятой (строка 4), так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Hark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!</i>\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\n<b>Разбор слов</b>\n• <b>reconciled</b> — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• <b>welkin</b> — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
++        "expected_plain_text": "🎵 Слушайте! Ангелы вещают\nHark! The Herald Angels Sing · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\nИстория гимна\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты; правки есть и во второй строфе (строки 3–4), и в девятой (строка 4), так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\nБуквальный перевод (не песнопевческий)\nHark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\nРазбор слов\n• reconciled — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• welkin — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -191,31 +191,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 964,
++            "offset": 1199,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 1003,
++            "offset": 1238,
+             "length": 117,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1372,
++            "offset": 1758,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1386,
++            "offset": 1772,
+             "length": 10,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1536,
++            "offset": 1922,
+             "length": 6,
+             "url": null
+           }
+@@ -228,7 +228,7 @@
+       "sequence": 4,
+       "publication_id": "hymnsforgod-o-little-town",
+       "scheduled_at": "2026-12-31T19:30:00+03:00",
+-      "source_sha256": "sha256:161925f3a1b7ca9ef1c9c6014a2883da74785760189fe78da719ef9eeb4fc2c8",
++      "source_sha256": "sha256:4aa86088b7ce44493eb5c8884975d0bf9508bb7bb55119f5827a007192da3539",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -236,9 +236,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-o-little-town",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:81b7c519e61d34227d5970021f018af214408a2fd3d28bfada015977c27bd551",
+-        "html_text": "<b>🎵 О малый град Вифлеем</b>\n<i>O Little Town of Bethlehem</i> · мелодия: «St. Louis» Л. Реднера; в Британии — «Forest Green» (В. Уильямс)\n\n<b>История гимна</b>\nТекст написал епископальный священник Филлипс Брукс в 1868 году — через три года после поездки в Вифлеем в 1865-м, впечатления от которой он сохранил. Органист Льюис Реднер сочинил мелодию «St. Louis» в большой спешке перед рождественским воскресным богослужением; в Англии и Ирландии гимн поют на мелодию «Forest Green», собранную Ральфом Воэном Уильямсом и опубликованную в «English Hymnal» 1906 года.\n\nГимн основан на Мих 5:2 («а ты, Вифлеем-Ефрафа, мал ли еси между тысячами Иудиными...»). Первоначальный четвёртый куплет в большинстве сборников опускается.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>O little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe Everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight.</i>\nО малый город Вифлеем,\nКак тихо ты лежишь!\nНад твоим глубоким и безмятежным сном\nПлывут молчаливые звёзды;\nНо в твоих тёмных улицах сияет\nВечный Свет;\nНадежды и страхи всех лет\nСегодня ночью встретились в тебе.\n\nБуквальный перевод с английского: «dreamless sleep» — сон без сновидений, глубокий покой; «thee» — архаичное «тебе/тебя».\n\n<b>Разбор слов</b>\n• <b>Everlasting Light</b> — Вечный Свет сияет именно в тёмных улицах: контраст малого города и вечности — сердце гимна (ср. Ин 1:9).\n• <b>hopes and fears</b> — «Надежды и страхи всех лет встретились в тебе» — в Вифлееме сходятся ожидания веков.\n\n📖 Мих 5:2, Лк 2:7",
+-        "expected_plain_text": "🎵 О малый град Вифлеем\nO Little Town of Bethlehem · мелодия: «St. Louis» Л. Реднера; в Британии — «Forest Green» (В. Уильямс)\n\nИстория гимна\nТекст написал епископальный священник Филлипс Брукс в 1868 году — через три года после поездки в Вифлеем в 1865-м, впечатления от которой он сохранил. Органист Льюис Реднер сочинил мелодию «St. Louis» в большой спешке перед рождественским воскресным богослужением; в Англии и Ирландии гимн поют на мелодию «Forest Green», собранную Ральфом Воэном Уильямсом и опубликованную в «English Hymnal» 1906 года.\n\nГимн основан на Мих 5:2 («а ты, Вифлеем-Ефрафа, мал ли еси между тысячами Иудиными...»). Первоначальный четвёртый куплет в большинстве сборников опускается.\n\nБуквальный перевод (не песнопевческий)\nO little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe Everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight.\nО малый город Вифлеем,\nКак тихо ты лежишь!\nНад твоим глубоким и безмятежным сном\nПлывут молчаливые звёзды;\nНо в твоих тёмных улицах сияет\nВечный Свет;\nНадежды и страхи всех лет\nСегодня ночью встретились в тебе.\n\nБуквальный перевод с английского: «dreamless sleep» — сон без сновидений, глубокий покой; «thee» — архаичное «тебе/тебя».\n\nРазбор слов\n• Everlasting Light — Вечный Свет сияет именно в тёмных улицах: контраст малого города и вечности — сердце гимна (ср. Ин 1:9).\n• hopes and fears — «Надежды и страхи всех лет встретились в тебе» — в Вифлееме сходятся ожидания веков.\n\n📖 Мих 5:2, Лк 2:7",
++        "provider_payload_sha256": "sha256:b4196641c73ec5fd73cb99f5d102f674913df1d14b677877bb0d8d7acca187a1",
++        "html_text": "<b>🎵 О малый град Вифлеем</b>\n<i>O Little Town of Bethlehem</i> · мелодия: «St. Louis» Л. Реднера; в Британии — «Forest Green» (В. Уильямс)\n\n<b>История гимна</b>\nТекст написал епископальный священник Филлипс Брукс в 1868 году — через три года после поездки в Вифлеем в 1865-м, впечатления от которой он сохранил. Органист Льюис Реднер сочинил мелодию «St. Louis» в большой спешке перед рождественским воскресным богослужением; в Англии и Ирландии гимн поют на мелодию «Forest Green», собранную Ральфом Воэном Уильямсом и опубликованную в «English Hymnal» 1906 года.\n\nГимн основан на Мих 5:2 («а ты, Вифлеем-Ефрафа, мал ли еси между тысячами Иудиными...»). Первоначальный четвёртый куплет в большинстве сборников опускается.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>O little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe Everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight.</i>\nО малый город Вифлеем,\nКак тихо мы видим тебя лежащим!\nНад твоим глубоким сном без сновидений\nПлывут молчаливые звёзды;\nНо в твоих тёмных улицах сияет\nВечный Свет;\nНадежды и страхи всех лет\nСегодня ночью встретились в тебе.\n\nБуквальный перевод с английского; текст дан в гимновой редакции: у Брукса в сборнике Dutton (1903) — «The silent hours go by» и «in thy dark street», формы «stars» и «streets» сложились в гимновых изданиях. «Dreamless sleep» — сон без сновидений; «thee» — архаичное «тебе/тебя».\n\n<b>Разбор слов</b>\n• <b>Everlasting Light</b> — Вечный Свет сияет именно в тёмных улицах: контраст малого города и вечности — сердце гимна (ср. Ин 1:9).\n• <b>hopes and fears</b> — «Надежды и страхи всех лет встретились в тебе» — в Вифлееме сходятся ожидания веков.\n\n📖 Мих 5:2, Лк 2:7",
++        "expected_plain_text": "🎵 О малый град Вифлеем\nO Little Town of Bethlehem · мелодия: «St. Louis» Л. Реднера; в Британии — «Forest Green» (В. Уильямс)\n\nИстория гимна\nТекст написал епископальный священник Филлипс Брукс в 1868 году — через три года после поездки в Вифлеем в 1865-м, впечатления от которой он сохранил. Органист Льюис Реднер сочинил мелодию «St. Louis» в большой спешке перед рождественским воскресным богослужением; в Англии и Ирландии гимн поют на мелодию «Forest Green», собранную Ральфом Воэном Уильямсом и опубликованную в «English Hymnal» 1906 года.\n\nГимн основан на Мих 5:2 («а ты, Вифлеем-Ефрафа, мал ли еси между тысячами Иудиными...»). Первоначальный четвёртый куплет в большинстве сборников опускается.\n\nБуквальный перевод (не песнопевческий)\nO little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe Everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight.\nО малый город Вифлеем,\nКак тихо мы видим тебя лежащим!\nНад твоим глубоким сном без сновидений\nПлывут молчаливые звёзды;\nНо в твоих тёмных улицах сияет\nВечный Свет;\nНадежды и страхи всех лет\nСегодня ночью встретились в тебе.\n\nБуквальный перевод с английского; текст дан в гимновой редакции: у Брукса в сборнике Dutton (1903) — «The silent hours go by» и «in thy dark street», формы «stars» и «streets» сложились в гимновых изданиях. «Dreamless sleep» — сон без сновидений; «thee» — архаичное «тебе/тебя».\n\nРазбор слов\n• Everlasting Light — Вечный Свет сияет именно в тёмных улицах: контраст малого города и вечности — сердце гимна (ср. Ин 1:9).\n• hopes and fears — «Надежды и страхи всех лет встретились в тебе» — в Вифлееме сходятся ожидания веков.\n\n📖 Мих 5:2, Лк 2:7",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -272,19 +272,19 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 1310,
++            "offset": 1480,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1324,
++            "offset": 1494,
+             "length": 17,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1451,
++            "offset": 1621,
+             "length": 15,
+             "url": null
+           }
+@@ -297,7 +297,7 @@
+       "sequence": 5,
+       "publication_id": "hymnsforgod-angels-we-have-heard",
+       "scheduled_at": "2027-01-01T19:30:00+03:00",
+-      "source_sha256": "sha256:60c3268e8bbcbd721385d06d84684e70e2ad2ecfc1faf493e3c475789d64fa03",
++      "source_sha256": "sha256:d5ae96037e96da366f2d7e4e2a98edf4c2c3d343f311b3eaacb2e0f776327377",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -305,9 +305,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-angels-we-have-heard",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:42c880e85abd8e5355d372e1726afaa197a60912e98ff0ba1c4f67ee534cd46c",
+-        "html_text": "<b>🎵 Ангелы, к нам весть дошла</b>\n<i>Les Anges dans nos campagnes</i> · мелодия: «Gloria», аранж. Э. Ш. Барнса\n\n<b>История гимна</b>\n«Les Anges dans nos campagnes» («Ангелы на наших полях») — традиционная французская рождественская песнь с неизвестным автором; английский парафраз выполнил Джеймс Чедвик (впервые напечатан в 1860 году, в знакомой редакции — 1862). Сюжет — явление пастухам в Лк 2:8–20.\n\nСамая запоминающаяся черта мелодии «Gloria» — припев «Gloria in excelsis Deo», где первый слог «Glo-» в «Gloria» растянут на шестнадцать нот плавной мелизмы вверх и вниз. В английских сборниках та же мелодия бытует и под именем «Iris» — по ассоциации с гимном Джеймса Монтгомери «Angels from the Realms of Glory» (был напечатан в его газете «Iris» в 1816 году).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Les anges dans nos campagnes\nOnt entonné l'hymne des cieux,\nEt l'écho de nos montagnes\nRedit leur chant mélodieux:\nGloria in excelsis Deo!</i>\nАнгелы в наших полях\nЗапели гимн небес,\nИ эхо наших гор\nПовторяет их мелодичную песнь:\nСлава в вышних Богу!\n\nБуквальный перевод с французского; припев на латыни — «Gloria in excelsis Deo» (Лк 2:14 в латинской традиции).\n\n<b>Разбор слов</b>\n• <b>campagnes</b> — «Поля, сельские просторы» — песнь пастухов, а не города: действие у Вифлеемских полей (Лк 2:8).\n• <b>melisma</b> — Распев одного слога на много нот в «Gloria» — голос, который «не может остановиться» на слове «слава».\n\n📖 Лк 2:8–14, Лк 2:14",
+-        "expected_plain_text": "🎵 Ангелы, к нам весть дошла\nLes Anges dans nos campagnes · мелодия: «Gloria», аранж. Э. Ш. Барнса\n\nИстория гимна\n«Les Anges dans nos campagnes» («Ангелы на наших полях») — традиционная французская рождественская песнь с неизвестным автором; английский парафраз выполнил Джеймс Чедвик (впервые напечатан в 1860 году, в знакомой редакции — 1862). Сюжет — явление пастухам в Лк 2:8–20.\n\nСамая запоминающаяся черта мелодии «Gloria» — припев «Gloria in excelsis Deo», где первый слог «Glo-» в «Gloria» растянут на шестнадцать нот плавной мелизмы вверх и вниз. В английских сборниках та же мелодия бытует и под именем «Iris» — по ассоциации с гимном Джеймса Монтгомери «Angels from the Realms of Glory» (был напечатан в его газете «Iris» в 1816 году).\n\nБуквальный перевод (не песнопевческий)\nLes anges dans nos campagnes\nOnt entonné l'hymne des cieux,\nEt l'écho de nos montagnes\nRedit leur chant mélodieux:\nGloria in excelsis Deo!\nАнгелы в наших полях\nЗапели гимн небес,\nИ эхо наших гор\nПовторяет их мелодичную песнь:\nСлава в вышних Богу!\n\nБуквальный перевод с французского; припев на латыни — «Gloria in excelsis Deo» (Лк 2:14 в латинской традиции).\n\nРазбор слов\n• campagnes — «Поля, сельские просторы» — песнь пастухов, а не города: действие у Вифлеемских полей (Лк 2:8).\n• melisma — Распев одного слога на много нот в «Gloria» — голос, который «не может остановиться» на слове «слава».\n\n📖 Лк 2:8–14, Лк 2:14",
++        "provider_payload_sha256": "sha256:722c2f7a37b5939e14786bae3abd665f52131e48342b2b697ce73ef4cf3ea142",
++        "html_text": "<b>🎵 Ангелы, к нам весть дошла</b>\n<i>Les Anges dans nos campagnes</i> · мелодия: «Gloria», аранж. Э. Ш. Барнса\n\n<b>История гимна</b>\n«Les Anges dans nos campagnes» («Ангелы на наших полях») — традиционная французская рождественская песнь с неустановленным автором (печатная редакция — Париж, 1842, «Choix de cantiques»; старший слой, по вторичным данным, — «Noël du Gloria in Excelsis» аббата Роша, 1805); английский парафраз выполнил Джеймс Чедвик (впервые напечатан в 1860 году, в знакомой редакции — 1862). Сюжет — явление пастухам в Лк 2:8–20.\n\nСамая запоминающаяся черта мелодии «Gloria» — припев «Gloria in excelsis Deo», где первый слог «Glo-» в «Gloria» растянут на множество нот плавной мелизмы вверх и вниз (по распространённому описанию — на шестнадцать). В английских сборниках та же мелодия бытует и под именем «Iris» — по ассоциации с гимном Джеймса Монтгомери «Angels from the Realms of Glory» (был напечатан в его газете «Iris» в 1816 году).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Les anges dans nos campagnes\nOnt entonné l'hymne des cieux,\nEt l'écho de nos montagnes\nRedit ce chant mélodieux:\nGloria in excelsis Deo!</i>\nАнгелы в наших полях\nЗапели гимн небес,\nИ эхо наших гор\nПовторяет этот мелодичный напев:\nСлава в вышних Богу!\n\nБуквальный перевод с французского; припев на латыни — «Gloria in excelsis Deo» (Лк 2:14 в латинской традиции).\n\n<b>Разбор слов</b>\n• <b>campagnes</b> — «Поля, сельские просторы» — песнь пастухов, а не города: действие у Вифлеемских полей (Лк 2:8).\n• <b>melisma</b> — Распев одного слога на много нот в «Gloria» — голос, который «не может остановиться» на слове «слава».\n\n📖 Лк 2:8–14, Лк 2:14",
++        "expected_plain_text": "🎵 Ангелы, к нам весть дошла\nLes Anges dans nos campagnes · мелодия: «Gloria», аранж. Э. Ш. Барнса\n\nИстория гимна\n«Les Anges dans nos campagnes» («Ангелы на наших полях») — традиционная французская рождественская песнь с неустановленным автором (печатная редакция — Париж, 1842, «Choix de cantiques»; старший слой, по вторичным данным, — «Noël du Gloria in Excelsis» аббата Роша, 1805); английский парафраз выполнил Джеймс Чедвик (впервые напечатан в 1860 году, в знакомой редакции — 1862). Сюжет — явление пастухам в Лк 2:8–20.\n\nСамая запоминающаяся черта мелодии «Gloria» — припев «Gloria in excelsis Deo», где первый слог «Glo-» в «Gloria» растянут на множество нот плавной мелизмы вверх и вниз (по распространённому описанию — на шестнадцать). В английских сборниках та же мелодия бытует и под именем «Iris» — по ассоциации с гимном Джеймса Монтгомери «Angels from the Realms of Glory» (был напечатан в его газете «Iris» в 1816 году).\n\nБуквальный перевод (не песнопевческий)\nLes anges dans nos campagnes\nOnt entonné l'hymne des cieux,\nEt l'écho de nos montagnes\nRedit ce chant mélodieux:\nGloria in excelsis Deo!\nАнгелы в наших полях\nЗапели гимн небес,\nИ эхо наших гор\nПовторяет этот мелодичный напев:\nСлава в вышних Богу!\n\nБуквальный перевод с французского; припев на латыни — «Gloria in excelsis Deo» (Лк 2:14 в латинской традиции).\n\nРазбор слов\n• campagnes — «Поля, сельские просторы» — песнь пастухов, а не города: действие у Вифлеемских полей (Лк 2:8).\n• melisma — Распев одного слога на много нот в «Gloria» — голос, который «не может остановиться» на слове «слава».\n\n📖 Лк 2:8–14, Лк 2:14",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -329,31 +329,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 748,
++            "offset": 940,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 787,
+-            "length": 138,
++            "offset": 979,
++            "length": 136,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1147,
++            "offset": 1339,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1161,
++            "offset": 1353,
+             "length": 9,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1271,
++            "offset": 1463,
+             "length": 7,
+             "url": null
+           }
+@@ -366,7 +366,7 @@
+       "sequence": 6,
+       "publication_id": "hymnsforgod-joy-to-the-world",
+       "scheduled_at": "2027-01-02T19:30:00+03:00",
+-      "source_sha256": "sha256:2f6613a98aff3434dbda561d847f8ce54eb9442d4d97cbcf9c36fc9f3f7e0fef",
++      "source_sha256": "sha256:15fe05c12f732dcbdff3faef1d26d04d02f1f9df233589925190ab3c41ac68a3",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -374,9 +374,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-joy-to-the-world",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:2815314c562b80e959d35a91c4bd64e0068efaa631526b8c10b304b0a4643f77",
+-        "html_text": "<b>🎵 Радуйся, мир!</b>\n<i>Joy to the World</i> · мелодия: «Antioch» (ранняя форма — «Comfort», 1832/33; аранж. Лоуэлла Мейсона, 1836/1848)\n\n<b>История гимна</b>\nАйзек Уоттс написал гимн в 1719 году («Пришествие и Царство Мессии») в книге «Псалмы Давида, подражаемые языком Нового Завета». Этот текст — вторая часть парафраза Псалма 97 (в английской нумерации — 98), озаглавленная «Пришествие и Царство Мессии»; Уоттс читал псалмы как пророчества о приближении Христа и Его царстве. Третий куплет при этом отсылает не к псалму, а к Быт 3:17–19 — проклятию земли.\n\nМелодия «Antioch» появилась раньше Мейсона: её ранняя форма «Comfort» печаталась уже в 1832/33 годах; Лоуэлл Мейсон адаптировал её и первым соединил с словами Уоттса в 1836 году («arranged from Handel» — «в аранжировке Генделя»), а в современном виде она закрепилась в его издании 1848 года. У Генделя такой мелодии не находится — атрибуция считается случайным сходством с «Мессией». С XX века «Joy to the World» — самый публикуемый рождественский гимн Северной Америки: по подсчёту Dictionary of North American Hymnology к декабрю 2009 года он вошёл в 1387 североамериканских сборников.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Joy to the world; the Lord is come!\nLet Earth receive her King;\nLet every heart prepare Him room,\nAnd heaven and nature sing.\nNo more let sins and sorrows grow,\nNor thorns infest the ground;\nHe comes to make His blessings flow\nFar as the curse is found.</i>\nРадость миру: Господь пришёл!\nПусть земля примет своего Царя;\nПусть каждое сердце приготовит Ему место,\nИ небо, и природа поют.\nБольше не дадим грехам и скорбям расти,\nИ терниям завладевать землёй;\nОн приходит, чтобы поток благословений его\nТек далеко, как простирается проклятие.\n\nБуквальный перевод с английского: «prepare Him room» — «приготовьте Ему место» (отсылка к тому, что в Вифлееме места не нашлось, Лк 2:7); «far as the curse is found» — мера благословения измерена мерой проклятия.\n\n<b>Разбор слов</b>\n• <b>nature</b> — «Природа» в гимне поёт вместе с небом: Уоттс читает Пс 97 как радость всего творения (ср. Рим 8:19–22).\n• <b>thorns</b> — Тернии третьего куплета — из Быт 3:18: благословение Христа дотягивается ровно до границы проклятия.\n\n📖 Пс 97, Быт 3:17–19",
+-        "expected_plain_text": "🎵 Радуйся, мир!\nJoy to the World · мелодия: «Antioch» (ранняя форма — «Comfort», 1832/33; аранж. Лоуэлла Мейсона, 1836/1848)\n\nИстория гимна\nАйзек Уоттс написал гимн в 1719 году («Пришествие и Царство Мессии») в книге «Псалмы Давида, подражаемые языком Нового Завета». Этот текст — вторая часть парафраза Псалма 97 (в английской нумерации — 98), озаглавленная «Пришествие и Царство Мессии»; Уоттс читал псалмы как пророчества о приближении Христа и Его царстве. Третий куплет при этом отсылает не к псалму, а к Быт 3:17–19 — проклятию земли.\n\nМелодия «Antioch» появилась раньше Мейсона: её ранняя форма «Comfort» печаталась уже в 1832/33 годах; Лоуэлл Мейсон адаптировал её и первым соединил с словами Уоттса в 1836 году («arranged from Handel» — «в аранжировке Генделя»), а в современном виде она закрепилась в его издании 1848 года. У Генделя такой мелодии не находится — атрибуция считается случайным сходством с «Мессией». С XX века «Joy to the World» — самый публикуемый рождественский гимн Северной Америки: по подсчёту Dictionary of North American Hymnology к декабрю 2009 года он вошёл в 1387 североамериканских сборников.\n\nБуквальный перевод (не песнопевческий)\nJoy to the world; the Lord is come!\nLet Earth receive her King;\nLet every heart prepare Him room,\nAnd heaven and nature sing.\nNo more let sins and sorrows grow,\nNor thorns infest the ground;\nHe comes to make His blessings flow\nFar as the curse is found.\nРадость миру: Господь пришёл!\nПусть земля примет своего Царя;\nПусть каждое сердце приготовит Ему место,\nИ небо, и природа поют.\nБольше не дадим грехам и скорбям расти,\nИ терниям завладевать землёй;\nОн приходит, чтобы поток благословений его\nТек далеко, как простирается проклятие.\n\nБуквальный перевод с английского: «prepare Him room» — «приготовьте Ему место» (отсылка к тому, что в Вифлееме места не нашлось, Лк 2:7); «far as the curse is found» — мера благословения измерена мерой проклятия.\n\nРазбор слов\n• nature — «Природа» в гимне поёт вместе с небом: Уоттс читает Пс 97 как радость всего творения (ср. Рим 8:19–22).\n• thorns — Тернии третьего куплета — из Быт 3:18: благословение Христа дотягивается ровно до границы проклятия.\n\n📖 Пс 97, Быт 3:17–19",
++        "provider_payload_sha256": "sha256:57c7527d798e135bf17b8bda33664140141595de02e69151511cd579f25e7d04",
++        "html_text": "<b>🎵 Радуйся, мир!</b>\n<i>Joy to the World</i> · мелодия: «Antioch» (ранняя форма — «Comfort», 1832/33; аранж. Лоуэлла Мейсона, 1836/1848)\n\n<b>История гимна</b>\nАйзек Уоттс написал гимн в 1719 году («Пришествие и Царство Мессии») в книге «Псалмы Давида, подражаемые языком Нового Завета». Этот текст — вторая часть парафраза Псалма 97 (в английской нумерации — 98), озаглавленная «Пришествие и Царство Мессии»; Уоттс читал псалмы как пророчества о приближении Христа и Его царстве. Третий куплет при этом отсылает не к псалму, а к Быт 3:17–19 — проклятию земли.\n\nМелодия «Antioch» появилась раньше Мейсона: её ранняя форма «Comfort» печаталась уже в 1832/33 годах; Лоуэлл Мейсон адаптировал её и первым соединил с словами Уоттса в 1836 году («arranged from Handel» — «в аранжировке Генделя»), а в современном виде она закрепилась в его издании 1848 года. У Генделя такой мелодии не находится — атрибуция считается случайным сходством с «Мессией». С XX века «Joy to the World» — самый публикуемый рождественский гимн Северной Америки: по данным Dictionary of North American Hymnology он вошёл в 1387 североамериканских сборников — цифра известна по пересказам, сводка не сверена.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Joy to the world; the Lord is come!\nLet Earth receive her King;\nLet every heart prepare Him room,\nAnd heaven and nature sing.\nNo more let sins and sorrows grow,\nNor thorns infest the ground;\nHe comes to make His blessings flow\nFar as the curse is found.</i>\nРадость миру: Господь пришёл!\nПусть земля примет своего Царя;\nПусть каждое сердце приготовит Ему место,\nИ небо, и природа поют.\nБольше не дадим грехам и скорбям расти,\nИ терниям завладевать землёй;\nОн приходит, чтобы поток Его благословений\nТёк далеко, как простирается проклятие.\n\nБуквальный перевод с английского: «prepare Him room» — «приготовьте Ему место»: речь о сердце, а не о постоялом дворе — рождественской сцены с яслями в гимне нет, строка держится на Пс 98; «far as the curse is found» — мера благословения измерена мерой проклятия.\n\n<b>Разбор слов</b>\n• <b>nature</b> — «Природа» в гимне поёт вместе с небом: Уоттс читает Пс 97 как радость всего творения (ср. Рим 8:19–22).\n• <b>thorns</b> — Тернии третьего куплета — из Быт 3:18: благословение Христа дотягивается ровно до границы проклятия.\n\n📖 Пс 97, Быт 3:17–19",
++        "expected_plain_text": "🎵 Радуйся, мир!\nJoy to the World · мелодия: «Antioch» (ранняя форма — «Comfort», 1832/33; аранж. Лоуэлла Мейсона, 1836/1848)\n\nИстория гимна\nАйзек Уоттс написал гимн в 1719 году («Пришествие и Царство Мессии») в книге «Псалмы Давида, подражаемые языком Нового Завета». Этот текст — вторая часть парафраза Псалма 97 (в английской нумерации — 98), озаглавленная «Пришествие и Царство Мессии»; Уоттс читал псалмы как пророчества о приближении Христа и Его царстве. Третий куплет при этом отсылает не к псалму, а к Быт 3:17–19 — проклятию земли.\n\nМелодия «Antioch» появилась раньше Мейсона: её ранняя форма «Comfort» печаталась уже в 1832/33 годах; Лоуэлл Мейсон адаптировал её и первым соединил с словами Уоттса в 1836 году («arranged from Handel» — «в аранжировке Генделя»), а в современном виде она закрепилась в его издании 1848 года. У Генделя такой мелодии не находится — атрибуция считается случайным сходством с «Мессией». С XX века «Joy to the World» — самый публикуемый рождественский гимн Северной Америки: по данным Dictionary of North American Hymnology он вошёл в 1387 североамериканских сборников — цифра известна по пересказам, сводка не сверена.\n\nБуквальный перевод (не песнопевческий)\nJoy to the world; the Lord is come!\nLet Earth receive her King;\nLet every heart prepare Him room,\nAnd heaven and nature sing.\nNo more let sins and sorrows grow,\nNor thorns infest the ground;\nHe comes to make His blessings flow\nFar as the curse is found.\nРадость миру: Господь пришёл!\nПусть земля примет своего Царя;\nПусть каждое сердце приготовит Ему место,\nИ небо, и природа поют.\nБольше не дадим грехам и скорбям расти,\nИ терниям завладевать землёй;\nОн приходит, чтобы поток Его благословений\nТёк далеко, как простирается проклятие.\n\nБуквальный перевод с английского: «prepare Him room» — «приготовьте Ему место»: речь о сердце, а не о постоялом дворе — рождественской сцены с яслями в гимне нет, строка держится на Пс 98; «far as the curse is found» — мера благословения измерена мерой проклятия.\n\nРазбор слов\n• nature — «Природа» в гимне поёт вместе с небом: Уоттс читает Пс 97 как радость всего творения (ср. Рим 8:19–22).\n• thorns — Тернии третьего куплета — из Быт 3:18: благословение Христа дотягивается ровно до границы проклятия.\n\n📖 Пс 97, Быт 3:17–19",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -398,31 +398,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 1132,
++            "offset": 1160,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 1171,
++            "offset": 1199,
+             "length": 253,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1921,
++            "offset": 2000,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1935,
++            "offset": 2014,
+             "length": 6,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 2050,
++            "offset": 2129,
+             "length": 6,
+             "url": null
+           }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-redated/manifest.json b/content/telegram/hymnsforgod/cycle-2027-01-redated/manifest.json
+index 1f0a2ec..5fdda58 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-redated/manifest.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-redated/manifest.json
+@@ -12,32 +12,32 @@
+     {
+       "publication_id": "hymnsforgod-silent-night-1818",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json",
+-      "sha256": "sha256:cf5f9a154dd902e57556a7049a763f283f20d2fe4ce6b44f8100d67f722936a1"
++      "sha256": "sha256:882b5ae72e5e0f8532f5667cc0ed384737ae53926118e291103e26a90297ea24"
+     },
+     {
+       "publication_id": "hymnsforgod-adeste-fideles",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-adeste-fideles.json",
+-      "sha256": "sha256:9434324ddfd81edad0f5678a574a7c7aac3db7844d1cc2bf79b7b7676b390965"
++      "sha256": "sha256:dab64eebe98a545ad01c8dc1ef4009d90ee33b9a55d6170e9de2c7cbf6c0e2e2"
+     },
+     {
+       "publication_id": "hymnsforgod-hark-herald-angels",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-hark-herald-angels.json",
+-      "sha256": "sha256:734c5b652c55c5248f967760fed8ba3acf11c6ac9dc4b7c5d879bdb43d744fe5"
++      "sha256": "sha256:3f9e67d1cbf12b0c624f0b52eb5b26c5b5b09b22c8bfc75654f548edee2f6524"
+     },
+     {
+       "publication_id": "hymnsforgod-o-little-town",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-o-little-town.json",
+-      "sha256": "sha256:161925f3a1b7ca9ef1c9c6014a2883da74785760189fe78da719ef9eeb4fc2c8"
++      "sha256": "sha256:4aa86088b7ce44493eb5c8884975d0bf9508bb7bb55119f5827a007192da3539"
+     },
+     {
+       "publication_id": "hymnsforgod-angels-we-have-heard",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-angels-we-have-heard.json",
+-      "sha256": "sha256:60c3268e8bbcbd721385d06d84684e70e2ad2ecfc1faf493e3c475789d64fa03"
++      "sha256": "sha256:d5ae96037e96da366f2d7e4e2a98edf4c2c3d343f311b3eaacb2e0f776327377"
+     },
+     {
+       "publication_id": "hymnsforgod-joy-to-the-world",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-joy-to-the-world.json",
+-      "sha256": "sha256:2f6613a98aff3434dbda561d847f8ce54eb9442d4d97cbcf9c36fc9f3f7e0fef"
++      "sha256": "sha256:15fe05c12f732dcbdff3faef1d26d04d02f1f9df233589925190ab3c41ac68a3"
+     }
+   ],
+   "big_articles": [
+@@ -53,11 +53,11 @@
+   ],
+   "release": {
+     "path": "content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json",
+-    "digest": "sha256:08307a7517bad86390724362dee796483712245cb0fd87e9cf5946b369dcd038",
+-    "candidate_digest": "sha256:ff4aebe9d5556d40a4d738deae96c6ad23317ab7775c40e157ceb530973bf33d",
++    "digest": "sha256:584df8e1d6a5e71d249b06a4c371b398371125b0ca7dd90bc36475bfdfcf2594",
++    "candidate_digest": "sha256:7a9fac4e824582c720ca1c8528ef2065b971742da45df6bd38b83f84a968dffd",
+     "poster_workflow": ".github/workflows/hymnsforgod-scheduled-poster.yml",
+     "first_publication_id": "hymnsforgod-silent-night-1818",
+     "first_slot_msk": "2026-12-28T19:30:00+03:00",
+-    "note": "Authorized by the agent under MAX SOLO; first send is the manual canary, then scheduled lane. Re-dated 2026-12-27: original 2027-01-07 first slot made the canary window unreachable (window opens at slot start); slots are daily 19:30 MSK from 2026-12-27. The pre-redate cycle directory (cycle-2027-01-christmas) holds an uninitialized ledger that never dispatched; this redated directory is the live one. Fact-corrected and re-authorized 2026-12-27 after the external audit corrections report; fresh ledger initialization required for this corrected release. Re-dated +1 day on 2026-12-27 evening: the 2026-12-27 first slot crossed its 360-minute freshness deadline (22:30Z) while merge/CI completed, so all six slots shifted to 2026-12-28..2027-01-02 to preserve every post; the pre-correction and 2026-12-27 digests must not be dispatched; fresh ledger required for this digest. Protected-state ledger for this digest lives under cycle-2027-01-redated-v2/; the earlier redated state dir holds the superseded-digest ledger and never dispatched."
++    "note": "Authorized by the agent under MAX SOLO; first send is the manual canary, then scheduled lane. Re-dated 2026-12-27: original 2027-01-07 first slot made the canary window unreachable (window opens at slot start); slots are daily 19:30 MSK from 2026-12-27. The pre-redate cycle directory (cycle-2027-01-christmas) holds an uninitialized ledger that never dispatched; this redated directory is the live one. Fact-corrected and re-authorized 2026-12-27 after the external audit corrections report; fresh ledger initialization required for this corrected release. Re-dated +1 day on 2026-12-27 evening: the 2026-12-27 first slot crossed its 360-minute freshness deadline (22:30Z) while merge/CI completed, so all six slots shifted to 2026-12-28..2027-01-02 to preserve every post; the pre-correction and 2026-12-27 digests must not be dispatched; fresh ledger required for this digest. Protected-state ledger for this digest lives under cycle-2027-01-redated-v2/; the earlier redated state dir holds the superseded-digest ledger and never dispatched. Re-sealed 2026-12-28 after the CRIT-004 red-team review of the cycle (Research PR #705, SUNY_HYMNS dossier §4.1–§4.16): 21 text corrections across the six posts + 4 in the big article; release rebuilt with scripts/rebuild_hymnsforgod_cycle_release.py, which reproduces the previous seal byte for byte (--verify). The superseded digest sha256:08307a7517bad86390724362dee796483712245cb0fd87e9cf5946b369dcd038 must not be dispatched; a fresh ledger is required for the new digest. Freshness: the poster refuses a slot whose authorization is older than 360 minutes, so re-authorize (or re-date) before the first dispatch if this merges early."
+   }
+ }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json b/content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+index cd0cb82..1c06ed3 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+@@ -12,16 +12,16 @@
+   "bot_id": 8716602202,
+   "bot_username": "preaching_mp3_bot",
+   "release_authorized": true,
+-  "reviewed_candidate_sha256": "sha256:ff4aebe9d5556d40a4d738deae96c6ad23317ab7775c40e157ceb530973bf33d",
++  "reviewed_candidate_sha256": "sha256:7a9fac4e824582c720ca1c8528ef2065b971742da45df6bd38b83f84a968dffd",
+   "reviewed_publication_id": null,
+-  "reviewed_by": "arena-agent-full-key-20261227",
+-  "reviewed_at": "2026-12-27T22:33:39.065351Z",
++  "reviewed_by": "arena-agent-crit004-corrections-20261227",
++  "reviewed_at": "2026-12-28T01:04:47.176517Z",
+   "items": [
+     {
+       "sequence": 1,
+       "publication_id": "hymnsforgod-silent-night-1818",
+       "scheduled_at": "2026-12-28T19:30:00+03:00",
+-      "source_sha256": "sha256:cf5f9a154dd902e57556a7049a763f283f20d2fe4ce6b44f8100d67f722936a1",
++      "source_sha256": "sha256:882b5ae72e5e0f8532f5667cc0ed384737ae53926118e291103e26a90297ea24",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -29,9 +29,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-silent-night-1818",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:ad2356532bc11820c5d736c83dc95a50163aabd155fc04aaf7b88e2757691229",
+-        "html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. Впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара.\n\nВ печать песнь вышла около 1833 года в сборнике тирольских песен — без имён авторов; позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей обычно понимают как Марию и Иосифа, хотя слово допускает и чтение «Мария с Младенцем» (ср. Лк 2:7).\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» Младенца — покой, который принесён людям, а не только тишина вокруг яслей.\n\n📖 Лк 2:7, Лк 2:8–14",
+-        "expected_plain_text": "🎵 Тихая ночь\nStille Nacht, heilige Nacht · мелодия: Ф. Грубер, 1818\n\nИстория гимна\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. Впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара.\n\nВ печать песнь вышла около 1833 года в сборнике тирольских песен — без имён авторов; позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\nБуквальный перевод (не песнопевческий)\nStille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей обычно понимают как Марию и Иосифа, хотя слово допускает и чтение «Мария с Младенцем» (ср. Лк 2:7).\n\nРазбор слов\n• Stille Nacht — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• himmlischer Ruh — «небесный покой» Младенца — покой, который принесён людям, а не только тишина вокруг яслей.\n\n📖 Лк 2:7, Лк 2:8–14",
++        "provider_payload_sha256": "sha256:ea024008b122a6ffd97a324116f23b22543503d63548c744e228342dd6870c1e",
++        "html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. Впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; сама песнь написана для двух солистов и хора с гитарой — так и заказ 1854 года, и утраченная Urschrift 1818-го.\n\nВ печать песнь вышла в 1832 году в Лейпциге: издатель A. R. Friese напечатал её в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
++        "expected_plain_text": "🎵 Тихая ночь\nStille Nacht, heilige Nacht · мелодия: Ф. Грубер, 1818\n\nИстория гимна\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. Впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; сама песнь написана для двух солистов и хора с гитарой — так и заказ 1854 года, и утраченная Urschrift 1818-го.\n\nВ печать песнь вышла в 1832 году в Лейпциге: издатель A. R. Friese напечатал её в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\nБуквальный перевод (не песнопевческий)\nStille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\nРазбор слов\n• Stille Nacht — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• himmlischer Ruh — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -53,31 +53,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 751,
++            "offset": 950,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 790,
++            "offset": 989,
+             "length": 177,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1348,
++            "offset": 1667,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1362,
++            "offset": 1681,
+             "length": 12,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1498,
++            "offset": 1817,
+             "length": 15,
+             "url": null
+           }
+@@ -90,7 +90,7 @@
+       "sequence": 2,
+       "publication_id": "hymnsforgod-adeste-fideles",
+       "scheduled_at": "2026-12-29T19:30:00+03:00",
+-      "source_sha256": "sha256:9434324ddfd81edad0f5678a574a7c7aac3db7844d1cc2bf79b7b7676b390965",
++      "source_sha256": "sha256:dab64eebe98a545ad01c8dc1ef4009d90ee33b9a55d6170e9de2c7cbf6c0e2e2",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -98,9 +98,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-adeste-fideles",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:003438e9c25886e07010a185ca575a78c5a8e407dfb306bb3e41a6bf9984d2d9",
+-        "html_text": "<b>🎵 Придите, верные</b>\n<i>Adeste Fideles</i> · мелодия: приписывается Дж. Ф. Уэйду\n\n<b>История гимна</b>\nЛатинский гимн сохранился в рукописях английского католика Джона Фрэнсиса Уэйда 1740-х — 1751 годов (одна из них хранится в колледже Стонихёрст в Ланкашире); текст при Уэйде был напечатан в «Evening Office» (1760), а ноты с латинским текстом впервые опубликовал Сэмюэл Веббе (1782). Авторство в разное время приписывали разным лицам — от Бонавентуры XIII века до португальского короля Иоанна IV и цистерцианских монахов. Уэйда обычно называют автором текста и музыки, хотя строго доказана прежде всего его роль переписчика самых ранних копий.\n\nАнглийский перевод священника Фредерика Оукли был написан около 1841 года (первая известная публикация — 1846); современное начало «O Come, All Ye Faithful» ввёл Фрэнсис Мюррей в 1852 году, а форму, разошедшуюся по англоязычному миру, закрепил сборник «Hymns Ancient & Modern» (1861).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Adeste fideles, laeti triumphantes,\nVenite, venite in Bethlehem.\nNatum videte Regem angelorum:\nVenite adoremus Dominum.</i>\nПридите, верные, радостно торжествующие,\nИдите, идите в Вифлеем.\nУзрите рождённого Царя ангелов:\nПридите, поклонимся Господу.\n\nБуквальный перевод с латыни: «fideles» — верные, верующие; «adoremus» — поклонимся в обожании (ср. Мф 2:11, где волхвы «падши поклонились Ему»).\n\n<b>Разбор слов</b>\n• <b>Natum videte</b> — «Узрите рождённого» — призыв не просто идти смотреть, а увидеть в Младенце Царя ангелов.\n• <b>Bethlehem</b> — Город назван прямо: движение гимна — от хора верных к яслям, как пастухи в Лк 2:15: «пойдём в Вифлеем и посмотрим». \n\n📖 Лк 2:15, Мф 2:11",
+-        "expected_plain_text": "🎵 Придите, верные\nAdeste Fideles · мелодия: приписывается Дж. Ф. Уэйду\n\nИстория гимна\nЛатинский гимн сохранился в рукописях английского католика Джона Фрэнсиса Уэйда 1740-х — 1751 годов (одна из них хранится в колледже Стонихёрст в Ланкашире); текст при Уэйде был напечатан в «Evening Office» (1760), а ноты с латинским текстом впервые опубликовал Сэмюэл Веббе (1782). Авторство в разное время приписывали разным лицам — от Бонавентуры XIII века до португальского короля Иоанна IV и цистерцианских монахов. Уэйда обычно называют автором текста и музыки, хотя строго доказана прежде всего его роль переписчика самых ранних копий.\n\nАнглийский перевод священника Фредерика Оукли был написан около 1841 года (первая известная публикация — 1846); современное начало «O Come, All Ye Faithful» ввёл Фрэнсис Мюррей в 1852 году, а форму, разошедшуюся по англоязычному миру, закрепил сборник «Hymns Ancient & Modern» (1861).\n\nБуквальный перевод (не песнопевческий)\nAdeste fideles, laeti triumphantes,\nVenite, venite in Bethlehem.\nNatum videte Regem angelorum:\nVenite adoremus Dominum.\nПридите, верные, радостно торжествующие,\nИдите, идите в Вифлеем.\nУзрите рождённого Царя ангелов:\nПридите, поклонимся Господу.\n\nБуквальный перевод с латыни: «fideles» — верные, верующие; «adoremus» — поклонимся в обожании (ср. Мф 2:11, где волхвы «падши поклонились Ему»).\n\nРазбор слов\n• Natum videte — «Узрите рождённого» — призыв не просто идти смотреть, а увидеть в Младенце Царя ангелов.\n• Bethlehem — Город назван прямо: движение гимна — от хора верных к яслям, как пастухи в Лк 2:15: «пойдём в Вифлеем и посмотрим». \n\n📖 Лк 2:15, Мф 2:11",
++        "provider_payload_sha256": "sha256:f371328e107f9269e08d7bff358df87de1f0713a020dda8e05ee364aea1ac88c",
++        "html_text": "<b>🎵 Придите, верные</b>\n<i>Adeste Fideles</i> · мелодия: приписывается Дж. Ф. Уэйду\n\n<b>История гимна</b>\nЛатинский гимн сохранился в рукописях английского католика Джона Фрэнсиса Уэйда 1740-х — 1751 годов (одна из них хранится в колледже Стонихёрст в Ланкашире); текст при Уэйде был напечатан в «Evening Office» (1760), а ноты напечатал Сэмюэл Веббе: мелодия со строфой появилась в проспекте «The Laity's Directory» с датой 15 ноября 1780 года, полный текст — в его сборнике 1782 года. Авторство в разное время приписывали разным лицам — от Бонавентуры XIII века до португальского короля Иоанна IV и цистерцианских монахов. Уэйда обычно называют автором текста и музыки, хотя документально надёжнее всего засвидетельствована его роль переписчика самых ранних копий.\n\nАнглийский перевод священника Фредерика Оукли был написан около 1841 года (первая известная публикация — 1846); современное начало «O Come, All Ye Faithful» ввёл Фрэнсис Мюррей в 1852 году, а форму, разошедшуюся по англоязычному миру, закрепил сборник «Hymns Ancient & Modern» (1861).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Adeste fideles, laeti triumphantes,\nVenite, venite in Bethlehem.\nNatum videte Regem angelorum:\nVenite adoremus Dominum.</i>\nПридите, верные, радостно торжествующие,\nИдите, идите в Вифлеем.\nУзрите рождённого Царя ангелов:\nПридите, поклонимся Господу.\n\nБуквальный перевод с латыни: «fideles» — верные, верующие; «adeste» — предстаньте, приступите (не то же, что «venite» — придите: в ранних рукописях стоит «venite adorate»); «adoremus» — поклонимся, воздадим поклонение (ср. Мф 2:11, где волхвы «падши поклонились Ему»).\n\n<b>Разбор слов</b>\n• <b>Natum videte</b> — «Узрите рождённого» — призыв не просто идти смотреть, а увидеть в Младенце Царя ангелов.\n• <b>Bethlehem</b> — Город назван прямо: движение гимна — от хора верных к яслям, как пастухи в Лк 2:15: «пойдём в Вифлеем и посмотрим». \n\n📖 Лк 2:15, Мф 2:11",
++        "expected_plain_text": "🎵 Придите, верные\nAdeste Fideles · мелодия: приписывается Дж. Ф. Уэйду\n\nИстория гимна\nЛатинский гимн сохранился в рукописях английского католика Джона Фрэнсиса Уэйда 1740-х — 1751 годов (одна из них хранится в колледже Стонихёрст в Ланкашире); текст при Уэйде был напечатан в «Evening Office» (1760), а ноты напечатал Сэмюэл Веббе: мелодия со строфой появилась в проспекте «The Laity's Directory» с датой 15 ноября 1780 года, полный текст — в его сборнике 1782 года. Авторство в разное время приписывали разным лицам — от Бонавентуры XIII века до португальского короля Иоанна IV и цистерцианских монахов. Уэйда обычно называют автором текста и музыки, хотя документально надёжнее всего засвидетельствована его роль переписчика самых ранних копий.\n\nАнглийский перевод священника Фредерика Оукли был написан около 1841 года (первая известная публикация — 1846); современное начало «O Come, All Ye Faithful» ввёл Фрэнсис Мюррей в 1852 году, а форму, разошедшуюся по англоязычному миру, закрепил сборник «Hymns Ancient & Modern» (1861).\n\nБуквальный перевод (не песнопевческий)\nAdeste fideles, laeti triumphantes,\nVenite, venite in Bethlehem.\nNatum videte Regem angelorum:\nVenite adoremus Dominum.\nПридите, верные, радостно торжествующие,\nИдите, идите в Вифлеем.\nУзрите рождённого Царя ангелов:\nПридите, поклонимся Господу.\n\nБуквальный перевод с латыни: «fideles» — верные, верующие; «adeste» — предстаньте, приступите (не то же, что «venite» — придите: в ранних рукописях стоит «venite adorate»); «adoremus» — поклонимся, воздадим поклонение (ср. Мф 2:11, где волхвы «падши поклонились Ему»).\n\nРазбор слов\n• Natum videte — «Узрите рождённого» — призыв не просто идти смотреть, а увидеть в Младенце Царя ангелов.\n• Bethlehem — Город назван прямо: движение гимна — от хора верных к яслям, как пастухи в Лк 2:15: «пойдём в Вифлеем и посмотрим». \n\n📖 Лк 2:15, Мф 2:11",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -122,31 +122,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 917,
++            "offset": 1035,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 956,
++            "offset": 1074,
+             "length": 119,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1349,
++            "offset": 1591,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1363,
++            "offset": 1605,
+             "length": 12,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1469,
++            "offset": 1711,
+             "length": 9,
+             "url": null
+           }
+@@ -159,7 +159,7 @@
+       "sequence": 3,
+       "publication_id": "hymnsforgod-hark-herald-angels",
+       "scheduled_at": "2026-12-30T19:30:00+03:00",
+-      "source_sha256": "sha256:734c5b652c55c5248f967760fed8ba3acf11c6ac9dc4b7c5d879bdb43d744fe5",
++      "source_sha256": "sha256:3f9e67d1cbf12b0c624f0b52eb5b26c5b5b09b22c8bfc75654f548edee2f6524",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -167,9 +167,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-hark-herald-angels",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:3ea43d2d1c1aaf38f5915e7533b8424d0ea57f7b2b6fbb5aa173f1e85fa23f3a",
+-        "html_text": "<b>🎵 Слушайте! Ангелы вещают</b>\n<i>Hark! The Herald Angels Sing</i> · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\n<b>История гимна</b>\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке он оказался в так называемой «великой четвёрке» англиканских гимнов (по опросу Джеймса Кинга 1885 года она была в 51 из 52 сборников).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Hark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!</i>\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского: «herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\n<b>Разбор слов</b>\n• <b>reconciled</b> — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• <b>welkin</b> — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
+-        "expected_plain_text": "🎵 Слушайте! Ангелы вещают\nHark! The Herald Angels Sing · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\nИстория гимна\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке он оказался в так называемой «великой четвёрке» англиканских гимнов (по опросу Джеймса Кинга 1885 года она была в 51 из 52 сборников).\n\nБуквальный перевод (не песнопевческий)\nHark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского: «herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\nРазбор слов\n• reconciled — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• welkin — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
++        "provider_payload_sha256": "sha256:f7009823958105e921231b4cf8378d0b90326a2503eab747382125acca7c427d",
++        "html_text": "<b>🎵 Слушайте! Ангелы вещают</b>\n<i>Hark! The Herald Angels Sing</i> · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\n<b>История гимна</b>\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты; правки есть и во второй строфе (строки 3–4), и в девятой (строка 4), так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Hark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!</i>\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\n<b>Разбор слов</b>\n• <b>reconciled</b> — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• <b>welkin</b> — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
++        "expected_plain_text": "🎵 Слушайте! Ангелы вещают\nHark! The Herald Angels Sing · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\nИстория гимна\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты; правки есть и во второй строфе (строки 3–4), и в девятой (строка 4), так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\nБуквальный перевод (не песнопевческий)\nHark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\nРазбор слов\n• reconciled — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• welkin — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -191,31 +191,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 964,
++            "offset": 1199,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 1003,
++            "offset": 1238,
+             "length": 117,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1372,
++            "offset": 1758,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1386,
++            "offset": 1772,
+             "length": 10,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1536,
++            "offset": 1922,
+             "length": 6,
+             "url": null
+           }
+@@ -228,7 +228,7 @@
+       "sequence": 4,
+       "publication_id": "hymnsforgod-o-little-town",
+       "scheduled_at": "2026-12-31T19:30:00+03:00",
+-      "source_sha256": "sha256:161925f3a1b7ca9ef1c9c6014a2883da74785760189fe78da719ef9eeb4fc2c8",
++      "source_sha256": "sha256:4aa86088b7ce44493eb5c8884975d0bf9508bb7bb55119f5827a007192da3539",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -236,9 +236,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-o-little-town",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:81b7c519e61d34227d5970021f018af214408a2fd3d28bfada015977c27bd551",
+-        "html_text": "<b>🎵 О малый град Вифлеем</b>\n<i>O Little Town of Bethlehem</i> · мелодия: «St. Louis» Л. Реднера; в Британии — «Forest Green» (В. Уильямс)\n\n<b>История гимна</b>\nТекст написал епископальный священник Филлипс Брукс в 1868 году — через три года после поездки в Вифлеем в 1865-м, впечатления от которой он сохранил. Органист Льюис Реднер сочинил мелодию «St. Louis» в большой спешке перед рождественским воскресным богослужением; в Англии и Ирландии гимн поют на мелодию «Forest Green», собранную Ральфом Воэном Уильямсом и опубликованную в «English Hymnal» 1906 года.\n\nГимн основан на Мих 5:2 («а ты, Вифлеем-Ефрафа, мал ли еси между тысячами Иудиными...»). Первоначальный четвёртый куплет в большинстве сборников опускается.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>O little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe Everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight.</i>\nО малый город Вифлеем,\nКак тихо ты лежишь!\nНад твоим глубоким и безмятежным сном\nПлывут молчаливые звёзды;\nНо в твоих тёмных улицах сияет\nВечный Свет;\nНадежды и страхи всех лет\nСегодня ночью встретились в тебе.\n\nБуквальный перевод с английского: «dreamless sleep» — сон без сновидений, глубокий покой; «thee» — архаичное «тебе/тебя».\n\n<b>Разбор слов</b>\n• <b>Everlasting Light</b> — Вечный Свет сияет именно в тёмных улицах: контраст малого города и вечности — сердце гимна (ср. Ин 1:9).\n• <b>hopes and fears</b> — «Надежды и страхи всех лет встретились в тебе» — в Вифлееме сходятся ожидания веков.\n\n📖 Мих 5:2, Лк 2:7",
+-        "expected_plain_text": "🎵 О малый град Вифлеем\nO Little Town of Bethlehem · мелодия: «St. Louis» Л. Реднера; в Британии — «Forest Green» (В. Уильямс)\n\nИстория гимна\nТекст написал епископальный священник Филлипс Брукс в 1868 году — через три года после поездки в Вифлеем в 1865-м, впечатления от которой он сохранил. Органист Льюис Реднер сочинил мелодию «St. Louis» в большой спешке перед рождественским воскресным богослужением; в Англии и Ирландии гимн поют на мелодию «Forest Green», собранную Ральфом Воэном Уильямсом и опубликованную в «English Hymnal» 1906 года.\n\nГимн основан на Мих 5:2 («а ты, Вифлеем-Ефрафа, мал ли еси между тысячами Иудиными...»). Первоначальный четвёртый куплет в большинстве сборников опускается.\n\nБуквальный перевод (не песнопевческий)\nO little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe Everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight.\nО малый город Вифлеем,\nКак тихо ты лежишь!\nНад твоим глубоким и безмятежным сном\nПлывут молчаливые звёзды;\nНо в твоих тёмных улицах сияет\nВечный Свет;\nНадежды и страхи всех лет\nСегодня ночью встретились в тебе.\n\nБуквальный перевод с английского: «dreamless sleep» — сон без сновидений, глубокий покой; «thee» — архаичное «тебе/тебя».\n\nРазбор слов\n• Everlasting Light — Вечный Свет сияет именно в тёмных улицах: контраст малого города и вечности — сердце гимна (ср. Ин 1:9).\n• hopes and fears — «Надежды и страхи всех лет встретились в тебе» — в Вифлееме сходятся ожидания веков.\n\n📖 Мих 5:2, Лк 2:7",
++        "provider_payload_sha256": "sha256:b4196641c73ec5fd73cb99f5d102f674913df1d14b677877bb0d8d7acca187a1",
++        "html_text": "<b>🎵 О малый град Вифлеем</b>\n<i>O Little Town of Bethlehem</i> · мелодия: «St. Louis» Л. Реднера; в Британии — «Forest Green» (В. Уильямс)\n\n<b>История гимна</b>\nТекст написал епископальный священник Филлипс Брукс в 1868 году — через три года после поездки в Вифлеем в 1865-м, впечатления от которой он сохранил. Органист Льюис Реднер сочинил мелодию «St. Louis» в большой спешке перед рождественским воскресным богослужением; в Англии и Ирландии гимн поют на мелодию «Forest Green», собранную Ральфом Воэном Уильямсом и опубликованную в «English Hymnal» 1906 года.\n\nГимн основан на Мих 5:2 («а ты, Вифлеем-Ефрафа, мал ли еси между тысячами Иудиными...»). Первоначальный четвёртый куплет в большинстве сборников опускается.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>O little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe Everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight.</i>\nО малый город Вифлеем,\nКак тихо мы видим тебя лежащим!\nНад твоим глубоким сном без сновидений\nПлывут молчаливые звёзды;\nНо в твоих тёмных улицах сияет\nВечный Свет;\nНадежды и страхи всех лет\nСегодня ночью встретились в тебе.\n\nБуквальный перевод с английского; текст дан в гимновой редакции: у Брукса в сборнике Dutton (1903) — «The silent hours go by» и «in thy dark street», формы «stars» и «streets» сложились в гимновых изданиях. «Dreamless sleep» — сон без сновидений; «thee» — архаичное «тебе/тебя».\n\n<b>Разбор слов</b>\n• <b>Everlasting Light</b> — Вечный Свет сияет именно в тёмных улицах: контраст малого города и вечности — сердце гимна (ср. Ин 1:9).\n• <b>hopes and fears</b> — «Надежды и страхи всех лет встретились в тебе» — в Вифлееме сходятся ожидания веков.\n\n📖 Мих 5:2, Лк 2:7",
++        "expected_plain_text": "🎵 О малый град Вифлеем\nO Little Town of Bethlehem · мелодия: «St. Louis» Л. Реднера; в Британии — «Forest Green» (В. Уильямс)\n\nИстория гимна\nТекст написал епископальный священник Филлипс Брукс в 1868 году — через три года после поездки в Вифлеем в 1865-м, впечатления от которой он сохранил. Органист Льюис Реднер сочинил мелодию «St. Louis» в большой спешке перед рождественским воскресным богослужением; в Англии и Ирландии гимн поют на мелодию «Forest Green», собранную Ральфом Воэном Уильямсом и опубликованную в «English Hymnal» 1906 года.\n\nГимн основан на Мих 5:2 («а ты, Вифлеем-Ефрафа, мал ли еси между тысячами Иудиными...»). Первоначальный четвёртый куплет в большинстве сборников опускается.\n\nБуквальный перевод (не песнопевческий)\nO little town of Bethlehem,\nHow still we see thee lie!\nAbove thy deep and dreamless sleep\nThe silent stars go by;\nYet in thy dark streets shineth\nThe Everlasting Light;\nThe hopes and fears of all the years\nAre met in thee tonight.\nО малый город Вифлеем,\nКак тихо мы видим тебя лежащим!\nНад твоим глубоким сном без сновидений\nПлывут молчаливые звёзды;\nНо в твоих тёмных улицах сияет\nВечный Свет;\nНадежды и страхи всех лет\nСегодня ночью встретились в тебе.\n\nБуквальный перевод с английского; текст дан в гимновой редакции: у Брукса в сборнике Dutton (1903) — «The silent hours go by» и «in thy dark street», формы «stars» и «streets» сложились в гимновых изданиях. «Dreamless sleep» — сон без сновидений; «thee» — архаичное «тебе/тебя».\n\nРазбор слов\n• Everlasting Light — Вечный Свет сияет именно в тёмных улицах: контраст малого города и вечности — сердце гимна (ср. Ин 1:9).\n• hopes and fears — «Надежды и страхи всех лет встретились в тебе» — в Вифлееме сходятся ожидания веков.\n\n📖 Мих 5:2, Лк 2:7",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -272,19 +272,19 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 1310,
++            "offset": 1480,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1324,
++            "offset": 1494,
+             "length": 17,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1451,
++            "offset": 1621,
+             "length": 15,
+             "url": null
+           }
+@@ -297,7 +297,7 @@
+       "sequence": 5,
+       "publication_id": "hymnsforgod-angels-we-have-heard",
+       "scheduled_at": "2027-01-01T19:30:00+03:00",
+-      "source_sha256": "sha256:60c3268e8bbcbd721385d06d84684e70e2ad2ecfc1faf493e3c475789d64fa03",
++      "source_sha256": "sha256:d5ae96037e96da366f2d7e4e2a98edf4c2c3d343f311b3eaacb2e0f776327377",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -305,9 +305,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-angels-we-have-heard",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:42c880e85abd8e5355d372e1726afaa197a60912e98ff0ba1c4f67ee534cd46c",
+-        "html_text": "<b>🎵 Ангелы, к нам весть дошла</b>\n<i>Les Anges dans nos campagnes</i> · мелодия: «Gloria», аранж. Э. Ш. Барнса\n\n<b>История гимна</b>\n«Les Anges dans nos campagnes» («Ангелы на наших полях») — традиционная французская рождественская песнь с неизвестным автором; английский парафраз выполнил Джеймс Чедвик (впервые напечатан в 1860 году, в знакомой редакции — 1862). Сюжет — явление пастухам в Лк 2:8–20.\n\nСамая запоминающаяся черта мелодии «Gloria» — припев «Gloria in excelsis Deo», где первый слог «Glo-» в «Gloria» растянут на шестнадцать нот плавной мелизмы вверх и вниз. В английских сборниках та же мелодия бытует и под именем «Iris» — по ассоциации с гимном Джеймса Монтгомери «Angels from the Realms of Glory» (был напечатан в его газете «Iris» в 1816 году).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Les anges dans nos campagnes\nOnt entonné l'hymne des cieux,\nEt l'écho de nos montagnes\nRedit leur chant mélodieux:\nGloria in excelsis Deo!</i>\nАнгелы в наших полях\nЗапели гимн небес,\nИ эхо наших гор\nПовторяет их мелодичную песнь:\nСлава в вышних Богу!\n\nБуквальный перевод с французского; припев на латыни — «Gloria in excelsis Deo» (Лк 2:14 в латинской традиции).\n\n<b>Разбор слов</b>\n• <b>campagnes</b> — «Поля, сельские просторы» — песнь пастухов, а не города: действие у Вифлеемских полей (Лк 2:8).\n• <b>melisma</b> — Распев одного слога на много нот в «Gloria» — голос, который «не может остановиться» на слове «слава».\n\n📖 Лк 2:8–14, Лк 2:14",
+-        "expected_plain_text": "🎵 Ангелы, к нам весть дошла\nLes Anges dans nos campagnes · мелодия: «Gloria», аранж. Э. Ш. Барнса\n\nИстория гимна\n«Les Anges dans nos campagnes» («Ангелы на наших полях») — традиционная французская рождественская песнь с неизвестным автором; английский парафраз выполнил Джеймс Чедвик (впервые напечатан в 1860 году, в знакомой редакции — 1862). Сюжет — явление пастухам в Лк 2:8–20.\n\nСамая запоминающаяся черта мелодии «Gloria» — припев «Gloria in excelsis Deo», где первый слог «Glo-» в «Gloria» растянут на шестнадцать нот плавной мелизмы вверх и вниз. В английских сборниках та же мелодия бытует и под именем «Iris» — по ассоциации с гимном Джеймса Монтгомери «Angels from the Realms of Glory» (был напечатан в его газете «Iris» в 1816 году).\n\nБуквальный перевод (не песнопевческий)\nLes anges dans nos campagnes\nOnt entonné l'hymne des cieux,\nEt l'écho de nos montagnes\nRedit leur chant mélodieux:\nGloria in excelsis Deo!\nАнгелы в наших полях\nЗапели гимн небес,\nИ эхо наших гор\nПовторяет их мелодичную песнь:\nСлава в вышних Богу!\n\nБуквальный перевод с французского; припев на латыни — «Gloria in excelsis Deo» (Лк 2:14 в латинской традиции).\n\nРазбор слов\n• campagnes — «Поля, сельские просторы» — песнь пастухов, а не города: действие у Вифлеемских полей (Лк 2:8).\n• melisma — Распев одного слога на много нот в «Gloria» — голос, который «не может остановиться» на слове «слава».\n\n📖 Лк 2:8–14, Лк 2:14",
++        "provider_payload_sha256": "sha256:722c2f7a37b5939e14786bae3abd665f52131e48342b2b697ce73ef4cf3ea142",
++        "html_text": "<b>🎵 Ангелы, к нам весть дошла</b>\n<i>Les Anges dans nos campagnes</i> · мелодия: «Gloria», аранж. Э. Ш. Барнса\n\n<b>История гимна</b>\n«Les Anges dans nos campagnes» («Ангелы на наших полях») — традиционная французская рождественская песнь с неустановленным автором (печатная редакция — Париж, 1842, «Choix de cantiques»; старший слой, по вторичным данным, — «Noël du Gloria in Excelsis» аббата Роша, 1805); английский парафраз выполнил Джеймс Чедвик (впервые напечатан в 1860 году, в знакомой редакции — 1862). Сюжет — явление пастухам в Лк 2:8–20.\n\nСамая запоминающаяся черта мелодии «Gloria» — припев «Gloria in excelsis Deo», где первый слог «Glo-» в «Gloria» растянут на множество нот плавной мелизмы вверх и вниз (по распространённому описанию — на шестнадцать). В английских сборниках та же мелодия бытует и под именем «Iris» — по ассоциации с гимном Джеймса Монтгомери «Angels from the Realms of Glory» (был напечатан в его газете «Iris» в 1816 году).\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Les anges dans nos campagnes\nOnt entonné l'hymne des cieux,\nEt l'écho de nos montagnes\nRedit ce chant mélodieux:\nGloria in excelsis Deo!</i>\nАнгелы в наших полях\nЗапели гимн небес,\nИ эхо наших гор\nПовторяет этот мелодичный напев:\nСлава в вышних Богу!\n\nБуквальный перевод с французского; припев на латыни — «Gloria in excelsis Deo» (Лк 2:14 в латинской традиции).\n\n<b>Разбор слов</b>\n• <b>campagnes</b> — «Поля, сельские просторы» — песнь пастухов, а не города: действие у Вифлеемских полей (Лк 2:8).\n• <b>melisma</b> — Распев одного слога на много нот в «Gloria» — голос, который «не может остановиться» на слове «слава».\n\n📖 Лк 2:8–14, Лк 2:14",
++        "expected_plain_text": "🎵 Ангелы, к нам весть дошла\nLes Anges dans nos campagnes · мелодия: «Gloria», аранж. Э. Ш. Барнса\n\nИстория гимна\n«Les Anges dans nos campagnes» («Ангелы на наших полях») — традиционная французская рождественская песнь с неустановленным автором (печатная редакция — Париж, 1842, «Choix de cantiques»; старший слой, по вторичным данным, — «Noël du Gloria in Excelsis» аббата Роша, 1805); английский парафраз выполнил Джеймс Чедвик (впервые напечатан в 1860 году, в знакомой редакции — 1862). Сюжет — явление пастухам в Лк 2:8–20.\n\nСамая запоминающаяся черта мелодии «Gloria» — припев «Gloria in excelsis Deo», где первый слог «Glo-» в «Gloria» растянут на множество нот плавной мелизмы вверх и вниз (по распространённому описанию — на шестнадцать). В английских сборниках та же мелодия бытует и под именем «Iris» — по ассоциации с гимном Джеймса Монтгомери «Angels from the Realms of Glory» (был напечатан в его газете «Iris» в 1816 году).\n\nБуквальный перевод (не песнопевческий)\nLes anges dans nos campagnes\nOnt entonné l'hymne des cieux,\nEt l'écho de nos montagnes\nRedit ce chant mélodieux:\nGloria in excelsis Deo!\nАнгелы в наших полях\nЗапели гимн небес,\nИ эхо наших гор\nПовторяет этот мелодичный напев:\nСлава в вышних Богу!\n\nБуквальный перевод с французского; припев на латыни — «Gloria in excelsis Deo» (Лк 2:14 в латинской традиции).\n\nРазбор слов\n• campagnes — «Поля, сельские просторы» — песнь пастухов, а не города: действие у Вифлеемских полей (Лк 2:8).\n• melisma — Распев одного слога на много нот в «Gloria» — голос, который «не может остановиться» на слове «слава».\n\n📖 Лк 2:8–14, Лк 2:14",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -329,31 +329,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 748,
++            "offset": 940,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 787,
+-            "length": 138,
++            "offset": 979,
++            "length": 136,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1147,
++            "offset": 1339,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1161,
++            "offset": 1353,
+             "length": 9,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1271,
++            "offset": 1463,
+             "length": 7,
+             "url": null
+           }
+@@ -366,7 +366,7 @@
+       "sequence": 6,
+       "publication_id": "hymnsforgod-joy-to-the-world",
+       "scheduled_at": "2027-01-02T19:30:00+03:00",
+-      "source_sha256": "sha256:2f6613a98aff3434dbda561d847f8ce54eb9442d4d97cbcf9c36fc9f3f7e0fef",
++      "source_sha256": "sha256:15fe05c12f732dcbdff3faef1d26d04d02f1f9df233589925190ab3c41ac68a3",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -374,9 +374,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-joy-to-the-world",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:2815314c562b80e959d35a91c4bd64e0068efaa631526b8c10b304b0a4643f77",
+-        "html_text": "<b>🎵 Радуйся, мир!</b>\n<i>Joy to the World</i> · мелодия: «Antioch» (ранняя форма — «Comfort», 1832/33; аранж. Лоуэлла Мейсона, 1836/1848)\n\n<b>История гимна</b>\nАйзек Уоттс написал гимн в 1719 году («Пришествие и Царство Мессии») в книге «Псалмы Давида, подражаемые языком Нового Завета». Этот текст — вторая часть парафраза Псалма 97 (в английской нумерации — 98), озаглавленная «Пришествие и Царство Мессии»; Уоттс читал псалмы как пророчества о приближении Христа и Его царстве. Третий куплет при этом отсылает не к псалму, а к Быт 3:17–19 — проклятию земли.\n\nМелодия «Antioch» появилась раньше Мейсона: её ранняя форма «Comfort» печаталась уже в 1832/33 годах; Лоуэлл Мейсон адаптировал её и первым соединил с словами Уоттса в 1836 году («arranged from Handel» — «в аранжировке Генделя»), а в современном виде она закрепилась в его издании 1848 года. У Генделя такой мелодии не находится — атрибуция считается случайным сходством с «Мессией». С XX века «Joy to the World» — самый публикуемый рождественский гимн Северной Америки: по подсчёту Dictionary of North American Hymnology к декабрю 2009 года он вошёл в 1387 североамериканских сборников.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Joy to the world; the Lord is come!\nLet Earth receive her King;\nLet every heart prepare Him room,\nAnd heaven and nature sing.\nNo more let sins and sorrows grow,\nNor thorns infest the ground;\nHe comes to make His blessings flow\nFar as the curse is found.</i>\nРадость миру: Господь пришёл!\nПусть земля примет своего Царя;\nПусть каждое сердце приготовит Ему место,\nИ небо, и природа поют.\nБольше не дадим грехам и скорбям расти,\nИ терниям завладевать землёй;\nОн приходит, чтобы поток благословений его\nТек далеко, как простирается проклятие.\n\nБуквальный перевод с английского: «prepare Him room» — «приготовьте Ему место» (отсылка к тому, что в Вифлееме места не нашлось, Лк 2:7); «far as the curse is found» — мера благословения измерена мерой проклятия.\n\n<b>Разбор слов</b>\n• <b>nature</b> — «Природа» в гимне поёт вместе с небом: Уоттс читает Пс 97 как радость всего творения (ср. Рим 8:19–22).\n• <b>thorns</b> — Тернии третьего куплета — из Быт 3:18: благословение Христа дотягивается ровно до границы проклятия.\n\n📖 Пс 97, Быт 3:17–19",
+-        "expected_plain_text": "🎵 Радуйся, мир!\nJoy to the World · мелодия: «Antioch» (ранняя форма — «Comfort», 1832/33; аранж. Лоуэлла Мейсона, 1836/1848)\n\nИстория гимна\nАйзек Уоттс написал гимн в 1719 году («Пришествие и Царство Мессии») в книге «Псалмы Давида, подражаемые языком Нового Завета». Этот текст — вторая часть парафраза Псалма 97 (в английской нумерации — 98), озаглавленная «Пришествие и Царство Мессии»; Уоттс читал псалмы как пророчества о приближении Христа и Его царстве. Третий куплет при этом отсылает не к псалму, а к Быт 3:17–19 — проклятию земли.\n\nМелодия «Antioch» появилась раньше Мейсона: её ранняя форма «Comfort» печаталась уже в 1832/33 годах; Лоуэлл Мейсон адаптировал её и первым соединил с словами Уоттса в 1836 году («arranged from Handel» — «в аранжировке Генделя»), а в современном виде она закрепилась в его издании 1848 года. У Генделя такой мелодии не находится — атрибуция считается случайным сходством с «Мессией». С XX века «Joy to the World» — самый публикуемый рождественский гимн Северной Америки: по подсчёту Dictionary of North American Hymnology к декабрю 2009 года он вошёл в 1387 североамериканских сборников.\n\nБуквальный перевод (не песнопевческий)\nJoy to the world; the Lord is come!\nLet Earth receive her King;\nLet every heart prepare Him room,\nAnd heaven and nature sing.\nNo more let sins and sorrows grow,\nNor thorns infest the ground;\nHe comes to make His blessings flow\nFar as the curse is found.\nРадость миру: Господь пришёл!\nПусть земля примет своего Царя;\nПусть каждое сердце приготовит Ему место,\nИ небо, и природа поют.\nБольше не дадим грехам и скорбям расти,\nИ терниям завладевать землёй;\nОн приходит, чтобы поток благословений его\nТек далеко, как простирается проклятие.\n\nБуквальный перевод с английского: «prepare Him room» — «приготовьте Ему место» (отсылка к тому, что в Вифлееме места не нашлось, Лк 2:7); «far as the curse is found» — мера благословения измерена мерой проклятия.\n\nРазбор слов\n• nature — «Природа» в гимне поёт вместе с небом: Уоттс читает Пс 97 как радость всего творения (ср. Рим 8:19–22).\n• thorns — Тернии третьего куплета — из Быт 3:18: благословение Христа дотягивается ровно до границы проклятия.\n\n📖 Пс 97, Быт 3:17–19",
++        "provider_payload_sha256": "sha256:57c7527d798e135bf17b8bda33664140141595de02e69151511cd579f25e7d04",
++        "html_text": "<b>🎵 Радуйся, мир!</b>\n<i>Joy to the World</i> · мелодия: «Antioch» (ранняя форма — «Comfort», 1832/33; аранж. Лоуэлла Мейсона, 1836/1848)\n\n<b>История гимна</b>\nАйзек Уоттс написал гимн в 1719 году («Пришествие и Царство Мессии») в книге «Псалмы Давида, подражаемые языком Нового Завета». Этот текст — вторая часть парафраза Псалма 97 (в английской нумерации — 98), озаглавленная «Пришествие и Царство Мессии»; Уоттс читал псалмы как пророчества о приближении Христа и Его царстве. Третий куплет при этом отсылает не к псалму, а к Быт 3:17–19 — проклятию земли.\n\nМелодия «Antioch» появилась раньше Мейсона: её ранняя форма «Comfort» печаталась уже в 1832/33 годах; Лоуэлл Мейсон адаптировал её и первым соединил с словами Уоттса в 1836 году («arranged from Handel» — «в аранжировке Генделя»), а в современном виде она закрепилась в его издании 1848 года. У Генделя такой мелодии не находится — атрибуция считается случайным сходством с «Мессией». С XX века «Joy to the World» — самый публикуемый рождественский гимн Северной Америки: по данным Dictionary of North American Hymnology он вошёл в 1387 североамериканских сборников — цифра известна по пересказам, сводка не сверена.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Joy to the world; the Lord is come!\nLet Earth receive her King;\nLet every heart prepare Him room,\nAnd heaven and nature sing.\nNo more let sins and sorrows grow,\nNor thorns infest the ground;\nHe comes to make His blessings flow\nFar as the curse is found.</i>\nРадость миру: Господь пришёл!\nПусть земля примет своего Царя;\nПусть каждое сердце приготовит Ему место,\nИ небо, и природа поют.\nБольше не дадим грехам и скорбям расти,\nИ терниям завладевать землёй;\nОн приходит, чтобы поток Его благословений\nТёк далеко, как простирается проклятие.\n\nБуквальный перевод с английского: «prepare Him room» — «приготовьте Ему место»: речь о сердце, а не о постоялом дворе — рождественской сцены с яслями в гимне нет, строка держится на Пс 98; «far as the curse is found» — мера благословения измерена мерой проклятия.\n\n<b>Разбор слов</b>\n• <b>nature</b> — «Природа» в гимне поёт вместе с небом: Уоттс читает Пс 97 как радость всего творения (ср. Рим 8:19–22).\n• <b>thorns</b> — Тернии третьего куплета — из Быт 3:18: благословение Христа дотягивается ровно до границы проклятия.\n\n📖 Пс 97, Быт 3:17–19",
++        "expected_plain_text": "🎵 Радуйся, мир!\nJoy to the World · мелодия: «Antioch» (ранняя форма — «Comfort», 1832/33; аранж. Лоуэлла Мейсона, 1836/1848)\n\nИстория гимна\nАйзек Уоттс написал гимн в 1719 году («Пришествие и Царство Мессии») в книге «Псалмы Давида, подражаемые языком Нового Завета». Этот текст — вторая часть парафраза Псалма 97 (в английской нумерации — 98), озаглавленная «Пришествие и Царство Мессии»; Уоттс читал псалмы как пророчества о приближении Христа и Его царстве. Третий куплет при этом отсылает не к псалму, а к Быт 3:17–19 — проклятию земли.\n\nМелодия «Antioch» появилась раньше Мейсона: её ранняя форма «Comfort» печаталась уже в 1832/33 годах; Лоуэлл Мейсон адаптировал её и первым соединил с словами Уоттса в 1836 году («arranged from Handel» — «в аранжировке Генделя»), а в современном виде она закрепилась в его издании 1848 года. У Генделя такой мелодии не находится — атрибуция считается случайным сходством с «Мессией». С XX века «Joy to the World» — самый публикуемый рождественский гимн Северной Америки: по данным Dictionary of North American Hymnology он вошёл в 1387 североамериканских сборников — цифра известна по пересказам, сводка не сверена.\n\nБуквальный перевод (не песнопевческий)\nJoy to the world; the Lord is come!\nLet Earth receive her King;\nLet every heart prepare Him room,\nAnd heaven and nature sing.\nNo more let sins and sorrows grow,\nNor thorns infest the ground;\nHe comes to make His blessings flow\nFar as the curse is found.\nРадость миру: Господь пришёл!\nПусть земля примет своего Царя;\nПусть каждое сердце приготовит Ему место,\nИ небо, и природа поют.\nБольше не дадим грехам и скорбям расти,\nИ терниям завладевать землёй;\nОн приходит, чтобы поток Его благословений\nТёк далеко, как простирается проклятие.\n\nБуквальный перевод с английского: «prepare Him room» — «приготовьте Ему место»: речь о сердце, а не о постоялом дворе — рождественской сцены с яслями в гимне нет, строка держится на Пс 98; «far as the curse is found» — мера благословения измерена мерой проклятия.\n\nРазбор слов\n• nature — «Природа» в гимне поёт вместе с небом: Уоттс читает Пс 97 как радость всего творения (ср. Рим 8:19–22).\n• thorns — Тернии третьего куплета — из Быт 3:18: благословение Христа дотягивается ровно до границы проклятия.\n\n📖 Пс 97, Быт 3:17–19",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -398,31 +398,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 1132,
++            "offset": 1160,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 1171,
++            "offset": 1199,
+             "length": 253,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1921,
++            "offset": 2000,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1935,
++            "offset": 2014,
+             "length": 6,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 2050,
++            "offset": 2129,
+             "length": 6,
+             "url": null
+           }
+diff --git a/scripts/rebuild_hymnsforgod_cycle_release.py b/scripts/rebuild_hymnsforgod_cycle_release.py
+new file mode 100644
+index 0000000..30b6bbf
+--- /dev/null
++++ b/scripts/rebuild_hymnsforgod_cycle_release.py
+@@ -0,0 +1,238 @@
++#!/usr/bin/env python3
++"""Rebuild the sealed @hymnsforgod Christmas-cycle release from its post sources.
++
++Why this exists
++---------------
++The live lane consumes
++``content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json``. Every item carries
++``source_sha256``, the provider payload hash and the exact HTML proof (``html_text``,
++``expected_plain_text``, ``expected_entities``), and the whole queue carries a digest that
++``.github/workflows/hymnsforgod-scheduled-poster.yml`` asserts before anything is dispatched.
++That means a post may not be edited by hand: the seal stops matching and the lane refuses to
++publish. The seal has to be rebuilt with the same code the transport uses, so this script calls
++``render_message_payload`` — the one function that produces the provider payload — instead of
++re-deriving hashes.
++
++Determinism is proved, not assumed: ``--verify`` rebuilds the committed release from the committed
++posts and compares the result with the file. The rebuild of the release that is live today matches
++both the reviewed candidate digest and the authorized digest, so a green ``--verify`` means the tool
++is producing exactly what the reviewed pipeline produced.
++
++Modes
++-----
++``--verify``
++    Rebuild in memory, compare with the committed release files. Exit 1 on drift. No writes.
++``--write``
++    Rewrite the release files (posts, source hashes, payloads) and the manifest post digests.
++    The result is **unauthorized**: an authorized release needs a review event, which is a separate
++    decision (see ``--authorize``).
++``--authorize --reviewed-by NAME [--reviewed-at ISO]``
++    The same rebuild, then re-seal as an authorized release and update the manifest release digests
++    plus ``RELEASE_DIGEST`` in the poster workflow. Only run this when the owner has signed off.
++``--redate +Nd``
++    Shift every slot by N days (timezone-aware, same local time) before sealing. Used when the
++    freshness window (the poster refuses a slot whose authorization is older than 360 minutes)
++    would elapse before the first dispatch.
++
++Example
++-------
++    python3 scripts/rebuild_hymnsforgod_cycle_release.py --verify
++    python3 scripts/rebuild_hymnsforgod_cycle_release.py --write --authorize \\
++        --reviewed-by owner-authorized-arena-session --redate +1d
++"""
++
++from __future__ import annotations
++
++import argparse
++import hashlib
++import json
++import pathlib
++import re
++import sys
++from datetime import UTC, datetime, timedelta
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++sys.path.insert(0, str(ROOT / "src"))
++
++from video_channel_manager.telegram_channel_profile import TelegramChannelProfile  # noqa: E402
++from video_channel_manager.telegram_multichannel_release import (  # noqa: E402
++    GenericReleaseQueue,
++    load_release,
++)
++from video_channel_manager.telegram_multichannel_transport import render_message_payload  # noqa: E402
++
++CYCLE_DIRS = (
++    ROOT / "content/telegram/hymnsforgod/cycle-2027-01-christmas",
++    ROOT / "content/telegram/hymnsforgod/cycle-2027-01-redated",
++)
++POSTS_DIR = CYCLE_DIRS[0] / "posts"
++LIVE_RELEASE = CYCLE_DIRS[1] / "release-2027.json"
++PROFILE_PATH = ROOT / "content/telegram/channels/hymnsforgod.json"
++WORKFLOW = ROOT / ".github/workflows/hymnsforgod-scheduled-poster.yml"
++
++BOOKKEEPING = (
++    "schema_name",
++    "schema_version",
++    "release_id",
++    "project_key",
++    "channel_username",
++    "profile_sha256",
++    "timezone",
++    "daily_verified_limit",
++    "target_binding_sha256",
++    "chat_id",
++    "bot_id",
++    "bot_username",
++    "reviewed_publication_id",
++)
++
++
++def sha256_bytes(raw: bytes) -> str:
++    return "sha256:" + hashlib.sha256(raw).hexdigest()
++
++
++def load_json(path: pathlib.Path):
++    return json.loads(path.read_text(encoding="utf-8"))
++
++
++def dump_json(path: pathlib.Path, payload) -> None:
++    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
++
++
++def post_paths() -> dict[str, pathlib.Path]:
++    manifest = load_json(CYCLE_DIRS[0] / "manifest.json")
++    return {entry["publication_id"]: ROOT / entry["path"] for entry in manifest["posts"]}
++
++
++def build_items(base_release: dict, redate_days: int = 0) -> list[dict]:
++    profile = TelegramChannelProfile.model_validate(load_json(PROFILE_PATH))
++    paths = post_paths()
++    items: list[dict] = []
++    for item in base_release["items"]:
++        publication_id = item["publication_id"]
++        raw = paths[publication_id].read_bytes()
++        post = json.loads(raw)
++        html_text = post["telegram_html_text"].replace("<br>", "\n")
++        payload = render_message_payload(profile, publication_id=publication_id, html_text=html_text)
++        scheduled_at = item["scheduled_at"]
++        if redate_days:
++            stamp = datetime.fromisoformat(scheduled_at) + timedelta(days=redate_days)
++            scheduled_at = stamp.isoformat()
++        items.append(
++            {
++                "sequence": item["sequence"],
++                "publication_id": publication_id,
++                "scheduled_at": scheduled_at,
++                "source_sha256": sha256_bytes(raw),
++                "payload": payload.model_dump(mode="json"),
++            }
++        )
++    return items
++
++
++def build_release(
++    base_release: dict,
++    *,
++    posted_by: str | None = None,
++    reviewed_at: datetime | None = None,
++    redate_days: int = 0,
++) -> GenericReleaseQueue:
++    document = {key: base_release[key] for key in BOOKKEEPING}
++    document["items"] = build_items(base_release, redate_days=redate_days)
++    document["release_authorized"] = False
++    document["reviewed_candidate_sha256"] = None
++    document["reviewed_by"] = None
++    document["reviewed_at"] = None
++    candidate = GenericReleaseQueue.model_validate(document)
++    if posted_by is None:
++        return candidate
++    authorized = candidate.model_dump(mode="json")
++    authorized["release_authorized"] = True
++    authorized["reviewed_candidate_sha256"] = candidate.candidate_digest()
++    authorized["reviewed_by"] = posted_by
++    authorized["reviewed_at"] = (reviewed_at or datetime.now(UTC)).isoformat()
++    return GenericReleaseQueue.model_validate(authorized)
++
++
++def verify() -> int:
++    """Rebuild the committed releases from the committed posts and compare."""
++    failures = 0
++    for directory in CYCLE_DIRS:
++        committed = load_json(directory / "release-2027.json")
++        queue = load_release(directory / "release-2027.json")
++        rebuilt = build_release(
++            committed, posted_by=committed["reviewed_by"], reviewed_at=datetime.fromisoformat(committed["reviewed_at"])
++        )
++        if rebuilt.digest != queue.digest:
++            failures += 1
++            print(f"DRIFT {directory.name}: rebuilt {rebuilt.digest} != committed {queue.digest}")
++            for expected, actual in zip(queue.items, rebuilt.items, strict=False):
++                if expected.payload.provider_payload_sha256 != actual.payload.provider_payload_sha256:
++                    print(f"  payload differs: {expected.publication_id}")
++                if expected.source_sha256 != actual.source_sha256:
++                    print(f"  source differs: {expected.publication_id}")
++        else:
++            print(f"OK    {directory.name}: {queue.digest}")
++    return 1 if failures else 0
++
++
++def write(state: GenericReleaseQueue, *, authorize: bool) -> None:
++    for directory in CYCLE_DIRS:
++        dump_json(directory / "release-2027.json", state.model_dump(mode="json"))
++        manifest = load_json(directory / "manifest.json")
++        paths = {entry["publication_id"]: ROOT / entry["path"] for entry in manifest["posts"]}
++        for entry in manifest["posts"]:
++            entry["sha256"] = sha256_bytes(paths[entry["publication_id"]].read_bytes())
++        manifest["release"]["candidate_digest"] = state.candidate_digest()
++        manifest["release"]["digest"] = state.digest if authorize else None
++        dump_json(directory / "manifest.json", manifest)
++        print(f"wrote {directory.name}/release-2027.json")
++    if authorize:
++        text = WORKFLOW.read_text(encoding="utf-8")
++        updated, count = re.subn(r"(RELEASE_DIGEST: )sha256:[0-9a-f]{64}", rf"\g<1>{state.digest}", text)
++        if not count:
++            raise SystemExit("poster workflow does not declare RELEASE_DIGEST")
++        WORKFLOW.write_text(updated, encoding="utf-8")
++        print(f"updated {count} RELEASE_DIGEST entries in {WORKFLOW.relative_to(ROOT)}")
++    print(f"candidate digest: {state.candidate_digest()}")
++    print(f"release digest:   {state.digest if authorize else '(unauthorized)'}")
++
++
++def parse_redate(value: str) -> int:
++    match = re.fullmatch(r"([+-]\d+)d", value.strip())
++    if not match:
++        raise argparse.ArgumentTypeError("expected a day offset such as +1d or -2d")
++    return int(match.group(1))
++
++
++def main(argv: list[str] | None = None) -> int:
++    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
++    parser.add_argument("--verify", action="store_true", help="compare a rebuild with what is committed")
++    parser.add_argument("--write", action="store_true", help="rewrite the release files and manifest digests")
++    parser.add_argument("--authorize", action="store_true", help="re-seal as an authorized release")
++    parser.add_argument("--reviewed-by", help="who authorized the re-seal (required with --authorize)")
++    parser.add_argument("--reviewed-at", help="ISO timestamp of the review; defaults to now (UTC)")
++    parser.add_argument("--redate", type=parse_redate, default=0, help="shift every slot, e.g. +1d")
++    args = parser.parse_args(argv)
++
++    if args.verify:
++        return verify()
++    if not args.write and not args.authorize:
++        parser.error("choose --verify, --write or --authorize")
++    if args.authorize and not args.reviewed_by:
++        parser.error("--authorize requires --reviewed-by")
++
++    base = load_json(LIVE_RELEASE)
++    reviewed_at = datetime.fromisoformat(args.reviewed_at) if args.reviewed_at else None
++    state = build_release(
++        base,
++        posted_by=args.reviewed_by if args.authorize else None,
++        reviewed_at=reviewed_at,
++        redate_days=args.redate,
++    )
++    write(state, authorize=args.authorize)
++    return 0
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())
+diff --git a/tests/test_hymnsforgod_cycle_release_seal.py b/tests/test_hymnsforgod_cycle_release_seal.py
+new file mode 100644
+index 0000000..d512557
+--- /dev/null
++++ b/tests/test_hymnsforgod_cycle_release_seal.py
+@@ -0,0 +1,66 @@
++from __future__ import annotations
++
++import importlib.util
++import json
++import pathlib
++import re
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++TOOL = ROOT / "scripts/rebuild_hymnsforgod_cycle_release.py"
++CYCLE_DIRS = (
++    ROOT / "content/telegram/hymnsforgod/cycle-2027-01-christmas",
++    ROOT / "content/telegram/hymnsforgod/cycle-2027-01-redated",
++)
++WORKFLOW = ROOT / ".github/workflows/hymnsforgod-scheduled-poster.yml"
++
++
++def load_tool():
++    spec = importlib.util.spec_from_file_location("hymnsforgod_seal", TOOL)
++    module = importlib.util.module_from_spec(spec)
++    assert spec.loader is not None
++    spec.loader.exec_module(module)
++    return module
++
++
++def test_release_seal_rebuilds_exactly_from_its_post_sources() -> None:
++    """The sealed release must be reproducible from the posts it names.
++
++    This is the guard against hand-editing a published post: any text change without re-sealing
++    makes this test fail, and so does any re-seal produced by a different code path than the one
++    the transport uses.
++    """
++    assert load_tool().verify() == 0
++
++
++def test_both_cycle_directories_carry_the_same_sealed_release() -> None:
++    left = json.loads((CYCLE_DIRS[0] / "release-2027.json").read_text(encoding="utf-8"))
++    right = json.loads((CYCLE_DIRS[1] / "release-2027.json").read_text(encoding="utf-8"))
++    assert left == right
++
++
++def test_authorized_release_matches_its_reviewed_candidate() -> None:
++    tool = load_tool()
++    for directory in CYCLE_DIRS:
++        queue = tool.load_release(directory / "release-2027.json")
++        assert queue.release_authorized is True
++        assert queue.reviewed_candidate_sha256 == queue.candidate_digest()
++        assert queue.reviewed_by
++
++
++def test_poster_workflow_asserts_the_live_release_digest() -> None:
++    tool = load_tool()
++    queue = tool.load_release(CYCLE_DIRS[1] / "release-2027.json")
++    declared = set(re.findall(r"RELEASE_DIGEST: (sha256:[0-9a-f]{64})", WORKFLOW.read_text(encoding="utf-8")))
++    assert declared == {queue.digest}
++
++
++def test_manifest_digests_track_the_release() -> None:
++    tool = load_tool()
++    for directory in CYCLE_DIRS:
++        queue = tool.load_release(directory / "release-2027.json")
++        manifest = json.loads((directory / "manifest.json").read_text(encoding="utf-8"))
++        assert manifest["release"]["digest"] == queue.digest
++        assert manifest["release"]["candidate_digest"] == queue.candidate_digest()
++        source_by_id = {item.publication_id: item.source_sha256 for item in queue.items}
++        for entry in manifest["posts"]:
++            assert entry["sha256"] == source_by_id[entry["publication_id"]], entry["publication_id"]
+-- 
+2.39.5
+
