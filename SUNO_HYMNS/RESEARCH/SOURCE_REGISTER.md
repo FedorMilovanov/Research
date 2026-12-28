@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 # CRIT-004 — источники рождественского цикла @hymnsforgod
 
-Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–7, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» и у страниц Hymnology Archive — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
+Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–8, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» и у страниц Hymnology Archive — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
 
 ## SRC-CRIT-WATTS-1719 — Isaac Watts, The Psalms of David, imitated in the language of the New Testament (1719)
 

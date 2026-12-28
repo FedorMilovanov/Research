@@ -1957,7 +1957,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 # CRIT-004 — рождественский цикл @hymnsforgod: тезисы разбора
 
-Карточка разбора: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md`; лист правок — Приложение A там же. Разбор не является одобрением: ни один гимн цикла не переводится в очередь на пение. Находки, снятые самим разбором (A9 в первой редакции, «бас против баритона», «конфликт 1846/1852»), — записаны в §4.7–4.13.
+Карточка разбора: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (короткая сводка — §0); лист правок — Приложение A там же. Разбор не является одобрением: ни один гимн цикла не переводится в очередь на пение. Находки, снятые самим разбором (A9 в первой редакции, «бас против баритона», «конфликт 1846/1852»), — записаны в §4.7–4.14.
 
 ### CLM-CRIT-004-POSTS-SHA — Объект разбора — именно релиз-кандидат, а не рабочая копия
 
@@ -2193,6 +2193,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-CRIT-LES-ANGES-FRWIKI, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
 **Notes:** «Неизвестный автор» скрывает не неизвестность, а известную историю печатных редакций — и лишает пост датировки, которая у него есть в другом месте (Чедвик, 1860/1862).
 **Notes:** Опора вторичная; Рош 1805 и Choix de cantiques 1842 не читаны.
+**Notes:** Маршрут Gallica (BnF) проверен 2026-12-27: SRU-интерфейс из этого окружения не отвечает (Failed to fetch). STOP_DISCOVERY до браузерной сессии или печатного экземпляра 1842 г.
 **HOLDs:** LOCATOR_HOLD, EVIDENCE_HOLD
 
 ### CLM-CRIT-004-ANGES-MELISMA-IRIS — Les Anges: «шестнадцать нот» в мелизме и имя «Iris»
