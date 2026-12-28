@@ -4186,6 +4186,33 @@
     "The volume's title page, preface and the rest of the book were not read",
     "The tune names come from the index's columns, whose alignment in the OCR is imperfect; they are recorded as the index's readings, and no musical claim is made from them"
    ]
+  },
+  {
+   "id": "SRC-HYMH004-ESSAY-1782",
+   "title": "An Essay on the Church Plain Chant, Part Second, containing Several Anthems, Litanies, Proses and Hymns, as they are sung in the Public Chapels at London (London: J. P. Coghlan, Duke-Street, Grosvenor-Square, MDCCLXXXII) — the copy scanned from microfilm, Internet Archive",
+   "url": "https://archive.org/details/bim_eighteenth-century_an-essay-on-the-church-p_essay-on-the-church-plai_1782_0",
+   "type": "The 1782 music print that carries the hymn's first printed melody; read here in full as OCR text (43 images)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Title page: \"AN ESSAY ON THE CHURCH PLAIN CHANT; PART SECOND, CONTAINING SEVERAL ANTHEMS, LITANIES, PROSES AND HYMNS, As they are sung in the PUBLIC CHAPELS AT LONDON. WITH APPROBATION. LONDON: PRINTED AND PUBLISHED BY J. P. COGHLAN, IN DUKE-STREET, GROSVENOR-SQUARE, MDCCLXXXII.\"",
+    "The hymn stands under the rubric \"Prose on the Nativity of our Lord\" as \"Another Prose on the Nativity of our Lord. Sixth Tone. G. major.\" — no composer or author is named",
+    "Its text is Latin only, with the triple refrain: \"A-deſte fi-deles læti triumphantes ve-nite, ve-nite in Beth-le-hem: Natum videte regem angelorum: Venite adoremus, venite adoremus, Venite adoremus Dominum\"",
+    "Stanza 2: \"Deum de Deo, lumen de lumine, Deum verum, genitum non factum: Geſtant puellæ viſcera; Venite, &c.\"",
+    "Stanza 3 fragments: \"Cantet nunc io chorus angelorum … Cantet nunc aula cœleſtium: Gloria in excelſis Deo\", and stanza 4 \"Ergo, qui natus die hodierna … Venite adoremus, venite adoremus, Venite adoremus Dominum\"",
+    "The volume's other items are labelled by the same plain-chant tones with keys (\"Second Tone. G minor\", \"Sixth Tone. G major\" for the Lent hymn, \"Second Tone. G minor\" for the Easter hymn), so \"Sixth Tone. G. major.\" is this book's own designation of the melody, not an editorial addition"
+   ],
+   "limits": [
+    "Read as OCR of a microfilmed copy; the page layout is two columns and the OCR interleaves them, so fragments are quoted only where they read whole, and the exact sequence of stanzas 3–4 is uncertain",
+    "The notation is unreadable in OCR: the melody, its metre and its relation to Wade's later versions were not assessed from this copy",
+    "Page numbers come from the scan's leaves, and the item's page_number_confidence is 0, so no printed folio is cited"
+   ]
   }
  ]
 }

@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 ## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
 
-Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 22 записи несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
+Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 23 записи несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
 
 | SRC | Что это | Класс | Доступ | Локатор | Права |
 |---|---|---|---|---|---|
@@ -1855,6 +1855,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 | SRC-HYMH004-WHITEFIELD-1754 | Уайтфилд, *A collection of hymns…* 1754 — указатель с пагинацией («What News the Angels bring 25») | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-ZON-1996 | Zon, «The origin of *Adeste fideles*», *Early Music* 24/2 (1996), с. 279–288 — читано извлечением Gale | C | частично | точный | PERMISSION_REQUIRED |
 | SRC-HYMH004-STONYHURST-CATALOGUE-2024 | *A Descriptive Catalogue of the Early Modern MSS*, Stonyhurst 2024, раздел C VII на с. 158 | A3 | только каталог | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-ESSAY-1782 | *An Essay on the Church Plain Chant*, Part Second (Coghlan, 1782) — «Prose on the Nativity», Sixth Tone, G major, латинский текст | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-MADAN-1760 | Мэдан, *A collection of psalms and hymns*, 1760 (ESTC t098710) — гимн на листе 19 | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-AM-1861 | *Hymns Ancient and Modern* 1861, Monk — экземпляр Бейкера (`modeance00chur`): гимны 42 «O come, all ye faithful» (4 строфы, тройной рефрен) и 43 «Hark! the herald-angels sing» (3 строфы + рефрен, два напева); в нотном экземпляре `hymnsancientmode00unse` напев подписан «Proper Tune — W. H. Monk … 42» | A1 | частично | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-BEATTIE-CAROLS | каталог Бити, item 01 (Уайтфилд 1753) | C | частично | грубый | RIGHTS_UNKNOWN |

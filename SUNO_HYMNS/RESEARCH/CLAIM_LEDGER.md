@@ -1958,7 +1958,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
 
-27 тезисов, ID от `CLM-HYMH004-SN-01` до `CLM-HYMH004-JTW-01`, все `projectLevel: true`. Полные поля (`notes`, `limits`, `evidenceGap`, `nextCheck`, `holds`) — в `data/claim-ledger-v1.json`. Компактный вид:
+28 тезисов, ID от `CLM-HYMH004-SN-01` до `CLM-HYMH004-JTW-01`, все `projectLevel: true`. Полные поля (`notes`, `limits`, `evidenceGap`, `nextCheck`, `holds`) — в `data/claim-ledger-v1.json`. Компактный вид:
 
 | CLM | Что утверждается | Статус |
 |---|---|---|
@@ -1972,7 +1972,8 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 | CLM-HYMH004-AF-01 | рукописи Уэйда 1749–1767 (датированные с 1750); древнейший — утраченный безымянный список, датируемый **по-разному**: «around 1745» (Зон о Стефане) против «ок. 1743/44» (справочная литература) | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-AF-02 | *Cantus Diversi* 1751 — **рукопись** Stonyhurst MS C vii 7, pp. 181–183; шифр подтверждён Зоном, каталог 2024 г. ставит раздел C VII на с. 158, но сама запись не прочитана | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
 | CLM-HYMH004-AF-03 | первый печатный текст — *Evening Office of the Church*, 1760, четыре строфы | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-AF-04 | первая музыка — Webbe 1782; 1792 — второе издание, не альтернатива | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-04 | первая музыка — Webbe 1782 (**принт прочитан**), 1792 — второе издание, не альтернатива | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-06 | принт 1782: «Another Prose on the Nativity», **Sixth Tone, G major**, только латынь, тройной «Venite adoremus»; ни автора слов, ни композитора не названо | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-AF-05 | Оукли ок. 1841 → печать 1846 → Мюррей 1852 → Бейкер HA&M 1861; **прочитан гимн 42** 1861 г.: четыре строфы Оукли с зачином Мюррея и тройным «O come, let us adore Him»; напев — «**Proper Tune**», Monk, автор не назван | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-01 | Уайтфилд 1753: **прочитано в принте** — четыре строфы, вступление «HARK! the Herald Angels sing / Glory to the new-born King», «Light and Life around he brings», «Fix in us thy heav'nly Home»; слова «welkin» в томе нет | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-02 | тезис «изменил **только** вступление» — **неверен**: ещё пять правок, подтверждено принтом 1753 | VERIFIED_NEGATIVE |
