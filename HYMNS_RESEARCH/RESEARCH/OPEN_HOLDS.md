@@ -15,10 +15,10 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 31 | 38 |
-| `LOCATOR_HOLD` | 53 | 30 |
-| `EVIDENCE_HOLD` | 8 | 18 |
-| `RIGHTS_HOLD` | 191 | 48 |
+| `ARCHIVE_HOLD` | 35 | 38 |
+| `LOCATOR_HOLD` | 54 | 30 |
+| `EVIDENCE_HOLD` | 9 | 18 |
+| `RIGHTS_HOLD` | 195 | 48 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -58,6 +58,8 @@
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-BERRY-1966` — Mother Thomas More (Mary Berry), «O come, O come, Emmanuel», The Musical Times 107/1483 (сентябрь 1966), с. 772  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-BURGERT-1921` — Edward Burgert, The Dependence of Part I of Cynewulf's Christ upon the Antiphonary (Washington, D.C.: Catholic University of America, 1921), с. 51, 62–63  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-COFFIN-1916` — Henry Sloane Coffin, Ambrose White Vernon (eds.), Hymns of the Kingdom of God, revised (New York: A. S. Barnes Company, 1916), № 37  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-DANIEL-1844` — Hermann Adalbert Daniel, Thesaurus Hymnologicus, t. II (Leipzig, 1844), с. 336  
@@ -78,9 +80,15 @@
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum (Кёльн: 1-е изд. 1633 — утрачено; 7-е изд. 1710, с. 269; переиздания до 1868)  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-PSALTERIOLUM-1715-GB` — Запись Google Books об издании Psalteriolum Cantionum Catholicarum (Fromart, 1715), 324 с. — без просмотра текста  
+  доступ: `CATALOG_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-RAINBOW-1959` — Bernarr Rainbow, «Thomas Helmore—II. The mystery of Veni Emmanuel», The Musical Times 100/1401 (ноябрь 1959), 621–622  
   доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-SIRENES-1715-VD18` — Sirenes, sive Hymnodia Sacra (Mainz: Mayerus, 1715), 142 с. — VD18 digital, Staatsbibliothek zu Berlin, Public Domain; приложение к Triplex Horologium  
+  доступ: `CATALOG_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
+  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-TRIPLEX-1693-SCAN` — Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009  
   доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-WESTMINSTER-1939-BIB` — The Westminster Hymnal (London: Burns & Oates, 1939), «New, revised ed.» — библиографические записи Open Library OL17200206M (с предисловием Дэвида Мэтью) и OL14967099M (music ed., ISBN 0223302945, OCLC 233140422)  
   доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
@@ -266,6 +274,8 @@
   доступ: `FULL_OBJECT_VERIFIED`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
   доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-TRIPLEX-1693-SCAN` — Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009  
+  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-B3` — Universitätsbibliothek Düsseldorf, MS B-3, л. 269r, ок. 810–829 — древнейший список семистрофной формы  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-BNF12044` — BnF, Paris, Latin 12044, л. 7v, XII в. — мелодический инципит  
@@ -356,6 +366,8 @@
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum (Кёльн: 1-е изд. 1633 — утрачено; 7-е изд. 1710, с. 269; переиздания до 1868)  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-PSALTERIOLUM-1715-GB` — Запись Google Books об издании Psalteriolum Cantionum Catholicarum (Fromart, 1715), 324 с. — без просмотра текста  
+  доступ: `CATALOG_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
   доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-AUG372` — Проповедь 372 «На Рождество Господне», приписываемая Августину, — цитата шестой строфы с именем Амвросия  
