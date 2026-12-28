@@ -12,5 +12,6 @@
 - evidence policy: [`data/repository-evidence-policy-v2.json`](data/repository-evidence-policy-v2.json);
 - public projection: [`data/public-projection-current-2026-08-02.json`](data/public-projection-current-2026-08-02.json);
 - artifact custody: [`data/artifact-custody-policy-v2.json`](data/artifact-custody-policy-v2.json).
+- карта отделов верхнего уровня: [`DEPARTMENTS.md`](DEPARTMENTS.md) — генерируется из [`data/research-departments-registry-v1.json`](data/research-departments-registry-v1.json), сверка — `scripts/validate_department_layout.py`.
 
 Не меняйте README/AGENT_RULES на следующий датированный authority-файл. При смене root authority обновляется registry и этот stable entrypoint одной транзакцией; CI проверяет их согласованность.
