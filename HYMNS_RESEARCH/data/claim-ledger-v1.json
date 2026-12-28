@@ -5399,7 +5399,7 @@
   {
    "id": "CLM-HYMH004-OLT-03",
    "topic": "O Little Town of Bethlehem: the first music print",
-   "claim": "Brooks's text and Redner's tune were first published together in William R. Huntington's The Church Porch: A Service Book and Hymnal for Sunday Schools (New York: E.P. Dutton, 1874), where the tune was named ST. LOUIS; in that collection Brooks's original fourth stanza was omitted, which became the usual custom.",
+   "claim": "Brooks's text and Redner's tune were first printed together in William R. Huntington's The Church Porch: A Service Book and Hymnal for Sunday Schools (New York: E.P. Dutton, 1874), where the tune was named ST. LOUIS. Two qualifications now attach to what was previously stated flatly. (1) The omission of Brooks's fourth stanza in that collection is reported by the secondary description only: the OCR of the 1874 copy shows four numbered stanza blocks in the order 1, 2, 4, 3, which is consistent with a shortened and reordered text but does not by itself prove which stanza was dropped. (2) A modern Hymnary biography of Redner gives 1894 as the first publication; that is a later secondary statement and is outweighed by the 1874 imprint read in the OCR, but it is recorded here so that the conflict is not rediscovered as new.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-HA-OLT"
@@ -5407,7 +5407,8 @@
    "notes": [
     "So 1874 is the date of the MUSIC print (text and tune together), not of the hymn's first publication.",
     "Huntington, not Redner, named the tune; Redner's own words are \"it was he who christened the music SAINT LOUIS\".",
-    "Brooks later changed the disputed fourth line to \"Son of the Mother mild\" and then dropped the stanza; the 1904 posthumous collection prints that state."
+    "Brooks later changed the disputed fourth line to \"Son of the Mother mild\" and then dropped the stanza; the 1904 posthumous collection prints that state.",
+    "Cross-checked 2026-12-28 against the parallel dossier DOSSIER_MUS-004_CHRISTMAS_CAROLS.md and its claims CLM-MUS-OLITTLE-TEXT / -CHURCH-PORCH-OCR / -FACSIMILES. They keep the stanza order and the 1870 priority under EVIDENCE_HOLD because only OCR-level access exists; the wording here was narrowed to match, and the 1894 counter-claim was added from their record."
    ],
    "holds": [
     "PUBLICATION_HOLD"

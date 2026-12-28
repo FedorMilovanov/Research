@@ -1988,7 +1988,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 | CLM-HYMH004-HK-06 | «The Great Four»: Кинг 1885, 52 сборника, четыре по 51 голосу (индекс 1-го ранга, с. 41 — прочитано у Кинга); оборот у Breed 1903, с. 85 | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-OLT-01 | Брукс: Вифлеем 24.12.1865; текст конец 1868; служба 27.12.1868 | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-OLT-02 | первый **текстовый** принт — 1870, диоцез Огайо | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-OLT-03 | первый **нотный** принт — 1874, *The Church Porch*, имя ST. LOUIS | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-OLT-03 | первый **нотный** принт — 1874, *The Church Porch*, имя ST. LOUIS; **оговорки** (сверка с MUS-004): опущение 4-й строфы — только по вторичному описанию (OCR даёт четыре блока в порядке 1, 2, 4, 3, что не доказывает, какая строфа снята), а биография Реднера на Hymnary называет 1894 — позднее вторичное утверждение против импринта 1874, прочитанного в OCR | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-OLT-04 | FOREST GREEN: «**Forest Green, 15**» в указателе напевов *English Hymnal* 1906 (гимн 15 = «O little town»); «Ploughboy» в томе отсутствует **с контролем** («Bethlehem» — 20 попаданий) | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-ANG-01 | франц. текст 1805 (Roche), только текст, 12 строф | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-ANG-02 | Чедвик, *Holy Family Hymns* 1860, ямбический | SUPPORTED_WITH_SCOPE_LIMITS |
