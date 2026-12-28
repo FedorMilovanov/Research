@@ -15,10 +15,10 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 24 | 45 |
-| `LOCATOR_HOLD` | 35 | 25 |
+| `ARCHIVE_HOLD` | 24 | 46 |
+| `LOCATOR_HOLD` | 35 | 24 |
 | `EVIDENCE_HOLD` | 6 | 20 |
-| `RIGHTS_HOLD` | 137 | 48 |
+| `RIGHTS_HOLD` | 138 | 49 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -107,6 +107,8 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-OLT-LITERAL-DEFECTS-CONFIRMED` — O Little Town: две правки подстрочника подтверждены печатью  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-SILENT-1833-EDITION` — Silent Night: первое издание — 1832, а не 1833  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-SILENT-HOCHHEILIG` — Silent Night: «пресвятая пара» как перевод «hochheilige Paar»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-NL-LIEDERENBANK-OFFLINE` — Access state of the Dutch Song Database  
@@ -255,8 +257,6 @@
   статус: `VERIFIED_NEGATIVE`
 - `CLM-CRIT-004-NEALE-FIRST` — Veni Emmanuel: «первый опубликованный поэтический английский перевод»  
   статус: `EVIDENCE_HOLD`
-- `CLM-CRIT-004-SILENT-1833-EDITION` — Silent Night: первое издание и происхождение трёх строф  
-  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-SILENT-AUTHENTISCHE-VERANLASSUNG` — Silent Night: что говорит документ 1854 года (по изложению Общества)  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-CRIT-004-SILENT-BASS-VS-BARITONE` — Silent Night: «Грубер — басом» против «баритон»  
@@ -367,6 +367,8 @@
 - `SRC-CRIT-HA-ADESTE` — Hymnology Archive, 'Adeste fideles' (ed. Bruce J. Fenner)  
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-CRIT-HA-HARK` — Hymnology Archive, 'Hark how all the welkin rings' (ed. Bruce J. Fenner)  
+  доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
+- `SRC-CRIT-STILLENACHT-ZEITTAFEL` — Stille-Nacht-Gesellschaft, 'Zeittafel' (stillenacht.at/forschung/zeittafel)  
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-ENSIE-VANDALE-1898` — Groot woordenboek der Nederlandsche taal (Van Dale, 1898) on Ensie  
   доступ: `LINK_ONLY`, права: `PERMISSION_REQUIRED`

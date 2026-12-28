@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 # CRIT-004 — источники рождественского цикла @hymnsforgod
 
-Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–8, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» и у страниц Hymnology Archive — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
+Разбор: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (волны 1–9, 2026-12-27). Класс C у энциклопедий и B1 у страницы Общества «Тихой ночи» и у страниц Hymnology Archive — не случайность: они годятся для ориентации и для постановки вопроса, но не заменяют документ, на который ссылаются.
 
 ## SRC-CRIT-WATTS-1719 — Isaac Watts, The Psalms of David, imitated in the language of the New Testament (1719)
 
@@ -2107,3 +2107,23 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Limits / caveats: A posthumous collected edition of 1903/1904, not the first printing of 1868/1874: it witnesses Brooks's text as his literary executors printed it, not the first appearance.
 - Limits / caveats: Read in the OCR text layer; page numbers visible only as bracketed running numbers ([12], [13]).
 - Limits / caveats: The variants 'silent stars' and 'dark streets' do occur in hymnals; this scan cannot decide which reading is 'original', only which one Brooks's own collection prints.
+
+## SRC-CRIT-STILLENACHT-ZEITTAFEL — Stille-Nacht-Gesellschaft, 'Zeittafel' (stillenacht.at/forschung/zeittafel)
+
+- URL: https://www.stillenacht.at/forschung/zeittafel
+- Source role/type: Educational chronology kept by the society that holds the Stille-Nacht archive
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PERMISSION_REQUIRED
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: 1818: the 'Urschrift', Autograph I, is for two solo voices, choir and guitar, dated 24 December 1818, lost
+- Supports: 1832, Leipzig: the publisher A. R. Friese printed the song in the music booklet 'Vier ächte Tyroler Lieder' under the title 'Stille Nacht!', without the authors' names and 'erheblich verändert'
+- Supports: Around 1860: Autograph VII (two voices and organ) 'befindet sich seit 1995 in der Musikaliensammlung des Salzburg-Museums' — 1995 is an acquisition date, not a composition date
+- Supports: 1995: Mohr's autograph is identified in Salzburg on 8 December, inscribed 'Text von Joseph Mohr mpia Coadjutor 1816' and 'Melodie von Fr. Xav. Gruber'; it was written before 1830
+- Supports: 1819: a lost songbook of Waidring (22 July 1819) is said to have contained the song in seven stanzas
+- Limits / caveats: A chronology page, not a document: no leaf or page numbers are given for the 1832 print.
+- Limits / caveats: It gives 1832 for the Friese print where de.wikipedia gives [1833]; the 1840 songbook 'Vier ächte Tiroler Lieder' is not mentioned in the part read.
+- Limits / caveats: It dates Mohr's autograph 'vor 1830', while the society's 'Texte & Noten' page says 'zwischen 1820 und 1825' — its own pages differ.
+- Limits / caveats: Protected text: quote the minimum.

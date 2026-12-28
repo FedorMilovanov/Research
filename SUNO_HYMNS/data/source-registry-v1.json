@@ -3659,6 +3659,33 @@
     "Read in the OCR text layer; page numbers visible only as bracketed running numbers ([12], [13]).",
     "The variants 'silent stars' and 'dark streets' do occur in hymnals; this scan cannot decide which reading is 'original', only which one Brooks's own collection prints."
    ]
+  },
+  {
+   "id": "SRC-CRIT-STILLENACHT-ZEITTAFEL",
+   "title": "Stille-Nacht-Gesellschaft, 'Zeittafel' (stillenacht.at/forschung/zeittafel)",
+   "url": "https://www.stillenacht.at/forschung/zeittafel",
+   "type": "Educational chronology kept by the society that holds the Stille-Nacht archive",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PERMISSION_REQUIRED",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "1818: the 'Urschrift', Autograph I, is for two solo voices, choir and guitar, dated 24 December 1818, lost",
+    "1832, Leipzig: the publisher A. R. Friese printed the song in the music booklet 'Vier ächte Tyroler Lieder' under the title 'Stille Nacht!', without the authors' names and 'erheblich verändert'",
+    "Around 1860: Autograph VII (two voices and organ) 'befindet sich seit 1995 in der Musikaliensammlung des Salzburg-Museums' — 1995 is an acquisition date, not a composition date",
+    "1995: Mohr's autograph is identified in Salzburg on 8 December, inscribed 'Text von Joseph Mohr mpia Coadjutor 1816' and 'Melodie von Fr. Xav. Gruber'; it was written before 1830",
+    "1819: a lost songbook of Waidring (22 July 1819) is said to have contained the song in seven stanzas"
+   ],
+   "limits": [
+    "A chronology page, not a document: no leaf or page numbers are given for the 1832 print.",
+    "It gives 1832 for the Friese print where de.wikipedia gives [1833]; the 1840 songbook 'Vier ächte Tiroler Lieder' is not mentioned in the part read.",
+    "It dates Mohr's autograph 'vor 1830', while the society's 'Texte & Noten' page says 'zwischen 1820 und 1825' — its own pages differ.",
+    "Protected text: quote the minimum."
+   ]
   }
  ]
 }

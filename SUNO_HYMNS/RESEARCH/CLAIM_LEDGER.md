@@ -1957,7 +1957,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 # CRIT-004 — рождественский цикл @hymnsforgod: тезисы разбора
 
-Карточка разбора: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (короткая сводка — §0); лист правок — Приложение A там же. Разбор не является одобрением: ни один гимн цикла не переводится в очередь на пение. Находки, снятые самим разбором (A9 в первой редакции, «бас против баритона», «конфликт 1846/1852»), — записаны в §4.7–4.14.
+Карточка разбора: `DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (короткая сводка — §0); лист правок — Приложение A там же. Разбор не является одобрением: ни один гимн цикла не переводится в очередь на пение. Находки, снятые самим разбором (A9 в первой редакции, «бас против баритона», «конфликт 1846/1852»), — записаны в §4.7–4.15.
 
 ### CLM-CRIT-004-POSTS-SHA — Объект разбора — именно релиз-кандидат, а не рабочая копия
 
@@ -2136,15 +2136,16 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Next check:** Открыть факсимиле 1854 г. (Stille Nacht Archiv Hallein) и прочитать описание первого исполнения.
 **HOLDs:** EVIDENCE_HOLD, LOCATOR_HOLD
 
-### CLM-CRIT-004-SILENT-1833-EDITION — Silent Night: первое издание и происхождение трёх строф
+### CLM-CRIT-004-SILENT-1833-EDITION — Silent Night: первое издание — 1832, а не 1833
 
-**Claim:** Первым печатным изданием был дрезденский летучий листок «Vier ächte Tyroler-Lieder» (Friese, 1833), за которым последовал одноимённый песенник 1840 года; уже в 1833 году напечатана трёхстрофная форма, собранная из 1-й, 6-й и 2-й строф шестистрофной рукописи.
+**Claim:** Пост: «в печать песнь вышла около 1833 года в сборнике тирольских песен». Хронология Общества «Тихой ночи» датирует печать 1832 годом: издатель A. R. Friese (Дрезден и Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» под заглавием «Stille Nacht!», без имён авторов и «erheblich verändert».
 
-**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-CRIT-STILLE-NACHT-DEWIKI, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
-**Notes:** Пост смешивает летучий листок и сборник и не сообщает главного: привычные три строфы — выбор печатника, а не структура автора.
-**Notes:** Это лучшее «альтернативное объяснение» для популярной формы гимна, и его в посте нет.
-**Notes:** Опора вторичная: до сверки с листком 1833 г. датировка остаётся с оговоркой.
-**HOLDs:** LOCATOR_HOLD
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-CRIT-STILLENACHT-ZEITTAFEL, SRC-CRIT-STILLE-NACHT-DEWIKI, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
+**Notes:** Дата поста («около 1833») сдвинута на год; точнее — 1832, и это не «сборник тирольских песен», а нотная тетрадь (Notenheft).
+**Notes:** «Erheblich verändert» важно для S6: первая печать — не авторизованный текст, а переделка без имён авторов.
+**Notes:** Сборник 1840 г. («Vier ächte Tiroler Lieder») в прочитанной части хронологии не упоминается — остаётся на уровне C, в правку не идёт.
+**Notes:** Де-вики даёт [1833]; расхождение литературы записано, а не сглажено.
+**HOLDs:** ARCHIVE_HOLD
 
 ### CLM-CRIT-004-SILENT-HAYDN-ATTRIBUTION — Silent Night: приписывание авторства Михаилу Гайдну
 
@@ -2418,3 +2419,12 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Notes:** O2: «безмятежный» (serene) вместо «dreamless»; и внутреннее противоречие поста: строка и примечание расходятся между собой.
 **Notes:** Обе правки внесены в Приложение A.1 и не требуют решения владельца.
 **HOLDs:** ARCHIVE_HOLD
+
+### CLM-CRIT-004-SILENT-AUTOGRAPH-VII-DATING — Silent Night / HYMH-004: «seit 1995» — дата поступления в музей, а не написания
+
+**Claim:** Хронология Общества: Автограф VII (ок. 1860, два голоса и орган) «befindet sich seit 1995 in der Musikaliensammlung des Salzburg-Museums». Значит «1863» и «1995» в параллельном досье HYMH-004 не конфликтуют: 1860-е — время написания, 1995 — год поступления в собрание.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-CRIT-STILLENACHT-ZEITTAFEL, SRC-CRIT-STILLENACHT-TEXTMUSIK · **Level:** project
+**Notes:** Это ответ на CONFLICT в досье HYMH-004; записан отдельной карточкой, чтобы его было видно из обеих веток.
+**Notes:** Там же: автограф Мора опознан 8 декабря 1995 г., надписи «Text von Joseph Mohr mpia Coadjutor 1816» и «Melodie von Fr. Xav. Gruber»; написан «vor 1830» — тогда как страница «Texte & Noten» того же Общества говорит «zwischen 1820 und 1825». Расхождение внутри одного источника фиксируется, а не выбирается.
+**HOLDs:** RIGHTS_HOLD
