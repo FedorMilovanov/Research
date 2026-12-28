@@ -4138,12 +4138,14 @@
     "RIGHTS_HOLD"
    ],
    "supports": [
-    "Appendix III: «Veni, veni, Emmanuel! Captivum solve Israel…», припев «Gaude, gaude, Emmanuel, Nascetur pro te, Israel»",
-    "Пять строф: Emmanuel; Iesse virga; Oriens; clavis Davidica; Adonai",
+    "Appendix III, с. 386: «Veni, veni, Emmanuel! Captivum solve Israel…», припев «Gaude, gaude, Emmanuel / Nascetur pro te, Israel»; в строфах 2–5 припев сокращён — «Gaude, gaude, Emmanuel etc.»",
+    "Пять строф: Emmanuel; Iesse **virgula**; Oriens; clavis Davidica; Adonai",
+    "Строфа 2: «De specu tuos tartari / Educ, **et** antro barathri» — с союзом et, которого нет в 1693 г.",
+    "Строфа 4: «Regna reclude **coelica**» (через oe), против **celica** в 1693 г. и **caelica** в ходовом тексте",
     "Чтение «Noctis depelle nebulas, dirasque noctis tenebras» — дважды noctis",
-    "Припев с «Nascetur» (а не «est natus»)"
+    "Сноски к номеру III нет: для номеров XIII–XX Даниэль указывает источник после текста, у III — не указывает"
    ],
-   "limits": "Страница прочитана по OCR-слою; нотация и выходные данные на листе не сверялись. Источник, из которого Даниэль взял текст, на прочитанном развороте не указан (вероятно Psalteriolum cantionum, но это не подтверждено). Пагинация приложения в скане сбита: указатель Даниэля отсылает к с. 336, а текст стоит на фолио ~386–389."
+   "limits": "Страница прочитана по OCR-слою (с. 386; колонцифра в OCR читается «886»); нотация не сверялась. Источник, из которого Даниэль взял текст, при номере III не указан, поэтому «Даниэль перепечатал Psalteriolum 1710 г.» остаётся вероятностью. Прежнее чтение «Iesse virga» было ошибкой распознавания («lesse vir^la» = virgula) и исправлено 2026-12-28."
   },
   {
    "id": "SRC-PHOS-VE-WESTMINSTER-1939-BIB",

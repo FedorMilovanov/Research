@@ -4087,7 +4087,8 @@
     "Феннер, воспроизводя Psalteriolum 1710 (Fig. 4b), читает припев как «Gaude, gaude, Emmanuel, est natus pro te, Israel»; в обиходной форме и у Неэла — «nascetur pro te, Israel». Расхождение не сглажено: см. CLM-PHOS-VE-REFRAIN-VARIANT.",
     "Пятистрофная форма 1710 г. в досье и карточке воспроизводится по вторичным перепечаткам; страница Даниэля, где она напечатана, пока не найдена (CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED).",
     "Хамахер (1960) о самом издании: «Das Büchlein selbst war nicht erreichbar» — то есть 1710 г. был недоступен и специалисту, который им занимался; маршрут «найти экземпляр» закрыт по крайней мере в доступных каталогах (STOP_DISCOVERY по 1710 г.).",
-    "Пятистрофность подтверждена независимо: Даниэль 1844 (Appendix III) печатает ровно пять строф — Emmanuel, Iesse virga, Oriens, clavis Davidica, Adonai."
+    "Пятистрофность подтверждена независимо: Даниэль 1844 (Appendix III) печатает ровно пять строф — Emmanuel, Iesse virgula, Oriens, clavis Davidica, Adonai.",
+    "2026-12-28: уточнено по перечитанной странице Даниэля (с. 386) — «Iesse virgula», не «virga»; прежнее чтение было ошибкой OCR."
    ],
    "holds": [
     "ARCHIVE_HOLD",
@@ -4692,7 +4693,7 @@
   {
    "id": "CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED",
    "topic": "Даниэль, II: гимн найден — Appendix III, пять строф, припев с «Nascetur»",
-   "claim": "Латинский текст гимна напечатан у Даниэля в томе II, в приложении (Appendix), статья III: «Veni, veni, Emmanuel! Captivum solve Israel…», пять строф (Emmanuel; Iesse virga; Oriens; clavis Davidica; Adonai) с припевом «Gaude, gaude, Emmanuel, Nascetur pro te, Israel». Указатели Даниэля отсылают к с. 336, но в скане текст стоит на фолио около 386–389: у приложения своя пагинация.",
+   "claim": "Латинский текст гимна напечатан у Даниэля в томе II, в приложении (Appendix), статья III, **с. 386**: «Veni, veni, Emmanuel! Captivum solve Israel…», пять строф (Emmanuel; Iesse virgula; Oriens; clavis Davidica; Adonai) с припевом «Gaude, gaude, Emmanuel, Nascetur pro te, Israel». Указатели Даниэля отсылают к с. 336, но там стоят секвенции о святых: у приложения своя пагинация, и текст стоит на с. 386. Источник, по которому Даниэль напечатал текст, при номере III не указан (для номеров XIII–XX он источник называет), поэтому перепечатка Псалтериолума 1710 г. — вероятность, а не факт.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "level": "series",
    "projectLevel": false,
@@ -4703,20 +4704,21 @@
    ],
    "notes": [
     "Найдено 2026-12-27 по указателю иниципов: «**Veni veni Immanuel» (звёздочки = приложение).",
-    "Пять строф Даниэля — Emmanuel, Iesse virga, Oriens, clavis Davidica, Adonai; Sapientia и Rex gentium отсутствуют.",
+    "Пять строф Даниэля — Emmanuel, Iesse virgula, Oriens, clavis Davidica, Adonai; Sapientia и Rex gentium отсутствуют.",
     "Припев: «Gaude, gaude, Emmanuel / Nascetur pro te, Israel» — то есть «nascetur», а не «est natus».",
     "Третья строфа: «Noctis depelle nebulas, dirasque noctis tenebras» — «noctis» дважды, как в 1710 г.",
     "Порядок строф совпадает с Hymnal Noted (Emmanuel, Jesse, Oriens, Key, Adonai), но у Неэла/в HN нет Sapientia и Rex gentium — значит пятистрофная форма не «усечённый семистрофный», а самостоятельная.",
-    "Источник, по которому Даниэль напечатал текст, на прочитанном развороте не указан: связь с Psalteriolum 1710 г. остаётся вероятной, но не доказанной."
+    "Источник, по которому Даниэль напечатал текст, на прочитанном развороте не указан: связь с Psalteriolum 1710 г. остаётся вероятной, но не доказанной.",
+    "2026-12-28: страница перечитана и сверена построчно с 1693 г. Даниэль печатает «Iesse virgula» (прежнее «virga» — ошибка OCR), «Educ, et antro barathri» (в 1693 г. союза et нет), «Regna reclude coelica» (у 1693 — celica, в ходовом тексте — caelica)."
    ],
    "holds": [
     "RIGHTS_HOLD"
    ],
-   "nextCheck": "Найти в томе II предисловие к Appendix или сноску к статье III — указан ли Psalteriolum 1710 г.",
+   "nextCheck": "Проверить предисловие приложения (страница перед номером I) и общий указатель источников Даниэля — назван ли Псалтериолум хоть раз.",
    "limits": [
     "Читался OCR-слой; пагинация приложения в скане сбита относительно указателя (336 против ~386–389)."
    ],
-   "evidenceGap": "Не прочитана сноска/предисловие приложения о происхождении текста; не сверена нотация."
+   "evidenceGap": "Источник Даниэля для Appendix III не указан; Psalteriolum 1710 г. не открыт."
   },
   {
    "id": "CLM-PHOS-VE-DANIEL-INDEX-336",

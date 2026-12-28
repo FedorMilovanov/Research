@@ -79,7 +79,7 @@
 ## 3. Почему семь строф не поём
 
 - **Опора.** Пятистрофная форма, наоборот, подтверждена ещё одним независимым свидетелем: Даниэль
-  (Thesaurus hymnologicus II, 1844, Appendix III) печатает ровно пять строф — Emmanuel, Iesse virga,
+  (Thesaurus hymnologicus II, 1844, Appendix III, с. 386) печатает ровно пять строф — Emmanuel, Iesse virgula,
   Oriens, clavis Davidica, Adonai — с припевом «Gaude, gaude, Emmanuel **nascetur** pro te, Israel»
   (`SRC-PHOS-VE-DANIEL-1844-APPENDIX`, прочитано 2026-12-27). Семистрофная форма держится на одном авторе XIX в. и одном припеве, который
   в 1710 г. не засвидетельствован. Для карточки, которая честно называет свой источник,
