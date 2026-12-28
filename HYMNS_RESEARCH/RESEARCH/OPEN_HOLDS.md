@@ -16,7 +16,7 @@
 | Вид | У источников | У тезисов |
 |---|---|---|
 | `ARCHIVE_HOLD` | 56 | 64 |
-| `LOCATOR_HOLD` | 75 | 55 |
+| `LOCATOR_HOLD` | 75 | 54 |
 | `EVIDENCE_HOLD` | 25 | 41 |
 | `RIGHTS_HOLD` | 227 | 76 |
 
@@ -436,8 +436,6 @@
 - `CLM-DUTCH-004-TEXT` — DUTCH-004 source text and title  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-AF-02` — Adeste fideles: what "Cantus Diversi 1751" is  
-  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
-- `CLM-HYMH004-HK-03` — Hark! The Herald Angels Sing: pagination of the 1753 first issue  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-SN-02` — Silent Night: Gruber-Autograph VII  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`

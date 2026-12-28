@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 ## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
 
-Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 28 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
+Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 29 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
 
 | SRC | Что это | Класс | Доступ | Локатор | Права |
 |---|---|---|---|---|---|
@@ -1863,6 +1863,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 | SRC-HYMH004-STILLENACHT-GREIS-2017 | Stille Nacht Gesellschaft, «Erster Stille-Nacht-Textdruck in Steyr vor 1832 bewiesen» (23.08.2017): листок Greis — до 1832, шесть строф | A3 | полностью (страница) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-AM-1861 | *Hymns Ancient and Modern* 1861, Monk — экземпляр Бейкера (`modeance00chur`): гимны 42 «O come, all ye faithful» (4 строфы, тройной рефрен) и 43 «Hark! the herald-angels sing» (3 строфы + рефрен, два напева); в нотном экземпляре `hymnsancientmode00unse` напев подписан «Proper Tune — W. H. Monk … 42» | A1 | частично | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-WESLEY-1739 | Уэсли, *Hymns and Sacred Poems* (Strahan, 1739), «Hymn for Christmas-Day», лист 219 скана ECCO/BIM (`bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1739_1`): зачин «HARK how all the Welkin rings», вторая строфа кончается «Universal Nature say / CHRIST, the Lord, is born to Day!» — строки «With th' angelic host proclaim» в 1739 г. **нет** | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1753B | Уайтфилд, *A Collection of Hymns for Social Worship* (Strahan, 1753) — **вторая копия** того же издания (`bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1753`, 157 изображений, машинный указатель страниц, confidence 39): гимн начинается на листе 35 («ARK \| the Herald Angels ſing»), строфа 7 «Fix in us thy heav'nly Home» — на листе 36 ⇒ с. 24–25; соседи по оглавлению — с. 23 и 25 | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-BEATTIE-CAROLS | каталог Бити, item 01 (Уайтфилд 1753) | C | частично | грубый | RIGHTS_UNKNOWN |
 | SRC-HYMH004-SALZBURGERLAND-VERBREITUNG | SalzburgerLand, «Verbreitung» — только ссылка | C | ссылка | нет | RIGHTS_UNKNOWN |
 
