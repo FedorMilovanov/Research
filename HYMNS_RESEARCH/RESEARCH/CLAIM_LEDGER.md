@@ -2306,12 +2306,13 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-CRIT-004-SILENT-AUTHENTISCHE-VERANLASSUNG — Silent Night: что говорит документ 1854 года (по изложению Общества)
 
-**Claim:** По изложению Общества «Тихой ночи», документ Грубера от 30 декабря 1854 г. описывает заказ как мелодию «для двух солистов, с хором и сопровождением гитары», а первое исполнение — как пение Мора (тенор, гитара) и Грубера (бас); автограф Мора, найденный в 1995 г., несёт надписи «Text von Joseph Mohr mpia Coadjutor 1816» и «Melodie von Fr: Xav: Gruber».
+**Claim:** По изложению Общества «Тихой ночи», документ Грубера «Authentische Veranlassung» от 30 декабря 1854 г. описывает мелодию как написанную «для двух солистов, с хором и сопровождением гитары», а первое исполнение — как пение Мора (тенор, гитара) и Грубера (бас); поводом к документу был не заказ, а запрос Королевско-Прусской придворной капеллы Берлина в аббатство Св. Петра о создателях песни. Автограф Мора, найденный в 1995 г., несёт надписи «Text von Joseph Mohr mpia Coadjutor 1816» и «Melodie von Fr: Xav: Gruber».
 
-**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-CRIT-STILLENACHT-GESELLSCHAFT, SRC-CRIT-STILLE-NACHT-DEWIKI, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-CRIT-STILLENACHT-GESELLSCHAFT, SRC-CRIT-STILLENACHT-ZEITTAFEL, SRC-HYMH004-STILLENACHT-ZEITTAFEL, SRC-CRIT-STILLE-NACHT-DEWIKI, SRC-CRIT-HYMNSFORGOD-CYCLE-V1 · **Level:** project
 **Notes:** Уточнение к посту: первый заказ предусматривал не только дуэт, но и хор — «2 Solostimmen sammt Chor»; пост говорит только о дуэте.
 **Notes:** Изложение Общества и де-вики расходятся в слове «бас/баритон», но сходятся в остальном: D-Dur, гитара, паралитургическая служба, автограф 1995 г.
-**Notes:** Опора вторичная (B1 + C); сам документ 1854 г. не читался, факсимиле в архиве Халляйна остаётся открытым адресом.
+**Notes:** Опора вторичная (B1 + A3); сам документ 1854 г. не читался, факсимиле в архиве Халляйна остаётся открытым адресом.
+**Notes:** Исправление волны 22: слово «заказ» стояло здесь неверно. Хронология Общества (`SRC-HYMH004-STILLENACHT-ZEITTAFEL`) называет 1854 год «Anfrage» — запрос придворной капеллы о создателях песни; ответом на него и стал документ от 30.XII.1854. Заказа на музыку в 1854 г. не было.
 **HOLDs:** LOCATOR_HOLD, RIGHTS_HOLD
 
 ### CLM-CRIT-004-HARK-WHITEFIELD-FULL-SCOPE — Hark: объём правки Уайтфилда (перечень целиком)
@@ -2389,7 +2390,8 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Claim:** По реестру Общества «Тихой ночи», Urschrift Грубера от 24 декабря 1818 г. написана «für zwei Solostimmen und Chor, mit Gitarrebegleitung» — два солиста, хор и гитара (автограф утрачен).
 
 **Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-CRIT-STILLENACHT-TEXTMUSIK, SRC-CRIT-STILLENACHT-GESELLSCHAFT · **Level:** project
-**Notes:** Это усиливает W6: пост описывает только дуэт, но и заказ 1854 г., и сама Urschrift включают хор.
+**Notes:** Это усиливает W6: пост описывает только дуэт, а и первое исполнение по документу 1854 г., и описание Urschrift включают хор.
+**Notes:** Исправление волны 22: автограф утрачен, поэтому он не может быть локатором. Описание состава принадлежит реестру Общества (`SRC-CRIT-STILLENACHT-TEXTMUSIK`); в применённом патче для VCM стоит недоказуемая формулировка «так она описана и в утраченной Urschrift 1818 года» — переписать следующей серией (Errata в `handoff/hymnsforgod-crit004/README.md`).
 **Notes:** Формулировка для поста без спора о премьере: «написано для двух солистов и хора с гитарой» — так у Общества.
 **Notes:** Оговорка: автограф утрачен, известен по описанию Общества и по литературе (Gassner 1968; Denkmäler der Musik in Salzburg, 1987).
 **HOLDs:** RIGHTS_HOLD
@@ -2908,4 +2910,14 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Notes:** Оговорка против поспешного вывода об ошибке Нила: латинская традиция знает и вариант настоящего времени («est natus»), поэтому «Is born» может отражать вариант, а не сдвиг; PHOS-009 держит оба чтения в `SRC-PHOS-VE-PSALTERIOLUM`.
 **Notes:** Тезис соседа `CLM-PHOS-VE-RU-DERIVATION-FIX` остаётся их; здесь он подтверждён с другой стороны и не переписан.
 **Notes:** Русское чтение «придёт» взято из реестра PHOS-009 (две сетевые передачи русского текста), мной не перепроверялось; русский текст под RIGHTS_HOLD, в очередь на пение не переносится.
+**HOLDs:** RIGHTS_HOLD
+
+### CLM-CRIT-004-SILENT-1854-NOT-COMMISSION — Stille Nacht: 1854 год — запрос о подлинности, а не заказ
+
+**Claim:** В 1854 году никакого заказа на «Stille Nacht» не было: Королевско-Прусская придворная капелла Берлина обратилась в аббатство Св. Петра в Зальцбурге с запросом (Anfrage) о создателях песни, и ответом на этот запрос стал документ Грубера «Authentische Veranlassung» от 30 декабря 1854 г. Этот документ — свидетельство о подлинности и о первоначальном составе (два солиста, хор, гитара), а не заказ. Слово «заказ 1854 года» в посте и в моей прежней формулировке правки неверно.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CRIT-STILLENACHT-ZEITTAFEL, SRC-HYMH004-STILLENACHT-ZEITTAFEL, SRC-CRIT-STILLENACHT-GESELLSCHAFT · **Level:** project
+**Notes:** Волна 22, 2026-12-28. Повод: соседняя полоса (HYMH-004, #702 §4.3) разбирает тот же 1854 год и говорит именно о запросе; у меня в листе правок и в тезисах стояло «заказ».
+**Notes:** Моя собственная ошибка, не ошибка объекта: в посту 1854 год вообще не упоминается.
+**Notes:** Практическое следствие: в правке для VCM 1854 год либо не упоминается, либо называется ответом на запрос о подлинности.
 **HOLDs:** RIGHTS_HOLD
