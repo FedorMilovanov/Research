@@ -22,7 +22,7 @@
 
 **Метаданные для файлов:** название `Свет Отрадный`, автор `автор неизвестен` (или `Anonymous`), альбом `Господь Бог — Сила Моя`, жанр `Христианский гимн`.
 
-Подробности и обоснования: стили — [`PHOS-001_STYLE.md`](PHOS-001_STYLE.md), текст — [`PHOS-001_LYRICS.md`](PHOS-001_LYRICS.md), решения перевода — [`../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md`](../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md).
+Подробности и обоснования: стили — [`PHOS-001_STYLE.md`](PHOS-001_STYLE.md), текст — [`PHOS-001_LYRICS.md`](PHOS-001_LYRICS.md), решения перевода — [`../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md`](../../HYMNS_RESEARCH/RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md).
 
 ---
 

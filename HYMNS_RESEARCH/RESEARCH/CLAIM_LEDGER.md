@@ -62,7 +62,7 @@ Claim status is a project-local review label, not a new source class and not the
 
 **Limits / next action:** Do not present 4 January 1674 as a clean, unproblematic date from the original print until the page image is visually checked and the emendation documented. The date HOLD applies to this claim, not to all other content in the poem.
 
-**HOLDs:** EVIDENCE_HOLD, RIGHTS_HOLD
+**HOLDs:** RIGHTS_HOLD
 
 ## CLM-DUTCH-002-RUTGERS — Source of Russian hymn Блаженно, блаженно — быть ничем
 
@@ -222,7 +222,7 @@ Added after reading the 1676 printing directly (both Hert-sterckte poems and *De
 
 **Next check:** Acquire the 1674 pamphlet (STCN / KB / UBA / Delpher) and collate its four poems against the 1676 printing, recording whether II is present and how it is dated.
 
-**HOLDs:** EVIDENCE_HOLD, RIGHTS_HOLD
+**HOLDs:** RIGHTS_HOLD
 
 ## CLM-DUTCH-004-TEXT — DUTCH-004 source text and title
 
@@ -436,7 +436,7 @@ Review state: **SUPPORTED_WITH_SCOPE_LIMITS**. HOLDs: RIGHTS_HOLD.
 
 **Evidence gap:** The printed 1938 Hervormde Bundel has not been collated; only third-party web transcriptions were read.
 
-**HOLDs:** EVIDENCE_HOLD, RIGHTS_HOLD
+**HOLDs:** RIGHTS_HOLD
 
 ## CLM-DUTCH-002-EXPRESSIONS — DUTCH-002: zielverdervend eigen, heylsaam Niet, Alles hoort den Hemel toe, Voor 't geloof is alles goed
 
@@ -496,7 +496,7 @@ Review state: **SUPPORTED_WITH_SCOPE_LIMITS**. HOLDs: RIGHTS_HOLD.
 
 **Evidence gap:** Neither the 1681 and 1718 reprints nor the printed 1938 bundel have been collated; the melody of the 1665 tune is untraced.
 
-**HOLDs:** EVIDENCE_HOLD, RIGHTS_HOLD
+**HOLDs:** RIGHTS_HOLD
 
 ## Fifth-pass additions and revisions — 2026-10-25
 
@@ -538,7 +538,7 @@ Review state: **SUPPORTED_WITH_SCOPE_LIMITS**. HOLDs: RIGHTS_HOLD.
 
 **Next check:** Re-read image p. 724 of Delpher MMKB06:000000593 for stanza 1, or take it from a page image rather than the OCR.
 
-**HOLDs:** EVIDENCE_HOLD, RIGHTS_HOLD
+**HOLDs:** RIGHTS_HOLD
 
 ### Revised: CLM-DUTCH-002-EXPRESSIONS
 
@@ -628,7 +628,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 **Next check:** Inspect the 1676 page images of pp. 155-158 (and the 1727 printing where they differ) and record the readings of I.3, VII.3, VII.8, VIII.2 and the stanza-VIII line count. Until then no wording is called definitive.
 
-**HOLDs:** EVIDENCE_HOLD, RIGHTS_HOLD
+**HOLDs:** RIGHTS_HOLD
 
 ### Revised: CLM-DUTCH-005-TEXT
 
@@ -778,7 +778,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 **Limits / next action:** Locators: 1676 text `lode002uyt_01_01_0062.php` (pp. 158–160); 2005 item 57, pp. 268–271; register pp. 663–664. The print abbreviates the closing couplet to `Dat is om uwent wil, O! etc.` in stanzas VI–XI and varies it otherwise, so an adaptation must neither add nor restore those lines. **Held:** the text layer stops before the final rhyme word of stanza XV (`mijn eer`), so the closing line needs the page image of p. 160. Camphuysen's song is named but not acquired, and no melody claim follows from the direction.
 
-**HOLDs:** EVIDENCE_HOLD, RIGHTS_HOLD
+**HOLDs:** RIGHTS_HOLD
 
 ## Ancient-hymn lane (PHOS-001) — added 2026-10-26
 
@@ -1354,7 +1354,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-PHOS-CLEM-HYMN-TEXT — Полный греческий текст гимна: все 65 стихов выписаны
 
-**Claim:** Текст гимна доступен целиком: `SUNO_HYMNS/RESEARCH/TEXT_PHOS-007_CLEMENT_HYMN_GRC.md`, стихи 1–65 по изданию Штелина 1905 г. (с. 291–292), выписанные из размеченной оцифровки того же издания в корпусе First1KGreek (`tlg0555.tlg002`, CC BY-SA 4.0). Прежде стихи 1–24 нельзя было цитировать вовсе: на с. 291 они набраны в два столбца (1–11 и 12–24) и распознавание скана склеивало столбцы построчно. Теперь начало читается: «Στόμιον πώλων ἀδαῶν, πτερὸν ὀρνίθων ἀπλανῶν, οἴαξ νηῶν ἀτρεκής, ποιμὴν ἀρνῶν βασιλικῶν· τοὺς σοὺς ἀφελεῖς παῖδας ἄγειρον, αἰνεῖν ἁγίως, ὑμνεῖν ἀδόλως ἀκάκοις στόμασιν παίδων ἡγήτορα Χριστόν …». **Это не новый источник текста и не осмотр рукописи**: та же рукописная база (M, F), те же конъектуры издания 1905 г.; прибавилось лишь то, что вёрстка страницы прочитана правильно. Для правила серии это ничего не меняет: критерий Смита гимн не проходит по богослужебному употреблению, а не по тексту.
+**Claim:** Текст гимна доступен целиком: `HYMNS_RESEARCH/RESEARCH/TEXT_PHOS-007_CLEMENT_HYMN_GRC.md`, стихи 1–65 по изданию Штелина 1905 г. (с. 291–292), выписанные из размеченной оцифровки того же издания в корпусе First1KGreek (`tlg0555.tlg002`, CC BY-SA 4.0). Прежде стихи 1–24 нельзя было цитировать вовсе: на с. 291 они набраны в два столбца (1–11 и 12–24) и распознавание скана склеивало столбцы построчно. Теперь начало читается: «Στόμιον πώλων ἀδαῶν, πτερὸν ὀρνίθων ἀπλανῶν, οἴαξ νηῶν ἀτρεκής, ποιμὴν ἀρνῶν βασιλικῶν· τοὺς σοὺς ἀφελεῖς παῖδας ἄγειρον, αἰνεῖν ἁγίως, ὑμνεῖν ἀδόλως ἀκάκοις στόμασιν παίδων ἡγήτορα Χριστόν …». **Это не новый источник текста и не осмотр рукописи**: та же рукописная база (M, F), те же конъектуры издания 1905 г.; прибавилось лишь то, что вёрстка страницы прочитана правильно. Для правила серии это ничего не меняет: критерий Смита гимн не проходит по богослужебному употреблению, а не по тексту.
 
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-CLEM-FIRST1K-PAED, SRC-PHOS-CLEM-STAEHLIN-1905 · **Level:** series
 **Notes:** Закрывает пункт 1 остатка (части 10, 11, 12): «с. 291, стихи 1–24 — в OCR перепутаны».; Счёт 65 подтверждён независимо: разметка нумерует стихи и доходит до 65; граница с. 292 стоит после стиха 24 (CLM-PHOS-CLEM-VERSE-COUNT).; Две поправки к моей записи стихов 25–65: V. 30 `ἅγι᾿` (элизия), V. 31 `ἀνεπάφων` (ударение на -πα-).;
@@ -1996,6 +1996,386 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Три поправки к проверяемым тезисам:** (1) Уайтфилд изменил не только вступление (HK-02); (2) у «O Little Town» текстовый принт 1870 старше нотного 1874 (OLT-02/03); (3) атрибуция Гайдну относится к запросу 1854 г., а не к принту 1832/[1833] (SN-05). Плюс методическая: ESTC не подтверждает рукописи — *Cantus Diversi* 1751 подтверждается только каталогом архива (AF-02).
 
 **Одно расхождение, не поправка:** дата поступления Autograph VII в Salzburg Museum. Хронология Общества — «seit 1995»; заявка 2011 — «als Geschenk von F.X. Grubers Sohn Franz seit 1863». Обе стороны прочитаны, обе могут быть верны в разных смыслах (лист пришёл в 1863, в Musikaliensammlung — в 1995), но ни один документ этого не говорит. Год не усреднять (SN-02).
+### CLM-PHOS-VE-ANTIPHONS-DATING — Великие «O»-антифоны: VIII век как конвенция
+
+**Claim:** Семь великих антифонов датируются предположительно VIII в. Это конвенция, а не документ: ни одного списка VIII в. нет, древнейший известный список — IX в. Поэтому формулировка «антифоны VIII века» допустима только со словом «предположительно» и с указанием, что она опирается на позднейшую датировку по косвенным признакам.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-HYMNSOCIETY-T34, SRC-PHOS-VE-WIKIPEDIA-OCE · **Level:** series
+**Notes:** Феннер: «The seven great O antiphons probably date from the 8th century».
+**Notes:** Покни: антифоны «have been in use since at least the ninth century» — то есть нижняя граница у него IX в., а не VIII.
+**Notes:** Расхождение между «VIII в.» и «по крайней мере IX в.» в двух источниках — и есть причина статуса.
+**Limits:** Обе опоры — B1/A2 без первичного документа; тезис не может быть единственной опорой спорной датировки.
+
+### CLM-PHOS-VE-OLDEST-LIST-BNF17436 — Древнейшая серия антифонов: BnF Latin 17436, 860–877
+
+**Claim:** Древнейший известный список полной серии великих антифонов — BnF Latin 17436 (Compiègne 53): градуал на л. 1–30v и антифонарий на л. 31v–107v, 109 листов, 860–877 гг., дворцовая школа Карла Лысого. Антифоны стоят на л. 36, по описанию Феннера — с двумя добавочными («O virgo virginum», «Orietur sicut sol»).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-ANTIPHONS-BNF17436, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-HYMNSOCIETY-T34 · **Level:** series
+**Notes:** Каталог BnF подтверждает шифр, состав, датировку и происхождение — это единственная часть тезиса, проверенная по каталогу.
+**Notes:** Слово «древнейший» принадлежит Феннеру, а не каталогу: BnF не сравнивает кодексы.
+**Notes:** Фолиация (л. 36) и заголовок «Antiphonae majores in Evangelio» — B1.
+**Limits:** Факсимиле не открывалось; «старейшинство» списка не проверено по другим кодексам IX–X вв.
+**HOLDs:** LOCATOR_HOLD
+
+### CLM-PHOS-VE-ANTIPHON-COUNT — Семь антифонов — римская нормализация, а не число в рукописи
+
+**Claim:** Счёт антифонов не семь. Римский бревиарий поёт семь (17–23 декабря), англосаксонская практика добавляла восьмой «O virgo virginum», кодекс из Компьеня содержит семь плюс добавки, у Харткера (St. Gallen 390) — двенадцать. Значит выражения «семь антифонов» и «полная серия» относятся к разным традициям, и смешивать их нельзя.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-HYMNSOCIETY-T34, SRC-PHOS-VE-CHRISTIAN-PURE-2026 · **Level:** series
+**Notes:** Покни: «eight antiphons sung before and after the Magnificat»; «the original antiphons are eight in number».
+**Notes:** Феннер: «plus two additional antiphons» — то есть девять в кодексе.
+**Notes:** Хоуп (1846) и Hymnal Noted, ч. II, включают восьмой антифон — именно потому, что работали в английской традиции.
+**Limits:** Число антифонов в кодексе не подтверждено факсимиле; расхождение 8/9 остаётся открытым.
+
+### CLM-PHOS-VE-PSALTERIOLUM-1633 — Psalteriolum: первое издание 1633, 7-е — 1710, переиздания до 1868
+
+**Claim:** Сборник Psalteriolum Cantionum Catholicarum составлен Иоанном Херингсдорфом SJ и впервые издан в Кёльне в 1633 г.; 7-е издание вышло в Кёльне в 1710 г. (типография Иоанна Эверхарда Фромарта) с приложением «Novum et notabile Auctuarium Sirenum»; переиздания продолжались до 1868 г., всего около 50.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-HAMACHER-1960, SRC-PHOS-VE-DEUTSCHE-BIOGRAPHIE, SRC-PHOS-VE-DEWIKI-HERINGSDORF · **Level:** series
+**Notes:** Саутвелл (1676): «Psalteriolum Cantionum Catholicarum 1633 Coloniae et alibi saepius recusum» — атрибуция и дата от биографа-современника.
+**Notes:** Титул 1710 г. приведён у Duhr (1913) и пересказан Хамахером (1960).
+**Notes:** Deutsche Biographie: «circa 50 Auflagen»; de.wikipedia: «zahlreiche Neuauflagen bis 1868».
+**Limits:** Ни одно издание не открыто; «50 изданий» — оценка справочника, не счёт по каталогу.
+**HOLDs:** ARCHIVE_HOLD
+
+### CLM-PHOS-VE-NO-1610 — «1610» — опровергнутая дата первого издания
+
+**Claim:** Тезис «Psalteriolum впервые издан в 1610 г.» неверен. Херингсдорф родился 4 мая 1606 г. в Нойенкирхене под Мелле, в 1610 ему было четыре года; в Общество Иисуса он вступил в 1629 г. в Трире, первое издание сборника — Кёльн, 1633. «1610» есть испорченное «1633».
+
+**Review state:** VERIFIED_NEGATIVE · **Sources:** SRC-PHOS-VE-DEUTSCHE-BIOGRAPHIE, SRC-PHOS-VE-DEWIKI-HERINGSDORF, SRC-PHOS-VE-HAMACHER-1960, SRC-PHOS-VE-WIKIPEDIA-OCE · **Level:** series
+**Notes:** Опровержение не требует скана: достаточно даты рождения и даты первого издания.
+**Notes:** Тезис живёт в англоязычной Википедии («first assembled … 1610») и в старой редакции статьи цикла — оба места подлежат правке.
+**Notes:** Формула правки: «впервые издан в Кёльне в 1633 г.; 7-е издание — 1710».
+**Limits:** Дата первого издания 1633 держится на Саутвелле (1676) в передаче Хамахера и на NDB, а не на титульном листе: экземпляр 1633 г. утрачен.
+
+### CLM-PHOS-VE-TRIPLEX-1693 — Triplex Horologium 1693: свидетельство старше 1710
+
+**Claim:** Метрический латинский текст засвидетельствован печатно раньше 1710 г.: Triplex Horologium Juventutis Studiosae, Вестфалия, 1693, где он уже имеет пять строф. Поэтому «впервые напечатан в 1710 году» неверно; верно «древнейшее сохранившееся свидетельство — 1693, по указанию Феннера».
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-PHOS-VE-TRIPLEX-1693, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-OLDROMAN-2026 · **Level:** series
+**Notes:** Феннер описывает сборник и воспроизводит разворот; Old Roman независимо называет тот же год и место.
+**Notes:** Слово «находка» к 1693 неприменимо: это библиографическое указание, а не открытие рукописи.
+**Evidence gap:** Сборник не открыт и в каталогах не проверен: два вторичных описания не заменяют титульный лист.
+**Next check:** Найти Triplex Horologium Juventutis Studiosae (1693) в VD17 или в каталоге Кёльнской библиотеки; снять дату и место по титулу.
+**Limits:** Сам сборник не открыт и в каталогах не проверен.
+**Limits:** Вопрос о том, зависит ли 1693 от 1633 или наоборот, не решён.
+**HOLDs:** ARCHIVE_HOLD, EVIDENCE_HOLD, LOCATOR_HOLD
+
+### CLM-PHOS-VE-1710-FIVE-STANZAS — Форма 1710 г.: пять строф, без Sapientia и Rex gentium
+
+**Claim:** В издании 1710 г. (с. 269) текст имеет пять строф с припевом и начинается с Emmanuel; антифоны Sapientia и Rex gentium опущены, припев — «Gaude, gaude! Emmanuel nascetur pro te, Israel». Это форма, которую перевели Неэл и Гелмор.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-PSALTERIOLUM, SRC-PHOS-VE-HYMNSOCIETY-T34, SRC-PHOS-VE-OLDROMAN-2026, SRC-PHOS-VE-HAMACHER-1960, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE · **Level:** series
+**Notes:** Покни: «only five verses with the refrain, whereas the original antiphons are eight».
+**Notes:** Old Roman: «Both witnesses contain five stanzas … The antiphons addressed to divine Wisdom and the King of the Nations were omitted, whilst that addressed to Emmanuel was placed first».
+**Notes:** Хамахер (1960) знал только 8-е издание, 1718, — расхождение о «древнейшей сохранившейся копии» снято оговоркой.
+**Notes:** Феннер, воспроизводя Psalteriolum 1710 (Fig. 4b), читает припев как «Gaude, gaude, Emmanuel, est natus pro te, Israel»; в обиходной форме и у Неэла — «nascetur pro te, Israel». Расхождение не сглажено: см. CLM-PHOS-VE-REFRAIN-VARIANT.
+**Notes:** Пятистрофная форма 1710 г. в досье и карточке воспроизводится по вторичным перепечаткам; страница Даниэля, где она напечатана, пока не найдена (CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED).
+**Notes:** Хамахер (1960) о самом издании: «Das Büchlein selbst war nicht erreichbar» — то есть 1710 г. был недоступен и специалисту, который им занимался; маршрут «найти экземпляр» закрыт по крайней мере в доступных каталогах (STOP_DISCOVERY по 1710 г.).
+**Evidence gap:** Скан 1710 г. не открыт: пять строф и отсутствие Sapientia/Rex подтверждены двумя вторичными описаниями, не страницей.
+**Next check:** Открыть Psalteriolum, 7-е изд. (Кёльн, 1710), с. 269 — по копии, с которой работал Феннер, либо по каталогам Кёльна.
+**Limits:** Скан 1710 г. не открыт.
+**Limits:** «Древнейшая сохранившаяся копия — 1710» писать нельзя (Хамахер: 1718).
+**HOLDs:** ARCHIVE_HOLD, EVIDENCE_HOLD
+**Notes:** Пятистрофность подтверждена независимо: Даниэль 1844 (Appendix III) печатает ровно пять строф — Emmanuel, Iesse virga, Oriens, clavis Davidica, Adonai.
+
+### CLM-PHOS-VE-MOHR-ADDITIONS — Строфы Sapientia, Rex gentium и «Mox veniet Emmanuel» — Мор, 1874/1878
+
+**Claim:** Строфы Sapientia и Rex gentium добавлены к пятистрофной форме в XIX в.: сначала Cäcilia (1874), затем Cantiones Sacrae (1878), где текст напечатан в семи строфах в порядке антифонов (Sapientia, Adonai, Jesse, Clavis, Oriens, Rex gentium, Emmanuel) и озаглавлен «Veni, o Sapientia» (гимн № 36, с. 82–83, Frederick Pustet, Ratisbon–New York–Cincinnati). Йозеф Герман Мор — издатель и автор этих двух строф, а не переводчик гимна.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-MOHR-1878-SCAN, SRC-PHOS-VE-MOHR, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-OLDROMAN-2026 · **Level:** series
+**Notes:** Импринт: на титуле «RATISBON, NEW YORK & CINCINNATI, FREDERICK PUSTET, 1878»; London (Burns & Oates) и Dublin (M. H. Gill) — агенты. «London 1878» в описаниях — не место издания.
+**Notes:** Заголовок гимна — «Veni, o Sapientia», а не «Veni, veni, Emmanuel»: название по первой строфе переставленного порядка.
+**Notes:** Строфа 6 в скане: «Veni, Redemptor hominum» (не «omnium»); строфа 5: «Dirasque mortis tenebras» (не «noctis») — обе правки принадлежат Мору.
+**Notes:** Копирайт на обороте титула: «in the year 1874, by Erwin Steinback, of the firm of Fr. Pustet» — след связи с изданием 1874 г.
+**Limits:** Читался OCR-слой; строфы 1–4 восстановлены частично (зачины и отдельные стихи).
+**Limits:** Cäcilia 1874 не открыта: первенство 1874 г. перед 1878 г. держится на Феннере и Old Roman.
+**HOLDs:** RIGHTS_HOLD
+
+### CLM-PHOS-VE-HN-DOUBLE-DATE — Hymnal Noted, ч. II: слова 1855, музыка 1856 — одна дата недопустима
+
+**Claim:** Hymnal Noted, ч. II: гимн № 65 (в совмещённой нумерации № 30) на с. 131 — «Veni, veni Emmanuel», «Advent. From a French Missal in the National Library, Lisbon», пять строф в ревизии Неэла: «And ransom captive Israel», припев «Shall be born for thee, O Israel!». Раздельные даты (слова 1855, издание с напевами 1856) в литературе устойчивы, но титульные листы в проверенном скане не читались: подтверждён сам гимн и подпись, не даты.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-HN-SCAN, SRC-PHOS-VE-HYMNAL-NOTED-P2, SRC-PHOS-VE-HYMNS-AND-CAROLS, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE · **Level:** series
+**Notes:** Скан: `bub_gb_2E3Dya5ON5oC`, с. 129–131; шапка «65 (or 30) Veni, veni Emmanuel», подзаголовок «Advent. From a French Missal in the National Library, Lisbon».
+**Notes:** Пять строф и их порядок: Emmanuel, Jesse's Rod, Orient, David's Key, Lord of Might; после каждой — припев полностью.
+**Notes:** Ревизия против 1851 г. подтверждена страницей: «loose» → «ransom», «Is born» → «Shall be born».
+**Notes:** В части II напечатаны два разных обработки антифонов: гимн № 65 (этот) и «The Greater Antiphons» — дословный перевод Бересфорда Хоупа с восьмым антифоном.
+**Limits:** Титульные листы 1855 и 1856 гг. не читались: раздельность дат держится на Феннере и каталогах, а не на странице.
+**Limits:** Читался OCR-слой; нотация не сверялась.
+**HOLDs:** LOCATOR_HOLD, ARCHIVE_HOLD
+
+### CLM-PHOS-VE-NEALE-1851-TEXT — Неэл 1851: «Is born for thee», пять строф, опора на Даниэля 1844
+
+**Claim:** Первая публикация английского перевода — Mediaeval Hymns and Sequences (Лондон, 1851), с. 119–120: «Draw nigh, draw nigh, Emmanuel, / And loose Thy captive Israel … Rejoice! rejoice! Emmanuel / Is born for thee, O Israel!» — пять строф. Неэл сам называет текст «little more than a versification» антифонов; по свидетельству Феннера, он пользовался латинским текстом Даниэля (Thesaurus Hymnologicus, II, 1844, с. 336), который перепечатывает форму 1710 г.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-DANIEL-1844, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-PSALTERIOLUM, SRC-PHOS-VE-DANIEL-1844-SCAN · **Level:** series
+**Notes:** Скан 1851 г. прочитан: страница 119 содержит и зачин «Draw nigh», и припев «Is born for thee».
+**Notes:** «loose» в 1851 г. — не опечатка OCR: это первая редакция, заменённая в 1855 г. на «ransom».
+**Notes:** Источник Неэла уточняется: Даниэль 1844 (перепечатка) или сам Psalteriolum 1710 — латинский текст один и тот же, и оба пути ведут к пятистрофной форме.
+**Notes:** Оговорка после проверки: указатели Даниэля дают «II, 336», но на самой странице стоит секвенция о Николае (см. CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED). Утверждение «Неэл пользовался Даниэлем» остаётся свидетельством Феннера, но страницу надо искать заново.
+**Limits:** Читался текстовый слой, не изображение: OCR даёт «Is bom» и «Son of Gid».
+**Limits:** Издание Даниэля не открыто: «переводил по Даниэлю» — свидетельство Феннера, не проверка.
+
+### CLM-PHOS-VE-NEALE-1855-REVISION — Ревизия 1855: «ransom» и «shall be born»
+
+**Claim:** В ревизии 1855 г. меняются два места: «loose» → «ransom captive Israel» и «Is born for thee» → «Shall be born for thee». Третья правка — «Shall come to thee» — сделана не Неэлом, а в Hymns Ancient & Modern (1861), и уже она стала обиходной.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-PHOS-VE-HYMNS-AND-CAROLS, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-AM1861, SRC-PHOS-VE-NEALE-1851 · **Level:** series
+**Notes:** Воспроизведение текста ч. II: «And ransom captive Israel … Shall be born for thee, O Israel!»
+**Notes:** Феннер комментирует именно эти две правки: «the familiar change in the second line … an awkward (though more accurate) change in the refrain».
+**Notes:** Скан A&M 1861 г. в том же месте даёт уже «Shall come to thee» — три редакции различаются по сканам и воспроизведениям, а не по догадке.
+**Limits:** Страница 131 части II не открыта; ревизованный текст читается по воспроизведению.
+**HOLDs:** LOCATOR_HOLD
+
+### CLM-PHOS-VE-AM1861-ROLE — Роль Hymns Ancient & Modern 1861: «O come, O come» и «shall come to thee»
+
+**Claim:** Обиходную форму гимна создал не Неэл, а Hymns Ancient & Modern (Лондон: Novello, 1861), гимн 36: зачин каждой строфы «O come, O come» вместо «Draw nigh, draw nigh», припев «Shall come to thee, O Israel!» вместо «Shall be born for thee», и состав из пяти строф (Emmanuel, Jesse, Day-Spring, Key of David, «Thou Lord of Might»).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-AM1861, SRC-PHOS-VE-HYMNS-AND-CAROLS, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE · **Level:** series
+**Notes:** Скан прочитан: зачин, припев и перечень пяти строф — по разделу Advent, гимн 36.
+**Notes:** Индекс напевов того же скана привязывает «Veni Emmanuel» к № 35 — нумерация в самом издании расходится, и это надо сверять по титульному листу, а не выбирать удобное число.
+**Notes:** Атрибуция правки Генри У. Бейкеру — «generally credited» у Феннера, то есть B1; в тексте 1861 г. имени нет.
+**Notes:** Феннер: «trial ed., 1859; 1st ed. 1861» — то есть год тиража в скане надо читать по титульному листу, и «1859» не ошибка.
+**Limits:** Читался OCR-слой: «Son of Gid appear» вместо «God».
+**Limits:** Год тиража в скане (1861 или 1859) определяется по титульному листу, который в этой сессии не открывался.
+
+### CLM-PHOS-VE-COFFIN-SCOPE — Коффин 1916: три строфы, две из них его — проверено по скану
+
+**Claim:** В Hymns of the Kingdom of God (New York: A. S. Barnes, 1916) гимн № 37 «Veni Emmanuel» состоит из трёх строф: 1-я — Неэл (1851), 2-я «O come, Thou Wisdom from on high» и 3-я «O come, Desire of nations» — Генри Слоун Коффин (1916). Подпись в гимннике: «Based on Ancient-Latin Antiphons: v. 1 tr. John M. Neale, 1851, vv. 2 and 3 tr. Henry S. Coffin, 1916». То есть Коффин дал по-английски две недостающие строфы (Sapientia, Rex gentium), а не переводил гимн.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-COFFIN-1916-SCAN, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE · **Level:** series
+**Notes:** Скан `kinghymns00coff`, гимн 37: три строфы, припев «Rejoice! Rejoice! Emmanuel / Shall come to Thee, O Israel!».
+**Notes:** Феннер говорит про «only has four stanzas» — это, судя по набору, другая редакция (1923 г., где Коффин переписал текст); первопечатный 1916 г. даёт три.
+**Notes:** Напев в этом гимннике подписан «Ancient Plain Song, 13th Century» — документированный пример той самой ошибки: сама книга 1916 г. называет мелодию XIII века.
+**Notes:** Строфы 2–3 по смыслу соответствуют русским строфам 2–3, но соответствие смысловое, а не переводное.
+**Limits:** Читался OCR-слой; издание 1923 г. не открывалось, поэтому вопрос «3 или 4» решён только для 1916 г.
+**HOLDs:** RIGHTS_HOLD
+
+### CLM-PHOS-VE-KNOX-FIRST-FULL — Превосходная степень: Нокс 1939 — первый полный одноавторский семистрофный перевод как один гимн
+
+**Claim:** Тезис «Нокс, The Westminster Hymnal, 1939 — первый полный семистрофный перевод всех антифонов, выполненный одним автором» верен, но только с уточнением «как один гимн»: единственный серьёзный конкурент — А. Дж. Бересфорд Хоуп (Sacred Hymns and Anthems, Лидс, 1846), переведший все антифоны, но как отдельные антифоны на дни 17–23 декабря, а не как один семистрофный гимн. Отведены также Лейси (1906, пять строф; расширен до семи лишь в New English Hymnal 1986) и Коффин (1916, две строфы).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-KNOX-1939, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-CHRISTIAN-PURE-2026, SRC-PHOS-VE-HYMNSOCIETY-T34 · **Level:** series
+**Notes:** Феннер: «the first complete, hymnic, seven-stanza translation by a single author is O come, thou Wisdom by Ronald A. Knox … for The Westminster Hymnal (London, 1939)».
+**Notes:** Christian Pure: «The first hymn to give all seven a verse, all by one writer, is Ronald Knox's» — вторая, независимая формулировка с тем же ограничением «hymn».
+**Notes:** Без слов «как один гимн» тезис немедленно опровергается Хоупом 1846 г., поэтому уточнение обязательно.
+**Limits:** Страница 1939 г. не открыта; hymnary.org инстанций 1939 г. не даёт (только 1952 и 1958) и содержит опечатку «W. A. Knox».
+**Limits:** Подтверждение превосходной степени опирается на две B1/C-формулировки, а не на сводную библиографию переводов; поиск более ранних полных переводов остановлен по STOP_DISCOVERY (два пустых прохода).
+**HOLDs:** ARCHIVE_HOLD, LOCATOR_HOLD
+**Notes:** Издание 1939 г. подтверждено библиографически (2026-12-27): Burns & Oates, «New, revised ed.», два выпуска — словесный с предисловием David Mathew (OL17200206M) и музыкальный, ISBN 0223302945, OCLC 233140422 (OL14967099M); оцифровки нет, страница не читалась.
+
+### CLM-PHOS-VE-NO-1940 — «1940» — опровергнутая дата первого полного перевода
+
+**Claim:** Тезис «полный семистрофный английский перевод впервые появился в 1940 г., в Hymnal Епископальной церкви» неверен в слове «впервые»: полный семистрофный перевод одного автора опубликован Ноксом годом раньше, в 1939 г. Верным остаётся более узкое: в 1940 г. полный семистрофный текст впервые попал в американский епископальный гимник, и он составной (строфа Неэла + строфы Коффина), а не одноавторский.
+
+**Review state:** VERIFIED_NEGATIVE · **Sources:** SRC-PHOS-VE-HYMNSTUDIES-2021, SRC-PHOS-VE-WIKIPEDIA-OCE, SRC-PHOS-VE-KNOX-1939, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE · **Level:** series
+**Notes:** Оба места, где тезис живёт (блог 2021 г. и Википедия), подлежат правке.
+**Notes:** Различие 1939/1940 — это различие «полный одноавторский» / «полный составной в американском гимнике»; при смешении дат получается противоречие внутри одной статьи.
+**Limits:** Hymnal 1940 г. в этой сессии не открывался: составной характер его текста выводится из описаний, а не из страницы.
+
+### CLM-PHOS-VE-LISBON-MISSAL-NOT-FOUND — «French Missal, Lisbon» не найден: отрицательный результат с маршрутами
+
+**Claim:** Подпись к напеву в Hymnal Noted, ч. II, — «From a French Missal in the National Library, Lisbon» — не подтверждена ни одним документом. Проверены: (1) проверка лиссабонских миссалов У. Хилтоном (Английский колледж, Лиссабон), результат 1901 г.: напева в них нет; (2) повторное «still not located» в Historical Companion to Hymns A&M (1962), с. 155; (3) вывод Феннера, что оригинальный лиссабонский источник не найден никогда и что при описанном Неэлом расформировании фонда миссал мог оказаться где угодно; (4) сводка 2026 г.: находка Берри «established the mediaeval existence of the melody without conclusively resolving the question of the particular Lisbon manuscript».
+
+**Review state:** VERIFIED_NEGATIVE · **Sources:** SRC-PHOS-VE-MUSIC-CHURCH-HYMNARY-1901, SRC-PHOS-VE-BERRY-1966, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-OLDROMAN-2026, SRC-PHOS-VE-RAINBOW-1959, SRC-PHOS-VE-HN-SCAN · **Level:** series
+**Notes:** Проверенные маршруты названы все четыре: 1901, 1962, описание Феннера, сводка 2026 г.
+**Notes:** Формулировка для публикации: «напев приписан французскому миссалу в Лиссабоне; источника не нашли ни в 1901, ни в 1962, ни позже» — и никогда «мелодия найдена в Лиссабоне».
+**Notes:** Феннер называет ещё одно объяснение: «copied by the late J.M. Neale» (анонимная статья о plainsong в Dictionary of Musical Terms Стайнера и Барретта, 1881, приписываемая Гелмору), а сын каноника Х. Л. Дженнера утверждал, что напев в Лиссабоне переписал его отец; Неэл был в Лиссабоне в 1853 и 1854 гг. (Handbook for Travellers in Portugal, 1855, с. 14).
+**Notes:** Rainbow, «The mystery of Veni Emmanuel» (Musical Times 100/1401, 1959) — статья, закрепившая само название проблемы до находки Берри.
+**Notes:** Подпись подтверждена по скану: над гимном на с. 131 стоит «Advent. From a French Missal in the National Library, Lisbon» — то есть формулировка принадлежит самому изданию, а не пересказу.
+**Limits:** Прямой поиск в каталогах Лиссабона (PORBASE/BnP) не проводился — сетевой маршрут не открывался; отрицательный результат верен в границах опубликованных проверок, а не «по Лиссабону».
+
+### CLM-PHOS-VE-BERRY-1966-FIND — Берри 1966: BnF Latin 10581, «Bone Iesu dulcis cunctis»
+
+**Claim:** Напев VENI EMMANUEL письменно засвидетельствован в рукописи BnF Latin 10581, где он сопровождает текст «Bone Iesu dulcis cunctis» — троп к заупокойному респонсорию «Libera me». Находка опубликована М. Т. Мор (Мэри Берри) в The Musical Times 107/1483 (сентябрь 1966), с. 772; шифр и двухголосие независимо подтверждены музыковедческим изданием Amiens 162 (Christoffersen 2015, с. 99).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-BERRY-1966, SRC-PHOS-VE-HYMNSOCIETY-T34, SRC-PHOS-VE-CHRISTOFFERSEN-2015, SRC-PHOS-VE-BNF10581-NOTICE, SRC-PHOS-VE-BNF10581, SRC-PHOS-VE-DIAMM-10581, SRC-PHOS-VE-OLDROMAN-2026 · **Level:** series
+**Notes:** Покни (Bulletin 118, 1970) ссылается на сообщение в Bulletin 108 (зима 1966) — независимая фиксация, не зависящая от Феннера.
+**Notes:** Шифр и листы подтверждены каталогом BnF и его библиографией (ff. 89v–101r); DIAMM/RISM подтверждают тип книги, нотацию и 15 в.
+**Notes:** Песнопение строфическое: восемь строф, в каждой после мелодии вставлен фрагмент «Libera me» (описание Феннера по Берри).
+**Notes:** Christoffersen: «Bone Jesu dulcis cunctis 2v, MS Paris 10581» — независимое музыковедческое подтверждение двухголосия.
+**Limits:** Сама статья 1966 г. не открыта: детали её описания известны по Феннеру и Покни.
+**Limits:** «Mother Thomas More» — монашеское имя Мэри Берри: одно лицо, не два автора.
+**HOLDs:** ARCHIVE_HOLD
+
+### CLM-PHOS-VE-MELODY-NOT-ADVENT — Напев не адвентский: функция и датировка по письменным источникам
+
+**Claim:** По письменным источникам напев VENI EMMANUEL до 1856 г. не связан ни с адвентом, ни с этим гимном: в рукописи он сопровождает заупокойный троп «Bone Iesu dulcis cunctis» к «Libera me». Связь с гимном возникает в Hymnal Noted, ч. II (1856 г.), где напев напечатан с английским текстом Неэла под ложной подписью о лиссабонском миссале. Следовательно утверждение «средневековая адвентская мелодия» неверно по функции, хотя мелодия действительно средневековая.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-BERRY-1966, SRC-PHOS-VE-BNF10581-NOTICE, SRC-PHOS-VE-BNF10581, SRC-PHOS-VE-DIAMM-10581, SRC-PHOS-VE-CHRISTOFFERSEN-2015, SRC-PHOS-VE-HYMNS-AND-CAROLS, SRC-PHOS-VE-HYMNAL-NOTED-P2, SRC-PHOS-VE-FENNER-2014 · **Level:** series
+**Notes:** Все опоры письменные (нотация, подписи, музыковедческие описания); на слух тождество не проверялось — владелец не слышит музыку.
+**Notes:** Феннер (ред. 2025), сводя источники: «The manuscripts containing this melody all relate to the Franciscan order, especially a female branch known as the Clares, and all the surviving manuscripts except Source 5 were made in or around Paris, at the dawn of the 16th century»; «The Bone Jesu text dates as early as 1450, and the VENI EMMANUEL tune dates to the late 1400s or the first decade of the 1500s».
+**Notes:** Каталожная датировка рукописи — «Vers 1500» (нотис BnF), то есть согласуется с датировкой напева у Феннера.
+**Notes:** Альтернативная гипотеза Гелмора (напев собран им из обрывков plainsong, Темперли 1965) не доказана и не опровергнута — обе версии остаются открытыми.
+**Notes:** Основное исследование источников напева — Fenner, «VENI EMMANUEL and its manuscript sources», The Hymn 65/1 (2014), 21–26; статья не читалась (ARCHIVE_HOLD).
+**Evidence gap:** Ни факсимиле BnF Latin 10581, ни страница 1856 г. не открыты; сравнение мелодий сделано по письменным описаниям, а не по нотам.
+**Next check:** Открыть Gallica btv1b9076629n, л. 89v–101r, и Hymnal Noted, ч. II, с. 131 — сверить нотацию по изображениям.
+**Limits:** Тезис «Гелмор сочинил напев» не подтверждён; тезис «Гелмор взял готовый напев» тоже не подтверждён документально.
+**HOLDs:** EVIDENCE_HOLD
+
+### CLM-PHOS-VE-BNF10581-CONFLICT — ЗАКРЫТО: BnF Latin 10581 — «Rituel à l'usage d'une abbaye de femmes», vers 1500, cordelières de Saint-Marcel
+
+**Claim:** Конфликт датировки и происхождения BnF Latin 10581 закрыт нотисом BnF (ark:/12148/cc722971). Каталог называет кодекс «Rituel à l'usage d'une abbaye de femmes» и датирует «Vers 1500»; пергамен, 113 л., 140 × 100 мм; приобретён 15 мая 1830 г. у Армана-Алексиса Монтейля. Библиография нотиса отсылает к статье Фабьена Гийу о четырёх процессионалах женского францисканского монастыря (cordelières de Saint-Marcel, Париж) и указывает изученные листы ff. 89v–101r. Значит «францисканские монахини» Берри верно, «орден св. Клары в Mo» — неточность вторичного описания, а «монастырь кордельеров» в книготорговом описании — ошибка чтения: cordelières (монахини) не cordeliers (монахи).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-BNF10581-NOTICE, SRC-PHOS-VE-BNF10581, SRC-PHOS-VE-DIAMM-10581, SRC-PHOS-VE-GUILLOUX-2012, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-CHRISTOFFERSEN-2015 · **Level:** series
+**Notes:** Каталожная датировка «Vers 1500» старше ровных «XV в.» у RISM/DIAMM и у Берри: писать «ок. 1500».
+**Notes:** Название по каталогу — «Rituel», а не «Processionale»: процессионал, секвенционарий и литании уживаются в одной книге (DIAMM).
+**Notes:** Фолиация тропа: ff. 89v–101r (библиография нотиса со ссылкой на Гийу, ex. 3; то же у Феннера). DIAMM даёт 89v–93r — расхождение оставлено названным, не сглаженным.
+**Limits:** Нотис прочитан, кодекс — нет: нотация и текст тропа не сверялись; факсимиле Галлики не открывалось.
+**Limits:** Статья Гийу 2012 известна только по выходным данным и отсылке каталога; на её содержание выводы не опираются.
+**HOLDs:** LOCATOR_HOLD
+
+### CLM-PHOS-VE-BAPTIST-VOLGA-ERRORS — Русский первичный свидетель 2018 г.: две ошибки и границы атрибуции
+
+**Claim:** Единственный первичный русский свидетель — публикация baptist-volga.ru от 19.12.2018 (М. Шевцов) — содержит две фактические ошибки: «в 1861 году … Нил написал английскую версию» (на деле 1851, ревизия 1855; 1861 — правка Hymns A&M, сделанная не Неэлом) и «оригинальный текст на латыни был впервые записан в Германии в 1710 году» (на деле 1710 — 7-е издание; старше него 1693, а первое издание сборника — 1633). Поэтому русская публикация может ссылаться на этот материал только как «по материалам „Баптистов Нижней Волги“ (19.12.2018)», не перенося его утверждения как факт.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-BAPTIST-VOLGA-2018, SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-AM1861, SRC-PHOS-VE-TRIPLEX-1693, SRC-PHOS-VE-PSALTERIOLUM · **Level:** series
+**Notes:** Обе ошибки цитируются дословно, чтобы правку нельзя было принять за пересказ.
+**Notes:** Остальные утверждения заметки (мелодия «из Франции, XV век»; происхождение от средневековой рождественской литургии) приблизительно верны и повторяют обиходные пересказы.
+**Notes:** Правило: атрибуция «по материалам…» разрешена, пересказ как факта — нет.
+**Limits:** Точный адрес материала (слаг) в корпусе не сохранён; при цитировании восстанавливать.
+**Limits:** Имя и статус переводчика Ясько известны только по этой публикации; год перевода неизвестен.
+**HOLDs:** LOCATOR_HOLD
+
+### CLM-PHOS-VE-RBC-EQ-YASKO — RBC Music и Ясько — один свидетель, а не два
+
+**Claim:** Текст HolyChords № 31471 (атрибуция «автор перевода: RBC Music») пословно совпадает с русским текстом, который публикация 2018 г. приписывает Д. А. Ясько: совпадают все строки всех трёх строф и припева, различия только в пунктуации, заглавных буквах и одном типографском «Отцам/отцам». Следовательно «RBC Music» и «Ясько» — две атрибуции одного и того же текста, то есть одна передача, а не два независимых свидетеля.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-HOLYCHORDS-31471, SRC-PHOS-VE-BAPTIST-VOLGA-2018, SRC-PHOS-VE-BAPTIST-VOLGA-ZEN · **Level:** series
+**Notes:** Сличение по строкам: «Приди, приди, Эммануил, / Спаси от власти тёмных сил»; «В неволе страждущий народ, / Что терпит, молится и ждёт»; «Ликуй, ликуй, Эммануил, / Придёт тебя, Израиль, спасти»; «Приди, приди, Сын Божий, к нам, / От гордости, греха избавь сердца»; «Дай веры детской простоту / Принадлежать Тебе одному»; «Приди, Спаситель мира, к нам, / Обетованье данное Отцам»; «Искорени людское зло, / Нам Царствие яви Твоё».
+**Notes:** Следствие для атрибуции: назвать двух авторов нельзя; поле «author of translation» на пользовательском сайте — метаданные, не источник.
+**Notes:** Для датировки перевода остаётся одна опора — публикация 2018 г., и даты перевода в ней нет.
+**Limits:** Сличение сделано по двум сетевым публикациям; печатного издания русского текста не найдено.
+**Limits:** Не проверено, кто такой «RBC Music» (организация? аккаунт?) и связан ли он с Ясько.
+
+### CLM-PHOS-VE-HOLYCHORDS-25380 — HolyChords № 25380 — другой русский текст, не копия
+
+**Claim:** Текст HolyChords № 25380 («Слово Благодати») — иной русский перевод: «Приди, приди, Эммануил! Спаси людей от рабства тёмных сил», иные строфы 2–3 («Приди, приди, спасения Рассвет», «Приди, наш Царь, свободу принеси»), атрибуции RBC Music нет. Общего с № 31471 — только первое полустишие, поэтому эти две страницы нельзя ни объединять, ни считать вариантами одного текста.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-HOLYCHORDS-25380, SRC-PHOS-VE-HOLYCHORDS-31471 · **Level:** series
+**Notes:** Различие фиксируется на уровне лексики, а не пунктуации: «Спаси от власти тёмных сил» / «Спаси людей от рабства тёмных сил».
+**Notes:** Второй русский вариант показывает, что «русская версия гимна» — не одна, и обобщать по одной странице нельзя.
+**Limits:** Происхождение текста № 25380 («Слово Благодати») не проверено; возможен более ранний печатный источник.
+
+### CLM-PHOS-VE-RU-NO-SAPIENTIA-REX — Русский текст не содержит Sapientia и Rex — и не следует Коффину
+
+**Claim:** Русский текст (№ 31471 = текст, приписанный Ясько) состоит из трёх строф и припева и не содержит ни строфы Sapientia, ни строфы Rex gentium, ни Jesse, Oriens, Clavis David, Adonai: строфы 2–3 («Сын Божий», «Спаситель мира») не имеют соответствия ни в латинском пятистрофном тексте, ни в английском тексте Неэла. Поэтому тезис «русский текст следует Коффину 1916» был бы ложным, если бы был высказан: у Коффина именно те две строфы, которых в русском тексте нет.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-HOLYCHORDS-31471, SRC-PHOS-VE-BAPTIST-VOLGA-ZEN, SRC-PHOS-VE-COFFIN-1916, SRC-PHOS-VE-NEALE-1851 · **Level:** series
+**Notes:** Проверены обе формулировки статьи цикла о русском тексте; тезиса о Коффине в ней нет — есть более слабое и частично неверное утверждение о происхождении от Неэла.
+**Notes:** Соответствие русскому тексту есть только у строфы 1 (по смыслу: «captivum solve Israel» → «спаси страждущий народ») и у припева.
+**Notes:** Строфы 2–3 — самостоятельная композиция русского автора; это факт текста, а не оценка.
+**Limits:** Печатный первоисточник русского текста не найден; вывод сделан по двум сетевым передачам.
+**Limits:** Латинский оригинал строф 2–3 не установлен: возможно, они восходят к иному латинскому или немецкому тексту, который не проверялся.
+
+### CLM-PHOS-VE-RU-DERIVATION-FIX — Правка формулировки: «поэтому» — логическая ошибка
+
+**Claim:** В статье цикла отсутствие строф Sapientia и Rex gentium в русском тексте объясняется причинно — через припев «придёт» вместо «родится» («Поэтому строф Sapientia и Rex gentium в русском варианте нет»). Это неверное объяснение: отсутствие двух строф следует из того, что в основе русского текста три строфы, а не семь, и к выбору глагола в припеве отношения не имеет. Замена: «Русский текст — три строфы с припевом; первая строфа и припев восходят к английскому тексту Неэла в редакции Hymns Ancient & Modern, строфы 2–3 в прототипах соответствия не имеют; строф Sapientia и Rex gentium, добавленных по-английски только Коффином в 1916 г., в русском тексте нет».
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-HYMNSFORGOD-ARTICLE, SRC-PHOS-VE-HOLYCHORDS-31471, SRC-PHOS-VE-AM1861, SRC-PHOS-VE-COFFIN-1916 · **Level:** series
+**Notes:** Это правка рассуждения, а не факта: сами факты (три строфы, отсутствие Sapientia/Rex) верны и подтверждены.
+**Notes:** Формулировка для публикации приведена целиком, чтобы её можно было вставить без пересочинения.
+**Limits:** Правка касается одной статьи; другие тексты цикла не проверялись на ту же ошибку.
+
+### CLM-PHOS-VE-RBA-NO-WITNESS — Разведка RUSSIAN_BAPTISTS_ARCHIVE: более ранних свидетелей нет
+
+**Claim:** В корпусе RUSSIAN_BAPTISTS_ARCHIVE (и в связанном каталоге «БАПТИСТЫ РОССИИ») нет ни одного упоминания этого гимна: поиск по «Эммануил», «Еммануил», «Эмануил», «Emmanuel», «Приди, приди» не дал вхождений ни в реестрах, ни в картах страниц «Братского листка» 1906–1910 гг. Архив индексирует периодику, а не песенники, и поэтических текстов гимнов в нём не заведено.
+
+**Review state:** VERIFIED_NEGATIVE · **Sources:** — · **Level:** project
+**Project-level:** yes
+**Notes:** Маршруты названы: полнотекстовый поиск по RUSSIAN_BAPTISTS_ARCHIVE/ и «БАПТИСТЫ РОССИИ/», реестры и CSV-карты страниц.
+**Notes:** Направление HYMH-003 (евангельское пение) от этого прохода не получает ни одного нового свидетеля — это и есть честный отрицательный результат.
+**Limits:** Google Drive MASTER ARCHIVE CATALOG не запрашивался; песенники русских баптистов 1910–1930-х гг. в корпусе не заведены.
+**Limits:** Отсутствие находки в репозитории не доказывает отсутствия более ранних свидетелей вообще.
+
+### CLM-PHOS-VE-CARD-NUMBER — Проектный уровень: номер PHOS-009 и место карточки
+
+**Claim:** Карточка получает номер PHOS-009 как первый свободный после PHOS-008: в RESEARCH/ есть карточки 001–005, 007, 008 (карточки 006 нет), максимальные ключи в реестрах — VRG (то есть 008). Номер из плана 2026-10-28 («PHOS-008 Ефрем Сирин; PHOS-009 Амвросий») не используется: фактически 008 — это Амвросий, а Ефрема в серии нет. Карточка заводится как RESEARCH_ONLY и не попадает в track-catalog: язык, объём (5 или 7 строф) и допуск добавленных строф — решение владельца.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-HYMNSFORGOD-ARTICLE · **Level:** project
+**Project-level:** yes
+**Notes:** PHOS-006 — не пропуск в нумерации, а снятый кандидат (латинские переложения «Φῶς ἱλαρόν», CLM-PHOS-LATIN-MODERN); по правилу исследовательского раздела снят и PHOS-005 (CLM-SERIES-RESEARCH-LANE). Задним числом эти номера не занимаются.
+**Notes:** Проверка сделана по фактическим файлам и по реестрам, а не по плану 2026-10-28, где нумерация расходится с файлами.
+**Limits:** Если владелец решит, что карточка должна быть поющей, потребуется новый workType и запись в track-catalog — это изменение объёма работы, а не правка номера.
+
+### CLM-PHOS-VE-BNF10581-ORIGIN — Происхождение рукописи: женский францисканский монастырь в Париже, а не Mo и не мужской Сен-Марсель
+
+**Claim:** BnF Latin 10581 происходит из женского францисканского монастыря в Париже: каталог BnF называет книгу «Rituel à l'usage d'une abbaye de femmes», а его библиография относит рукопись к четырём процессионалам cordelières de Saint-Marcel (Гийу 2012). DIAMM/RISM: «This Processionale of the 15th Century comes from a Franciscan monastery» («Franziskanerinnenkloster», женский). Версия «орден св. Клары в Mo» в прочитанных источниках не подтверждена ни одним каталожным свидетельством.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-BNF10581-NOTICE, SRC-PHOS-VE-DIAMM-10581, SRC-PHOS-VE-GUILLOUX-2012, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE · **Level:** series
+**Notes:** Слово «cordelières» (монахини-францисканки, клариссы-колеттинки) не равно «cordeliers» (монахи); книготорговое описание группы рукописей прочитало именно второе — отсюда прежняя путаница.
+**Notes:** Каталог не называет точного монастыря; отнесение к Saint-Marcel идёт от названия статьи Гийу, которая не читалась.
+**Notes:** Для подписи к треку: «рукопись ок. 1500 г., женский францисканский монастырь в Париже» — без имени монастыря, пока статья не прочитана.
+**Limits:** Статья Гийу 2012 не открыта; отнесение к Saint-Marcel держится на заголовке статьи и отсылке каталога.
+**Limits:** Нотис не даёт ни имени монастыря, ни епархии.
+**HOLDs:** ARCHIVE_HOLD, LOCATOR_HOLD
+
+### CLM-PHOS-VE-REFRAIN-VARIANT — Припев: «nascetur» и «est natus» — два чтения, а не одно
+
+**Claim:** Латинский припев известен в двух чтениях: «Gaude, gaude! Emmanuel **nascetur** pro te, Israel» — форма, принятая Неэлом, Гелмором и всей позднейшей традицией, — и «Gaude, gaude, Emmanuel **est natus** pro te, Israel», которое Феннер читает в воспроизведении Psalteriolum 1710 г. (Fig. 4b) и которое грамматически иначе: «родился», а не «родится». Для поющего текста выбор чтения — решение владельца, а не следствие одной опоры.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-HYMNS-AND-CAROLS, SRC-PHOS-VE-PSALTERIOLUM, SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-DANIEL-1844, SRC-PHOS-VE-MOHR-1878-SCAN · **Level:** series
+**Notes:** Оба чтения — свидетельства второго порядка: страница 1710 г. не открыта, читается по подписи к факсимиле.
+**Notes:** Разница смысловая: «nascetur» (родится) обращено в будущее, «est natus» (родился) — совершённое; в адвентском контексте это разные богословские акценты.
+**Notes:** Поющая карточка проекта использует «nascetur» — как в источниках XIX в., с которых начинается история гимна; это надо назвать, а не выдать за текст 1710 г.
+**Notes:** Против «est natus» теперь есть второй довод: перепечатка текста Даниэля 1844 г. (та самая страница, на которую ссылается Феннер) читается «Gaude, gaude, Emmanuel nascetur pro te, Israel». Чаша весов склоняется к «nascetur», но страница 1710 г. по-прежнему не открыта.
+**Evidence gap:** Страница Psalteriolum 1710 (с. 269) не открыта: чтение припева идёт от подписи к факсимиле у Феннера.
+**Next check:** Открыть Psalteriolum 1710, с. 269 (факсимиле Fig. 4b либо копию в немецком каталоге) и прочитать припев по буквам.
+**Limits:** Ни одна из сторон не подтверждена страницей издания.
+**Limits:** Различие «nascetur/est natus» не влияет на напев и на число строф.
+**HOLDs:** ARCHIVE_HOLD, EVIDENCE_HOLD
+**Notes:** Даниэль (1844, Appendix III) даёт «Nascetur pro te, Israel» — форма nascetur стоит в латинском тексте XIX в., а не только в 1710 г.
+
+### CLM-PHOS-VE-MOHR-REFRAIN-CONFLICT — ЗАКРЫТО: припев Мора 1878 — «Gaude, gaude, o Israel! Mox veniet Emmanuel»
+
+**Claim:** В Cantiones Sacrae (1878), гимн № 36 на с. 82–83, припев напечатан в виде «Gaude, gaude, o Israel! Mox veniet Emmanuel»: первая половина — прежняя («Gaude, gaude»), вторая — новая («Mox veniet Emmanuel» вместо «nascetur pro te, Israel»). Оба прежних описания были правы наполовину: Феннер верно назвал новый конец, воспроизведение у hymnsandcarolsofchristmas.com сохранило старую первую половину и подставило старый конец.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-MOHR-1878-SCAN, SRC-PHOS-VE-MOHR, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-HYMNS-AND-CAROLS · **Level:** series
+**Notes:** Припев виден дважды: в нотации («gau-de, o I-sra-el! Mox …», затем «2—4. gau-de, o I-sra-el! Mox …») и в подтекстовке строф («— Gaude, etc.»).
+**Notes:** Смысл правки Мора: вместо «родится для тебя, Израиль» — «скоро придёт Эммануил», то есть акцент с рождества сдвинут на пришествие.
+**Notes:** Вектор правки не отменяет пятистрофную форму 1710 г.: припев в ней остаётся «Gaude, gaude! Emmanuel nascetur pro te, Israel».
+**Limits:** Читался OCR-слой, нотация не читалась: мелодия припева по скану не сверялась.
+**Limits:** Строфы 1–4 прочитаны частично — припев к ним виден в виде «Gaude, etc.», полный текст каждой строфы не восстановлен.
+**HOLDs:** RIGHTS_HOLD
+
+### CLM-PHOS-VE-TENEBRAS-VARIANT — «Dirasque noctis tenebras» и «Dirasque mortis tenebras» — две редакции одной строки
+
+**Claim:** В строфе об Oriens строка 4 читается двояко: «dirasque **noctis** tenebras» — форма, напечатанная в 1710 г. и перепечатанная Даниэлем (1844); «dirasque **mortis** tenebras» — форма, которую дают латинский текст Неэла (1851) и Мор (1878). Ни одна не является опечаткой: это редакции, и выбор между ними — редакторский.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-MOHR-1878-SCAN, SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-PSALTERIOLUM, SRC-PHOS-VE-DANIEL-1844 · **Level:** series
+**Notes:** Форма «noctis … noctis» не опечатка поющей карточки: двойное «noctis» стоит в перепечатке 1710 г. и в тексте Даниэля 1844.
+**Notes:** Мор меняет на «mortis» вместе с перестановкой строф и заменой припева — то есть его редакция последовательно правит текст.
+**Notes:** Страница 1710/1844 в этой сессии не читалась: форма «noctis» держится на воспроизведениях текста Даниэля.
+**Limits:** Ни одна из форм не сверена с изображением страницы 1710 или 1844 г.
+**HOLDs:** ARCHIVE_HOLD
+**Notes:** Прямое подтверждение 2026-12-27: у Даниэля в третьей строфе «Noctis depelle nebulas, dirasque noctis tenebras» — noctis дважды (SRC-PHOS-VE-DANIEL-1844-APPENDIX).
+
+### CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED — Даниэль, II: гимн найден — Appendix III, пять строф, припев с «Nascetur»
+
+**Claim:** Латинский текст гимна напечатан у Даниэля в томе II, в приложении (Appendix), статья III: «Veni, veni, Emmanuel! Captivum solve Israel…», пять строф (Emmanuel; Iesse virga; Oriens; clavis Davidica; Adonai) с припевом «Gaude, gaude, Emmanuel, Nascetur pro te, Israel». Указатели Даниэля отсылают к с. 336, но в скане текст стоит на фолио около 386–389: у приложения своя пагинация.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-DANIEL-1844-APPENDIX, SRC-PHOS-VE-DANIEL-1844-SCAN, SRC-PHOS-VE-DANIEL-1856-INDEX · **Level:** series
+**Notes:** Найдено 2026-12-27 по указателю иниципов: «**Veni veni Immanuel» (звёздочки = приложение).
+**Notes:** Пять строф Даниэля — Emmanuel, Iesse virga, Oriens, clavis Davidica, Adonai; Sapientia и Rex gentium отсутствуют.
+**Notes:** Припев: «Gaude, gaude, Emmanuel / Nascetur pro te, Israel» — то есть «nascetur», а не «est natus».
+**Notes:** Третья строфа: «Noctis depelle nebulas, dirasque noctis tenebras» — «noctis» дважды, как в 1710 г.
+**Notes:** Порядок строф совпадает с Hymnal Noted (Emmanuel, Jesse, Oriens, Key, Adonai), но у Неэла/в HN нет Sapientia и Rex gentium — значит пятистрофная форма не «усечённый семистрофный», а самостоятельная.
+**Notes:** Источник, по которому Даниэль напечатал текст, на прочитанном развороте не указан: связь с Psalteriolum 1710 г. остаётся вероятной, но не доказанной.
+**Evidence gap:** Не прочитана сноска/предисловие приложения о происхождении текста; не сверена нотация.
+**Next check:** Найти в томе II предисловие к Appendix или сноску к статье III — указан ли Psalteriolum 1710 г.
+**Limits:** Читался OCR-слой; пагинация приложения в скане сбита относительно указателя (336 против ~386–389).
+**HOLDs:** RIGHTS_HOLD
+
+### CLM-PHOS-VE-DANIEL-INDEX-336 — Указатели Даниэля: гимн в томе II на с. 336, текст приведён по Неэлу
+
+**Claim:** Сводный указатель иниципов в томе Даниэля 1856 г. (Supplementa + indices) содержит строку «Veni veni Immanuel II, 336. IV, 316. — N.»; указатель самого тома II повторяет её как «**Veni veni Immanuel 336», где звёздочки помечают тексты приложения, а «N.» — источник по Неэлу.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-DANIEL-1856-INDEX, SRC-PHOS-VE-DANIEL-1844-SCAN · **Level:** series
+**Notes:** Прочитано по OCR-слою двух указателей; страницы 336 и 316 относятся к разным томам одного свода.
+**Notes:** Пометка «N.» объясняет, почему Даниэль печатает гимн по Неэлу: это не средневековый источник, а английский переводчик.
+**Limits:** Указатель не даёт текста и не позволяет проверить чтение «nascetur».
+**HOLDs:** RIGHTS_HOLD
 
 ## OTM-001: Псалмовая основа рождественских гимнов и термины Псалтири
 

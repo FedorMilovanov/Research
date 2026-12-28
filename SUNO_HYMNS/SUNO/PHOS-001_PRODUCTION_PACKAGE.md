@@ -4,8 +4,8 @@
 
 **Work ID:** PHOS-001 — новый лейн проекта, открыт 2026-10-26 по прямому поручению владельца («найдём самый древний гимн после написания Евангелий… для начала на русский качественно переведём… и сделаем его в SUNO»).
 **Источник:** греческий гимн Φῶς ἱλαρόν, принятый литургический текст, шесть строк; сочинение — II–IV вв., автор неизвестен (Василий Великий, *De Spiritu Sancto* 29.73, ок. 375 г., пишет, что автора назвать не может).
-**Исследование:** [`../RESEARCH/DOSSIER_PHOS-001_PHOS_HILARON.md`](../RESEARCH/DOSSIER_PHOS-001_PHOS_HILARON.md)
-**Решения перевода:** [`../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md`](../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md)
+**Исследование:** [`../RESEARCH/DOSSIER_PHOS-001_PHOS_HILARON.md`](../../HYMNS_RESEARCH/RESEARCH/DOSSIER_PHOS-001_PHOS_HILARON.md)
+**Решения перевода:** [`../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md`](../../HYMNS_RESEARCH/RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md)
 
 **Артефакты (раздельно, по `SUNO/README.md` и `SUNO/LYRIC_REGISTER.md`):**
 [`PHOS-001_LYRICS.md`](PHOS-001_LYRICS.md) — чистый текст, `PHOS-001-RU v0.5` ·

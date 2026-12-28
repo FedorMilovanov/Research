@@ -4,7 +4,7 @@
 
 **Work ID:** DUTCH-005 — activated 2026-10-25 from backlog candidate `DUTCH-CAND-021`.
 **Source text:** Jodocus van Lodenstein, *Heerlijckheyds Loff*, in *Uyt-spanningen* (Utrecht: Willem Clerck, 1676), printed pp. 155–158; dated *27. in Ougstmaand 1665*.
-**Research record:** [`../RESEARCH/CANDIDATE_DUTCH-CAND-021_HEERLIJCKHEYDS_LOFF.md`](../RESEARCH/CANDIDATE_DUTCH-CAND-021_HEERLIJCKHEYDS_LOFF.md)
+**Research record:** [`../RESEARCH/CANDIDATE_DUTCH-CAND-021_HEERLIJCKHEYDS_LOFF.md`](../../HYMNS_RESEARCH/RESEARCH/CANDIDATE_DUTCH-CAND-021_HEERLIJCKHEYDS_LOFF.md)
 **Package opened:** 2026-10-25
 **Artifacts (kept separate, per `SUNO/README.md` and `SUNO/LYRIC_REGISTER.md`):**
 [`DUTCH-005_LYRICS.md`](DUTCH-005_LYRICS.md) — clean lyric, `DUTCH-005-RU v0.10` ·
@@ -12,7 +12,7 @@
 [`DUTCH-005_STYLE.md`](DUTCH-005_STYLE.md) — style prompts only
 **YouTube:** [`DUTCH-005_YOUTUBE.md`](DUTCH-005_YOUTUBE.md) — название, описание (4229 символов, разметка канала), закреплённый комментарий, tags; **не опубликовано**.
 **Telegram:** [`DUTCH-005_TELEGRAM.md`](DUTCH-005_TELEGRAM.md) — короткое описание для @lordchrist, лейн L1 (1421 знак): rich-вариант для ручного копирования и HTML-блок для бота; **не опубликовано**.
-**Source run:** [`../RESEARCH/DUTCH-005_SOURCE_RUN_50PLUS.md`](../RESEARCH/DUTCH-005_SOURCE_RUN_50PLUS.md) — 75 адресов со статусами (✅ открыт / ◐ найден / ○ реквизит) и таблица проверки утверждений.
+**Source run:** [`../RESEARCH/DUTCH-005_SOURCE_RUN_50PLUS.md`](../../HYMNS_RESEARCH/RESEARCH/DUTCH-005_SOURCE_RUN_50PLUS.md) — 75 адресов со статусами (✅ открыт / ◐ найден / ○ реквизит) и таблица проверки утверждений.
 **Production state:** `ASSETS_PREPARED` — a Russian text v0.10 and five style directions exist in this repository, and по сообщению владельца (2026-10-26) гимн сгенерирован, обложка есть, аудио и видео загружены в YouTube, пост — в Telegram. **В репозитории нет ни аудио, ни обложки, ни одной ссылки**, поэтому `publicPublicationStatus` остаётся `UNKNOWN_NOT_VERIFIED`: в этом проекте «опубликовано» без ссылки не пишется никогда. See `STATUS_LEDGER.md` for the short list of what must be captured.
 
 > Forward-written package, like DUTCH-004. Every field states its own status. Nothing here is a recovered artifact, and no line of the Russian draft is presented as a translation.
