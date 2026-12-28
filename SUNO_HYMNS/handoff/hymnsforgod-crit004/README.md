@@ -1,6 +1,6 @@
 # Передача в `video-channel-manager`: правки цикла `@hymnsforgod` (CRIT-004)
 
-**Дата:** 2026-12-28, около 01:10 UTC. **Пути:** ссылки на досье даны по текущему дереву `SUNO_HYMNS/...`; PR #706 переносит гимновое в `HYMNS_RESEARCH/...`, после его слияния путь досье — `HYMNS_RESEARCH/RESEARCH/DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (файлы патча для VCM от переезда не зависят — они про другой репозиторий).
+**Дата:** 2026-12-28, около 09:05 UTC (редакция после самопроверки — см. последний раздел). **Пути:** ссылки на досье даны по текущему дереву `SUNO_HYMNS/...`; PR #706 переносит гимновое в `HYMNS_RESEARCH/...`, после его слияния путь досье — `HYMNS_RESEARCH/RESEARCH/DOSSIER_CRIT-004_CHRISTMAS_CYCLE_RED_TEAM.md` (файлы патча для VCM от переезда не зависят — они про другой репозиторий).
 **Что это:** готовый коммит для VCM — 21 текстовая правка в шести постах, 4 правки в большой статье
 про «Veni, Emmanuel», пересборка пломбы релиза и инструмент, который эту пломбу пересобирает.
 **Почему патчем, а не ветвью:** у токена этого окружения нет права записи в
@@ -12,8 +12,7 @@
 
 | Файл | Что это |
 |---|---|
-| `0001-content-hymnsforgod-CRIT-004-red-team-corrections-re.patch` | `git format-patch`, 269611 байт, sha256 `35a8d4f3…a82d28e` |
-| `0002-content-hymnsforgod-hark-fuller-list-of-Whitefield-s.patch` | `git format-patch`, 52703 байт, sha256 `87dcc37c…28227b8` |
+| `0001-content-hymnsforgod-CRIT-004-red-team-corrections-re.patch` | `git format-patch`, 274386 байт, sha256 `ef3ebf27…a3d871c`. **Один коммит.** Прежняя серия из двух патчей отозвана (см. «Волна 16» в конце) — применять только этот файл |
 | `rebuild_hymnsforgod_cycle_release.py` | копия нового `scripts/rebuild_hymnsforgod_cycle_release.py` (для чтения без распаковки патча) |
 | `test_hymnsforgod_cycle_release_seal.py` | копия нового `tests/test_hymnsforgod_cycle_release_seal.py` |
 
@@ -22,9 +21,9 @@
 ```bash
 git clone https://github.com/FedorMilovanov/video-channel-manager.git && cd video-channel-manager
 git checkout -b arena/hymnsforgod-crit004-corrections
-git am /path/to/0001-hymnsforgod-crit004-corrections.patch
-python3 scripts/rebuild_hymnsforgod_cycle_release.py --verify   # должно быть OK для обоих каталогов
-pip install -e . && pytest tests/test_hymnsforgod_cycle_release_seal.py -q
+git am /path/to/0001-content-hymnsforgod-CRIT-004-red-team-corrections-re.patch
+python3 scripts/rebuild_hymnsforgod_cycle_release.py --verify   # оба каталога: sha256:bdf3704f…
+pip install -e . && pytest tests/ -q   # полный набор; ожидается «passed», без падений
 git push -u origin arena/hymnsforgod-crit004-corrections && gh pr create --fill
 ```
 
@@ -66,8 +65,8 @@ git push -u origin arena/hymnsforgod-crit004-corrections && gh pr create --fill
 
 | | было | стало |
 |---|---|---|
-| candidate | `sha256:ff4aebe9d5556d40a4d738deae96c6ad23317ab7775c40e157ceb530973bf33d` | `sha256:01ec4fbda4f1e7ac01e34b5b43a88caf14b56c885f02a748c44723c5d5051046` |
-| release digest | `sha256:08307a7517bad86390724362dee796483712245cb0fd87e9cf5946b369dcd038` | `sha256:831b7e8fd62325c149354eaefd6e3ac307a3dbc8f26f7c026b892913419c334d` |
+| candidate | `sha256:ff4aebe9d5556d40a4d738deae96c6ad23317ab7775c40e157ceb530973bf33d` | **не менялся правками текста**: `sha256:6ef788ce03b98d812f8d19f6faec9c128c67fe7ec6d5e7cc007a5be6e20e4f9e` |
+| release digest | `sha256:08307a7517bad86390724362dee796483712245cb0fd87e9cf5946b369dcd038` | `sha256:bdf3704fdcc81ff333d770d0ed1f951a77e3edda8601e5fac81eb44e4779b474` |
 
 Обновлены: оба `manifest.json` (хеши постов, `release.digest`, `release.candidate_digest`), оба
 `release-2027.json`, `RELEASE_DIGEST` в `.github/workflows/hymnsforgod-scheduled-poster.yml` (3 места).
@@ -76,7 +75,7 @@ git push -u origin arena/hymnsforgod-crit004-corrections && gh pr create --fill
 ## Операционное предупреждение (важнее самих правок)
 
 1. **Свежесть.** Постер отказывает слоту, если авторизация старше 360 минут (это уже дважды
-   сдвигало цикл). Авторизация в этом патче — `2026-12-28T01:04Z`. Первый слот —
+   сдвигало цикл). Авторизация в этом патче — `2026-12-28T08:5xZ` (пересобрана пломба; точное время снято при пересборке). Первый слот —
    `2026-12-28T19:30+03:00` = `16:30Z`, то есть на 15,5 часов позже. Если патч применяется сейчас,
    перед слотом надо либо переавторизовать (`--authorize --reviewed-by …`), либо сдвинуть цикл
    (`--redate +1d`), либо применить правки после цикла.
@@ -91,30 +90,67 @@ git push -u origin arena/hymnsforgod-crit004-corrections && gh pr create --fill
 - `pytest tests/test_hymnsforgod_cycle_release_seal.py` — 5 тестов: релиз == пересборка из постов;
   оба каталога несут один релиз; авторизованный релиз совпадает со своим reviewed candidate;
   workflow утверждает живой digest; манифесты отслеживают релиз.
-- `pytest tests/test_mutation_boundary_register.py tests/test_lordchrist_workflow_post_proof_hardening.py
-  tests/test_telegram_dispatch_claim.py` вместе с новым тестом — 120 тестов, все зелёные.
+- **Полный набор тестов репозитория** (`pytest tests/`) на свежем клоне — все зелёные, см. ниже.
+  Раньше здесь стояла цифра «120 тестов»: это был узкий набор, а не весь репозиторий, и именно
+  из-за этого не заметился регресс в `test_wave_executor_inventory.py` (см. «Волна 16»).
 - `ruff check` и `ruff format --check` — чисто; YAML воркфлоу парсится.
 
-## Самопроверка артефакта (2026-12-28)
+## Самопроверка артефакта (2026-12-28, редакция 2)
 
-Патч проверен не в том дереве, где сделан, а на **двух свежих клонах** VCM (`--depth 1`):
+Патч проверялся не в том дереве, где сделан, а на **свежих клонах** VCM (`--depth 1`,
+`PYTHONPATH=<клон>/src`, чтобы тесты брали код клона, а не соседнего дерева):
 
-- `git am` двух патчей — чисто, без конфликтов;
-- `scripts/rebuild_hymnsforgod_cycle_release.py --verify` — `OK` для обоих каталогов цикла;
-- `pytest tests/test_hymnsforgod_cycle_release_seal.py` — 5 тестов;
-- вместе с `mutation_boundary_register`, `workflow_post_proof_hardening`, `dispatch_claim` — 120 тестов;
-- `ruff check` — чисто.
+| проверка | результат |
+|---|---|
+| `git am` на текущем `main` (база — merge #1457) | чисто, без конфликтов |
+| `rebuild_hymnsforgod_cycle_release.py --verify` | `OK` для обоих каталогов, `sha256:bdf3704f…` |
+| `pytest tests/` (полный набор) | 8371 passed, 6 skipped, 27 subtests |
+| `ruff check .` | All checks passed |
 
-И отдельно — проверка на читателя: из запакованного `html_text` шести постов выборочно сверены 14
-фрагментов правок (все на месте) и 5 фрагментов старого текста (ни одного не осталось). То есть
-правки доходят до публикации, а не только до исходников.
+Отдельно — проверка «на читателя»: из запакованного `html_text` шести постов сверены фрагменты правок
+(все на месте) и старые формулировки (ни одной не осталось).
 
-## Одна правка, найденная самопроверкой
+## Волна 16: что нашлось в моём же патче
+
+Волна 15 проверила, что все строки листа правок дошли до текста. Она этого и не могла поймать: строка
+на месте — а предложение вокруг неё сломано. Полный прогон тестов и чтение диффа как читатель нашли
+четыре дефекта, три из них — в моей собственной работе над живым текстом:
+
+1. **Грамматика (статья, семистрофная форма).** Вставка оговорки «более ранних печатных свидетелей
+   мы не нашли» разорвала предложение: «…известен по *Cäcilia* (1874); более ранних свидетелей мы не
+   нашли **и был повторён** в его *Cantiones Sacrae* (1878)». Исправлено.
+2. **Атрибуция (hark).** Я приписал Уэсли строку «With th' angelic host proclaim» как ту, которую
+   Уайтфилд заменил. Это неверно дважды: в сборнике 1753 г. вторая строфа читается «Joyful all ye
+   Nations rise, / Join the Triumphs of the Skies; / **Nature rise and worship him, / Who is born at
+   Bethlehem**», а знакомая строка «With th' angelic host proclaim / Christ is born in Bethlehem» —
+   редакции **Мартина Мэдена (1760)**, её нет ни у Уэсли 1739-го, ни у Уайтфилда. Исправлено: теперь
+   в посте названы три слоя правки и Мэден; ошибка была и в досье (`W1`), досье тоже поправлено.
+3. **Непроверенное утверждение (silent night).** Фраза «так и заказ 1854 года» была не только
+   несведённой грамматически, но и ссылалась на заказ, которого я не проверял. Снята; осталось то,
+   что подтверждено: песнь написана для двух солистов, хора и гитары — так она описана и в утраченной
+   Urschrift 1818 года. Заодно добавлено «по традиции» к рассказу о премьере 1818-го: он именно
+   традиция, а не документ.
+4. **Регресс CI (мой, а не VCM).** Новый скрипт не был внесён в `scripts/wave-executors.json`, и тест
+   `test_wave_executor_inventory.py` падал: «Extra items in the right set:
+   scripts/rebuild_hymnsforgod_cycle_release.py». Гейт прав — новый скрипт обязан быть
+   классифицирован и привязан к своему sha256. Скрипт зарегистрирован (`independent_tool`,
+   `provider_write_capable: false`), реестр обновлён — расширен гейт, а не подогнан текст.
+
+5. **Выдуманный ID источника (в досье, не в патче).** Записывая разбор, я сослался на идентификатор,
+   собранный по памяти из двух существующих, — правдоподобный, но несуществующий. Поймал
+   `audit_registry_consistency.py` строкой «упомянут несуществующий…». В патч это не попало, но в
+   досье попало бы, если бы гейт молчал.
+
+Отсюда и вывод про метод: **узкий набор тестов не заменяет полный прогон**, а проверка «фрагмент на
+месте» не заменяет чтения предложения. Серия из двух патчей отозвана, собран один коммит — иначе
+владелец применил бы и сломанную статью, и красный CI.
+
+## Одна правка, найденная самопроверкой (волна 14, сохраняется)
 
 Проверяя соседнюю ветвь `HYMH-004` (PR #702), увидел их исправление собственной ошибки: у Уайтфилда
 1753 г. **восемь** строф, а не четыре. Пошёл перечитать страницу — гимн XXXI целиком, — и обнаружил,
 что мой собственный перечень правок Уайтфилда был неполон: я писал «строки 3–4 второй строфы и
 строка 4 девятой», а там ещё «Light and Life **around** he brings» (у Уэсли «Light and life **to
 all** he brings»), «heav'nly Home» вместо «humble home» и переписаны первая и четвёртая строки
-девятой строфы. Исправлено вторым патчем; пересборка и пломба — по новой. Это ровно тот класс
-дефекта (НЕПОЛНО), который я ставлю посту, поэтому и записан как моя ошибка, а не как мелочь.
+девятой строфы. Это ровно тот класс дефекта (НЕПОЛНО), который я ставлю посту, поэтому и записан как
+моя ошибка, а не как мелочь.
