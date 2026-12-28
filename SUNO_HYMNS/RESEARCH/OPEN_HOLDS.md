@@ -1,6 +1,6 @@
 # OPEN_HOLDS — открытые HOLD-ы реестров SUNO_HYMNS
 
-Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-11-15. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
+Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-12-28. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
 
 Смысл сводки: HOLD — это обещание, которое ещё не исполнено. Список ниже — перечень того, что в текстах рубрики **нельзя** выдавать за проверенное.
 
@@ -16,9 +16,9 @@
 | Вид | У источников | У тезисов |
 |---|---|---|
 | `ARCHIVE_HOLD` | 17 | 29 |
-| `LOCATOR_HOLD` | 31 | 15 |
-| `EVIDENCE_HOLD` | 4 | 11 |
-| `RIGHTS_HOLD` | 133 | 43 |
+| `LOCATOR_HOLD` | 38 | 19 |
+| `EVIDENCE_HOLD` | 5 | 13 |
+| `RIGHTS_HOLD` | 147 | 43 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -130,6 +130,20 @@
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-OTM-001-CAROLS-ADESTE` — carols.dbs.org — Adeste Fideles (John Francis Wade, 1751)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-OTM-001-HACC-JOY` — The Hymns and Carols of Christmas — Joy To The World (Original Version by Watts, 1719)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-OTM-001-HYMNARCH-ADESTE` — Hymnology Archive — Adeste Fideles (Stonyhurst College MS C vii 7, Cantus Diversi, 1751, pp. 181–183; Dom John Stephan, 1947)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-OTM-001-HYMNARY-JOY` — Hymnary.org — Joy to the World (Isaac Watts, Psalms of David Imitated, 1719, Psalm 98, Part 2)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-OTM-001-WATTS-1719-IA` — Isaac Watts, The Psalms of David Imitated in the Language of the New Testament (London: J. Clark, R. Ford, R. Cruttenden, 1719), p. 253 (Archive.org leaf n287)  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-OTM-002-BST-1CHR25` — Bible Study Tools — 1 Chronicles 25:1–7 (NIV)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-OTM-002-SEFARIA-TAMID74` — Sefaria — Mishnah Tamid 7:4 (Shir Shel Yom, Psalm of the Day)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-AZBYKA` — Азбука веры, статья «Свете Тихий» — церковнославянский текст, русский перевод, толкование  
   доступ: `PARTIAL_OBJECT`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-BASIL-DATE` — Новая католическая энциклопедия, статья «Basil, St.» — датировка трактата De Spiritu Sancto  
@@ -199,6 +213,14 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-DUTCH-004-TEXT` — DUTCH-004 source text and title  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-OTM-001-ADESTE-PS95` — OTM-001: Adeste Fideles — рефрен Venite adoremus из Пс 95:6 (94:6), не Пс 96 (95)  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-OTM-001-JOY-PS98` — OTM-001: Joy to the World = Уоттс 1719, Пс 98 (англ.) / 97 (рус.), ч. 2, ст. 4–9  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-OTM-002-LEVITES-288` — OTM-002: Организация левитского хора (1 Пар 25:1–7)  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-OTM-002-SHIR-SHEL-YOM` — OTM-002: Семь ежедневных псалмов Второго храма (Мишна Tamid 7:4)  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-CLEM-NEXT-READING-2` — Следующее чтение: список уточнён до семи позиций с точными локаторами  
   статус: `RESEARCH_OPEN`
 - `CLM-PHOS-CLEM-PAPYRUS-SEARCH` — Папирусный свидетель гимна: прямой поиск  
@@ -230,6 +252,8 @@
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-OTM-001-COOK-TITLES` — Stephen Cook — Titles of Psalms (6), Mikra: Biblical studies (2015)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-AUG372` — Проповедь 372 «На Рождество Господне», приписываемая Августину, — цитата шестой строфы с именем Амвросия  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-R-OVER-YSSEL-1630-WORK` — Over-Ysselsche sangen en dichten — 1630 edition as underlying work  
@@ -255,6 +279,10 @@
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-HERT-II-DATE-1674` — Date of II. Hert-sterckte in Jehova  
   статус: `EVIDENCE_HOLD`
+- `CLM-OTM-001-PSALM-TERMS` — OTM-001: Музыкальные термины и надписания Псалтири (למנצח, עלמות, שגיון, שיר חדש)  
+  статус: `EVIDENCE_HOLD`
+- `CLM-OTM-002-LEVITES-288` — OTM-002: Организация левитского хора (1 Пар 25:1–7)  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-REES-MEDITATIEN-1674` — The four-poem Rees group and the 1674 pamphlet  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-REVIUS-1630` — Hy droech onse smerten: first publication and genre  
