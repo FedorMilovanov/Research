@@ -4161,25 +4161,28 @@
   {
    "id": "CLM-HYMH004-SN-06",
    "topic": "Silent Night: which print is the first TEXT-only print",
-   "claim": "The earliest text-only printing read in this wave is the Katholisches Gesang- und Gebetbuch (Leipzig, 1838), which prints the text without music and without attribution, in the same three stanzas as the Friese print. A Joseph Greis broadsheet of Steyr, \"Vier schöne neue Weihnachtslieder\", is reported to be older (1827-1832) and is said to be the earliest text print of the song.",
-   "claimStatus": "EVIDENCE_HOLD",
+   "claim": "The earliest known TEXT print of the song is the broadsheet \"Vier schöne neue Weihnachtslieder\" (Steyr, \"gedruckt und zu haben bei Joseph Greis\"), undated but, by the Stille Nacht Gesellschaft's own published conclusion of 2017, printed after September 1827 and before 1832 — that is, before the earliest print WITH MUSIC, Friese's Dresden edition of 1832-1834. It carries all six stanzas in the order of Mohr's autograph, where the Friese edition has three stanzas in the order 1, 6, 2. The 1838 Catholic hymn- and prayer-book read earlier remains the earliest text-only print I saw quoted in a reference work.",
+   "claimStatus": "SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION",
    "sourceIds": [
+    "SRC-HYMH004-STILLENACHT-GREIS-2017",
     "SRC-HYMH004-HA-SILENTNIGHT",
     "SRC-HYMH004-SALZBURGERLAND-VERBREITUNG"
    ],
    "notes": [
-    "The 1838 hymnal is attested by the Hymnology Archive and is enough to establish that a text-only layer exists independently of the 1832/1833 music print.",
-    "The Greis broadsheet, if genuine and correctly dated, would move the text layer ten to fifteen years earlier and before the Friese print, which changes the shape of the story."
+    "Corrected on 2026-12-28: this record was on EVIDENCE_HOLD because the Greis broadsheet was known only from a tourism-board extract. The gap was closed where the earlier note said to look — in the Society's own publications: stillenacht.at published the finding on 23 August 2017, with photographs and the dating argument.",
+    "Practical consequence for the texts of the cycle: a sentence like \"в печать песнь вышла около 1833 года\" is wrong as stated. 1832-1834 is the first print WITH MUSIC; the text was printed earlier, in Steyr.",
+    "The six-stanza/two-order contrast is the part with consequences beyond dating: the earliest text print already knew all six stanzas, so the three-stanza form of the Friese edition is an editor's cut, not the state of the text in 1832.",
+    "The Society's own Salzburgwiki article phrases the window as 1827-1835 (Greis died in 1835); the 2017 news page says \"vor 1832\". Both are inferences from the printer's biography, and the two statements are recorded side by side rather than averaged."
    ],
-   "evidenceGap": "The Greis broadsheet is known only from a search-index extract of a tourism-board page (class C); the page was not opened, no library or antiquarian record was seen, and the Society's own pages read in this wave do not mention it.",
-   "nextCheck": "Search the Stille Nacht Gesellschaft's own publications and the antiquarian record for the Greis broadsheet \"Vier schöne neue Weihnachtslieder\" (Steyr, Joseph Greis); if only secondary notices exist, record the 1838 hymnal as the earliest text-only print actually verified and keep the Greis claim as reported.",
+   "evidenceGap": "The object itself was not examined: neither the copy offered by Antiquariat Löcker nor the one in the Oberösterreichisches Volksliedarchiv was seen, and no library or antiquarian catalogue entry was read.",
+   "nextCheck": "Read the Oberösterreichisches Volksliedarchiv record for its copy, or the antiquarian's description, to get a second independent description of the same broadsheet; the Society's dating remains the only argument read so far.",
    "holds": [
-    "EVIDENCE_HOLD",
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "Do not write \"the first text print is 1838\" without the qualifier \"earliest read\"; do not write \"1827-1832\" at all until the broadsheet is attested.",
-    "The 1838 hymnal itself was not opened; it is known from the reference work's description."
+    "Attested by the holding institution's publication, not by the object; a collation with either surviving copy is still owed.",
+    "The date is an inference (1827-1832 per the news page, 1827-1835 per the Society's wiki), not a printed year.",
+    "\"Earliest known\" is the Society's phrase; do not write \"the first text print\" without it."
    ],
    "projectLevel": true
   },

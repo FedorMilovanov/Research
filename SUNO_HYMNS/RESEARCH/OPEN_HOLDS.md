@@ -17,7 +17,7 @@
 |---|---|---|
 | `ARCHIVE_HOLD` | 17 | 29 |
 | `LOCATOR_HOLD` | 40 | 22 |
-| `EVIDENCE_HOLD` | 6 | 15 |
+| `EVIDENCE_HOLD` | 6 | 14 |
 | `RIGHTS_HOLD` | 151 | 43 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
@@ -293,8 +293,6 @@
   статус: `EVIDENCE_HOLD`
 - `CLM-HYMH004-SN-04` — Silent Night: the first print  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
-- `CLM-HYMH004-SN-06` — Silent Night: which print is the first TEXT-only print  
-  статус: `EVIDENCE_HOLD`
 - `CLM-OTM-001-PSALM-TERMS` — OTM-001: Музыкальные термины и надписания Псалтири (למנצח, עלמות, שגיון, שיר חדש)  
   статус: `EVIDENCE_HOLD`
 - `CLM-OTM-002-LEVITES-288` — OTM-002: Организация левитского хора (1 Пар 25:1–7)  

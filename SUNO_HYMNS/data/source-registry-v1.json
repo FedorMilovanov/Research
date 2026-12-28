@@ -4288,6 +4288,33 @@
     "No manuscript was examined, and no collation of the witnesses behind WH/Tregelles/RP was attempted",
     "The Slavonic and Synodal Church Slavonic/Russian readings were not read here; the claim that the Russian Synodal text follows the nominative rests on the common knowledge of that text, not on a read source, and is therefore kept out of the claim"
    ]
+  },
+  {
+   "id": "SRC-HYMH004-STILLENACHT-GREIS-2017",
+   "title": "Stille Nacht Gesellschaft, «Erster Stille-Nacht-Textdruck in Steyr vor 1832 bewiesen» (23 August 2017), statement by its president Michael Neureiter",
+   "url": "https://www.stillenacht.at/en/news/erster-stille-nacht-textdruck-in-steyr-vor-1832-bewiesen",
+   "type": "The holding institution's own publication on the Steyr broadsheet \"Vier schöne neue Weihnachtslieder\" (Joseph Greis), which it calls the earliest known TEXT print of the song",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Dating: the broadsheet carries no year; \"Steyr, gedruckt und zu haben bei Joseph Greis\"; the Society concludes it was printed not before September 1827 (when Greis opened the first bookshop in Steyr) and before 1832, hence before Friese's Dresden edition of 1832-1834. Quote: \"Der Druck durch Joseph Greis in Steyr ist vor 1832 anzusetzen und damit jedenfalls vor der Erstausgabe des Lieds durch August Robert Friese in Dresden, die zwischen 1832 und 1834 datiert wird!\"",
+    "The object: found in June 2016 in a Viennese antiquarian shop; the song stands on the unnumbered pages 7 and 8 of a broadsheet 10,5 x 17 cm; the title page announces \"Das Vierte: Stille Nacht, heilige Nacht, alles schläft, etc\"; a second copy is in the Oberösterreichisches Volksliedarchiv; it was offered for sale by Antiquariat Löcker, Vienna",
+    "Text: all SIX stanzas in the order of Mohr's autograph, whereas the oldest print with music (Friese, 1832-1834) has THREE stanzas in the order 1, 6, 2",
+    "Readings peculiar to this print, as the page lists them: \"holder Knabe im lockichten Haar\" (the autographs have \"lockigten\", Friese already \"lockigen\"); \"lange schon ausgedacht\" for \"lange schon uns bedacht\"; \"aller Welt Schwung versprach\" for \"aller Welt Schonung verhieß\"; \"tönt es ferne, so wie auch nah\" for \"tönt es laut bey ferne und nah\"",
+    "The page reproduces photographs of the title page and of page 8"
+   ],
+   "limits": [
+    "This is the institution's statement about an object, not the object itself: I read the page, not the broadsheet, and its images were not examined",
+    "The date is an inference from the printer's biography, not a printed date; the page itself says \"nicht vor 1827 ... und vor 1832\", and the Society's own wiki article allows a window as late as 1835 for the undated print",
+    "\"Earliest known\" means exactly that: no earlier text print is known to this institution, which is not the same as no earlier print existing",
+    "The Society is an interested party in the song's local history; its claim was not checked against the antiquarian's catalogue or the Volksliedarchiv's record"
+   ]
   }
  ]
 }
