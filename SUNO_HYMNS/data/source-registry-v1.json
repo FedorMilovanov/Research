@@ -4213,6 +4213,32 @@
     "The notation is unreadable in OCR: the melody, its metre and its relation to Wade's later versions were not assessed from this copy",
     "Page numbers come from the scan's leaves, and the item's page_number_confidence is 0, so no printed folio is cited"
    ]
+  },
+  {
+   "id": "SRC-HYMH004-ENGLISH-HYMNAL-1906",
+   "title": "The English Hymnal (Oxford: University Press, 1906) — the Internet Archive scan read through its own search index",
+   "url": "https://archive.org/details/theenglishhymnal00milfuoft",
+   "type": "The hymnal that adopted FOREST GREEN for this text; read here through its tune index and its index of first lines",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The tune index (leaf 882) reads \"First Mode Melody, 78. Forest Green, 15.\" and again \"Forest Green, 15\" (leaf 889), pairing the tune name with hymn 15",
+    "The index of first lines pairs the same number with the text: \"15 O little town of Bethlehem\" (leaf 877)",
+    "The hymn itself begins on leaf 57: \"O LITTLE town of Bethlehem, How still we see thee lie!\"",
+    "The volume nowhere names the folk song behind the tune: the stem \"Plough\" occurs only in \"We plough the fields\" (hymns 293, leaf 879), and \"Ploughboy\" occurs nowhere",
+    "The index answers reliably on this large item when queried with short single words and the callback parameter: \"Bethlehem\" returns twenty hits across the book"
+   ],
+   "limits": [
+    "Read through the item's search index, not from images; the printed music and the tune's attribution line (if any) were not read",
+    "The scan's PDF is flagged pdf_degraded=invalid-jp2-headers, and long queries return server errors — the readings above come from short-word queries only",
+    "Only the two indexes and the incipit of hymn 15 were read; the rest of the book was not"
+   ]
   }
  ]
 }

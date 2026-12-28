@@ -4592,20 +4592,22 @@
    "claim": "The folk tune FOREST GREEN was transcribed by Ralph Vaughan Williams from a Mr. Garman at Forest Green, Surrey, in December 1903; his transcription was printed in the Journal of the Folk-Song Society, vol. 2, no. 8 (1906), pp. 203-204, and the tune was adopted for this text in The English Hymnal (Oxford: University Press, 1906).",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
-    "SRC-HYMH004-HA-OLT"
+    "SRC-HYMH004-HA-OLT",
+    "SRC-HYMH004-ENGLISH-HYMNAL-1906"
    ],
    "notes": [
     "December 1903 and 1906 are both confirmed as the tested thesis states them.",
     "The underlying folk song is \"The Ploughboy's Dream\", with words traceable to a Bodleian broadside (Bod19089 / Harding B 7 (44)) as early as 1795, attributed to William Mason.",
-    "Negative read: a full-text search of the 1906 English Hymnal scan returns no occurrence of \"Ploughboy\", so the hymnal itself does not name \"The Ploughboy's Dream\" as the tune's source; the link comes from the reference literature, not from the hymnal's pages."
+    "Negative read, now with a control: a full-text search of the 1906 English Hymnal scan returns no occurrence of \"Ploughboy\", while the same index answers \"Bethlehem\" with twenty hits — so the hymnal itself does not name \"The Ploughboy's Dream\" as the tune's source; the link comes from the reference literature, not from the hymnal's pages.",
+    "Positive read in the same volume: its tune index pairs \"Forest Green\" with hymn 15 (\"Forest Green, 15\"), and its index of first lines pairs 15 with \"O little town of Bethlehem\" — so the adoption of FOREST GREEN for this text in 1906 is now firsthand."
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "One B1 source; neither the Journal article nor The English Hymnal was opened.",
+    "The folk-song collecting (December 1903) and the Journal of the Folk-Song Society printing still rest on one B1 source; neither was opened.",
     "The singer is named only as \"Mr. Garman\"; no fuller identification was found.",
-    "The English Hymnal's own page for the tune was not read: the archive.org search endpoint fails on this large item (server error, not absence of text)."
+    "The English Hymnal was read through its search index, not from images, so the printed attribution line under the tune was not read."
    ],
    "projectLevel": true
   },
