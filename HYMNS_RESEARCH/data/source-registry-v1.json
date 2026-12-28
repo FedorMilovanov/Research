@@ -5202,6 +5202,30 @@
     "\"Earliest known\" means exactly that: no earlier text print is known to this institution, which is not the same as no earlier print existing",
     "The Society is an interested party in the song's local history; its claim was not checked against the antiquarian's catalogue or the Volksliedarchiv's record"
    ]
+  },
+  {
+   "id": "SRC-HYMH004-WESLEY-1739",
+   "title": "John and Charles Wesley, Hymns and Sacred Poems (London: William Strahan, 1739), \"Hymn for Christmas-Day\" — the ECCO/BIM scan, leaf 219",
+   "url": "https://archive.org/details/bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1739_1",
+   "type": "Primary print, full-text searchable (OCR of the Eighteenth Century Collections Online copy)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Stanza 2 of the 1739 hymn reads \"Joyful all ye Nations rise, / Join the Triumph of the Skies, / Universal Nature say / CHRIST, the Lord, is born to Day!\" (leaf 219) — there is no \"With th' angelic host proclaim\" in the 1739 text",
+    "The hymn opens \"HARK how all the Welkin rings / Glory to the King of Kings, / Peace on Earth, and Mercy mild, / GOD and Sinners reconcil'd\" (leaf 219)",
+    "The word \"angelic\" does not occur on leaf 219 at all; it stands elsewhere in the volume (leaves 15, 34, 41, 188)"
+   ],
+   "limits": [
+    "Read through the archive.org full-text search of the scan (phrase matches with page and coordinates) together with the OCR text; the page images were not examined, so letter-level slips of the OCR remain possible",
+    "Only the leaves carrying the hymn and the phrase matches were read, not the whole volume",
+    "This is the volume of 1739; the second edition of the same year differs in one reading (\"heaven-born\" for \"heav'nly\") and was not read"
+   ]
   }
  ]
 }

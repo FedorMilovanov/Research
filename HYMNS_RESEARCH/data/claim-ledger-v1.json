@@ -5174,9 +5174,10 @@
   {
    "id": "CLM-HYMH004-HK-01",
    "topic": "Hark! The Herald Angels Sing: Whitefield 1753",
-   "claim": "In the 1753 Strahan edition of Whitefield's hymnal the hymn stands as hymn XXXI, \"Christ's Birth\", in EIGHT four-line stanzas — Wesley's ten minus the eighth and the tenth — and begins \"HARK! the Herald Angels sing / Glory to the new-born King\", Whitefield's new opening couplet, not Wesley's \"Hark how all the welkin rings\"; the word \"welkin\" occurs nowhere in the volume. Whitefield also rewrote the second stanza's closing couplet to \"Nature rise and worship him, / Who is born at Bethlehem\" — so Wesley's \"With th' angelic host proclaim\" is NOT in this print. The readings the reference literature names are all present: \"Light and Life around he brings\", \"Fix in us thy heav'nly Home\", \"Work it in us by thy Love\".",
+   "claim": "In the 1753 Strahan edition of Whitefield's hymnal the hymn stands as hymn XXXI, \"Christ's Birth\", in EIGHT four-line stanzas — Wesley's ten minus the eighth and the tenth — and begins \"HARK! the Herald Angels sing / Glory to the new-born King\", Whitefield's new opening couplet, not Wesley's \"Hark how all the welkin rings\"; the word \"welkin\" occurs nowhere in the volume. Whitefield also rewrote the second stanza's closing couplet: Wesley's \"Universal Nature say, / CHRIST the Lord is born to Day!\" (Hymns and Sacred Poems, 1739, leaf 219 of the ECCO scan, read by me on 2026-12-28) became \"Nature rise and worship him, / Who is born at Bethlehem\" — so the line \"With th' angelic host proclaim\" is absent from BOTH the 1739 text and this print, and the attribution of that line to Wesley is wrong. The readings the reference literature names are all present: \"Light and Life around he brings\", \"Fix in us thy heav'nly Home\", \"Work it in us by thy Love\".",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
+    "SRC-HYMH004-WESLEY-1739",
     "SRC-HYMH004-WHITEFIELD-1753",
     "SRC-HYMH004-HA-HARK",
     "SRC-HYMH004-BEATTIE-CAROLS"
@@ -5185,7 +5186,8 @@
     "Corrected on 2026-12-28: an earlier reading of this same scan recorded four stanzas; the page carries eight. The error was mine, not the source's, and it was caught by cross-checking the parallel CRIT-004 red team (PR #705), which had read the same page and reached the eight-stanza count.",
     "The tested sentence \"changed only the opening couplet and dropped stanzas 8 and 10\" is therefore HALF right: the drop of 8 and 10 is confirmed in the print, and the \"only\" is refuted by the further readings listed above, one of which (stanza 2) is a substantive rewrite, not a stylistic touch.",
     "The hymn's placement immediately after \"Christ's Birth\" (hymn XXX) and before \"What good news the angels bring\" confirms it was printed as a Christmas hymn.",
-    "Consequence for the next layer: because Whitefield removed \"With th' angelic host proclaim\", that line is not Whitefield's but Wesley's, and it re-enters with Madan in 1760 — which changes how the modern text's descent must be told (see CLM-HYMH004-HK-04)."
+    "Consequence for the next layer: because Whitefield removed \"With th' angelic host proclaim\", that line is not Whitefield's but Wesley's, and it re-enters with Madan in 1760 — which changes how the modern text's descent must be told (see CLM-HYMH004-HK-04).",
+    "Sentence corrected on 2026-12-28: the line \"With th' angelic host proclaim\" was called Wesley's; it is not. Caught by the CRIT-004 lane (PR #705, §4.24 \"спор с соседом, решённый чтением 1739 года\"); verified by me in the 1739 print itself (SRC-HYMH004-WESLEY-1739, leaf 219), not by accepting the neighbour's word."
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5251,16 +5253,17 @@
   {
    "id": "CLM-HYMH004-HK-04",
    "topic": "Hark! The Herald Angels Sing: Madan 1760",
-   "claim": "Madan's collection of 1760 prints the hymn as HYMN VIII \"Nativity of CHRIST\" in EIGHT stanzas — the same count as Whitefield's 1753 print — with Whitefield's opening kept, RESTORES Wesley's second-stanza couplet \"With th' angelic host proclaim, / Christ is born in Bethlehem!\" (which Whitefield had replaced with \"Nature rise and worship him\"), and reads \"Light and Life to all he brings\" for Whitefield's \"around\", \"Fix in us thy humble Home\" for \"heav'nly Home\", and \"Re-instate us in thy Love\" for \"Work it in us by thy Love\"; no refrain is printed.",
+   "claim": "Madan's collection of 1760 prints the hymn as HYMN VIII \"Nativity of CHRIST\" in EIGHT stanzas — the same count as Whitefield's 1753 print — with Whitefield's opening kept, INTRODUCES the second-stanza couplet \"With th' angelic host proclaim, / Christ is born in Bethlehem!\" — a line absent from Wesley's 1739 text (whose couplet reads \"Universal Nature say, / CHRIST the Lord is born to Day!\") and absent from Whitefield's 1753 print, which had put \"Nature rise and worship him\" in its place, and reads \"Light and Life to all he brings\" for Whitefield's \"around\", \"Fix in us thy humble Home\" for \"heav'nly Home\", and \"Re-instate us in thy Love\" for \"Work it in us by thy Love\"; no refrain is printed.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
+    "SRC-HYMH004-WESLEY-1739",
     "SRC-HYMH004-MADAN-1760",
     "SRC-HYMH004-HA-HARK"
    ],
    "notes": [
     "Corrected on 2026-12-28 (second correction of the same lane on the same day): the record previously said six stanzas, \"heav'nly Home\" and \"Work it in us by thy Love\", i.e. it carried Whitefield's readings as if they were Madan's. The full OCR text of leaf 19 shows eight stanzas and the three readings given in the claim.",
-    "\"angelic host\" is Wesley's own line of 1739; Madan does not invent it, he puts it back after Whitefield removed it.",
-    "The refrain practice is not in this print: the opening line occurs once. It appears in the 1774 eighth edition as an extra printed line — see CLM-HYMH004-HK-08 — so the standard eight-stanza text without refrain is a 1760 state, and the refrain is a later addition inside the same book."
+    "The refrain practice is not in this print: the opening line occurs once. It appears in the 1774 eighth edition as an extra printed line — see CLM-HYMH004-HK-08 — so the standard eight-stanza text without refrain is a 1760 state, and the refrain is a later addition inside the same book.",
+    "Third correction to this lane on the same day, and the most instructive one: I wrote that Madan RESTORED Wesley's couplet, while my own registered source (SRC-HYMH004-HA-HARK) says in its supports that Madan \"introduced\" the line. The claim contradicted the source I had read. Caught by the CRIT-004 lane (PR #705 §4.24); verified by me in the 1739 print (SRC-HYMH004-WESLEY-1739, leaf 219: \"Universal Nature say, / CHRIST, the Lord, is born to Day!\"). Lesson written into the dossier §4.1а: a claim must be checked against the supports field of its own sources, not only against memory."
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5564,6 +5567,28 @@
     "Read from a web edition of both texts; the apparatus is quoted as printed there, without collation against a printed Nestle-Aland or UBS edition.",
     "No manuscript witness was examined.",
     "Only this one verse was checked; the rest of the cycle's biblical references were not re-read in the original languages."
+   ],
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-HK-09",
+   "topic": "Hark! The Herald: the history of one line, read in four prints",
+   "claim": "The couplet \"With th' angelic host proclaim, / Christ is born in Bethlehem!\" has three documented earlier states, each read in a print: Wesley 1739 \"Universal Nature say, / CHRIST the Lord is born to Day!\"; Whitefield 1753 \"Nature rise and worship him, / Who is born at Bethlehem\"; Madan 1760 the \"angelic host\" couplet itself; Hymns Ancient and Modern 1861 prints Madan's wording with the two-line refrain. No state is a restoration: the 1739 couplet never returns, and the line is Madan's, not Wesley's.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HYMH004-WESLEY-1739",
+    "SRC-HYMH004-WHITEFIELD-1753",
+    "SRC-HYMH004-MADAN-1760",
+    "SRC-HYMH004-AM-1861",
+    "SRC-HYMH004-HA-HARK"
+   ],
+   "notes": [
+    "Made as a separate record so that the line's history does not hang on a footnote inside three different claims; the public-facing correction for the channel rests on it.",
+    "Class of evidence: three of the four states were read in the prints themselves (1739 via the OCR of the ECCO scan, 1753 and 1760 in their scans, 1861 in the print); the 1739 volume was read through full-text search, not through page images.",
+    "The parallel CRIT-004 lane (PR #705) reached the same three-state table independently; their reading of the 1739 state came through RPO's transcription, mine through the print scan. Two independent routes to the same reading is the strongest form of agreement available without the physical copy."
    ],
    "holds": [
     "PUBLICATION_HOLD"
