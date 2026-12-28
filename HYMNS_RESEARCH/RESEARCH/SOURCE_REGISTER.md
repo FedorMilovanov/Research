@@ -2432,6 +2432,61 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - `SRC-OTM-002-SEFARIA-TAMID74` — Sefaria — Mishnah Tamid 7:4 (Shir Shel Yom, Psalm of the Day) (A1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: LOCATOR_HOLD, RIGHTS_HOLD). URL: https://www.sefaria.org/Sheet.21361
 - `SRC-OTM-002-MJL-DAILY-PSALMS` — My Jewish Learning — Psalms for Every Day of the Week (Rabbi Peretz Rodman, 2022) (B1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: RIGHTS_HOLD). URL: https://www.myjewishlearning.com/article/psalms-for-every-day-of-the-week/
 
+## PHOS-009: пополнение 2026-12-28 — свидетель 1693 г., запись 1715 г., приложение «Sirenes», Берджерт 1921
+
+## SRC-PHOS-VE-TRIPLEX-1693-SCAN — Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009
+
+- URL: https://www.google.com/books/edition/Triplex_Horologium_Iuventutis_studiosae/bJI8AAAAcAAJ
+- Source role/type: Печатный первоисточник 1693 г.; скан в полном доступе (просмотр и скачивание)
+- Evidence class: A1
+- Access state: CATALOG_ONLY
+- Locator state: COARSE_LOCATOR_ONLY
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+- Supports: Сборник 1693 г. существует и оцифрован целиком: издание Deierlein, 409 с., экземпляр Баварской государственной библиотеки, оцифровано 9 июля 2009 — метаданные записи Google Books; Место гимна — «с. 244» — по указанию участника обсуждения Википедии, найденному поиском внутри скана; третья сторона, не проверено; Феннер воспроизводит страницу 1693 г. (Fig. 4a) с припевом «Gaude, gaude, Emmanuel, est natus pro te, Israel» — то же чтение, что он даёт для 1710 г.
+- Limits / caveats: Страница не открыта. Список «Common terms and phrases» OCR-слоя скана содержит «eſt», но это не чтение припева: слово «est» стоит в латинской книге почти на каждой странице. Дату, издателя и объём подтверждают только метаданные Google; титул не сверялся.
+
+## SRC-PHOS-VE-PSALTERIOLUM-1715-GB — Запись Google Books об издании Psalteriolum Cantionum Catholicarum (Fromart, 1715), 324 с. — без просмотра текста
+
+- URL: https://books.google.com/books/about/Psalteriolum_Cantionum_Catholicarum.html?id=TxXvcQAACAAJ
+- Source role/type: Каталожная запись (метаданные); текст не просматривается
+- Evidence class: C
+- Access state: CATALOG_ONLY
+- Locator state: LOCATOR_MISSING
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: ARCHIVE_HOLD, EVIDENCE_HOLD, RIGHTS_HOLD
+- Supports: Третья дата рядом с «1710» (Duhr 1913, Феннер) и «1718, 8-е изд.» (Хамахер 1960): каталог Google датирует экземпляр 1715 г., типография Fromart, 324 с.; Значит изданий конца 1710-х было несколько, и вопрос «какое видел Феннер» датой из каталога не решается
+- Limits / caveats: Дата взята из метаданных каталога; ни титула, ни страницы, ни оглавления нет. Как свидетельство о тексте запись бесполезна; как каталожный знак — полезна.
+
+## SRC-PHOS-VE-SIRENES-1715-VD18 — Sirenes, sive Hymnodia Sacra (Mainz: Mayerus, 1715), 142 с. — VD18 digital, Staatsbibliothek zu Berlin, Public Domain; приложение к Triplex Horologium
+
+- URL: http://resolver.staatsbibliothek-berlin.de/SBB000066C300010000
+- Secondary URL: https://www.deutsche-digitale-bibliothek.de/item/ZZSDREGTKXF6RELP3GWX7NEIGVT5OXJE
+- Source role/type: Печатный сборник-приложение (Auctuarium Sirenum), оцифрован
+- Evidence class: A1
+- Access state: CATALOG_ONLY
+- Locator state: LOCATOR_MISSING
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: ARCHIVE_HOLD, RIGHTS_HOLD
+- Supports: Титул Psalteriolum 1710 г. (Duhr 1913) обещает в конце «Novum et notabile Auctuarium Sirenum selectarum»: у сборника было отдельно печатавшееся приложение; Запись VD18 описывает «Sirenes» как самостоятельный сборник (Майнц, 1715), связанный с Triplex Horologium, — то есть это не гимн и не Псалтериолум; Публичная метка прав в VD18 (Public Domain Mark) относится к оцифровке, а не к правам на текст; потому RIGHTS_UNKNOWN
+- Limits / caveats: Содержимое не читалось. Записано ради одной цели: чтобы следующий агент не принял «Sirenes» за источник гимна и не потратил на неё поиск.
+
+## SRC-PHOS-VE-BURGERT-1921 — Edward Burgert, The Dependence of Part I of Cynewulf's Christ upon the Antiphonary (Washington, D.C.: Catholic University of America, 1921), с. 51, 62–63
+
+- URL: https://books.google.com/books?id=qbILAAAAYAAJ
+- Source role/type: Монография о зависимости поэмы Киневульфа от антифонария; известна по цитатам у Феннера
+- Evidence class: A1
+- Access state: CATALOG_ONLY
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: ARCHIVE_HOLD, RIGHTS_HOLD
+- Supports: Довод против намеренности акростиха: «no ecclesiastical writer of that age [the early Middle Ages] is known to have pointed out the acrostic in question» (с. 63) — в передаче Феннера; Схема соответствия строк «Christ I» и антифонов (с. 51), включая добавочные «O Hierusalem», «O Virgo virginum», «O Rex Pacifice», «O mundi Domina»
+- Limits / caveats: Монография не открывалась: и схема, и фраза об акростихе известны только по цитате у Феннера (B1). Прямая проверка сняла бы зависимость от одного вторичного свидетеля.
+
 ## MUS-004 — sources added 2026-12-27
 
 ## SRC-MUS-STILLE-HISTORY — Stille-Nacht-Gesellschaft — History of the Song
