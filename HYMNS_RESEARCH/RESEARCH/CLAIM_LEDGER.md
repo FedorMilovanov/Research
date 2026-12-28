@@ -1512,7 +1512,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Claim:** Учебная страница Викиверситета (и восходящие к ней блоги) дают строку 1 как «[Σε Πάτερ κόσμων, Πάτερ αἰώνων, μέλπωμεν] ὁμοῦ…» и делят гимн на части «Sung» и «Spoken». По Pöhlmann & West 2001 (с. 194) это заполнение названо прямо: «E. Pöhlmann's **anapaestic cento** for the lost beginning», то есть современная вставка (с параллелью у Климента Александрийского, Paed. 3.101.3, ст. 59). Деления на певшееся и произносившееся в прочитанном комментарии (с. 192–194) нет. Петь по сетевым версиям текста нельзя: в них под видом древних слов звучит редактура издателя конца XX века.
 
 **Review state:** REPORTED_NOT_INDEPENDENTLY_VERIFIED · **Sources:** SRC-PHOS-OXY-WIKIVERSITY-1000-SONGS, SRC-PHOS-OXY-POHLMANN-WEST-2001 · **Level:** series
-**Notes:** Прямо подтверждает правило «новых слов ноль»: лакуны вpopular версиях заполнены современными словами без пометки.; Связка с Климентом занятна: центон Пёльманна опирается на гимн Климента (PHOS-007), уже разобранный в серии.;
+**Notes:** Прямо подтверждает правило «новых слов ноль»: лакуны в popular-версиях заполнены современными словами без пометки.; Связка с Климентом занятна: центон Пёльманна опирается на гимн Климента (PHOS-007), уже разобранный в серии.;
 **Limits:** Викиверситет — учебная вики-страница; её собственный перевод не совпадает ни с одним научным.; Утверждение об отсутствии деления Sung/Spoken — по прочитанным страницам 192–194; целиком Cosgrove 2011 не читан.;
 
 ### CLM-PHOS-OXY-COSMIC-STILLNESS — Смысл Оксиринхского гимна — космическая тишина, а не всеобщая хвала: чтение первых издателей оставлено
@@ -1714,7 +1714,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-CONF-CHANNEL-FAITH — Во что верит канал: протестанты, баптисты, реформаты; по заветам и народу Божию — диспенсационалисты пересмотренно-прогрессивные
 
-**Claim:** Со слов владельца 2026-10-27: «Мы протестанты, баптисты и т. п., реформаты (не ковенанты, а по сотериологии, так мы диспенсационалисты +- пересмотренные)». Ближайший научный ярлык к этим словам — **revised-progressive dispensationalist**: по периодизации Влаха 2024, пересмотренный этап — 1950–1986 (Уолвурд, Райри, Пентекост, Макклейн), прогрессивный — 1986 — поныне (Соуси, Блейзинг, Бок), «dispensationalism today is mostly a mix of traditional or revised and PD». **Поправка, которую надо проговорить:** по Влаху, вклад диспенсационализма — не в сотериологии («do not occur in the realm of soteriology or individual redemption»), а в учении о творении, царстве, заветах, законе, народе Божием, герменевтике, церкви и последнем; пять solа Реформации им принимаются. Слово владельца «по сотериологии» записано буквально, рядом поставлено это уточнение.
+**Claim:** Со слов владельца 2026-10-27: «Мы протестанты, баптисты и т. п., реформаты (не ковенанты, а по сотериологии, так мы диспенсационалисты +- пересмотренные)». Ближайший научный ярлык к этим словам — **revised-progressive dispensationalist**: по периодизации Влаха 2024, пересмотренный этап — 1950–1986 (Уолвурд, Райри, Пентекост, Макклейн), прогрессивный — 1986 — поныне (Соуси, Блейзинг, Бок), «dispensationalism today is mostly a mix of traditional or revised and PD». **Поправка, которую надо проговорить:** по Влаху, вклад диспенсационализма — не в сотериологии («do not occur in the realm of soteriology or individual redemption»), а в учении о творении, царстве, заветах, законе, народе Божием, герменевтике, церкви и последнем; пять sola Реформации им принимаются. Слово владельца «по сотериологии» записано буквально, рядом поставлено это уточнение.
 
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-CONF-DISP-VLACH-2024, SRC-CONF-1689-LBCF, SRC-CONF-BFM-2000 · **Level:** project
 **Notes:** Это первая запись вероисповедания канала в репозитории; раньше агент работал без неё и угадывал рамку; Источник периодизации — программная статья Влаха (он сам аргументирует в пользу прогрессивного диспенсационализма), а не нейтральный обзор; Практическое следствие: материалы о почитании святых и Богородицы разбираются как исторический вопрос при ясной исповедальной позиции канала.
@@ -1892,7 +1892,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 **Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-PHOS-VRG-GRMS2017, SRC-PHOS-VRG-BNF12044, SRC-PHOS-VRG-BNF15181, SRC-PHOS-VRG-EINS121 · **Level:** series
 **Notes:** Вывод о силлабическом характере подлинного исполнения — умозаключение от метра (восемь слогов в строке), а не прямое свидетельство источника; так и следует его подавать.
-**Notes:** Это то же состояние, что у PHOS-001: любой звучащий вариант современен. Разница в том, что здесь причинa названа и документирована.
+**Notes:** Это то же состояние, что у PHOS-001: любой звучащий вариант современен. Разница в том, что здесь причина названа и документирована.
 **Limits:** GRMS 2017 прочитана в аннотации и выдержках, не целиком.
 **Limits:** Ни одна нотная рукопись не смотрена в факсимиле (LOCATOR_HOLD).
 
@@ -1914,7 +1914,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 **Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION · **Sources:** SRC-PHOS-VRG-B3, SRC-PHOS-VRG-BNF15181, SRC-PHOS-VRG-VATREG11 · **Level:** series
 **HOLDs:** LOCATOR_HOLD.
-**Notes:** Это снимает возражение, что мы reжем текст по своему усмотрению: режет традиция, мы следуем ей.
+**Notes:** Это снимает возражение, что мы режем текст по своему усмотрению: режет традиция, мы следуем ей.
 **Notes:** Рекомендация досье — семь строф (2–8); владелец решает (вопрос записан в SERIES_ANCIENT_HYMNS_ROADMAP.md).
 **Limits:** Ни одна из трёх рукописей не смотрена в факсимиле; состав и датировки приняты по описаниям.
 
@@ -1954,6 +1954,48 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Limits:** Латинский текст не сверен по критическому изданию.
 
 
+---
+
+## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
+
+28 тезисов, ID от `CLM-HYMH004-SN-01` до `CLM-HYMH004-JTW-01`, все `projectLevel: true`. Полные поля (`notes`, `limits`, `evidenceGap`, `nextCheck`, `holds`) — в `data/claim-ledger-v1.json`. Компактный вид:
+
+| CLM | Что утверждается | Статус |
+|---|---|---|
+| CLM-HYMH004-SN-01 | автограф Мора, ок. 1820–1825, Salzburg Museum BIB HS 1814-97, опознан 1995 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-SN-02 | Gruber-Autograph VII, ок. 1860, Salzburg Museum; **номера нет**, и два документа расходятся в дате поступления (1863 против 1995) | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
+| CLM-HYMH004-SN-03 | один автограф Мора + четыре Грубера (все в D-dur, кроме Es-dur 1836); I, III, VI утрачены; «Authentische Veranlassung» — концепт и беловик в Hallein | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-SN-04 | первопечать **August Robert Friese**, Дрезден, лист без даты: 1832 / «vermutlich 1833» / «1832–1834» (дважды, в т.ч. у музыковеда); Verlagsnr. 81 (4 голоса) и 118 (голос + фп./гитара); C-dur, без имён создателей, три строфы 1/6/2 | SUPPORTED_WITH_SCOPE_LIMITS + EVIDENCE_HOLD |
+| CLM-HYMH004-SN-05 | атрибуция Михаилу Гайдну принадлежит запросу 1854 г., не принту (глоссарий Хохраднера, его же экспертиза, HA) | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-SN-06 | первый **текстовый** принт — листок Greis (Steyr, после IX.1827 и до 1832, шесть строф по порядку Мора), это **раньше** первого нотного (Фризе, 1832–1834, три строфы 1, 6, 2) | SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION |
+| CLM-HYMH004-SN-07 | Nationales Verzeichnis, «aufgenommen 2011», ID 275 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-01 | рукописи Уэйда 1749–1767 (датированные с 1750); древнейший — утраченный безымянный список, датируемый **по-разному**: «around 1745» (Зон о Стефане) против «ок. 1743/44» (справочная литература) | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-02 | *Cantus Diversi* 1751 — **рукопись** Stonyhurst MS C vii 7, pp. 181–183; шифр подтверждён Зоном, каталог 2024 г. ставит раздел C VII на с. 158, но сама запись не прочитана | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
+| CLM-HYMH004-AF-03 | первый печатный текст — *Evening Office of the Church*, 1760, четыре строфы | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-04 | первая музыка — Webbe 1782 (**принт прочитан**), 1792 — второе издание, не альтернатива | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-06 | принт 1782: «Another Prose on the Nativity», **Sixth Tone, G major**, только латынь, тройной «Venite adoremus»; ни автора слов, ни композитора не названо | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-05 | Оукли ок. 1841 → печать 1846 → Мюррей 1852 → Бейкер HA&M 1861; **прочитан гимн 42** 1861 г.: четыре строфы Оукли с зачином Мюррея и тройным «O come, let us adore Him»; напев — «**Proper Tune**», Monk, автор не назван | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-01 | Принт 1753, HYMN XXXI: **восемь строф** (десять минус 8-я и 10-я), новое вступление, «Nature rise and worship him» вместо «angelic host», «around he brings»; «welkin» нет | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-02 | тезис «изменил **только** вступление» — **неверен**: ещё пять правок, подтверждено принтом 1753 | VERIFIED_NEGATIVE |
+| CLM-HYMH004-HK-03 | с. 24–25: гимн на листе 35 скана, сразу перед «What good news the angels bring», которая в изд. 1754 стоит на с. 25 — **сходится**, но фолио не читаемы | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
+| CLM-HYMH004-HK-04 | Мадан 1760: **восемь** строф — как у Уайтфилда; **возвращает** Уэслину строку «With th' angelic Host proclaim», читает «Light and Life to all he brings», «humble Home», «Re-instate us in thy Love»; рефрена нет | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-08 | 1774 (8-е изд.): та же восьмистрофная форма, но строка «Hark! the Herald-Angels sing» напечатана **внутри** гимна — припев уже есть до 1782 г.; повтор после каждой строфы по OCR не устанавливается | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-ANG-04 | Лк. 2:14: в критическом тексте **εὐδοκίας** (родительный), в византийском RP — **εὐδοκία** (именительный); латинское «bonae voluntatis» идёт за родительным — это текстологический, а не переводческий вопрос | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-05 | приложение 1782 к Tate & Brady: рефрен и три восьмистрочные строфы | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-07 | A&M 1861, гимн 43: **три строфы** Мадана + двухстрочный рефрен после каждой; «With the angelic host proclaim», «Light and Life to all He brings»; напечатан дважды («First Tune»/«Second Tune» — по указателю «Mendelssohn»/«Batchelor»); автор текста не назван | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-06 | «The Great Four»: Кинг 1885, 52 сборника, четыре по 51 голосу (индекс 1-го ранга, с. 41 — прочитано у Кинга); оборот у Breed 1903, с. 85 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-OLT-01 | Брукс: Вифлеем 24.12.1865; текст конец 1868; служба 27.12.1868 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-OLT-02 | первый **текстовый** принт — 1870, диоцез Огайо | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-OLT-03 | первый **нотный** принт — 1874, *The Church Porch*, имя ST. LOUIS | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-OLT-04 | FOREST GREEN: «**Forest Green, 15**» в указателе напевов *English Hymnal* 1906 (гимн 15 = «O little town»); «Ploughboy» в томе отсутствует **с контролем** («Bethlehem» — 20 попаданий) | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-ANG-01 | франц. текст 1805 (Roche), только текст, 12 строф | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-ANG-02 | Чедвик, *Holy Family Hymns* 1860, ямбический | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-ANG-03 | *Crown of Jesus* 1862, правка неизвестным лицом | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-JTW-01 | Уоттс 1719, первый из двух гимнов на Пс 98, парафраз ст. 4–9 | SUPPORTED_WITH_SCOPE_LIMITS |
+
+**Три поправки к проверяемым тезисам:** (1) Уайтфилд изменил не только вступление (HK-02); (2) у «O Little Town» текстовый принт 1870 старше нотного 1874 (OLT-02/03); (3) атрибуция Гайдну относится к запросу 1854 г., а не к принту 1832/[1833] (SN-05). Плюс методическая: ESTC не подтверждает рукописи — *Cantus Diversi* 1751 подтверждается только каталогом архива (AF-02).
+
+**Одно расхождение, не поправка:** дата поступления Autograph VII в Salzburg Museum. Хронология Общества — «seit 1995»; заявка 2011 — «als Geschenk von F.X. Grubers Sohn Franz seit 1863». Обе стороны прочитаны, обе могут быть верны в разных смыслах (лист пришёл в 1863, в Musikaliensammlung — в 1995), но ни один документ этого не говорит. Год не усреднять (SN-02).
 ### CLM-PHOS-VE-ANTIPHONS-DATING — Великие «O»-антифоны: VIII век как конвенция
 
 **Claim:** Семь великих антифонов датируются предположительно VIII в. Это конвенция, а не документ: ни одного списка VIII в. нет, древнейший известный список — IX в. Поэтому формулировка «антифоны VIII века» допустима только со словом «предположительно» и с указанием, что она опирается на позднейшую датировку по косвенным признакам.
