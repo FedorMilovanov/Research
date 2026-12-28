@@ -1845,3 +1845,9 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - `SRC-OTM-001-HYMNARCH-ADESTE` — Hymnology Archive — Adeste Fideles (Stonyhurst College MS C vii 7, Cantus Diversi, 1751, pp. 181–183; Dom John Stephan, 1947) (B1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: LOCATOR_HOLD, RIGHTS_HOLD). URL: https://www.hymnologyarchive.com/adeste-fideles
 - `SRC-OTM-001-VANROOY-2022` — H. F. van Rooy, The headings of the Psalms in Aquila, Theodotion and Symmachus, HTS Teologiese Studies / Theological Studies (2022) (B1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: RIGHTS_HOLD). URL: https://hts.org.za/index.php/hts/article/view/7460/21911
 - `SRC-OTM-001-TGC-SUPERSCRIPTIONS` — Themelios (TGC) — Reading Psalm Superscriptions through the Centuries (2023; Wilson, VanGemeren) (B1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: RIGHTS_HOLD). URL: https://www.thegospelcoalition.org/themelios/article/reading-psalm-superscriptions-through-the-centuries/
+
+## OTM-002: Храмовое пение и левиты
+
+- `SRC-OTM-002-BST-1CHR25` — Bible Study Tools — 1 Chronicles 25:1–7 (NIV) (A1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: LOCATOR_HOLD, RIGHTS_HOLD). URL: https://www.biblestudytools.com/1-chronicles/passage/?q=1+chronicles+25%3A1-7
+- `SRC-OTM-002-SEFARIA-TAMID74` — Sefaria — Mishnah Tamid 7:4 (Shir Shel Yom, Psalm of the Day) (A1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: LOCATOR_HOLD, RIGHTS_HOLD). URL: https://www.sefaria.org/Sheet.21361
+- `SRC-OTM-002-MJL-DAILY-PSALMS` — My Jewish Learning — Psalms for Every Day of the Week (Rabbi Peretz Rodman, 2022) (B1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: RIGHTS_HOLD). URL: https://www.myjewishlearning.com/article/psalms-for-every-day-of-the-week/

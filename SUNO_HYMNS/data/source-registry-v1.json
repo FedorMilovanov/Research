@@ -3546,6 +3546,65 @@
     "MT 34 vs LXX 17 psalms lacking superscription; genre/authorship distribution"
    ],
    "limits": "Вторичный обзор; цитирует VanGemeren и Wilson."
+  },
+  {
+   "id": "SRC-OTM-002-BST-1CHR25",
+   "title": "Bible Study Tools — 1 Chronicles 25:1–7 (NIV)",
+   "url": "https://www.biblestudytools.com/1-chronicles/passage/?q=1+chronicles+25%3A1-7",
+   "type": "Библейский текст (перевод)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-002",
+    "Asaph, Heman, Jeduthun; 24 courses; 288 musicians"
+   ],
+   "limits": "Английский перевод NIV; сверка с критическим еврейским текстом (BHS) не выполнена."
+  },
+  {
+   "id": "SRC-OTM-002-SEFARIA-TAMID74",
+   "title": "Sefaria — Mishnah Tamid 7:4 (Shir Shel Yom, Psalm of the Day)",
+   "url": "https://www.sefaria.org/Sheet.21361",
+   "type": "Позднеантичный литургический источник (перевод и лист)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-002",
+    "Seven daily psalms of the Second Temple (24, 48, 82, 94, 81, 93, 92)"
+   ],
+   "limits": "Учебный лист Sefaria (цитирует Jewish Bible Quarterly); критическое издание Мишны не открыто."
+  },
+  {
+   "id": "SRC-OTM-002-MJL-DAILY-PSALMS",
+   "title": "My Jewish Learning — Psalms for Every Day of the Week (Rabbi Peretz Rodman, 2022)",
+   "url": "https://www.myjewishlearning.com/article/psalms-for-every-day-of-the-week/",
+   "type": "Вторичный справочный обзор",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-002",
+    "Mishnah Tamid 7:4 and Talmud Rosh Hashanah 31a summary"
+   ],
+   "limits": "Популярно-образовательная статья."
   }
  ]
 }
