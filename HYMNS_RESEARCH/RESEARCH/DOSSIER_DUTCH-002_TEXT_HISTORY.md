@@ -108,7 +108,7 @@ The following were decisions discussed for **this composition only**. They are r
 
 Status: `REPORTED_FROM_EARLIER_SESSIONS`, `NOT_CAPTURED`. No style prompt is in this repository for DUTCH-002 — the two verbatim prompts remain `NOT_CAPTURED`. It is **not** established that the 112–120 BPM decision was applied to either existing version; do not describe the existing recordings as meeting it. In particular, a reported duration of 433 s or 438 s for a seven-stanza text is compatible with a slow delivery, but duration alone cannot demonstrate tempo.
 
-The project's general vocal guidance (clear diction, strong and intelligible lead, no default breathiness) now lives in `../SUNO/STYLE_AND_PRODUCTION_RULES.md`; the 112–120 BPM figure stays here, tied to this work.
+The project's general vocal guidance (clear diction, strong and intelligible lead, no default breathiness) now lives in `../../SUNO_HYMNS/SUNO/STYLE_AND_PRODUCTION_RULES.md`; the 112–120 BPM figure stays here, tied to this work.
 
 ## 6. Sequence and integrity rules for any future text
 

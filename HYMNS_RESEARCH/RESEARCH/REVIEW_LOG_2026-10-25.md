@@ -490,7 +490,7 @@ That is exactly the shape the print has: `op aard` three times (5, 6, 8) and a c
 
 # Twentieth pass — 2026-10-25 (YouTube description, 50+ source run, and two corrections to my own record)
 
-Work done: [`../SUNO/DUTCH-005_YOUTUBE.md`](../../SUNO_HYMNS/SUNO/DUTCH-005_YOUTUBE.md) — title options, description (4229 chars, channel markup `*bold*` / `_italic_`), pinned comment, tags; [`DUTCH-005_SOURCE_RUN_50PLUS.md`](DUTCH-005_SOURCE_RUN_50PLUS.md) — 75 addresses with per-link status.
+Work done: [`../../SUNO_HYMNS/SUNO/DUTCH-005_YOUTUBE.md`](../../SUNO_HYMNS/SUNO/DUTCH-005_YOUTUBE.md) — title options, description (4229 chars, channel markup `*bold*` / `_italic_`), pinned comment, tags; [`DUTCH-005_SOURCE_RUN_50PLUS.md`](DUTCH-005_SOURCE_RUN_50PLUS.md) — 75 addresses with per-link status.
 
 **The important part is not the description.** Reading the commentary of the 2005 edition (DBNL, pp. 263–267) settled three glosses, and two of them go against my own earlier entries:
 

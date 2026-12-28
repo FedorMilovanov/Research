@@ -3,7 +3,7 @@
 **Started:** 2026-10-25, after the DUTCH-005 session (v0.5 → v0.8 in one day, ten image battles).
 **Purpose:** the same classes of error kept recurring across agents and across revisions. This file names them, gives the evidence, and points at the check or rule that now catches each one. It is a working register, not an apology: add to it, do not rewrite it.
 
-**Read this before** drafting a lyric, applying a review, or generating artwork. The mechanical guards are in `../scripts/` and run in CI; the editorial guards are in `../SUNO/STYLE_AND_PRODUCTION_RULES.md` § Failure guards.
+**Read this before** drafting a lyric, applying a review, or generating artwork. The mechanical guards are in `../scripts/` and run in CI; the editorial guards are in `../../SUNO_HYMNS/SUNO/STYLE_AND_PRODUCTION_RULES.md` § Failure guards.
 
 ---
 
