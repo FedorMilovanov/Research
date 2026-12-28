@@ -4073,12 +4073,12 @@
     "LOCATOR_HOLD"
    ],
    "supports": [
-    "Гимн «65 (or 30) Veni, veni Emmanuel», с. 131: подзаголовок «Advent. From a French Missal in the National Library, Lisbon»",
-    "Английский текст — ревизия Неэла: «Draw nigh, draw nigh, Emmanuel, And ransom captive Israel…» и припев «Rejoice! Rejoice! Emmanuel / Shall be born for thee, O Israel!» — то есть «ransom» и «shall be born» стоят уже здесь",
-    "Пять строф: Emmanuel, Jesse's Rod, Orient, David's Key, Lord of Might; стих Писания в шапке — Matt. i. 23",
-    "Двойная нумерация гимнов («N (or M)») — совмещённое издание частей I и II"
+    "Гимн «65 (or 30) Veni, veni Emmanuel», с. 131: подзаголовок «Advent. From a French Missal in the National Library, Lisbon»; эпиграф Matt. i., 23",
+    "Пять строф: «Draw nigh, draw nigh, Emmanuel, And ransom captive Israel…», Jesse's Rod, Orient, David's Key, Lord of Might",
+    "Припев во всех строфах: «Rejoice! Rejoice! Emmanuel / Shall be born for thee, O Israel!» — будущее время, то есть английский текст идёт за «nascetur» Даниэля, а не за «est natus»",
+    "Титульный лист того же скана: «HYMNAL NOTED, PARTS I. & II., Price Five Shillings, LONDON & NEW YORK, NOVELLO, EWER AND CO. … 1851»"
    ],
-   "limits": "Читался OCR-слой одной страницы и соседних: нотация переведена в мусор, диакритика сбита. Год титульного листа в этом скане не читался (каталог IA датирует экземпляр 1851 г.), поэтому раздельные даты «слова 1855 / напевы 1856» этой страницей не подтверждаются — только сам гимн и подпись."
+   "limits": "Прочитан OCR-слой, не изображение: нотация в мусор, диакритика сбита. Титульный лист внутренне противоречив — фирменное имя «Novello, Ewer and Co.» моложе заявленного 1851 г., поэтому это позднейший cancellans, и раздельные даты «слова 1855 / напевы 1856» этим экземпляром не подтверждаются."
   },
   {
    "id": "SRC-PHOS-VE-COFFIN-1916-SCAN",
