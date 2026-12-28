@@ -2463,3 +2463,495 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Next check:** Открыть титульные листы Hymnal Noted, ч. II (1855) и издания с напевами (1856) и зафиксировать раздельные даты.
 **Limits:** Ступень 3 держится на трёх разных изданиях с разными датами, и раздельные титулы Hymnal Noted 1855/1856 остаются непроверенными; даты 1855/1856 — по каталогам.
 **HOLDs:** LOCATOR_HOLD, RIGHTS_HOLD
+
+## MUS-004 — claims added 2026-12-27
+
+## CLM-MUS-STILLE-DATES — Stille Nacht — institutional dates
+
+**Claim:** The official Stille-Nacht-Gesellschaft history dates Mohr's text to 1816, Gruber's melody to 1818 and the premiere to 24 December 1818 in Oberndorf. These are institutional historical descriptions, not an independent manuscript collation.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-MUS-STILLE-HISTORY
+
+**Notes:** Read the Die Fakten, First Performance and Text of the Song sections.; The broken-organ story is expressly described as a supposition.
+
+**HOLDs:** RIGHTS_HOLD
+
+**Limits:** Do not convert the dates into proof of note-for-note identity between autographs.
+
+## CLM-MUS-STILLE-AUTOGRAPHS — Stille Nacht — autograph descriptions
+
+**Claim:** The official notation page describes the Mohr autograph as undated, probably c.1820–1825, D major, 6/8, two singing voices with guitar and six stanzas; Gruber VII as undated, probably c.1860, D major, 6/8, soprano/alto with quiet organ and six stanzas; and Gruber I as dated 24 December 1818 and lost. These are descriptions of different witnesses.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-MUS-STILLE-NOTATION
+
+**Notes:** The descriptions are read on the official Texte & Noten page.; Mohr, Gruber I and Gruber VII must remain separate objects.
+
+**HOLDs:** RIGHTS_HOLD, ARCHIVE_HOLD
+
+**Limits:** Full-resolution facsimiles and exact folios were not acquired; no note-for-note conclusion follows from the descriptions alone.
+
+## CLM-MUS-STILLE-COLLATION — Stille Nacht — note-for-note collation remains open
+
+**Claim:** No note-for-note agreement or discrepancy between the Mohr and Gruber autographs is established. Gruber VII cannot be used as a verified surrogate for the lost Gruber I, and the broken-organ explanation remains a supposition.
+
+**Review state:** EVIDENCE_HOLD
+
+**Source IDs:** SRC-MUS-STILLE-NOTATION, SRC-MUS-STILLE-MOHR-IMAGE, SRC-MUS-STILLE-GRUBER7-IMAGE
+
+**Notes:** No direct high-resolution Mohr or Gruber autograph image was acquired or inspected in this pass; local thumbnails/crops are unverified discovery leads only.; The official history itself labels the broken-organ story as supposition.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** A local thumbnail, crop, filename, or visual resemblance is not a musical collation or proof of provenance.
+
+**Evidence gap:** Complete high-resolution Mohr and Gruber I/VII scans with exact folios were not acquired; no visual or note-for-note collation is held.
+
+**Next check:** Obtain complete high-resolution Mohr and Gruber I/VII scans with folios; collate every voice, guitar/organ accompaniment, repeat and stanza, and record any discrepancy before lifting the hold.
+
+## CLM-MUS-ADESTE-PUBLICATION — Adeste Fideles — early publication and Webbe settings
+
+**Claim:** Hymnology Archive describes the 1760 Evening Office as four stanzas, text only; a Laity's Directory preview for 1781 on a page dated 15 November 1780 with one stanza and a five-line staff; Webbe 1782 as four stanzas in two parts (melody and bass, C/F clefs) with regularized duple meter rather than a full four-part harmonization; and Webbe 1792 as a four-part setting with solo/chorus repetition and a cumulative refrain.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION
+
+**Source IDs:** SRC-MUS-ADESTE-HYMNA, SRC-MUS-WEBBE-1782-IMAGE, SRC-MUS-WEBBE-1792-IMAGE
+
+**Notes:** The secondary page also says the 1782 music is labeled G major but notated in F major; retain that as a page-level detail to check, not a settled score reading.; Do not call the 1782 setting a full SATB harmonization.; Direct historical image URLs were not inspected; untracked local image-search renditions are not provenance-verified evidence.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The linked primary title pages and complete scores were not collated.
+
+**Evidence gap:** The direct Webbe 1782/1792 figures were not fetched; the complete scores and title pages were not acquired. The claims are secondary descriptions only.
+
+**Next check:** Acquire the Webbe 1782 Part Second and 1792 Collection title pages and complete scores; verify stanzas, parts, clefs, meter, repeats and refrain directly.
+
+## CLM-MUS-HARK-SEQUENCE — Hark! The Herald Angels Sing — tune transmission
+
+**Claim:** Hymnology describes SALISBURY first appearing with music in 1749; Felix Mendelssohn-Bartholdy's Festgesang WoO 9 (1840) was adapted by William Cummings; and MENDELSSOHN appeared in the Congregational Hymn and Tune Book (1857) and Hymns Ancient & Modern (1861). A shared direction or text does not prove note-for-note identity.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION
+
+**Source IDs:** SRC-MUS-HARK-HYMNA
+
+**Notes:** Read the SALISBURY and MENDELSSOHN sections and their figure descriptions.; Keep the earlier SALISBURY tradition separate from the later Mendelssohn/Cummings tradition.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The original 1749, 1840, 1857 and 1861 score pages were not all collated.
+
+**Evidence gap:** The linked historical score pages were not all acquired or compared note-for-note.
+
+**Next check:** Inspect the 1749 SALISBURY, 1840 WoO 9, 1857 congregational and 1861 Hymns Ancient & Modern pages before claiming melodic identity or difference.
+
+## CLM-MUS-HARK-CUMMINGS-DATE — Hark! The Herald Angels Sing — Cummings date conflict
+
+**Claim:** The first sheet-music date of Cummings's adaptation is unresolved: Hymnology describes J.J. Ewer & Co. in 1856, while the IMSLP Cummings work page gives a composition-year field of 1855. The latter is not a verified title page.
+
+**Review state:** EVIDENCE_HOLD
+
+**Source IDs:** SRC-MUS-HARK-HYMNA, SRC-MUS-CUMMINGS-1856-IMAGE, SRC-MUS-CUMMINGS-IMSLP
+
+**Notes:** Keep composition date, first printing and later arrangements as separate claims.; The modern 2021 score image is not evidence for either historical date.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** No Ewer title page or verified 1855 printing was inspected.
+
+**Evidence gap:** The 1856 J.J. Ewer title page and any 1855 printing were not inspected; IMSLP supplies metadata, not the title page.
+
+**Next check:** Inspect the Ewer title page/imprint and a contemporary 1855 or 1856 bibliographic record; distinguish composition, first printing and later arrangements before choosing a date.
+
+## CLM-MUS-OLITTLE-TUNES — O Little Town of Bethlehem — two tune traditions
+
+**Claim:** ST. LOUIS (Lewis Henry Redner) and FOREST GREEN (Ralph Vaughan Williams's arrangement of an English folk melody) are distinct tune traditions for O Little Town of Bethlehem. Hymnology and Church Porch OCR describe the 1874 ST. LOUIS witness, while Hymnary's biography gives a conflicting 1894 first-publication statement. Vaughan Williams's transcription is described as printed in The English Hymnal (1906), no. 15, p. 24. Modern score/media records are not historical facsimiles.
+
+**Review state:** EVIDENCE_HOLD
+
+**Source IDs:** SRC-MUS-OLITTLE-HYMNA, SRC-MUS-HYMNARY-ST-LOUIS, SRC-MUS-HYMNARY-FOREST-GREEN, SRC-MUS-ENGLISH-HYMNAL-1906-IMAGE, SRC-MUS-CHURCH-PORCH-1874-OCR
+
+**Notes:** The two modern incipits and score files are different, but they are comparison leads rather than historical collation.; Do not infer one tune from one harmonization or vice versa.; Modern comparison incipits inspected: ST. LOUIS `33323 54621 71253`; FOREST GREEN `51112 32345 34312`; they are not historical facsimile proof.; The 2026-12-27 Church Porch OCR locates No. 43 and reads the ST. LOUIS/L. H. Redner header, but does not provide a visual facsimile or verify a modern incipit.; An untracked local file visually resembles the 1906 p. 24/no. 15 layout, but it is not provenance-verified and is not used as historical facsimile evidence.; The Hymnary Redner biography's 1894 date conflicts with the 1874 Hymnology/OCR route and remains unresolved.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** No complete historical facsimile or note-for-note collation is held; the 1874/1894 date conflict is not resolved by modern metadata.
+
+**Evidence gap:** The 1874 Church Porch No. 43 and the registered 1906 English Hymnal image were not acquired as visual facsimiles; the untracked local p. 24 rendition is not provenance-verified. No complete tune collation is held.
+
+**Next check:** Visually inspect The Church Porch 1874 no. 43 and the registered The English Hymnal 1906 no. 15 p. 24 image, plus the 1906 Journal of the Folk-Song Society transcription; compare both tunes separately and reconcile the Redner date conflict.
+
+## CLM-MUS-OLITTLE-FACSIMILES — O Little Town of Bethlehem — facsimile collation open
+
+**Claim:** Complete note-for-note verification of the 1874 Church Porch ST. LOUIS printing and the 1906 English Hymnal FOREST GREEN printing remains open. Archive OCR locates the 1874 No. 43 and reads its header and four numbered stanza blocks in OCR order 1, 2, 4, 3, but OCR reading order is unreliable and no visual score collation has been completed.
+
+**Review state:** EVIDENCE_HOLD
+
+**Source IDs:** SRC-MUS-CHURCH-PORCH-1874-IMAGE, SRC-MUS-ENGLISH-HYMNAL-1906-IMAGE, SRC-MUS-OLITTLE-HYMNA, SRC-MUS-CHURCH-PORCH-1874-OCR
+
+**Notes:** No direct historical image for either printing was acquired in this pass; untracked local renditions are not provenance-verified evidence.; Modern scores cannot substitute for the historical prints; the Church Porch OCR does not close the visual facsimile or note-for-note HOLD.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** No complete visual facsimile or full tune collation is held for either printing.; The Church Porch OCR exposes four numbered blocks in order 1, 2, 4, 3; visual reading order remains unverified.; The local English Hymnal-looking file is only an unverified rendition and is not used to claim visual inspection of the registered 1906 object.
+
+**Evidence gap:** The 1874 No. 43 and registered 1906 No. 15 p. 24 images were not acquired as complete visual facsimiles; the untracked local renditions are not provenance-verified and no full tune collation is held.
+
+**Next check:** Visually inspect the exact 1874 No. 43 and 1906 No. 15 p. 24 pages; collate all voices, repeats, incipits, stanza order and bar/phrase boundaries before lifting the hold.
+
+## CLM-MUS-ANGELS-REALMS — Angels from the Realms of Glory — text and pairing chronology
+
+**Claim:** Montgomery's Angels from the Realms of Glory first appeared in The Iris on 24 December 1816 without a tune recommendation; Henry Smart's REGENT SQUARE was published in 1866 and paired with the text in the United States by 1871; the IRIS(GLORIA)/Montgomery pairing is attributed to The Oxford Book of Carols (1928), Martin Shaw's harmonization and Songs of Praise (1931). These are separate transmission events. Montgomery did not recommend a tune; Latrobe's TUNE 585b (JUDGMENT) is a separate possible Moravian tune, not a documented choice by Montgomery.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION
+
+**Source IDs:** SRC-MUS-ANGELS-REALMS-HYMNA
+
+**Notes:** Do not reverse the 1928/1931 pairing or attribute it to Montgomery in 1816.; REGENT SQUARE and IRIS/GLORIA are different tune traditions.; Keep Latrobe's possible Moravian tune separate from Smart's REGENT SQUARE and the later IRIS/GLORIA pairing.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The primary newspaper, Smart tunebook, Baptist Praise Book and carol-book pages were not collated.
+
+**Evidence gap:** The primary Iris, 1866, 1871, 1928 and 1931 witnesses were not acquired or collated. Latrobe's 1790 tune page was not acquired.
+
+**Next check:** Inspect those exact pages before making a quote-safe chronology or claiming a particular harmonization. Also inspect Latrobe's 1790 tune page.
+
+## CLM-MUS-ANGELS-HEARD — Angels We Have Heard on High — Roche, Choix and Chadwick
+
+**Claim:** Hymnology reports Roche's 1805 Noëls français et provençaux as text-only with the Cherche-moi indication; it describes the 1842 Choix de cantiques sur des airs nouveaux version with W.M. and generally Louis Lambillotte arrangements, and Chadwick's English text in 1860, revised in 1862 and with music in 1864. The 1842 scan has not been directly verified.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION
+
+**Source IDs:** SRC-MUS-ANGELS-HEARD-HYMNA, SRC-MUS-CHOIX-1842-IMAGE
+
+**Notes:** Roche's publication is text-only and does not identify the Cherche-moi melody.; An alternate melody of unknown origin appeared in Rennes in 1869 and is not identified with GLORIA.; The untracked local Choix lead resembling Paris 1855 is not a verified copy of the requested 1842 witness.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The 1842 title page and score were not opened; Chadwick editions were not collated.
+
+**Evidence gap:** The direct 1842 Choix figure was not acquired; the untracked local 1855-looking lead is not provenance-verified and is not evidence for the 1842 edition.
+
+**Next check:** Acquire the 1842 Choix title page and music pages; verify W.M., Lambillotte, the melody and ten-stanza layout before lifting the hold.
+
+## CLM-MUS-GLORIA-16-NOTES — GLORIA — unverified 16-note claim
+
+**Claim:** The assertion that the first Glo- in bars 9–12 contains 16 notes is not verified. Hymnary's modern GLORIA record and score/media endpoints do not establish that count in a historical edition; note counting must specify voice, refrain, ties, chords and bar numbering.
+
+**Review state:** EVIDENCE_HOLD
+
+**Source IDs:** SRC-MUS-HYMNARY-GLORIA, SRC-MUS-ANGELS-HEARD-HYMNA
+
+**Notes:** A modern score/XML is not a historical facsimile.; The syllable Glo- must be aligned with the exact edition and all relevant voices.; Modern GLORIA is described as F major with incipit `33355 43323 53213`; this is only a modern comparison.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** No identified historical edition/page with bars 9–12 and a complete voice-by-voice count was inspected.
+
+**Evidence gap:** No identified historical edition/page with bars 9–12 and a complete voice-by-voice note count was inspected; modern score/XML is not a historical facsimile.
+
+**Next check:** Select an exact edition, inspect bars 9–12 and the refrain, and count notes per voice including ties and chords with syllable alignment; record an independent check.
+
+## CLM-MUS-JOY-TEXT — Joy to the World — Watts text date
+
+**Claim:** Isaac Watts's Joy to the World text was printed in Psalms of David Imitated in the Language of the New Testament (1719). This is a text publication date, not the date of ANTIOCH or its later Christmas pairing.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION
+
+**Source IDs:** SRC-MUS-JOY-HYMNA, SRC-MUS-WATTS-1719-OCR
+
+**Notes:** The Hymnology page identifies the 1719 Watts collection and Psalm 98 background.; Keep text, tune and later pairing chronologies separate.; The 2026-12-27 OCR/page-number-map inspection locates the hymn on printed p. 253 (leafNum 289) in chrtwimi00watt; this is a narrow textual locator, not visual verification.; Hymnology Fig. 1 supplies an image lead (ps98-2-1719.jpg), but the image was not acquired or visually inspected in this pass.
+
+**HOLDs:** EVIDENCE_HOLD, LOCATOR_HOLD, ARCHIVE_HOLD, RIGHTS_HOLD
+
+**Limits:** The original 1719 page was located through OCR and the page-number map but was not visually collated in this pass.
+
+**Evidence gap:** The 1719 title and hymn pages have OCR/page-map leads, but no complete visual facsimile or direct page inspection is held; the Hymnology Fig. 1 image remains an unacquired lead.
+
+**Next check:** Visually inspect the 1719 title page and printed p. 253/leafNum 289 (or the exact Hymnology Fig. 1 facsimile), verify the heading and surrounding context, then collate before using the date as a quote-safe primary-source claim.
+
+## CLM-MUS-JOY-TRANSMISSION — Joy to the World — early COMFORT transmission
+
+**Claim:** The British COMFORT trail is described as Rider (c.1831/1832), Hawkes (1833, Author unknown), Clark (c.1833) and Holford (c.1833–1834); Holford appears to make the first Handel attribution. Exact succession is difficult because several collections are undated.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION
+
+**Source IDs:** SRC-MUS-JOY-HYMNA
+
+**Notes:** Do not turn the approximate sequence into a precisely dated first-publication claim.; Holford's attribution is not proof of Handel's authorship.; Rider's ascription “Partly from J. Leach” is another attribution to check, not proof of authorship.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The early Rider, Hawkes, Clark and Holford pages were not directly collated.
+
+**Evidence gap:** Several early collections are undated and their original pages were not acquired.
+
+**Next check:** Inspect Rider Psalmodia Britannica vol. 4 no. 87 p. 949, Hawkes 1833, Clark vol. 3 and Holford Voce di Melodia; record dates and attributions independently.
+
+## CLM-MUS-JOY-MASON — Joy to the World — Mason 1836 identification open
+
+**Claim:** Hymnology describes Lowell Mason’s Occasional Psalm and Hymn Tunes, No. 3 (1836) as arranged from Handel and as initiating the famous text+tune pairing, followed by Carmina Sacra (1841) and National Psalmist (1848). A separate Morgan Library catalogue record identifies The Modern Psalmist (Boston, 1839), record 113753, and notes ANTIOCH at p. 144, while describing that printing as once thought to be the first text+tune printing. Untracked local files resembling a p. 132 score do not establish the 1848 edition or provide verified visual evidence. A digitized No. 3 object has now been read at OCR level: its title/copyright leaf states 1836 and printed p. 70 reads No. 73 ANTIOCH, C.M., Arranged from Handel; its catalog metadata separately says 1837. The broader first-pairing, original-ending and note-for-note claims remain open.
+
+**Review state:** EVIDENCE_HOLD
+
+**Source IDs:** SRC-MUS-JOY-HYMNA, SRC-MUS-MODERN-PSALMIST-1839-CATALOG, SRC-MUS-MASON-1836-IMAGE, SRC-MUS-MASON-1848-IMAGE, SRC-MUS-HYMNARY-ANTIOCH, SRC-MUS-MASON-1836-OCR
+
+**Notes:** The new No. 3 archive OCR supports the title/copyright date and the p. 70 ANTIOCH/Arranged-from-Handel header only; it is not a complete visual facsimile.; The 1836 title/copyright statement and the 1837 catalog metadata are separate conflict witnesses; no publication-date resolution is inferred.; The label arranged from Handel remains an attribution, not authorship.; The Morgan record is catalog-only: it supports the 1839 imprint and the p. 144 locator, not the scanned page, first-pairing priority, authorship, or note identity.; No direct National Psalmist 1848 image was acquired; untracked local p. 132-like renditions have no verified provenance and do not establish the edition or original ending.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The complete visual 1836 title/score pages and original ending were not acquired; the 1836/1837 metadata conflict remains unresolved.; The 1839 Modern Psalmist p. 144 image was not acquired; the Morgan note is not a facsimile.; The later 1839, 1841 and 1848 printings were not collated note-for-note; no direct 1848 image was acquired.
+
+**Evidence gap:** No direct National Psalmist 1848 image was acquired; OCR has located the No. 3 title/copyright leaf and p. 70 header, but no complete visual facsimile or note-for-note collation is held; the 1836/1837 metadata conflict and later-print relationships remain open.
+
+**Next check:** Visually inspect the No. 3 title/copyright and p. 70 score/original ending; reconcile the imprint and catalog dates; inspect The Modern Psalmist (1839) p. 144 and compare the 1839, 1841 and 1848 printings separately.
+
+## CLM-MUS-JOY-HANDEL — Joy to the World — Handel attribution boundary
+
+**Claim:** The historical label Arranged from Handel is an attribution/arrangement claim, not proof that Handel composed ANTIOCH. Hymnology says the tune was not found among Handel's works; the modern Hymnary record instead labels Handel (1742) as composer and cites Messiah. These attribution records conflict, and resemblance to Messiah is not authorship.
+
+**Review state:** EVIDENCE_HOLD
+
+**Source IDs:** SRC-MUS-JOY-HYMNA, SRC-MUS-MASON-1848-IMAGE, SRC-MUS-HYMNARY-ANTIOCH, SRC-MUS-MASON-1836-OCR
+
+**Notes:** The modern Hymnary Composer/Source fields conflict with the historical Arranged from Handel label and Hymnology's catalogue caveat; no side is silently preferred.; No complete catalogue of Handel's works or note-for-note comparison was performed.
+
+**HOLDs:** EVIDENCE_HOLD, RIGHTS_HOLD
+
+**Limits:** The attribution, date, and source of ANTIOCH remain unresolved without a contemporary title page, a complete Handel catalogue, and note-for-note collation.
+
+**Evidence gap:** No complete Handel works catalogue, contemporary ANTIOCH title page, or note-for-note comparison was acquired; the modern Hymnary attribution conflicts with the historical label and Hymnology caveat.
+
+**Next check:** Check a scholarly Handel works catalogue and a contemporary ANTIOCH title page; collate ANTIOCH against relevant Messiah passages before making any stronger authorship statement.
+
+## CLM-MUS-DNAH-1387 — DNAH — reported 1,387 count and scope
+
+**Claim:** Archived Hymnary node 6445 (hplantin, 1 December 2009; Wayback capture 14 January 2024), item 01, states Joy to the world! (1,387) and describes the count as the number of North American hymnals in which it was published before 1979 according to DNAH, plus about 40 hymnals published since then. The live direct node and underlying DNAH table were not acquired; the number is not a current worldwide hymnbook count.
+
+**Review state:** REPORTED_NOT_INDEPENDENTLY_VERIFIED
+
+**Source IDs:** SRC-MUS-DNAH-6445
+
+**Notes:** The archived node was read in full; this verifies the post wording and scope, not an independent DNAH count; Preserve the exact methodology and geographic/time scope; the page date is 1 December 2009 (displayed as Tue, 12/01/2009 - 07:18); Do not extrapolate the count to the present or to worldwide hymnals
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The underlying DNAH table and an independent count verification were not acquired; the live direct node was not read; The C-class source is contextual and not quote-safe; archived HTML text is not a byte-verified local capture
+
+**Evidence gap:** The archived Hymnary post is readable, but the underlying DNAH table and independent verification of 1,387 remain unavailable
+
+**Next check:** Acquire the DNAH/Hymnary base table from 2009 or an independent source from 2009; verify title, date, methodology, geographic scope and count before using 1,387 as more than an attributed report
+
+## CLM-MUS-ADESTE-AUTHORSHIP — Adeste Fideles — attribution is not proof
+
+**Claim:** Hymnology credits John Francis Wade on the basis of manuscripts signed by him, but also records that Vincent Novello's attribution to John Reading was discredited and that Bennett Zon left open the possibility of another composer. Attribution to Wade is therefore a sourced attribution, not a note-for-note proof of authorship; the earliest manuscripts and their signatures were not collated.
+
+**Review state:** EVIDENCE_HOLD
+
+**Source IDs:** SRC-MUS-ADESTE-HYMNA, SRC-MUS-CHURCH-PORCH-1874-OCR
+
+**Notes:** Do not present John Reading as the established author; do not treat a scribe's signature as proof that he composed the tune.; Keep text authorship, tune authorship and later arrangement attribution separate.; The 1874 Church Porch No. 35 OCR reads “Reading, 1692”; as an attribution in an 1874 witness it is not proof of a 1692 composition or of John Reading’s authorship.; Hymnology footnote 28 reports Novello attributing the words to John Reading in 1680; Church Porch OCR reads Reading, 1692. The 1680/1692 conflict is retained.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** Primary signed manuscripts and the Novello/Reading testimony were not directly inspected.; The later Church Porch attribution does not resolve the Wade/Reading/other-composer dispute; early signed manuscripts remain unread.; The 1680/1692 attribution-date conflict is unresolved; neither later attribution proves composition or authorship.
+
+**Evidence gap:** Signed early manuscripts, their current locations and the Novello/Reading testimony were not directly collated.
+
+**Next check:** Inspect the signed Wade manuscripts and the Novello/Reading testimony; separately identify the earliest tune witness and record who copied versus composed.
+
+## CLM-MUS-ADESTE-LATER — Adeste Fideles — later arrangements and tune names
+
+**Claim:** The secondary chain also includes Greatorex's 1797 Portuguese arrangement, the 1799 Portuguese and Portugal New publications, and Monk's Hymns Ancient & Modern settings in 1861 and 1875. These are later arrangements and transmission events, not the original Wade or Webbe notation. Hymnology reports Oakeley's translation around 1841 and an early publication as early as 1846; Murray's 1852 edition introduced the opening line 'O come, all ye faithful'.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION
+
+**Source IDs:** SRC-MUS-ADESTE-HYMNA
+
+**Notes:** The 1799 tune names and later harmonizations must not be backdated to the 1782 Webbe setting.; Keep translation composition, early publication and the later Murray revision separate; the primary 1846 and 1852 pages were not inspected.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The primary 1797, 1799, Oakeley 1846, Murray 1852, 1861 and 1875 pages were not collated.
+
+**Evidence gap:** The primary Greatorex, 1799, Oakeley 1846, Murray 1852 and Monk edition pages were not acquired or collated.
+
+**Next check:** Inspect the 1797 arrangement, both 1799 collections, Oakeley 1846 and Murray 1852, and the 1861/1875 Monk pages before using them as evidence for a particular text, tune or harmonization.
+
+## CLM-MUS-HARK-TEXT — Hark! The Herald Angels Sing — text authorship and revisions
+
+**Claim:** Hymnology describes Charles Wesley's Hark how all the welkin rings in 1739, Whitefield's alterations in 1753, Madan's version in 1760, and John Wesley's revised Pocket Hymn Book (1787) combining variants into four stanzas. Direct OCR of the 1753 and 1760 microfilm scans shows eight stanza-like groups in each (four-line blocks are clearest in Whitefield; Madan OCR is noisy); this does not visually verify the prints or establish the exact mapping to Wesley's original ten-stanza numbering. Existing shared HYMH records disagree: SRC-HYMH004-WHITEFIELD-1753 says four stanzas, while CLM-HYMH004-HK-01 says eight and CLM-HYMH004-HK-02 retains a stale four-stanza note. This MUS record does not rewrite those shared records; the cross-lane conflict remains open for separate HYMH review.
+
+**Review state:** EVIDENCE_HOLD
+
+**Source IDs:** SRC-MUS-HARK-HYMNA, SRC-HYMH004-WHITEFIELD-1753, SRC-HYMH004-MADAN-1760
+
+**Notes:** Direct OCR chunk 4 of SRC-HYMH004-WHITEFIELD-1753 shows eight four-line blocks; direct OCR chunk 2 of SRC-HYMH004-MADAN-1760 shows eight noisy stanza-like groups, including the With th' angelic Host proclaim couplet and a fragmentary Re-instate reading; neither is visual proof.; The conflict with the existing shared HYMH source/claim wording is disclosed here, not silently resolved by preferring a sibling PR.; The 1739 and 1787 editions and the exact original-stanza mapping remain secondary/uncollated; no sheet image was inspected.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The 1753 and 1760 evidence is OCR of microfilm copies, not visual page collation; exact original-stanza numbering and issue state remain open.; The 1739, 1787 and other original editions were not directly collated; secondary descriptions are not independent primary verification.; The cross-lane HYMH conflict requires separate owner review; this MUS record does not alter shared HYMH JSON or Markdown.
+
+**Evidence gap:** The shared HYMH four/eight-stanza wording conflict is not reconciled in the shared records; direct OCR is available for 1753/1760, but sheet images, the 1739/1787 editions and exact original-stanza mapping were not collated.
+
+**Next check:** Have the HYMH lane reconcile SRC-HYMH004-WHITEFIELD-1753 and CLM-HYMH004-HK-01/HK-02 explicitly; visually inspect the 1753/1760 sheets and the 1739/1787 editions before changing shared wording or lifting EVIDENCE_HOLD.
+
+## CLM-MUS-HARK-LATER — Hark! The Herald Angels Sing — later We'll Walk in the Light tradition
+
+**Claim:** The separate WE'LL WALK IN THE LIGHT tradition begins with Crosby/Doane's Good As Gold (1880), continues through Elderkin's 1890 arrangement and later versions, and includes Simpson-Currenton's 2001 arrangement. Elderkin is credited as the first printer/arranger of the later version, not thereby as author of the Crosby text or the entire musical concept.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION
+
+**Source IDs:** SRC-MUS-HARK-HYMNA
+
+**Notes:** This later refrain tradition is not evidence that SALISBURY and MENDELSSOHN are the same tune.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The primary 1880, 1890 and 2001 pages were not collated.
+
+**Evidence gap:** The primary Good As Gold, Finest of the Wheat and African American Heritage Hymnal pages were not acquired.
+
+**Next check:** Inspect the 1880 Crosby/Doane song, Elderkin's 1890 arrangement and the 2001 arrangement separately; record text, melody and harmonization authorship.
+
+## CLM-MUS-OLITTLE-TEXT — O Little Town of Bethlehem — Brooks and Redner text/tune chronology
+
+**Claim:** Hymnology describes Phillips Brooks's text in late 1868, Redner's ST. LOUIS in 1868, a five-stanza text publication in 1870, and their joint publication in The Church Porch (1874) with the original fourth stanza omitted. Church Porch OCR supports the 1874 imprint and No. 43 ST. LOUIS/L. H. Redner header, but Hymnary's Redner biography says first publication in 1894. The exact first-publication history and stanza order remain unresolved.
+
+**Review state:** EVIDENCE_HOLD
+
+**Source IDs:** SRC-MUS-OLITTLE-HYMNA, SRC-MUS-CHURCH-PORCH-1874-IMAGE, SRC-MUS-CHURCH-PORCH-1874-OCR, SRC-MUS-HYMNARY-ST-LOUIS
+
+**Notes:** The 1874 Hymnology/OCR route and the Hymnary biography's 1894 statement conflict; neither is silently preferred.; OCR does not verify the 1868 manuscript, 1870 five-stanza publication, stanza order, omitted-stanza history, or note-for-note music.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The Brooks manuscript, 1870 book, complete 1874 score, and exact stanza order were not visually collated.; The 1874/1894 first-publication conflict remains open; the modern Hymnary biography is not a primary title page.
+
+**Evidence gap:** The Brooks manuscript, 1870 book, complete 1874 visual score, and a primary explanation of the Hymnary 1894 statement were not acquired; first-publication priority and stanza order remain open.
+
+**Next check:** Inspect the Brooks manuscript and 1870 pages; visually inspect the 1874 No. 43 score and verify stanza order, Redner’s tune and the omitted fourth stanza directly; reconcile the 1874/1894 biography conflict with primary evidence.
+
+## CLM-MUS-OLITTLE-LATER — O Little Town of Bethlehem — FOREST GREEN provenance and later tune
+
+**Claim:** FOREST GREEN is associated with The Ploughboy's Dream; its words are traceable as early as 1795 in Bodleian broadside Bod19089/Harding B 7 (44), and Vaughan Williams's transcription was printed in Journal of the Folk-Song Society vol. 2 no. 8 (1906), pp. 203–204. The English Hymnal (1906) used the full five stanzas. Henry Walford Davies's CHRISTMAS CAROL is a separate tune first published in Worship Song (1905); later hymnal use of its four-part refrain is not the same as ST. LOUIS or FOREST GREEN.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION
+
+**Source IDs:** SRC-MUS-OLITTLE-HYMNA, SRC-MUS-ENGLISH-HYMNAL-1906-IMAGE
+
+**Notes:** The 1795 words, the 1903 transcription and the 1905/1906 printed editions are separate links in the chain.; The complete fifth-stanza facsimile remains open even though the secondary page says the full five stanzas were used.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The Bodleian broadside, Journal of the Folk-Song Society, Worship Song and complete English Hymnal pages were not collated.
+
+**Evidence gap:** The 1795 broadside, 1906 pp. 203–204, 1905 Worship Song and complete 1906 English Hymnal pages were not acquired.
+
+**Next check:** Inspect the broadside, the 1906 folk-song transcription, Davies's 1905 tune and the complete English Hymnal pages; keep all three tunes separate.
+
+## CLM-MUS-ANGELS-REALMS-TEXT — Angels from the Realms of Glory — Montgomery text and editions
+
+**Claim:** James Montgomery's text first appeared in The Iris on 24 December 1816 as The Nativity, signed J.M., in five stanzas. Thomas Cotterill's 1819 collection is described as its first hymnal appearance. Montgomery revised three words in The Christian Psalmist (1825), and the revised version in Original Hymns (1853) is described as the authorized version.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION
+
+**Source IDs:** SRC-MUS-ANGELS-REALMS-HYMNA
+
+**Notes:** The 1816 newspaper, 1819 hymnal and 1825/1853 revised texts are separate witnesses.; Later substitutions of stanzas do not change the original Montgomery attribution.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The primary newspaper, Cotterill collection and 1825/1853 editions were not collated.
+
+**Evidence gap:** The 1816 Iris, 1819 Cotterill collection and 1825/1853 Montgomery editions were not acquired.
+
+**Next check:** Inspect those exact pages and verify the five stanzas, J.M. attribution and the three revised words before using a quote-safe textual edition.
+
+## CLM-MUS-ANGELS-HEARD-AUTHORSHIP — Angels We Have Heard on High — Roche and W.M. attribution boundaries
+
+**Claim:** Roche is the first known publisher of the carol in Noëls français et provençaux (1805), but his authorship is not definitively established; Eggert reports that Roche is generally credited as author or compiler while some scholars refrain from attributing authorship. The 1818 variant has six stanzas. Eggert's identification of W.M. as Wulfran Moreau for the 1842 Choix version is explicitly a hypothesis and may concern the three-voice arrangement rather than the melody itself.
+
+**Review state:** EVIDENCE_HOLD
+
+**Source IDs:** SRC-MUS-ANGELS-HEARD-HYMNA, SRC-MUS-CHOIX-1842-IMAGE
+
+**Notes:** First publication is not proof of authorship; melody and arrangement attribution must be separated.; The untracked local 1855-looking Choix lead is not a verified copy of the requested 1842 witness.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** Roche's personal authorship, the 1842 score and the W.M. identification were not directly verified.
+
+**Evidence gap:** The 1805, 1818 and 1842 primary pages and Eggert's hypothesis were not directly collated.
+
+**Next check:** Inspect Roche 1805, the 1818 variant and Choix 1842; verify W.M. in the score and treat the Moreau/three-voice attribution as a separate hypothesis.
+
+## CLM-MUS-GLORIA-ARRANGEMENTS — GLORIA — Chadwick, Hémy, Hutchins and Barnes arrangements
+
+**Claim:** James Chadwick's English translation first appeared in The Holy Family Hymns (1860) with an iambic text; The Crown of Jesus (1862) revised it, and Henri Friedrich Hémy's The Crown of Jesus Music (1864) supplied a single vocal line with simple chordal accompaniment. Charles Hutchins's 1891 harmonization was later extended note-for-note by Edward Shippen Barnes for the New Church Hymnal (1937), with Barnes filling two Gloria refrains where Hutchins had one. These later harmonizations are distinct from the French melody.
+
+**Review state:** SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION
+
+**Source IDs:** SRC-MUS-ANGELS-HEARD-HYMNA
+
+**Notes:** Chadwick's original translation and the later revised text must not be conflated.; Barnes's note-for-note use of Hutchins does not make the French melody his composition.
+
+**HOLDs:** EVIDENCE_HOLD, ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+**Limits:** The primary 1860, 1862, 1864, 1891 and 1937 pages were not collated.
+
+**Evidence gap:** The Holy Family Hymns, Crown of Jesus editions, Parish Choir 1891 and New Church Hymnal 1937 pages were not acquired.
+
+**Next check:** Inspect each named edition and compare the text, vocal line, accompaniment and refrain before attributing a later arrangement.
+
+## CLM-MUS-OLITTLE-CHURCH-PORCH-OCR — O Little Town of Bethlehem — narrow Church Porch OCR evidence
+
+**Claim:** The digitized 1874 Church Porch supports, at OCR level only, the title-page imprint, the index pointer to hymn 43, and the No. 43 ST. LOUIS/L. H. Redner header with four numbered stanza blocks in OCR order 1, 2, 4, 3. It does not verify Brooks’s 1868 composition, the 1870 five-stanza first text publication, stanza order, the omitted-stanza history or note-for-note music.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-MUS-CHURCH-PORCH-1874-OCR
+
+**Notes:** The earlier Church Porch image lead remains a separate unacquired facsimile lead.; The OCR emits stanza block 4 before block 3; visual inspection is required before relying on stanza order.; The full visual facsimile and note-for-note collation remain under CLM-MUS-OLITTLE-FACSIMILES.
+
+**HOLDs:** ARCHIVE_HOLD, RIGHTS_HOLD, LOCATOR_HOLD
+
+**Limits:** OCR is a textual access layer, not visual score verification.; No inference is made about the 1868 manuscript or the 1870 first text publication from this OCR alone.
+
+**Next check:** Visually inspect No. 43 and collate stanza order, all voices, repeats and the text+tune pairing; keep the 1868/1870 witnesses separate.
+
+## CLM-MUS-JOY-MASON-ARCHIVE — Joy to the World — narrow Mason No. 3 archive evidence and date conflict
+
+**Claim:** The digitized No. 3 object contains a title/copyright leaf stating 1836 and printed p. 70 with the header No. 73 ANTIOCH, C.M., Arranged from Handel, presenting Joy to the world. Its Internet Archive catalog metadata separately states 1837. These observations are recorded without choosing between the dates and without treating the attribution as proof of Handel’s authorship or of a first-ever text+tune pairing.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-MUS-MASON-1836-OCR
+
+**Notes:** The 1836 title/copyright statement and 1837 catalog metadata are preserved as a conflict under CLM-MUS-JOY-MASON.; The p. 70 header is an OCR reading; the complete visual score and original ending remain unacquired.; The label Arranged from Handel is an attribution, not authorship; note-for-note identity with the 1848 setting is not established.
+
+**HOLDs:** ARCHIVE_HOLD, RIGHTS_HOLD, LOCATOR_HOLD
+
+**Limits:** This is narrow OCR/metadata evidence, not a complete facsimile collation or a publication-date resolution.; No claim is made that Mason or Handel composed the entire earlier COMFORT tradition.
+
+**Next check:** Visually inspect the No. 3 title/copyright and p. 70 score/original ending, reconcile the 1836/1837 metadata, and compare later printings separately.
+
+## CLM-MUS-JOY-WATTS-OCR — Joy to the World — narrow Watts 1719 archive OCR evidence
+
+**Claim:** The digitized chrtwimi00watt object supports, at OCR/page-map level only, that the London 1719 Watts collection contains Joy to the World, the Lord is come under Psalm XCVIII, Second Part, on printed p. 253 (leafNum 289), with an OCR heading reading The Mediant Coming and Kingdom and four stanza passages whose OCR numeral labels are not fully reliable. This does not visually verify the page, resolve the heading’s exact wording, or establish a Christmas occasion, ANTIOCH, or later text+tune pairing.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-MUS-WATTS-1719-OCR
+
+**Notes:** The OCR and page-number map locate the hymn; they are not a visual facsimile collation.; The heading OCR spelling is uncertain; use the facsimile/Hymnology image only after acquiring and inspecting it.; The broader text-date claim remains under CLM-MUS-JOY-TEXT with its holds.
+
+**HOLDs:** ARCHIVE_HOLD, RIGHTS_HOLD, LOCATOR_HOLD
+
+**Limits:** OCR is a textual access layer, not visual page verification or note-for-note collation.; No inference is made about Christmas use, ANTIOCH, or the later pairing from this OCR alone.
+
+**Next check:** Acquire and visually inspect the 1719 title page and printed p. 253/leafNum 289 (or the exact Hymnology Fig. 1 facsimile), verify the heading and four stanzas, then collate the page; keep the LOCATOR_HOLD until that inspection is recorded.
