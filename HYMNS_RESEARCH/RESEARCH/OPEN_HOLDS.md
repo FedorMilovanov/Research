@@ -15,10 +15,10 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 42 | 56 |
-| `LOCATOR_HOLD` | 57 | 39 |
-| `EVIDENCE_HOLD` | 11 | 26 |
-| `RIGHTS_HOLD` | 201 | 58 |
+| `ARCHIVE_HOLD` | 63 | 82 |
+| `LOCATOR_HOLD` | 78 | 64 |
+| `EVIDENCE_HOLD` | 27 | 49 |
+| `RIGHTS_HOLD` | 233 | 86 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -44,6 +44,46 @@
   доступ: `LINK_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PERMISSION_REQUIRED`
 - `SRC-GTB-WNT-INTERFACE` — Geïntegreerde Taalbank — WNT/MNW/VMNW search interface  
   доступ: `LINK_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CHOIX-1842-IMAGE` — Choix de cantiques sur des airs nouveaux (1842), figure 3  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CHURCH-PORCH-1874-IMAGE` — William R. Huntington — The Church Porch (1874), figure 2 / ST. LOUIS no. 43  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CHURCH-PORCH-1874-OCR` — William R. Huntington, The Church Porch (1874) — Internet Archive digitized object and OCR  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CUMMINGS-1856-IMAGE` — William H. Cummings — Hark the herald angels sing, J.J. Ewer & Co. (1856), figure 10  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CUMMINGS-IMSLP` — IMSLP — Hark! The Herald Angels Sing (Cummings, William Hayman)  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-DNAH-6445` — Hymnary node 6445 — archived DNAH methodology post  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-ENGLISH-HYMNAL-1906-IMAGE` — The English Hymnal (1906) — FOREST GREEN, no. 15, p. 24  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-HYMNARY-ANTIOCH` — Hymnary — ANTIOCH / Handel attribution record  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-HYMNARY-FOREST-GREEN` — Hymnary — FOREST GREEN / English  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-HYMNARY-GLORIA` — Hymnary — GLORIA / French tune and score-media leads  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-HYMNARY-ST-LOUIS` — Hymnary — ST. LOUIS / Lewis Henry Redner  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-MASON-1836-IMAGE` — Lowell Mason — Occasional Psalm and Hymn Tunes, No. 3 (1836), figure 6  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-MASON-1836-OCR` — Lowell Mason, Occasional Psalm and Hymn Tunes, No. 3 — Internet Archive digitized object and OCR  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-MASON-1848-IMAGE` — Lowell Mason — The National Psalmist (1848), ANTIOCH figure 7  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-MODERN-PSALMIST-1839-CATALOG` — Lowell Mason, The Modern Psalmist (1839) — Morgan Library catalog record 113753  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-STILLE-GRUBER7-IMAGE` — Gruber autograph VII image lead — gruber_autograph7.jpg  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-STILLE-MOHR-IMAGE` — Mohr autograph image lead — mohr_autograph.jpg  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-WATTS-1719-OCR` — Isaac Watts, The Psalms of David (1719) — Internet Archive digitized object and OCR  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-WEBBE-1782-IMAGE` — Samuel Webbe — An Essay on the Church Plain Chant, Part Second (1782), figure 12  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-WEBBE-1792-IMAGE` — Samuel Webbe — A Collection of Motetts or Antiphons (1792), figure 13  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-NL-LIEDERENBANK` — Nederlandse Liederenbank (Meertens Instituut / KNAW) — Dutch Song Database  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-NL-LIEDERENBANK-9086` — Nederlandse Liederenbank record 9086 — Heerlijckheyds Loff (offline 2026-10-26; catalogue accessible 2026-11-15)  
@@ -74,6 +114,8 @@
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-BURGERT-1921` — Edward Burgert, The Dependence of Part I of Cynewulf's Christ upon the Antiphonary (Washington, D.C.: Catholic University of America, 1921), с. 51, 62–63  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-CAECILIA-1874-MDZ` — MDZ / BSB `bsb11179857` — *Cäcilia. Organ für katholische Kirchenmusik*, 13.1874 (Trier: Grach), 122 скана  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-COFFIN-1916` — Henry Sloane Coffin, Ambrose White Vernon (eds.), Hymns of the Kingdom of God, revised (New York: A. S. Barnes Company, 1916), № 37  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-DANIEL-1844` — Hermann Adalbert Daniel, Thesaurus Hymnologicus, t. II (Leipzig, 1844), с. 336  
@@ -149,6 +191,58 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-WESLEY-1739-EDITIONS` — Wesley 1739: какой экземпляр я читал и на какой странице  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-MUS-ADESTE-AUTHORSHIP` — Adeste Fideles — attribution is not proof  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-ADESTE-LATER` — Adeste Fideles — later arrangements and tune names  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-ADESTE-PUBLICATION` — Adeste Fideles — early publication and Webbe settings  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-ANGELS-HEARD` — Angels We Have Heard on High — Roche, Choix and Chadwick  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-ANGELS-HEARD-AUTHORSHIP` — Angels We Have Heard on High — Roche and W.M. attribution boundaries  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-ANGELS-REALMS` — Angels from the Realms of Glory — text and pairing chronology  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-ANGELS-REALMS-TEXT` — Angels from the Realms of Glory — Montgomery text and editions  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-DNAH-1387` — DNAH — reported 1,387 count and scope  
+  статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
+- `CLM-MUS-GLORIA-16-NOTES` — GLORIA — unverified 16-note claim  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-GLORIA-ARRANGEMENTS` — GLORIA — Chadwick, Hémy, Hutchins and Barnes arrangements  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-HARK-CUMMINGS-DATE` — Hark! The Herald Angels Sing — Cummings date conflict  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-HARK-LATER` — Hark! The Herald Angels Sing — later We'll Walk in the Light tradition  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-HARK-SEQUENCE` — Hark! The Herald Angels Sing — tune transmission  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-HARK-TEXT` — Hark! The Herald Angels Sing — text authorship and revisions  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-JOY-MASON` — Joy to the World — Mason 1836 identification open  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-JOY-MASON-ARCHIVE` — Joy to the World — narrow Mason No. 3 archive evidence and date conflict  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-MUS-JOY-TEXT` — Joy to the World — Watts text date  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-JOY-TRANSMISSION` — Joy to the World — early COMFORT transmission  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-JOY-WATTS-OCR` — Joy to the World — narrow Watts 1719 archive OCR evidence  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-MUS-OLITTLE-CHURCH-PORCH-OCR` — O Little Town of Bethlehem — narrow Church Porch OCR evidence  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-MUS-OLITTLE-FACSIMILES` — O Little Town of Bethlehem — facsimile collation open  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-OLITTLE-LATER` — O Little Town of Bethlehem — FOREST GREEN provenance and later tune  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-OLITTLE-TEXT` — O Little Town of Bethlehem — Brooks and Redner text/tune chronology  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-OLITTLE-TUNES` — O Little Town of Bethlehem — two tune traditions  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-STILLE-AUTOGRAPHS` — Stille Nacht — autograph descriptions  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-MUS-STILLE-COLLATION` — Stille Nacht — note-for-note collation remains open  
+  статус: `EVIDENCE_HOLD`
 - `CLM-NL-LIEDERENBANK-OFFLINE` — Access state of the Dutch Song Database  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-AUTHORSHIP` — Authorship  
@@ -244,6 +338,46 @@
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CHOIX-1842-IMAGE` — Choix de cantiques sur des airs nouveaux (1842), figure 3  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CHURCH-PORCH-1874-IMAGE` — William R. Huntington — The Church Porch (1874), figure 2 / ST. LOUIS no. 43  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CHURCH-PORCH-1874-OCR` — William R. Huntington, The Church Porch (1874) — Internet Archive digitized object and OCR  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CUMMINGS-1856-IMAGE` — William H. Cummings — Hark the herald angels sing, J.J. Ewer & Co. (1856), figure 10  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CUMMINGS-IMSLP` — IMSLP — Hark! The Herald Angels Sing (Cummings, William Hayman)  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-DNAH-6445` — Hymnary node 6445 — archived DNAH methodology post  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-ENGLISH-HYMNAL-1906-IMAGE` — The English Hymnal (1906) — FOREST GREEN, no. 15, p. 24  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-HYMNARY-ANTIOCH` — Hymnary — ANTIOCH / Handel attribution record  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-HYMNARY-FOREST-GREEN` — Hymnary — FOREST GREEN / English  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-HYMNARY-GLORIA` — Hymnary — GLORIA / French tune and score-media leads  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-HYMNARY-ST-LOUIS` — Hymnary — ST. LOUIS / Lewis Henry Redner  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-MASON-1836-IMAGE` — Lowell Mason — Occasional Psalm and Hymn Tunes, No. 3 (1836), figure 6  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-MASON-1836-OCR` — Lowell Mason, Occasional Psalm and Hymn Tunes, No. 3 — Internet Archive digitized object and OCR  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-MASON-1848-IMAGE` — Lowell Mason — The National Psalmist (1848), ANTIOCH figure 7  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-MODERN-PSALMIST-1839-CATALOG` — Lowell Mason, The Modern Psalmist (1839) — Morgan Library catalog record 113753  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-STILLE-GRUBER7-IMAGE` — Gruber autograph VII image lead — gruber_autograph7.jpg  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-STILLE-MOHR-IMAGE` — Mohr autograph image lead — mohr_autograph.jpg  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-WATTS-1719-OCR` — Isaac Watts, The Psalms of David (1719) — Internet Archive digitized object and OCR  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-WEBBE-1782-IMAGE` — Samuel Webbe — An Essay on the Church Plain Chant, Part Second (1782), figure 12  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-WEBBE-1792-IMAGE` — Samuel Webbe — A Collection of Motetts or Antiphons (1792), figure 13  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-OTM-001-CAROLS-ADESTE` — carols.dbs.org — Adeste Fideles (John Francis Wade, 1751)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-OTM-001-HACC-JOY` — The Hymns and Carols of Christmas — Joy To The World (Original Version by Watts, 1719)  
@@ -312,6 +446,8 @@
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-BNF10581` — BnF, Latin 10581, vers 1500 — «Rituel à l'usage d'une abbaye de femmes»: заупокойный троп «Bone Iesu dulcis cunctis» на ff. 89v–101r  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-CAECILIA-1874-MDZ` — MDZ / BSB `bsb11179857` — *Cäcilia. Organ für katholische Kirchenmusik*, 13.1874 (Trier: Grach), 122 скана  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-DANIEL-1844` — Hermann Adalbert Daniel, Thesaurus Hymnologicus, t. II (Leipzig, 1844), с. 336  
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-HN-SCAN` — The Hymnal Noted, Parts I & II (London: Novello) — скан Internet Archive `bub_gb_2E3Dya5ON5oC`, гимн 65 (или 30), с. 131  
@@ -379,6 +515,56 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-SN-02` — Silent Night: Gruber-Autograph VII  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-MUS-ADESTE-AUTHORSHIP` — Adeste Fideles — attribution is not proof  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-ADESTE-LATER` — Adeste Fideles — later arrangements and tune names  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-ADESTE-PUBLICATION` — Adeste Fideles — early publication and Webbe settings  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-ANGELS-HEARD` — Angels We Have Heard on High — Roche, Choix and Chadwick  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-ANGELS-HEARD-AUTHORSHIP` — Angels We Have Heard on High — Roche and W.M. attribution boundaries  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-ANGELS-REALMS` — Angels from the Realms of Glory — text and pairing chronology  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-ANGELS-REALMS-TEXT` — Angels from the Realms of Glory — Montgomery text and editions  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-DNAH-1387` — DNAH — reported 1,387 count and scope  
+  статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
+- `CLM-MUS-GLORIA-16-NOTES` — GLORIA — unverified 16-note claim  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-GLORIA-ARRANGEMENTS` — GLORIA — Chadwick, Hémy, Hutchins and Barnes arrangements  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-HARK-CUMMINGS-DATE` — Hark! The Herald Angels Sing — Cummings date conflict  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-HARK-LATER` — Hark! The Herald Angels Sing — later We'll Walk in the Light tradition  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-HARK-SEQUENCE` — Hark! The Herald Angels Sing — tune transmission  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-HARK-TEXT` — Hark! The Herald Angels Sing — text authorship and revisions  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-JOY-MASON` — Joy to the World — Mason 1836 identification open  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-JOY-MASON-ARCHIVE` — Joy to the World — narrow Mason No. 3 archive evidence and date conflict  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-MUS-JOY-TEXT` — Joy to the World — Watts text date  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-JOY-TRANSMISSION` — Joy to the World — early COMFORT transmission  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-JOY-WATTS-OCR` — Joy to the World — narrow Watts 1719 archive OCR evidence  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-MUS-OLITTLE-CHURCH-PORCH-OCR` — O Little Town of Bethlehem — narrow Church Porch OCR evidence  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-MUS-OLITTLE-FACSIMILES` — O Little Town of Bethlehem — facsimile collation open  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-OLITTLE-LATER` — O Little Town of Bethlehem — FOREST GREEN provenance and later tune  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-OLITTLE-TEXT` — O Little Town of Bethlehem — Brooks and Redner text/tune chronology  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-OLITTLE-TUNES` — O Little Town of Bethlehem — two tune traditions  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-STILLE-COLLATION` — Stille Nacht — note-for-note collation remains open  
+  статус: `EVIDENCE_HOLD`
 - `CLM-OTM-001-ADESTE-PS95` — OTM-001: Adeste Fideles — рефрен Venite adoremus из Пс 95:6 (94:6), не Пс 96 (95)  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-OTM-001-JOY-PS98` — OTM-001: Joy to the World = Уоттс 1719, Пс 98 (англ.) / 97 (рус.), ч. 2, ст. 4–9  
@@ -440,6 +626,38 @@
   доступ: `LINK_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CHOIX-1842-IMAGE` — Choix de cantiques sur des airs nouveaux (1842), figure 3  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CHURCH-PORCH-1874-IMAGE` — William R. Huntington — The Church Porch (1874), figure 2 / ST. LOUIS no. 43  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CUMMINGS-1856-IMAGE` — William H. Cummings — Hark the herald angels sing, J.J. Ewer & Co. (1856), figure 10  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-CUMMINGS-IMSLP` — IMSLP — Hark! The Herald Angels Sing (Cummings, William Hayman)  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-DNAH-6445` — Hymnary node 6445 — archived DNAH methodology post  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-ENGLISH-HYMNAL-1906-IMAGE` — The English Hymnal (1906) — FOREST GREEN, no. 15, p. 24  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-HYMNARY-ANTIOCH` — Hymnary — ANTIOCH / Handel attribution record  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-HYMNARY-FOREST-GREEN` — Hymnary — FOREST GREEN / English  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-HYMNARY-GLORIA` — Hymnary — GLORIA / French tune and score-media leads  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-HYMNARY-ST-LOUIS` — Hymnary — ST. LOUIS / Lewis Henry Redner  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-MASON-1836-IMAGE` — Lowell Mason — Occasional Psalm and Hymn Tunes, No. 3 (1836), figure 6  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-MASON-1848-IMAGE` — Lowell Mason — The National Psalmist (1848), ANTIOCH figure 7  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-STILLE-GRUBER7-IMAGE` — Gruber autograph VII image lead — gruber_autograph7.jpg  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-STILLE-MOHR-IMAGE` — Mohr autograph image lead — mohr_autograph.jpg  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-WEBBE-1782-IMAGE` — Samuel Webbe — An Essay on the Church Plain Chant, Part Second (1782), figure 12  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-MUS-WEBBE-1792-IMAGE` — Samuel Webbe — A Collection of Motetts or Antiphons (1792), figure 13  
+  доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-OTM-001-COOK-TITLES` — Stephen Cook — Titles of Psalms (6), Mikra: Biblical studies (2015)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum (Кёльн: 1-е изд. 1633 — утрачено; 7-е изд. 1710, с. 269; переиздания до 1868)  
@@ -491,6 +709,52 @@
   статус: `EVIDENCE_HOLD`
 - `CLM-HYMH004-SN-04` — Silent Night: the first print  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-MUS-ADESTE-AUTHORSHIP` — Adeste Fideles — attribution is not proof  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-ADESTE-LATER` — Adeste Fideles — later arrangements and tune names  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-ADESTE-PUBLICATION` — Adeste Fideles — early publication and Webbe settings  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-ANGELS-HEARD` — Angels We Have Heard on High — Roche, Choix and Chadwick  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-ANGELS-HEARD-AUTHORSHIP` — Angels We Have Heard on High — Roche and W.M. attribution boundaries  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-ANGELS-REALMS` — Angels from the Realms of Glory — text and pairing chronology  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-ANGELS-REALMS-TEXT` — Angels from the Realms of Glory — Montgomery text and editions  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-DNAH-1387` — DNAH — reported 1,387 count and scope  
+  статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
+- `CLM-MUS-GLORIA-16-NOTES` — GLORIA — unverified 16-note claim  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-GLORIA-ARRANGEMENTS` — GLORIA — Chadwick, Hémy, Hutchins and Barnes arrangements  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-HARK-CUMMINGS-DATE` — Hark! The Herald Angels Sing — Cummings date conflict  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-HARK-LATER` — Hark! The Herald Angels Sing — later We'll Walk in the Light tradition  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-HARK-SEQUENCE` — Hark! The Herald Angels Sing — tune transmission  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-HARK-TEXT` — Hark! The Herald Angels Sing — text authorship and revisions  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-JOY-HANDEL` — Joy to the World — Handel attribution boundary  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-JOY-MASON` — Joy to the World — Mason 1836 identification open  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-JOY-TEXT` — Joy to the World — Watts text date  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-JOY-TRANSMISSION` — Joy to the World — early COMFORT transmission  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-OLITTLE-FACSIMILES` — O Little Town of Bethlehem — facsimile collation open  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-OLITTLE-LATER` — O Little Town of Bethlehem — FOREST GREEN provenance and later tune  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-MUS-OLITTLE-TEXT` — O Little Town of Bethlehem — Brooks and Redner text/tune chronology  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-OLITTLE-TUNES` — O Little Town of Bethlehem — two tune traditions  
+  статус: `EVIDENCE_HOLD`
+- `CLM-MUS-STILLE-COLLATION` — Stille Nacht — note-for-note collation remains open  
+  статус: `EVIDENCE_HOLD`
 - `CLM-OTM-001-PSALM-TERMS` — OTM-001: Музыкальные термины и надписания Псалтири (למנצח, עלמות, שגיון, שיר חדש)  
   статус: `EVIDENCE_HOLD`
 - `CLM-OTM-002-LEVITES-288` — OTM-002: Организация левитского хора (1 Пар 25:1–7)  
