@@ -10,15 +10,45 @@
   "Holds не теряются: если у записи-alias есть hold, которого нет у canonical, он перечисляется в holds_carried и остаётся в силе до отдельной проверки.",
   "Когда alias-запись сводится с canonical вручную (или ветвь перестаёт существовать), запись снимается — аудит напомнит отдельной строкой."
  ],
- "_snapshot": "2026-12-28: одна пара — следствие слияния #703 (OTM-001) в main, которое я провёл объединением по ID и тем самым завёл в своём реестре две записи на одну страницу. Пары соседних ветвей (#702 HYMH004, #706 PHOS-VE) сюда попадут при их слиянии — таблица в handoff/main-integration/SOURCE_RECONCILIATION.md.",
+ "_snapshot": "2026-12-28: четыре пары. Adeste — следствие слияния #703 (OTM-001) и #702 (HYMH-004); hark и две страницы stillenacht.at — следствие слияния #702. Все четыре пары проверены по URL и предмету; границы разной гранулярности (книга / приложение / скан) псевдонимами НЕ объявляются.",
  "aliases": [
   {
    "alias": "SRC-OTM-001-HYMNARCH-ADESTE",
    "canonical": "SRC-CRIT-HA-ADESTE",
    "branch": "arena/21254e3a-research (PR #703, влито в main)",
    "why": "Обе записи — страница Hymnology Archive 'Adeste fideles' (ed. Bruce J. Fenner), один и тот же объект: у OTM-001 запись узкая (рукопись Stonyhurst MS C vii 7), у CRIT-004 — полная (рукописи, издания 1760/1780/1782, переводы).",
-   "holds_carried": ["LOCATOR_HOLD"],
+   "holds_carried": [
+    "LOCATOR_HOLD"
+   ],
    "note": "У записи OTM-001 стоит LOCATOR_HOLD по самой рукописи Stonyhurst (не открыта, опора на Dom John Stephan, 1947); в CRIT-004-записи этого hold нет, потому что там проверялся разбор, а не рукопись. При ручном сведении hold переносить на canonical, а не терять."
+  },
+  {
+   "alias": "SRC-HYMH004-HA-ADESTE",
+   "canonical": "SRC-CRIT-HA-ADESTE",
+   "branch": "arena/e4e86950-research (PR #702, влито 2026-12-28)",
+   "why": "Одна и та же страница Hymnology Archive 'Adeste fideles'; у HYMH004-записи разбор слоёв печати, у CRIT — рукописи, издания 1760/1780/1782 и переводы.",
+   "holds_carried": []
+  },
+  {
+   "alias": "SRC-HYMH004-HA-HARK",
+   "canonical": "SRC-CRIT-HA-HARK",
+   "branch": "arena/e4e86950-research (PR #702, влито 2026-12-28)",
+   "why": "Страница Hymnology Archive 'Hark how all the welkin rings' (ed. B. J. Fenner), прочитана обеими полосами.",
+   "holds_carried": []
+  },
+  {
+   "alias": "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
+   "canonical": "SRC-CRIT-STILLENACHT-ZEITTAFEL",
+   "branch": "arena/e4e86950-research (PR #702, влито 2026-12-28)",
+   "why": "Хронология Общества «Тихой ночи» (stillenacht.at/forschung/zeittafel).",
+   "holds_carried": []
+  },
+  {
+   "alias": "SRC-HYMH004-STILLENACHT-TEXTMUSIK",
+   "canonical": "SRC-CRIT-STILLENACHT-TEXTMUSIK",
+   "branch": "arena/e4e86950-research (PR #702, влито 2026-12-28)",
+   "why": "Страница stillenacht.at/text-und-musik.",
+   "holds_carried": []
   }
  ],
  "_policy": "Псевдоним объявляется только тогда, когда совпадение установлено по URL и предмету, а не по названию. Расхождение в holds — не повод не объявлять псевдоним, а повод перечислить holds_carried."

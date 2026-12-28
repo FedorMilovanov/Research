@@ -1489,7 +1489,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: RIGHTS_HOLD
-- Supports: **Laudamus te** — латинское «хвалим», а не «поём»: `laudamus` соответствует `αἰνοῦμέν`, а не `Ὑμνοῦμέν`.; **Qui tollis peccata mundi** стоит дважды, и оба раза во множественном числе (`peccata`) — как `τὰς ἁμαρτίας` в оде, а не как `τὴν ἁμαρτίαν` в первом случае нынешней службы.; **Suscipе deprecationem nostram** — `deprecatio` = «прошение», то есть поддержка перевода `δέησις` как «прошение», а не «моление».; **Qui sedes ad dexteram Patris** — «ad dexteram», то есть «по правую руку», без церковнославянской кальки.; Ряд из пяти глаголов совпадает с греческим один в один: laudamus, benedicimus, adoramus, glorificamus, gratias agimus.; Различие: латинский добавляет третье именование «**tu solus Altissimus**», которого нет в греческой оде, и относит Святого Духа к заключительной формуле («cum Sancto Spiritu: in gloria Dei Patris»), тогда как греческий ставит «καὶ ἅγιον πνεῦμα» в ряд обращений. Значит, латинский переведён с греческого текста, в чём-то отличного от нашей оды.
+- Supports: **Laudamus te** — латинское «хвалим», а не «поём»: `laudamus` соответствует `αἰνοῦμέν`, а не `Ὑμνοῦμέν`.; **Qui tollis peccata mundi** стоит дважды, и оба раза во множественном числе (`peccata`) — как `τὰς ἁμαρτίας` в оде, а не как `τὴν ἁμαρτίαν` в первом случае нынешней службы.; **Suscipe deprecationem nostram** — `deprecatio` = «прошение», то есть поддержка перевода `δέησις` как «прошение», а не «моление».; **Qui sedes ad dexteram Patris** — «ad dexteram», то есть «по правую руку», без церковнославянской кальки.; Ряд из пяти глаголов совпадает с греческим один в один: laudamus, benedicimus, adoramus, glorificamus, gratias agimus.; Различие: латинский добавляет третье именование «**tu solus Altissimus**», которого нет в греческой оде, и относит Святого Духа к заключительной формуле («cum Sancto Spiritu: in gloria Dei Patris»), тогда как греческий ставит «καὶ ἅγιον πνεῦμα» в ряд обращений. Значит, латинский переведён с греческого текста, в чём-то отличного от нашей оды.
 - Limits / caveats: Это современный официальный текст римской мессы; древнейшие латинские рукописные свидетели (Бангорский антифонарий, ок. 690) много моложе Александрийского кодекса. Латинский — перевод, а не греческий свидетель: он подтверждает чтение лишь постольку, поскольку мы доверяем его греческой основе.
 
 ## SRC-PHOS-GLORIA-LATIN-DATING — Preces Latinae, страница «Gloria» — традиционная датировка латинского перевода (с кон. IV в., вероятно Иларий Пиктавийский, ум. 368) и краткая история гимна
@@ -1580,7 +1580,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: RIGHTS_HOLD
-- Supports: **Этапы:** классический (1830-е, Дарби — 1909, Scofield Reference Bible) · традиционный (1909–1949, Чафер) · **пересмотренный (1950–1986): Уолвурд, Райри, Пентекост, Макклейн** · **прогрессивный (1986 — поныне): Соуси, Блейзинг, Бок**. «Dispensationalism today is mostly a mix of traditional or revised and PD».; **Граница, важная для записи слов владельца:** «Dispensationalism's primary emphases and contributions, however, do not occur in the realm of soteriology or individual redemption. Dispensationalism primarily addresses God's workings throughout history in the realms of creation, kingdom, covenants, law, people of God, and hermeneutics»; и «while dispensationalism is not a specific soteriological system like Reformed or Covenant Theology, it affirms Reformation and evangelical understandings of salvation in Christ»; пять solа Реформации принимаются.
+- Supports: **Этапы:** классический (1830-е, Дарби — 1909, Scofield Reference Bible) · традиционный (1909–1949, Чафер) · **пересмотренный (1950–1986): Уолвурд, Райри, Пентекост, Макклейн** · **прогрессивный (1986 — поныне): Соуси, Блейзинг, Бок**. «Dispensationalism today is mostly a mix of traditional or revised and PD».; **Граница, важная для записи слов владельца:** «Dispensationalism's primary emphases and contributions, however, do not occur in the realm of soteriology or individual redemption. Dispensationalism primarily addresses God's workings throughout history in the realms of creation, kingdom, covenants, law, people of God, and hermeneutics»; и «while dispensationalism is not a specific soteriological system like Reformed or Covenant Theology, it affirms Reformation and evangelical understandings of salvation in Christ»; пять sola Реформации принимаются.
 - Limits / caveats: Прочитан чанк 0 из 9; разбор заветов, экклезиологии и эсхатологии не читался. Статья программная (автор argued, что PD — наиболее точная система), а не нейтральный обзор.
 
 ## SRC-PHOS-SHOEMAKER-LECTURE-2017 — Стенограмма лекции Стивена Шумейкера «Mary in Early Christian Faith and Devotion», Университет Портленда, 31 января 2017 г. (PDF); прочитаны все 8 чанков
@@ -1829,6 +1829,43 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Supports: Древнейшее документальное свидетельство григорианского напева гимна
 - Limits / caveats: Факсимиле не открывалось; между смертью Амвросия (397) и этим списком — около семисот лет, из которых четыреста без нотации вовсе.
 
+---
+
+## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
+
+Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 27 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
+
+| SRC | Что это | Класс | Доступ | Локатор | Права |
+|---|---|---|---|---|---|
+| SRC-HYMH004-UNESCO-AT-275 | запись Национального перечня Австрии, ID 275 (DE+EN) | A3 | полный | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-UNESCO-BEWERBUNG | заявка на перечень (430.doc): §1, §4(b) и глоссарий Хохраднера | A3 | частично (2 главы из 8) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-STILLENACHT-ZEITTAFEL | хронология Общества «Stille Nacht» | A3 | полный | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-STILLENACHT-TEXTMUSIK | описания автографов Мора и Грубера I–VII | A3 | полный | точный | PERMISSION_REQUIRED |
+| SRC-HYMH004-HA-SILENTNIGHT | Hymnology Archive, «Stille Nacht» (2023) | B1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-HA-ADESTE | Hymnology Archive, «Adeste fideles» (2020/2022) | B1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-HA-HARK | Hymnology Archive, «Hark how all the welkin rings» | B1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-HA-OLT | Hymnology Archive, «O little town of Bethlehem» | B1 | полный | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-HA-ANGELS | Hymnology Archive, «Les anges dans nos campagnes» | B1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-HA-JOY | Hymnology Archive, «Psalm 98 — Joy to the world» | B1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-BREED-1903 | Breed, *History and Use of Hymns and Hymn-Tunes*, 1903, с. 81–86 | B1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-KING-1885 | King, *Anglican Hymnology*, 1885: введение с. v–xi, индекс 1-го ранга с. 41–42 | B1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-MUSIKLAND-TIROL | Musikland Tirol, «Stille Nacht und Tirol»: путь через Циллерталь, принт, Verlagsnr. | B1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-HOCHRADNER-EXPERTISE | экспертиза Хохраднера (Mozarteum), 30.12.2010, `432.doc` — читана целиком | A3 | полный | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1753 | Уайтфилд, *Hymns for social worship*, Strahan 1753 — скан (ESTC t028478), гимн на листе 35 | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1754 | Уайтфилд, *A collection of hymns…* 1754 — указатель с пагинацией («What News the Angels bring 25») | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-ZON-1996 | Zon, «The origin of *Adeste fideles*», *Early Music* 24/2 (1996), с. 279–288 — читано извлечением Gale | C | частично | точный | PERMISSION_REQUIRED |
+| SRC-HYMH004-STONYHURST-CATALOGUE-2024 | *A Descriptive Catalogue of the Early Modern MSS*, Stonyhurst 2024, раздел C VII на с. 158 | A3 | только каталог | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-ENGLISH-HYMNAL-1906 | *The English Hymnal* (Oxford, 1906) — указатель напевов: «Forest Green, 15»; указатель первых строк: «15 O little town of Bethlehem» | A1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-ESSAY-1782 | *An Essay on the Church Plain Chant*, Part Second (Coghlan, 1782) — «Prose on the Nativity», Sixth Tone, G major, латинский текст | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-MADAN-1760 | Мадан, *A collection of psalms and hymns*, 1760 (ESTC t098710) — гимн на листе 19: восемь строф, «With th' angelic Host proclaim» | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-MADAN-1774 | Мадан, *A collection of psalms and hymns*, 8-е изд. с приложением, 1774 — тот же гимн на листе 25; строка «Hark! the Herald-Angels sing» напечатана внутри гимна (в 1760 г. её там нет) | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-LK214-EUDOKIAS | Лк. 2:14: текст SBLGNT с аппаратом («εὐδοκίας WH Treg NIV ] εὐδοκία RP») и Вульгата («hominibus bonae voluntatis») | A1 | полностью (веб-издание) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-STILLENACHT-GREIS-2017 | Stille Nacht Gesellschaft, «Erster Stille-Nacht-Textdruck in Steyr vor 1832 bewiesen» (23.08.2017): листок Greis — до 1832, шесть строф | A3 | полностью (страница) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-AM-1861 | *Hymns Ancient and Modern* 1861, Monk — экземпляр Бейкера (`modeance00chur`): гимны 42 «O come, all ye faithful» (4 строфы, тройной рефрен) и 43 «Hark! the herald-angels sing» (3 строфы + рефрен, два напева); в нотном экземпляре `hymnsancientmode00unse` напев подписан «Proper Tune — W. H. Monk … 42» | A1 | частично | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-BEATTIE-CAROLS | каталог Бити, item 01 (Уайтфилд 1753) | C | частично | грубый | RIGHTS_UNKNOWN |
+| SRC-HYMH004-SALZBURGERLAND-VERBREITUNG | SalzburgerLand, «Verbreitung» — только ссылка | C | ссылка | нет | RIGHTS_UNKNOWN |
+
+**Границы волны, одной строкой:** ни одно печатное издание XVI–XIX вв. не открывалось в оригинале; «проверено» здесь значит «прочитано в названном источнике с локатором». Полное досье — `DOSSIER_HYMH-004_SIX_CAROLS_PUBLICATION_LAYERS.md`.
 ## SRC-PHOS-VE-HYMNSFORGOD-ARTICLE — «Приди, приди, Эммануил!» — большая статья цикла hymnsforgod (video-channel-manager, content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md, 21 997 байт)
 
 - URL: https://github.com/FedorMilovanov/video-channel-manager/blob/main/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md

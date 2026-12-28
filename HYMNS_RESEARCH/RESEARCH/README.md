@@ -51,6 +51,8 @@ Three source registers exist and should be extended rather than re-searched from
 
 See SOURCE_REGISTER.md for limits of each item.
 
+A third lane opened on 2026-12-27: **`HYMH-` — the history of hymnography after antiquity**. Its first card is `HYMH-004` (the six Christmas carols: manuscript / text-only print / music print, kept strictly apart), dossier `DOSSIER_HYMH-004_SIX_CAROLS_PUBLICATION_LAYERS.md`. `HYMH-001`…`HYMH-003` are still only named in `../../GLOBAL_AUDIT_AND_HYMNS_DEPARTMENT_PLAN_2026-10-28.md` § 4.2 and have no file or registry record. The lane is research only: nothing in it is sung, and every record carries `PUBLICATION_HOLD`.
+
 ## Current state
 
 Four works are in `DUTCH_HYMN_CATALOG.md`. DUTCH-001/002/003 have prior research and audio/asset work reported in conversation, but no repository-resident lyrics, no verbatim Suno prompts, no final images and no verified publication receipts. DUTCH-004 (*Den nedrigen christen*, Psalm 131) was researched to a complete source dossier in the third pass and carries only a lyric draft.
@@ -80,6 +82,8 @@ Candidates in `DUTCH_HYMN_BACKLOG.md` are unrecorded as produced in the current 
 | `AUDIT_2026-10-25_PASS4.md` | what the fourth pass audited and what it could not close |
 | `REVIEW_LOG_2026-10-25.md` | what I got wrong, pass by pass |
 | `LESSONS_AND_GUARDS.md` | the rules that came out of those failures |
+| `DOSSIER_HYMH-004_SIX_CAROLS_PUBLICATION_LAYERS.md` | the six Christmas carols: what is manuscript, what is a text-only print, what is a music print — and the three tested theses that did not survive |
+| `FACTCHECK_VCM_HYMNSFORGOD_2027-01.md` | the `hymnsforgod` cycle in the `video-channel-manager` repository, checked against this lane's source records: one refuted claim, two unverified dates, one silently resolved conflict, and A1 locators offered per post |
 
 ## Two method notes learned the hard way
 
