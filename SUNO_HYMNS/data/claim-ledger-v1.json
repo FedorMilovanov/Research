@@ -4201,21 +4201,27 @@
    "claim": "Frederick Oakeley made his English translation at Margaret Chapel about 1841 (his own report to Josiah Miller, 1869); it was printed as early as 1846 in Sacred Hymns and Anthems (Leeds: G. Crawshaw); Francis H. Murray's revision in A Hymnal for Use in the English Church (London: John & Charles Mozley, 1852) introduced the opening \"O come, all ye faithful\"; Henry Baker used Oakeley's text with Murray's first line in Hymns Ancient & Modern (1861).",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
-    "SRC-HYMH004-HA-ADESTE"
+    "SRC-HYMH004-HA-ADESTE",
+    "SRC-HYMH004-AM-1861"
    ],
    "notes": [
     "All four steps of the tested chain are confirmed, in this order, each with a named edition and printer.",
     "1841 is a date of composition reported by the translator, not the date of a print; the print is 1846. Keeping the two apart is the whole point of the layer discipline.",
-    "Baker's changes to the text were small: \"Joyful and triumphant\" and \"Now in flesh appearing\"."
+    "Baker's changes to the text were small: \"Joyful and triumphant\" and \"Now in flesh appearing\".",
+    "Negative read in the 1861 hymnal itself: its tune table calls the melody \"Adeste fideles — Proper Tune — W. H. Monk ... 42\", naming no author. The ascription to Wade therefore is not carried by the 1861 first edition, whatever later editions and reference works say."
    ],
    "holds": [
-    "PUBLICATION_HOLD"
+    "PUBLICATION_HOLD",
+    "EVIDENCE_HOLD"
    ],
    "limits": [
     "The 1846 attribution to Oakeley in that collection is the reference work's statement; the tested thesis's \"печать 1846\" is confirmed as the earliest documented print, not necessarily as the first printing ever.",
-    "Miller's 1869 book was not read; Oakeley's 1841 date is quoted at third hand (Oakeley to Miller to the reference work)."
+    "Miller's 1869 book was not read; Oakeley's 1841 date is quoted at third hand (Oakeley to Miller to the reference work).",
+    "The English text of the hymn in the 1861 volume was not read (the incipit searches return nothing in this scan), so the chain Oakeley 1841 -> 1846 -> Murray 1852 -> 1861 still rests on the reference literature; only the tune attribution is now firsthand."
    ],
-   "projectLevel": true
+   "projectLevel": true,
+   "evidenceGap": "The English text of the hymn in the 1861 first edition of Hymns Ancient and Modern was not read: the incipit searches return no hit in the available scan, so only the tune's attribution is firsthand.",
+   "nextCheck": "Read hymn no. 42 in a copy of the 1861 edition whose text pages are legible, or the 1861 words-only edition; then the Oakeley chain can be stated from the print rather than from the reference literature."
   },
   {
    "id": "CLM-HYMH004-HK-01",
@@ -4295,20 +4301,23 @@
   {
    "id": "CLM-HYMH004-HK-04",
    "topic": "Hark! The Herald Angels Sing: Madan 1760",
-   "claim": "Martin Madan's A Collection of Psalms and Hymns (1760) kept Whitefield's opening couplet and introduced the lines \"With th' angelic host proclaim, / Christ is born in Bethlehem!\" at the end of the second stanza.",
+   "claim": "Madan's collection of 1760 prints the hymn with Whitefield's opening kept and a new line in the second stanza, \"With th' angelic Host proclaim, / Christ is born in Bethlehem!\" — the reading that became universal. It runs in six numbered stanzas without a refrain, and normalises Whitefield's \"Light and Life around he brings\" back to \"to all he brings\".",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
+    "SRC-HYMH004-MADAN-1760",
     "SRC-HYMH004-HA-HARK"
    ],
    "notes": [
-    "Madan's collection is also the earliest dated appearance of the hymn with a named tune in the dealer's item 02 (\"The Nativity\", pp. 88-89, composer given as \"C. B.\"), but that is a music-layer fact outside this card."
+    "The tested attribution of the line to Madan 1760 is confirmed in the print itself, not only in the reference literature.",
+    "The refrain repeated after every stanza is not in this print; the reference literature dates that practice to the 1782 use in Tate & Brady's New Version.",
+    "The 1760 book keeps Whitefield's four-stanza shape, so the shortening is Whitefield's, not Madan's."
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "One B1 reference work with a reproduction of the 1760 page; the volume itself was not opened.",
-    "Some bibliographies put the first Madan edition at 1760 and others at 1767; the sources read here say 1760."
+    "Read as OCR of a microfilmed copy; the second stanza's opening words are partly illegible in the OCR (\"Joyful all ye ... rise\") and were not guessed in the claim.",
+    "The book's index and preface were not read."
    ],
    "projectLevel": true
   },

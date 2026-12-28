@@ -1973,11 +1973,11 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 | CLM-HYMH004-AF-02 | *Cantus Diversi* 1751 — **рукопись** Stonyhurst MS C vii 7, pp. 181–183; шифр подтверждён Зоном, каталог 2024 г. ставит раздел C VII на с. 158, но сама запись не прочитана | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
 | CLM-HYMH004-AF-03 | первый печатный текст — *Evening Office of the Church*, 1760, четыре строфы | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-AF-04 | первая музыка — Webbe 1782; 1792 — второе издание, не альтернатива | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-AF-05 | Оукли ок. 1841 → печать 1846 → Мюррей 1852 → Бейкер HA&M 1861 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-AF-05 | Оукли ок. 1841 → печать 1846 → Мюррей 1852 → Бейкер HA&M 1861; в самом A&M 1861 напев подписан «**Proper Tune**» без автора — Уэйд там не назван | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-01 | Уайтфилд 1753: **прочитано в принте** — четыре строфы, вступление «HARK! the Herald Angels sing / Glory to the new-born King», «Light and Life around he brings», «Fix in us thy heav'nly Home»; слова «welkin» в томе нет | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-02 | тезис «изменил **только** вступление» — **неверен**: ещё пять правок, подтверждено принтом 1753 | VERIFIED_NEGATIVE |
 | CLM-HYMH004-HK-03 | с. 24–25: гимн на листе 35 скана, сразу перед «What good news the angels bring», которая в изд. 1754 стоит на с. 25 — **сходится**, но фолио не читаемы | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
-| CLM-HYMH004-HK-04 | Мадан 1760: «With th' angelic host proclaim…» | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-04 | Мадан 1760: «With th' angelic Host proclaim» — **прочитано в принте** (лист 19); шесть строф без рефрена; «Light and Life **to all** he brings» против «around» у Уайтфилда | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-05 | приложение 1782 к Tate & Brady: рефрен и три восьмистрочные строфы | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-06 | «The Great Four»: Кинг 1885, 52 сборника, четыре по 51 голосу (индекс 1-го ранга, с. 41 — прочитано у Кинга); оборот у Breed 1903, с. 85 | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-OLT-01 | Брукс: Вифлеем 24.12.1865; текст конец 1868; служба 27.12.1868 | SUPPORTED_WITH_SCOPE_LIMITS |

@@ -1,6 +1,6 @@
 # OPEN_HOLDS — открытые HOLD-ы реестров SUNO_HYMNS
 
-Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-12-27. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
+Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-12-28. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
 
 Смысл сводки: HOLD — это обещание, которое ещё не исполнено. Список ниже — перечень того, что в текстах рубрики **нельзя** выдавать за проверенное.
 
@@ -17,7 +17,7 @@
 |---|---|---|
 | `ARCHIVE_HOLD` | 17 | 29 |
 | `LOCATOR_HOLD` | 33 | 18 |
-| `EVIDENCE_HOLD` | 5 | 13 |
+| `EVIDENCE_HOLD` | 5 | 14 |
 | `RIGHTS_HOLD` | 137 | 43 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
@@ -267,6 +267,8 @@
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-HERT-II-DATE-1674` — Date of II. Hert-sterckte in Jehova  
   статус: `EVIDENCE_HOLD`
+- `CLM-HYMH004-AF-05` — Adeste fideles: the English text layers  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-SN-04` — Silent Night: the first print  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-SN-06` — Silent Night: which print is the first TEXT-only print  

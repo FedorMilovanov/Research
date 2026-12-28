@@ -3803,6 +3803,58 @@
     "The entry for C VII 7 itself was not read: the PDF is longer than the reader parses, and the search extract surfaced only the front matter and contents",
     "So the shelfmark has a catalogue address, not yet a catalogue description; LOCATOR_HOLD is narrowed, not lifted"
    ]
+  },
+  {
+   "id": "SRC-HYMH004-MADAN-1760",
+   "title": "Martin Madan, A collection of psalms and hymns, extracted from various authors, and published by the Reverend Mr. Madan (London, 1760) — Internet Archive scan of a microfilm copy, ESTC t098710",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-psalms-a_madan-martin_1760",
+   "type": "The 1760 hymnal in which the line \"With th' angelic host proclaim\" enters the hymn; the hymn page was read through the item's own search index",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Title page: \"PSALMS and HYMNS, Extracted from various Authors, And published by The Reverend Mr. MADAN ... Printed in the Year MDCCLX\"",
+    "Scan metadata: 180 images, microfilm IA40313505-44, catalogue number t098710 (ESTC), OCR with the enm+Fraktur model, page_number_confidence 0",
+    "The hymn stands on leaf 19 and begins \"HARK! The Herald Angels sing, / Glory to the new-born King! / Peace on Earth and Mercy mild, / GOD and Sinners reconcil'd\" — Whitefield's opening kept",
+    "Its second stanza reads \"Joyful all ye [nations] rise, / Join the Triumphs of the Skies; / With th' angelic Host proclaim, / Christ is born in Bethlehem!\" — the line the reference literature attributes to Madan is in the print",
+    "The third stanza carries \"CHRIST, by highest Heav'n ador'd ... Veil'd in Flesh the Godhead see, / Hail th' incarnate Deity! ... Jesus our IMMANUEL here\", and the later stanzas \"Hail the Heav'n-born Prince of Peace ... Light and Life to all he brings, / Ris'n with Healing in his Wings\" and \"Mild he lays his Glory by ... Born to give them [second] Birth\"",
+    "The hymn runs in six numbered stanzas with no repeated refrain — the refrain after every stanza belongs to the 1782 use, not to this print",
+    "Textual difference from Whitefield 1753: Madan reads \"Light and Life **to all** he brings\", where the 1753 print has \"around\""
+   ],
+   "limits": [
+    "Read through the item's OCR index: the hymn's page text came back as one block, and the stanza numerals are partly garbled (II printed as \"IT.\"); the readings quoted are the OCR's, with obvious slips marked in square brackets",
+    "The scan is a microfilmed copy of an unidentified copy; no image was examined",
+    "The book's own index and preface were not read"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-AM-1861",
+   "title": "Hymns Ancient and Modern for use in the Services of the Church, with accompanying tunes, musical editor William Henry Monk (London, 1861) — Internet Archive scan",
+   "url": "https://archive.org/details/hymnsancientmode00unse",
+   "type": "The 1861 first edition of the hymnal that closes the English text's chain; read here through its tune index and hymn index",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The volume's tune table (leaf 26) lists \"Adeste fideles | Proper Tune | W. H. Monk ... 42\" — in 1861 the tune is called a \"Proper Tune\", arranged by the editor, with no author named",
+    "The hymn index (leaf 17) carries the entry \"Adeste fideles\"",
+    "The hymnal's own tune attributions in the same table are otherwise personal (Dykes, Croft, Monk, Havergal, Hermann Contractus), so the absence of a name for this tune is a deliberate editorial choice, not a layout accident"
+   ],
+   "limits": [
+    "Searches for the English incipit (\"O come all ye faithful\") and for \"Yea, Lord, we greet Thee\" return no hit in this scan, so the hymn text itself was not read; the volume may be the tunes edition with texts abbreviated",
+    "Only the two index leaves were read; the hymn at p. 42 was not",
+    "No image was examined; page numbers come from the search index's leaves and the printed table"
+   ]
   }
  ]
 }
