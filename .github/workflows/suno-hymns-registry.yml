@@ -1,6 +1,8 @@
 name: SUNO hymns registry
 
-# Scope: the SUNO_HYMNS project registries and their Markdown views.
+# Scope: the hymn-research registries (HYMNS_RESEARCH, split out of SUNO_HYMNS on
+# 2026-12-27) and their Markdown views, plus the production checks that read them.
+# The file and job name are kept unchanged: the job name is the required-check context.
 # Read-only gate: it validates state, cross-references, Markdown/JSON agreement and
 # prompt verbatim identity. It writes nothing, and asserts that nothing was written.
 # It does not touch root Research authority, and it does not duplicate any existing check:
@@ -10,11 +12,13 @@ on:
   pull_request:
     paths:
       - 'SUNO_HYMNS/**'
+      - 'HYMNS_RESEARCH/**'
       - '.github/workflows/suno-hymns-registry.yml'
   push:
     branches: [main]
     paths:
       - 'SUNO_HYMNS/**'
+      - 'HYMNS_RESEARCH/**'
       - '.github/workflows/suno-hymns-registry.yml'
   workflow_dispatch:
 
@@ -46,10 +50,10 @@ jobs:
 
       - name: Compile the validator without writing bytecode
         run: >-
-          python3 -c 'from pathlib import Path; p=Path("SUNO_HYMNS/scripts/validate_project_registry.py"); compile(p.read_text(encoding="utf-8"), str(p), "exec")'
+          python3 -c 'from pathlib import Path; p=Path("HYMNS_RESEARCH/scripts/validate_project_registry.py"); compile(p.read_text(encoding="utf-8"), str(p), "exec")'
 
       - name: Validate the project registries
-        run: python3 SUNO_HYMNS/scripts/validate_project_registry.py
+        run: python3 HYMNS_RESEARCH/scripts/validate_project_registry.py
 
       - name: Check YouTube/Telegram markup wrappers
         # A closing * followed by a comma does not close on YouTube: the asterisk
@@ -117,7 +121,7 @@ jobs:
         # from the Markdown mirror, that a claim points at a source which no longer
         # exists, or that a dossier cites an ID that was never created. All three
         # happened on 2026-10-26 and none of them failed a gate.
-        run: python3 SUNO_HYMNS/scripts/audit_registry_consistency.py
+        run: python3 HYMNS_RESEARCH/scripts/audit_registry_consistency.py
 
       - name: Assert the validator is read-only
         run: |
@@ -144,7 +148,12 @@ jobs:
                   seen[key] = value
               return seen
 
-          for path in sorted(Path("SUNO_HYMNS/data").glob("*.json")):
+          # The hymn registries moved to HYMNS_RESEARCH/data on 2026-12-27. Pointing this
+          # at the old directory would glob zero files and pass vacuously — the exact
+          # failure mode this step exists to catch, so the count is asserted.
+          paths = sorted(Path("HYMNS_RESEARCH/data").glob("*.json"))
+          assert len(paths) == 5, f"expected 5 hymn registries, found {len(paths)}"
+          for path in paths:
               try:
                   json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=no_duplicates)
               except SystemExit as exc:

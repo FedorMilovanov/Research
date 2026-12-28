@@ -24,7 +24,7 @@ Before making changes, follow the Research repository instructions in this order
 5. 00_RESEARCH_CONTROL_PLANE_AUTHORITY_2026-08-02.md.
 6. This project README, then the SUNO or RESEARCH lane README relevant to the task.
 7. For anything that ends in a public post — title, description, pinned comment, Telegram post, tags — read `SUNO/PUBLICATION_LANE.md` before drafting. It names the normative channel standards, the three copy files and the gates, so no agent has to guess where a formatting rule lives.
-8. `RESEARCH/LESSONS_AND_GUARDS.md` — the register of errors already made in this project, each with the guard that now catches it.
+8. `HYMNS_RESEARCH/RESEARCH/LESSONS_AND_GUARDS.md` — the register of errors already made in this project, each with the guard that now catches it.
 
 The root Research authority and evidence policy remain controlling. Nothing in this directory can redefine global source classes, HOLD semantics, rights rules, or publication approval. This is a scoped project index, not a replacement authority.
 
@@ -43,31 +43,10 @@ The root Research authority and evidence policy remain controlling. Nothing in t
 - **SUNO/DUTCH-005_LYRICS.md** — clean Russian lyric, revision v0.10, with changelog and a **measured** syllable table; the stanza 3.2 defect is fixed there and awaits the owner's signature.
 - **SUNO/DUTCH-005_LYRICS_SUNO.md** — the same lyric with `[Intro]`/`[Verse n]`/`[Outro]` tags and three performance accents, for the SUNO editor.
 - **SUNO/DUTCH-005_STYLE.md** — style only: **five** distinct directions A–E (organ/monastic, Renaissance wind consort, viol consort, Byzantine ison, metrical chorale), each with exclude list, purpose and risk.
-- **RESEARCH/README.md** — source-evidence method for historical hymn research.
-- **RESEARCH/DUTCH_REFORMED_HYMNODY.md** — initial historical map of Dutch Reformed church singing.
-- **RESEARCH/DUTCH_HYMN_CATALOG.md** — records for the three Dutch works developed in the conversation.
-- **RESEARCH/DUTCH_HYMN_BACKLOG.md** — candidates not recorded as produced in the current project context.
-- **RESEARCH/AUTHOR_*.md** — focused author dossiers.
-- **RESEARCH/SOURCE_REGISTER.md** — human-readable view of the source registry.
-- **RESEARCH/CLAIM_LEDGER.md** — claim-by-claim support, caveats and typed HOLDs.
-- **RESEARCH/OPEN_HOLDS.md** — generated inventory of every unresolved HOLD: what is promised but not yet read, located or cleared. Rebuild it after any registry change.
-- **RESEARCH/RESEARCH_LANE_NOT_FOR_SINGING.md** — the research lane: hymns that are studied and written about but never sung. Its charter, the confession frame of the channel, the PHOS-004 card and the running journal.
-- **RESEARCH/DOSSIER_PHOS-004_INDEX.md** — table of contents for the *Sub tuum praesidium* dossier (parts 1–7): witnesses, dating, Epiphanius, the Dormition apocrypha.
-- **RESEARCH/DOSSIER_PHOS-0*.md**, **RESEARCH/DOSSIER_SERIES_*.md** — ancient-hymn dossiers and the series background on Clement, Pliny, Justin and Philo.
-- **RESEARCH/SONGBOOK_REGISTER.md** — publication editions and the actual access layer.
-- **RESEARCH/GENRE_AND_CLASSIFICATION.md** — controlled distinctions between psalms, devotional songs, sonnets, later adaptations and modern settings.
-- **RESEARCH/LESSONS_AND_GUARDS.md** — errors already made in this project, each paired with the guard that now catches it. Read before drafting a lyric, applying a review or generating artwork.
-- **RESEARCH/REVIEW_LOG_2026-10-25.md** — corrections made by the second audit and by every later pass, including the markup post-mortem and the pinned-comment pass.
-- **RESEARCH/DUTCH-005_SOURCE_RUN_50PLUS.md** — the 75-link source run behind the description and the first pinned comment.
-- **RESEARCH/DUTCH-005_SINGING_PRACTICE_SOURCES.md** — the 88-source run behind the second pinned comment: church singing, the organ ban, the voorzanger, the gezelschappen, and Lodenstein's own singing rules from the 1727 preface.
-- **RESEARCH/DOSSIER_HERT_STERCKTE_I_II.md** — the two poems of that title, their relation, and the 1664/1674 date question.
-- **RESEARCH/CANDIDATE_DUTCH-004_DEN_NEDRIGEN_CHRISTEN.md** — researched candidate for the next production.
-- **RESEARCH/DOSSIER_DUTCH-001_TRANSLATION_DECISIONS.md** — the eight translation decisions for *Schepselen niet en Jesus al*, with a confidence level per item.
-- **RESEARCH/DOSSIER_DUTCH-002_TEXT_HISTORY.md** — the 14 → 7 → 5 stanza history across 1676, 1806 and 1938, with the exact collation.
-- **RESEARCH/DOSSIER_DUTCH-003_REVIUS_SONNET.md** — the sonnet's dramaturgy, its turn at line 9, and the status of the discussed Russian rendering.
-- **RESEARCH/CANDIDATE_DUTCH-CAND-021_HEERLIJCKHEYDS_LOFF.md** — identification of *Heerlijckheyds Loff* (1676, pp. 155–158) and the evidence gaps around it.
-- **RESEARCH/COLLATION_GEZANG205_THREE_WAY.md** — 1676 → 1806 → 1938 stanza by stanza, with the 1938 text read from the printed bundel and the two corrections that followed.
-- **RESEARCH/AUDIT_2026-10-25_PASS4.md** — the fourth-pass audit: what exists, what to add, what to correct, what is verified, what stays open.
+- **Research lives in `HYMNS_RESEARCH/`** (charter, dossiers, registers, ledgers, typed HOLDs,
+  registries and the gate). The split happened on 2026-12-27; start at
+  `../HYMNS_RESEARCH/README.md`. Everything this project cites from that corpus keeps its
+  path there, including `../HYMNS_RESEARCH/data/track-catalog-v1.json`.
 - **HANDOFF_FOR_NEXT_AGENT.md** — continuation instructions for a new Arena/chat agent.
 - **data/track-catalog-v1.json** — project-local machine-readable track catalog.
 - **data/source-registry-v1.json** — project-local source registry.
@@ -115,13 +94,13 @@ No public release status is promoted to verified in this repository snapshot. Se
 
 From the repository root, run:
 
-    python SUNO_HYMNS/scripts/validate_project_registry.py
+    python HYMNS_RESEARCH/scripts/validate_project_registry.py
     python SUNO_HYMNS/scripts/check_ru_lyric.py SUNO_HYMNS/SUNO/*LYRICS*.md
     python SUNO_HYMNS/scripts/check_revision_consistency.py
 
 Regenerate the HOLD inventory after changing a registry (this one writes a file):
 
-    python SUNO_HYMNS/scripts/render_hold_ledger.py
+    python HYMNS_RESEARCH/scripts/render_hold_ledger.py
 
 All five gates run as separate steps in `.github/workflows/suno-hymns-registry.yml`: registry validation, markup of the description and both pinned comments, quoted lengths against the files, revision consistency, and the Russian lyric check.
 

@@ -16,7 +16,7 @@ Read the repository root files before touching this project:
 5. 00_RESEARCH_CONTROL_PLANE_AUTHORITY_2026-08-02.md
 6. SUNO_HYMNS/README.md
 7. The specific SUNO or RESEARCH lane README relevant to the task.
-8. `SUNO_HYMNS/RESEARCH/LESSONS_AND_GUARDS.md` — the register of errors already made here, with the guard that now catches each. Read it before drafting a lyric, applying a review, or generating artwork, so the same mistakes are not repeated at the owner's expense.
+8. `HYMNS_RESEARCH/RESEARCH/LESSONS_AND_GUARDS.md` — the register of errors already made here, with the guard that now catches each. Read it before drafting a lyric, applying a review, or generating artwork, so the same mistakes are not repeated at the owner's expense.
 9. `projects/lord-god-strength/RULES.md` — the single rule sheet of this channel: identifiers, markup, description architecture, pins, Telegram, lyric requirements, sources, gates. There is no second rule file and no cross-channel table: the other channel's rules live in its own repository, and mixing them here is how a poetry playlist ends up in a hymn description. `projects/WORKS_LEDGER.md` records what has been made and what has not.
 10. `SUNO_HYMNS/SUNO/NEXT_STEPS.md` — the live plan: what is open, who owns it, what blocks what. Start here to see whether your task is already tracked; if it is not, add it instead of inventing a parallel list.
 11. `SUNO_HYMNS/SUNO/PUBLICATION_LANE.md` — **before you touch any title, description, pinned comment, Telegram post or tag.** It says which file governs what, where the three copy files are, which five gates must pass, and the eight traps that already cost a release. Note the division of labour: the editorial rules live in `projects/`, split by channel; `video-channel-manager` keeps platform behaviour, exact IDs and anything that reaches a provider. Neither restates the other wholesale, and a contradiction between them stops publication instead of being resolved silently.
@@ -35,7 +35,7 @@ The catalog distinguishes asset preparation from public release. Do not mark any
 
 **Resolved or narrowed:**
 
-- Both *Hert-sterckte in Jehova* poems are in the 1676 first edition: **I on pp. 78–81** (28 December 1673) and **II on pp. 82–84** (4 January 1674). II is a **sequel** to I — one week later, sung to I's tune, opening on I's closing image — not a duplicate. Full case: `RESEARCH/DOSSIER_HERT_STERCKTE_I_II.md`.
+- Both *Hert-sterckte in Jehova* poems are in the 1676 first edition: **I on pp. 78–81** (28 December 1673) and **II on pp. 82–84** (4 January 1674). II is a **sequel** to I — one week later, sung to I's tune, opening on I's closing image — not a duplicate. Full case: `HYMNS_RESEARCH/RESEARCH/DOSSIER_HERT_STERCKTE_I_II.md`.
 - `DUTCH_HYMN_CATALOG.md` had cited the **item-34** page as the source of II. Fixed to item 35.
 - The second colophon correction `p. 87: 1664→1674` belongs to item **36**, not to II. The date hold therefore covers one poem, not a group.
 - DUTCH-004 (*Den nedrigen christen*, Psalm 131) researched from the 1676 print to a full dossier + production package. Tune pointer resolved to printed p. 29; the tune itself is untraced.
@@ -58,10 +58,10 @@ The catalog distinguishes asset preparation from public release. Do not mark any
 
 Four things were settled from primary or near-primary sources, and one earlier error was corrected:
 
-1. **DUTCH-002 stanza counts: 14 → 7 → 5.** The 1806 *Evangelische Gezangen* hymn LXVIII has **seven** stanzas (printed pp. 143–144). The **five**-stanza form is the 1938 Hervormde Bundel, **Gezang 205**, which drops 1806 stanzas 4 and 5 but keeps the last couplet of stanza 5 as the close of its own fourth stanza, and replaces `zielverdervend eigen` with `trots, hoogmoedig eigen`. See `RESEARCH/DOSSIER_DUTCH-002_TEXT_HISTORY.md`.
-2. **DUTCH-001 read from the 1676 print** (pp. 131–134): eight stanzas, tune line `Rosemont waar gy vliedt`, and eight **different** Christological addresses — no refrain in the source. See `RESEARCH/DOSSIER_DUTCH-001_TRANSLATION_DECISIONS.md`.
-3. **DUTCH-003 verified as a sonnet** with the turn at line 9 and six instruments in print order. The Russian text discussed earlier is **not** in the repository and is **not** approved. See `RESEARCH/DOSSIER_DUTCH-003_REVIUS_SONNET.md`.
-4. **`Heerlijckheyds Loff` identified** as a distinct ten-stanza poem, 1676 pp. 155–158, 27 August 1665, `Voyse: Un jour &c.`; registered as `DUTCH-CAND-021` with **no** work ID. The notes' `Hoog, omhoog…` is its incipit, not a second title. See `RESEARCH/CANDIDATE_DUTCH-CAND-021_HEERLIJCKHEYDS_LOFF.md`.
+1. **DUTCH-002 stanza counts: 14 → 7 → 5.** The 1806 *Evangelische Gezangen* hymn LXVIII has **seven** stanzas (printed pp. 143–144). The **five**-stanza form is the 1938 Hervormde Bundel, **Gezang 205**, which drops 1806 stanzas 4 and 5 but keeps the last couplet of stanza 5 as the close of its own fourth stanza, and replaces `zielverdervend eigen` with `trots, hoogmoedig eigen`. See `HYMNS_RESEARCH/RESEARCH/DOSSIER_DUTCH-002_TEXT_HISTORY.md`.
+2. **DUTCH-001 read from the 1676 print** (pp. 131–134): eight stanzas, tune line `Rosemont waar gy vliedt`, and eight **different** Christological addresses — no refrain in the source. See `HYMNS_RESEARCH/RESEARCH/DOSSIER_DUTCH-001_TRANSLATION_DECISIONS.md`.
+3. **DUTCH-003 verified as a sonnet** with the turn at line 9 and six instruments in print order. The Russian text discussed earlier is **not** in the repository and is **not** approved. See `HYMNS_RESEARCH/RESEARCH/DOSSIER_DUTCH-003_REVIUS_SONNET.md`.
+4. **`Heerlijckheyds Loff` identified** as a distinct ten-stanza poem, 1676 pp. 155–158, 27 August 1665, `Voyse: Un jour &c.`; registered as `DUTCH-CAND-021` with **no** work ID. The notes' `Hoog, omhoog…` is its incipit, not a second title. See `HYMNS_RESEARCH/RESEARCH/CANDIDATE_DUTCH-CAND-021_HEERLIJCKHEYDS_LOFF.md`.
 
 **Correction to remember:** the 1806 hymn does **not** have five stanzas. Five is the 1938 count. Do not reintroduce the error.
 
@@ -72,7 +72,7 @@ Four things were settled from primary or near-primary sources, and one earlier e
 ## Where the fifth pass left things (2026-10-25, evidence-gap closure)
 
 1. **`heylsaam Niet` located** — 1676, stanza II line 5. It is *not* 1806 wording. The poem qualifies its Nothing three ways: `heylsaam` (II), `eyndeloos` (IV), `grondloos` (VIII).
-2. **Gezang 205 collated against the printed 1938 bundel** (Delpher `MMKB06:000000593`, image pp. 724–725) — `RESEARCH/COLLATION_GEZANG205_THREE_WAY.md`. Corrections: the stanza-2 substitution is a pair of changes, not one; the grafted couplet in stanza 4 is 1806 stanza 5 ll. 5–6, and it changes the argument from decree to providence. Melody credit: Johann Christoph Bach. Text credit: Lodenstein, *Bewerking van Abraham Rutgers*. The bundel is a **protected** object.
+2. **Gezang 205 collated against the printed 1938 bundel** (Delpher `MMKB06:000000593`, image pp. 724–725) — `HYMNS_RESEARCH/RESEARCH/COLLATION_GEZANG205_THREE_WAY.md`. Corrections: the stanza-2 substitution is a pair of changes, not one; the grafted couplet in stanza 4 is 1806 stanza 5 ll. 5–6, and it changes the argument from decree to providence. Melody credit: Johann Christoph Bach. Text credit: Lodenstein, *Bewerking van Abraham Rutgers*. The bundel is a **protected** object.
 3. **Access routes worth knowing.** Delpher serves page OCR at `/nl/boeken/view?coll=boeken&identifier=<OBJ>:<IMAGE>`; the image number is not the printed page and items must be bracketed (image 430 = Gezang 18, 640 = 153, 724–725 = 205; image 296 = Psalm 109). In-bundle search and `download/txt` return 404. The WNT at `gtb.ivdnt.org` renders only its JavaScript shell, and Ensie is paywalled — **no dictionary sense has been read in this project**.
 4. **`in 't dorre stickt`** narrowed to "stuck fast, choked, in the dry" on rhyme + etymology; still `PENDING_LEXICAL_CHECK`.
 
@@ -90,11 +90,11 @@ The owner asked for the Dutch hymn with SUNO styles "that we haven't done yet". 
 
 ## Validation
 
-`python SUNO_HYMNS/scripts/validate_project_registry.py` is now enforced by `.github/workflows/suno-hymns-registry.yml`. It checks registry state, cross-references, orphan sources, claim-to-work traceability, `EVIDENCE_HOLD` gaps, backlog/catalog Markdown against the JSON, prompt byte-identity with the production package, and read-only behaviour. If you add a source, a claim or a candidate, expect the Markdown/JSON set comparison to fail until both sides agree.
+`python HYMNS_RESEARCH/scripts/validate_project_registry.py` is now enforced by `.github/workflows/suno-hymns-registry.yml`. It checks registry state, cross-references, orphan sources, claim-to-work traceability, `EVIDENCE_HOLD` gaps, backlog/catalog Markdown against the JSON, prompt byte-identity with the production package, and read-only behaviour. If you add a source, a claim or a candidate, expect the Markdown/JSON set comparison to fail until both sides agree.
 
 ## First work package
 
-0. Read REVIEW_LOG_2026-10-25.md, CLAIM_LEDGER.md, SONGBOOK_REGISTER.md, and GENRE_AND_CLASSIFICATION.md before adding research. Run the read-only project validator: python SUNO_HYMNS/scripts/validate_project_registry.py. Respect the date EVIDENCE_HOLD for II. Hert-sterckte until the original page image is inspected.
+0. Read REVIEW_LOG_2026-10-25.md, CLAIM_LEDGER.md, SONGBOOK_REGISTER.md, and GENRE_AND_CLASSIFICATION.md before adding research. Run the read-only project validator: python HYMNS_RESEARCH/scripts/validate_project_registry.py. Respect the date EVIDENCE_HOLD for II. Hert-sterckte until the original page image is inspected.
 
 1. Locate the exact current lyric file and final prompt for each existing version if they are not available in the active workspace. The Windows paths in ASSET_MANIFEST.md are inventory notes, not GitHub uploads.
 2. Record each Suno prompt verbatim, not reconstructed from prose recollection. Store prompt, lyric revision ID, generation date, output filename, duration and cover ID together.
@@ -135,7 +135,7 @@ The conversation also included a Russian 1 Peter 1 Scripture-song draft with Can
 
 **Closed by that pass:**
 
-1. **The 2005 melody register** (printed pp. 663–664) was read for the first time — `RESEARCH/TUNE_DIRECTIONS_FROM_THE_2005_MELODY_REGISTER.md`. It files `Un jour m'en alloit &c.` under texts **27 and 56**, while the note on item 56 says our melody is not text 27's. Not a contradiction: the register indexes direction **strings**, the note speaks about **melodies**. Rule: cite it for "same direction", never for "same melody".
+1. **The 2005 melody register** (printed pp. 663–664) was read for the first time — `HYMNS_RESEARCH/RESEARCH/TUNE_DIRECTIONS_FROM_THE_2005_MELODY_REGISTER.md`. It files `Un jour m'en alloit &c.` under texts **27 and 56**, while the note on item 56 says our melody is not text 27's. Not a contradiction: the register indexes direction **strings**, the note speaks about **melodies**. Rule: cite it for "same direction", never for "same melody".
 2. **The `Prendete la` puzzle is closed.** The register's second string for texts 9 and 32, `Gy laat, dien gy vind rede staan`, is item 9's own incipit — a second **key**, not a second tune. This is the "Bourgeois or psalm 42" error in a new place, caught before it cost a round.
 3. **Candidate `DUTCH-CAND-006`, *'t Cruyce van een christen*** (no. 57) researched to a dossier: 15 four-line stanzas, printed pp. 158–160, dated **16 January 1659**, tune `'t En is niet alle tijd, &c.` pointing to item 41, and the 2005 headnote names the incipit as **Camphuysen's *Christelijcke Gelatenheydt***. Also established: the print itself abbreviates the closing couplet to `O! etc.` in six stanzas and varies it four ways, so an adapter must neither add nor restore those lines. **No collision with DUTCH-003**: Revius is about Christ's suffering, this poem about the disciple's cross.
 
@@ -150,7 +150,7 @@ DUTCH-005 now has a complete publication package for two surfaces, and **nothing
 1. `SUNO/DUTCH-005_YOUTUBE.md` — title options, a 4598-character description (12 bold spans, 5 italic lines), hidden tags, a checklist, and § 0: a verbatim post-mortem of the markup that broke on a live page, so nobody re-runs the same experiment.
 2. `SUNO/DUTCH-005_TELEGRAM.md` — the @lordchrist post in Telegram markup, plus an HTML twin.
 3. `SUNO/DUTCH-005_PINNED.md` — **two** pinned comments: one on the hymn (date under the last stanza, the meaning of the title, `leven`/`lieven`/`loven`, the edition chain, the missing melody), one on how the Dutch actually sang (psalms only, the 1574 organ ban, the `voorzanger`, the house circles, and Lodenstein's own six singing rules from the preface).
-4. `RESEARCH/DUTCH-005_SINGING_PRACTICE_SOURCES.md` — 88 addresses behind the second pinned comment, with honest statuses: 5 opened and read, 74 found in results, 9 still only library leads. Nothing in either закреп rests on a snippet alone.
+4. `HYMNS_RESEARCH/RESEARCH/DUTCH-005_SINGING_PRACTICE_SOURCES.md` — 88 addresses behind the second pinned comment, with honest statuses: 5 opened and read, 74 found in results, 9 still only library leads. Nothing in either закреп rests on a snippet alone.
 5. `scripts/check_youtube_markup.py` — the gate, wired into CI together with a check that the copy files carry their fenced bodies.
 6. `SUNO/PUBLICATION_LANE.md` — the bridge to the channel standards. Read it first if your task ends in a public post.
 
@@ -164,7 +164,7 @@ DUTCH-005 now has a complete publication package for two surfaces, and **nothing
 - call the pinned comments publication, or attach a URL that has not been checked;
 - describe the hymn as written for public worship. It was written for a house circle, and that is the fact the copy is built on.
 
-**Still open, in priority order:** the owner's signature on stanza 3.2 (the line now reads «Та, что за смертью придёт», applied in v0.10); the cover (references live outside the repository); a live Studio check of the description and both pinned comments; the 1676 page images of pp. 155–158 and p. 495 of 1681 (only text layers have been read — the addresses are in `RESEARCH/COLLATION_DUTCH-005_THREE_WAY.md` § 5).
+**Still open, in priority order:** the owner's signature on stanza 3.2 (the line now reads «Та, что за смертью придёт», applied in v0.10); the cover (references live outside the repository); a live Studio check of the description and both pinned comments; the 1676 page images of pp. 155–158 and p. 495 of 1681 (only text layers have been read — the addresses are in `HYMNS_RESEARCH/RESEARCH/COLLATION_DUTCH-005_THREE_WAY.md` § 5).
 
 **Closed since:** the Utrecht date. The 2005 introduction (A. Ros, p. 645) states that the call came in 1652 and that he entered the Utrecht ministry in April 1653, serving until 1677; the 1644/1650/1653 in secondary sources are his three pastorates. Claim `CLM-L-UTRECHT-1653`. The description and the Telegram post now say «с апреля 1653 года».
 

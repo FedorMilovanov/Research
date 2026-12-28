@@ -2,7 +2,7 @@
 
 **Work ID:** DUTCH-004
 **Source text:** Jodocus van Lodenstein, *Den nedrigen christen, Op Psalm 131*, in *Uyt-spanningen* (Utrecht: Willem Clerck, 1676), pp. 74–75.
-**Research dossier:** [`../RESEARCH/CANDIDATE_DUTCH-004_DEN_NEDRIGEN_CHRISTEN.md`](../RESEARCH/CANDIDATE_DUTCH-004_DEN_NEDRIGEN_CHRISTEN.md)
+**Research dossier:** [`../RESEARCH/CANDIDATE_DUTCH-004_DEN_NEDRIGEN_CHRISTEN.md`](../../HYMNS_RESEARCH/RESEARCH/CANDIDATE_DUTCH-004_DEN_NEDRIGEN_CHRISTEN.md)
 **Package opened:** 2026-10-25
 **Production state:** `LYRIC_DRAFT` — a lyric draft exists; **no SUNO generation has been made**, no audio, cover, export or publication exists.
 

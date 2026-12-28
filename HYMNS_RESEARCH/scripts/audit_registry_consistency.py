@@ -22,8 +22,8 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-DATA = ROOT / "SUNO_HYMNS" / "data"
-RESEARCH = ROOT / "SUNO_HYMNS" / "RESEARCH"
+DATA = ROOT / "HYMNS_RESEARCH" / "data"
+RESEARCH = ROOT / "HYMNS_RESEARCH" / "RESEARCH"
 SUNO = ROOT / "SUNO_HYMNS" / "SUNO"
 
 SRC_JSON = DATA / "source-registry-v1.json"
@@ -110,7 +110,8 @@ def main():
                     )
 
     # 6. mixed-script tokens
-    for doc in sorted(ROOT.glob("SUNO_HYMNS/**/*.md")):
+    scanned = sorted(ROOT.glob("SUNO_HYMNS/**/*.md")) + sorted(ROOT.glob("HYMNS_RESEARCH/**/*.md"))
+    for doc in scanned:
         for i, line in enumerate(doc.read_text(encoding="utf-8").splitlines(), 1):
             for tok in line.split():
                 core = tok.strip(".,;:()«»\"'—–-")
@@ -118,7 +119,7 @@ def main():
                     notes.append(f"{doc.relative_to(ROOT)}:{i}: смешанная запись «{core}»")
 
     print(f"источников: {n_src}   претензий: {n_clm}")
-    print(f"документов проверено: {len(docs) + len(list(ROOT.glob('SUNO_HYMNS/**/*.md')))}")
+    print(f"документов проверено: {len(docs) + len(scanned)}")
     print()
     if problems:
         print("ПРОБЛЕМЫ:")

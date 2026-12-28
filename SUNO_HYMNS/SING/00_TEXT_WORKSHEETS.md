@@ -41,7 +41,7 @@ done < list.txt
 
 ### 0.2. Аппарат разночтений SBLGNT
 
-Репозиторий `LogosBible/SBLGNT`, каталог `data/sblgntapp/text/`. Сигла: **WH** (Westcott–
+Репозиторий `LogosBible/SBLGNT`, каталог `HYMNS_RESEARCH/data/sblgntapp/text/`. Сигла: **WH** (Westcott–
 Hort), **Treg** (Tregelles), **NA28** (Nestle–Aland 28), **RP** (Robinson–Pierpont,
 византийский текст). Знак `+` перед чтением = добавление, `–` = пропуск.
 
@@ -49,7 +49,7 @@ Hort), **Treg** (Tregelles), **NA28** (Nestle–Aland 28), **RP** (Robinson–Pi
 gh api repos/LogosBible/SBLGNT/contents/data/sblgntapp/text/Eph.txt --jq .content | base64 -d
 ```
 
-Сам текст SBLGNT (без аппарата) там же: `data/sblgnt/text/Eph.txt`. В тексте варианты
+Сам текст SBLGNT (без аппарата) там же: `HYMNS_RESEARCH/data/sblgnt/text/Eph.txt`. В тексте варианты
 отмечены так: `⸀слово` — вариант в этом слове, `⸂ … ⸃` — вариант на отрезке.
 
 ### 0.3. Еврейский ВЗ: Ленинградский кодекс (WLC) с морфологией
@@ -2161,7 +2161,7 @@ SBLGNT даст «не найдено», и тратить время на ра�
 
 ### 13.3. Аппарат SBLGNT: 28 записей, одна ошибка
 
-Восстановлен `LogosBible/SBLGNT`, `data/sblgntapp/text/` (27 файлов, 6910 строк аппарата).
+Восстановлен `LogosBible/SBLGNT`, `HYMNS_RESEARCH/data/sblgntapp/text/` (27 файлов, 6910 строк аппарата).
 Из частей извлечены все записи с сигнами WH / Treg / NA28 / RP. **24 подтверждены
 пословно**, 3 расхождения объяснены (часть цитирует запись без ведущего маркера `•` и без
 номера стиха — не ошибка), и одна **реальная ошибка**:
@@ -3342,12 +3342,12 @@ SING-004…008) носили те же номера, что подразделы
 
 ### 20.8. Реестры, правила, внутренние отсылки
 
-**JSON-реестры отдела** (`SUNO_HYMNS/data/`): все пять читаются и парсятся —
+**JSON-реестры отдела** (`HYMNS_RESEARCH/data/`): все пять читаются и парсятся —
 `author-registry` 4 записи, `claim-ledger` 5, `songbook-registry` 5,
 `source-registry` 6, `track-catalog` 10.
 
 **Сводка открытых HOLD-ов актуальна.** `scripts/render_hold_ledger.py` пересобрал
-`RESEARCH/OPEN_HOLDS.md` (291 строка) — содержимое совпало с лежавшим в репозитории,
+`HYMNS_RESEARCH/RESEARCH/OPEN_HOLDS.md` (291 строка) — содержимое совпало с лежавшим в репозитории,
 разница только в дате сборки (2026-10-28 → 2026-10-29). То есть сводка не расходилась с
 реестрами. Файл откачен к прежнему состоянию, чтобы не множить правки без нужды:
 содержание идентично. Счётчики на момент сборки: `ARCHIVE=16/29`,

@@ -152,7 +152,7 @@
 ## 13. Машинные гейты
 
 ```
-python3 SUNO_HYMNS/scripts/validate_project_registry.py
+python3 HYMNS_RESEARCH/scripts/validate_project_registry.py
 python3 SUNO_HYMNS/scripts/check_youtube_markup.py SUNO_HYMNS/SUNO/DUTCH-005_YOUTUBE.md
 python3 SUNO_HYMNS/scripts/check_copy_lengths.py
 python3 SUNO_HYMNS/scripts/check_ru_lyric.py SUNO_HYMNS/SUNO/DUTCH-005_LYRICS.md SUNO_HYMNS/SUNO/DUTCH-005_LYRICS_SUNO.md
@@ -176,7 +176,7 @@ python3 SUNO_HYMNS/scripts/check_copy_lengths.py # проверить: числ�
 
 ## 15. Провалы фиксируются здесь
 
-Ошибка, найденная в работе, записывается в репозиторий, а не остаётся в чате: что утверждалось, на каком основании, где оказалось неверно. См. `SUNO_HYMNS/RESEARCH/REVIEW_LOG_2026-10-25.md`.
+Ошибка, найденная в работе, записывается в репозиторий, а не остаётся в чате: что утверждалось, на каком основании, где оказалось неверно. См. `HYMNS_RESEARCH/RESEARCH/REVIEW_LOG_2026-10-25.md`.
 
 ## 17. Вероучение канала
 

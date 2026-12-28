@@ -6,7 +6,7 @@
 **Ревизия раскладки:** `PHOS-001-ARR R1` — припев и реприза, введены по решению владельца 2026-10-26: «разбавить текст, сделать из оригинальных слов повторы (припевы)».
 **Состояние:** `WORKING_DRAFT`; в SUNO не отправлялось.
 
-Чистый перевод: [`PHOS-001_LYRICS.md`](PHOS-001_LYRICS.md) · карточка выдачи: [`PHOS-001_SUNO_HANDOFF.md`](PHOS-001_SUNO_HANDOFF.md) · стили: [`PHOS-001_STYLE.md`](PHOS-001_STYLE.md) · решения: [`../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md`](../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md).
+Чистый перевод: [`PHOS-001_LYRICS.md`](PHOS-001_LYRICS.md) · карточка выдачи: [`PHOS-001_SUNO_HANDOFF.md`](PHOS-001_SUNO_HANDOFF.md) · стили: [`PHOS-001_STYLE.md`](PHOS-001_STYLE.md) · решения: [`../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md`](../../HYMNS_RESEARCH/RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md).
 
 ---
 

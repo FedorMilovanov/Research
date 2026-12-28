@@ -279,10 +279,10 @@ Singt sonder eynden Iesus loff.
 | Утверждение в посте | Источник |
 |---|---|
 | Название `Heerlijckheyds Loff`: `Loff` — хвала, `Heerlijckheyds` — славы | `DUTCH-005_LYRICS.md` § Title |
-| Оба слова стоят в последней строфе: `Iesus lof en Heerlijckheyd!` | `RESEARCH/TRANSCRIPTION_DUTCH-005_1676.md`, стр. 158 |
+| Оба слова стоят в последней строфе: `Iesus lof en Heerlijckheyd!` | `HYMNS_RESEARCH/RESEARCH/TRANSCRIPTION_DUTCH-005_1676.md`, стр. 158 |
 | Дата под гимном: `27. in Ougstmaand 1665.` | там же |
 | Лоденштейн служил в Утрехте с апреля 1653 г. до смерти в 1677 г. | `CLM-L-UTRECHT-1653` |
-| `Voyse: Un jour &c.` не разыскана; это не та *Un jour*, что над текстом 27 | `RESEARCH/TRANSCRIPTION_DUTCH-005_1676.md`, шапка |
+| `Voyse: Un jour &c.` не разыскана; это не та *Un jour*, что над текстом 27 | `HYMNS_RESEARCH/RESEARCH/TRANSCRIPTION_DUTCH-005_1676.md`, шапка |
 | Расхождения 1676 и 1727 годов | там же, таблица вариантов |
 | `etc.` — знак повтора, не лакуна | там же |
 | Это адаптация, а не перевод; ничего не прибавлено | `DUTCH-005_LYRICS.md`, шапка |
