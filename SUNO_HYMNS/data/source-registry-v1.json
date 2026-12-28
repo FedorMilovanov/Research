@@ -4264,6 +4264,30 @@
     "The position of the extra line (between stanzas 6 and 7) is the OCR's reading, and the OCR of this page is poor (the hymn's first line comes back damaged); whether the line is a chorus to be repeated after every stanza cannot be decided from the text alone",
     "The book's own index entry for the hymn lost its page number in the OCR, so the printed page is not cited from the book itself"
    ]
+  },
+  {
+   "id": "SRC-HYMH004-LK214-EUDOKIAS",
+   "title": "Luke 2:14 in the SBL Greek New Testament with its apparatus, read together with the Vulgate reading of the same verse",
+   "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A14&version=SBLGNT",
+   "type": "The two readings of the verse behind the Christmas hymns' \"peace on earth, good will\" line; the apparatus is quoted as printed, and the Latin is read from the Vulgate text of the same verse (biblegateway.com, version VULGATE)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "SBLGNT text of Luke 2:14: \"Δόξα ἐν ὑψίστοις θεῷ καὶ ἐπὶ γῆς εἰρήνη ἐν ἀνθρώποις εὐδοκίας\" — genitive",
+    "SBLGNT apparatus at the same verse, printed in full: \"εὐδοκίας WH Treg NIV ] εὐδοκία RP\" — the critical editions (Westcott-Hort, Tregelles, NIV base) read the genitive, the Robinson-Pierpont Byzantine text reads the nominative",
+    "Vulgate Luke 2:14: \"Gloria in altissimis Deo, et in terra pax hominibus bonae voluntatis\" — the Latin follows the genitive (\"of good will\")"
+   ],
+   "limits": [
+    "Both readings were taken from a web edition of the texts, not from a printed critical edition or a manuscript; the apparatus line is quoted exactly as that edition prints it",
+    "No manuscript was examined, and no collation of the witnesses behind WH/Tregelles/RP was attempted",
+    "The Slavonic and Synodal Church Slavonic/Russian readings were not read here; the claim that the Russian Synodal text follows the nominative rests on the common knowledge of that text, not on a read source, and is therefore kept out of the claim"
+   ]
   }
  ]
 }

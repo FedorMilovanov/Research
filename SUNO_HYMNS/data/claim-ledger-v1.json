@@ -4727,6 +4727,29 @@
     "PUBLICATION_HOLD"
    ],
    "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-ANG-04",
+   "topic": "Luke 2:14: εὐδοκίας or εὐδοκία",
+   "claim": "The difference between \"peace on earth to men of good will\" and \"peace on earth, good will toward men\" is a textual question, not a translation error: the critical text of Luke 2:14 reads the genitive εὐδοκίας (so the SBL edition, and the apparatus gives \"εὐδοκίας WH Treg NIV ] εὐδοκία RP\"), while the Byzantine Robinson-Pierpont text reads the nominative εὐδοκία. The Latin of the Gloria, \"hominibus bonae voluntatis\", follows the genitive. Both readings are therefore attested, and a hymn or a post that renders the genitive is not thereby wrong.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HYMH004-LK214-EUDOKIAS"
+   ],
+   "notes": [
+    "Recorded while cross-checking a finding of a parallel lane (the hymnsforgod verification, its CRIT-6 \"εὐδοκίας vs εὐδοκία\"): the finding is right in substance, and the apparatus line is what makes it citable rather than a matter of taste.",
+    "The practical consequence for the texts of the cycle: where a post puts \"good will\" into the angels' song, the question to ask is which reading it follows, not whether it slipped in translation.",
+    "The Russian Synodal wording is deliberately not part of the claim: it was not read here, and the difference between the two readings in Russian is a separate question."
+   ],
+   "limits": [
+    "Read from a web edition of both texts; the apparatus is quoted as printed there, without collation against a printed Nestle-Aland or UBS edition.",
+    "No manuscript witness was examined.",
+    "Only this one verse was checked; the rest of the cycle's biblical references were not re-read in the original languages."
+   ],
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "projectLevel": true
   }
  ]
 }

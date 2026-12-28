@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 ## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
 
-Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 25 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
+Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 26 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
 
 | SRC | Что это | Класс | Доступ | Локатор | Права |
 |---|---|---|---|---|---|
@@ -1859,6 +1859,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 | SRC-HYMH004-ESSAY-1782 | *An Essay on the Church Plain Chant*, Part Second (Coghlan, 1782) — «Prose on the Nativity», Sixth Tone, G major, латинский текст | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-MADAN-1760 | Мадан, *A collection of psalms and hymns*, 1760 (ESTC t098710) — гимн на листе 19: восемь строф, «With th' angelic Host proclaim» | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-MADAN-1774 | Мадан, *A collection of psalms and hymns*, 8-е изд. с приложением, 1774 — тот же гимн на листе 25; строка «Hark! the Herald-Angels sing» напечатана внутри гимна (в 1760 г. её там нет) | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-LK214-EUDOKIAS | Лк. 2:14: текст SBLGNT с аппаратом («εὐδοκίας WH Treg NIV ] εὐδοκία RP») и Вульгата («hominibus bonae voluntatis») | A1 | полностью (веб-издание) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-AM-1861 | *Hymns Ancient and Modern* 1861, Monk — экземпляр Бейкера (`modeance00chur`): гимны 42 «O come, all ye faithful» (4 строфы, тройной рефрен) и 43 «Hark! the herald-angels sing» (3 строфы + рефрен, два напева); в нотном экземпляре `hymnsancientmode00unse` напев подписан «Proper Tune — W. H. Monk … 42» | A1 | частично | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-BEATTIE-CAROLS | каталог Бити, item 01 (Уайтфилд 1753) | C | частично | грубый | RIGHTS_UNKNOWN |
 | SRC-HYMH004-SALZBURGERLAND-VERBREITUNG | SalzburgerLand, «Verbreitung» — только ссылка | C | ссылка | нет | RIGHTS_UNKNOWN |
