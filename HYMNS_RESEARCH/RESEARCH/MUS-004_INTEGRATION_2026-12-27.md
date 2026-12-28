@@ -69,14 +69,14 @@ stanza mapping remain open.
 
 ## Moving-PR inspection (read-only; not integration inputs)
 
-The following heads were observed in the latest read-only refresh. They can move again and must
+The following heads were observed during this reconciliation. They can move again and must
 be refreshed immediately before any later integration:
 
 | PR | Observed head | Base / state at inspection | Disposition |
 |---|---|---|---|
 | #704 | `3322d2ce6b2ebe43e5ac7b3588ac5d0f2dfdcfcc` | open on base `b658c1f6…`; dirty/conflicting | not an integration input |
-| #705 | `e70d11cb65556859093ac3323c47a903c2e18882` | open on base `49d61c2f…`; dirty/conflicting; moved from earlier `cc4a839c…` | not an integration input; no alias scripts imported |
-| #711 | `58a27b284b9bcb97bda7690e98cb92cda3662e4b` | open on base `815318b5…`; blocked; moved from earlier `41d4aa4a…` | HYMH changes not imported |
+| #705 | `8dc861700729011ff1192a3e8c1cc2842194e49b` | open on base `815318b5…`; blocked; moved from earlier `e70d11cb…` | not an integration input; no alias scripts imported |
+| #711 | `58a27b284b9bcb97bda7690e98cb92cda3662e4b` | open on base `815318b5…`; moved from earlier `41d4aa4a…` | HYMH changes not imported |
 | #712 | `dca4ec0eef384ccfa3b20289ca0307d93ec14046` | merged into MAIN as `815318b5…` | PHOS-009 records preserved in the refreshed base; no wholesale sibling integration |
 
 #709/#710 are already represented in the refreshed MAIN base. PR bodies and diffs are evidence of
