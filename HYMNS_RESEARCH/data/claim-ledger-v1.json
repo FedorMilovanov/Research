@@ -4921,7 +4921,7 @@
   {
    "id": "CLM-HYMH004-SN-04",
    "topic": "Silent Night: the first print",
-   "claim": "The first print of the song is the songbook \"Vier ächte Tyroler Lieder\" of August Robert Friese (Dresden and Leipzig), containing the Strasser siblings' three-stanza version in C major (stanzas 1, 6 and 2 of six) and naming neither the poet nor the composer; prints of the period called the song a \"Tirolerlied\" or gave no origin at all. The sheet is undated and the year is inferred: the Society's chronology says 1832, its application dossier \"Vermutlich\" 1833 and elsewhere \"zwischen 1832 und 1834\", the musicologist's recommendation \"zwischen 1832 und 1834 bei August Robert Friese in Dresden\", the Tirol music-history portal \"vermutlich 1833\" with the Verlagsnummern 81 (four voices) and 118 (voice with piano or guitar), and the Hymnology Archive prints \"[1833]\" with the year supplied.",
+   "claim": "The first print of the song WITH MUSIC is the songbook \"Vier ächte Tyroler Lieder\" of August Robert Friese (Dresden and Leipzig), containing the Strasser siblings' three-stanza version in C major (stanzas 1, 6 and 2 of six) and naming neither the poet nor the composer; prints of the period called the song a \"Tirolerlied\" or gave no origin at all. The sheet is undated and the year is inferred: the Society's chronology says 1832, its application dossier \"Vermutlich\" 1833 and elsewhere \"zwischen 1832 und 1834\", the musicologist's recommendation \"zwischen 1832 und 1834 bei August Robert Friese in Dresden\", the Tirol music-history portal \"vermutlich 1833\" with the Verlagsnummern 81 (four voices) and 118 (voice with piano or guitar), and the Hymnology Archive prints \"[1833]\" with the year supplied.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
@@ -4934,7 +4934,8 @@
     "This is the music print: the title describes a setting for four voices or for voice with pianoforte or guitar, not a text-only publication. The text-only layer is a separate record (CLM-HYMH004-SN-06).",
     "The Strassers are named on the title as the performers whose version was taken down; that is not an attribution of authorship.",
     "C major and the reduced three stanzas were kept in later reprints; the form that in the end displaced the original is essentially Wichern's revision, recognisable by the final line beginning on the ninth rather than the seventh.",
-    "The route to the print is now read in detail: Gewandhaus 19 January 1832, own concert 15 December 1832 in the Hotel de Pologne, the Leipzig Tageblatt reader's request and its review, and Friese in the audience. The expert dates the Strassers' Leipzig fair appearance to 1831 and their return to December of the following year."
+    "The route to the print is now read in detail: Gewandhaus 19 January 1832, own concert 15 December 1832 in the Hotel de Pologne, the Leipzig Tageblatt reader's request and its review, and Friese in the audience. The expert dates the Strassers' Leipzig fair appearance to 1831 and their return to December of the following year.",
+    "Wording sharpened on 2026-12-28 against the parallel CRIT-004 lane's \"first print = 1832\": the word \"first\" is true only of the MUSIC print. The oldest known TEXT-ONLY print is the Greis broadsheet (Steyr, not before September 1827 and before 1832, six stanzas) — CLM-HYMH004-SN-06. Without the layer word the two records look contradictory; with it they are one chronology."
    ],
    "evidenceGap": "Whether the printed sheet itself carries a year is unknown and there is no consensus to fall back on: five read sources give 1832, \"vermutlich 1833\", \"1832-1834\" (twice, once by the musicologist) and \"[1833]\".",
    "nextCheck": "Examine a title-page facsimile at full resolution (the Tirol portal and the Hymnology Archive each print one) or a library record with the imprint; then fix one form, most likely \"[1832-1834], generally cited as 1833\".",
@@ -5174,9 +5175,10 @@
   {
    "id": "CLM-HYMH004-HK-01",
    "topic": "Hark! The Herald Angels Sing: Whitefield 1753",
-   "claim": "In the 1753 Strahan edition of Whitefield's hymnal the hymn stands as hymn XXXI, \"Christ's Birth\", in EIGHT four-line stanzas — Wesley's ten minus the eighth and the tenth — and begins \"HARK! the Herald Angels sing / Glory to the new-born King\", Whitefield's new opening couplet, not Wesley's \"Hark how all the welkin rings\"; the word \"welkin\" occurs nowhere in the volume. Whitefield also rewrote the second stanza's closing couplet to \"Nature rise and worship him, / Who is born at Bethlehem\" — so Wesley's \"With th' angelic host proclaim\" is NOT in this print. The readings the reference literature names are all present: \"Light and Life around he brings\", \"Fix in us thy heav'nly Home\", \"Work it in us by thy Love\".",
+   "claim": "In the 1753 Strahan edition of Whitefield's hymnal the hymn stands as hymn XXXI, \"Christ's Birth\", in EIGHT four-line stanzas — Wesley's ten minus the eighth and the tenth — and begins \"HARK! the Herald Angels sing / Glory to the new-born King\", Whitefield's new opening couplet, not Wesley's \"Hark how all the welkin rings\"; the word \"welkin\" occurs nowhere in the volume. Whitefield also rewrote the second stanza's closing couplet: Wesley's \"Universal Nature say, / CHRIST the Lord is born to Day!\" (Hymns and Sacred Poems, 1739, leaf 219 of the ECCO scan, read by me on 2026-12-28) became \"Nature rise and worship him, / Who is born at Bethlehem\" — so the line \"With th' angelic host proclaim\" is absent from BOTH the 1739 text and this print, and the attribution of that line to Wesley is wrong. The readings the reference literature names are all present: \"Light and Life around he brings\", \"Fix in us thy heav'nly Home\", \"Work it in us by thy Love\".",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
+    "SRC-HYMH004-WESLEY-1739",
     "SRC-HYMH004-WHITEFIELD-1753",
     "SRC-HYMH004-HA-HARK",
     "SRC-HYMH004-BEATTIE-CAROLS"
@@ -5185,7 +5187,8 @@
     "Corrected on 2026-12-28: an earlier reading of this same scan recorded four stanzas; the page carries eight. The error was mine, not the source's, and it was caught by cross-checking the parallel CRIT-004 red team (PR #705), which had read the same page and reached the eight-stanza count.",
     "The tested sentence \"changed only the opening couplet and dropped stanzas 8 and 10\" is therefore HALF right: the drop of 8 and 10 is confirmed in the print, and the \"only\" is refuted by the further readings listed above, one of which (stanza 2) is a substantive rewrite, not a stylistic touch.",
     "The hymn's placement immediately after \"Christ's Birth\" (hymn XXX) and before \"What good news the angels bring\" confirms it was printed as a Christmas hymn.",
-    "Consequence for the next layer: because Whitefield removed \"With th' angelic host proclaim\", that line is not Whitefield's but Wesley's, and it re-enters with Madan in 1760 — which changes how the modern text's descent must be told (see CLM-HYMH004-HK-04)."
+    "Consequence for the next layer: because Whitefield removed \"With th' angelic host proclaim\", that line is not Whitefield's but Wesley's, and it re-enters with Madan in 1760 — which changes how the modern text's descent must be told (see CLM-HYMH004-HK-04).",
+    "Sentence corrected on 2026-12-28: the line \"With th' angelic host proclaim\" was called Wesley's; it is not. Caught by the CRIT-004 lane (PR #705, §4.24 \"спор с соседом, решённый чтением 1739 года\"); verified by me in the 1739 print itself (SRC-HYMH004-WESLEY-1739, leaf 219), not by accepting the neighbour's word."
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5251,16 +5254,17 @@
   {
    "id": "CLM-HYMH004-HK-04",
    "topic": "Hark! The Herald Angels Sing: Madan 1760",
-   "claim": "Madan's collection of 1760 prints the hymn as HYMN VIII \"Nativity of CHRIST\" in EIGHT stanzas — the same count as Whitefield's 1753 print — with Whitefield's opening kept, RESTORES Wesley's second-stanza couplet \"With th' angelic host proclaim, / Christ is born in Bethlehem!\" (which Whitefield had replaced with \"Nature rise and worship him\"), and reads \"Light and Life to all he brings\" for Whitefield's \"around\", \"Fix in us thy humble Home\" for \"heav'nly Home\", and \"Re-instate us in thy Love\" for \"Work it in us by thy Love\"; no refrain is printed.",
+   "claim": "Madan's collection of 1760 prints the hymn as HYMN VIII \"Nativity of CHRIST\" in EIGHT stanzas — the same count as Whitefield's 1753 print — with Whitefield's opening kept, INTRODUCES the second-stanza couplet \"With th' angelic host proclaim, / Christ is born in Bethlehem!\" — a line absent from Wesley's 1739 text (whose couplet reads \"Universal Nature say, / CHRIST the Lord is born to Day!\") and absent from Whitefield's 1753 print, which had put \"Nature rise and worship him\" in its place, and reads \"Light and Life to all he brings\" for Whitefield's \"around\", \"Fix in us thy humble Home\" for \"heav'nly Home\", and \"Re-instate us in thy Love\" for \"Work it in us by thy Love\"; no refrain is printed.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
+    "SRC-HYMH004-WESLEY-1739",
     "SRC-HYMH004-MADAN-1760",
     "SRC-HYMH004-HA-HARK"
    ],
    "notes": [
     "Corrected on 2026-12-28 (second correction of the same lane on the same day): the record previously said six stanzas, \"heav'nly Home\" and \"Work it in us by thy Love\", i.e. it carried Whitefield's readings as if they were Madan's. The full OCR text of leaf 19 shows eight stanzas and the three readings given in the claim.",
-    "\"angelic host\" is Wesley's own line of 1739; Madan does not invent it, he puts it back after Whitefield removed it.",
-    "The refrain practice is not in this print: the opening line occurs once. It appears in the 1774 eighth edition as an extra printed line — see CLM-HYMH004-HK-08 — so the standard eight-stanza text without refrain is a 1760 state, and the refrain is a later addition inside the same book."
+    "The refrain practice is not in this print: the opening line occurs once. It appears in the 1774 eighth edition as an extra printed line — see CLM-HYMH004-HK-08 — so the standard eight-stanza text without refrain is a 1760 state, and the refrain is a later addition inside the same book.",
+    "Third correction to this lane on the same day, and the most instructive one: I wrote that Madan RESTORED Wesley's couplet, while my own registered source (SRC-HYMH004-HA-HARK) says in its supports that Madan \"introduced\" the line. The claim contradicted the source I had read. Caught by the CRIT-004 lane (PR #705 §4.24); verified by me in the 1739 print (SRC-HYMH004-WESLEY-1739, leaf 219: \"Universal Nature say, / CHRIST, the Lord, is born to Day!\"). Lesson written into the dossier §4.1а: a claim must be checked against the supports field of its own sources, not only against memory."
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5564,6 +5568,49 @@
     "Read from a web edition of both texts; the apparatus is quoted as printed there, without collation against a printed Nestle-Aland or UBS edition.",
     "No manuscript witness was examined.",
     "Only this one verse was checked; the rest of the cycle's biblical references were not re-read in the original languages."
+   ],
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-HK-09",
+   "topic": "Hark! The Herald: the history of one line, read in four prints",
+   "claim": "The couplet \"With th' angelic host proclaim, / Christ is born in Bethlehem!\" has three documented earlier states, each read in a print: Wesley 1739 \"Universal Nature say, / CHRIST the Lord is born to Day!\"; Whitefield 1753 \"Nature rise and worship him, / Who is born at Bethlehem\"; Madan 1760 the \"angelic host\" couplet itself; Hymns Ancient and Modern 1861 prints Madan's wording with the two-line refrain. No state is a restoration: the 1739 couplet never returns, and the line is Madan's, not Wesley's.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HYMH004-WESLEY-1739",
+    "SRC-HYMH004-WHITEFIELD-1753",
+    "SRC-HYMH004-MADAN-1760",
+    "SRC-HYMH004-AM-1861",
+    "SRC-HYMH004-HA-HARK"
+   ],
+   "notes": [
+    "Made as a separate record so that the line's history does not hang on a footnote inside three different claims; the public-facing correction for the channel rests on it.",
+    "Class of evidence: three of the four states were read in the prints themselves (1739 via the OCR of the ECCO scan, 1753 and 1760 in their scans, 1861 in the print); the 1739 volume was read through full-text search, not through page images.",
+    "The parallel CRIT-004 lane (PR #705) reached the same three-state table independently; their reading of the 1739 state came through RPO's transcription, mine through the print scan. Two independent routes to the same reading is the strongest form of agreement available without the physical copy."
+   ],
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-SN-08",
+   "topic": "Silent Night: stanza 1 in the autograph versus the printed form",
+   "claim": "The Society's transcription of Gruber's Autograph VII gives stanza 1 as \"Nur das traute heilige Paar. / Holder Knab im lockigten Haar\" — the adjective is \"heilige\", the noun is \"Knab\" and the adjective of hair is \"lockigten\". The wording now commonly printed and quoted in the channel post (\"hochheilige Paar\", \"Knabe\", \"lockigen\") is therefore not the autograph's text: it belongs to a later, editorial or printed transmission, and the layer must be named rather than silently substituted. The Greis broadsheet of c.1827-1832 has yet a third form of the hair adjective (\"lockichten\"), and Friese prints \"lockigen\".",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HYMH004-STILLENACHT-TEXTMUSIK",
+    "SRC-HYMH004-STILLENACHT-GREIS-2017",
+    "SRC-HYMH004-HOCHRADNER-EXPERTISE"
+   ],
+   "notes": [
+    "Read in the Society's page \"Texte & Noten\", section \"Fassung - Autograph VII\", on 2026-12-28: the transcription is set line by line and the readings are unambiguous in the text; the page image (autograph.jpg) was not inspected, so this is a reading of the Society's transcription, not of the sheet.",
+    "The same page gives Autograph VII as \"Kirchenlied / auf die / heilige Christnacht\", D major, 6/8, for soprano and alto with \"stiller Orgelbegleitung\", six stanzas, Salzburg Museum — which matches CLM-HYMH004-SN-02 and is the second independent statement of it.",
+    "That the post prints \"hochheilige Paar\" is the parallel CRIT-004 lane's reading of the post (PR #705, § 4.12 п.1); I did not re-read the post for this record.",
+    "Practical consequence for the channel: the German quotation must either follow the autograph (\"heilige\", \"Knab\", \"lockigten\") with the source named, or follow the printed form with the edition named. Mixing them in one stanza is the error to avoid."
    ],
    "holds": [
     "PUBLICATION_HOLD"
