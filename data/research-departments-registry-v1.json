@@ -104,8 +104,8 @@
       "kind": "department",
       "status": "active",
       "subject": "russian-baptists",
-      "purpose": "Архив русского баптизма: первоисточники, снимки, книги.",
-      "purposeSource": "RUSSIAN_BAPTISTS_ARCHIVE/README.md"
+      "purpose": "Приобретение, классы источников и доказательные стадии по русскому баптизму; публикационная готовность не заявляется.",
+      "purposeSource": "RUSSIAN_BAPTISTS_ARCHIVE/00_CURRENT_AUTHORITY_2026-08-02.md"
     },
     {
       "path": "STEVEN_LAWSON_2024_2026",
@@ -232,7 +232,7 @@
       "kind": "infrastructure",
       "status": "active",
       "subject": "source-library",
-      "purpose": "Хранилище источников и разрешение ссылок.",
+      "purpose": "Единая точка входа в межпроектную библиотеку источников, книг, изображений, рукописей и правовых решений.",
       "purposeSource": "SOURCE_LIBRARY/README.md"
     },
     {
@@ -248,8 +248,8 @@
       "kind": "infrastructure",
       "status": "active",
       "subject": "docs",
-      "purpose": "Дерево исследовательских документов; внутри — ланы (в т.ч. atonement), часть которых перекрывается отделами.",
-      "purposeSource": "docs/research/atonement/README.md"
+      "purpose": "Общее дерево исследовательских документов: ланы, шаблоны, протокол самоплана; часть ланов перекрывается отделами.",
+      "purposeSource": "docs/research/SELF_PLAN_PROTOCOL.md"
     },
     {
       "path": "history",
