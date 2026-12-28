@@ -45,8 +45,9 @@
   двумя полосами под разными ID, считается один раз (`alias` → `canonical`), запись-alias остаётся
   ради уже написанных на неё тезисов, её `holds` переносятся в `holds_carried`. Проверяется
   `scripts/validate_project_registry.py`, считается и печатается `scripts/audit_registry_consistency.py`.
-- **`handoff/main-integration/`** — порядок слияния полос, ожидаемые числа реестров на каждом шаге,
-  карта «кто за какой класс утверждений отвечает» и журнал расхождений между полосами.
+- **`RESEARCH/MERGE_ORDER_HYMNS_DEPARTMENT.md`** — канонический порядок сведения полос и ожидаемые
+  числа реестров на каждом шаге; **`handoff/main-integration/`** — дополнение: карта «кто за какой
+  класс утверждений отвечает», сверка источников между полосами и журнал расхождений.
 
 Проверочный порядок прежний: `validate_project_registry.py` → `render_hold_ledger.py` →
 `audit_registry_consistency.py`.
