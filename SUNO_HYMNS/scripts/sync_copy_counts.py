@@ -28,6 +28,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from check_copy_lengths import description, pinned, telegram_visible  # noqa: E402
 
+OTHER_CARD = re.compile(r"PHOS-\d{3}|PHOS-00\d")
+
 DOCS = [
     "SUNO_HYMNS/README.md",
     "SUNO_HYMNS/HANDOFF_FOR_NEXT_AGENT.md",
@@ -64,15 +66,15 @@ def main() -> int:
 
     # (regex, value) — applied to every document below
     rules = [
-        (re.compile(r"(?<=до лимита 5000 остаётся )\d+"), str(5000 - desc)),
-        (re.compile(r"(?<=\[x\] )\d+(?=\s*знак)"), str(desc)),
-        (re.compile(r"\d+(?=-character description)"), str(desc)),
-        (re.compile(r"(?<=\()\d+(?= characters, \d+ bold)"), str(desc)),
-        (re.compile(r"(?<=description )\d+(?= characters)"), str(desc)),
-        (re.compile(r"(?<=описание )\d+(?=\s*знак)"), str(desc)),
+        (re.compile(r"(?<=до лимита 5000 остаётся )\d+"), lambda m: str(5000 - desc)),
+        (re.compile(r"(?<=\[x\] )\d+(?=\s*знак)"), lambda m: str(desc)),
+        (re.compile(r"\d+(?=-character description)"), lambda m: str(desc)),
+        (re.compile(r"(?<=\()\d+(?= characters, \d+ bold)"), lambda m: str(desc)),
+        (re.compile(r"(?<=description )\d+(?= characters)"), lambda m: str(desc)),
+        (re.compile(r"(?<=описание )\d+(?=\s*знак)"), lambda m: str(desc)),
     ]
     pair_rules = [
-        (re.compile(r"\d+\s*знак\w*(?=,\s*до лимита 5000)"), f"{desc} {ru_znakov(desc)}"),
+        (re.compile(r"\d+\s*знак\w*(?=,\s*до лимита 5000)"), lambda m: f"{desc} {ru_znakov(desc)}"),
         (re.compile(r"(\*\*Закреп 1\*\*[^\n]{0,40}?)\d+(\s*знак)"), rf"\g<1>{pins[0]}\g<2>"),
         (re.compile(r"(\*\*Закреп 2\*\*[^\n]{0,40}?)\d+(\s*знак)"), rf"\g<1>{pins[1]}\g<2>"),
     ]
@@ -83,16 +85,22 @@ def main() -> int:
         if not path.exists():
             continue
         text = original = path.read_text(encoding="utf-8")
-        text = rules[0][0].sub(str(5000 - desc), text)
-        text = rules[1][0].sub(str(desc), text)
-        text = rules[2][0].sub(str(desc), text)
-        text = rules[3][0].sub(str(desc), text)
-        text = rules[4][0].sub(str(desc), text)
-        text = rules[5][0].sub(str(desc), text)
-        for pattern, replacement in pair_rules:
-            text = pattern.sub(replacement, text)
-        # Telegram: «Длина: **1477** видимых знаков»
-        text = re.sub(r"(Длина: \*\*)\d+(\*\* видимых знаков)", rf"\g<1>{tg}\g<2>", text)
+
+        def rewrite_line(line: str) -> str:
+            # These files also record the lengths of OTHER cards (PHOS-001: a 4417-character
+            # description, pins of 1108 and 1376). The rules below are written for the
+            # DUTCH-005 copy, so a line that talks about another card must be left alone —
+            # otherwise a run silently rewrites PHOS-001's figures to DUTCH-005's.
+            if OTHER_CARD.search(line):
+                return line
+            for pattern, replacement in rules:
+                line = pattern.sub(replacement, line)
+            for pattern, replacement in pair_rules:
+                line = pattern.sub(replacement, line)
+            # Telegram: «Длина: **1477** видимых знаков»
+            return re.sub(r"(Длина: \*\*)\d+(\*\* видимых знаков)", rf"\g<1>{tg}\g<2>", line)
+
+        text = "\n".join(rewrite_line(line) for line in original.split("\n"))
         if text != original:
             changed.append(name)
             if not args.check:

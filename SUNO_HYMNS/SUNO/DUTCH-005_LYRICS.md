@@ -6,7 +6,7 @@
 **Revision:** `DUTCH-005-RU v0.10` — replaces v0.9 (one line, stanza 3.2), which replaced v0.8. **Rhymed** (standard B), with a native-speaker pass on syntax applied over it, and stanza 1's fourth «прах» removed on the owner's decision.
 **Status:** working draft, **not approved**. The **title** is approved («Хвала Славе», 2026-10-25); the wording is not.
 
-This file holds the **clean lyric only**: no tags, no prompts, no stress marks. Performable version: [`DUTCH-005_LYRICS_SUNO.md`](DUTCH-005_LYRICS_SUNO.md). Rhyme analysis: [`../RESEARCH/RHYME_PLAN_DUTCH-005.md`](../RESEARCH/RHYME_PLAN_DUTCH-005.md). Gloss and deviations: [`DUTCH-005_PRODUCTION_PACKAGE.md`](DUTCH-005_PRODUCTION_PACKAGE.md) §3, §5.
+This file holds the **clean lyric only**: no tags, no prompts, no stress marks. Performable version: [`DUTCH-005_LYRICS_SUNO.md`](DUTCH-005_LYRICS_SUNO.md). Rhyme analysis: [`../RESEARCH/RHYME_PLAN_DUTCH-005.md`](../../HYMNS_RESEARCH/RESEARCH/RHYME_PLAN_DUTCH-005.md). Gloss and deviations: [`DUTCH-005_PRODUCTION_PACKAGE.md`](DUTCH-005_PRODUCTION_PACKAGE.md) §3, §5.
 
 An **adaptation**, not a translation. Ten stanzas in source order; the threefold call and the tripled word are the source's own; **no line, refrain or repetition has been added**.
 
@@ -142,9 +142,9 @@ One line, and it is a correction rather than a preference. Stanza 3 read «По�
 |---|---|---|---|
 | 3.2 | *После земных невзгод* | *Та, что за смертью придёт* | `Na dit leven` is "after this life", not "after hardships"; `crijgelijck` is "obtainable", which the future tense carries. Seven syllables, as in the Dutch line, and the rhyme with line 4 («вперёд») is preserved |
 
-**Why this variant.** Three were counted; the record is in [`../RESEARCH/DUTCH-005_STANZA_3_2_OPTIONS.md`](../RESEARCH/DUTCH-005_STANZA_3_2_OPTIONS.md). This one keeps the Dutch word count, keeps the future orientation of `crijgelijck`, and needs no stress mark, because `ё` in «придёт» fixes the stress for the singer.
+**Why this variant.** Three were counted; the record is in [`../RESEARCH/DUTCH-005_STANZA_3_2_OPTIONS.md`](../../HYMNS_RESEARCH/RESEARCH/DUTCH-005_STANZA_3_2_OPTIONS.md). This one keeps the Dutch word count, keeps the future orientation of `crijgelijck`, and needs no stress mark, because `ё` in «придёт» fixes the stress for the singer.
 
-**The reading is not a conjecture.** `Na dit leven crijgelijck` stands in the 1676 print (pp. 155–158), in the 1727 ninth edition (`krijgelijck`, spelling only) and in the 2005 edition, and the apparatus glosses it at the line. See [`../RESEARCH/COLLATION_DUTCH-005_THREE_WAY.md`](../RESEARCH/COLLATION_DUTCH-005_THREE_WAY.md).
+**The reading is not a conjecture.** `Na dit leven crijgelijck` stands in the 1676 print (pp. 155–158), in the 1727 ninth edition (`krijgelijck`, spelling only) and in the 2005 edition, and the apparatus glosses it at the line. See [`../RESEARCH/COLLATION_DUTCH-005_THREE_WAY.md`](../../HYMNS_RESEARCH/RESEARCH/COLLATION_DUTCH-005_THREE_WAY.md).
 
 **Status of this revision:** applied on the documented reading, and still **not approved** — the owner signs the wording, and this one line is what he is being asked to sign.
 
@@ -291,7 +291,7 @@ The historical title stays in Dutch wherever the source is cited; only the Russi
 
 The 2005 commentary glosses `Na dit leven crijgelijck` as *het heerlijke, eeuwige leven, dat na dit leven te verkrijgen is* — the glorious eternal life **to be obtained after this life**. The Russian line in v0.9 read «После земных невзгод», "after earthly hardships": the Dutch has no hardships there.
 
-It was a **sense** defect, not a stylistic one, and it was deliberately not patched inside a YouTube pass, so that the wording change would be reviewed as wording. v0.10 replaces the line with «Та, что за смертью придёт» — seven syllables, as the Dutch line, and the rhyme with line 4 («вперёд») intact. The three counted options and why this one was taken are in [`../RESEARCH/DUTCH-005_STANZA_3_2_OPTIONS.md`](../RESEARCH/DUTCH-005_STANZA_3_2_OPTIONS.md); the collation that establishes the reading, in [`../RESEARCH/COLLATION_DUTCH-005_THREE_WAY.md`](../RESEARCH/COLLATION_DUTCH-005_THREE_WAY.md).
+It was a **sense** defect, not a stylistic one, and it was deliberately not patched inside a YouTube pass, so that the wording change would be reviewed as wording. v0.10 replaces the line with «Та, что за смертью придёт» — seven syllables, as the Dutch line, and the rhyme with line 4 («вперёд») intact. The three counted options and why this one was taken are in [`../RESEARCH/DUTCH-005_STANZA_3_2_OPTIONS.md`](../../HYMNS_RESEARCH/RESEARCH/DUTCH-005_STANZA_3_2_OPTIONS.md); the collation that establishes the reading, in [`../RESEARCH/COLLATION_DUTCH-005_THREE_WAY.md`](../../HYMNS_RESEARCH/RESEARCH/COLLATION_DUTCH-005_THREE_WAY.md).
 
 **The line is applied, not approved.** The owner signs wording; this is the one line in v0.10 that differs from v0.9.
 

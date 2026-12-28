@@ -6,7 +6,7 @@
 
 В названии «Отрадный» с прописной, как написал владелец; в самом стихе — строчное «отрадный», по обычной орфографии.
 
-Сценический текст с метками и ударениями: [`PHOS-001_LYRICS_SUNO.md`](PHOS-001_LYRICS_SUNO.md) · стили: [`PHOS-001_STYLE.md`](PHOS-001_STYLE.md) · решения перевода: [`../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md`](../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md).
+Сценический текст с метками и ударениями: [`PHOS-001_LYRICS_SUNO.md`](PHOS-001_LYRICS_SUNO.md) · стили: [`PHOS-001_STYLE.md`](PHOS-001_STYLE.md) · решения перевода: [`../RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md`](../../HYMNS_RESEARCH/RESEARCH/DOSSIER_PHOS-001_TRANSLATION_DECISIONS.md).
 
 **Объявленная форма:** `SINGABLE_RUSSIAN_VERSE_TRANSLATION_OF_A_PUBLIC_DOMAIN_GREEK_HYMN`. Шесть строк в шесть строк, в порядке оригинала, слово в слово там, где русский это позволяет. Без припева, без повторённых строк, без добавленных строк. Без рифмы — потому что её нет в оригинале: проверка окончаний и слогов записана в досье § 3.
 
@@ -36,7 +36,7 @@
 Υἱὲ Θεοῦ, ζωὴν ὁ διδούς· διὸ ὁ κόσμος σὲ δοξάζει.
 ```
 
-Транскрипция прочитана по CPDL; сверка с печатным Часословом или критическим изданием ещё не сделана — `LOCATOR_HOLD`. Источники: [`../RESEARCH/DOSSIER_PHOS-001_PHOS_HILARON.md`](../RESEARCH/DOSSIER_PHOS-001_PHOS_HILARON.md) § 5 и § 8.
+Транскрипция прочитана по CPDL; сверка с печатным Часословом или критическим изданием ещё не сделана — `LOCATOR_HOLD`. Источники: [`../RESEARCH/DOSSIER_PHOS-001_PHOS_HILARON.md`](../../HYMNS_RESEARCH/RESEARCH/DOSSIER_PHOS-001_PHOS_HILARON.md) § 5 и § 8.
 
 ## 3. Подстрочник
 

@@ -43,7 +43,7 @@
 ## 3. Порядок работы
 
 1. Текст гимна — `DUTCH-005_LYRICS.md` (ревизия) и `DUTCH-005_LYRICS_SUNO.md` (с тегами). Правки только по указанию владельца, с записью в changelog.
-2. Факты для копии — из `RESEARCH/CLAIM_LEDGER.md` и досье. Каждое утверждение в описании имеет названный источник; сниппет поисковой выдачи источником не считается.
+2. Факты для копии — из `HYMNS_RESEARCH/RESEARCH/CLAIM_LEDGER.md` и досье. Каждое утверждение в описании имеет названный источник; сниппет поисковой выдачи источником не считается.
 3. Копия — в три файла выше, по одному на площадку.
 4. Прогнать гейты (ниже). Падение гейта — не повод удалять разметку, а повод поставить знак внутрь обёртки.
 5. Отдать владельцу **код-блоком**, не цитатой.
@@ -58,7 +58,7 @@
 python SUNO_HYMNS/scripts/check_youtube_markup.py <файл>        # разметка описания/закрепа
 python SUNO_HYMNS/scripts/check_copy_lengths.py                 # заявленные длины против файлов
 python SUNO_HYMNS/scripts/check_revision_consistency.py         # проза против файлов
-python SUNO_HYMNS/scripts/validate_project_registry.py          # реестры и перекрёстные ссылки
+python HYMNS_RESEARCH/scripts/validate_project_registry.py          # реестры и перекрёстные ссылки
 python SUNO_HYMNS/scripts/check_ru_lyric.py SUNO_HYMNS/SUNO/*LYRICS*.md
 ```
 
