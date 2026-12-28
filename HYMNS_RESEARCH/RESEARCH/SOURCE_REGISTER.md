@@ -3068,3 +3068,8 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - `Psalteriolum cantionum catholicarum` в перечне отсутствует; последний поздний сборник — Walraff, «Cantus hymnorum sacrorum» (Кёльн, 1806), названный полезным для гимнов «post Lutheri aetatem».
 - Следствие: перепечатка Псалтериолума Даниэлем не документирована. `RIGHTS_HOLD` (перепечатка скана) остаётся, `LOCATOR_HOLD` по с. XXIV — на сверку печатного разворота.
 
+## PHOS-009: *Mediaeval Hymns and Sequences* (1851) — прочитано введение и «Notice» (2026-12-28)
+
+- `SRC-PHOS-VE-NEALE-1851`: `supports` дополнены тремя местами — заявление «entirely from the mediaeval period», благодарность Тренчу в «Notice», звёздочка «не появлялось в английском переводе ранее» в оглавлении.
+- Установлено: **Даниэль у Неэла не назван**; латинский источник перевода не указан.
+
