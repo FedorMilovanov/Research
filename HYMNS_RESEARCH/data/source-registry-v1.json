@@ -6514,6 +6514,27 @@
     "Read through the full-text index only; this copy's OCR is rough (\"HARK\" comes out as \"FAKE !\", \"Born\" as \"Zorn\", and \"no more may die\" is spaced as \"may d ie\"), so the quotations are restored from the visible letters",
     "The heading change is the one place in the whole ladder where the paratext differs from 1753; the words of the hymn itself do not"
    ]
+  },
+  {
+   "id": "SRC-PHOS-VE-DANIEL-1841-PROLEGOMENA",
+   "title": "Hermann Adalbert Daniel, *Thesaurus hymnologicus*, t. I (Leipzig, 1841), Prolegomena: перечень рукописей, бревиариев, миссалов и «subsidia litteraria»",
+   "url": "https://archive.org/details/thesaurushymnol00vormgoog",
+   "type": "Предисловие-обзор источников к тому I (и, по указанию самого Даниэля, ко всему изданию): с. VII–XXIV",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "с. VII (предисловие к т. II): «Reliqui libri qui mihi ad manum erant, uno excepto, commemorati sunt in Prolegomenis Tomo primo praemissis» — перечень использованных книг находится в пролегоменах тома I",
+    "Перечень «Subsidia litteraria quae hymnos collectos et explicatos continent» (с. XIX–XXIV), номера I–XVII, заканчивается «Lateinische Anthologie» Керлайна (Франкфурт, 1840)",
+    "Последний из поздних сборников в списке — Walraff, «Cantus hymnorum sacrorum» (Кёльн, 1806), о котором Даниэль прямо говорит, что он полезен «iis, qui in hymnis, quos post Lutheri aetatem protulit ecclesia, cognoscendis studia posuerunt» — то есть именно для гимнов после Реформации",
+    "«Psalteriolum cantionum catholicarum» в перечне отсутствует: ни в разделе бревиариев и миссалов, ни в «subsidia litteraria»"
+   ],
+   "limits": "Читался OCR-слой (интернет-архив, скан Google). Просмотрены разделы о рукописях, печатных миссалах и «subsidia litteraria» (с. VII–XXIV, номера I–XVII); список мог продолжаться в невидимой части разворота, поэтому вывод «Псалтериолума в перечне нет» держится на прочитанном тексте, а не на полнотекстовом поиске по тому."
   }
  ]
 }
