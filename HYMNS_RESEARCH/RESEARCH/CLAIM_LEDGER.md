@@ -2973,3 +2973,18 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Next check:** Найти легенду дат в других томах *Cantiones sacrae* / *Cäcilia* (год в скобках после заголовка) и проверить полный комплект *Cäcilia* 1874 в другой библиотеке.
 **Limits:** Предисловия и легенды к датам в книге нет; «1625» остаётся необъяснённым. Права на перепечатку нотной страницы не проверялись.
 **HOLDs:** ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+## PHOS-009: «Hymnal Noted» — текст прочитан, даты нет (2026-12-28)
+
+### CLM-PHOS-VE-HN-DATES — «Hymnal Noted»: текст прочитан, даты частей — нет; титул противоречит себе
+
+**Claim:** Текст гимна в *Hymnal Noted* прочитан полностью (с. 131, № 65, он же № 30): пять строф и припев «Rejoice! Rejoice! Emmanuel / Shall be born for thee, O Israel!», подзаголовок «Advent. From a French Missal in the National Library, Lisbon». Даты частей этим экземпляром **не устанавливаются**: титульный лист читается «HYMNAL NOTED, PARTS I. & II., … NOVELLO, EWER AND CO., … 1851», но фирменное имя «Novello, Ewer and Co.» появилось позже 1851 г., то есть титул — позднейший cancellans, сохранивший (или подменивший) старую дату. Поэтому раздельные «слова 1855 / напевы 1856» остаются каталожными и в работе не подтверждены.
+
+**Review state:** REPORTED_NOT_INDEPENDENTLY_VERIFIED · **Sources:** SRC-PHOS-VE-HN-SCAN, SRC-PHOS-VE-HYMNAL-NOTED-P2, SRC-PHOS-VE-NEALE-1851 · **Level:** series
+**Notes:** Проверено 2026-12-28 по OCR-слою интернет-архива (bub_gb_2E3Dya5ON5oC): титульный лист и с. 131 прочитаны отдельно.
+**Notes:** Практический вывод: припев «Shall be born» в английской традиции стоит раньше 1861 г. и, судя по тексту, идёт за Даниэлем 1844 (nascetur), а не за Неэлом 1851 (Is born). Значит уже внутри англиканской рецепции 1850-х годов произошла смена времени.
+**Notes:** Слов «God's own Israel» в прочитанных строках нет: припев — «for thee, O Israel».
+**Evidence gap:** Нет экземпляра *Hymnal Noted* Part II с собственным титульным листом 1855 (и издания с напевами 1856).
+**Next check:** Найти в каталогах библиотек (Bodleian, BL, Cambridge) описание Part II с датой и, если есть, оцифрованный титул; проверить дату основания фирменного имени «Novello, Ewer and Co.» по справочнику.
+**Limits:** Титул противоречив; изображения страниц не сверялись, читался OCR. Раздельные даты частей требуют экземпляра с собственным титулом части II.
+**HOLDs:** ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
