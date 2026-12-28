@@ -46,7 +46,7 @@
 |---|---|---|---|
 | 1 | *Gaude, gaude! Emmanuel **est natus** pro te, Israel* | родился (совершённое) | *Triplex Horologium* 1693, с. 244 — **прочитано (OCR)**; воспроизведение 1710 г. у Феннера |
 | 2 | *Gaude, gaude! **Nascetur** pro te, Israel* | родится (будущее) | Даниэль 1844, Appendix III — **прочитано** |
-| 3 | «Rejoice! **Is born** for thee, O Israel» → «**Shall be born**» → «**shall come** to thee» | от совершённого к будущему, затем к приходу | Неэл 1851 (**прочитано**), *Hymnal Noted* 1855, *Hymns A&M* 1861 (**прочитано**) |
+| 3 | «Rejoice! **Is born** for thee, O Israel» → «**Shall be born**» → «**shall come** to thee» | от совершённого к будущему, затем к приходу | Неэл 1851 (**прочитано**); *Hymnal Noted*, с. 131 — «**Shall be born**» (**прочитано 2026-12-28**; титул этого экземпляра дат не даёт); *Hymns A&M* 1861 (**прочитано**) |
 | 3б | «Frohlock, **es wird** Emmanuel / Für dich **geboren**, Israel!» | будущее, но ещё «рождение», не «приход» | *Die Hymnen der katholischen Kirche* (Майнц: Kupferberg, 1868), с. 395 (**прочитано 2026-12-28**) |
 | 4 | «Ликуй, ликуй, Эммануил, / **Придёт** тебя, Израиль, спасти» | придёт спасать — без рождения | RBC Music № 31471 / атрибуция Ясько (**прочитано**) |
 
