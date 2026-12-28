@@ -6480,6 +6480,31 @@
     "No inference is made about Christmas use, ANTIOCH, or the later pairing from this OCR alone."
    ],
    "nextCheck": "Acquire and visually inspect the 1719 title page and printed p. 253/leafNum 289 (or the exact Hymnology Fig. 1 facsimile), verify the heading and four stanzas, then collate the page; keep the LOCATOR_HOLD until that inspection is recorded."
+  },
+  {
+   "id": "CLM-PHOS-VE-MOHR-SEVEN-STANZAS",
+   "topic": "Семь строф Мора прочитаны постранично: порядок антифонов, припев «Mox veniet», загадочное «1625»",
+   "claim": "В *Cantiones sacrae* (Regensburg: Pustet, 1878), гимн № 36 «Veni, o Sapientia», с. 82–83, семистрофный латинский текст читается целиком: строфы 1–4 на с. 82 — Sapientia, Adonai, Jesse virgula, Clavis Davidica; строфы 5–7 на с. 83 — Oriens, Rex gentium, Emmanuel. Порядок антифонный (от Sapientia к Emmanuel), припев в нотации — «Gaude, gaude, o Israel! Mox vé-niet Emmánuël» с репризами 1–4 и 2–4. Над заголовком стоит «1625»: это не дата Мора (1834–1892) и не год издания книги, и в самом издании не объяснено; читать его как датировку гимна или как дату Мора нельзя — это открытый вопрос о источнике напева или текста.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "level": "series",
+   "projectLevel": false,
+   "sourceIds": [
+    "SRC-PHOS-VE-MOHR-1878-MDZ",
+    "SRC-PHOS-VE-MOHR-1878-SCAN",
+    "SRC-PHOS-VE-HYMNEN-1868",
+    "SRC-PHOS-VE-MOHR",
+    "SRC-PHOS-VE-CAECILIA-1874-MDZ"
+   ],
+   "notes": [
+    "Два независимых скана одной книги дают одну и ту же картину: интернет-архив (текст) и MDZ `bsb11374120` (нотация с построчным OCR).",
+    "Строфа Rex gentium: «Veni, veni, Rex géntium, Veni, Redémptor hóminum, Ut salves tuos fámulos Peccáti sibi conscios!» — в пятистрофной форме 1693 г. её нет.",
+    "Немецкий сборник 1868 г. уже печатает припев в будущем времени, но без адреса источника — то есть немецкая рецепция шла впереди латинской редакции Мора.",
+    "«1625» требует проверки по предисловию или по каталогу немецких католических песенников; без этого числа в датировке гимна нет.",
+    "Первое появление двух строф приписано *Cäcilia* 1874 (Феннер); том 13.1874 в MDZ (`bsb11179857`) оцифрован частично — 122 скана, ни «Emmanuel», ни «Sapientia» в нём нет, поэтому дата 1874 остаётся B1."
+   ],
+   "limits": "Предисловия и легенды к датам в книге нет; «1625» остаётся необъяснённым. Права на перепечатку нотной страницы не проверялись.",
+   "evidenceGap": "Смысл «1625» над заголовком не установлен; *Cäcilia* 1874 (первое появление двух строф) в оцифрованном виде недоступна — том 13.1874 оцифрован частично.",
+   "nextCheck": "Найти легенду дат в других томах *Cantiones sacrae* / *Cäcilia* (год в скобках после заголовка) и проверить полный комплект *Cäcilia* 1874 в другой библиотеке."
   }
  ]
 }

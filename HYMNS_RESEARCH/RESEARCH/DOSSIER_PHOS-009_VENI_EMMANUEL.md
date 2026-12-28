@@ -337,6 +337,23 @@ Internet Archive `CantionesSacrae`), и титул читается:
 «Entered … in the year 1874, by Erwin Steinback, of the firm of Fr. Pustet» — след связи
 с изданием 1874 г., но не доказательство первенства *Cäcilia*.
 
+**Второй скан тех же страниц — 2026-12-28, MDZ.** Тот же сборник оцифрован Баварской библиотекой
+(`bsb11374120`, шифр Liturg. 864 s#Beibd.1, 442 скана) с постраничным OCR. Гимн — **№ 36**, сканы
+92–93 (печатные с. 82–83, номера в серии `[288.]`–`[289.]`), и он даёт то, чего не было видно
+в тексте интернет-архива:
+
+- на с. 82: строфы 1–4 — Sapientia («Quae hic dispónis ómnia, Viam prudéntiae…»), Adonai, Jesse virgula, Clavis Davidica;
+- на с. 83: строфы 5–7 — Oriens, Rex gentium («Ut salves tuos fámulos Peccáti sibi conscios!»), Emmanuel;
+- припев в нотации: «Gaude, gaude, o Israel! **Mox vé-niet Emmánuël**», с репризами 1–4 и 2–4;
+- над заголовком стоит «**1625**» — и это **не дата Мора**: он умер в 1892, книга 1878 г.
+
+Что такое «1625», из страницы не видно: в певческих сборниках число после заголовка обычно
+обозначает источник напева или текста, а не год издания. Предисловия в книге нет — она начинается
+сразу с нот. Пока это **открытый вопрос, а не датировка гимна**: если бы у Мора был печатный
+источник 1625 г. с семью строфами, он стоял бы раньше 1693 г., но следов такого издания нет,
+а Псалтериолум начинается с 1633 г. Вопрос записан, чтобы следующий агент не прочитал «1625»
+ни как дату Мора, ни как дату гимна (`CLM-PHOS-VE-MOHR-SEVEN-STANZAS`).
+
 **Припев — закрыто сканом.** В гимне № 36 припев напечатан так:
 
 > «Gaude, gaude, o Israel! **Mox veniet** Emmanuel».
@@ -810,8 +827,8 @@ himself, using fragments of plainsong») — тоже не доказано, н�
 | 1851 | Неэл, *Mediaeval Hymns and Sequences*, с. 119: «Is born for thee» | **скан прочитан** |
 | 1855 / 1856 | *Hymnal Noted*, ч. II: гимн № 65 (или 30), с. 131, «ransom», «Shall be born», подпись «From a French Missal in the National Library, Lisbon» | **скан прочитан 2026-12-27**; даты — по каталогам |
 | 1861 | *Hymns Ancient & Modern*, гимн 36: «O come, O come», «shall come to thee» | **скан прочитан** |
-| 1874 | Мор, *Cäcilia*: строфы Sapientia и Rex | B1 |
-| 1878 | Мор, *Cantiones Sacrae* (Pustet, Ratisbon–NY–Cincinnati), гимн № 36 «Veni, o Sapientia», с. 82–83: семь строф в порядке антифонов, припев «Gaude, gaude, o Israel! Mox veniet Emmanuel» | **скан прочитан 2026-12-27** |
+| 1874 | Мор, *Cäcilia*: строфы Sapientia и Rex | B1 — **проверено 2026-12-28**: том *Cäcilia* 13.1874 оцифрован (MDZ `bsb11179857`), но в нём 122 скана, и ни «Emmanuel», ни «Sapientia» не находятся; гимн в оцифрованную часть не попал (`SRC-PHOS-VE-CAECILIA-1874-MDZ`) |
+| 1878 | Мор, *Cantiones Sacrae* (Pustet, Ratisbon–NY–Cincinnati), гимн № 36 «Veni, o Sapientia», с. 82–83: семь строф в порядке антифонов, припев «Gaude, gaude, o Israel! Mox veniet Emmanuel» | **два скана: интернет-архив 2026-12-27 и MDZ `bsb11374120` 2026-12-28** (второй даёт построчное чтение строф 5–7 и «1625» над заголовком) |
 | 1901 | Хилтон проверил лиссабонские миссалы: напева в них нет | B1 в цитате |
 | 1906 | Лейси, *The English Hymnal*: пять строф | B1 |
 | 1916 | Коффин, *Hymns of the Kingdom of God*, № 37 «Veni Emmanuel»: три строфы (Неэл + две Коффина); напев подписан «Ancient Plain Song, 13th Century» | **скан прочитан 2026-12-27** |
@@ -828,8 +845,8 @@ himself, using fragments of plainsong») — тоже не доказано, н�
 
 - `RIGHTS_HOLD` на всех сканах Internet Archive и Галлики: PD-статус изданий 1851/1861
   несомненен, права на конкретный скан/текстовый слой в работе не проверялись.
-- `ARCHIVE_HOLD`: *Psalteriolum* 1710; *Cäcilia* 1874;
-  *Cantiones Sacrae* 1878; *Hymnal Noted*, ч. II (1855/1856); *Hymns of the Kingdom of God*
+- `ARCHIVE_HOLD`: *Psalteriolum* 1710; *Cäcilia* 1874 (том оцифрован частично — 122 скана,
+  гимна в нём нет); *Hymnal Noted*, ч. II (1855/1856); *Hymns of the Kingdom of God*
   (1916); *Westminster Hymnal* (1939); Даниэль 1844; Berry 1966; Fenner, *The Hymn* 65/1 (2014);
   Rainbow, *Musical Times* 100/1401 (1959); каталог BnF Latin 10581 **прочитан**, нотация — нет.
 - `LOCATOR_HOLD`: фолиация BnF Latin 17436 (л. 36) — по B1; № гимна в *Westminster Hymnal*
