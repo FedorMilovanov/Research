@@ -5595,6 +5595,27 @@
     "PUBLICATION_HOLD"
    ],
    "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-SN-08",
+   "topic": "Silent Night: stanza 1 in the autograph versus the printed form",
+   "claim": "The Society's transcription of Gruber's Autograph VII gives stanza 1 as \"Nur das traute heilige Paar. / Holder Knab im lockigten Haar\" — the adjective is \"heilige\", the noun is \"Knab\" and the adjective of hair is \"lockigten\". The wording now commonly printed and quoted in the channel post (\"hochheilige Paar\", \"Knabe\", \"lockigen\") is therefore not the autograph's text: it belongs to a later, editorial or printed transmission, and the layer must be named rather than silently substituted. The Greis broadsheet of c.1827-1832 has yet a third form of the hair adjective (\"lockichten\"), and Friese prints \"lockigen\".",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HYMH004-STILLENACHT-TEXTMUSIK",
+    "SRC-HYMH004-STILLENACHT-GREIS-2017",
+    "SRC-HYMH004-HOCHRADNER-EXPERTISE"
+   ],
+   "notes": [
+    "Read in the Society's page \"Texte & Noten\", section \"Fassung - Autograph VII\", on 2026-12-28: the transcription is set line by line and the readings are unambiguous in the text; the page image (autograph.jpg) was not inspected, so this is a reading of the Society's transcription, not of the sheet.",
+    "The same page gives Autograph VII as \"Kirchenlied / auf die / heilige Christnacht\", D major, 6/8, for soprano and alto with \"stiller Orgelbegleitung\", six stanzas, Salzburg Museum — which matches CLM-HYMH004-SN-02 and is the second independent statement of it.",
+    "That the post prints \"hochheilige Paar\" is the parallel CRIT-004 lane's reading of the post (PR #705, § 4.12 п.1); I did not re-read the post for this record.",
+    "Practical consequence for the channel: the German quotation must either follow the autograph (\"heilige\", \"Knab\", \"lockigten\") with the source named, or follow the printed form with the edition named. Mixing them in one stanza is the error to avoid."
+   ],
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "projectLevel": true
   }
  ]
 }
