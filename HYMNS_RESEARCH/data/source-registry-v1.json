@@ -6468,6 +6468,52 @@
     "A posthumous edition (Whitefield died in 1770), so its agreement shows the text was kept by whoever continued the collection, not that Whitefield himself re-approved it",
     "Read through the full-text index only; the page images were not examined"
    ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1795",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1795) - archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1795, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1795",
+   "type": "Primary print, a posthumous edition of the same collection (Whitefield died in 1770)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 41 carries \"HYMN XXXI. The Same. ARK! the Herald-angels ſing, / Glory to the new-born king; / Peace on earth, and mercy mild\"",
+    "Leaf 42 carries \"[2]5 Mild he lays his glory by, / Born, that men no more may die; / Born to raiſe the ſons of earth, / Born to give them ſecond birth\"",
+    "The word \"welkin\" returns no match anywhere in the volume"
+   ],
+   "limits": [
+    "Read through the full-text index only; the page images were not examined",
+    "The second-stanza couplet (\"Nature rise and worship him\") was not tested in this copy"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1800",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1800) - archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1800, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1800",
+   "type": "Primary print, a posthumous edition of the same collection (Whitefield died in 1770)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 47 carries a heading that is no longer \"The Same\" but \"XXXI. Names of the holy Child\", followed by the unchanged words \"[H]ark! the herald-angels ſing, / Glory to the new-born King; / Peace on earth, and mercy mild, / God and ſinners reconcil'd\"",
+    "Leaf 48 carries \"Mild he lays his glory by, / [B]orn that men no more may die; / Born to raiſe the ſons of earth, / [B]orn to give them ſecond birth\"",
+    "The word \"welkin\" returns no match anywhere in the volume"
+   ],
+   "limits": [
+    "Read through the full-text index only; this copy's OCR is rough (\"HARK\" comes out as \"FAKE !\", \"Born\" as \"Zorn\", and \"no more may die\" is spaced as \"may d ie\"), so the quotations are restored from the visible letters",
+    "The heading change is the one place in the whole ladder where the paratext differs from 1753; the words of the hymn itself do not"
+   ]
   }
  ]
 }

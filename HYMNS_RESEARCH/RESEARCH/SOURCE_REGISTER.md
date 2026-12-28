@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 ## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
 
-Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 34 записи несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
+Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 36 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
 
 | SRC | Что это | Класс | Доступ | Локатор | Права |
 |---|---|---|---|---|---|
@@ -1868,6 +1868,8 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 | SRC-HYMH004-WHITEFIELD-1761 | то же (1761), `…_whitefield-george_1761`: лист 33 — «The ſame. … the Herald-Angels …», лист 34 — «Mild he lays his Glory by»; «welkin» — 0 | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-WHITEFIELD-1775 | то же (1775), `…_whitefield-george_1775`: лист 35 — «HYMN XXXI. The Same. … Glory to the new-born King» и «Nature riſe and worſhip him»; лист 36 — «Mild he lays his Glory by»; «welkin» — 0 | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-WHITEFIELD-1785 | то же (1785, посмертное), `…_whitefield-george_1785`: лист 35 — «HYMN XXXI. The Same. … Peace on Earth, and Mercy mild, / God and Sinners reconciled» и «Nature riſe and worſhip him, / Who was born at Bethlehem»; лист 36 — «Mild he lays his Glory by»; «welkin» — 0 | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1795 | то же (1795, посмертное), `…_whitefield-george_1795`: лист 41 — «HYMN XXXI. The Same. … Peace on earth, and mercy mild», лист 42 — «Mild he lays his glory by…»; «welkin» — 0 | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1800 | то же (1800, посмертное), `…_whitefield-george_1800`: лист 47 — **заголовок иной: «XXXI. Names of the holy Child»** при тех же словах «… Glory to the new-born King…», лист 48 — «Mild he lays his glory by»; «welkin» — 0; OCR шумный («HARK» → «FAKE !») | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-WHITEFIELD-1753B | Уайтфилд, *A Collection of Hymns for Social Worship* (Strahan, 1753) — **вторая копия** того же издания (`bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1753`, 157 изображений, машинный указатель страниц, confidence 39): гимн начинается на листе 35 («ARK \| the Herald Angels ſing»), строфа 7 «Fix in us thy heav'nly Home» — на листе 36 ⇒ с. 24–25; соседи по оглавлению — с. 23 и 25 | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-BEATTIE-CAROLS | каталог Бити, item 01 (Уайтфилд 1753) | C | частично | грубый | RIGHTS_UNKNOWN |
 | SRC-HYMH004-SALZBURGERLAND-VERBREITUNG | SalzburgerLand, «Verbreitung» — только ссылка | C | ссылка | нет | RIGHTS_UNKNOWN |
