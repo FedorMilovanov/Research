@@ -3060,3 +3060,16 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - HOLDs: RIGHTS_HOLD
 - Supports: Luke 2:13: αἰνοῦντες (praising, not singing); Luke 2:14: εὐδοκίας (genitive, critical text)
 - Limits / caveats: Only Luke 2:13-14 read; full NT not inspected
+
+## PHOS-009: пролегомены Даниэля (т. I, 1841) — Псалтериолума в его источниках нет (2026-12-28)
+
+- Новый источник `SRC-PHOS-VE-DANIEL-1841-PROLEGOMENA` (интернет-архив `thesaurushymnol00vormgoog`, с. VII–XXIV): перечень рукописей, печатных миссалов и «subsidia litteraria» (номера I–XVII, последний — Kehrein 1840).
+- Сам Даниэль в предисловии к т. II отсылает за списком книг именно туда: «Reliqui libri qui mihi ad manum erant, uno excepto, commemorati sunt in Prolegomenis Tomo primo praemissis».
+- `Psalteriolum cantionum catholicarum` в перечне отсутствует; последний поздний сборник — Walraff, «Cantus hymnorum sacrorum» (Кёльн, 1806), названный полезным для гимнов «post Lutheri aetatem».
+- Следствие: перепечатка Псалтериолума Даниэлем не документирована. `RIGHTS_HOLD` (перепечатка скана) остаётся, `LOCATOR_HOLD` по с. XXIV — на сверку печатного разворота.
+
+## PHOS-009: *Mediaeval Hymns and Sequences* (1851) — прочитано введение и «Notice» (2026-12-28)
+
+- `SRC-PHOS-VE-NEALE-1851`: `supports` дополнены тремя местами — заявление «entirely from the mediaeval period», благодарность Тренчу в «Notice», звёздочка «не появлялось в английском переводе ранее» в оглавлении.
+- Установлено: **Даниэль у Неэла не назван**; латинский источник перевода не указан.
+
