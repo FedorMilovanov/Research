@@ -13,6 +13,17 @@
 5. числа источников и претензий, названные в прозе, против факта;
 6. токены со смешанной кириллицей и латиницей — опечатки вроде «Сисebut».
 
+Внешние ссылки. Документы отдела законно ссылаются на источники и тезисы соседних ветвей,
+которых в нашем реестре ещё нет. Такие идентификаторы объявляются в `data/foreign-ids-v1.json`
+(ветка, PR, note) — иначе аудит не отличит осознанную внешнюю ссылку от опечатки в своём ID.
+Заимствовано у PR #705; список не «глушилка»: если объявленный внешний ID появился в реестре,
+аудит напомнит убрать запись.
+
+Числа в прозе. Проверка строгая, но строки, где число привязано к дате, к хешу коммита или к
+пометке «на тот момент», пропускаются: это исторические срезы, а не текущее утверждение
+(именно так в досье остаются законные «185/225 на тот момент»). Порог «разница меньше десяти
+не считается» здесь не применяется — он бы скрыл и настоящую опечатку, и устаревшее число.
+
 Только чтение. Код возврата 1, если найдено хоть что-то.
 """
 
@@ -30,6 +41,7 @@ SRC_JSON = DATA / "source-registry-v1.json"
 CLM_JSON = DATA / "claim-ledger-v1.json"
 SRC_MD = RESEARCH / "SOURCE_REGISTER.md"
 CLM_MD = RESEARCH / "CLAIM_LEDGER.md"
+FOREIGN_JSON = DATA / "foreign-ids-v1.json"
 
 ID_RE = re.compile(r"\b((?:SRC|CLM)-[A-Z0-9-]+)")
 COUNT_RE = re.compile(
@@ -37,10 +49,22 @@ COUNT_RE = re.compile(
 )
 CYR = re.compile(r"[а-яА-ЯёЁ]")
 LAT = re.compile(r"[a-zA-Z]")
+CYR_CHARS = "а-яА-ЯёЁ"
 
 
 def load(path, key):
     return json.loads(path.read_text(encoding="utf-8"))[key]
+
+
+def load_foreign():
+    """Идентификаторы, объявленные внешними (соседние ветви)."""
+    if not FOREIGN_JSON.exists():
+        return {}
+    doc = json.loads(FOREIGN_JSON.read_text(encoding="utf-8"))
+    return {e["id"]: e for e in doc.get("ids", [])}
+
+
+HISTORICAL_RE = re.compile(r"\b(?:19|20)\d\d\b|\b[0-9a-f]{7,40}\b|на тот момент")
 
 
 def main():
@@ -81,12 +105,23 @@ def main():
 
     # 4. ids mentioned in prose but absent from the registries
     known = src_set | set(clm_ids)
+    foreign = load_foreign()
+    used_foreign = set()
     docs = sorted(RESEARCH.glob("*.md")) + sorted(SUNO.glob("*.md"))
     for doc in docs:
         text = doc.read_text(encoding="utf-8")
         for m in ID_RE.findall(text):
-            if m not in known:
-                problems.append(f"{doc.relative_to(ROOT)}: упомянут несуществующий {m}")
+            if m in known:
+                continue
+            if m in foreign:
+                used_foreign.add(m)
+                continue
+            problems.append(f"{doc.relative_to(ROOT)}: упомянут несуществующий {m}")
+
+    for fid in sorted(set(foreign) - used_foreign):
+        notes.append(f"{FOREIGN_JSON.name}: «{fid}» объявлен внешним, но ни один документ на него не ссылается — запись можно снять")
+    for fid in sorted(used_foreign & known):
+        notes.append(f"{FOREIGN_JSON.name}: «{fid}» уже есть в реестре — запись о внешнем ID пора удалить")
 
     # 5. counts stated in prose
     n_src, n_clm = len(sources), len(claims)
@@ -103,7 +138,7 @@ def main():
                     expected = n_clm
                 else:
                     expected = n_src
-                if n != expected:
+                if n != expected and not HISTORICAL_RE.search(line):
                     notes.append(
                         f"{doc.relative_to(ROOT)}:{i}: названо «{num} {word}», "
                         f"в реестрах {expected} — проверить, не устарело ли"
@@ -115,11 +150,13 @@ def main():
         for i, line in enumerate(doc.read_text(encoding="utf-8").splitlines(), 1):
             for tok in line.split():
                 core = tok.strip(".,;:()«»\"'—–-")
-                if CYR.search(core) and LAT.search(core) and len(core) > 2:
+                adj = re.search(f"[{CYR_CHARS}][A-Za-z]|[A-Za-z][{CYR_CHARS}]", core)
+                if adj and len(core) > 2:
                     notes.append(f"{doc.relative_to(ROOT)}:{i}: смешанная запись «{core}»")
 
     print(f"источников: {n_src}   претензий: {n_clm}")
     print(f"документов проверено: {len(docs) + len(scanned)}")
+    print(f"внешних ID (объявленных в {FOREIGN_JSON.name}): {len(foreign)}, использовано: {len(used_foreign)}")
     print()
     if problems:
         print("ПРОБЛЕМЫ:")
