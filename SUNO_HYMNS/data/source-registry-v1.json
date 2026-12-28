@@ -2733,7 +2733,7 @@
    "supports": [
     "**Laudamus te** — латинское «хвалим», а не «поём»: `laudamus` соответствует `αἰνοῦμέν`, а не `Ὑμνοῦμέν`.",
     "**Qui tollis peccata mundi** стоит дважды, и оба раза во множественном числе (`peccata`) — как `τὰς ἁμαρτίας` в оде, а не как `τὴν ἁμαρτίαν` в первом случае нынешней службы.",
-    "**Suscipе deprecationem nostram** — `deprecatio` = «прошение», то есть поддержка перевода `δέησις` как «прошение», а не «моление».",
+    "**Suscipe deprecationem nostram** — `deprecatio` = «прошение», то есть поддержка перевода `δέησις` как «прошение», а не «моление».",
     "**Qui sedes ad dexteram Patris** — «ad dexteram», то есть «по правую руку», без церковнославянской кальки.",
     "Ряд из пяти глаголов совпадает с греческим один в один: laudamus, benedicimus, adoramus, glorificamus, gratias agimus.",
     "Различие: латинский добавляет третье именование «**tu solus Altissimus**», которого нет в греческой оде, и относит Святого Духа к заключительной формуле («cum Sancto Spiritu: in gloria Dei Patris»), тогда как греческий ставит «καὶ ἅγιον πνεῦμα» в ряд обращений. Значит, латинский переведён с греческого текста, в чём-то отличного от нашей оды."
@@ -2876,7 +2876,7 @@
    ],
    "supports": [
     "**Этапы:** классический (1830-е, Дарби — 1909, Scofield Reference Bible) · традиционный (1909–1949, Чафер) · **пересмотренный (1950–1986): Уолвурд, Райри, Пентекост, Макклейн** · **прогрессивный (1986 — поныне): Соуси, Блейзинг, Бок**. «Dispensationalism today is mostly a mix of traditional or revised and PD».",
-    "**Граница, важная для записи слов владельца:** «Dispensationalism's primary emphases and contributions, however, do not occur in the realm of soteriology or individual redemption. Dispensationalism primarily addresses God's workings throughout history in the realms of creation, kingdom, covenants, law, people of God, and hermeneutics»; и «while dispensationalism is not a specific soteriological system like Reformed or Covenant Theology, it affirms Reformation and evangelical understandings of salvation in Christ»; пять solа Реформации принимаются."
+    "**Граница, важная для записи слов владельца:** «Dispensationalism's primary emphases and contributions, however, do not occur in the realm of soteriology or individual redemption. Dispensationalism primarily addresses God's workings throughout history in the realms of creation, kingdom, covenants, law, people of God, and hermeneutics»; и «while dispensationalism is not a specific soteriological system like Reformed or Covenant Theology, it affirms Reformation and evangelical understandings of salvation in Christ»; пять sola Реформации принимаются."
    ],
    "limits": "Прочитан чанк 0 из 9; разбор заветов, экклезиологии и эсхатологии не читался. Статья программная (автор argued, что PD — наиболее точная система), а не нейтральный обзор."
   },
@@ -4134,7 +4134,7 @@
    "id": "SRC-HYMH004-MADAN-1760",
    "title": "Martin Madan, A collection of psalms and hymns, extracted from various authors, and published by the Reverend Mr. Madan (London, 1760) — Internet Archive scan of a microfilm copy, ESTC t098710",
    "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-psalms-a_madan-martin_1760",
-   "type": "The 1760 hymnal in which the line \"With th' angelic host proclaim\" enters the hymn; the hymn page was read through the item's own search index",
+   "type": "The 1760 hymnal in which Whitefield's opening is kept and the line \"With th' angelic host proclaim\" is restored; the hymn page was read through the item's own search index AND from the full OCR text",
    "evidenceClass": "A1",
    "accessState": "PARTIAL_OBJECT",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -4146,16 +4146,16 @@
    "supports": [
     "Title page: \"PSALMS and HYMNS, Extracted from various Authors, And published by The Reverend Mr. MADAN ... Printed in the Year MDCCLX\"",
     "Scan metadata: 180 images, microfilm IA40313505-44, catalogue number t098710 (ESTC), OCR with the enm+Fraktur model, page_number_confidence 0",
-    "The hymn stands on leaf 19 and begins \"HARK! The Herald Angels sing, / Glory to the new-born King! / Peace on Earth and Mercy mild, / GOD and Sinners reconcil'd\" — Whitefield's opening kept",
-    "Its second stanza reads \"Joyful all ye [nations] rise, / Join the Triumphs of the Skies; / With th' angelic Host proclaim, / Christ is born in Bethlehem!\" — the line the reference literature attributes to Madan is in the print",
-    "The third stanza carries \"CHRIST, by highest Heav'n ador'd ... Veil'd in Flesh the Godhead see, / Hail th' incarnate Deity! ... Jesus our IMMANUEL here\", and the later stanzas \"Hail the Heav'n-born Prince of Peace ... Light and Life to all he brings, / Ris'n with Healing in his Wings\" and \"Mild he lays his Glory by ... Born to give them [second] Birth\"",
-    "The hymn runs in six numbered stanzas with no repeated refrain — the refrain after every stanza belongs to the 1782 use, not to this print",
-    "Textual difference from Whitefield 1753: Madan reads \"Light and Life **to all** he brings\", where the 1753 print has \"around\""
+    "The hymn stands as HYMN VIII, \"Nativity of CHRIST\", on leaf 19, and begins \"HARK! The Herald Angels sing, / Glory to the new-born King! / Peace on Earth and Mercy mild, / GOD and Sinners reconcil'd\" — Whitefield's opening kept",
+    "Its second stanza reads \"Joyful all ye [nations] rise, / Join the Triumphs of the Skies; / With th' angelic Host proclaim, / Christ is born in Bethlehem!\" — Wesley's own couplet, which Whitefield had replaced, is restored here",
+    "The hymn runs in EIGHT four-line stanzas, numbered I-VII with the eighth unnumbered: stanzas 1-2 as above; 3 \"CHRIST, by highest Heav'n ador'd … Offspring of a Virgin's Womb\"; 4 \"Veil'd in Flesh the Godhead see … Jesus our IMMANUEL here\"; 5 \"Hail the Heav'n-born Prince of Peace … Light and Life to all he brings, / Ris'n with Healing in his Wings\"; 6 \"Mild he lays his Glory by … Born to give them [second] Birth\"; 7 \"Come, Desire of Nations, come, / Fix in us thy humble Home; / Rise, the Woman's conqu'ring Seed, / Bruise in us the Serpent's Head\"; 8 \"Adam's Likeness now [efface], / Stamp thine Image in its Place; / Second Adam from above, / Re-instate us in thy Love\"",
+    "No repeated refrain is printed: the line \"Hark! the Herald-Angels sing\" occurs once, as the hymn's opening, and nothing marks a chorus",
+    "Textual differences from Whitefield 1753: Madan reads \"Light and Life to all he brings\" (1753: \"around\"), \"Fix in us thy humble Home\" (1753: \"heav'nly\"), and \"Re-instate us in thy Love\" (1753: \"Work it in us by thy Love\")"
    ],
    "limits": [
-    "Read through the item's OCR index: the hymn's page text came back as one block, and the stanza numerals are partly garbled (II printed as \"IT.\"); the readings quoted are the OCR's, with obvious slips marked in square brackets",
+    "Read through the item's OCR index and the full OCR text, not from the images: the page text comes back as one block and some numerals are garbled (\"II\" printed as \"IT.\", \"ARK!\" for \"HARK!\"); the readings quoted are the OCR's, with obvious slips marked in square brackets",
     "The scan is a microfilmed copy of an unidentified copy; no image was examined",
-    "The book's own index and preface were not read"
+    "The book's preface was not read; its index was seen only through the search hit"
    ]
   },
   {
@@ -4238,6 +4238,31 @@
     "Read through the item's search index, not from images; the printed music and the tune's attribution line (if any) were not read",
     "The scan's PDF is flagged pdf_degraded=invalid-jp2-headers, and long queries return server errors — the readings above come from short-word queries only",
     "Only the two indexes and the incipit of hymn 15 were read; the rest of the book was not"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-MADAN-1774",
+   "title": "Martin Madan, A collection of psalms and hymns, extracted from various authors, and published by the Reverend Mr. Madan — the eighth edition, with an appendix (London, 1774), Internet Archive scan of a microfilm copy",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-psalms-a_madan-martin_1774",
+   "type": "The later Madan edition used here to date a change inside the hymn between 1760 and 1774: a printed \"Hark! the Herald-Angels sing\" line inside the text",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Title given in the item: \"A collection of psalms and hymns ... The eighth edition. With an appendix. 1774\"; 211 images in the scan, OCR page-number confidence 40",
+    "The hymn stands as HYMN VIII, \"Nativity of CHRIST\", on leaf 25; the book's contents list carries it as \"Hark the Herald Angels sing\" (the page number in that line is unreadable in the OCR)",
+    "The eight stanzas of the 1760 print are unchanged in wording where legible, including \"With th' angelic Host proclaim\", \"Light and Life to all he brings\", \"Fix in us thy humble Home\" and \"Re-instate us in thy Love\"",
+    "A further printed line, \"Hark! the Herald-Angels sing\" (OCR: \"Hs the Herald-Angels sing\"), stands INSIDE the hymn between the sixth and the seventh stanza — it is not in the 1760 print of the same hymn"
+   ],
+   "limits": [
+    "Read as OCR text of a microfilmed copy; the images were not examined",
+    "The position of the extra line (between stanzas 6 and 7) is the OCR's reading, and the OCR of this page is poor (the hymn's first line comes back damaged); whether the line is a chorus to be repeated after every stanza cannot be decided from the text alone",
+    "The book's own index entry for the hymn lost its page number in the OCR, so the printed page is not cited from the book itself"
    ]
   }
  ]

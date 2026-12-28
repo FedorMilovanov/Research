@@ -2891,7 +2891,7 @@
    ],
    "holds": [],
    "notes": [
-    "Прямо подтверждает правило «новых слов ноль»: лакуны вpopular версиях заполнены современными словами без пометки.",
+    "Прямо подтверждает правило «новых слов ноль»: лакуны в popular-версиях заполнены современными словами без пометки.",
     "Связка с Климентом занятна: центон Пёльманна опирается на гимн Климента (PHOS-007), уже разобранный в серии."
    ],
    "limits": [
@@ -3404,7 +3404,7 @@
   {
    "id": "CLM-CONF-CHANNEL-FAITH",
    "topic": "Во что верит канал: протестанты, баптисты, реформаты; по заветам и народу Божию — диспенсационалисты пересмотренно-прогрессивные",
-   "claim": "Со слов владельца 2026-10-27: «Мы протестанты, баптисты и т. п., реформаты (не ковенанты, а по сотериологии, так мы диспенсационалисты +- пересмотренные)». Ближайший научный ярлык к этим словам — **revised-progressive dispensationalist**: по периодизации Влаха 2024, пересмотренный этап — 1950–1986 (Уолвурд, Райри, Пентекост, Макклейн), прогрессивный — 1986 — поныне (Соуси, Блейзинг, Бок), «dispensationalism today is mostly a mix of traditional or revised and PD». **Поправка, которую надо проговорить:** по Влаху, вклад диспенсационализма — не в сотериологии («do not occur in the realm of soteriology or individual redemption»), а в учении о творении, царстве, заветах, законе, народе Божием, герменевтике, церкви и последнем; пять solа Реформации им принимаются. Слово владельца «по сотериологии» записано буквально, рядом поставлено это уточнение.",
+   "claim": "Со слов владельца 2026-10-27: «Мы протестанты, баптисты и т. п., реформаты (не ковенанты, а по сотериологии, так мы диспенсационалисты +- пересмотренные)». Ближайший научный ярлык к этим словам — **revised-progressive dispensationalist**: по периодизации Влаха 2024, пересмотренный этап — 1950–1986 (Уолвурд, Райри, Пентекост, Макклейн), прогрессивный — 1986 — поныне (Соуси, Блейзинг, Бок), «dispensationalism today is mostly a mix of traditional or revised and PD». **Поправка, которую надо проговорить:** по Влаху, вклад диспенсационализма — не в сотериологии («do not occur in the realm of soteriology or individual redemption»), а в учении о творении, царстве, заветах, законе, народе Божием, герменевтике, церкви и последнем; пять sola Реформации им принимаются. Слово владельца «по сотериологии» записано буквально, рядом поставлено это уточнение.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-CONF-DISP-VLACH-2024",
@@ -3773,7 +3773,7 @@
    ],
    "notes": [
     "Вывод о силлабическом характере подлинного исполнения — умозаключение от метра (восемь слогов в строке), а не прямое свидетельство источника; так и следует его подавать.",
-    "Это то же состояние, что у PHOS-001: любой звучащий вариант современен. Разница в том, что здесь причинa названа и документирована."
+    "Это то же состояние, что у PHOS-001: любой звучащий вариант современен. Разница в том, что здесь причина названа и документирована."
    ],
    "holds": [],
    "limits": [
@@ -3813,7 +3813,7 @@
     "SRC-PHOS-VRG-VATREG11"
    ],
    "notes": [
-    "Это снимает возражение, что мы reжем текст по своему усмотрению: режет традиция, мы следуем ей.",
+    "Это снимает возражение, что мы режем текст по своему усмотрению: режет традиция, мы следуем ей.",
     "Рекомендация досье — семь строф (2–8); владелец решает (вопрос записан в SERIES_ANCIENT_HYMNS_ROADMAP.md)."
    ],
    "holds": [
@@ -4432,26 +4432,29 @@
   {
    "id": "CLM-HYMH004-HK-04",
    "topic": "Hark! The Herald Angels Sing: Madan 1760",
-   "claim": "Madan's collection of 1760 prints the hymn in six numbered stanzas with Whitefield's opening kept, RESTORES Wesley's second-stanza couplet \"With th' angelic host proclaim, / Christ is born in Bethlehem!\" (which Whitefield had replaced with \"Nature rise and worship him\"), and reads \"Light and Life to all he brings\" where Whitefield's print has \"around he brings\".",
+   "claim": "Madan's collection of 1760 prints the hymn as HYMN VIII \"Nativity of CHRIST\" in EIGHT stanzas — the same count as Whitefield's 1753 print — with Whitefield's opening kept, RESTORES Wesley's second-stanza couplet \"With th' angelic host proclaim, / Christ is born in Bethlehem!\" (which Whitefield had replaced with \"Nature rise and worship him\"), and reads \"Light and Life to all he brings\" for Whitefield's \"around\", \"Fix in us thy humble Home\" for \"heav'nly Home\", and \"Re-instate us in thy Love\" for \"Work it in us by thy Love\"; no refrain is printed.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-MADAN-1760",
     "SRC-HYMH004-HA-HARK"
    ],
    "notes": [
-    "Corrected on 2026-12-28: \"angelic host\" is Wesley's own line of 1739, not a Madan invention. What Madan did in 1760 was put it back after Whitefield had removed it — the print of 1760 is the layer where the line returns.",
-    "The refrain repeated after every stanza is not in this print; the reference literature dates that practice to the 1782 use in the New Version.",
-    "The 1760 book keeps Whitefield's opening and runs to six stanzas, not Whitefield's eight."
+    "Corrected on 2026-12-28 (second correction of the same lane on the same day): the record previously said six stanzas, \"heav'nly Home\" and \"Work it in us by thy Love\", i.e. it carried Whitefield's readings as if they were Madan's. The full OCR text of leaf 19 shows eight stanzas and the three readings given in the claim.",
+    "\"angelic host\" is Wesley's own line of 1739; Madan does not invent it, he puts it back after Whitefield removed it.",
+    "The refrain practice is not in this print: the opening line occurs once. It appears in the 1774 eighth edition as an extra printed line — see CLM-HYMH004-HK-08 — so the standard eight-stanza text without refrain is a 1760 state, and the refrain is a later addition inside the same book."
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "Read as OCR of a microfilmed copy; the second stanza's opening words are partly illegible in the OCR (\"Joyful all ye ... rise\") and were not guessed in the claim.",
-    "The book's index and preface were not read.",
-    "Wesley's 1739 wording is taken from the reference literature and from Whitefield's own print by contrast; the 1739 volume itself was not read here."
+    "Read as OCR of a microfilmed copy, index and full text, not against the sheet; garbled numerals were not repaired beyond obvious cases.",
+    "The book's preface was not read.",
+    "Wesley's 1739 wording is taken from the reference literature and from Whitefield's print by contrast; the 1739 volume itself was not read here."
    ],
-   "projectLevel": true
+   "projectLevel": true,
+   "supports": [
+    "SRC-HYMH004-MADAN-1760"
+   ]
   },
   {
    "id": "CLM-HYMH004-HK-05",
@@ -4699,6 +4702,29 @@
     "One B1 source with a reproduction of the 1719 page; the 1719 edition was not opened.",
     "The tune (ANTIOCH/COMFORT, Mason 1836) is the MUS- lane and is deliberately not assessed here.",
     "Watts's 1719 volume was not read: the archive.org copy (chrtwimi00watt) has noisy OCR and two search passes produced no clean hit, so the paraphrase description rests on the reference literature."
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-HK-08",
+   "topic": "Hark! The Herald Angels Sing: the refrain line from 1760 to 1774",
+   "claim": "Between 1760 and 1774 Madan's collection acquired a printed line \"Hark! the Herald-Angels sing\" inside the hymn: the eighth edition (1774) prints it between the sixth and the seventh stanza, while the 1760 print has the line only as the hymn's opening and prints no refrain. The stanza count and the readings are otherwise unchanged. Therefore the refrain line attested in later hymnals was already in Madan's own book before 1782.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HYMH004-MADAN-1774",
+    "SRC-HYMH004-MADAN-1760"
+   ],
+   "notes": [
+    "This is a datapoint for the open question of when the standard form with a refrain appears: it cannot have been first created by the 1782 use in the Supplement to the New Version, because a Madan edition of 1774 already prints the line. What 1782 may have fixed is the wider circulation, not the invention.",
+    "The line's placement between stanzas 6 and 7 is what the OCR shows; whether it is a chorus repeated after every stanza, or a mark affixed once, is not decidable from the text.",
+    "The two prints are different editions of one book, not independent witnesses: this is a history of one editor's text, not a collation of separate traditions."
+   ],
+   "limits": [
+    "Both prints were read as OCR of microfilmed copies, and the 1774 page is poorly recognised (the hymn's first line comes back damaged); no image was examined.",
+    "Editions between 1760 and 1774 (1769, 1771) were not read, so the change is bounded by two dates, not dated to a year."
+   ],
+   "holds": [
+    "PUBLICATION_HOLD"
    ],
    "projectLevel": true
   }
