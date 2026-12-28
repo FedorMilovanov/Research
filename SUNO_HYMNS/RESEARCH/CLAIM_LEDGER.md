@@ -1953,3 +1953,10 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Limits:** Язык исполнения (латынь или русский) и объём (семь или восемь строф) не решены — за владельцем.
 **Limits:** Латинский текст не сверен по критическому изданию.
 
+
+## OTM-001: Псалмовая основа рождественских гимнов и термины Псалтири
+
+- `CLM-OTM-001-JOY-PS98` (`SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`, HOLD: LOCATOR_HOLD) — Joy to the World является христологическим парафразом Исаака Уоттса второй части Псалма 98 (MT/англ.; LXX/Синодальный — Пс 97), ст. 4–9. Строфа 2 привлекает Пс 96:11–12, музыкальные инструменты ст. 5–6 опущены, а строфа 3 опирается на Быт 3:17–18, а не на псалом. Источники: `SRC-OTM-001-HYMNARY-JOY`, `SRC-OTM-001-VULGATE-PS90-106`, `SRC-OTM-001-HACC-JOY`, `SRC-OTM-001-WATTS-1719-IA`.
+- `CLM-OTM-001-ADESTE-PS95` (`SUPPORTED_WITH_SCOPE_LIMITS`, HOLD: LOCATOR_HOLD) — Рефрен Adeste Fideles («Venite adoremus Dominum») восходит к Псалму 95:6 (MT/англ.) / 94:6 (LXX/Вульгата/Синодальный), а не к Псалму 96 (95) «Cantate Domino canticum novum». Формула «Sing to the LORD a new song» в тексте Adeste Fideles отсутствует. Источники: `SRC-OTM-001-CAROLS-ADESTE`, `SRC-OTM-001-CHR-ADESTE`, `SRC-OTM-001-BIBLEHUB-PS96-ST`, `SRC-OTM-001-HYMNARCH-ADESTE`.
+- `CLM-OTM-001-HARK-ANGELS-LUKE` (`SUPPORTED_WITH_SCOPE_LIMITS`, HOLD: нет) — Гимны Hark! The Herald Angels Sing (Ч. Уэсли, 1739) и Angels We Have Heard on High (пер. Дж. Чедвика, 1860/1862) опираются на Лк 2:13–14 (включая литургическое Gloria in excelsis Deo, отличное от вульгатовского altissimis), а не на Псалтирь. Источники: `SRC-OTM-001-UMC-CAROLS`, `SRC-OTM-001-NEON-ANGELS`.
+- `CLM-OTM-001-PSALM-TERMS` (`EVIDENCE_HOLD`, HOLD: EVIDENCE_HOLD) — Точное культово-музыкальное значение терминов למנצח (lamnatseach), עלמות (alamot) и שגיון (shiggaion) было утрачено уже ко времени LXX и Кумрана и остаётся спорным (EVIDENCE_HOLD). Формула שיר חדש (shir chadash, Пс 96:1 / 98:1) переводится однозначно («новая песнь»), но имеет разные экзегетические толкования. Источники: `SRC-OTM-001-COOK-TITLES`, `SRC-OTM-001-CHABAD-PS96`, `SRC-OTM-001-VANROOY-2022`, `SRC-OTM-001-TGC-SUPERSCRIPTIONS`.
