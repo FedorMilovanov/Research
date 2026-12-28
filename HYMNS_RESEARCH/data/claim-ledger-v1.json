@@ -4884,7 +4884,8 @@
     "The two autographs are indeed different documents with different titles, scorings and dates: this part of the tested thesis holds.",
     "CONFLICT, both sides read: the Society's chronology says Autograph VII \"befindet sich seit 1995 in der Musikaliensammlung des Salzburg-Museums\"; the 2011 application dossier says it has been in that collection \"als Geschenk von F.X. Grubers Sohn Franz seit 1863\". Both can be true only if the two sentences mean different things (arrival of the sheet in 1863; entry into the Musikaliensammlung, or its identification, in 1995), and neither document says which.",
     "The absence of the inventory number remains the single precise REQUEST_USER of this wave (dossier section 8.2).",
-    "The expert recommendation (30.12.2010) describes the autograph set without any signature either; it names no fond and no number, so it neither closes nor widens the gap."
+    "The expert recommendation (30.12.2010) describes the autograph set without any signature either; it names no fond and no number, so it neither closes nor widens the gap.",
+    "Context added 2026-12-28 (pass 38): the Society's \"Digitalarchiv\" states that on 8 December 1995 the Salzburg Museum presented a previously unknown autograph — and gives its number, \"Salzburg Museum, Bibliothek, Inv.-Nr. 1814/97\". That is the MOHR autograph, not Gruber's VII. So the year 1995 in the chronology is tied to the Mohr manuscript; the number of Autograph VII and the true date of its arrival remain unread, and the 1863/1995 disagreement stands."
    ],
    "holds": [
     "LOCATOR_HOLD",
@@ -5230,9 +5231,10 @@
   {
    "id": "CLM-HYMH004-HK-03",
    "topic": "Hark! The Herald Angels Sing: pagination of the 1753 first issue",
-   "claim": "In the 1753 Strahan edition the hymn stands where the catalogue says: its heading is on leaf 35 of the 157-image scan, and it is immediately followed by \"What good news the angels bring\", which the 1754 edition indexes at page 25 — consistent with the hymn occupying pp. 24-25. The scan's folio numbers are not machine-readable, so the pages are corroborated by adjacency and by the sibling edition's index rather than read off the page.",
+   "claim": "In the 1753 Strahan edition the hymn stands on printed pages 24-25: it begins on leaf 35 of the scan (\"ARK | the Herald Angels ſing\") and stanza 7, \"Come Deſire of Nations, come / Fix in us thy heav'nly Home\", falls on leaf 36. The pagination is fixed by three consistent routes in a second copy of the same edition: the volume's own contents page gives its neighbours as p. 23 (\"Why ſhould the Children of a King\", leaf 34) and p. 25 (\"What good News the Angels bring\", leaf 36); the item's machine page-number index maps leaf 35 to page 24; and that index is anchored by reads at leaf 27 = p. 16 and leaf 31 = p. 20. The folio numerals themselves remain unreadable in the OCR, so the number is established by the agreement of the three routes rather than by reading the digits off the page.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
+    "SRC-HYMH004-WHITEFIELD-1753B",
     "SRC-HYMH004-WHITEFIELD-1753",
     "SRC-HYMH004-WHITEFIELD-1754",
     "SRC-HYMH004-BEATTIE-CAROLS"
@@ -5240,13 +5242,13 @@
    "notes": [
     "The remaining gap is narrow and specific: a legible image of the two folios, not a doubt about the hymn's place in the book.",
     "The catalogue's \"first issue\" qualification stands unconfirmed: the scan is a microfilm of an unidentified copy.",
-    "The 1754 edition's own table of contents is what supplies the page number 25 for the hymn that follows; it is a later edition, so it corroborates rather than proves the 1753 folios."
+    "The 1754 edition's own table of contents is what supplies the page number 25 for the hymn that follows; it is a later edition, so it corroborates rather than proves the 1753 folios.",
+    "LOCATOR_HOLD lifted 2026-12-28 (pass 37). It was held because in the first scan the printed folios were unreadable and the pages were inferred from adjacency and from the 1754 edition's index. A second copy of the same edition carries a machine page-number index whose mapping puts the hymn on p. 24, and whose anchors (leaf 27 = 16, leaf 31 = 20) make the arithmetic checkable; that copy's contents page names the same neighbours at pp. 23 and 25. Three routes agree, so the constraint that kept the hold is gone; the remaining limit is that the digits are still not read off the leaf."
    ],
    "evidenceGap": "",
    "nextCheck": "",
    "holds": [
-    "PUBLICATION_HOLD",
-    "LOCATOR_HOLD"
+    "PUBLICATION_HOLD"
    ],
    "limits": [
     "A page range in a dealer's description describes that copy; it is not a collation of the edition and may not hold for all copies.",
@@ -5399,7 +5401,7 @@
   {
    "id": "CLM-HYMH004-OLT-03",
    "topic": "O Little Town of Bethlehem: the first music print",
-   "claim": "Brooks's text and Redner's tune were first published together in William R. Huntington's The Church Porch: A Service Book and Hymnal for Sunday Schools (New York: E.P. Dutton, 1874), where the tune was named ST. LOUIS; in that collection Brooks's original fourth stanza was omitted, which became the usual custom.",
+   "claim": "Brooks's text and Redner's tune were first printed together in William R. Huntington's The Church Porch: A Service Book and Hymnal for Sunday Schools (New York: E.P. Dutton, 1874), where the tune was named ST. LOUIS. Two qualifications now attach to what was previously stated flatly. (1) The omission of Brooks's fourth stanza in that collection is reported by the secondary description only: the OCR of the 1874 copy shows four numbered stanza blocks in the order 1, 2, 4, 3, which is consistent with a shortened and reordered text but does not by itself prove which stanza was dropped. (2) A modern Hymnary biography of Redner gives 1894 as the first publication; that is a later secondary statement and is outweighed by the 1874 imprint read in the OCR, but it is recorded here so that the conflict is not rediscovered as new.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-HA-OLT"
@@ -5407,7 +5409,8 @@
    "notes": [
     "So 1874 is the date of the MUSIC print (text and tune together), not of the hymn's first publication.",
     "Huntington, not Redner, named the tune; Redner's own words are \"it was he who christened the music SAINT LOUIS\".",
-    "Brooks later changed the disputed fourth line to \"Son of the Mother mild\" and then dropped the stanza; the 1904 posthumous collection prints that state."
+    "Brooks later changed the disputed fourth line to \"Son of the Mother mild\" and then dropped the stanza; the 1904 posthumous collection prints that state.",
+    "Cross-checked 2026-12-28 against the parallel dossier DOSSIER_MUS-004_CHRISTMAS_CAROLS.md and its claims CLM-MUS-OLITTLE-TEXT / -CHURCH-PORCH-OCR / -FACSIMILES. They keep the stanza order and the 1870 priority under EVIDENCE_HOLD because only OCR-level access exists; the wording here was narrowed to match, and the 1894 counter-claim was added from their record."
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -6512,6 +6515,26 @@
    "limits": "Предисловия и легенды к датам в книге нет; «1625» остаётся необъяснённым. Права на перепечатку нотной страницы не проверялись.",
    "evidenceGap": "Смысл «1625» над заголовком не установлен; *Cäcilia* 1874 (первое появление двух строф) в оцифрованном виде недоступна — том 13.1874 оцифрован частично.",
    "nextCheck": "Найти легенду дат в других томах *Cantiones sacrae* / *Cäcilia* (год в скобках после заголовка) и проверить полный комплект *Cäcilia* 1874 в другой библиотеке."
+  },
+  {
+   "id": "CLM-HYMH004-HK-10",
+   "claim": "Whitefield's revised wording was not a 1753 accident but the stable text of his own collection: the 1764 edition prints the hymn as hymn XXXI, headed \"The same\", keeping the 1753 opening couplet (\"Hark! the Herald-Angels ſing / Glory to the new-born King\"), Whitefield's second-stanza couplet (\"Joyful all Nations rise... Nature rise and worship him\") and the stanza \"Mild he lays his Glory by, / Born that Men no more may die\". In that volume the word \"welkin\" and the phrase \"angelic host\" both return no match at all, so neither Wesley's 1739 text nor Madan's 1760 couplet had entered Whitefield's book by 1764, and there is no second, parallel version of the hymn in it.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "sourceIds": [
+    "SRC-HYMH004-WHITEFIELD-1764"
+   ],
+   "notes": [
+    "Added 2026-12-28 (pass 40), the first step of the edition ladder recorded at the end of section 4.1 of the dossier. Locator: leaves 33-34. The page-number map of this item is empty, so no printed page is given. Only the lines quoted were collated against 1753; the claim is about durability of the wording, not about a complete line-by-line identity of the two editions."
+   ],
+   "projectLevel": true,
+   "level": null,
+   "status": null,
+   "topic": "Hark! The Herald: the history of one line, read in four prints",
+   "reviewedAt": null,
+   "nextCheck": null
   },
   {
    "id": "CLM-PHOS-VE-HN-DATES",

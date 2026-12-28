@@ -6137,6 +6137,59 @@
     "Сборник печатает гимн без указания источника — то есть в 1868 г. немецкому читателю он уже дан как «старое» песнопение, но без адреса"
    ],
    "limits": "Немецкий перевод, а не латинский текст: для истории припева это свидетельство рецепции, а не редакции. Источник, по которому сделан перевод, в книге не назван."
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1753B",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (London: William Strahan, 1753) — a SECOND copy, archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1753, 157 images, page-number index with confidence 39",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1753",
+   "type": "Primary print, a different copy of the same 1753 edition, with a machine page-number index",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The hymn's heading stands on leaf 35 of the scan: \"ARK | the Herald Angels ſing / Glory to the new-born King\" (full-text search with page and coordinates)",
+    "Stanza 7 continues on leaf 36: \"Come Deſire of Nations, come / Fix in us thy heav'nly Home ; Riſe the Woman's conqu'ring Seed, / Bruiſe in us the Serpent's Head\" — so the hymn runs over two leaves, 35 and 36",
+    "Its neighbours fix the same leaf order: leaf 34 carries \"HY ſhould the Children of a King, Go mourning all their Days\" and leaf 36 opens \"HAT good News the Angels bring\"",
+    "The volume's own contents page (leaf 10) gives these neighbours as pages 23 and 25: \"Why ſhould the Children of a King 23 29 What good News the Angels bring\" — so leaf 34 = p. 23 and leaf 36 = p. 25",
+    "The item's machine page-number index maps leaf 35 to page \"24\" and leaf 36 to \"25\"; the mapping is anchored by reads on leaf 27 = page 16 (confidence 88) and leaf 31 = page 20 (confidence 74), and the sequence is continuous between them"
+   ],
+   "limits": [
+    "The page numbers on the leaves themselves are not legible in the OCR (that is why the index has confidence 39 overall); the pagination is established by three consistent routes — contents page, machine index, adjacency — not by reading the folio numerals off the page",
+    "This is a second copy of the same edition: its agreement with SRC-HYMH004-WHITEFIELD-1753 (where the hymn also begins on leaf 35) shows that the two scans share the edition's pagination; it does not settle which issue either copy belongs to",
+    "Read through full-text search and the page-number file only; the page images were not examined"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1764",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1764) — archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1764, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1764",
+   "type": "Primary print, an edition eleven years after 1753 — the same collection revised and enlarged",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 33 carries the heading \"HYMN XXXI. The ſame. ARK! the Herald-Angels ſi[ng] / Glory to the new-born King\" — Whitefield's 1753 opening couplet, eleven years on, printed as hymn XXXI and headed \"The same\", i.e. as the companion of the preceding nativity hymn",
+    "Leaf 33 also carries \"Joyful all Nations riſe, / Join the Triumphs of the Skies; Nature riſe and worſhip [him]\", the second-stanza couplet that Whitefield had substituted for Wesley's \"Universal Nature say\"",
+    "Leaf 34 carries \"1 Mild he lays his Glory by, / Born that Men no more may die\", unchanged from 1753",
+    "The word \"welkin\" returns no match anywhere in the volume, and the phrase \"angelic host\" returns no match either: neither Wesley's 1739 text nor Madan's 1760 couplet is printed in this collection",
+    "The only occurrences of \"Hark\" are the contents page (leaf 5) and the hymn itself (leaf 33) — there is no second, parallel version of the text in the book"
+   ],
+   "limits": [
+    "Read through the full-text index (quoted phrase searches with page coordinates), not through the page images; the OCR is noisy and the heading is partly broken (\"ſi\" for \"ſing\")",
+    "The item's page-number map is empty (its overall confidence is 0, every entry null), so the locator is the leaf, not a printed page; the printed page of this leaf is not established",
+    "Three quoted phrases and two single words were checked; the rest of the hymn's stanzas were not collated line by line against 1753, so \"unchanged\" is asserted only for the lines actually read",
+    "This is one later edition among the twenty-odd Whitefield-family scans; nothing is claimed here about the editions after 1764"
+   ]
   }
  ]
 }
