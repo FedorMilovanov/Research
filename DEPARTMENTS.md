@@ -21,7 +21,7 @@
 | `G3_HISTORY` | department | active | Досье Tom Buck: постатейный реестр аудита. | `G3_HISTORY/BUCK_ITEMS/README.md` |
 | `HYMNS_RESEARCH` | department | active | Отдел исследования гимнов: досье, каталоги, реестры источников и тезисов, HOLD-ы, гейт. | `HYMNS_RESEARCH/README.md` |
 | `LE_CANON_SUCRE` | department | active | Исследование Le Canon Sacré: текущий акт власти и материалы. | `LE_CANON_SUCRE/00_CURRENT_AUTHORITY.md` |
-| `RUSSIAN_BAPTISTS_ARCHIVE` | department | active | Архив русского баптизма: первоисточники, снимки, книги. | `RUSSIAN_BAPTISTS_ARCHIVE/README.md` |
+| `RUSSIAN_BAPTISTS_ARCHIVE` | department | active | Приобретение, классы источников и доказательные стадии по русскому баптизму; публикационная готовность не заявляется. | `RUSSIAN_BAPTISTS_ARCHIVE/00_CURRENT_AUTHORITY_2026-08-02.md` |
 | `STEVEN_LAWSON_2024_2026` | department | active | Steven Lawson 2024–2026: историческое исследовательское досье (6 файлов). | `STEVEN_LAWSON_2024_2026/README.md` |
 | `STEVE_LAWSON` | department | active | Steven J. Lawson: исследовательский корпус (103 файла). | `STEVE_LAWSON/README.md` |
 | `TEEN_DOUBLE_LIFE` | department | active | Корпус исследования «двойная жизнь подростка». | `TEEN_DOUBLE_LIFE/README.md` |
@@ -38,9 +38,9 @@
 | `ТРУДНЫЕ ТЕКСТЫ` | department | active | Трудные тексты: крупнейший корпус (332 файла), включая архив PR #25. | `ТРУДНЫЕ ТЕКСТЫ/АРХИВ/PR25_10_8_15_8_12/README.md` |
 | `SUNO_HYMNS` | production | active | Производство гимнов: поющие тексты, стили, копия каналов, ассеты, метаданные. | `SUNO_HYMNS/README.md` |
 | `.github` | infrastructure | active | CI: workflow-файлы репозитория (63 файла), включая гейты отделов. | `.github/workflows/repository-authority-integrity.yml` |
-| `SOURCE_LIBRARY` | infrastructure | active | Хранилище источников и разрешение ссылок. | `SOURCE_LIBRARY/README.md` |
+| `SOURCE_LIBRARY` | infrastructure | active | Единая точка входа в межпроектную библиотеку источников, книг, изображений, рукописей и правовых решений. | `SOURCE_LIBRARY/README.md` |
 | `data` | infrastructure | active | Машинные акты и политики репозитория: реестр корневой власти, политики доказательств и хранения. | `data/research-authority-registry-v1.json` |
-| `docs` | infrastructure | active | Дерево исследовательских документов; внутри — ланы (в т.ч. atonement), часть которых перекрывается отделами. | `docs/research/atonement/README.md` |
+| `docs` | infrastructure | active | Общее дерево исследовательских документов: ланы, шаблоны, протокол самоплана; часть ланов перекрывается отделами. | `docs/research/SELF_PLAN_PROTOCOL.md` |
 | `history` | infrastructure | active | Индекс исторического корпуса (один файл). | `history/README_CORPUS_INDEX_2026-08-17.md` |
 | `projects` | infrastructure | active | Правила и учёт продуктовых проектов (WORKS_LEDGER и др.). | `projects/README.md` |
 | `requirements` | infrastructure | active | Зафиксированное окружение аудита/приобретения источников. | `requirements/source-audit.lock` |
