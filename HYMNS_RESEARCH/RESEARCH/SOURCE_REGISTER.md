@@ -2924,3 +2924,10 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - `SRC-PHOS-VE-BURGERT-1921` — **страница открыта**: интернет-архив `dependenceofpart00burg` (Catholic University of America, 1921), OCR, с. 49–51 и 62–65. `ARCHIVE_HOLD` снят, `CATALOG_ONLY` → `PARTIAL_OBJECT`; остаётся `RIGHTS_HOLD` (перепечатка изображений не проверена).
 - Что даёт чтение: с. 63 описывает акростих *Ero cras* как установленный факт и ссылается на Эверарда Грина (*Archaeologia* xlix, 223 прим.) и Турстона (*The Month*, cvi, 625). Фраза «no ecclesiastical writer of that age is known to have pointed out the acrostic» идёт **после** и говорит о молчании средневековых свидетелей, а не об отсутствии акростиха.
 - Что осталось: сами Грин (1885/86) и Турстон не открыты; поиск по интернет-архиву пуст (полнотекстовый индекс старых журналов «ero cras» не содержит), HathiTrust из песочницы недоступен → `LOCATOR_HOLD` без изменений.
+
+## PHOS-009: страница Даниэля перечитана и сверена (2026-12-28)
+
+- `SRC-PHOS-VE-DANIEL-1844-APPENDIX` — **с. 386** (колонцифра в OCR читается «886»), Appendix III: пять строф, припев «Nascetur pro te, Israel». `EXACT_LOCATOR_VERIFIED` теперь стоит на реальной странице.
+- **Исправление прежнего чтения:** «Iesse virga» было ошибкой распознавания («lesse vir^la»); Даниэль печатает **virgula**, как и ходовой текст. Остаются два расхождения: «Educ, **et** antro barathri» и «Regna reclude **coelica**».
+- **Сноски к номеру III нет.** Для номеров XIII–XX Даниэль называет источник после текста («Ex libro saepius commemorato…», «Cf. Levis Anecdota Sacra…»), у III — не называет, поэтому перепечатка Псалтериолума 1710 г. остаётся вероятностью.
+

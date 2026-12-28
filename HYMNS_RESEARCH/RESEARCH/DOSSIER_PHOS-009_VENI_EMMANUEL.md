@@ -49,8 +49,31 @@
   legem dedisti vertice        in maiestate gloriae.
 ```
 
-Даниэль печатает «**Iesse virga**» и «regna reclude **coelica**» (не «virgula/caelica»); в остальном
-чтения совпадают с формой, которую передают вторичные источники. Припев у него — с *nascetur*.
+**Правка 2026-12-28: «Iesse virga» была ошибкой распознавания.** Страница перечитана и сверена
+построчно; Даниэль (с. 386) печатает **«Iesse virgula»**, как и ходовой текст. Расхождения с ходовой
+формой остаются два, и они другие: «**Educ, et** antro barathri» (с союзом et) и «Regna reclude
+**coelica**» (через oe; ходовой текст — caelica). Припев у Даниэля — с *nascetur*.
+
+**Три свидетеля построчно.** Слева — прочитанные печатные тексты 1693 и 1844 гг., справа — то, что
+поётся в карточке. Распознавание 1693 г. идёт без пробелов (OCR склеивает слова), поэтому опорные
+точки — припев, союз et, написание celica/coelica/caelica и порядок строк в строфе 4.
+
+| Место | 1693, с. 244 (MDZ, OCR) | 1844, с. 386 (Даниэль) | Карточка (поётся) |
+|---|---|---|---|
+| Припев | «Gaude gaude Emmanuel, **Est natus** pro te Israel» | «Gaude, gaude, Emmanuel / **Nascetur** pro te, Israel» | «Gaude, gaude! Emmanuel / **nascetur** pro te, Israel» |
+| Припев в строфах 2–5 | сокращён — «Gaude, gaude, &c.» | сокращён — «Gaude, gaude, Emmanuel etc.» | выписан полностью, 2 строки |
+| Строфа 2, обращение | «Veni ô Jesse virgula» | «Veni o Iesse virgula!» | «Veni, O Iesse virgula» |
+| Строфа 2, конец | «Educ antro Barathri» (союза et в OCR нет) | «Educ, **et** antro barathri» | «educ **et** antro barathri» |
+| Строфа 3 | «Noctis depelle nebulas / Dirasque noctis tenebras» | то же | то же |
+| Строфа 4 | «Veni clavis Davidica. / Regna reclude **celica**» | «Veni clavis Davidica! / Regna reclude **coelica**» | «Veni, clavis Davidica, / regna reclude **caelica**» |
+| Строфа 4, конец | «Fac iter tutum Superûm / Et claude vias inferûm» | «Fac iter tutum superum / Et claude vias inferum» | то же |
+| Строфа 5 | «In **majestate gloriæ**» | «In **Maiestate gloriae**» | «in maiestate gloriae» |
+
+Что из таблицы следует для публикации: (1) поётся форма Даниэля/ходовая, а не 1693 г., и это надо
+называть так — расхождение с первым печатным свидетелем есть, оно не косметическое (припев, союз,
+написание); (2) написание `caelica` — третье в ряду (1693 `celica`, Даниэль `coelica`, ходовое
+`caelica`), то есть единого типографского чтения у гимна нет вовсе; (3) в 1693 г. припев в строфах
+2–5 не выписан, в карточке он выписан — это современная практика, а не цитата.
 
 **1693 г. прочитан — 2026-12-28.** Мюнхенский центр оцифровки (MDZ) выложил экземпляр Баварской
 государственной библиотеки (`bsb10261880`, шифр Asc. 1437) с постраничным OCR, отдаваемым через IIIF
@@ -495,15 +518,16 @@ Israel … an awkward (though more accurate) change in the refrain, "shall be bo
 > Privatus Dei Filio.
 > **Gaude, gaude, Emmanuel / Nascetur pro te, Israel.**
 >
-> 2. Veni, o Iesse virga …   3. Veni, veni, o Oriens …   4. Veni, clavis Davidica …
+> 2. Veni, o Iesse virgula …   3. Veni, veni, o Oriens …   4. Veni, clavis Davidica …
 > 5. Veni, veni, Adonai, / Qui populo in Sinai / Legem dedisti vertice, / In maiestate gloriae.
 
 (OCR: «Teni», «Captivom», «lesse vir^la», «EfaTidici»; чтение восстановлено по смыслу и по другим
-свидетелям.) `SRC-PHOS-VE-DANIEL-1844-APPENDIX`, фолио ≈ 386–389.
+свидетелям.) `SRC-PHOS-VE-DANIEL-1844-APPENDIX`, **с. 386** — страница перечитана 2026-12-28, и «vir^la»
+оказалось **virgula**, а не «virga»: прежняя запись исправлена, построчная сверка с 1693 г. — в § 1.
 
 Что это даёт:
 
-1. **Пять строф** — Emmanuel, Iesse virga, Oriens, clavis Davidica, Adonai. Ни Sapientia, ни Rex gentium
+1. **Пять строф** — Emmanuel, Iesse virgula, Oriens, clavis Davidica, Adonai. Ни Sapientia, ни Rex gentium
    у Даниэля нет: пятистрофная форма — самостоятельная, а не обрезанный семистрофный перевод.
 2. **«Nascetur pro te, Israel»** — припев с *nascetur*, а не с *est natus*. Это латинский свидетель XIX в.
    (не только 1710 г.), и он объясняет, откуда у *Hymnal Noted* взялось «Shall be born».
