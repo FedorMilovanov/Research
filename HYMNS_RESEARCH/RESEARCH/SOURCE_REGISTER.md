@@ -2933,3 +2933,124 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - **Исправление прежнего чтения:** «Iesse virga» было ошибкой распознавания («lesse vir^la»); Даниэль печатает **virgula**, как и ходовой текст. Остаются два расхождения: «Educ, **et** antro barathri» и «Regna reclude **coelica**».
 - **Сноски к номеру III нет.** Для номеров XIII–XX Даниэль называет источник после текста («Ex libro saepius commemorato…», «Cf. Levis Anecdota Sacra…»), у III — не называет, поэтому перепечатка Псалтериолума 1710 г. остаётся вероятностью.
 
+
+---
+
+## HF-001: Верификация @hymnsforgod — источники
+
+## SRC-HF-POSTS-VCM — Тексты постов @hymnsforgod (VCM, cycle-2027-01-christmas)
+
+- URL: https://github.com/FedorMilovanov/video-channel-manager/blob/main/content/telegram/hymnsforgod/cycle-2027-01-christmas/
+- Source role/type: Six Telegram posts + Veni Emmanuel article for Christmas 2027 cycle
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Full text of 6 Christmas carol posts for @hymnsforgod; Veni Emmanuel article with biblical references
+- Limits / caveats: Cloned from video-channel-manager repo; original posts not independently verified
+
+## SRC-HF-RULES-17 — RULES.md §17 «Вероучение канала»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/projects/lord-god-strength/RULES.md
+- Source role/type: Theological framework statement for @hymnsforgod channel
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Protestant, Baptist, Reformed theological framework; Revised dispensationalism
+- Limits / caveats: Internal project document; not peer-reviewed theology
+
+## SRC-HF-PHOS-003 — Досье PHOS-003 «Gloria in excelsis Deo»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/HYMNS_RESEARCH/RESEARCH/DOSSIER_PHOS-003_GLORIA.md
+- Source role/type: Research dossier on Gloria in excelsis Deo
+- Evidence class: A2
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Liturgical edition of Luke 2:14; εὐδοκίας vs εὐδοκία textual variant
+- Limits / caveats: PHOS-003 conclusions; cross-check with primary sources
+
+## SRC-HF-SING-001 — SING-001 «Почему мы поём»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-001_WHY_DO_WE_SING.md
+- Source role/type: Research dossier on biblical commands to sing
+- Evidence class: A2
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Eph 5:19, Col 3:16 commands to sing; Three Greek words: ψαλμός, ὕμνος, ᾠδή
+- Limits / caveats: SING-001 conclusions; cross-check with primary biblical text
+
+## SRC-HF-SING-002 — SING-002 «Песнь новая»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-002_NEW_SONG.md
+- Source role/type: Research dossier on 'new song' in Psalms
+- Evidence class: A2
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: ᾆσμα καινόν appears 5x in Psalter; Ps 98 (MT) = 97 (LXX) numbering
+- Limits / caveats: SING-002 conclusions; cross-check with primary biblical text
+
+## SRC-HF-SING-003 — SING-003 «Псалом в собрании»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-003_PSALM_IN_THE_ASSEMBLY.md
+- Source role/type: Research dossier on singing in assembly
+- Evidence class: A2
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: 1 Cor 14 instructions for assembly singing; Heb 2:12 — Christ singing
+- Limits / caveats: SING-003 conclusions; cross-check with primary biblical text
+
+## SRC-HF-SING-007 — SING-007 «Пение вне собрания»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-007_SINGING_OUTSIDE_THE_ASSEMBLY.md
+- Source role/type: Research dossier on singing outside assembly
+- Evidence class: A2
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: James 5:13 — the only command to sing
+- Limits / caveats: SING-007 conclusions; cross-check with primary biblical text
+
+## SRC-HF-SING-008 — SING-008 «Пение, которое Бог не принимает»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-008_SINGING_GOD_DOES_NOT_ACCEPT.md
+- Source role/type: Research dossier on rejected singing
+- Evidence class: A2
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Amos 5:23, Isa 1:13 — God rejects singing with wickedness
+- Limits / caveats: SING-008 conclusions; cross-check with primary biblical text
+
+## SRC-HF-SBLGNT — SBLGNT — Greek New Testament (Luke 2:13–14)
+
+- URL: https://github.com/sblgnt/sblgnt
+- Source role/type: Critical edition of Greek New Testament text
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Luke 2:13: αἰνοῦντες (praising, not singing); Luke 2:14: εὐδοκίας (genitive, critical text)
+- Limits / caveats: Only Luke 2:13-14 read; full NT not inspected
