@@ -5299,22 +5299,24 @@
   {
    "id": "SRC-PHOS-VE-BURGERT-1921",
    "title": "Edward Burgert, The Dependence of Part I of Cynewulf's Christ upon the Antiphonary (Washington, D.C.: Catholic University of America, 1921), с. 51, 62–63",
-   "url": "https://books.google.com/books?id=qbILAAAAYAAJ",
-   "type": "Монография о зависимости поэмы Киневульфа от антифонария; известна по цитатам у Феннера",
+   "url": "https://archive.org/details/dependenceofpart00burg",
+   "type": "Монография о зависимости поэмы Киневульфа от антифонария (Catholic University of America, 1921); читана по OCR интернет-архива",
    "evidenceClass": "A1",
-   "accessState": "CATALOG_ONLY",
+   "accessState": "PARTIAL_OBJECT",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
    "rightsState": "RIGHTS_UNKNOWN",
    "publicationState": "REFERENCE",
    "holds": [
-    "ARCHIVE_HOLD",
     "RIGHTS_HOLD"
    ],
    "supports": [
-    "Довод против намеренности акростиха: «no ecclesiastical writer of that age [the early Middle Ages] is known to have pointed out the acrostic in question» (с. 63) — в передаче Феннера",
-    "Схема соответствия строк «Christ I» и антифонов (с. 51), включая добавочные «O Hierusalem», «O Virgo virginum», «O Rex Pacifice», «O mundi Domina»"
+    "с. 63, дословно: «some vigilant observers have pointed out that the seven O's in the Gregorian order form an acrostic if taken inversely … we obtain the words Ero cras» — акростих у Берджерта описан как факт, а не как отвергнутая гипотеза",
+    "Там же ссылки на первое печатное обсуждение: Everard Green, «On the words O Sapientia in the Kalendar», Archaeologia xlix, 223 (прим.), и H. Thurston, «The Great Antiphons: Heralds of Christmas», The Month cvi, 625 — Турстон считает намеренность вероятной",
+    "Там же: «no ecclesiastical writer of that age is known to have pointed out the acrostic in question» — утверждение о молчании средневековых свидетелей, а не об отсутствии акростиха",
+    "с. 49–51: список великих антифонов Liber Responsalis (Sapientia, Adonai, Radix, Clavis, Oriens, Rex gentium, Emmanuel), отсутствие трёх первых в «Christ I» объясняется утраченными листами Эксетерской книги",
+    "с. 62–65: варианты порядка антифонов (Амаларий/Мец, антифонарии Лукки и Толедо) и таблица порядков"
    ],
-   "limits": "Монография не открывалась: и схема, и фраза об акростихе известны только по цитате у Феннера (B1). Прямая проверка сняла бы зависимость от одного вторичного свидетеля."
+   "limits": "Читался OCR-слой интернет-архива, не изображение; страницы установлены по колонцифрам. Экземпляр Google Books (`qbILAAAAYAAJ`) не открывался — ссылка заменена на интернет-архив. Поиск Грина и Турстона по интернет-архиву пуст: запрос «ero cras» даёт единственный современный аудиоматериал, «the great antiphons» — только Britt, *The Hymns of the Breviary and Missal* (1922); HathiTrust из песочницы недоступен."
   },
   {
    "id": "SRC-PHOS-VE-MDZ-1693-OCR",

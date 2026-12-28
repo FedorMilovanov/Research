@@ -2920,3 +2920,9 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - HOLDs: RIGHTS_HOLD
 - Supports: С. 395, «Ein andres Adventlied. Veni, veni, Emmanuel» (в указателе — с. 395): «komm, o komm, Emmanuel! Erlös aus Banden Israel…»; Припев в немецком переводе: «Frohlock, es wird Emmanuel / Für dich geboren, Israel!» — будущее время («wird geboren») за 10 лет до Мора и за 12 лет до семистрофного латинского текста 1878 г.; Сборник печатает гимн без указания источника — то есть в 1868 г. немецкому читателю он уже дан как «старое» песнопение, но без адреса
 - Limits / caveats: Немецкий перевод, а не латинский текст: для истории припева это свидетельство рецепции, а не редакции. Источник, по которому сделан перевод, в книге не назван.
+
+## PHOS-009: Берджерт 1921 прочитан напрямую (2026-12-28)
+
+- `SRC-PHOS-VE-BURGERT-1921` — **страница открыта**: интернет-архив `dependenceofpart00burg` (Catholic University of America, 1921), OCR, с. 49–51 и 62–65. `ARCHIVE_HOLD` снят, `CATALOG_ONLY` → `PARTIAL_OBJECT`; остаётся `RIGHTS_HOLD` (перепечатка изображений не проверена).
+- Что даёт чтение: с. 63 описывает акростих *Ero cras* как установленный факт и ссылается на Эверарда Грина (*Archaeologia* xlix, 223 прим.) и Турстона (*The Month*, cvi, 625). Фраза «no ecclesiastical writer of that age is known to have pointed out the acrostic» идёт **после** и говорит о молчании средневековых свидетелей, а не об отсутствии акростиха.
+- Что осталось: сами Грин (1885/86) и Турстон не открыты; поиск по интернет-архиву пуст (полнотекстовый индекс старых журналов «ero cras» не содержит), HathiTrust из песочницы недоступен → `LOCATOR_HOLD` без изменений.
