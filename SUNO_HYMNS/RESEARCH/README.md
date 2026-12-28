@@ -83,6 +83,7 @@ Candidates in `DUTCH_HYMN_BACKLOG.md` are unrecorded as produced in the current 
 | `REVIEW_LOG_2026-10-25.md` | what I got wrong, pass by pass |
 | `LESSONS_AND_GUARDS.md` | the rules that came out of those failures |
 | `DOSSIER_HYMH-004_SIX_CAROLS_PUBLICATION_LAYERS.md` | the six Christmas carols: what is manuscript, what is a text-only print, what is a music print — and the three tested theses that did not survive |
+| `FACTCHECK_VCM_HYMNSFORGOD_2027-01.md` | the `hymnsforgod` cycle in the `video-channel-manager` repository, checked against this lane's source records: one refuted claim, two unverified dates, one silently resolved conflict, and A1 locators offered per post |
 
 ## Two method notes learned the hard way
 
