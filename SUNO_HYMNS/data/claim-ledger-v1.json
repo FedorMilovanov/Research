@@ -4208,20 +4208,18 @@
     "All four steps of the tested chain are confirmed, in this order, each with a named edition and printer.",
     "1841 is a date of composition reported by the translator, not the date of a print; the print is 1846. Keeping the two apart is the whole point of the layer discipline.",
     "Baker's changes to the text were small: \"Joyful and triumphant\" and \"Now in flesh appearing\".",
-    "Negative read in the 1861 hymnal itself: its tune table calls the melody \"Adeste fideles — Proper Tune — W. H. Monk ... 42\", naming no author. The ascription to Wade therefore is not carried by the 1861 first edition, whatever later editions and reference works say."
+    "Negative read in the 1861 hymnal itself: its tune table calls the melody \"Adeste fideles — Proper Tune — W. H. Monk ... 42\", naming no author. The ascription to Wade therefore is not carried by the 1861 first edition, whatever later editions and reference works say.",
+    "The fourth step is now read in the 1861 volume itself: hymn 42, headed \"Christmas\", carries Oakeley's four stanzas with Murray's \"O come, all ye faithful\" and the triple \"O come, let us adore Him\" refrain printed in full after stanzas 1 and 4. The volume names no translator for the text."
    ],
    "holds": [
-    "PUBLICATION_HOLD",
-    "EVIDENCE_HOLD"
+    "PUBLICATION_HOLD"
    ],
    "limits": [
     "The 1846 attribution to Oakeley in that collection is the reference work's statement; the tested thesis's \"печать 1846\" is confirmed as the earliest documented print, not necessarily as the first printing ever.",
     "Miller's 1869 book was not read; Oakeley's 1841 date is quoted at third hand (Oakeley to Miller to the reference work).",
-    "The English text of the hymn in the 1861 volume was not read (the incipit searches return nothing in this scan), so the chain Oakeley 1841 -> 1846 -> Murray 1852 -> 1861 still rests on the reference literature; only the tune attribution is now firsthand."
+    "The 1861 text is read from the OCR of the Baker copy; the composition of 1841, the 1846 Leeds print and Murray's 1852 hymnal still rest on the reference work and were not collated against copies."
    ],
-   "projectLevel": true,
-   "evidenceGap": "The English text of the hymn in the 1861 first edition of Hymns Ancient and Modern was not read: the incipit searches return no hit in the available scan, so only the tune's attribution is firsthand.",
-   "nextCheck": "Read hymn no. 42 in a copy of the 1861 edition whose text pages are legible, or the 1861 words-only edition; then the Oakeley chain can be stated from the print rather than from the reference literature."
+   "projectLevel": true
   },
   {
    "id": "CLM-HYMH004-HK-01",
@@ -4364,6 +4362,31 @@
     "King was read in archive.org OCR, introduction and first-rank index only; the body accounts were not read.",
     "The marks column is partly garbled by OCR: Ken, Wesley (Hark) and Toplady read 51 cleanly, \"Lo! He comes\" is restored from position and from Breed.",
     "King's 52-book sample is a 19th-century construction, not the Anglican Communion; his subtitle's \"whole Anglican Church\" is his own claim."
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-HK-07",
+   "topic": "Hark! The Herald Angels Sing: the 1861 hymnal form",
+   "claim": "In Hymns Ancient and Modern (1861), hymn 43 is \"Hark! the herald-angels sing\" in three stanzas — Madan's wording, with \"With the angelic host proclaim\" and \"Light and Life to all He brings\" — each stanza followed by the two-line refrain \"Hark! the herald-angels sing / Glory to the new-born King\". The hymn is printed twice, with a \"First Tune\" and a \"Second Tune\", which the index of first lines names \"Mendelssohn\" and \"Batchelor\". No author or translator is named on the page.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HYMH004-AM-1861",
+    "SRC-HYMH004-MADAN-1760"
+   ],
+   "notes": [
+    "This is the point where the eighteenth-century hymn becomes the modern one: three stanzas and a repeated two-line refrain, and the tune by which it is now known.",
+    "The wording is Madan's, not Whitefield's: \"with the angelic host\" stands where the 1753 print has no such line, and \"to all He brings\" where the 1753 print has \"around\".",
+    "The refrain is not new text: it is the hymn's own first couplet, repeated — the same device the 1782 New Version is credited with (CLM-HYMH004-HK-05), now in a hymnal that addresses the whole Church of England.",
+    "The three-stanza form follows Madan's stanzas closely: the incarnate-Godhead stanza and the second-birth stanza are kept, the rest of his six are not."
+   ],
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "limits": [
+    "Read from the OCR of the Baker copy; the tune names come from the index's columns, whose alignment in the OCR is imperfect, so the pairing \"first tune = Mendelssohn, second = Batchelor\" is the index's reading and was not verified against the notation.",
+    "The first edition's preface and stated editorial principles were not read, so the reason for the three-stanza abridgement is not documented here.",
+    "Later editions of 1868 and after, which add translators' names and change readings, were not read."
    ],
    "projectLevel": true
   },

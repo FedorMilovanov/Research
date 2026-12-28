@@ -3834,9 +3834,9 @@
   },
   {
    "id": "SRC-HYMH004-AM-1861",
-   "title": "Hymns Ancient and Modern for use in the Services of the Church, with accompanying tunes, musical editor William Henry Monk (London, 1861) — Internet Archive scan",
-   "url": "https://archive.org/details/hymnsancientmode00unse",
-   "type": "The 1861 first edition of the hymnal that closes the English text's chain; read here through its tune index and hymn index",
+   "title": "Hymns Ancient and Modern for use in the Services of the Church, with accompanying tunes, musical editor William Henry Monk (London, 1861) — the copy inscribed by Sir Henry Baker to the Lord Bishop of Argyll and the Isles, Internet Archive scan",
+   "url": "https://archive.org/details/modeance00chur",
+   "type": "The 1861 first edition, read here as a numbered tunes edition: the Christmas hymns 42 and 43 were read in full, together with the index of first lines",
    "evidenceClass": "A1",
    "accessState": "PARTIAL_OBJECT",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -3846,14 +3846,19 @@
     "PUBLICATION_HOLD"
    ],
    "supports": [
-    "The volume's tune table (leaf 26) lists \"Adeste fideles | Proper Tune | W. H. Monk ... 42\" — in 1861 the tune is called a \"Proper Tune\", arranged by the editor, with no author named",
-    "The hymn index (leaf 17) carries the entry \"Adeste fideles\"",
-    "The hymnal's own tune attributions in the same table are otherwise personal (Dykes, Croft, Monk, Havergal, Hermann Contractus), so the absence of a name for this tune is a deliberate editorial choice, not a layout accident"
+    "The copy's description notes it as a first edition inscribed on the front flyleaf to the Lord Bishop of Argyll and the Isles by Sir Henry Baker (IA item modeance00chur, 378 images)",
+    "Hymn 42, headed \"Christmas\", is \"O COME, all ye faithful, / Joyful and triumphant ; / O come ye, O come ye, to Bethlehem ; / Come and behold Him / Born, the King of Angels ; / O come, let us adore Him, / O come, let us adore Him, / O come, let us adore Him, Christ the Lord.\"",
+    "Its four stanzas are: 1 as above; 2 \"God of God, / Light of Light, / Lo ! He abhors not the Virgin's womb ; / Very God, / Begotten, not created\" ; 3 \"Sing, choirs of angels, / Sing in exultation, / Sing, all ye citizens of heaven above, / Glory to God / In the highest\" ; 4 \"Yea, Lord, we greet Thee, / Born this happy morning ; / Jesu, to Thee be glory given ; / Word of the Father, / Now in flesh appearing\". Stanzas 2 and 3 close with \"O come, let us adore Him, &c.\" — the triple refrain is printed in full for 1 and 4",
+    "The stanza is set to the text of Luke 2:15 printed above it: \"Let us now go even unto Bethlehem\"",
+    "Hymn 43, headed \"Christmas\", is \"HARK ! the herald-angels sing\" in three stanzas, each followed by the two-line refrain \"Hark ! the herald-angels sing / Glory to the new-born King\": 1 \"…Joyful, all ye nations, rise, / Join the triumph of the skies ; / With the angelic host proclaim / Christ is born in Bethlehem.\" ; 2 \"Christ, by highest heaven adored … Veiled in flesh the Godhead see ! / Hail, the Incarnate Deity ! … Jesus, our Emmanuel.\" ; 3 \"Hail, the heaven-born Prince of Peace ! … Light and Life to all He brings, / Risen with healing in His wings. / Mild He lays His glory by, / Born that man no more may die, / Born to raise the sons of earth, / Born to give them second birth.\"",
+    "The same hymn is printed twice, as \"Hymn 43. (First Tune.)\" and \"Hymn 43. (Second Tune.)\"; the index of first lines names the two tunes \"Mendelssohn\" and \"Batchelor\"",
+    "The index of first lines pairs \"O come, all ye faithful\" with the tune name \"Adeste fideles\" and the number 42, and \"Hark, the herald angels sing\" with the number 43 — the tune table of the other 1861 scan (hymnsancientmode00unse, leaf 26) lists \"Adeste fideles | Proper Tune | W. H. Monk ... 42\", so the number is the hymn's, not a page's",
+    "No author of any text is named on these hymns' pages: the 1861 first edition prints tune names and hymn numbers, not translators' names"
    ],
    "limits": [
-    "Searches for the English incipit (\"O come all ye faithful\") and for \"Yea, Lord, we greet Thee\" return no hit in this scan, so the hymn text itself was not read; the volume may be the tunes edition with texts abbreviated",
-    "Only the two index leaves were read; the hymn at p. 42 was not",
-    "No image was examined; page numbers come from the search index's leaves and the printed table"
+    "Read from the item's OCR text (hymns 36–45 plus the index of first lines), not from images; the notation is unreadable in OCR and was not assessed",
+    "The volume's title page, preface and the rest of the book were not read",
+    "The tune names come from the index's columns, whose alignment in the OCR is imperfect; they are recorded as the index's readings, and no musical claim is made from them"
    ]
   }
  ]
