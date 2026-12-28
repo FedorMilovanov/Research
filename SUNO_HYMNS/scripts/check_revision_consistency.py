@@ -186,7 +186,7 @@ def check_duplicate_sentences(findings: list[str]) -> None:
 
 
 def main() -> int:
-    catalog = json.loads(read(ROOT / "data/track-catalog-v1.json"))
+    catalog = json.loads(read(ROOT.parent / "HYMNS_RESEARCH" / "data" / "track-catalog-v1.json"))
     findings: list[str] = []
     check_revisions(catalog, findings)
     check_counts(findings)

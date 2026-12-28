@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only, fail-closed consistency checks for the SUNO_HYMNS project registries.
+"""Read-only, fail-closed consistency checks for the HYMNS_RESEARCH registries.
 
 Beyond per-record state validation this gate checks that the Markdown view and the JSON
 registry have not drifted apart, that every source and every claim has a traceable link to
@@ -16,6 +16,19 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[2]
 PROJECT = ROOT / "SUNO_HYMNS"
+# 2026-12-27: hymn research was split out of SUNO_HYMNS into its own department. The
+# registries, the catalogs and the dossiers live in HYMNS_RESEARCH; production
+# documents (SUNO/…, SING/…) stay in SUNO_HYMNS. The gate still reads both, because
+# every claim about a work must stay traceable to the package that quotes it.
+RESEARCH_ROOT = ROOT / "HYMNS_RESEARCH"
+
+
+def resolve(relative: str) -> Path:
+    """Resolve a registry-relative document path to the department that now owns it."""
+    path = Path(relative)
+    if path.parts and path.parts[0] in {"data", "RESEARCH"}:
+        return RESEARCH_ROOT / path
+    return PROJECT / path
 
 EVIDENCE_CLASSES = {"A1", "A2", "A3", "B1", "C", "D"}
 ACCESS_STATES = {"FULL_OBJECT_VERIFIED", "PARTIAL_OBJECT", "CATALOG_ONLY", "LINK_ONLY", "NOT_ACQUIRED"}
@@ -45,6 +58,13 @@ WORK_TYPES = {
     # metre is strict and authentic, so a strophic melody is possible, where the Greek
     # lamplighting hymn has no metre at all and can only be set through-composed.
     "ANCIENT_LATIN_HYMN",
+    # Added 2026-12-27 for PHOS-009: the opposite case to ANCIENT_LATIN_HYMN on every
+    # axis that matters. The antiphons behind it are ancient, but the Latin metrical
+    # text is first attested in print in 1693 and 1710; the metre is strict, but the
+    # stanza carries a two-line refrain the antiphons never had; and this is the one
+    # work in the series whose melody is documented in a manuscript — as a funeral
+    # trope, not as an Advent tune.
+    "METRICAL_LATIN_HYMN_FROM_ANTIPHONS",
 }
 CANDIDATE_STATES = {"OPEN", "ACTIVATED", "REJECTED", "SUPERSEDED"}
 CLAIM_STATES = {
@@ -60,7 +80,7 @@ CLAIM_STATES = {
 
 
 def load_json(relative: str, errors: list[str]) -> dict[str, Any]:
-    path = PROJECT / relative
+    path = resolve(relative)
     try:
         value = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
@@ -193,7 +213,7 @@ def check_prompt_verbatim(tracks: list[dict[str, Any]], errors: list[str]) -> No
             read_any = False
             for document in documents:
                 try:
-                    content = (PROJECT / document).read_text(encoding="utf-8")
+                    content = resolve(document).read_text(encoding="utf-8")
                 except OSError as exc:
                     if document == package:
                         errors.append(
@@ -287,7 +307,7 @@ def check_candidates(
                 f"candidate {candidate.get('id')}: only ACTIVATED candidates may name a track"
             )
 
-    backlog = PROJECT / "RESEARCH" / "DUTCH_HYMN_BACKLOG.md"
+    backlog = RESEARCH_ROOT / "RESEARCH" / "DUTCH_HYMN_BACKLOG.md"
     try:
         backlog_ids = set(re.findall(r"DUTCH-CAND-\d{3}", backlog.read_text(encoding="utf-8")))
     except OSError as exc:
@@ -305,8 +325,8 @@ def check_candidates(
     # apart on the page and together in the registry. An ID that appears in neither, or
     # twice, must fail here rather than go invisible.
     catalogs = (
-        PROJECT / "RESEARCH" / "DUTCH_HYMN_CATALOG.md",
-        PROJECT / "RESEARCH" / "ANCIENT_HYMNS_CATALOG.md",
+        RESEARCH_ROOT / "RESEARCH" / "DUTCH_HYMN_CATALOG.md",
+        RESEARCH_ROOT / "RESEARCH" / "ANCIENT_HYMNS_CATALOG.md",
     )
     catalog_ids: set[str] = set()
     seen_ids: list[str] = []
@@ -443,7 +463,7 @@ def main() -> int:
             print(f"ERROR: {error}", file=sys.stderr)
         return 1
     print(
-        "SUNO_HYMNS registry validation passed: "
+        "HYMNS_RESEARCH registry validation passed: "
         f"{len(source_ids)} sources, {len(author_ids)} authors, {len(track_ids)} tracks, "
         f"{len(claim_ids)} claims, {len(songbook_ids)} songbooks. Read-only."
     )

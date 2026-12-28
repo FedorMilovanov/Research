@@ -77,7 +77,7 @@ Each direction is recorded with: an ID, a one-line label, the prompt string, wha
 5. Автоматический анализ помогает обнаружить дефекты, но не заменяет прослушивание. Выравнивание заданного текста по аудио не доказывает, что все слова действительно спеты; при расхождении транскрипции, alignment и анализа указать спорный таймкод и проверить вручную, а не компенсировать неопределённость генерациями. Лайк, технический PASS, название «финальная версия» и завершение генерации не являются творческой приёмкой.
 6. В существующем `PROMPT_AND_VERSION_REGISTER.md` сохранить точный lyric revision, verbatim prompt, ID/ссылки обеих записей, настройки, родительский ID для доработок, расход и решение владельца. Отобранная мелодия и окончательно принятое аудио — отдельные решения; до последнего не объявлять песню финальной и не переходить к платному оформлению или публикации без соответствующего допуска.
 
-**После возобновления PHOS-008:** действующий шаг — бесплатный отбор существующих кандидатов и прослушивание владельцем; новых платных операций до его выбора не выполнять. См. разбор в [LESSONS_AND_GUARDS.md](../RESEARCH/LESSONS_AND_GUARDS.md#phos-008--платные-генерации-без-приёмки-06122026).
+**После возобновления PHOS-008:** действующий шаг — бесплатный отбор существующих кандидатов и прослушивание владельцем; новых платных операций до его выбора не выполнять. См. разбор в [LESSONS_AND_GUARDS.md](../../HYMNS_RESEARCH/RESEARCH/LESSONS_AND_GUARDS.md#phos-008--платные-генерации-без-приёмки-06122026).
 
 ## Per-work decisions (not project defaults)
 
@@ -88,7 +88,7 @@ Each direction is recorded with: an ID, a one-line label, the prompt string, wha
 | DUTCH-002 | Guitar excluded | part of the above per-work brief only |
 | DUTCH-003 | Either atmospheric guitar and cello, or a cappella with organ/cello/male ensemble entering after the sonnet's turn | `DISCUSSED_NOT_APPROVED` |
 | DUTCH-004 | Chamber setting — cello, contrabass, theorbo, small organ pad, one flute line; two-voice choir from verse 4, four parts only in verse 7; ♩=65, 3/4 | `AUTHORED` in the production package; never generated |
-| **Раздел исследований** (`RESEARCH/RESEARCH_LANE_NOT_FOR_SINGING.md`) | Правила текста, стиля, произношения и экспорта к карточкам этой рубрики **не применяются**: они не поются и не публикуются как треки. Там не бывает русского текста для пения, стилевых направлений, обложек и подсчётов — только чтение источников и материал для статей. Первая карточка — PHOS-004 | `OWNER_DECISION_2026-10-27` |
+| **Раздел исследований** (`HYMNS_RESEARCH/RESEARCH/RESEARCH_LANE_NOT_FOR_SINGING.md`) | Правила текста, стиля, произношения и экспорта к карточкам этой рубрики **не применяются**: они не поются и не публикуются как треки. Там не бывает русского текста для пения, стилевых направлений, обложек и подсчётов — только чтение источников и материал для статей. Первая карточка — PHOS-004 | `OWNER_DECISION_2026-10-27` |
 | DUTCH-CAND-021 (*Heerlijckheyds Loff*) | Male monastic ensemble and epic organ — **and a duplication risk:** the same brief appears under DUTCH-002, and with no verbatim prompts held, it is not now determinable whether one prompt was reused for two poems | `DISCUSSED_NOT_APPROVED` |
 
 ## Pronunciation marks
@@ -165,7 +165,7 @@ The owner prefers cinematic, restrained, muted grading rather than oversaturated
 
 ## Failure guards
 
-Added 2026-10-25 after the DUTCH-005 session. Each line here answers an error that actually happened; the evidence is in [`../RESEARCH/LESSONS_AND_GUARDS.md`](../RESEARCH/LESSONS_AND_GUARDS.md).
+Added 2026-10-25 after the DUTCH-005 session. Each line here answers an error that actually happened; the evidence is in [`../RESEARCH/LESSONS_AND_GUARDS.md`](../../HYMNS_RESEARCH/RESEARCH/LESSONS_AND_GUARDS.md).
 
 1. **A rhyme may cost a word, never a meaning.** Any slot where rhyme changed a word gets a verdict in the work's lyric file — *kept because …* or *reverted*. A word that exists only for the rhyme is a rewrite.
 2. **One trade, one decision, all stanzas.** If rhyme is rolled back in one stanza for a reason, the same trade in another stanza is rolled back too, in the same revision. Do not ship a text that is literal in stanza 1 and free in stanza 2 for the same cause.

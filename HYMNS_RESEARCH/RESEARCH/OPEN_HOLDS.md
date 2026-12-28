@@ -15,10 +15,10 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 17 | 29 |
-| `LOCATOR_HOLD` | 38 | 19 |
-| `EVIDENCE_HOLD` | 5 | 13 |
-| `RIGHTS_HOLD` | 147 | 43 |
+| `ARCHIVE_HOLD` | 31 | 38 |
+| `LOCATOR_HOLD` | 51 | 27 |
+| `EVIDENCE_HOLD` | 7 | 17 |
+| `RIGHTS_HOLD` | 187 | 48 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -56,6 +56,34 @@
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-TEDEUM-TEXT` — Латинский текст Te Deum по римской официальной редакции (Liber Usualis) и древнейший список — Бангорский антифонарий  
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-BERRY-1966` — Mother Thomas More (Mary Berry), «O come, O come, Emmanuel», The Musical Times 107/1483 (сентябрь 1966), с. 772  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-COFFIN-1916` — Henry Sloane Coffin, Ambrose White Vernon (eds.), Hymns of the Kingdom of God, revised (New York: A. S. Barnes Company, 1916), № 37  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-DANIEL-1844` — Hermann Adalbert Daniel, Thesaurus Hymnologicus, t. II (Leipzig, 1844), с. 336  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-DANIEL-1844-SCAN` — Hermann Adalbert Daniel, Thesaurus hymnologicus, t. II (Leipzig: J. T. Loeschke, 1844) — скан Internet Archive `thesaurushymnol02danigoog` (New York Public Library, Google)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-FENNER-2014` — Chris Fenner, «VENI EMMANUEL and its manuscript sources», The Hymn 65/1 (зима 2014), 21–26  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-GUILLOUX-2012` — Fabien Guilloux, «Musique et liturgie aux cordelières de Saint-Marcel, à propos de quatre processionnaux manuscrits (15e-17e siècles)», Archivum franciscanum historicum 105 (2012), 9–50  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PERMISSION_REQUIRED`
+- `SRC-PHOS-VE-HYMNAL-NOTED-P2` — The Hymnal Noted, Part II (слова 1855; издание с напевами 1856; London: J. A. Novello)  
+  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-KNOX-1939` — Ronald A. Knox, «O come, thou Wisdom whose decree», The Westminster Hymnal (London, 1939)  
+  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-MOHR` — Joseph Hermann Mohr, Cäcilia (1874) и Cantiones Sacrae (1878) — семистрофная форма; припев этой формы в описаниях расходится  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-MUSIC-CHURCH-HYMNARY-1901` — The Music of the Church Hymnary, ed. J. Cowen, J. Love (London, 1901), с. 156 — о проверке лиссабонских миссалов  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum (Кёльн: 1-е изд. 1633 — утрачено; 7-е изд. 1710, с. 269; переиздания до 1868)  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-RAINBOW-1959` — Bernarr Rainbow, «Thomas Helmore—II. The mystery of Veni Emmanuel», The Musical Times 100/1401 (ноябрь 1959), 621–622  
+  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
+  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-WESTMINSTER-1939-BIB` — The Westminster Hymnal (London: Burns & Oates, 1939), «New, revised ed.» — библиографические записи Open Library OL17200206M (с предисловием Дэвида Мэтью) и OL14967099M (music ed., ISBN 0223302945, OCLC 233140422)  
+  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-FONTAINE` — Жак Фонтен, «Ambroise de Milan: Hymnes» (Paris: Les Éditions du Cerf, 1992), с. 266–275  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PERMISSION_REQUIRED`
 - `SRC-PSALMENGEZ-1938-75` — Psalmen en Gezangen (Hervormde Bundel 1938), Gezang 75, p. 501, nr. 239  
@@ -121,6 +149,24 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-SIX-BOOKS-BETHLEHEM-DATING` — «Шестикнижное сказание» — вифлеемская традиция: не менее пяти сирийских рукописей V–VI вв., датировка IV веком  
   статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
+- `CLM-PHOS-VE-1710-FIVE-STANZAS` — Форма 1710 г.: пять строф, без Sapientia и Rex gentium  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-BERRY-1966-FIND` — Берри 1966: BnF Latin 10581, «Bone Iesu dulcis cunctis»  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-BNF10581-ORIGIN` — Происхождение рукописи: женский францисканский монастырь в Париже, а не Mo и не мужской Сен-Марсель  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-HN-DOUBLE-DATE` — Hymnal Noted, ч. II: слова 1855, музыка 1856 — одна дата недопустима  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-KNOX-FIRST-FULL` — Превосходная степень: Нокс 1939 — первый полный одноавторский семистрофный перевод как один гимн  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-PSALTERIOLUM-1633` — Psalteriolum: первое издание 1633, 7-е — 1710, переиздания до 1868  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-REFRAIN-VARIANT` — Припев: «nascetur» и «est natus» — два чтения, а не одно  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-TENEBRAS-VARIANT` — «Dirasque noctis tenebras» и «Dirasque mortis tenebras» — две редакции одной строки  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-TRIPLEX-1693` — Triplex Horologium 1693: свидетельство старше 1710  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 
 ## `LOCATOR_HOLD`
 
@@ -190,6 +236,32 @@
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-TEDEUM-TEXT` — Латинский текст Te Deum по римской официальной редакции (Liber Usualis) и древнейший список — Бангорский антифонарий  
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-ANTIPHONS-BNF17436` — BnF, Archives et manuscrits, notice «Latin 17436» (Antiphonaire dit de Compiègne / de Charles le Chauve)  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-BAPTIST-VOLGA-2018` — М. Шевцов, «Классика рождественских гимнов–1. Приди, приди, Эммануил!», baptist-volga.ru, 19.12.2018  
+  доступ: `FULL_OBJECT_VERIFIED`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-BAPTIST-VOLGA-ZEN` — Перепубликация того же материала в канале «Баптисты Нижней Волги» (Дзен), 19.12.2018  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-BNF10581` — BnF, Latin 10581, vers 1500 — «Rituel à l'usage d'une abbaye de femmes»: заупокойный троп «Bone Iesu dulcis cunctis» на ff. 89v–101r  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-DANIEL-1844` — Hermann Adalbert Daniel, Thesaurus Hymnologicus, t. II (Leipzig, 1844), с. 336  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-HN-SCAN` — The Hymnal Noted, Parts I & II (London: Novello) — скан Internet Archive `bub_gb_2E3Dya5ON5oC`, гимн 65 (или 30), с. 131  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-HYMNAL-NOTED-P2` — The Hymnal Noted, Part II (слова 1855; издание с напевами 1856; London: J. A. Novello)  
+  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-HYMNOLOGY-ARCHIVE` — Chris Fenner, «O come, O come, Emmanuel», Hymnology Archive (21 ноября 2018, ред. 29 сентября 2022)  
+  доступ: `FULL_OBJECT_VERIFIED`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-HYMNSTUDIES-2021` — hymnstudiesblog, статья об «O come, O come, Emmanuel» (13 мая 2021)  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-KNOX-1939` — Ronald A. Knox, «O come, thou Wisdom whose decree», The Westminster Hymnal (London, 1939)  
+  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-MOHR` — Joseph Hermann Mohr, Cäcilia (1874) и Cantiones Sacrae (1878) — семистрофная форма; припев этой формы в описаниях расходится  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-MOHR-1878-SCAN` — Joseph Mohr, Cantiones Sacrae (Ratisbon – New York – Cincinnati: Frederick Pustet, 1878) — оцифрованный экземпляр University of Virginia (Internet Archive, CantionesSacrae)  
+  доступ: `FULL_OBJECT_VERIFIED`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
+  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-B3` — Universitätsbibliothek Düsseldorf, MS B-3, л. 269r, ок. 810–829 — древнейший список семистрофной формы  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-BNF12044` — BnF, Paris, Latin 12044, л. 7v, XII в. — мелодический инципит  
@@ -239,6 +311,22 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-OXY-SETTING-HYPOTHESES` — Где пелся Оксиринхский гимн: евхаристия (Вольбергс), агапа и солист (Уршпрунг) — три гипотезы, ни одна не доказана  
   статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
+- `CLM-PHOS-VE-BAPTIST-VOLGA-ERRORS` — Русский первичный свидетель 2018 г.: две ошибки и границы атрибуции  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-BNF10581-CONFLICT` — ЗАКРЫТО: BnF Latin 10581 — «Rituel à l'usage d'une abbaye de femmes», vers 1500, cordelières de Saint-Marcel  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-BNF10581-ORIGIN` — Происхождение рукописи: женский францисканский монастырь в Париже, а не Mo и не мужской Сен-Марсель  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-HN-DOUBLE-DATE` — Hymnal Noted, ч. II: слова 1855, музыка 1856 — одна дата недопустима  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-KNOX-FIRST-FULL` — Превосходная степень: Нокс 1939 — первый полный одноавторский семистрофный перевод как один гимн  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-NEALE-1855-REVISION` — Ревизия 1855: «ransom» и «shall be born»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-PHOS-VE-OLDEST-LIST-BNF17436` — Древнейшая серия антифонов: BnF Latin 17436, 860–877  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-TRIPLEX-1693` — Triplex Horologium 1693: свидетельство старше 1710  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-PHOS-VRG-SEVEN-STANZAS` — Семистрофная форма — выбор самой рукописной традиции, а не правка проекта  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-REVIUS-1630` — Hy droech onse smerten: first publication and genre  
@@ -254,6 +342,10 @@
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-OTM-001-COOK-TITLES` — Stephen Cook — Titles of Psalms (6), Mikra: Biblical studies (2015)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum (Кёльн: 1-е изд. 1633 — утрачено; 7-е изд. 1710, с. 269; переиздания до 1868)  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
+  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-AUG372` — Проповедь 372 «На Рождество Господне», приписываемая Августину, — цитата шестой строфы с именем Амвросия  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-R-OVER-YSSEL-1630-WORK` — Over-Ysselsche sangen en dichten — 1630 edition as underlying work  
@@ -283,6 +375,14 @@
   статус: `EVIDENCE_HOLD`
 - `CLM-OTM-002-LEVITES-288` — OTM-002: Организация левитского хора (1 Пар 25:1–7)  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-1710-FIVE-STANZAS` — Форма 1710 г.: пять строф, без Sapientia и Rex gentium  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-MELODY-NOT-ADVENT` — Напев не адвентский: функция и датировка по письменным источникам  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-REFRAIN-VARIANT` — Припев: «nascetur» и «est natus» — два чтения, а не одно  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-PHOS-VE-TRIPLEX-1693` — Triplex Horologium 1693: свидетельство старше 1710  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-REES-MEDITATIEN-1674` — The four-poem Rees group and the 1674 pamphlet  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-REVIUS-1630` — Hy droech onse smerten: first publication and genre  
@@ -318,6 +418,8 @@
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-PHOS-SHOEMAKER-2008-KOLLYRIDIANS` — Stephen J. Shoemaker, «Epiphanius of Salamis, the Kollyridians, and the Early Dormition Narratives: The Cult of the Virgin in the Fourth Century», Journal of Early Christian Studies 16.3 (2008): 371–401, DOI 10.1353/earl.0.0185 — аннотация прочитана, полный текст за пейволлом  
   доступ: `LINK_ONLY`, права: `PERMISSION_REQUIRED`
+- `SRC-PHOS-VE-GUILLOUX-2012` — Fabien Guilloux, «Musique et liturgie aux cordelières de Saint-Marcel, à propos de quatre processionnaux manuscrits (15e-17e siècles)», Archivum franciscanum historicum 105 (2012), 9–50  
+  доступ: `CATALOG_ONLY`, права: `PERMISSION_REQUIRED`
 - `SRC-PHOS-VRG-FONTAINE` — Жак Фонтен, «Ambroise de Milan: Hymnes» (Paris: Les Éditions du Cerf, 1992), с. 266–275  
   доступ: `CATALOG_ONLY`, права: `PERMISSION_REQUIRED`
 - `SRC-PHOS-VRG-GRMS2017` — «Ambrosian Hymns: Evidence for Roman Music of Late Antiquity?», Greek and Roman Musical Studies 5/1 (2017), 104–122  

@@ -3,7 +3,7 @@
 **Started:** 2026-10-25, after the DUTCH-005 session (v0.5 → v0.8 in one day, ten image battles).
 **Purpose:** the same classes of error kept recurring across agents and across revisions. This file names them, gives the evidence, and points at the check or rule that now catches each one. It is a working register, not an apology: add to it, do not rewrite it.
 
-**Read this before** drafting a lyric, applying a review, or generating artwork. The mechanical guards are in `../scripts/` and run in CI; the editorial guards are in `../SUNO/STYLE_AND_PRODUCTION_RULES.md` § Failure guards.
+**Read this before** drafting a lyric, applying a review, or generating artwork. The mechanical guards are in `../scripts/` and run in CI; the editorial guards are in `../../SUNO_HYMNS/SUNO/STYLE_AND_PRODUCTION_RULES.md` § Failure guards.
 
 ---
 
@@ -186,7 +186,7 @@ catalogues was rewritten within the same session, and part 11 carries a pointer 
 
 После первой пары «Приди, Искупитель народов» агент продолжил платные генерации, каверы, mashup, extensions и разделение на stems без прослушивания и выбора владельца. Аудит 08.12.2026 подтвердил не менее 156 аудиообъектов (104 записи/фрагмента, 52 stems); общий баланс между проверками снизился с 717 до 57 кредитов. Это дельта аккаунта, не точная атрибуция всех расходов одному гимну. Ни одна запись не была принята владельцем как финальная. Автоматический анализ и alignment противоречили друг другу на слове «засияет»; новые генерации не разрешили доказательную неопределённость. Названия «финальная версия» были преждевременны.
 
-**Что останавливает повторение:** обязательный [SUNO Creative Loop](../SUNO/STYLE_AND_PRODUCTION_RULES.md#suno-creative-loop--проба-выбор-доработка). Один пробный баттл, затем STOP_GENERATION до решения владельца; существующие варианты сначала прослушиваются, платный бюджет ограничивается конкретной итерацией. Приёмка мелодии и итогового аудио раздельна. Утверждённые строки защищены от тихих правок; спорные ударения и полноту исполнения проверяют по аудио, а не только по количеству слогов или синхронизации заданного текста. Уроки редактуры PHOS-008 включены в существующие разделы правил, без отдельного конкурирующего регламента.
+**Что останавливает повторение:** обязательный [SUNO Creative Loop](../../SUNO_HYMNS/SUNO/STYLE_AND_PRODUCTION_RULES.md#suno-creative-loop--проба-выбор-доработка). Один пробный баттл, затем STOP_GENERATION до решения владельца; существующие варианты сначала прослушиваются, платный бюджет ограничивается конкретной итерацией. Приёмка мелодии и итогового аудио раздельна. Утверждённые строки защищены от тихих правок; спорные ударения и полноту исполнения проверяют по аудио, а не только по количеству слогов или синхронизации заданного текста. Уроки редактуры PHOS-008 включены в существующие разделы правил, без отдельного конкурирующего регламента.
 
 ## 3. Mechanical hazards
 
