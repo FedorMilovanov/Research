@@ -57,7 +57,8 @@ jobs:
             scripts/validate_bratsky_listok_authority_manifest.py \
             scripts/validate_genesis6_authority_manifest.py \
             scripts/check_heart_source_closure.py \
-            scripts/normalize_baptist_proof_ledger.py
+            scripts/normalize_baptist_proof_ledger.py \
+            scripts/validate_department_layout.py
           do
             python3 -c 'from pathlib import Path; import sys; p=Path(sys.argv[1]); compile(p.read_text(encoding="utf-8"), str(p), "exec")' "$path"
           done
@@ -85,6 +86,15 @@ jobs:
           PRODUCT_REPO: ../Product
           GILL_PRODUCT_REPO: ../Product
         run: python3 scripts/validate_repository_authority_integrity.py
+
+      # Отделы появлялись по одному, каждый со своим актом власти, и вопрос «где живёт эта тема»
+      # отвечался по памяти. Этот шаг отвечает на него одним файлом и падает на необъявленном
+      # каталоге верхнего уровня, а не тихо заводит вторую лану для уже занятого предмета.
+      # Перекрытия по теме — объявленный долг с зафиксированным числом (реестр), не разрешение.
+      - name: Departments are declared in one registry
+        working-directory: Research
+        run: |
+          python3 -B scripts/validate_department_layout.py --check
 
       - name: Guard Reformation evidence on every pull request
         working-directory: Research
