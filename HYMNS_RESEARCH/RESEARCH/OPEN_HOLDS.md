@@ -15,10 +15,10 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 55 | 64 |
-| `LOCATOR_HOLD` | 74 | 55 |
+| `ARCHIVE_HOLD` | 56 | 64 |
+| `LOCATOR_HOLD` | 75 | 55 |
 | `EVIDENCE_HOLD` | 25 | 41 |
-| `RIGHTS_HOLD` | 224 | 76 |
+| `RIGHTS_HOLD` | 227 | 76 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -100,6 +100,8 @@
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-BURGERT-1921` — Edward Burgert, The Dependence of Part I of Cynewulf's Christ upon the Antiphonary (Washington, D.C.: Catholic University of America, 1921), с. 51, 62–63  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-CAECILIA-1874-MDZ` — MDZ / BSB `bsb11179857` — *Cäcilia. Organ für katholische Kirchenmusik*, 13.1874 (Trier: Grach), 122 скана  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-COFFIN-1916` — Henry Sloane Coffin, Ambrose White Vernon (eds.), Hymns of the Kingdom of God, revised (New York: A. S. Barnes Company, 1916), № 37  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-DANIEL-1844` — Hermann Adalbert Daniel, Thesaurus Hymnologicus, t. II (Leipzig, 1844), с. 336  
@@ -388,6 +390,8 @@
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-BNF10581` — BnF, Latin 10581, vers 1500 — «Rituel à l'usage d'une abbaye de femmes»: заупокойный троп «Bone Iesu dulcis cunctis» на ff. 89v–101r  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-CAECILIA-1874-MDZ` — MDZ / BSB `bsb11179857` — *Cäcilia. Organ für katholische Kirchenmusik*, 13.1874 (Trier: Grach), 122 скана  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-DANIEL-1844` — Hermann Adalbert Daniel, Thesaurus Hymnologicus, t. II (Leipzig, 1844), с. 336  
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-HN-SCAN` — The Hymnal Noted, Parts I & II (London: Novello) — скан Internet Archive `bub_gb_2E3Dya5ON5oC`, гимн 65 (или 30), с. 131  

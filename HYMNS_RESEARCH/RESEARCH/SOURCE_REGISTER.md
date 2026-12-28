@@ -2875,3 +2875,46 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Printed pages: title page; printed p. 253 (leafNum 289), Psalm XCVIII, Second Part
 - Supports: Internet Archive catalog metadata and title-page PDF text identify the London 1719 imprint for J. Clark, R. Ford and R. Cruttenden; The OCR of printed p. 253 (leafNum 289 in chrtwimi00watt) reads Psalm XCVIII. Second Part and presents Joy to the World, the Lord is come with four stanza passages; the OCR does not reliably preserve every stanza numeral; The OCR heading reading is “The Mediant Coming and Kingdom”; its spelling is retained as an OCR observation, not normalized without the facsimile; The independent page-number map associates leafNum 289 with pageNumber 253
 - Limits / caveats: OCR, PDF text and the page-number map are textual access layers, not visual inspection of the printed page; No complete visual page/PDF or note-for-note collation was acquired; the Hymnology Fig. 1 image URL is only a discovery lead; The OCR does not establish a Christmas occasion, ANTIOCH, or the later text+tune pairing; Rights for storing and reusing the digitized object remain unknown; The exact printed-page/leaf locator is an OCR/page-map reading; visual page verification remains open.; The named hymn/leaf/page locator is verified only in the OCR/page-map layer; visual printed-page verification remains open and LOCATOR_HOLD is retained.
+
+## PHOS-009: пополнение 2026-12-28 (вторая волна) — Cantiones sacrae 1878 в MDZ, Cäcilia 1874, немецкий сборник 1868
+
+## SRC-PHOS-VE-MOHR-1878-MDZ — MDZ / BSB `bsb11374120` — *Cantiones sacrae. Sammlung lateinischer Kirchengesänge für gemischten Chor* (Regensburg: Pustet, 1878), экземпляр Liturg. 864 s#Beibd.1, 442 скана, постраничный OCR
+
+- URL: https://www.digitale-sammlungen.de/en/view/bsb11374120
+- Secondary URL: https://api.digitale-sammlungen.de/ocr/bsb11374120/92
+- Source role/type: Печатный первоисточник (певческий сборник с нотацией); постраничный OCR
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Гимн № 36 «Veni, o Sapientia», печатные с. 82–83 (сканы 92–93, номера серии [288.]–[289.]): строфы 1–4 на с. 82 — Sapientia, Adonai, Jesse virgula, Clavis Davidica; строфы 5–7 на с. 83 — Oriens, Rex gentium, Emmanuel; Припев в нотации: «Gaude, gaude, o Israel! Mox vé-niet Emmánuël», с репризами 1–4 и 2–4 — второе, независимое от интернет-архива чтение той же страницы; Над заголовком гимна стоит «1625» — не дата Мора (ум. 1892) и не год издания книги; смысл не установлен
+- Limits / caveats: Прочитан OCR нотной страницы; предисловия в книге нет, поэтому «1625» не объяснено ни в самом издании, ни по контексту. Права на перепечатку не проверялись.
+
+## SRC-PHOS-VE-CAECILIA-1874-MDZ — MDZ / BSB `bsb11179857` — *Cäcilia. Organ für katholische Kirchenmusik*, 13.1874 (Trier: Grach), 122 скана
+
+- URL: https://www.digitale-sammlungen.de/en/view/bsb11179857
+- Source role/type: Периодика (журнал церковной музыки); оцифрован частично
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: COARSE_LOCATOR_ONLY
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+- Supports: Том *Cäcilia* 13.1874 существует и оцифрован, но в объекте только 122 скана; Поиск внутри тома: ни «Emmanuel», ни «Sapientia» не находятся — гимн Мора в оцифрованную часть не попал
+- Limits / caveats: Отсутствие гимна в этом объекте не значит его отсутствия в 1874 г.: том оцифрован неполно. Дата «1874» для первых двух дополнительных строф остаётся по Феннеру.
+
+## SRC-PHOS-VE-HYMNEN-1868 — *Die Hymnen der katholischen Kirche* (Mainz: Kupferberg, 1868), с. 395 — немецкий «Veni, veni, Emmanuel» с припевом в будущем времени
+
+- URL: https://www.digitale-sammlungen.de/en/view/bsb11289333
+- Secondary URL: https://api.digitale-sammlungen.de/ocr/bsb11289333/405
+- Source role/type: Немецкий гимнологический сборник с переводами; оцифрован (Аугсбург, Staats- und Stadtbibliothek)
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: С. 395, «Ein andres Adventlied. Veni, veni, Emmanuel» (в указателе — с. 395): «komm, o komm, Emmanuel! Erlös aus Banden Israel…»; Припев в немецком переводе: «Frohlock, es wird Emmanuel / Für dich geboren, Israel!» — будущее время («wird geboren») за 10 лет до Мора и за 12 лет до семистрофного латинского текста 1878 г.; Сборник печатает гимн без указания источника — то есть в 1868 г. немецкому читателю он уже дан как «старое» песнопение, но без адреса
+- Limits / caveats: Немецкий перевод, а не латинский текст: для истории припева это свидетельство рецепции, а не редакции. Источник, по которому сделан перевод, в книге не назван.

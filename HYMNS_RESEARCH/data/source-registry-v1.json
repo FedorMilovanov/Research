@@ -6070,6 +6070,69 @@
     "The named hymn/leaf/page locator is verified only in the OCR/page-map layer; visual printed-page verification remains open and LOCATOR_HOLD is retained."
    ],
    "printedPages": "title page; printed p. 253 (leafNum 289), Psalm XCVIII, Second Part"
+  },
+  {
+   "id": "SRC-PHOS-VE-MOHR-1878-MDZ",
+   "title": "MDZ / BSB `bsb11374120` — *Cantiones sacrae. Sammlung lateinischer Kirchengesänge für gemischten Chor* (Regensburg: Pustet, 1878), экземпляр Liturg. 864 s#Beibd.1, 442 скана, постраничный OCR",
+   "url": "https://www.digitale-sammlungen.de/en/view/bsb11374120",
+   "secondaryUrl": "https://api.digitale-sammlungen.de/ocr/bsb11374120/92",
+   "type": "Печатный первоисточник (певческий сборник с нотацией); постраничный OCR",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Гимн № 36 «Veni, o Sapientia», печатные с. 82–83 (сканы 92–93, номера серии [288.]–[289.]): строфы 1–4 на с. 82 — Sapientia, Adonai, Jesse virgula, Clavis Davidica; строфы 5–7 на с. 83 — Oriens, Rex gentium, Emmanuel",
+    "Припев в нотации: «Gaude, gaude, o Israel! Mox vé-niet Emmánuël», с репризами 1–4 и 2–4 — второе, независимое от интернет-архива чтение той же страницы",
+    "Над заголовком гимна стоит «1625» — не дата Мора (ум. 1892) и не год издания книги; смысл не установлен"
+   ],
+   "limits": "Прочитан OCR нотной страницы; предисловия в книге нет, поэтому «1625» не объяснено ни в самом издании, ни по контексту. Права на перепечатку не проверялись."
+  },
+  {
+   "id": "SRC-PHOS-VE-CAECILIA-1874-MDZ",
+   "title": "MDZ / BSB `bsb11179857` — *Cäcilia. Organ für katholische Kirchenmusik*, 13.1874 (Trier: Grach), 122 скана",
+   "url": "https://www.digitale-sammlungen.de/en/view/bsb11179857",
+   "type": "Периодика (журнал церковной музыки); оцифрован частично",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "ARCHIVE_HOLD",
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Том *Cäcilia* 13.1874 существует и оцифрован, но в объекте только 122 скана",
+    "Поиск внутри тома: ни «Emmanuel», ни «Sapientia» не находятся — гимн Мора в оцифрованную часть не попал"
+   ],
+   "limits": "Отсутствие гимна в этом объекте не значит его отсутствия в 1874 г.: том оцифрован неполно. Дата «1874» для первых двух дополнительных строф остаётся по Феннеру."
+  },
+  {
+   "id": "SRC-PHOS-VE-HYMNEN-1868",
+   "title": "*Die Hymnen der katholischen Kirche* (Mainz: Kupferberg, 1868), с. 395 — немецкий «Veni, veni, Emmanuel» с припевом в будущем времени",
+   "url": "https://www.digitale-sammlungen.de/en/view/bsb11289333",
+   "secondaryUrl": "https://api.digitale-sammlungen.de/ocr/bsb11289333/405",
+   "type": "Немецкий гимнологический сборник с переводами; оцифрован (Аугсбург, Staats- und Stadtbibliothek)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "С. 395, «Ein andres Adventlied. Veni, veni, Emmanuel» (в указателе — с. 395): «komm, o komm, Emmanuel! Erlös aus Banden Israel…»",
+    "Припев в немецком переводе: «Frohlock, es wird Emmanuel / Für dich geboren, Israel!» — будущее время («wird geboren») за 10 лет до Мора и за 12 лет до семистрофного латинского текста 1878 г.",
+    "Сборник печатает гимн без указания источника — то есть в 1868 г. немецкому читателю он уже дан как «старое» песнопение, но без адреса"
+   ],
+   "limits": "Немецкий перевод, а не латинский текст: для истории припева это свидетельство рецепции, а не редакции. Источник, по которому сделан перевод, в книге не назван."
   }
  ]
 }
