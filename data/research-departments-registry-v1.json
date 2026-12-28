@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "registryId": "RESEARCH-DEPARTMENTS-REGISTRY-V1",
+  "asOf": "2026-12-28",
+  "mapDocument": "DEPARTMENTS.md",
+  "kindVocabulary": [
+    "department",
+    "production",
+    "infrastructure",
+    "intake",
+    "archive",
+    "authority",
+    "presentation"
+  ],
+  "statusVocabulary": [
+    "active",
+    "legacy-pointer",
+    "absorb-pending"
+  ],
+  "overlapsAcknowledged": 5,
+  "policy": {
+    "everyTopLevelDirectoryMustBeDeclared": true,
+    "declaredPathMustExist": true,
+    "purposeMustNameItsSource": true,
+    "overlapCountCannotGrowSilently": true,
+    "mapIsGeneratedNotHandWritten": true,
+    "validatorMustBeReadOnly": true
+  },
+  "departments": [
+    {
+      "path": "archive-ledgers",
+      "kind": "archive",
+      "status": "active",
+      "subject": "archive-ledgers",
+      "purpose": "Реестры выведенных из работы ветвей.",
+      "purposeSource": "archive-ledgers/README.md"
+    },
+    {
+      "path": "BIBLE_CORPUS",
+      "kind": "authority",
+      "status": "active",
+      "subject": "bible-corpus",
+      "purpose": "Права и происхождение библейских корпусов (один акт власти).",
+      "purposeSource": "BIBLE_CORPUS/00_BIBLE_CORPUS_RIGHTS_PROVENANCE_AUTHORITY_2026-08-06.md"
+    },
+    {
+      "path": "1_PETER_BOT",
+      "kind": "department",
+      "status": "active",
+      "subject": "1-peter",
+      "purpose": "Корпус исследования 1 Петра и связанного материала.",
+      "purposeSource": "1_PETER_BOT/README.md"
+    },
+    {
+      "path": "1_КОРИНФЯНАМ_11",
+      "kind": "department",
+      "status": "active",
+      "subject": "1-corinthians-11",
+      "purpose": "1 Коринфянам 11:2–16 — мастер-досье и архитектура исследовательской серии.",
+      "purposeSource": "1_КОРИНФЯНАМ_11/00_1COR11_MASTER_AUTHORITY_INDEX_AND_SERIES_ARCHITECTURE.md"
+    },
+    {
+      "path": "1КОРИНФЯНАМ_11_ПОКРЫВАЛО",
+      "kind": "department",
+      "status": "legacy-pointer",
+      "subject": "1-corinthians-11",
+      "purpose": "Легаси-указатель текущей власти по 1 Кор 11:2–16 (сам называет себя legacy).",
+      "purposeSource": "1КОРИНФЯНАМ_11_ПОКРЫВАЛО/00ZZZZZZZZZZZZZZZZZZZZZ_CURRENT_AUTHORITY_POINTER_2026-08-10.md"
+    },
+    {
+      "path": "APOSTASY",
+      "kind": "department",
+      "status": "active",
+      "subject": "apostasy",
+      "purpose": "Отступничество: библейско-богословское досье, три файла.",
+      "purposeSource": "APOSTASY/00_APOSTASY_BIBLICAL_THEOLOGY_DOSSIER.md"
+    },
+    {
+      "path": "G3_HISTORY",
+      "kind": "department",
+      "status": "active",
+      "subject": "g3-history",
+      "purpose": "Досье Tom Buck: постатейный реестр аудита.",
+      "purposeSource": "G3_HISTORY/BUCK_ITEMS/README.md"
+    },
+    {
+      "path": "HYMNS_RESEARCH",
+      "kind": "department",
+      "status": "active",
+      "subject": "hymns",
+      "purpose": "Отдел исследования гимнов: досье, каталоги, реестры источников и тезисов, HOLD-ы, гейт.",
+      "purposeSource": "HYMNS_RESEARCH/README.md"
+    },
+    {
+      "path": "LE_CANON_SUCRE",
+      "kind": "department",
+      "status": "active",
+      "subject": "le-canon-sucre",
+      "purpose": "Исследование Le Canon Sacré: текущий акт власти и материалы.",
+      "purposeSource": "LE_CANON_SUCRE/00_CURRENT_AUTHORITY.md"
+    },
+    {
+      "path": "RUSSIAN_BAPTISTS_ARCHIVE",
+      "kind": "department",
+      "status": "active",
+      "subject": "russian-baptists",
+      "purpose": "Архив русского баптизма: первоисточники, снимки, книги.",
+      "purposeSource": "RUSSIAN_BAPTISTS_ARCHIVE/README.md"
+    },
+    {
+      "path": "STEVEN_LAWSON_2024_2026",
+      "kind": "department",
+      "status": "active",
+      "subject": "steven-lawson",
+      "purpose": "Steven Lawson 2024–2026: историческое исследовательское досье (6 файлов).",
+      "purposeSource": "STEVEN_LAWSON_2024_2026/README.md"
+    },
+    {
+      "path": "STEVE_LAWSON",
+      "kind": "department",
+      "status": "active",
+      "subject": "steven-lawson",
+      "purpose": "Steven J. Lawson: исследовательский корпус (103 файла).",
+      "purposeSource": "STEVE_LAWSON/README.md"
+    },
+    {
+      "path": "TEEN_DOUBLE_LIFE",
+      "kind": "department",
+      "status": "active",
+      "subject": "teen-double-life",
+      "purpose": "Корпус исследования «двойная жизнь подростка».",
+      "purposeSource": "TEEN_DOUBLE_LIFE/README.md"
+    },
+    {
+      "path": "apostasy",
+      "kind": "department",
+      "status": "active",
+      "subject": "apostasy",
+      "purpose": "Отступничество/стойкость: канонический индекс исследования (172 файла) — сам называет себя canonical authority index.",
+      "purposeSource": "apostasy/README.md"
+    },
+    {
+      "path": "БАПТИСТЫ РОССИИ",
+      "kind": "department",
+      "status": "active",
+      "subject": "russian-baptists",
+      "purpose": "Баптисты России: сохранённый книжный Research (283 файла).",
+      "purposeSource": "БАПТИСТЫ РОССИИ/BOOK_RESEARCH/README.md"
+    },
+    {
+      "path": "БИБЛЕЙСКИЙ АТЛАС",
+      "kind": "department",
+      "status": "active",
+      "subject": "bible-atlas",
+      "purpose": "Гео-досье библейского атласа.",
+      "purposeSource": "БИБЛЕЙСКИЙ АТЛАС/README.md"
+    },
+    {
+      "path": "БИОГРАФИИ",
+      "kind": "department",
+      "status": "active",
+      "subject": "biographies",
+      "purpose": "Биографические корпуса (в т.ч. Стивен Чарнок).",
+      "purposeSource": "БИОГРАФИИ/Стивен Чарнок/reader-preview/README.md"
+    },
+    {
+      "path": "ИСКУПЛЕНИЕ",
+      "kind": "department",
+      "status": "active",
+      "subject": "atonement",
+      "purpose": "Доктрина искупления: корпус, под-ланы, леджер конфликтов, свои гейты и пересъёмщик.",
+      "purposeSource": "ИСКУПЛЕНИЕ/00_README_AND_NAVIGATION.md"
+    },
+    {
+      "path": "ОБРАТНАЯ СТОРОНА КАФЕДРЫ СЕРИЯ",
+      "kind": "department",
+      "status": "active",
+      "subject": "dark-side-pulpit",
+      "purpose": "Серия «Тёмная сторона кафедры»: финальный исследовательский пакет.",
+      "purposeSource": "ОБРАТНАЯ СТОРОНА КАФЕДРЫ СЕРИЯ/osk_update_h/obratnaya_storona_kafedry_FINAL_PACKAGE/00_START_HERE/README_START_HERE.md"
+    },
+    {
+      "path": "ОТСТУПНИЧЕСТВО",
+      "kind": "department",
+      "status": "active",
+      "subject": "apostasy",
+      "purpose": "Отступничество: точка входа в корпус (24 файла).",
+      "purposeSource": "ОТСТУПНИЧЕСТВО/README.md"
+    },
+    {
+      "path": "СЕРИЯ 1 КОРИНФЯНАМ 11",
+      "kind": "department",
+      "status": "active",
+      "subject": "1-corinthians-11",
+      "purpose": "Серия по 1 Кор 11:9 файлов рабочего корпуса серии.",
+      "purposeSource": "СЕРИЯ 1 КОРИНФЯНАМ 11/00_README_AND_MASTER_AUTHORITY_INDEX.md"
+    },
+    {
+      "path": "СЕРИЯ ЖЕНЩИНЫ В СЛУЖЕНИИ",
+      "kind": "department",
+      "status": "active",
+      "subject": "women-in-ministry",
+      "purpose": "Планируемая серия «роль женщины в церкви»: мастер-индекс.",
+      "purposeSource": "СЕРИЯ ЖЕНЩИНЫ В СЛУЖЕНИИ/00_MASTER_INDEX_AND_SERIES_STRUCTURE.md"
+    },
+    {
+      "path": "СЕРИЯ СЕРДЦЕ",
+      "kind": "department",
+      "status": "active",
+      "subject": "heart-series",
+      "purpose": "Серия «Сердце»: текущий акт власти и корпус.",
+      "purposeSource": "СЕРИЯ СЕРДЦЕ/00_CURRENT_AUTHORITY_2026-08-01.md"
+    },
+    {
+      "path": "ТРУДНЫЕ ТЕКСТЫ",
+      "kind": "department",
+      "status": "active",
+      "subject": "hard-texts",
+      "purpose": "Трудные тексты: крупнейший корпус (332 файла), включая архив PR #25.",
+      "purposeSource": "ТРУДНЫЕ ТЕКСТЫ/АРХИВ/PR25_10_8_15_8_12/README.md"
+    },
+    {
+      "path": ".github",
+      "kind": "infrastructure",
+      "status": "active",
+      "subject": "ci",
+      "purpose": "CI: workflow-файлы репозитория (63 файла), включая гейты отделов.",
+      "purposeSource": ".github/workflows/repository-authority-integrity.yml"
+    },
+    {
+      "path": "SOURCE_LIBRARY",
+      "kind": "infrastructure",
+      "status": "active",
+      "subject": "source-library",
+      "purpose": "Хранилище источников и разрешение ссылок.",
+      "purposeSource": "SOURCE_LIBRARY/README.md"
+    },
+    {
+      "path": "data",
+      "kind": "infrastructure",
+      "status": "active",
+      "subject": "data",
+      "purpose": "Машинные акты и политики репозитория: реестр корневой власти, политики доказательств и хранения.",
+      "purposeSource": "data/research-authority-registry-v1.json"
+    },
+    {
+      "path": "docs",
+      "kind": "infrastructure",
+      "status": "active",
+      "subject": "docs",
+      "purpose": "Дерево исследовательских документов; внутри — ланы (в т.ч. atonement), часть которых перекрывается отделами.",
+      "purposeSource": "docs/research/atonement/README.md"
+    },
+    {
+      "path": "history",
+      "kind": "infrastructure",
+      "status": "active",
+      "subject": "history",
+      "purpose": "Индекс исторического корпуса (один файл).",
+      "purposeSource": "history/README_CORPUS_INDEX_2026-08-17.md"
+    },
+    {
+      "path": "projects",
+      "kind": "infrastructure",
+      "status": "active",
+      "subject": "projects",
+      "purpose": "Правила и учёт продуктовых проектов (WORKS_LEDGER и др.).",
+      "purposeSource": "projects/README.md"
+    },
+    {
+      "path": "requirements",
+      "kind": "infrastructure",
+      "status": "active",
+      "subject": "requirements",
+      "purpose": "Зафиксированное окружение аудита/приобретения источников.",
+      "purposeSource": "requirements/source-audit.lock"
+    },
+    {
+      "path": "scripts",
+      "kind": "infrastructure",
+      "status": "active",
+      "subject": "scripts",
+      "purpose": "Корневые скрипты и гейты репозитория.",
+      "purposeSource": "scripts/validate_research_root_authority.py"
+    },
+    {
+      "path": "JOURNAL_RESEARCH",
+      "kind": "intake",
+      "status": "active",
+      "subject": "journal-news",
+      "purpose": "Новостной лан: один файл MAX_AGENT.md.",
+      "purposeSource": "JOURNAL_RESEARCH/NEWS/MAX_AGENT.md",
+      "note": "Один файл; если лан не растёт — кандидат на слияние с intake."
+    },
+    {
+      "path": "incoming",
+      "kind": "intake",
+      "status": "active",
+      "subject": "incoming",
+      "purpose": "Приём чужих снимков без переписывания ссылок.",
+      "purposeSource": "incoming/arena-auditor/2026-07-09/pr2-lossless-snapshots/README_SNAPSHOT_FIDELITY.md"
+    },
+    {
+      "path": "PORTFOLIO",
+      "kind": "presentation",
+      "status": "active",
+      "subject": "portfolio",
+      "purpose": "Личный презентационный слой (не исследование и не публикация).",
+      "purposeSource": "PORTFOLIO/README.md"
+    },
+    {
+      "path": "SUNO_HYMNS",
+      "kind": "production",
+      "status": "active",
+      "subject": "suno-production",
+      "purpose": "Производство гимнов: поющие тексты, стили, копия каналов, ассеты, метаданные.",
+      "purposeSource": "SUNO_HYMNS/README.md"
+    }
+  ],
+  "overlaps": [
+    {
+      "subject": "apostasy",
+      "paths": [
+        "apostasy",
+        "APOSTASY",
+        "ОТСТУПНИЧЕСТВО"
+      ],
+      "status": "unresolved",
+      "evidence": "Три каталога одной темы: `apostasy/README.md` — «canonical research authority index» (172 файла); `ОТСТУПНИЧЕСТВО/README.md` — «research corpus entrypoint» (24 файла); `APOSTASY/00_…DOSSIER.md` — досье из 3 файлов.",
+      "nextStep": "Владелец называет канонический каталог; остальные получают status legacy-pointer и ссылку на канон (переезд файлов — отдельным PR)."
+    },
+    {
+      "subject": "1-corinthians-11",
+      "paths": [
+        "1_КОРИНФЯНАМ_11",
+        "1КОРИНФЯНАМ_11_ПОКРЫВАЛО",
+        "СЕРИЯ 1 КОРИНФЯНАМ 11"
+      ],
+      "status": "unresolved",
+      "evidence": "Одна тема в трёх написаниях: мастер-досье (74 файла), самопровозглашённый «legacy current-authority pointer» (156 файлов), рабочая серия (9 файлов).",
+      "nextStep": "Свести к мастер-досье + рабочая серия; legacy-указатель объявить legacy-pointer с ссылкой."
+    },
+    {
+      "subject": "steven-lawson",
+      "paths": [
+        "STEVE_LAWSON",
+        "STEVEN_LAWSON_2024_2026"
+      ],
+      "status": "unresolved",
+      "evidence": "`STEVE_LAWSON` — «research corpus» (103 файла); `STEVEN_LAWSON_2024_2026` — досье 2024–2026 (6 файлов).",
+      "nextStep": "Досье 2024–2026 либо входит под-ланом в корпус, либо остаётся отдельным с явной ссылкой взаимного подчинения."
+    },
+    {
+      "subject": "russian-baptists",
+      "paths": [
+        "RUSSIAN_BAPTISTS_ARCHIVE",
+        "БАПТИСТЫ РОССИИ"
+      ],
+      "status": "unresolved",
+      "evidence": "`БАПТИСТЫ РОССИИ` — сохранённый книжный Research (283 файла); `RUSSIAN_BAPTISTS_ARCHIVE` — архив первоисточников и снимков (34 файла).",
+      "nextStep": "Похоже на два разных слоя одного отдела (книги / архив); нужно решение: один отдел с двумя под-ланами или два отдела с объявленной границей."
+    },
+    {
+      "subject": "atonement",
+      "paths": [
+        "ИСКУПЛЕНИЕ",
+        "docs"
+      ],
+      "status": "unresolved",
+      "evidence": "`ИСКУПЛЕНИЕ` — корпус с гейтами (201 файл); `docs/research/atonement/README.md` — лан той же темы внутри общего дерева `docs` и сам ссылается на `ИСКУПЛЕНИЕ/synthesis/…`.",
+      "nextStep": "Лан `docs/research/atonement` объявить указателем на корпус либо перенести его содержимое в корпус."
+    }
+  ]
+}
