@@ -36,6 +36,21 @@
   `audit_registry_consistency.py` (связи между файлами, которых гейт не видит),
   `render_hold_ledger.py` (пересборка `RESEARCH/OPEN_HOLDS.md`).
 
+### Согласованность с соседними полосами
+
+Реестры этого отдела собираются из нескольких исследовательских полос (#702 HYMH-004, #705 CRIT-004,
+#706 PHOS-009). Два механизма держат их согласованными:
+
+- **`data/source-aliases-v1.json`** — псевдонимы источников: одна и та же страница, зарегистрированная
+  двумя полосами под разными ID, считается один раз (`alias` → `canonical`), запись-alias остаётся
+  ради уже написанных на неё тезисов, её `holds` переносятся в `holds_carried`. Проверяется
+  `scripts/validate_project_registry.py`, считается и печатается `scripts/audit_registry_consistency.py`.
+- **`handoff/main-integration/`** — порядок слияния полос, ожидаемые числа реестров на каждом шаге,
+  карта «кто за какой класс утверждений отвечает» и журнал расхождений между полосами.
+
+Проверочный порядок прежний: `validate_project_registry.py` → `render_hold_ledger.py` →
+`audit_registry_consistency.py`.
+
 ## Проверки
 
 ```bash
