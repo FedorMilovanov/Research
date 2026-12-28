@@ -1851,3 +1851,9 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - `SRC-OTM-002-BST-1CHR25` — Bible Study Tools — 1 Chronicles 25:1–7 (NIV) (A1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: LOCATOR_HOLD, RIGHTS_HOLD). URL: https://www.biblestudytools.com/1-chronicles/passage/?q=1+chronicles+25%3A1-7
 - `SRC-OTM-002-SEFARIA-TAMID74` — Sefaria — Mishnah Tamid 7:4 (Shir Shel Yom, Psalm of the Day) (A1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: LOCATOR_HOLD, RIGHTS_HOLD). URL: https://www.sefaria.org/Sheet.21361
 - `SRC-OTM-002-MJL-DAILY-PSALMS` — My Jewish Learning — Psalms for Every Day of the Week (Rabbi Peretz Rodman, 2022) (B1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: RIGHTS_HOLD). URL: https://www.myjewishlearning.com/article/psalms-for-every-day-of-the-week/
+
+## OTM-003: Кумран и синагогальное / внехрамовое пение
+
+- `SRC-OTM-003-SCRIPTORIUM-11Q5` — The Scriptorium — 11QPsa (The Great Psalms Scroll; Sanders 1965, Flint 1997, Ulrich 1999) (B1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: LOCATOR_HOLD, RIGHTS_HOLD). URL: https://www.thescriptorium.io/biblical-archaeology/11qpsa-great-psalms-scroll
+- `SRC-OTM-003-EDINBURGH-DJD4` — University of Edinburgh Research Archive — David's Compositions (DJD 4, pp. 48, 92, plate 16) & Flint's hypotheses (B1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: LOCATOR_HOLD, RIGHTS_HOLD). URL: https://era.ed.ac.uk/server/api/core/bitstreams/fa1c1248-868a-4e47-9b8f-44918bdf0c4b/content
+- `SRC-OTM-003-CORE-THERAPEUTAI` — CORE — The Contemplative Devotion of the Therapeutai (Philo, De vita contemplativa) (B1, `PARTIAL_OBJECT`, `EXACT_LOCATOR_VERIFIED`, `RIGHTS_UNKNOWN`, `REFERENCE`, HOLD: LOCATOR_HOLD, RIGHTS_HOLD). URL: https://core.ac.uk/outputs/160948910/

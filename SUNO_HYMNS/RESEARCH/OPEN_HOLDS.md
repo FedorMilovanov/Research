@@ -16,9 +16,9 @@
 | Вид | У источников | У тезисов |
 |---|---|---|
 | `ARCHIVE_HOLD` | 17 | 29 |
-| `LOCATOR_HOLD` | 38 | 19 |
-| `EVIDENCE_HOLD` | 5 | 13 |
-| `RIGHTS_HOLD` | 147 | 43 |
+| `LOCATOR_HOLD` | 41 | 21 |
+| `EVIDENCE_HOLD` | 5 | 14 |
+| `RIGHTS_HOLD` | 150 | 43 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -144,6 +144,12 @@
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-OTM-002-SEFARIA-TAMID74` — Sefaria — Mishnah Tamid 7:4 (Shir Shel Yom, Psalm of the Day)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-OTM-003-CORE-THERAPEUTAI` — CORE — The Contemplative Devotion of the Therapeutai (Philo, De vita contemplativa)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-OTM-003-EDINBURGH-DJD4` — University of Edinburgh Research Archive — David's Compositions (DJD 4, pp. 48, 92, plate 16) & Flint's hypotheses  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-OTM-003-SCRIPTORIUM-11Q5` — The Scriptorium — 11QPsa (The Great Psalms Scroll; Sanders 1965, Flint 1997, Ulrich 1999)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-AZBYKA` — Азбука веры, статья «Свете Тихий» — церковнославянский текст, русский перевод, толкование  
   доступ: `PARTIAL_OBJECT`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-BASIL-DATE` — Новая католическая энциклопедия, статья «Basil, St.» — датировка трактата De Spiritu Sancto  
@@ -221,6 +227,10 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-OTM-002-SHIR-SHEL-YOM` — OTM-002: Семь ежедневных псалмов Второго храма (Мишна Tamid 7:4)  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-OTM-003-11Q5-DAVIDS-COMP` — OTM-003: Кумран 11QPsa (11Q5) и каталог David's Compositions (4 050 песен)  
+  статус: `EVIDENCE_HOLD`
+- `CLM-OTM-003-PHILO-THERAPEUTAI` — OTM-003: Антифонное пение терапевтов (Филон Александрийский, De vita contemplativa)  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-CLEM-NEXT-READING-2` — Следующее чтение: список уточнён до семи позиций с точными локаторами  
   статус: `RESEARCH_OPEN`
 - `CLM-PHOS-CLEM-PAPYRUS-SEARCH` — Папирусный свидетель гимна: прямой поиск  
@@ -283,6 +293,8 @@
   статус: `EVIDENCE_HOLD`
 - `CLM-OTM-002-LEVITES-288` — OTM-002: Организация левитского хора (1 Пар 25:1–7)  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-OTM-003-11Q5-DAVIDS-COMP` — OTM-003: Кумран 11QPsa (11Q5) и каталог David's Compositions (4 050 песен)  
+  статус: `EVIDENCE_HOLD`
 - `CLM-REES-MEDITATIEN-1674` — The four-poem Rees group and the 1674 pamphlet  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-REVIUS-1630` — Hy droech onse smerten: first publication and genre  

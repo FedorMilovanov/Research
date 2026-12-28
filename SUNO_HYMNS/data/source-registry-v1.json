@@ -3605,6 +3605,66 @@
     "Mishnah Tamid 7:4 and Talmud Rosh Hashanah 31a summary"
    ],
    "limits": "Популярно-образовательная статья."
+  },
+  {
+   "id": "SRC-OTM-003-SCRIPTORIUM-11Q5",
+   "title": "The Scriptorium — 11QPsa (The Great Psalms Scroll; Sanders 1965, Flint 1997, Ulrich 1999)",
+   "url": "https://www.thescriptorium.io/biblical-archaeology/11qpsa-great-psalms-scroll",
+   "type": "Археолого-текстологический обзор",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-003",
+    "11Q5 material data (49 compositions, 28 columns, 41 canonical psalms)"
+   ],
+   "limits": "Вторичный обзор; оригинальное издание DJD 4 (Sanders 1965) не открыто."
+  },
+  {
+   "id": "SRC-OTM-003-EDINBURGH-DJD4",
+   "title": "University of Edinburgh Research Archive — David's Compositions (DJD 4, pp. 48, 92, plate 16) & Flint's hypotheses",
+   "url": "https://era.ed.ac.uk/server/api/core/bitstreams/fa1c1248-868a-4e47-9b8f-44918bdf0c4b/content",
+   "type": "Академическая публикация (выдержка PDF)",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-003",
+    "David's Compositions 3600+364+52+30+4=4050; Flint two-stage stabilization"
+   ],
+   "limits": "Прочитана выдержка из PDF-документа репозитория University of Edinburgh."
+  },
+  {
+   "id": "SRC-OTM-003-CORE-THERAPEUTAI",
+   "title": "CORE — The Contemplative Devotion of the Therapeutai (Philo, De vita contemplativa)",
+   "url": "https://core.ac.uk/outputs/160948910/",
+   "type": "Академическая статья",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "LOCATOR_HOLD",
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "OTM-003",
+    "Philo Therapeutae antiphonal/responsive singing outside the Temple"
+   ],
+   "limits": "Прочитано резюме статьи; критическое издание Taylor & Hay (Brill 2020) не открыто."
   }
  ]
 }
