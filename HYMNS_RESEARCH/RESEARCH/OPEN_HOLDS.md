@@ -26,7 +26,7 @@
 
 **Источники**
 
-- `SRC-CRIT-AM-1861` — Hymns Ancient and Modern (Novello, 1861)  
+- `SRC-CRIT-AM-1861` — Hymns Ancient and Modern for use in the services of the Church, with accompanying tunes (London: Novello, 1861; musical editor W. H. Monk) — copy of the University of Toronto, Faculty of Music Library  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-CRIT-BROOKS-1903` — Phillips Brooks, *Christmas Songs and Easter Carols* (New York: E. P. Dutton, 1904; copyright 1903)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`

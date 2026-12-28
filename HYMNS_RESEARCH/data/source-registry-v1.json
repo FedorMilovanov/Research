@@ -113,7 +113,7 @@
   },
   {
    "id": "SRC-CRIT-AM-1861",
-   "title": "Hymns Ancient and Modern (Novello, 1861)",
+   "title": "Hymns Ancient and Modern for use in the services of the Church, with accompanying tunes (London: Novello, 1861; musical editor W. H. Monk) — copy of the University of Toronto, Faculty of Music Library",
    "url": "https://archive.org/stream/hymnsancientmode00unse",
    "type": "Primary printed hymnal with tunes, read in the OCR text layer",
    "evidenceClass": "A1",
@@ -128,10 +128,12 @@
     "Hymn 42 'O come, all ye faithful' has four stanzas and the refrain 'O come, let us adore Him, Christ the Lord'",
     "Hymn 42, stanza 2 carries the Nicene formula 'GOD of God, Light of Light ... Very God, Begotten, not created'",
     "Hymn 43 'Hark! the herald-angels sing' is printed in three stanzas, far fewer than Wesley's ten",
-    "The Advent/Christmas section also prints 'O come, O come, Emmanuel', 'While shepherds watched', 'Lo! he comes in clouds descending' and 'Great God, what do I see and hear'"
+    "The Advent/Christmas section also prints 'O come, O come, Emmanuel', 'While shepherds watched', 'Lo! he comes in clouds descending' and 'Great God, what do I see and hear'",
+    "The item's own metadata identifies the copy: date '1861', publisher 'London Novello', title with 'accompanying tunes ... musical editorship of William Henry Monk', holding library 'University of Toronto, Faculty of Music Library', call number 'M2136 .H97 1861 MUSI', 384 images"
    ],
    "limits": [
-    "Locator is the hymn number plus the leaf of the archive scan: hymn 36 (Veni Emmanuel) leaf 67, hymn 42 (Adeste) leaf 75, hymn 43 (Hark) leaves 77 and 79. The printed page numbers were not collated.",
+    "Locator is the hymn number plus the leaf of the archive scan: hymn 36 (Veni Emmanuel) leaf 67, hymn 42 (Adeste) leaf 75, hymn 43 (Hark) leaves 77 and 79.",
+    "Printed page numbers could not be recovered: the scan's derived page-number index (hymnsancientmode00unse_page_numbers.json) returns empty numbers with confidence 0, and the OCR text layer is of low quality (it reads 'Gop' for 'God' throughout). This is a limit of the scan, not of the book; a copy whose pagination is legible would settle it.",
     "The OCR text layer is the source of every quotation; typographic and punctuation claims stay under ARCHIVE_HOLD.",
     "Hymn 43 is printed twice, to two tones; the two printings were compared only in the first stanza and the closing refrain."
    ]
