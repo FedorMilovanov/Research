@@ -3394,7 +3394,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - HOLDs: RIGHTS_HOLD
 - Supports: Luke 2:13: πλῆθος στρατιᾶς οὐρανίου αἰνούντων τὸν θεὸν καὶ λεγόντων — genitive plural participles, both 'praising' and 'saying'; no verb of singing; Luke 2:14: Nestle 1904, WH 1881 and Tischendorf read εὐδοκίας (genitive); RP Byzantine 2005, Greek Orthodox text and TR (1550, 1894) read εὐδοκία; 1 Corinthians 14:26: ἕκαστος ψαλμὸν ἔχει — 'each has a psalm' (all editions read ψαλμός)
 - Limits / caveats: Only three verses read; page shows editions selected by the site, not a critical apparatus; BibleHub is a digital presentation: the underlying printed editions were not collated
-## SRC-HF-VULGATE-IS11-REV3 — Latin Vulgate, Isaias 11 and Apocalypsis 3 (vulgate.org, Latin with Douay–Rheims)
+## SRC-HF-VULGATE-IS11-REV3 — Latin Vulgate — Isaias 11, 22; Aggaeus 2; Ecclesiasticus 24; Apocalypsis 3; Lucas 1 (vulgate.org, Latin with Douay–Rheims)
 
 - URL: https://vulgate.org/ot/isaiah_11.htm
 - Source role/type: Latin Bible text with facing English translation
@@ -3404,8 +3404,9 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: RIGHTS_HOLD
-- Supports: Isaias 11:10: 'in die illa radix Iesse qui stat in signum populorum ipsum gentes deprecabuntur' — the wording behind O Radix Jesse; Apocalypsis 3:7: 'qui habet clavem David qui aperit et nemo cludit et cludit et nemo aperit' — the wording behind O Clavis David
-- Limits / caveats: Only two chapters read; the site's Latin text is a digital Vulgate without apparatus; Isaias 22:22, Aggaeus 2:8 and Ecclesiasticus 24:5 were not opened in this pass
+- Supports: Isaias 11:10: 'in die illa radix Iesse qui stat in signum populorum ipsum gentes deprecabuntur' — the wording behind O Radix Jesse; Isaias 22:22: 'dabo clavem domus David super umerum eius et aperiet et non erit qui claudat' — the wording behind O Clavis David; Apocalypsis 3:7: 'qui habet clavem David qui aperit et nemo cludit et cludit et nemo aperit' — the New Testament half of the same antiphon; Aggaeus 2:8: 'et movebo omnes gentes et veniet desideratus cunctis gentibus' — the wording behind O Rex gentium; Ecclesiasticus 24:5: 'ego ex ore Altissimi prodivi primogenita ante omnem creaturam' — the wording behind O Sapientia; Lucas 1:78: 'per viscera misericordiae Dei nostri in quibus visitavit nos oriens ex alto' — the wording behind O Oriens
+- Limits / caveats: Read in the Vulgate only: Hebrew and Greek numbering can differ (Aggaeus 2:8 in the Vulgate is commonly cited as 2:7 in Masoretic numbering — not checked here); Digital Vulgate without apparatus; variant readings are not shown
+
 ## SRC-HF-SBLGNT — SBLGNT — Greek New Testament (Luke 2:13–14)
 
 - URL: https://github.com/sblgnt/sblgnt

@@ -3661,40 +3661,42 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 **HOLDs:** —
 
-## CLM-HF-ADESTE-NICENE — Adeste Fideles использует Никейский символ веры (строфа 2)
+## CLM-HF-ADESTE-NICENE — Adeste: вторая строфа собрана из формул Никейского символа почти дословно — но с подменой в строке о воплощении
 
-**Claim:** Вторая строфа гимна «Adeste Fideles» содержит слова «Deum de Deo, Lumen de Lumine» — прямая цитата Никейского символа веры.
+**Claim:** Вторая строфа «Adeste fideles» собрана из формул Никейского символа почти дословно: «Deum de Deo, lumen de lumine», «Deum verum», «genitum non factum». Это не цитата целиком: вместо «incarnatus est de Spiritu Sancto ex Maria Virgine» стоит «gestant puellae viscera» — «носит во чреве дева». По разбору Hymnology Archive, автор выбрал бытовое «gestant» («несут») вместо богословского «incarnatus» и «puella» («дева, девушка») вместо «virgo»; это и отличает строфу от символа. Прежняя формулировка «прямая цитата» была слишком сильной.
 
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS
 
-**Source IDs:** SRC-HF-POSTS-VCM
+**Source IDs:** SRC-HF-POSTS-VCM, SRC-HYMH004-HA-ADESTE
 
-**Notes:** Текст гимна подтверждён.; Волна 30, кросс-проверка CRIT-004: формулировка «прямая цитата» чтением не подтверждена — латинская строфа 2 в этом проходе не открывалась. Проверять надо по печатному тексту: если первые две строки повторяют «Deum de Deo, lumen de lumine» символа, а дальше идёт «Gestant puellae viscera», то это не цитата, а вплетение формул, и слово «прямая» надо снять.
+**Notes:** Текст гимна подтверждён.; Волна 30, кросс-проверка CRIT-004: формулировка «прямая цитата» чтением не подтверждена — латинская строфа 2 в этом проходе не открывалась. Проверять надо по печатному тексту: если первые две строки повторяют «Deum de Deo, lumen de lumine» символа, а дальше идёт «Gestant puellae viscera», то это не цитата, а вплетение формул, и слово «прямая» надо снять.; Волна 31, кросс-проверка CRIT-004: формулировка «прямая цитата» исправлена на «почти дословно, с подменой в строке о воплощении». Прочитано: Hymnology Archive, «Adeste fideles», раздел II.A, где символ и строфа даны параллельно.
 
-**Limits:** Слово «прямая цитата» не проверено по печатному тексту строфы; сверять надо и символа веры формулировку, и продолжение строфы
+**Limits:** Сверено по разбору Hymnology Archive (сопоставление символа и строфы), а не по скану печатного издания 1782 г.; В символе строка о воплощении продолжается «ex Maria Virgine»; в строфе этого нет — значит, это не цитата, а переработка
 
 **HOLDs:** —
 
 **Project-level:** yes
 
-**Next check:** Открыть латинскую строфу 2 по печатному источнику (Essay on the Church Plain Chant, Part Second, 1782, или A&M 1861) и решить: «прямая цитата» или «формулы символа в первых двух строках»
-## CLM-HF-EMMANUEL — «Veni, Veni, Emmanuel»: библейские якоря семи антифонов — три названы, два сверены, два ещё нет
+**Next check:** Открыть скан «An Essay on the Church Plain Chant», Part Second (1782) и сверить печатную строфу 2 знак в знак
 
-**Claim:** Гимн «Veni, Veni, Emmanuel» перелагает семь антифонов, и у каждого свой библейский якорь: Sapientia (Сир 24:5, в этом проходе не сверено), Adonai (закон, данный на Синае: Исх 19–20), Radix Jesse (Ис 11:10: «radix Iesse qui stat in signum populorum» — сверено по Вульгате), Clavis David (Ис 22:22 и Откр 3:7: «qui habet clavem David qui aperit et nemo cludit et cludit et nemo aperit» — Откр сверено), Oriens (Лк 1:78), Rex gentium (Агг 2:8, не сверено), Emmanuel (Ис 7:14 / Мф 1:23). Прежняя формулировка называла только Ис 7:14, Ис 22:22 и Лк 1:78 — три из семи, и не отмечала, что Oriens и Clavis David опираются ещё и на новозаветные места.
+## CLM-HF-EMMANUEL — «Veni, Veni, Emmanuel»: все семь якорей антифонов сверены по Вульгате
+
+**Claim:** Гимн «Veni, Veni, Emmanuel» перелагает семь антифонов, и у каждого свой библейский якорь, сверенный по Вульгате: Sapientia — Сир 24:5 («ego ex ore Altissimi prodivi primogenita ante omnem creaturam»); Adonai — закон на Синае (Исх 19–20), в самом гимне «in Sinai… Thy Law»; Radix Jesse — Ис 11:10 («radix Iesse qui stat in signum populorum»); Clavis David — Ис 22:22 («dabo clavem domus David… et aperiet et non erit qui claudat») и Откр 3:7 («qui habet clavem David qui aperit et nemo cludit»); Oriens — Лк 1:78 («visitavit nos oriens ex alto»); Rex gentium — Агг 2:8 («veniet desideratus cunctis gentibus»); Emmanuel — Ис 7:14 / Мф 1:23. Прежняя формулировка называла три якоря из семи и не отмечала, что Clavis David опирается ещё и на Откр 3:7, а Radix Jesse — на «знамение народов» Ис 11:10.
 
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS
 
 **Source IDs:** SRC-HF-POSTS-VCM, SRC-HF-VULGATE-IS11-REV3
 
-**Notes:** Подтверждено текстом гимна и Писания.; Волна 30, кросс-проверка CRIT-004: прочитано по Вульгате — Ис 11:10 («radix Iesse qui stat in signum populorum») и Откр 3:7 («qui habet clavem David…»). Не открывались в этом проходе: Ис 22:22, Агг 2:8, Сир 24:5, Лк 1:78 — они остаются по прежней записи и вынесены в nextCheck.
+**Notes:** Подтверждено текстом гимна и Писания.; Волна 30, кросс-проверка CRIT-004: прочитано по Вульгате — Ис 11:10 («radix Iesse qui stat in signum populorum») и Откр 3:7 («qui habet clavem David…»). Не открывались в этом проходе: Ис 22:22, Агг 2:8, Сир 24:5, Лк 1:78 — они остаются по прежней записи и вынесены в nextCheck.; Волна 31, кросс-проверка CRIT-004: дочитаны четыре оставшихся якоря. Прочитано по Вульгате: Ис 22:22 («dabo clavem domus David super umerum eius et aperiet et non erit qui claudat»), Агг 2:8 («et movebo omnes gentes et veniet desideratus cunctis gentibus»), Сир 24:5 («ego ex ore Altissimi prodivi primogenita ante omnem creaturam»), Лк 1:78 («per viscera misericordiae Dei nostri in quibus visitavit nos oriens ex alto»). Вместе с Ис 11:10 и Откр 3:7 (волна 30) и Ис 7:14 это семь из семи.
 
-**Limits:** Три якоря из семи сверены чтением (Ис 11:10, Откр 3:7; Ис 7:14 — по статье цикла), остальные держатся на прежней записи; Sapientia и Rex gentium добавлены к гимну только в XIX в. (Cäcilia 1874, Cantiones Sacrae 1878), поэтому их якоря — вопрос о латинском тексте Мора, а не о средневековом гимне
+**Limits:** Якоря сверены по латинской Вульгате, а не по масоретскому тексту и не по Септуагинте: нумерация стихов может расходиться; У Агг 2:8 в масоретской нумерации тот же стих может стоять как 2:7 — это не проверено в этом проходе; Строфы Sapientia и Rex gentium добавлены к гимну только в XIX в. (Cäcilia 1874, Cantiones Sacrae 1878), поэтому их якоря — вопрос о латинском тексте Мора, а не о средневековом гимне
 
 **HOLDs:** —
 
 **Project-level:** yes
 
-**Next check:** Прочитать по Вульгате Ис 22:22, Агг 2:8, Сир 24:5 и Лк 1:78, чтобы все семь якорей были сверены одним проходом
+**Next check:** Сверить нумерацию Агг 2:8 (Вульгата) с масоретской (2:7) и с LXX; при работе с русским текстом помнить, что Синодальный считает по масоретской
+
 ## CLM-HF-SINGING-COMMAND — Пение — повеление Писания
 
 **Claim:** Пение гимнов — это повеление Писания: Еф 5:19, Кол 3:16, Иак 5:13.
