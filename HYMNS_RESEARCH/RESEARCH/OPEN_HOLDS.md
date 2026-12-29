@@ -15,9 +15,9 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 55 | 65 |
-| `LOCATOR_HOLD` | 74 | 55 |
-| `EVIDENCE_HOLD` | 25 | 41 |
+| `ARCHIVE_HOLD` | 57 | 68 |
+| `LOCATOR_HOLD` | 74 | 54 |
+| `EVIDENCE_HOLD` | 25 | 42 |
 | `RIGHTS_HOLD` | 238 | 76 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
@@ -30,6 +30,10 @@
   доступ: `LINK_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PERMISSION_REQUIRED`
 - `SRC-GTB-WNT-INTERFACE` — Geïntegreerde Taalbank — WNT/MNW/VMNW search interface  
   доступ: `LINK_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
+- `SRC-HYMH004-GLASGOW-EUING-RD90-2` — Archives Hub (JISC): "Manuscripts from the personal library of William Euing, 1788-1874" — item record "[John Francis Wade. Modus intonandi Gloria Patri in…]", ref GB 247 MS Euing R.d.90 (superscript 2), dated 1750, University of Glasgow Special Collections  
+  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-HYMH004-STEPHAN-1947` — Dom John Stephan, OSB, "Adeste Fideles: A Study on its Origin and Development" (Buckfast Abbey, 1947) — the founding study of the hymn's manuscript sources, read as a full-text web transcription  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-MUS-CHOIX-1842-IMAGE` — Choix de cantiques sur des airs nouveaux (1842), figure 3  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-MUS-CHURCH-PORCH-1874-IMAGE` — William R. Huntington — The Church Porch (1874), figure 2 / ST. LOUIS no. 43  
@@ -140,6 +144,12 @@
 **Тезисы**
 
 - `CLM-HF-CHURCH-I-CENT` — «Церковь пела с I века» — не подтверждено  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-HYMH004-AF-02` — Adeste fideles: what "Cantus Diversi 1751" is  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-HYMH004-AF-08` — Adeste fideles: the Glasgow Euing manuscript exists — Stephan's 1947 denial is wrong  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-HYMH004-SN-09` — Silent Night: the Friese print read at first hand — what its own pages say  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-MUS-ADESTE-AUTHORSHIP` — Adeste Fideles — attribution is not proof  
   статус: `EVIDENCE_HOLD`
@@ -435,8 +445,6 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HF-GLORIA-EUDOKIA` — Лк 2:14: εὐδοκίας (крит.) vs εὐδοκία (богосл.)  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
-- `CLM-HYMH004-AF-02` — Adeste fideles: what "Cantus Diversi 1751" is  
-  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-SN-02` — Silent Night: Gruber-Autograph VII  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-MUS-ADESTE-AUTHORSHIP` — Adeste Fideles — attribution is not proof  
@@ -611,6 +619,8 @@
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-HERT-II-DATE-1674` — Date of II. Hert-sterckte in Jehova  
   статус: `EVIDENCE_HOLD`
+- `CLM-HYMH004-AF-07` — Adeste fideles: the year of the Stonyhurst manuscript — 1750 against 1751  
+  статус: `RESEARCH_OPEN`
 - `CLM-HYMH004-SN-04` — Silent Night: the first print  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-MUS-ADESTE-AUTHORSHIP` — Adeste Fideles — attribution is not proof  
