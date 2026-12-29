@@ -3120,3 +3120,11 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - с. 620–621 — открытие A. E. Cook (изд. «Христа», 1900): первая песнь основана почти исключительно на тексте великих «O»; на этом стоит довод Турстона о датировке.
 - с. 630–631 — счета монахинь Сент-Круа в Пуатье (1485): драже, изюм, сахар, 100 груш, 100 яблок, кубки, 26s. 10d.
 
+## PHOS-009: примечание Даниэля о звёздочках и галликанских миссалах (2026-12-28)
+
+- Перечитан разворот с номером III приложения к т. II (`thesaurushymnol02danigoog`, чанки 81–82).
+- Перед номером I стоит примечание: «Carmina uno asterisco signata leguntur in Breviariis hodiernis, quae duobus in Missalibus ecclesiae Gallicanae recentioribus …»; фраза в OCR обрывается.
+- Наш гимн (III) звёздочки не имеет; номера I–II помечены. Значит Даниэль сам отделяет его от бревиарных текстов и для прочих указывает класс источника — «новейшие миссалы Галликанской церкви».
+- Подтверждены чтения: «Veni o lesse virgula», «Dirasque noctis tenebras» (дважды noctis), «Regna reclude coelica», строфа 5 «In Maiestate gloriae».
+- Колонцифра перед номером III в OCR читается «886»; вопрос «336 или 386» остаётся открытым (записан в `limits` у источника и в примечании к `CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED`).
+
