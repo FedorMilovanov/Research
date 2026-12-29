@@ -3102,3 +3102,12 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - с. 235 — Ньюмен: *Loss and Gain* (1853), письмо Пьюзи (1866) «the great Antiphons, the heralds of Christmas»; лекции Чарльза Уэста (1871).
 - с. 240, приложения (G), (H) — Линкольн, «lady-bells»; Обри о школьном празднике «O Sapientia».
 
+## PHOS-009: Турстон 1905 найден — пробел в акростихе закрыт (2026-12-28)
+
+- Новый источник `SRC-PHOS-VE-THURSTON-1905`: Herbert Thurston, S.J., «The Great Antiphons, Heralds of Christmas», *The Month*, vol. CVI, no. 498 (декабрь 1905); читано по OCR микрофильма `sim_month_1905-12_106_498`, с. 621–630.
+- с. 625 — акростих: «ERO CRAS … Was this acrostic intentional? … I am tempted to believe that the effect may very probably have been designed»; довод — Эннодий, Седулий, рунические подписи Киневульфа. Именно с Турстоном спорит Берджерт 1921 г.
+- с. 621–622 — Киневульф, «Христос» парафразирует четыре антифона → латинский текст старше 800 г.; Турстон против Каброля (*Revue Bénédictine*, окт. 1905, с. 494).
+- с. 626 — «great Oh's», *Nuestra Señora de la O*, Толедский собор 656 г., мозарабский возглас «O!», Гонорий: «Septem O admirando potius quam vocando cantantur».
+- с. 627–630 — таблица запевания (Флёри / Руан / Бери) и счета «faciendo suum O» с суммами (Рамси, Абингдон, Сент-Суизин, Вустер, Бери £49 19s. 9d., «De modo faciendi O» по Harl. 1005).
+- Прочитаны с. 621–630; начало и конец статьи не читались.
+
