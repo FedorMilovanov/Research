@@ -3984,16 +3984,18 @@
     "SRC-PHOS-VE-HYMNOLOGY-ARCHIVE",
     "SRC-PHOS-VE-HYMNSOCIETY-T34",
     "SRC-PHOS-VE-CHRISTIAN-PURE-2026",
-    "SRC-PHOS-VE-GREEN-1885"
+    "SRC-PHOS-VE-GREEN-1885",
+    "SRC-PHOS-VE-THURSTON-1905"
    ],
    "notes": [
     "Покни: «eight antiphons sung before and after the Magnificat»; «the original antiphons are eight in number».",
     "Феннер: «plus two additional antiphons» — то есть девять в кодексе.",
     "Хоуп (1846) и Hymnal Noted, ч. II, включают восьмой антифон — именно потому, что работали в английской традиции.",
-    "2026-12-28, A1: Грин (Archaeologia 49, с. 220–221) даёт сводку по бревиариям — семь (Рим, Лион, Тулон, Прага и монашеские ордена), восемь (Анжер, Лангр, Суассон, Труа, Безансон, Байё, Реймс, Орлеан, Руан, Париж, Санта-Джустина), девять (Сиена, Кутанс, Отён, Вьен, Тур, Фрежюс, Лизьё, Ле-Ман, Амьен, Аррас, Авранш, Санс, Осер), двенадцать (Чивидале, Аквилея, Бамберг, Фрайзинг, Аугсбург, Льеж, Констанц, Регенсбург, Зальцбург). «Семь» — римская норма, а не единственное число в практике."
+    "2026-12-28, A1: Грин (Archaeologia 49, с. 220–221) даёт сводку по бревиариям — семь (Рим, Лион, Тулон, Прага и монашеские ордена), восемь (Анжер, Лангр, Суассон, Труа, Безансон, Байё, Реймс, Орлеан, Руан, Париж, Санта-Джустина), девять (Сиена, Кутанс, Отён, Вьен, Тур, Фрежюс, Лизьё, Ле-Ман, Амьен, Аррас, Авранш, Санс, Осер), двенадцать (Чивидале, Аквилея, Бамберг, Фрайзинг, Аугсбург, Льеж, Констанц, Регенсбург, Зальцбург). «Семь» — римская норма, а не единственное число в практике.",
+    "2026-12-28: Турстон (с. 618) даёт независимую от Грина сводку: Солсбери и Йорк — восемь (и потому начало 16 декабря), Рим — семь (начало 17-го), девять у Арраса, Отёна, Кёльна, Ле-Мана, Санса, Сиены, Тура, у некоторых — двенадцать. Он же предупреждает, что данные Грина надо сверять с Гротефендом (Zeitrechnung, i.140, iii.203): «The statements made by these authorities are not always in entire agreement»."
    ],
    "holds": [],
-   "limits": "Числа даны по сводке Грина (1885), проверившего бревиарии сам; отдельные бревиарии в работе не сверялись."
+   "limits": "Две сводки (Грин 1885 и Турстон 1905) между собой расходятся в перечнях; расхождения не сведены. Числа даны по их сводкам, отдельные бревиарии не сверялись, и указанное Турстоном расхождение с Гротефендом не проверено."
   },
   {
    "id": "CLM-PHOS-VE-PSALTERIOLUM-1633",
@@ -6839,7 +6841,8 @@
    "notes": [
     "Грин, приложение (E), с. 237–239: «At the end of Harleian MS. 45 is what the Catalogue calls “a Godly Ballade in Latin and English”; but it really is the Latin text of the eight great O's of the Sarum Breviary, with a metrical translation of each in English» (ff. 168, 169).",
     "Начало перевода «O Sapiencia»: «O Sapiencia of ye fader surmountyng all thyng, / Procedyng from his mowth his hestis to fulfill…»; есть и «O Virgo Virginum» — то есть переведены все восемь.",
-    "Владелица рукописи — Маргарет Брент («Iste liber constat … Margarete Brente»); книга называется «A Myrror to see God and himself»."
+    "Владелица рукописи — Маргарет Брент («Iste liber constat … Margarete Brente»); книга называется «A Myrror to see God and himself».",
+    "2026-12-28: к той же линии относится прозаический перевод семи антифонов, сделанный кардиналом Ньюменом и приведённый Турстоном (с. 619–620) целиком: «O eternal Wisdom which proceedest from the mouth of the Most High…». Это перевод антифонов, а не гимн, поэтому превосходной степени Нокса не касается."
    ],
    "holds": [],
    "limits": "Рукопись не открывалась: текст читался в печатной передаче Грина (по Маскеллу, Monumenta Ritualia). Датировка рукописи в прочитанной части не указана — «до Реформации» установлено по составу (сарумский бревиарий) и по владельческой записи, а не по палеографической дате."
@@ -6876,10 +6879,11 @@
    "notes": [
     "Турстон, с. 621–622: «it is plain that the Latin text of these “great O’s” must have been familiar to the Anglo-Saxon poet, who probably wrote before A.D. 800».",
     "Полемика: Каброль, Revue Bénédictine, октябрь 1905, с. 494 — «subsequent ages made only slight additions to the Advent liturgy as established between the seventh and ninth centuries, as for example the singing of the O antiphons»; Турстон: «Every indication seems to me to show that these antiphons are much older than the ninth century».",
-    "Это довод о тексте, а не о напеве: Киневульф парафразирует слова антифонов, музыка не свидетельствуется."
+    "Это довод о тексте, а не о напеве: Киневульф парафразирует слова антифонов, музыка не свидетельствуется.",
+    "2026-12-28: Турстон опирается на открытие A. E. Cook (издание «Христа» 1900 г.): первая песнь поэмы «is seen to be founded almost exclusively upon the text of the “Great O's”, which are simply paraphrased one after another» (с. 620–621). Издание Кука не открывалось."
    ],
    "holds": [],
-   "limits": "Поэма читалась только в переводах Голланца и Уитмана, приведённых Турстоном; датировка «до 800 г.» — его формулировка («probably wrote before A.D. 800»), а не наша. Спор с Кабролем не разрешён: обе датировки остаются в литературе."
+   "limits": "Поэма читалась только в переводах Голланца и Уитмана, приведённых Турстоном; датировка «до 800 г.» — его формулировка («probably wrote before A.D. 800»), а не наша. Спор с Кабролем не разрешён: обе датировки остаются в литературе. Атрибуция открытия — A. E. Cook (Yale, изд. 1900), по указанию Турстона; само издание Кука не читалось."
   },
   {
    "id": "CLM-PHOS-VE-THURSTON-INTONING",
@@ -6899,6 +6903,25 @@
    ],
    "holds": [],
    "limits": "Суммы и уставы читались в передаче Турстона (по Кирку, Китчену, архидиакону Хейлу, Harl. 1005); сами отчётные книги не открывались. Пересчёт на современные деньги не делался."
+  },
+  {
+   "id": "CLM-PHOS-VE-KALENDAR-NOTE",
+   "topic": "«O Sapientia» 16 декабря в календаре — рубричная помета, а не праздник",
+   "claim": "Строка «O Sapientia» под 16 декабря в английских календарях (сарумском, а по его наследству и в Книге общих молитв) — не праздник и не память святого, а помета о том, что в этот день начинается серия великих антифонов; слова «O Sapientia» — просто начало первого антифона. В Риме серия начинается 17 декабря, потому что там антифонов семь, а в Солсбери и Йорке — восемь, поэтому начало на день раньше.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "level": "series",
+   "projectLevel": false,
+   "sourceIds": [
+    "SRC-PHOS-VE-THURSTON-1905",
+    "SRC-PHOS-VE-GREEN-1885"
+   ],
+   "notes": [
+    "Турстон, с. 618: «There is, in fact, nothing in the existing English Book of Common Prayer to throw any light upon this mysterious phrase O Sapientia. It is really an accidental survival of an entry in the old Sarum Calendar … The words O Sapientia are simply the initial words of the first antiphon of the series».",
+    "Грин (1885), с. 219, говорит то же: заметка на полях календаря отмечает начало великих антифонов.",
+    "Там же у Турстона: «both Sarum and York recognized eight “great O's”, and consequently began their recitation on December 16th». Это объясняет, почему в английских календарях дата 16-е, а в римском 17-е."
+   ],
+   "holds": [],
+   "limits": "Речь о календарной заметке, а не о богослужебном тексте: сама Книга общих молитв антифонов не содержит. Позднейшие англиканские календари (XIX–XX вв.) не проверялись."
   }
  ]
 }
