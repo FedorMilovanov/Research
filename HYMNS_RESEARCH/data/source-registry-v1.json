@@ -7021,6 +7021,51 @@
     "с. 233–234 — «питансы великих O»: статут собора Св. Павла «De faciendo O», сарумский статут 1224 г., «Rites of Durham» («a sollemne banquett of figs and reysinges, aile and caikes»), Бери-Сент-Эдмундс (девять питансовых дней, «facere suum O»), Флёри, Париж (колокол при «O» у Magnificat)"
    ],
    "limits": "Читался OCR-слой (скан Internet Archive, UofT). Прочитаны с. 217–234; приложения с текстами и метрическими переводами (в том числе староанглийский перевод восьми великих «O») не читались. Числа и перечни церквей даны так, как их печатает Грин: это его сводка по бревиариям и уставам, а не наши собственные подсчёты. RIGHTS_HOLD на перепечатку изображения сохраняется."
+  },
+  {
+   "id": "SRC-HF-BIBLEHUB-GNT",
+   "title": "BibleHub Greek text pages — Luke 2:13, Luke 2:14, 1 Corinthians 14:26 (Nestle 1904, Westcott–Hort, RP Byzantine 2005, Scrivener TR 1894, Stephanus 1550 side by side)",
+   "url": "https://biblehub.com/text/luke/2-13.htm",
+   "type": "Digital presentation of Greek New Testament editions with morphology",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Luke 2:13: πλῆθος στρατιᾶς οὐρανίου αἰνούντων τὸν θεὸν καὶ λεγόντων — genitive plural participles, both 'praising' and 'saying'; no verb of singing",
+    "Luke 2:14: Nestle 1904, WH 1881 and Tischendorf read εὐδοκίας (genitive); RP Byzantine 2005, Greek Orthodox text and TR (1550, 1894) read εὐδοκία",
+    "1 Corinthians 14:26: ἕκαστος ψαλμὸν ἔχει — 'each has a psalm' (all editions read ψαλμός)"
+   ],
+   "limits": [
+    "Only three verses read; page shows editions selected by the site, not a critical apparatus",
+    "BibleHub is a digital presentation: the underlying printed editions were not collated"
+   ]
+  },
+  {
+   "id": "SRC-HF-VULGATE-IS11-REV3",
+   "title": "Latin Vulgate, Isaias 11 and Apocalypsis 3 (vulgate.org, Latin with Douay–Rheims)",
+   "url": "https://vulgate.org/ot/isaiah_11.htm",
+   "type": "Latin Bible text with facing English translation",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Isaias 11:10: 'in die illa radix Iesse qui stat in signum populorum ipsum gentes deprecabuntur' — the wording behind O Radix Jesse",
+    "Apocalypsis 3:7: 'qui habet clavem David qui aperit et nemo cludit et cludit et nemo aperit' — the wording behind O Clavis David"
+   ],
+   "limits": [
+    "Only two chapters read; the site's Latin text is a digital Vulgate without apparatus",
+    "Isaias 22:22, Aggaeus 2:8 and Ecclesiasticus 24:5 were not opened in this pass"
+   ]
   }
  ]
 }
