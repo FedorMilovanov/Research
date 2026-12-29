@@ -311,6 +311,114 @@ reysinges, aile and caikes … a scholasticall and moderat congratulacion». В 
 Все эти подробности — из уставов XII–XV вв. и из литургистов XVII–XVIII вв., как их цитирует Грин;
 это быт, а не происхождение текста, и в narration они годятся только как фон.
 
+**Приложение F: тот самый гимн — и уже с указанием на Даниэля (с. 239–240).** Грин печатает наш текст
+целиком в пятистрофной форме, с припевом «Gaude, gaude, Emmanuel / Nascetur pro te, Israel», и
+сопровождает его замечанием:
+
+> «Daniel, in his Thesaurus Hymnologicus (1855, tom. ii. p. 336) gives the following sequence or
+> hymn, which is little more than a versification of five of the Great O's of the Roman Church.
+> If two verses are wanting, viz., the O SAPIENTIA, and the O REX GENTIUM, is a question. At
+> present, the history of this sequence or hymn seems to be unknown, but it has been ascribed to
+> the thirteenth century.»
+
+Это важная дата в нашей собственной истории вопроса. Пятистрофность и связка «текст → Даниэль,
+т. II, с. 336» стоят в печати **в 1885 г.**, за тридцать шесть лет до Берджерта 1921 г.: не мы
+впервые заметили недостачу двух строф и не мы впервые назвали печатного свидетеля. Формулировка
+«приписывается XIII веку» тоже старше Берджерта — она проходит через весь XIX век. Грин ссылается
+на издание 1855 г., но страница та же (336), то есть это тот же набор, а не другой гимн; строфа III
+у него напечатана с чтением «Dirasque **noctis** tenebras».
+
+**Английская линия до Неэла (с. 235–240).** Грин показывает, что английский стихотворный ряд из
+великих «O» существовал задолго до 1851 г.:
+
+- **Harleian MS 45** (приложение E): латинский текст восьми сарумских «O» с метрическим английским
+  переводом каждого — «O Sapiencia of ye fader surmountyng all thyng, / Procedyng from his mowth his
+  hestis to fulfill…»; есть и «O Virgo Virginum». Восемь отдельных антифонов, перевод анонимный.
+- **Harleian MS 1706** (приложение D), метрический календарь, приписываемый Лидгейту: «XVII. Kl.
+  Thy worthy swete songe O sapience».
+- **Обри** (1686–7) о западном обычае: «O Sapientia (Decemb. 16) is a great day observed by the
+  Schoole-boies».
+- **Ньюмен**: *Loss and Gain* (1853) заканчивается цитатой четырёх великих «O»; в письме Пьюзи
+  (1866, с. 123) — «the great Antiphons, the heralds of Christmas» (эту формулу Турстон в 1905 г.
+  и вынесет в заглавие своей статьи).
+- Лекции Чарльза Уэста (Lumleian Lectures, 1871) заканчивались двумя «O».
+
+Отсюда практическое следствие для § «первый перевод»: «Неэл первым переложил антифоны английским
+стихом» в общей форме неверно; верно — «первым сделал из них один гимн».
+
+**Где великих «O» нет и где их отменили (с. 236).** Грин фиксирует границу обряда: «in the Mozarabic
+Breviary and in the Ambrosian Breviary … no great O's are to be found». В бревиарии Киньонеса (1535)
+антифонов нет вовсе, в позднейших изданиях осталось три (O Oriens на утрене, O Rex Gentium на
+хвалитнах, O Emmanuel на вечерне) — и эту книгу Пий V отменил буллой «Quod a nobis postulat» 25 июня
+1568 г. Там же — замечание о напевах: распев семи «O» в Ратисбонском весперале «probably the most
+pure» и «differs but little» от Мехлинского, а Мехлинский английские антикварии знают по
+«Musical Accompaniment to the Hymnal Noted» Гелмора. Это про распевы самих антифонов, не про
+VENI EMMANUEL, — но показывает, как рано книгу Гелмора стали читать как источник распевов.
+
+**Турстон, 1905: то самое место, на которое ссылается Берджерт — прочитано.** Статья, которую
+Берджерт цитировал, найдена: **Herbert Thurston, S.J., «The Great Antiphons, Heralds of Christmas»,
+*The Month*, vol. CVI, no. 498 (декабрь 1905)**, с. 625. Турстон разбирает акростих сам:
+
+> «A curious point which occurs for discussion in connection with the “Great O's” is the acrostic,
+> which, as various keen-eyed commentators have pointed out, is formed by the Roman set of seven
+> antiphons taken in their inverse order … If we look at the initial letters which follow the O and
+> read them upwards we obtain the words ERO CRAS, which may be translated: “I shall be (with you)
+> to-morrow.” Was this acrostic intentional? … I am tempted to believe that the effect may very
+> probably have been designed.»
+
+Довод «за» у него не тот, что у Феннера: не «средневековые авторы любили акростихи» вообще, а
+конкретно Эннодий и Седулий плюс рунические подписи самого Киневульфа (имя «Kynwulf» в четырёх
+поэмах). То есть Берджерт в 1921 г. спорит именно с Турстоном, и теперь обе стороны прочитаны, а не
+пересказаны через Феннера.
+
+**Календарная заметка: почему 16 декабря (Турстон, с. 617–618).** Турстон открывает статью именно
+с этого: «There is, in fact, nothing in the existing English Book of Common Prayer to throw any light
+upon this mysterious phrase O Sapientia. It is really an accidental survival of an entry in the old
+Sarum Calendar … The words O Sapientia are simply the initial words of the first antiphon of the
+series». Число объясняет дату: Сарум и Йорк знали **восемь** антифонов и начинали 16 декабря; Рим
+знает семь и начинает 17-го; в Аррасе, Отёне, Кёльне, Ле-Мане, Сансе, Сиене, Туре — девять, у
+некоторых двенадцать. Это же место показывает, чего стоит наша опора на Грина: Турстон прямо
+предупреждает, что сводку Грина надо сверять с Гротефендом (*Zeitrechnung*, i. 140, iii. 203) —
+«The statements made by these authorities are not always in entire agreement».
+
+**Что Турстон даёт сверх Грина по тексту и по составу.** Он печатает все семь антифонов в переводе
+**кардинала Ньюмена** («O eternal Wisdom which proceedest from the mouth of the Most High…»), с его
+же передачей «expectatio» как «the gatherer», и отделяет первичную серию от добавочных: семь —
+те, «which … alone appear in the *Liber Responsalis* attributed to St. Gregory» и потому одни
+остались в римском бревиарии, а «O Virgo Virginum» (антифонарий Амалария Мецкого, ок. 820),
+«O Rex Pacifice», «O Jerusalem», «O Mundi Domina», «O Gabriel» — «apparently, subsequent imitations»,
+но ранние, потому что их тоже использует Киневульф. Иллюстрация того, что значило пение антифонов:
+рассказ Беды о Кеолфриде, который после мора велел петь псалмы без антифонов, неделю плакал и
+вернул их.
+
+**Откуда взялся довод о Киневульфе.** Он не Турстона: это открытие **A. E. Cook** (Yale), издание
+«Христа» 1900 г. — «the first division or canto of the poem is seen to be founded almost exclusively
+upon the text of the “Great O's”, which are simply paraphrased one after another». Турстон его
+пересказывает и делает вывод о датировке; издание Кука у нас не открывалось, и это записано как
+граница.
+
+**И у Турстона есть довод о датировке, которого нет у Грина.** Поэма Киневульфа «Христос»
+развёртывает идеи четырёх великих «O» — Emmanuel, Clavis David, Oriens, Rex Gentium; отсюда: «the
+Latin text of these “great O's” must have been familiar to the Anglo-Saxon poet, who probably wrote
+before A.D. 800». С этим Турстон спорит с Домом Кабролем, который в *Revue Bénédictine* (октябрь
+1905, с. 494) отнёс пение «O» к поздним добавлениям VII–IX вв.: «Every indication seems to me to show
+that these antiphons are much older than the ninth century, and I know no valid reason for regarding
+them as posterior to the rest of the Roman Antiphonary or to the time of Pope Gregory the Great
+himself». Одерика Сиенского он при этом отводит как поздний авторитет: «we cannot put much trust in
+so late an authority». Спор не закрыт и после 1905 г.
+
+**Прочее у Турстона (с. 626–630), чего нет у Грина.** Вопрос, писать ли по-английски «great Oh's»,
+и испанское имя праздника *Nuestra Señora de la O* (с объяснением через Толедский собор 656 г.,
+перенёсший Благовещение на 18 декабря); в мозарабском обряде вместо антифонов — долгий возглас «O!»;
+Гонорий Августодунский: «Septem O admirando potius quam vocando cantantur». Таблица запевания на три
+церкви — Флёри, Руанский собор, Бери-Сент-Эдмундс (у Бери вместо «magister operis» —
+«Guardians of the Shrine», и «Nine antiphons seem to have been sung at Bury St. Edmunds»). И счета
+«за своё O» с суммами: Рамси — 5s. 2d. на пиво, рыбу, пряности и миндаль; Абингдон — 20s. за
+O Radix Jesse и 30s. за O Rex Gentium; «Lignar» — 23s. 2d. за O Emmanuel; Сент-Суизин — 19s. на вино
+и пряности; Вустер — доход с мельницы; Бери-Сент-Эдмундс — неопубликованное «De modo faciendi O»
+(Harl. 1005, fol. 64b): 22 галлона пива в трапезной против двух в покоях приора, «smelt in pane»
+третьим блюдом, общий расход £49 19s. 9d.
+
 Феннер называет это «a clever acrostic device», но тут же фиксирует спор: довод «за» — привычка
 средневековых авторов прятать акростихи (Киневульф заканчивал поэмы акростихом на своё имя),
 довод «против» — формулировка Берджерта: «no ecclesiastical writer of that age [the early Middle
@@ -908,6 +1016,9 @@ himself, using fragments of plainsong») — тоже не доказано, н�
 
 **е) «Нокс — первый».** Верно с уточнением: первый **полный семистрофный перевод, составляющий
 один гимн, у одного автора**. Бересфорд Хоуп (1846) перевёл все семь, но не как один гимн.
+А английский стихотворный перевод всех восьми антифонов существовал и до Реформации — анонимный,
+в Harley MS 45 (напечатан Грином в 1885 г., см. § 3.1). Поэтому слово «первый» без «одним автором
+и как один гимн» не выдерживает и без Хоупа.
 
 **ж) «Первый полный семистрофный английский перевод — 1940».** Неверно: 1939 (Нокс); 1940 —
 первый в американском епископальном гимнике и составной.
@@ -941,7 +1052,8 @@ himself, using fragments of plainsong») — тоже не доказано, н�
 - «слова 1855, музыка 1856» — обе даты вместе, никогда одной;
 - «Коффин, 1916» — «две строфы (Wisdom и Desire of Nations) из трёх в № 37, а не перевод гимна»;
 - «Нокс, 1939 — первый полный одноавторский» — с добавлением «как один гимн»; иначе
-  Бересфорд Хоуп 1846 г. немедленно опровергает фразу;
+  Бересфорд Хоуп 1846 г. немедленно опровергает фразу, а Harley MS 45 (английский стихотворный
+  перевод всех восьми антифонов, напечатан Грином в 1885 г.) опровергает её и без Хоупа;
 - «напев XV в.» — только как «рукопись ок. 1500 г.; Берри датировала XV в.».
 
 **Что писать нельзя:**
@@ -970,7 +1082,7 @@ himself, using fragments of plainsong») — тоже не доказано, н�
 
 | Дата | Событие | Состояние |
 |---|---|---|
-| VIII в. (предположительно) | складываются семь великих «O»-антифонов | B1 |
+| до 800 | семь великих «O»-антифонов уже известны: Киневульф, «Христос», парафразирует четыре из них; житие Алкуина (ум. 804) даёт «O Clavis David» | A1 в передаче Турстона 1905 (`CLM-PHOS-VE-CYNEWULF-WITNESS`); спор с Кабролем не закрыт |
 | 860–877 | BnF Latin 17436: семь антифонов + добавки, л. 36 | каталог подтверждает шифр и даты |
 | ок. 1500 | BnF Latin 10581, «Rituel à l'usage d'une abbaye de femmes»: троп «Bone Jesu dulcis cunctis», ff. 89v–101r, с будущим напевом VENI EMMANUEL | **каталог BnF прочитан 2026-12-27** |
 | 1633 | *Psalteriolum Cantionum Catholicarum*, 1-е изд., Кёльн (утрачено) | A1 в цитате Саутвелла 1676 |

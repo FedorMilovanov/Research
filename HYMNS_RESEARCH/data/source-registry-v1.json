@@ -4964,12 +4964,13 @@
     "Title: \"A collection of hymns for social worship, more particularly design'd for the use of the Tabernacle congregation, in London. By George Whitefield\" (1754); 159 images",
     "The table of contents indexes hymns by first line and page, e.g. \"What News the Angels bring 25\", \"With Joy we meditate the Grace 29\", \"Come, sweet Day of Rest 14\", \"Why should the Children of a King 23\"",
     "The volume opens the hymn section with \"FOR Public Worship\" and hymns I-IV on public worship, so the four-stanza Christmas hymns sit where the 1753 edition puts them",
-    "Full-text search for \"welkin\" returns no hit, as in the 1753 edition"
+    "Full-text search for \"welkin\" returns no hit, as in the 1753 edition",
+    "Leaf 35 carries the hymn itself: \"HYMN XXXI. The Same. [H]ARK ! the Herald Angels [ſing] / Glory to the new-born King! / [P]eace on Earth and Mercy mild\" - so this edition prints the 1753 words intact and heads the hymn \"The Same\" as well",
+    "The word \"welkin\" returns no match anywhere in the volume"
    ],
    "limits": [
-    "Read the table of contents and the first hymns (chunk 1 of 17) only; the Christmas hymns themselves were not read in this edition",
-    "It is a later edition, not the first: its page numbers corroborate the 1753 placement but cannot by themselves prove the 1753 folios",
-    "Same OCR conditions as the 1753 scan; page numbers appear only in the index, which OCR read cleanly"
+    "Read the table of contents, the first hymns (chunk 1 of 17) and now the hymn's own page through the item's full-text index; the rest of the volume was not read",
+    "Read through the full-text index only; the page images were not examined"
    ]
   },
   {
@@ -7018,9 +7019,17 @@
     "с. 222, прим. a — ссылка на староанглийский метрический перевод восьми великих «O» Сарумского бревиария в приложении (E)",
     "с. 226–229 — инвентарь восемнадцати великих «O»: кроме семи и «O Virgo Virginum» — O Gabriel, O Rex Pacifice, O Jerusalem, O Mundi Domina, O Thoma Didyme (XIII в.), O Summe Artifex (Льеж, «двенадцатый», 23 декабря), O Beata Infantia (Бек, Лир, Клюни, Корби, Кентербери при Ланфранке) и пять французских с 1680 г. (O Sancte Sanctorum, O Pastor Israel, O Bone Pastor qui requiris, O Bone Pastor visita, O Domine fac mirabilia)",
     "с. 231–232 — рубрики о том, кто запевал: Солсбери («Excellentior persona … incipiat Antiphonam», далее «gradatim per singulas personas descendendo»), Флёри по Мартену (аббат, приор, огородник, келарь, казначей, препозит, библиотекарь, magister operis), Руан по Поммере 1686 (канцлер … архиепископ), Анжер по церемониалу 1731 (maître-école … епископ с «O Bone Pastor»)",
-    "с. 233–234 — «питансы великих O»: статут собора Св. Павла «De faciendo O», сарумский статут 1224 г., «Rites of Durham» («a sollemne banquett of figs and reysinges, aile and caikes»), Бери-Сент-Эдмундс (девять питансовых дней, «facere suum O»), Флёри, Париж (колокол при «O» у Magnificat)"
+    "с. 233–234 — «питансы великих O»: статут собора Св. Павла «De faciendo O», сарумский статут 1224 г., «Rites of Durham» («a sollemne banquett of figs and reysinges, aile and caikes»), Бери-Сент-Эдмундс (девять питансовых дней, «facere suum O»), Флёри, Париж (колокол при «O» у Magnificat)",
+    "с. 239–240, приложение (F) — Грин печатает пять строф нашего гимна с припевом «Gaude, gaude, Emmanuel / Nascetur pro te, Israel» и пишет: «Daniel, in his Thesaurus Hymnologicus (1855, tom. ii. p. 336) gives the following sequence or hymn, which is little more than a versification of five of the Great O's»; далее: «If two verses are wanting, viz., the O SAPIENTIA, and the O REX GENTIUM, is a question. At present, the history of this sequence or hymn seems to be unknown, but it has been ascribed to the thirteenth century»",
+    "с. 236, приложение (A) — великие «O» — римская черта: «in the Mozarabic Breviary and in the Ambrosian Breviary … no great O's are to be found»; в бревиарии Киньонеса (1535) антифонов нет вовсе, в позднейших изданиях осталось три (O Oriens на утрене, O Rex Gentium на хвалитнах, O Emmanuel на вечерне), отменён буллой Пия V «Quod a nobis postulat» 25 июня 1568",
+    "с. 236, приложение (B) — «The music of the seven Gregorian O's in the Ratisbon Vesperale is probably the most pure. It differs but little from the notation in the Mechlin Vesperale, which last most English antiquaries know through Mr. Helmore's Musical Accompaniment to the Hymnal Noted»",
+    "с. 237, приложение (E) — Harleian MS 45: латинский текст восьми великих «O» сарумского бревиария с метрическим английским переводом каждого (ff. 168–169), напечатан Грином по Маскеллу; текст «O Sapiencia of ye fader surmountyng all thyng … Come yn and teche us ye ways of prudence»",
+    "с. 237, приложение (D) — Harleian MS 1706, метрический календарь, приписываемый Лидгейту: «XVII. Kl. Thy worthy swete songe O sapience»",
+    "с. 235 — Ньюмен: *Loss and Gain* (1853) заканчивается цитатой четырёх великих «O»; в письме Пьюзи (1866, с. 123) — «the great Antiphons, the heralds of Christmas»; и лекции Чарльза Уэста (Lumleian Lectures, 1871) заканчивались двумя «O»",
+    "с. 240, приложения (G) и (H) — в Линкольне при «O» звонили в «lady-bells» пять раз; Обри (1686–7) о западном обычае: «O Sapientia (Decemb. 16) is a great day observed by the Schoole-boies»",
+    "с. 240–241 — таблица евангельских и ветхозаветных оснований семи «O» по Вульгате (Eccl. xxiv, Sap. viii, Judith xvi и т. д.); OCR перепутал колонки, точное соответствие стиха антифону требует страницы-изображения"
    ],
-   "limits": "Читался OCR-слой (скан Internet Archive, UofT). Прочитаны с. 217–234; приложения с текстами и метрическими переводами (в том числе староанглийский перевод восьми великих «O») не читались. Числа и перечни церквей даны так, как их печатает Грин: это его сводка по бревиариям и уставам, а не наши собственные подсчёты. RIGHTS_HOLD на перепечатку изображения сохраняется."
+   "limits": "Читался OCR-слой (скан Internet Archive, UofT). Прочитаны с. 217–241, то есть статья и приложения (A)–(H) целиком, кроме последней части «Proofs and Authorities» (с. 241 и далее). Средневековые уставы и бревиарии цитируются Грином по печатным изданиям, сами издания не сверялись. Таблица вульгатных оснований в OCR идёт перепутанными колонками. RIGHTS_HOLD на перепечатку изображения сохраняется."
   },
   {
    "id": "SRC-HF-BIBLEHUB-GNT",
@@ -7070,6 +7079,110 @@
     "Read in the Vulgate only: Hebrew and Greek numbering can differ (Aggaeus 2:8 in the Vulgate is commonly cited as 2:7 in Masoretic numbering — not checked here)",
     "Digital Vulgate without apparatus; variant readings are not shown"
    ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1790",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1790) - archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1790, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1790",
+   "type": "Primary print, a posthumous edition of the same collection (Whitefield died in 1770)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 35 opens the hymn as \"HY M-N XI. The Same. ARK, the Herald-Angels ſing, / Glory to the new-bora [King]! / [P]eace on Earth, and Mercy mild\" - the 1753 words, with the hymn's number unreadable in this copy's OCR",
+    "Leaf 36 carries \"Mild he lays his Glory by, / Born that Men no more may die; / Born to raiſe the Sons of Earth, / Born to give them ſecond Birth\"",
+    "The heading \"Names of the holy\" returns no match: this copy still calls the hymn \"The Same\"",
+    "The word \"welkin\" returns no match anywhere in the volume"
+   ],
+   "limits": [
+    "Read through the full-text index only; the page images were not examined",
+    "The hymn's number in this edition is not established: the OCR gives \"HY M-N XI\", which could be XXXI, XL or XLI, so no numbering claim is made"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1798",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1798) - archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1798, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1798",
+   "type": "Primary print, a posthumous edition of the same collection (Whitefield died in 1770)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 47 carries \"Glory to the new born King ; Peace on carth, [and] mercy mild, God and [s]inners reconcil'd\"",
+    "Leaf 48 carries \"[Mild h]e lays [his] glory by, / [B]orn that men no more may die; / Born to raiſe the ſons of [e]arth, / [B]orn to give them ſecond birth\"",
+    "The heading \"Names of the holy\" returns no match, and the word \"welkin\" returns no match either"
+   ],
+   "limits": [
+    "Read through the full-text index only; the page images were not examined",
+    "This copy's OCR is poor in exactly the lines that matter (the opening line comes out as \"Jark, 192 herald- angels\"), so the quotations are restored from the visible letters"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1798B",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1798) - archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1798_3, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1798_3",
+   "type": "Primary print, a posthumous edition of the same collection (Whitefield died in 1770)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The hymn is present: the contents page (leaf 19) lists \"Hark! the herald angels ſing\", and leaf 49 carries a broken reading \"Jark, 192 herald- angels [ſing] / Glory [to] [the] [new-born] King\"",
+    "This copy is much larger than the others: the neighbouring nativity hymn is numbered CLXXXIX (leaf 190), i.e. the collection has been expanded far beyond the 31-odd hymns of 1753",
+    "The word \"welkin\" returns no match anywhere in the volume"
+   ],
+   "limits": [
+    "Only fragments of the hymn's own page are legible, so nothing is claimed about its wording in this copy beyond the presence of the opening line",
+    "The item's identity is not established in this pass: an expanded collection of 189-plus hymns printed under the same title may be a later recension of the Tabernacle book or a different compilation, and the title page was not read"
+   ]
+  },
+  {
+   "id": "SRC-PHOS-VE-THURSTON-1905",
+   "title": "Herbert Thurston, S.J., «The Great Antiphons, Heralds of Christmas», *The Month. A Catholic Magazine*, vol. CVI, no. 498 (декабрь 1905)",
+   "url": "https://archive.org/details/sim_month_1905-12_106_498",
+   "type": "Статья в католическом журнале: происхождение и датировка великих «O», акростих, чин запевания, «O»-питансы",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [],
+   "supports": [
+    "с. 625 — акростих: «A curious point … is the acrostic, which, as various keen-eyed commentators have pointed out, is formed by the Roman set of seven antiphons taken in their inverse order … If we look at the initial letters which follow the O and read them upwards we obtain the words ERO CRAS, which may be translated: “I shall be (with you) to-morrow.” Was this acrostic intentional? … I am tempted to believe that the effect may very probably have been designed … the coincidence ought to count for something in favour of the hypothesis that the antiphons are of Roman origin and early date»",
+    "с. 625 — довод «за»: популярность акростихов у Эннодия, Седулия и других ранних поэтов; подпись Киневульфа рунами в четырёх поэмах («Kynwulf»)",
+    "с. 621–622 — Киневульф, «Христос»: парафраз O Emmanuel (пер. Голланца, ст. 129–156) и вывод: «the Latin text of these “great O’s” must have been familiar to the Anglo-Saxon poet, who probably wrote before A.D. 800»",
+    "с. 622 — полемика с Домом Кабролем (Revue Bénédictine, октябрь 1905, с. 494), который относил пение «O» к числу позднейших добавлений VII–IX вв.: «Every indication seems to me to show that these antiphons are much older than the ninth century, and I know no valid reason for regarding them as posterior to the rest of the Roman Antiphonary or to the time of Pope Gregory the Great himself»",
+    "с. 622 — Одерик Сиенский (ок. 1215) о том, что Григорий внёс эти семь «O» в антифонарий, — «we cannot put much trust in so late an authority»; Амаларий их обсуждает; житие Алкуина (ум. 804) с «O Clavis David» на Magnificat",
+    "с. 623–624 — Киневульф и другие антифоны: O Clavis David, O Oriens («Hail Earendel»), O Rex Gentium; толкование «Harrowing of Hell»",
+    "с. 626 — «great Oh’s» против «great O’s»: испанское *Nuestra Señora de la O*; Толедский собор 656 г. о Благовещении 18 декабря; мозарабский обряд вместо антифонов знает долгий возглас «O!»",
+    "с. 627 — Гонорий Августодунский, «Gemma Animae»: «Septem O admirando potius quam vocando cantantur»",
+    "с. 627–628 — таблица запевания: Флёри, Руанский собор, Бери-Сент-Эдмундс (аббат/приор; канцлер/декан; архидиакон Вексена и т. д.); «Nine antiphons seem to have been sung at Bury St. Edmunds»",
+    "с. 628–630 — «keeping his O» (*faciendo suum O*): Рамси (пиво, рыба, пряности, миндаль — 5s. 2d.), Абингдон (20s. за O Radix Jesse, 30s. за O Rex Gentium), «Lignar» 23s. 2d. за O Emmanuel, Сент-Суизин в Уинчестере 19s. на вино и пряности, Вустер — доход с мельницы; Бери-Сент-Эдмундс, неопубликованное «De modo faciendi O» (Harl. 1005, fol. 64b): 22 галлона пива в трапезной против 2 в покоях приора, «smelt in pane» как третье блюдо, общий расход £49 19s. 9d.",
+    "с. 630 — Дарем, «Common House»: «a solemme banquett … of figs and raysinges, aile and caikes … a scholasticall and moderate congratulation»",
+    "с. 617–618 — о календарной заметке: «There is, in fact, nothing in the existing English Book of Common Prayer to throw any light upon this mysterious phrase O Sapientia. It is really an accidental survival of an entry in the old Sarum Calendar … The words O Sapientia are simply the initial words of the first antiphon of the series»",
+    "с. 618 — числа: «both Sarum and York recognized eight “great O's”, and consequently began their recitation on December 16th. In the Roman Office there are but seven, and the beginning is made on December 17th. In other early local rites there were nine … at Arras, Autun, Cologne, Le Mans, Sens, Siena, Tours, and elsewhere, while some breviaries seem to have recognized as many as twelve»",
+    "с. 618, прим. 2 — прямая оценка статьи Грина: «Some interesting lists of these are given by Mr. Everard Green … to which paper I am much indebted … Mr. Green's data should however be compared with those of Grotefend in his Zeitrechnung, vol. i. p. 140, and vol. iii. p. 203. The statements made by these authorities are not always in entire agreement»",
+    "с. 619 — Historia Abbatum (по Пламмеру): Кеолфрид после мора велел петь псалмы без антифонов, неделю плакал и вернул антифоны — иллюстрация того, что значило пение антифонов",
+    "с. 619–620 — полный английский перевод семи «O», сделанный кардиналом Ньюменом («O eternal Wisdom which proceedest from the mouth of the Most High …»), с его же передачей «expectatio» как «the gatherer»",
+    "с. 620 — «Besides these, which seem to have formed the original series, and which, as they alone appear in the Liber Responsalis attributed to St. Gregory, are also alone retained in the Roman Breviary»; добавочные антифоны — «apparently, subsequent imitations», но ранние, поскольку их использует Киневульф: O Virgo Virginum (антифонарий Амалария Мецкого, ок. 820), O Rex Pacifice, O Jerusalem, O Mundi Domina, O Gabriel",
+    "с. 620–621 — открытие A. E. Cook (Yale) в издании 1900 г.: первая песнь «Христа» «is seen to be founded almost exclusively upon the text of the “Great O's”, which are simply paraphrased one after another»",
+    "с. 630–631 — счета монахинь Сент-Круа в Пуатье (1485): «the first O at which Madame (the Abbess) is under obligation to provide drink or banquet for her ladies» — драже, изюм, сахар, 100 груш, 100 яблок, свечи, каменные кубки, 26s. 10d.; 23 декабря «the last O, which Madame herself does»"
+   ],
+   "limits": "Читался OCR-слой микрофильма Internet Archive (`sim_month_1905-12_106_498`). Прочитана вся статья, с. 617–631 (заканчивается подписью «HERBERT THURSTON»); начало статьи на с. 617 в OCR обрезано (первые строки страницы). Киневульф, Гонорий и Беда цитируются Турстоном в переводах (Голланц, Уитман, Пламмер), латинские тексты антифонов — в его передаче и в переводе Ньюмена. Журнал 1905 г. — общественное достояние; скан — микрофильм-сурогат."
   }
  ]
 }

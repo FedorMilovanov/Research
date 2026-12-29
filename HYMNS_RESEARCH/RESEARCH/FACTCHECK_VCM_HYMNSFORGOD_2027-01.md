@@ -28,7 +28,7 @@ materialization, а не после.
 
 **Проверено по принту 1753 г.** (Strahan, ESTC t028478, скан `bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1753`, полный OCR-текст):
 
-- Гимн стоит как **HYMN XXXI «Christ's Birth»** и содержит **восемь** четырёхстрочных строф —
+- Гимн стоит как **HYMN XXXI «The Same»** (слова «CHRIST'S BIRTH» — заголовок предыдущей страницы; поправка прохода 44) и содержит **восемь** четырёхстрочных строф —
   десять Уэсли минус восьмая и десятая. То есть «опустил восьмой и десятый» — **верно**.
 - Зачин переписан: «HARK! the Herald Angels sing / Glory to the new-born King»; слова
   **«welkin» в сборнике нет ни разу** (полнотекстовый поиск по скану).

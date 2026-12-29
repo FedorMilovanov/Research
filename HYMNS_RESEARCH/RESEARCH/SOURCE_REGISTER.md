@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 ## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
 
-Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 36 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
+Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 39 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
 
 | SRC | Что это | Класс | Доступ | Локатор | Права |
 |---|---|---|---|---|---|
@@ -1852,7 +1852,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 | SRC-HYMH004-MUSIKLAND-TIROL | Musikland Tirol, «Stille Nacht und Tirol»: путь через Циллерталь, принт, Verlagsnr. | B1 | частично | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-HOCHRADNER-EXPERTISE | экспертиза Хохраднера (Mozarteum), 30.12.2010, `432.doc` — читана целиком | A3 | полный | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-WHITEFIELD-1753 | Уайтфилд, *Hymns for social worship*, Strahan 1753 — скан (ESTC t028478), гимн на листе 35 | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
-| SRC-HYMH004-WHITEFIELD-1754 | Уайтфилд, *A collection of hymns…* 1754 — указатель с пагинацией («What News the Angels bring 25») | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1754 | Уайтфилд, *A collection of hymns…* 1754 — указатель с пагинацией («What News the Angels bring 25»); с прохода 44 прочитана и сама страница гимна: лист 35 — «HYMN XXXI. The Same. … Glory to the new-born King!», «welkin» — 0 | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-ZON-1996 | Zon, «The origin of *Adeste fideles*», *Early Music* 24/2 (1996), с. 279–288 — читано извлечением Gale | C | частично | точный | PERMISSION_REQUIRED |
 | SRC-HYMH004-STONYHURST-CATALOGUE-2024 | *A Descriptive Catalogue of the Early Modern MSS*, Stonyhurst 2024, раздел C VII на с. 158 | A3 | только каталог | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-ENGLISH-HYMNAL-1906 | *The English Hymnal* (Oxford, 1906) — указатель напевов: «Forest Green, 15»; указатель первых строк: «15 O little town of Bethlehem» | A1 | частично | точный | PUBLICATION_ELIGIBLE |
@@ -1870,6 +1870,9 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 | SRC-HYMH004-WHITEFIELD-1785 | то же (1785, посмертное), `…_whitefield-george_1785`: лист 35 — «HYMN XXXI. The Same. … Peace on Earth, and Mercy mild, / God and Sinners reconciled» и «Nature riſe and worſhip him, / Who was born at Bethlehem»; лист 36 — «Mild he lays his Glory by»; «welkin» — 0 | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-WHITEFIELD-1795 | то же (1795, посмертное), `…_whitefield-george_1795`: лист 41 — «HYMN XXXI. The Same. … Peace on earth, and mercy mild», лист 42 — «Mild he lays his glory by…»; «welkin» — 0 | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-WHITEFIELD-1800 | то же (1800, посмертное), `…_whitefield-george_1800`: лист 47 — **заголовок иной: «XXXI. Names of the holy Child»** при тех же словах «… Glory to the new-born King…», лист 48 — «Mild he lays his glory by»; «welkin» — 0; OCR шумный («HARK» → «FAKE !») | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1790 | то же (1790, посмертное), `…_whitefield-george_1790`: лист 35 — «HY M-N XI. The Same. ARK, the Herald-Angels ſing, / Glory to the new-bora [King]», лист 36 — «Mild he lays his Glory by…»; заголовка «Names of the holy…» нет, «welkin» — 0; **номер гимна в OCR не читается** (XXXI / XL / XLI) | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1798 | то же (1798, посмертное), `…_whitefield-george_1798`: лист 47 — «Glory to the new born King ; Peace on earth, and mercy mild…», лист 48 — строфа «…no more may die»; «welkin» — 0; OCR шумный («Jark, 192 herald- angels») | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1798B | `…_whitefield-george_1798_3` — расширенный экземпляр 1798 г.: гимн есть (оглавление, лист 19; лист 49 — обрывки «Jark, 192 herald- angels … Glory … King»), соседний рождественский гимн нумеруется **CLXXXIX**; «welkin» — 0. Слова гимна в этом экземпляре не читаются, тождество издания не установлено | A1 | фрагментарно | частичный (лист) | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-WHITEFIELD-1753B | Уайтфилд, *A Collection of Hymns for Social Worship* (Strahan, 1753) — **вторая копия** того же издания (`bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1753`, 157 изображений, машинный указатель страниц, confidence 39): гимн начинается на листе 35 («ARK \| the Herald Angels ſing»), строфа 7 «Fix in us thy heav'nly Home» — на листе 36 ⇒ с. 24–25; соседи по оглавлению — с. 23 и 25 | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-BEATTIE-CAROLS | каталог Бити, item 01 (Уайтфилд 1753) | C | частично | грубый | RIGHTS_UNKNOWN |
 | SRC-HYMH004-SALZBURGERLAND-VERBREITUNG | SalzburgerLand, «Verbreitung» — только ссылка | C | ссылка | нет | RIGHTS_UNKNOWN |
@@ -3446,4 +3449,33 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - с. 226–229 — инвентарь: кроме семи и «O Virgo Virginum» — O Gabriel, O Rex Pacifice, O Jerusalem, O Mundi Domina, O Thoma Didyme, O Summe Artifex (Льеж, «двенадцатый»), O Beata Infantia (Бек, Клюни, Корби, Кентербери при Ланфранке) и пять французских с 1680 г. Всего восемнадцать текстов, то есть «великие антифоны» — род, а не одна серия.
 - с. 231–232 — рубрики о запевающем: Солсбери («gradatim per singulas personas descendendo»), Флёри (аббат → огородник → библиотекарь), Руан 1686, Анжер 1731.
 - с. 233–234 — «De faciendo O» (собор Св. Павла), сарумский статут 1224 г., «Rites of Durham», Бери-Сент-Эдмундс, Флёри, парижский колокол.
+
+## PHOS-009: Грин, приложения — гимн, английские переводы, границы обряда (2026-12-28)
+
+- Тот же `SRC-PHOS-VE-GREEN-1885`, прочитан до с. 241 (статья и приложения A–H; не читана только рубрика «Proofs and Authorities»).
+- с. 239–240, приложение (F) — пять строф нашего текста с припевом «Gaude, gaude, Emmanuel / Nascetur pro te, Israel»; печатный источник назван прямо: Daniel, Thesaurus Hymnologicus, t. ii, p. 336 (у Грина — изд. 1855); вопрос о двух недостающих строфах (Sapientia, Rex Gentium) поставлен как открытый; «history … seems to be unknown, but it has been ascribed to the thirteenth century».
+- с. 237–239, приложение (E) — Harley MS 45: латинский текст восьми сарумских «O» с анонимным метрическим английским переводом каждого.
+- с. 237, приложение (D) — Harley MS 1706, календарь Лидгейта: «Thy worthy swete songe O sapience».
+- с. 236, приложение (A) — мозарабский и амвросианский бревиарии великих «O» не знают; Киньонес 1535 — три антифона; Пий V, булла 25.06.1568.
+- с. 236, приложение (B) — Ратисбонский и Мехлинский веспералы; Мехлинский англичане знают по «Musical Accompaniment to the Hymnal Noted» Гелмора (о напевах «O», не о VENI EMMANUEL).
+- с. 235 — Ньюмен: *Loss and Gain* (1853), письмо Пьюзи (1866) «the great Antiphons, the heralds of Christmas»; лекции Чарльза Уэста (1871).
+- с. 240, приложения (G), (H) — Линкольн, «lady-bells»; Обри о школьном празднике «O Sapientia».
+
+## PHOS-009: Турстон 1905 найден — пробел в акростихе закрыт (2026-12-28)
+
+- Новый источник `SRC-PHOS-VE-THURSTON-1905`: Herbert Thurston, S.J., «The Great Antiphons, Heralds of Christmas», *The Month*, vol. CVI, no. 498 (декабрь 1905); читано по OCR микрофильма `sim_month_1905-12_106_498`, с. 621–630.
+- с. 625 — акростих: «ERO CRAS … Was this acrostic intentional? … I am tempted to believe that the effect may very probably have been designed»; довод — Эннодий, Седулий, рунические подписи Киневульфа. Именно с Турстоном спорит Берджерт 1921 г.
+- с. 621–622 — Киневульф, «Христос» парафразирует четыре антифона → латинский текст старше 800 г.; Турстон против Каброля (*Revue Bénédictine*, окт. 1905, с. 494).
+- с. 626 — «great Oh's», *Nuestra Señora de la O*, Толедский собор 656 г., мозарабский возглас «O!», Гонорий: «Septem O admirando potius quam vocando cantantur».
+- с. 627–630 — таблица запевания (Флёри / Руан / Бери) и счета «faciendo suum O» с суммами (Рамси, Абингдон, Сент-Суизин, Вустер, Бери £49 19s. 9d., «De modo faciendi O» по Harl. 1005).
+- Прочитаны с. 621–630; начало и конец статьи не читались.
+
+## PHOS-009: Турстон дочитан — календарная заметка, Ньюмен, Кук (2026-12-28)
+
+- `SRC-PHOS-VE-THURSTON-1905` прочитан целиком, с. 617–631 (статья заканчивается подписью «HERBERT THURSTON»).
+- с. 617–618 — «O Sapientia» 16 декабря: в Книге общих молитв объяснения нет, это «an accidental survival of an entry in the old Sarum Calendar», а слова — начало первого антифона; Сарум и Йорк — восемь (с 16-го), Рим — семь (с 17-го), девять в Аррасе, Отёне, Кёльне, Ле-Мане, Сансе, Сиене, Туре, у некоторых двенадцать.
+- с. 618, прим. 2 — предупреждение о расхождении сводок: данные Грина сверять с Гротефендом (*Zeitrechnung*, i.140, iii.203), «statements … are not always in entire agreement».
+- с. 619–620 — полный перевод семи антифонов кардиналом Ньюменом; отделение первичной серии (та, что в *Liber Responsalis*, приписываемом Григорию) от добавочных; «O Virgo Virginum» — Амаларий, ок. 820.
+- с. 620–621 — открытие A. E. Cook (изд. «Христа», 1900): первая песнь основана почти исключительно на тексте великих «O»; на этом стоит довод Турстона о датировке.
+- с. 630–631 — счета монахинь Сент-Круа в Пуатье (1485): драже, изюм, сахар, 100 груш, 100 яблок, кубки, 26s. 10d.
 

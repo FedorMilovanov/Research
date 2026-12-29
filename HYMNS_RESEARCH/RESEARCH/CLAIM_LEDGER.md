@@ -2463,14 +2463,14 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 | CLM-HYMH004-AF-04 | первая музыка — Webbe 1782 (**принт прочитан**), 1792 — второе издание, не альтернатива | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-AF-06 | принт 1782: «Another Prose on the Nativity», **Sixth Tone, G major**, только латынь, тройной «Venite adoremus»; ни автора слов, ни композитора не названо | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-AF-05 | Оукли ок. 1841 → печать 1846 → Мюррей 1852 → Бейкер HA&M 1861; **прочитан гимн 42** 1861 г.: четыре строфы Оукли с зачином Мюррея и тройным «O come, let us adore Him»; напев — «**Proper Tune**», Monk, автор не назван | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-HK-01 | Принт 1753, HYMN XXXI: **восемь строф** (десять минус 8-я и 10-я), новое вступление; второе двустишие Уэсли «Universal Nature say / CHRIST the Lord is born to Day!» (1739, лист 219) заменено на «Nature rise and worship him»; «around he brings»; «welkin» нет | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-01 | Принт 1753, HYMN XXXI «The Same» (не «Christ's Birth» — поправка прохода 44): **восемь строф** (десять минус 8-я и 10-я), новое вступление; второе двустишие Уэсли «Universal Nature say / CHRIST the Lord is born to Day!» (1739, лист 219) заменено на «Nature rise and worship him»; «around he brings»; «welkin» нет | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-02 | тезис «изменил **только** вступление» — **неверен**: ещё пять правок, подтверждено принтом 1753 | VERIFIED_NEGATIVE |
 | CLM-HYMH004-HK-03 | Пагинация 1753 г. установлена: гимн на **с. 24–25** — начинается на листе 35 скана, строфа 7 «Fix in us thy heav'nly Home» на листе 36; три сходящихся маршрута во второй копии того же издания: оглавление даёт соседей с. 23 и 25, машинный указатель ставит лист 35 = с. 24, якоря указателя — лист 27 = с. 16 и лист 31 = с. 20. Сами фолио в OCR не читаются | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-04 | Мадан 1760: **восемь** строф — как у Уайтфилда; **вводит** двустишие «With th' angelic Host proclaim / Christ is born in Bethlehem» (его нет ни в 1739, ни в 1753), читает «Light and Life to all he brings», «humble Home», «Re-instate us in thy Love»; рефрена нет | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-08 | 1774 (8-е изд.): та же восьмистрофная форма, но строка «Hark! the Herald-Angels sing» напечатана **внутри** гимна — припев уже есть до 1782 г.; повтор после каждой строфы по OCR не устанавливается | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-09 | История одной строки по четырём принтам: 1739 «Universal Nature say / CHRIST the Lord is born to Day!» → 1753 «Nature rise and worship him» → 1760 «With th' angelic host proclaim» → 1861 у Мадана же с рефреном. Ни одно состояние не «восстановление»: строка 1739 г. не возвращается, «angelic host» — Мадана, не Уэсли | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-10 | Редакция Уайтфилда **устойчива**: в издании 1764 г. гимн стоит как Hymn XXXI «The same» и сохраняет и открывающее двустишие 1753 г., и «Nature rise and worship him», и «Mild he lays his Glory by»; слов «welkin» и «angelic host» в томе нет ⇒ ни текст 1739 г., ни строка Мадана 1760 г. к 1764 г. в книгу не вошли | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-HK-11 | Текст 1753 г. **устойчив по всей серии**: открывающее двустишие — в изданиях 1753, 1758, 1761, 1764, 1775, 1785, **1795 и 1800**; «Nature rise and worship him…» — 1753, 1764, 1775, 1785; «Mild he lays his Glory by» — 1761, 1764, 1775, 1785, **1795, 1800**; заголовок «HYMN XXXI. The Same» — 1761–1795, а **1800 переименовывает** в «XXXI. Names of the holy Child» не трогая слов. Слова «welkin» **нет ни в одном** из восьми томов ⇒ строка «herald» не вытесняла напечатанную строку «welkin»: сборник нёс правку с начала и держал её почти полвека, включая посмертные издания | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-11 | Текст 1753 г. **устойчив по всей серии XVIII в.**: открывающее двустишие — 1753, **1754**, 1758, 1761, 1764, 1775, 1785, 1790, 1795, 1798, 1800 (и фрагментарно в расширенном экземпляре 1798 г.); «Nature rise and worship him…» — 1753, 1764, 1775, 1785; «Mild he lays his Glory by» — 1761, 1764, 1775, 1785, 1790, 1795, 1798, 1800. Слова «welkin» **нет ни в одном из одиннадцати** томов. Паратекст движется: 1761–1798 — «The Same» (номер в 1790 г. не читается), и только 1800 г. даёт «XXXI. Names of the holy Child», не трогая слов | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-ANG-04 | Лк. 2:14: в критическом тексте **εὐδοκίας** (родительный), в византийском RP — **εὐδοκία** (именительный); латинское «bonae voluntatis» идёт за родительным — это текстологический, а не переводческий вопрос | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-05 | приложение 1782 к Tate & Brady: рефрен и три восьмистрочные строфы | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-07 | A&M 1861, гимн 43: **три строфы** Мадана + двухстрочный рефрен после каждой; «With the angelic host proclaim», «Light and Life to all He brings»; напечатан дважды («First Tune»/«Second Tune» — по указателю «Mendelssohn»/«Batchelor»); автор текста не назван | SUPPORTED_WITH_SCOPE_LIMITS |
@@ -3767,4 +3767,25 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 - `CLM-PHOS-VE-O-PITANCES` (`SUPPORTED_WITH_SCOPE_LIMITS`, A1): великое «O» как уставной повод к угощению — «De faciendo O» (собор Св. Павла), сарумский статут 1224 г., «Rites of Durham» («figs and reysinges»), девять питансовых дней в Бери-Сент-Эдмундс. Оговорка: уставы читались в цитатах Грина.
 - Дополнены `supports`/`limits` у `SRC-PHOS-VE-GREEN-1885`.
+
+## PHOS-009: три новые претензии по приложениям Грина (2026-12-28)
+
+- `CLM-PHOS-VE-GREEN-DANIEL-FIVE` — в 1885 г. пятистрофность и ссылка «текст → Даниэль, т. II, с. 336» уже в печати; вопрос о двух недостающих строфах поставлен Грином за 36 лет до Берджерта.
+- `CLM-PHOS-VE-HARLEIAN45-ENGLISH` — анонимный английский стихотворный перевод всех восьми сарумских «O» в Harley MS 45, напечатан Грином; «Неэл первый» верно только как «первый один гимн».
+- `CLM-PHOS-VE-GREAT-O-ROMAN-ONLY` — мозарабский и амвросианский бревиарии великих «O» не знают; Киньонес 1535 (три антифона) отменён Пием V в 1568 г.
+- Уточнены примечания у `CLM-PHOS-VE-KNOX-FIRST-FULL` и `CLM-PHOS-VE-MELODY-NOT-ADVENT` (Грин о Мехлинском весперале и книге Гелмора — о напевах «O», не о нашем напеве).
+
+## PHOS-009: Турстон 1905 — две новые претензии, пробел закрыт (2026-12-28)
+
+- `CLM-PHOS-VE-ACROSTIC-ERO-CRAS` — `evidenceGap` снят: Турстон прочитан напрямую, `limits` переписан на реальное расхождение Турстон ↔ Берджерт.
+- `CLM-PHOS-VE-CYNEWULF-WITNESS` (новая) — Киневульф, «Христос» (до 800 г.) парафразирует Emmanuel, Clavis David, Oriens, Rex Gentium; Турстон против Каброля о датировке.
+- `CLM-PHOS-VE-THURSTON-INTONING` (новая) — таблица запевания на три церкви и счета «faciendo suum O» с суммами.
+- `CLM-PHOS-VE-ANTIPHONS-DATING`, `CLM-PHOS-VE-GREAT-O-ROMAN-ONLY`, `CLM-PHOS-VE-O-PITANCES` — добавлен второй, независимый свидетель (1905 к 1885).
+
+## PHOS-009: календарная заметка и границы сводок (2026-12-28)
+
+- `CLM-PHOS-VE-KALENDAR-NOTE` (новая) — «O Sapientia» 16 декабря в сарумском календаре и в Книге общих молитв — помета о начале серии антифонов, а не праздник; восемь антифонов объясняют дату.
+- `CLM-PHOS-VE-ANTIPHON-COUNT` — добавлен Турстон (независимая сводка 7/8/9/12) и его же предупреждение: сводки Грина и Гротефенда расходятся, расхождения не сведены (записано в `limits`).
+- `CLM-PHOS-VE-CYNEWULF-WITNESS` — открытие принадлежит A. E. Cook (изд. 1900), Турстон его пересказывает; издание Кука не читалось.
+- `CLM-PHOS-VE-HARLEIAN45-ENGLISH` — рядом поставлен прозаический перевод семи антифонов Ньюмена (по Турстону, с. 619–620).
 

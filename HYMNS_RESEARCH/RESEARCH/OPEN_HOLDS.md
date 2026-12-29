@@ -18,7 +18,7 @@
 | `ARCHIVE_HOLD` | 62 | 83 |
 | `LOCATOR_HOLD` | 78 | 64 |
 | `EVIDENCE_HOLD` | 27 | 49 |
-| `RIGHTS_HOLD` | 244 | 86 |
+| `RIGHTS_HOLD` | 246 | 86 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -189,7 +189,7 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-WESLEY-1739-EDITIONS` — Wesley 1739: какой экземпляр я читал и на какой странице  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
-- `CLM-HF-CHURCH-I-CENT` — «Церковь пела с I века» — не подтверждено  
+- `CLM-HF-CHURCH-I-CENT` — «Церковь пела с I века» — подтверждено для I в.; III–IV вв. — дата древнейших сохранившихся гимнических текстов  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-MUS-ADESTE-AUTHORSHIP` — Adeste Fideles — attribution is not proof  
   статус: `EVIDENCE_HOLD`
