@@ -7183,6 +7183,43 @@
     "с. 630–631 — счета монахинь Сент-Круа в Пуатье (1485): «the first O at which Madame (the Abbess) is under obligation to provide drink or banquet for her ladies» — драже, изюм, сахар, 100 груш, 100 яблок, свечи, каменные кубки, 26s. 10d.; 23 декабря «the last O, which Madame herself does»"
    ],
    "limits": "Читался OCR-слой микрофильма Internet Archive (`sim_month_1905-12_106_498`). Прочитана вся статья, с. 617–631 (заканчивается подписью «HERBERT THURSTON»); начало статьи на с. 617 в OCR обрезано (первые строки страницы). Киневульф, Гонорий и Беда цитируются Турстоном в переводах (Голланц, Уитман, Пламмер), латинские тексты антифонов — в его передаче и в переводе Ньюмена. Журнал 1905 г. — общественное достояние; скан — микрофильм-сурогат."
+  },
+  {
+   "id": "SRC-CRIT-004-HOPE-1846",
+   "title": "*Sacred Hymns and Anthems, compiled from various sources, arranged and adapted for the use of choirs* (Leeds: G. Crawshaw, 1846) — экземпляр Британской библиотеки в Google Books, id `L51VAAAAcAAJ`: прочитаны метаданные и поиск по тексту, сами страницы только изображениями",
+   "url": "https://books.google.com/books?id=L51VAAAAcAAJ",
+   "type": "Сборник, в котором, по указанию Hymnology Archive (раздел V статьи о Veni Emmanuel), напечатан дословный английский перевод великих «O» А. Дж. Бересфорда Хоупа, с. 10–11; в том же сборнике — перевод Adeste Окли, № 15",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [],
+   "supports": [
+    "Метаданные тома: «Sacred Hymns and Anthems, compiled from various sources, arranged and adapted for the use of choirs», 1846, издатель G. Crawshaw, 182 страницы, экземпляр Британской библиотеки, оцифрован 27 марта 2013 г., OCLC 1063852739, читается свободно",
+    "Поиск по тексту этого экземпляра: «Sapientia» — единственное совпадение, с. 10; «Emmanuel» — единственное совпадение, с. 11; то есть оба антифона стоят именно там, куда их ставит указание Hymnology Archive (с. 10–11)",
+    "Поиск по тексту «Beresford» — **совпадений нет**: имя переводчика в книге не напечатано, сборник анонимен («compiled from various sources»); атрибуция Хоупу — внешняя, из статьи-указателя",
+    "Другие выпуски того же сборника в Google Books: 1849 (S. Morrish, 196 с.) и 1909 (S. Morrish, 368 с.) — то есть сборник переиздавался, и «1846» относится только к первому"
+   ],
+   "limits": "Текст не прочитан: страницы отдаются изображениями, `output=text` и `output=html_text` возвращают 500, PDF/EPUB в этой среде не скачивались. Счётчик совпадений в просмотрщике Google ненадёжен (на «Emmanuel» он тоже показывает «1 results»), поэтому локатор подтверждён постранично, а не по числу вхождений. Слова перевода Хоупа не сверены ни с одним печатным источником."
+  },
+  {
+   "id": "SRC-CRIT-004-VULGATE-ORG",
+   "title": "Латинская Вульгата по стихам (vulgate.org): сверка Еф 5:19, Кол 3:16, Иак 5:13",
+   "url": "https://vulgate.org/nt/epistle/ephesians_5.htm",
+   "type": "Справочное сетевое издание латинского текста с параллельным английским (Douay-Rheims); не критическое издание, но постранично и постишно цитируемое",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [],
+   "supports": [
+    "Еф 5:19 — `loquentes vobismet ipsis in psalmis et hymnis et canticis spiritalibus cantantes et psallentes in cordibus vestris Domino`; причастия, императив — в ст. 18: `implemini Spiritu`",
+    "Кол 3:16 — `verbum Christi habitet in vobis abundanter in omni sapientia docentes et commonentes vosmet ipsos psalmis hymnis canticis spiritalibus in gratia cantantes in cordibus vestris Deo`",
+    "Иак 5:13 — `tristatur aliquis vestrum oret aequo animo est psallat`"
+   ],
+   "limits": "Издание сетевое и не критическое: расхождения между Вульгатой Климента и Штутгартской здесь не различаются, аппарата нет. Прочитаны три стиха, не книги."
   }
  ]
 }

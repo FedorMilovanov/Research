@@ -3479,3 +3479,33 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - с. 620–621 — открытие A. E. Cook (изд. «Христа», 1900): первая песнь основана почти исключительно на тексте великих «O»; на этом стоит довод Турстона о датировке.
 - с. 630–631 — счета монахинь Сент-Круа в Пуатье (1485): драже, изюм, сахар, 100 груш, 100 яблок, кубки, 26s. 10d.
 
+## CRIT-004, волна 34: сборник 1846 г. с переводом Хоупа и сверка трёх стихов о пении (2026-12-27)
+
+### SRC-CRIT-004-HOPE-1846
+
+- URL: https://books.google.com/books?id=L51VAAAAcAAJ
+- Source role/type: *Sacred Hymns and Anthems, compiled from various sources, arranged and adapted for the use of choirs* (Leeds: G. Crawshaw, 1846) — сборник, в котором, по указанию Hymnology Archive (раздел V статьи о Veni Emmanuel), напечатан дословный перевод великих «O» А. Дж. Бересфорда Хоупа, с. 10–11
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PUBLICATION_ELIGIBLE
+- Publication state: REFERENCE
+- HOLDs: none
+- Supports: метаданные тома — 1846, издатель G. Crawshaw, 182 с., экземпляр Британской библиотеки, оцифрован 27.03.2013, OCLC 1063852739, читается свободно; поиск по тексту этого экземпляра даёт «Sapientia» на с. 10 и «Emmanuel» на с. 11, то есть антифоны стоят там, куда их ставит указатель; «Beresford» — ни одного совпадения, имя переводчика в книге не напечатано; другие выпуски — 1849 и 1909 (S. Morrish)
+- Limits / caveats: текст не прочитан (страницы только изображениями, `output=text` и `output=html_text` отдают 500, PDF/EPUB не скачивались); счётчик совпадений просмотрщика Google ненадёжен (на «Emmanuel» тоже «1 results»); слова перевода Хоупа не сверены ни с одним печатным свидетельством
+
+### SRC-CRIT-004-VULGATE-ORG
+
+- URL: https://vulgate.org/nt/epistle/ephesians_5.htm
+- Source role/type: справочное сетевое издание латинской Вульгаты с параллельным английским (Douay-Rheims), постишно
+- Evidence class: B1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: PUBLICATION_ELIGIBLE
+- Publication state: REFERENCE
+- HOLDs: none
+- Supports: Еф 5:19 `loquentes vobismet ipsis in psalmis et hymnis et canticis spiritalibus cantantes et psallentes in cordibus vestris Domino` (причастия; императив — ст. 18 `implemini Spiritu`); Кол 3:16 `verbum Christi habitet in vobis abundanter … psalmis hymnis canticis spiritalibus in gratia cantantes in cordibus vestris Deo`; Иак 5:13 `tristatur aliquis vestrum oret aequo animo est psallat`
+- Limits / caveats: издание сетевое и не критическое, аппарата нет, Вульгата Климента и Штутгартская здесь не различаются; прочитаны три стиха, не книги
+
+**Что это меняет.** «Хоуп 1846» перестаёт быть только ссылкой на статью: книга найдена, описана и открыта, антифон стоит на той странице, которую называет указатель. Но имя автора в книге не напечатано — атрибуция внешняя, и текст перевода по-прежнему не прочитан. Для формулы Нила это сдвиг: вопрос «был ли перевод Хоупа опубликован» получает ответ «да, в 1846 г., с. 10–11», а вопрос «те ли это слова» остаётся открытым.
+
