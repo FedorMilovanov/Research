@@ -5043,6 +5043,33 @@
    ]
   },
   {
+   "id": "SRC-HYMH004-GLASGOW-EUING-RD90-2",
+   "title": "Archives Hub (JISC): \"Manuscripts from the personal library of William Euing, 1788-1874\" — item record \"[John Francis Wade. Modus intonandi Gloria Patri in…]\", ref GB 247 MS Euing R.d.90 (superscript 2), dated 1750, University of Glasgow Special Collections",
+   "url": "https://archiveshub.jisc.ac.uk/search/archives/437b7317-3eed-3a06-bac4-8bda94313561",
+   "type": "The holding repository's own finding aid, at item level; read through the Archives Hub search listing for the phrase \"Modus intonandi Gloria Patri\", which returns this item with its reference, date and location",
+   "evidenceClass": "A3",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD",
+    "ARCHIVE_HOLD"
+   ],
+   "supports": [
+    "The item exists in the Euing collection: the finding aid reads \"[John Francis Wade. Modus intonandi Gloria Patri in…]\", \"1750\", \"Ref: GB 247 MS Euing R.d.90 (superscript 2)\", \"Location: University of Glasgow Special Collections\", \"Extent: In bound volume\"",
+    "So the manuscript that Stephan's 1947 study declared untraceable — \"no trace whatsoever that such a Ms. is now, or has ever been, in the Euing Collection\" — is listed by the repository that holds it",
+    "Provenance from the collection record: Euing's library was bequeathed to Anderson's University in December 1874 (ACCN 0734, 2423) and transferred to the University of Glasgow in 1932, with a further transfer from the Royal Technical College in 1936",
+    "The finding aid's date, 1750, agrees with the title-page attribution quoted in the reference literature (\"Joannus Franciscus Wade scripsit. 1750.\") and with Zon's list",
+    "Access conditions are stated plainly (open, appointment may be required; reproductions subject to the archive's usual conditions), so a collation request is a matter of procedure, not permission"
+   ],
+   "limits": [
+    "Cataloguing level only: the manuscript was not examined, and the finding aid's title is truncated in the listing (\"…in…\"), so the volume's full title and contents are not verified here",
+    "The finding aid does not say that Adeste fideles is in the volume; the hymn's place at pp. 48-50 comes from the reference literature, not from this record",
+    "The listing gives no pagination, so the locator attached to the hymn remains secondary"
+   ]
+  },
+  {
    "id": "SRC-HYMH004-STONYHURST-CATALOGUE-2024",
    "title": "Joseph Reed (College Archives Manager), A Descriptive Catalogue of the Early Modern MSS (c.1550-1799), Stonyhurst College, 2024 — section C VII, p. 158",
    "url": "https://resources.finalsite.net/images/v1727290122/stonyhurstacuk/yqslnccom1sg2lzbtljt/EarlyModernMSSCatalogueStonyhurst.pdf",

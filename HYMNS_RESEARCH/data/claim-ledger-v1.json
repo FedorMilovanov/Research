@@ -4893,7 +4893,8 @@
     "CONFLICT, both sides read: the Society's chronology says Autograph VII \"befindet sich seit 1995 in der Musikaliensammlung des Salzburg-Museums\"; the 2011 application dossier says it has been in that collection \"als Geschenk von F.X. Grubers Sohn Franz seit 1863\". Both can be true only if the two sentences mean different things (arrival of the sheet in 1863; entry into the Musikaliensammlung, or its identification, in 1995), and neither document says which.",
     "The absence of the inventory number remains the single precise REQUEST_USER of this wave (dossier section 8.2).",
     "The expert recommendation (30.12.2010) describes the autograph set without any signature either; it names no fond and no number, so it neither closes nor widens the gap.",
-    "Context added 2026-12-28 (pass 38): the Society's \"Digitalarchiv\" states that on 8 December 1995 the Salzburg Museum presented a previously unknown autograph — and gives its number, \"Salzburg Museum, Bibliothek, Inv.-Nr. 1814/97\". That is the MOHR autograph, not Gruber's VII. So the year 1995 in the chronology is tied to the Mohr manuscript; the number of Autograph VII and the true date of its arrival remain unread, and the 1863/1995 disagreement stands."
+    "Context added 2026-12-28 (pass 38): the Society's \"Digitalarchiv\" states that on 8 December 1995 the Salzburg Museum presented a previously unknown autograph — and gives its number, \"Salzburg Museum, Bibliothek, Inv.-Nr. 1814/97\". That is the MOHR autograph, not Gruber's VII. So the year 1995 in the chronology is tied to the Mohr manuscript; the number of Autograph VII and the true date of its arrival remain unread, and the 1863/1995 disagreement stands.",
+    "A third independent listing of the autographs (bmc-stille-zeit.at) describes Autograph VII in the same words and likewise gives no inventory number, so the number is not merely missing from the sources read here — it is not published in any of them"
    ],
    "holds": [
     "LOCATOR_HOLD",
@@ -4919,7 +4920,8 @@
    "notes": [
     "Two independent institutional texts give the same count — \"vier Autographen\" by Gruber — which matches the Society's seven numbered minus the three it lists as lost.",
     "The D-major statement and its single E-flat exception are from the expert recommendation and are the cleanest short description of the surviving set.",
-    "\"Acht Autographen\" in common speech means the seven numbered Gruber items plus Mohr's; only five physical sheets survive."
+    "\"Acht Autographen\" in common speech means the seven numbered Gruber items plus Mohr's; only five physical sheets survive.",
+    "A third institutional listing (bmc-stille-zeit.at) repeats \"vier Autographe\" by Gruber and enumerates the same seven items with the same three losses (I, III, VI), so the count of four is corroborated outside the two texts already used"
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5039,25 +5041,27 @@
   {
    "id": "CLM-HYMH004-AF-01",
    "topic": "Adeste fideles: the Wade manuscripts",
-   "claim": "The hymn survives first in John Francis Wade's manuscript collections, not in print. His dated witnesses run from 1749 to 1767 (Cantus Diversi 1749, Royal College of Music; Modus Intonandi Gloria Patri 1750, Glasgow; Vesperale Novum 1750; Cantus Diversi 1751, Stonyhurst; Vesperale Novum 1754, Smith College; Emory 1756/57; Antiphonae 1760; Cantus Diversi 1761; Heptenstal 1767), while the single oldest copy is an undated manuscript reproduced by Stephan in 1947 and now lost. Its date is given differently by different authorities: \"around 1745\" in Zon's account of Stephan's judgement, \"c.1743/44\" in the reference literature.",
+   "claim": "The hymn survives first in John Francis Wade's manuscript collections, not in print. His dated witnesses run from 1749 to 1767 (Cantus Diversi 1749, Royal College of Music; Modus Intonandi Gloria Patri 1750, Glasgow; Vesperale Novum 1750; Cantus Diversi 1751, Stonyhurst; Vesperale Novum 1754, Smith College; Emory 1756/57; Antiphonae 1760; Cantus Diversi 1761; Heptenstal 1767), while the single oldest copy is an undated manuscript reproduced by Stephan in 1947 and now lost. Its date is given differently by different authorities: \"around 1745\" in Zon's account of Stephan's judgement, \"c.1743/44\" in the reference literature. The copy long reported as untraceable in Glasgow is in fact held there: the repository's finding aid lists it as GB 247 MS Euing R.d.90 (superscript 2), dated 1750 (AF-08).",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-HA-ADESTE",
-    "SRC-HYMH004-ZON-1996"
+    "SRC-HYMH004-ZON-1996",
+    "SRC-HYMH004-GLASGOW-EUING-RD90-2"
    ],
    "notes": [
     "The spread of dates for the lost copy is the one genuinely live disagreement in this claim and is recorded as such, not averaged.",
     "Zon's own list of \"the earliest versions\" starts in 1750, because he lists only dated manuscripts; the undated Jacobite copy sits outside that list.",
     "Wade ascribes authorship to no tune in any of his volumes (Zon), which is why the attribution question cannot be settled from the manuscripts alone.",
     "The witness list in this claim says \"Cantus Diversi 1751, Stonyhurst\": that year follows Zon (1996) and the Hymnology Archive, while Stephan (1947) dates the same copy 1750 — the disagreement is recorded in AF-07 and should be cited, not flattened",
-    "Stephan (1947) prints the Glasgow librarian's denial that any Wade manuscript is, or ever was, in the Euing Collection, which contradicts the Glasgow entry (GB 247 MS Euing R.d.90²) quoted by Zon and used in the reference literature; both statements stand in the register as a conflict"
+    "The Euing question is settled against Stephan: the University of Glasgow's finding aid lists \"[John Francis Wade. Modus intonandi Gloria Patri in…]\", ref GB 247 MS Euing R.d.90 (superscript 2), dated 1750, so the 1947 denial was mistaken — see AF-08",
+    "In the Glasgow volume the hymn stands at pp. 48-50 (Hymnology Archive, reproducing the pages), which is a locator for the copy, not a collation of it"
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "Zon is read only through a search-engine extract of the Gale record (class C); the article itself was not opened.",
-    "None of the manuscripts was examined; all locations and dates are second-hand."
+    "Zon is read through two search-engine extracts (Gale, and the Free Online Library reprint with its endnotes), class C; the publisher's PDF was not opened.",
+    "None of the manuscripts was examined; all locations and dates are second-hand or catalogued, never collated."
    ],
    "projectLevel": true
   },
@@ -5102,7 +5106,8 @@
     "This is the text layer: no music in 1760.",
     "The same source notes that the volume is only believed to have been produced by Wade, partly because the 1773 edition was \"Printed for J.F.W.\"; the producer of the 1760 edition is not documented.",
     "The page number is Zon's (class C: a third-party transcription of the article), not a collation of the 1760 volume; the brackets around [335] are his",
-    "Stephan (1947) independently puts the first printing later still — \"the first printed editions of the 'Essay or Instruction for Learning the Church Plain Chant' of 1782 and 1789\" — that is, he knows no printed hymn before 1782 at all, which is a negative for the 1760 text and is recorded as such rather than adopted"
+    "Stephan (1947) independently puts the first printing later still — \"the first printed editions of the 'Essay or Instruction for Learning the Church Plain Chant' of 1782 and 1789\" — that is, he knows no printed hymn before 1782 at all, which is a negative for the 1760 text and is recorded as such rather than adopted",
+    "The Hymnology Archive adds the attribution argument: the 1773 edition of the Evening Office was \"clearly labeled 'Printed for J.F.W.'\", which is why the compilation is thought to be Wade's own"
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5218,6 +5223,34 @@
     "Neither the manuscript nor a readable reproduction was examined; the year rests on two descriptions that disagree.",
     "Stephan's booklet was read as a web transcription without its plates, so the reproduced page (which would show the date) could not be checked.",
     "The disagreement was not traced to a library: the Stonyhurst 2024 catalogue entry for C VII 7 remains unread (see AF-02)."
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-AF-08",
+   "topic": "Adeste fideles: the Glasgow Euing manuscript exists — Stephan's 1947 denial is wrong",
+   "claim": "The Wade manuscript in the Euing collection, whose existence Stephan's 1947 study denied on a Glasgow librarian's authority (\"no trace whatsoever that such a Ms. is now, or has ever been, in the Euing Collection\"), is held at the University of Glasgow Special Collections as GB 247 MS Euing R.d.90 (superscript 2), a bound volume dated 1750 and titled Modus intonandi Gloria Patri in fine Introitus per Octavos Tonos. The reference literature places Adeste fideles in it at pp. 48-50, in triple time with the refrain \"Venite adorate\".",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HYMH004-GLASGOW-EUING-RD90-2",
+    "SRC-HYMH004-ZON-1996",
+    "SRC-HYMH004-HA-ADESTE",
+    "SRC-HYMH004-STEPHAN-1947"
+   ],
+   "notes": [
+    "The denial and the finding aid are not two opinions of equal weight: one is a wartime inquiry reported second-hand in 1947, the other is the holding repository's own item record. The register therefore retires the \"conflict\" wording and records the 1947 statement as an error, with its source kept in place.",
+    "This is the second time a Wade copy has been mislaid in the secondary literature rather than in the archive: the same 1947 study also misreads Wade's obituary (Zon), and the Stonyhurst copy is dated differently by different descriptions (AF-07).",
+    "A consequence for the witness list: the copy Stephan thought missing cannot be used to argue that his six sources exhausted the tradition — the Euing volume is an additional dated witness of 1750.",
+    "The finding aid is catalogue evidence, not collation: it does not itself mention the hymn, so the pp. 48-50 locator rests on the reference literature."
+   ],
+   "holds": [
+    "ARCHIVE_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "limits": [
+    "The volume was not examined and was not requested; the finding aid's title is truncated in the listing.",
+    "The hymn's presence and its pages come from the reference literature (class B1), not from the repository's description.",
+    "No image of the Glasgow pages was read, although the reference literature reproduces them."
    ],
    "projectLevel": true
   },
