@@ -6681,6 +6681,25 @@
     "с. 630–631 — счета монахинь Сент-Круа в Пуатье (1485): «the first O at which Madame (the Abbess) is under obligation to provide drink or banquet for her ladies» — драже, изюм, сахар, 100 груш, 100 яблок, свечи, каменные кубки, 26s. 10d.; 23 декабря «the last O, which Madame herself does»"
    ],
    "limits": "Читался OCR-слой микрофильма Internet Archive (`sim_month_1905-12_106_498`). Прочитана вся статья, с. 617–631 (заканчивается подписью «HERBERT THURSTON»); начало статьи на с. 617 в OCR обрезано (первые строки страницы). Киневульф, Гонорий и Беда цитируются Турстоном в переводах (Голланц, Уитман, Пламмер), латинские тексты антифонов — в его передаче и в переводе Ньюмена. Журнал 1905 г. — общественное достояние; скан — микрофильм-сурогат."
+  },
+  {
+   "id": "SRC-PHOS-VE-CABROL-1905",
+   "title": "D. Cabrol, O.S.B., «L'Avent liturgique», *Revue Bénédictine* 22 (Abbaye de Maredsous, 1905), с. 488–506 (прочитано с. 492–495)",
+   "url": "https://archive.org/details/revuebenedictineabbmared22",
+   "type": "Статья о богослужении Адвента: галликанские и амвросианские источники, евангельские перикопы, датировка",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [],
+   "supports": [
+    "с. 494–495 — та самая фраза, с которой спорит Турстон: «Les grandes lignes liturgiques pour l'Avent étaient fixées dès le VIIe siècle, ou au plus tard au IXe. Les âges suivants ne firent que de légères additions, comme par exemple le chant des antiennes O, celui du Gregorius præsul ; ou de quelques hymnes ou proses»",
+    "с. 492–494 — обзор галликанских и амвросианских источников Адвента: сакраментарии, кодекс из Бергамо, равеннский свиток; замечание, что амвросианский антифонарий Адвента имеет собственные песнопения, «notamment pour l'annonciation»",
+    "с. 494 — таблица евангельских перикоп Адвента по римскому миссалу, Liber comicus, Бергамо, неаполитанскому кодексу, Боббио, гомилиарию эпохи Карла Великого и Беде",
+    "с. 492, прим. 1 — ссылка на собственную статью Каброля «Annonciation» (col. 2249) о дате 18 декабря"
+   ],
+   "limits": "Читался OCR-слой скана Google (`revuebenedictineabbmared22`). Прочитаны с. 492–495 из статьи, которая, по видимому, идёт с с. 488; начало и конец статьи не читались, поэтому полный диапазон страниц не устанавливается. Каброль цитирует сакраментарии и кодексы по изданиям; сами они не сверялись. Журнал 1905 г. — общественное достояние."
   }
  ]
 }
