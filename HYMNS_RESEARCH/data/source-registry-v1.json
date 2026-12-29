@@ -6700,6 +6700,25 @@
     "с. 492, прим. 1 — ссылка на собственную статью Каброля «Annonciation» (col. 2249) о дате 18 декабря"
    ],
    "limits": "Читался OCR-слой скана Google (`revuebenedictineabbmared22`). Прочитаны с. 492–495 из статьи, которая, по видимому, идёт с с. 488; начало и конец статьи не читались, поэтому полный диапазон страниц не устанавливается. Каброль цитирует сакраментарии и кодексы по изданиям; сами они не сверялись. Журнал 1905 г. — общественное достояние."
+  },
+  {
+   "id": "SRC-PHOS-VE-COOK-1900",
+   "title": "Albert S. Cook (ed.), *The Christ of Cynewulf: A Poem in Three Parts — The Advent, The Ascension, and The Last Judgment* (Boston: Ginn & Co., 1900)",
+   "url": "https://archive.org/details/christcynewulf00cyneuoft",
+   "type": "Научное издание древнеанглийской поэмы с введением, примечаниями и глоссарием; здесь — введение Кука",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [],
+   "supports": [
+    "с. xci — первое прямое утверждение Кука о зависимости первой части: «It is true that Part I, being based upon a series of Antiphons, is essentially lyrical in character, and the only unity demanded is that secured through the character of the Advent season to which the Antiphons belong»",
+    "с. xcvi — о монашеской среде и пении: «we do know that the monastic life was the natural resort of the elect souls of that age, and that the Antiphons which he loved bear traces of monastic influence»; «would, on the recurrence of each Advent season, join in the chanting of the Antiphons which he so aptly paraphrased»",
+    "с. xcvi — «Cynewulf is the first Christian poet who, being thoroughly conversant with Latin, deliberately adopted the vernacular as the vehicle for a considerable body of poetry»",
+    "Таблица дат (с. xcviii–c): «750 (ca.). Cynewulf born», «825 (ca.). Cynewulf dies», «735–804. Alcuin's life», «804. Alcuin dies»"
+   ],
+   "limits": "Читался OCR-слой скана Internet Archive (`christcynewulf00cyneuoft`, файл `.txt`): прочитаны с. lxxxi–xcvii введения и таблица дат (с. xcviii–c). Отдельного раздела «источники» с постраничным перечнем антифонов в прочитанном не встретилось: вывод Кука о первой части как переложении серии антифонов стоит в разделе о композиции (с. xci). Примечания к тексту и сама поэма не читались; латинские антифоны у Кука не сверялись с римским бревиарием."
   }
  ]
 }

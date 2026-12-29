@@ -6879,17 +6879,19 @@
    "projectLevel": false,
    "sourceIds": [
     "SRC-PHOS-VE-THURSTON-1905",
-    "SRC-PHOS-VE-CABROL-1905"
+    "SRC-PHOS-VE-CABROL-1905",
+    "SRC-PHOS-VE-COOK-1900"
    ],
    "notes": [
     "Турстон, с. 621–622: «it is plain that the Latin text of these “great O’s” must have been familiar to the Anglo-Saxon poet, who probably wrote before A.D. 800».",
     "Полемика: Каброль, Revue Bénédictine, октябрь 1905, с. 494 — «subsequent ages made only slight additions to the Advent liturgy as established between the seventh and ninth centuries, as for example the singing of the O antiphons»; Турстон: «Every indication seems to me to show that these antiphons are much older than the ninth century».",
     "Это довод о тексте, а не о напеве: Киневульф парафразирует слова антифонов, музыка не свидетельствуется.",
     "2026-12-28: Турстон опирается на открытие A. E. Cook (издание «Христа» 1900 г.): первая песнь поэмы «is seen to be founded almost exclusively upon the text of the “Great O's”, which are simply paraphrased one after another» (с. 620–621). Издание Кука не открывалось.",
-    "2026-12-28: сторона Каброля прочитана напрямую — «L'Avent liturgique», Revue Bénédictine 22 (1905), с. 494–495: «Les grandes lignes liturgiques pour l'Avent étaient fixées dès le VIIe siècle, ou au plus tard au IXe. Les âges suivants ne firent que de légères additions, comme par exemple le chant des antiennes O». Турстон отвечает именно на эту фразу; теперь спор идёт между двумя прочитанными текстами одного года."
+    "2026-12-28: сторона Каброля прочитана напрямую — «L'Avent liturgique», Revue Bénédictine 22 (1905), с. 494–495: «Les grandes lignes liturgiques pour l'Avent étaient fixées dès le VIIe siècle, ou au plus tard au IXe. Les âges suivants ne firent que de légères additions, comme par exemple le chant des antiennes O». Турстон отвечает именно на эту фразу; теперь спор идёт между двумя прочитанными текстами одного года.",
+    "2026-12-28: издание Кука открыто и прочитано (введение, с. lxxxi–xcvii, и таблица дат). Кук прямо пишет: «Part I, being based upon a series of Antiphons, is essentially lyrical»; и о поэте: «would, on the recurrence of each Advent season, join in the chanting of the Antiphons which he so aptly paraphrased». Датировка жизни у Кука — «750 (ca.)» рождение, «825 (ca.)» смерть."
    ],
    "holds": [],
-   "limits": "Поэма читалась только в переводах Голланца и Уитмана, приведённых Турстоном; датировка «до 800 г.» — его формулировка («probably wrote before A.D. 800»), а не наша. Спор с Кабролем не разрешён: обе датировки остаются в литературе. Атрибуция открытия — A. E. Cook (Yale, изд. 1900), по указанию Турстона; само издание Кука не читалось."
+   "limits": "Поэма читалась только в переводах Голланца и Уитмана, приведённых Турстоном; у Кука прочитано введение, а не текст и не примечания. Датировка «до 800 г.» — формулировка Турстона («probably wrote before A.D. 800»), а не наша; у Кука жизнь поэта дана как ок. 750 – ок. 825. Спор с Кабролем не разрешён."
   },
   {
    "id": "CLM-PHOS-VE-THURSTON-INTONING",

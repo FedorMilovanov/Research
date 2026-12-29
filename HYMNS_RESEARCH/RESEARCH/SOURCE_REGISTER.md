@@ -3141,3 +3141,10 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - с. 492–494 — обзор галликанских и амвросианских источников Адвента и таблица евангельских перикоп по шести литургиям.
 - Начало и конец статьи не читались; сами сакраментарии не сверялись.
 
+## PHOS-009: издание Кука открыто — Киневульф цитируется, а не пересказывается (2026-12-28)
+
+- Новый источник `SRC-PHOS-VE-COOK-1900`: Albert S. Cook (ed.), *The Christ of Cynewulf* (Boston: Ginn & Co., 1900); читано по OCR `.txt` скана `christcynewulf00cyneuoft`, введение с. lxxxi–xcvii и таблица дат с. xcviii–c.
+- с. xci — «Part I, being based upon a series of Antiphons, is essentially lyrical in character…».
+- с. xcvi — «the Antiphons which he loved bear traces of monastic influence»; «would, on the recurrence of each Advent season, join in the chanting of the Antiphons which he so aptly paraphrased».
+- Таблица дат: «750 (ca.). Cynewulf born», «825 (ca.). Cynewulf dies», «735–804. Alcuin's life».
+- Граница: прочитано введение, не поэма и не примечания; отдельного раздела с перечнем антифонов не встретилось.

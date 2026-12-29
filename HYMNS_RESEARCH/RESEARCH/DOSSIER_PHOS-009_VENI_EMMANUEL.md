@@ -419,8 +419,26 @@ series». Число объясняет дату: Сарум и Йорк зна�
 **Откуда взялся довод о Киневульфе.** Он не Турстона: это открытие **A. E. Cook** (Yale), издание
 «Христа» 1900 г. — «the first division or canto of the poem is seen to be founded almost exclusively
 upon the text of the “Great O's”, which are simply paraphrased one after another». Турстон его
-пересказывает и делает вывод о датировке; издание Кука у нас не открывалось, и это записано как
-граница.
+пересказывает и делает вывод о датировке.
+
+**Издание Кука открыто (2026-12-28).** Прежде довод о Киневульфе стоял в досье как пересказ Турстона.
+Теперь прочитано само издание: **Albert S. Cook (ed.), *The Christ of Cynewulf* (Boston: Ginn, 1900)**,
+введение, с. lxxxi–xcvii, и таблица дат. Кук пишет прямо:
+
+> «It is true that Part I, being based upon a series of Antiphons, is essentially lyrical in character,
+> and the only unity demanded is that secured through the character of the Advent season to which the
+> Antiphons belong.»
+
+И о поэте: «we do know that the monastic life was the natural resort of the elect souls of that age, and
+that the Antiphons which he loved bear traces of monastic influence»; «would, on the recurrence of each
+Advent season, join in the chanting of the Antiphons which he so aptly paraphrased». Датировка жизни у
+Кука — «750 (ca.)» рождение, «825 (ca.)» смерть, рядом стоят «735–804. Alcuin's life» и «804. Alcuin dies».
+
+Честная граница: у Кука прочитано **введение**, а не текст поэмы и не примечания; отдельного раздела с
+постраничным перечнем антифонов в прочитанном не встретилось — тезис о первой части как переложении
+серии стоит в разделе о композиции. То есть цитату «founded almost exclusively upon the text of the
+“Great O's”» мы теперь берём у Кука, а не из пересказа Турстона; но аргументацию Кука целиком не
+воспроизводим.
 
 **Каброль, 1905: та сторона, с которой Турстон спорит — прочитана (2026-12-28).** Дом Каброль
 изложил свой взгляд в том же 1905 г. в *Revue Bénédictine* («L'Avent liturgique», т. 22, с. 494–495):
