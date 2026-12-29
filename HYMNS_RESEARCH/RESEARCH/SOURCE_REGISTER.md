@@ -3122,3 +3122,24 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - с. 620–621 — открытие A. E. Cook (изд. «Христа», 1900): первая песнь основана почти исключительно на тексте великих «O»; на этом стоит довод Турстона о датировке.
 - с. 630–631 — счета монахинь Сент-Круа в Пуатье (1485): драже, изюм, сахар, 100 груш, 100 яблок, кубки, 26s. 10d.
 
+## PHOS-009: примечание Даниэля о звёздочках и галликанских миссалах (2026-12-28)
+
+- Перечитан разворот с номером III приложения к т. II (`thesaurushymnol02danigoog`, чанки 81–82).
+- Перед номером I стоит примечание: «Carmina uno asterisco signata leguntur in Breviariis hodiernis, quae duobus in Missalibus ecclesiae Gallicanae recentioribus …»; фраза в OCR обрывается.
+- Наш гимн (III) звёздочки не имеет; номера I–II помечены. Значит Даниэль сам отделяет его от бревиарных текстов и для прочих указывает класс источника — «новейшие миссалы Галликанской церкви».
+- Подтверждены чтения: «Veni o lesse virgula», «Dirasque noctis tenebras» (дважды noctis), «Regna reclude coelica», строфа 5 «In Maiestate gloriae».
+- Колонцифра перед номером III в OCR читается «886»; вопрос «336 или 386» остаётся открытым (записан в `limits` у источника и в примечании к `CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED`).
+
+## PHOS-009: спор о странице Даниэля закрыт — 336, а не 386 (2026-12-28)
+
+- `SRC-PHOS-VE-DANIEL-1844-APPENDIX`: локатор уточнён до с. 336–338; колонцифра в OCR читается «886», но последовательность номеров и страниц монотонна только при чтении 336 (III — 336; IX–XVIII — 340–349; XXVII–XXXIV — 381–389).
+- `SRC-PHOS-VE-DANIEL-1844`: снят `LOCATOR_HOLD`; `locatorState` остаётся `COARSE_LOCATOR_ONLY`, потому что страница подтверждена машинным чтением и тестом, а не изображением. Прежнее «на с. 336 секвенция CCLXXIV» — вывод из нумерации, а не чтение колонцифры.
+- `OPEN_HOLDS`: `LOCATOR=74/55`.
+
+## PHOS-009: Каброль 1905 прочитан — вторая сторона спора о датировке (2026-12-28)
+
+- Новый источник `SRC-PHOS-VE-CABROL-1905`: D. Cabrol, «L'Avent liturgique», *Revue Bénédictine* 22 (1905); читано по OCR `revuebenedictineabbmared22`, с. 492–495.
+- с. 494–495 — фраза, на которую отвечает Турстон: «Les grandes lignes liturgiques pour l'Avent étaient fixées dès le VIIe siècle, ou au plus tard au IXe. Les âges suivants ne firent que de légères additions, comme par exemple le chant des antiennes O…».
+- с. 492–494 — обзор галликанских и амвросианских источников Адвента и таблица евангельских перикоп по шести литургиям.
+- Начало и конец статьи не читались; сами сакраментарии не сверялись.
+
