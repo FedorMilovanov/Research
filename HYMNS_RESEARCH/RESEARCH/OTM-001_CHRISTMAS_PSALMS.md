@@ -69,7 +69,7 @@
 ### 2. *Adeste Fideles* — проверка связи с Псалмом 95 (англ. 96) «Cantate Domino»
 
 - **Распространённая ошибка / смешение:** *Adeste Fideles* часто приписывают Псалму 95 (англ. 96) *Cantate Domino canticum novum* («Sing to the LORD a new song»).
-- **Факт по тексту гимнa (Wade, 1751, и *Dictionary of Hymnology*, 1907):**
+- **Факт по тексту гимна (Wade, 1751, и *Dictionary of Hymnology*, 1907):**
   - Формула **«Sing to the LORD a new song»** (`Cantate Domino canticum novum`, Пс 96:1 англ. / 95:1 рус. и Вулг.) в тексте *Adeste Fideles* **отсутствует**.
   - Рефрен **«Venite adoremus Dominum»** («O come, let us adore the Lord») восходит не к Псалму 96 (95), а к **Псалму 95:6 (MT/англ.) / 94:6 (LXX/Вульгата/Синодальный)** — *Venite, adoremus et procidamus* (входной псалом утрени — *Invitatory / Venite*). В ранней рукописи Уэйда 1740-х годов встречается вариант `Venite adorate`.
   - В строфе III есть глагол `Cantet` (*Cantet nunc hymnos chorus angelorum*), но это не формула *Cantate Domino canticum novum*, а отсылка к ангельскому пению **Лк 2:14** (`Gloria in excelsis Deo`).

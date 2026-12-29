@@ -4980,7 +4980,7 @@
    "id": "SRC-HYMH004-ZON-1996",
    "title": "Bennett Zon, \"The origin of 'Adeste fideles'\", Early Music 24/2 (Oxford University Press, May 1996), pp. 279-288, doi:10.1093/earlyj/XXIV.2.279",
    "url": "https://go.gale.com/ps/i.do?id=GALE%7CA18378884&v=2.1&it=r&p=AONE",
-   "type": "The standard modern study of the hymn's origin; read here only as the search-engine extract of the Gale Academic OneFile record, which reproduces long verbatim passages",
+   "type": "The standard modern study of the hymn's origin; read here as two search-engine extracts of the same article (the Gale Academic OneFile record and the Free Online Library reprint, the latter carrying the body with its endnotes)",
    "evidenceClass": "C",
    "accessState": "PARTIAL_OBJECT",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -4996,12 +4996,80 @@
     "\"Stephan judges that the first manuscript to include Adeste dates from around 1745\" — the undated manuscript reproduced in Stephan's 1947 article",
     "\"the well-known duple-metred tune first found in print in An Essay on the Church Plain Chant (1782)\" — an independent statement of the first printed music",
     "\"Wade ascribes authorship to no tune in any of his volumes\" — the compiler never names himself as author",
-    "Wade's manuscripts \"point to England instead\" of Douai, and their Masses carry foreign embassy chapel headings (Missa Sardonica, Hyspanica, Italica, Portugallis, Polonica)"
+    "Wade's manuscripts \"point to England instead\" of Douai, and their Masses carry foreign embassy chapel headings (Missa Sardonica, Hyspanica, Italica, Portugallis, Polonica)",
+    "The Free Online Library reprint prints the shelfmark in full: \"Cantus Diversi (1751) [Lancashire, Stonyhurst College Archives, Ms. C VII. 7]\" — the final \"7\" that the Gale extract cut off",
+    "Footnote 29: \"The Evening-Office (1760), p. [335]. This is the first known printing of the text to Adeste fideles\" — a page locator for the first text print",
+    "Footnote 30: \"The Evening-Office (1773) [Rogers], pp. 359-60\" — a second, later text print named in the notes",
+    "On Stephan: \"misreading Wade's obituary, Stephan promotes the plausible view that Wade was author of at least the text, if not the tune\"; the obituary means \"contemporary church music and plainchant\", not Latin",
+    "The seven earliest versions are listed in order: Modus Intonandi Gloria Patri (1750); Vesperale Novum (1750); Cantus Diversi (1751); Vesperale Novum (1754); Antiphonae (1760); Cantus Diversi (1761); The Heptenstall Vesperal",
+    "Wade's surviving work is dated \"from 1737 to 1774\", and the manuscripts carry Masses with foreign embassy chapel headings, which the article reads against Bernard Ward's Douai residency"
    ],
    "limits": [
     "Not the article itself: only a search-engine extract of the Gale record, whose text is verbatim but partial. The article must be opened before anything here is quoted in a product.",
     "Class C accordingly: context and corroboration, never the sole support of a claim.",
-    "The extract merges the article's body with Gale's own abstract and keywords; the sentence boundaries inside it cannot be relied on."
+    "The extract merges the article's body with Gale's own abstract and keywords; the sentence boundaries inside it cannot be relied on.",
+    "The fuller Free Online Library reprint reproduces the article's body with its endnotes but is still a third-party transcription; the publisher's PDF was not opened, so class C is unchanged",
+    "The reprint's endnotes let the article be cited by note number (29, 30) rather than by page of the journal"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-STEPHAN-1947",
+   "title": "Dom John Stephan, OSB, \"Adeste Fideles: A Study on its Origin and Development\" (Buckfast Abbey, 1947) — the founding study of the hymn's manuscript sources, read as a full-text web transcription",
+   "url": "https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/Images/Stephan/adeste_fideles_a_study_on_its_or.htm",
+   "type": "Monograph, read here as a web transcription of the 1947 booklet (chapters I-III and the argument about the Stonyhurst copy); the booklet's photographic plates are not part of the transcription",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD",
+    "ARCHIVE_HOLD"
+   ],
+   "supports": [
+    "\"At present the earliest known Mss. sources are: 1. the Conglowes copy, of 1746 (or 1749, according to Dr. Grattan Flood); 2. the Stonyhurst copy, of 1750; 3. the Henry Watson Music Library copy, of 1751; 4 and 5. the two copies preserved at St. Edmund's College, Old Hall, date 1760; 6. the JACOBITE Ms.\" — the Stonyhurst manuscript is dated 1750 here and the Manchester copy 1751, so the two years are not variants of one slip",
+    "\"The Stonyhurst copy (of 1750) i.e. only a few years later, has the name altered to JOSEPHUM, which can be explained by the likely supposition that this particular copy … was written for the benefit of the English College at Lisbon, where King John V had died in that year\" — an explicit date statement plus the reasoning behind it",
+    "\"A closer examination of the Stonyhurst Ms. reveals that this copy was made by J. F. Wade for the use of the English College at Lisbon\" — the study rests on the manuscript itself, examined through a photograph supplied by the college",
+    "Five of the six copies \"are signed and dated by the writer himself\"; the sixth (Maurice Frost's) lost its title page — so a date given for the Stonyhurst copy can in principle be read off its own title page",
+    "All the signed manuscripts carry \"Ad usum Chori Anglorum—Joannes Franciscus Wade scripsit\", and \"scripsit need not only connote the meaning of copied, but may also include composed\"",
+    "\"All the MSS. which have come down to us are in Wade's handwriting, and, with the exception of the chorus in the Jacobite Ms., the text is invariably the same in each of them, with only slight differences in the punctuation\" — the manuscript tradition is textually stable apart from the chorus",
+    "The chorus of the undated manuscript reads \"Venite adorate\" twelve times over, while the later copies correct it to \"Venite adoremus\" — the direction of change is stated explicitly",
+    "On the manuscript allegedly at Glasgow: the study prints the Glasgow librarian's answer that there is \"no trace whatsoever that such a Ms. is now, or has ever been, in the Euing Collection\", i.e. it declares that reference faked",
+    "It denies any print before 1782: the manuscripts' text \"was reproduced with exact faithfulness in the first printed editions of the 'Essay or Instruction for Learning the Church Plain Chant' of 1782 and 1789\"",
+    "The earliest literary echoes it accepts are an \"Air Anglois\" in a Paris theatre (1744) and a Dublin tradition of 1748; it knows no printed hymn text before 1782"
+   ],
+   "limits": [
+    "Read as a web transcription: no page numbers of the 1947 booklet are preserved, and the plates (Fig. 2 and the reproduction of the Stonyhurst page) are not visible, so neither can be checked here",
+    "Class B1: a secondary study of documents, not the documents; its conclusions are dated and partly superseded (Zon 1996, corrected below)",
+    "The transcription runs to eight chunks; chapters IV-V and the endnotes were not read in this pass",
+    "Contested points recorded rather than adopted: the Lisbon explanation of JOSEPHUM (rejected by the Hymnology Archive, which reads the embassy-chapel headings as evidence of London use), the denial of the Glasgow Euing manuscript (contradicted by Zon 1996 and the Glasgow catalogue entry quoted there), and the reading of Wade's obituary (Zon: Wade taught church song, not Latin)"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-GLASGOW-EUING-RD90-2",
+   "title": "Archives Hub (JISC): \"Manuscripts from the personal library of William Euing, 1788-1874\" — item record \"[John Francis Wade. Modus intonandi Gloria Patri in…]\", ref GB 247 MS Euing R.d.90 (superscript 2), dated 1750, University of Glasgow Special Collections",
+   "url": "https://archiveshub.jisc.ac.uk/search/archives/437b7317-3eed-3a06-bac4-8bda94313561",
+   "type": "The holding repository's own finding aid, at item level; read through the Archives Hub search listing for the phrase \"Modus intonandi Gloria Patri\", which returns this item with its reference, date and location",
+   "evidenceClass": "A3",
+   "accessState": "CATALOG_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD",
+    "ARCHIVE_HOLD"
+   ],
+   "supports": [
+    "The item exists in the Euing collection: the finding aid reads \"[John Francis Wade. Modus intonandi Gloria Patri in…]\", \"1750\", \"Ref: GB 247 MS Euing R.d.90 (superscript 2)\", \"Location: University of Glasgow Special Collections\", \"Extent: In bound volume\"",
+    "So the manuscript that Stephan's 1947 study declared untraceable — \"no trace whatsoever that such a Ms. is now, or has ever been, in the Euing Collection\" — is listed by the repository that holds it",
+    "Provenance from the collection record: Euing's library was bequeathed to Anderson's University in December 1874 (ACCN 0734, 2423) and transferred to the University of Glasgow in 1932, with a further transfer from the Royal Technical College in 1936",
+    "The finding aid's date, 1750, agrees with the title-page attribution quoted in the reference literature (\"Joannus Franciscus Wade scripsit. 1750.\") and with Zon's list",
+    "Access conditions are stated plainly (open, appointment may be required; reproductions subject to the archive's usual conditions), so a collation request is a matter of procedure, not permission"
+   ],
+   "limits": [
+    "Cataloguing level only: the manuscript was not examined, and the finding aid's title is truncated in the listing (\"…in…\"), so the volume's full title and contents are not verified here",
+    "The finding aid does not say that Adeste fideles is in the volume; the hymn's place at pp. 48-50 comes from the reference literature, not from this record",
+    "The listing gives no pagination, so the locator attached to the hymn remains secondary"
    ]
   },
   {
@@ -5216,6 +5284,104 @@
    ]
   },
   {
+   "id": "SRC-HYMH004-DAV-VIER-TYROLER-LIEDER",
+   "title": "Vier ächte Tyroler-Lieder für Sopran-Solo oder für vier Stimmen mit willkührlicher Begleitung des Piano-Forte … Gesungen von den Geschwistern Strasser aus dem Zillerthale (Dresden: A. R. Friese, no date), No. 81 — digitized copy of the first print, Bibliothek des Deutschen Alpenvereins, sig. 55 C 1801",
+   "url": "http://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/13_Liederbuecher/VieraechteTyrolerLieder.pdf",
+   "type": "Primary print, read as the library's digitized PDF (the whole songbook, five numbers); the copy is the one the Alpine Club library dates to the 1830s",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Title page, verbatim in the digitization: \"VIER ächte Tyroler-Lieder für Sopran-Solo oder für vier Stimmen mit willkührlicher Begleitung des PIANO-FORTE … Gesungen von den Geschwistern Strasser aus dem Zillerthale. No. 81. Treu diesen trefflichen Natursängern nachgeschrieben. Part. u. Stimmen. Pr. R. Gr. Dresden bei A. R. Friese.\" — no year, no author, no composer",
+    "The songbook carries five numbered items; the Christmas song stands under the heading \"5.\" with the text \"Stille Nacht, heilige Nacht!\" and three stanzas",
+    "The three stanzas are, in this order, the first (\"Alles schläft; einsam wacht … schlaf in himmlischer Ruh\"), the sixth (\"Hirten erst kundgemacht … Jesus der Retter ist da\") and the second (\"Gottes Sohn, o wie lacht … Jesus in deiner Geburt\") of the six-strophe original — the selection 1, 6, 2 is now read in the print itself, not taken from the literature",
+    "The setting is for four voices (S, A, T, B) with pianoforte, and the title also offers the alternative for solo soprano — matching the \"vier Stimmen\" and Verlagsnummer 81 known from the secondary sources",
+    "Being a digitization of a named copy, the print now has a located exemplar: Bibliothek des Deutschen Alpenvereins, sig. 55 C 1801"
+   ],
+   "limits": [
+    "The PDF is an image-and-OCR derivative: the notes are set in columns that the OCR interleaves, so the wording of individual stanzas is only partly legible and was not collated; only the stanza order and the title page were read with confidence",
+    "The copy is undated in print, and nothing on the title page supplies a year; the digitizing library dates it only to \"the 1830s\"",
+    "The numbering differs from the catalogue: here the song is item 5, while the RISM note on a related manuscript cites it as \"[no.4]\" (see SN-09)",
+    "The digitization is presented on the library's web server without statement of the copy's own shelf history beyond the siglum"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-DAV-MUSEUM-STILLE-NACHT",
+   "title": "Andreas Kaiser, \"Frühe Überlieferung eines Welthits\" — Archiv/Bibliothek des Deutschen Alpenvereins, on its copy of Vier ächte Tyroler Lieder (sig. 55 C 1801)",
+   "url": "https://www.alpenverein.de/museum/sammlungen/lieblingsstuecke/fruehe-ueberlieferung-eines-welthits",
+   "type": "The holding library's own description of the copy that it has digitized",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The library states that it owns \"eines frühen Drucks des Notenblatts mit Text zu 'Stille Nacht, heilige Nacht' aus den 1830er Jahren\", sig. 55 C 1801",
+    "It quotes the collection's full title in the form \"Vier ächte Tyroler Lieder für Sopran-Solo oder für vier Stimmen mit willkührlicher Begleitung des Piano-Forte. Gesungen von den Geschwistern Strasser aus dem Zillerthale. Treu diesen trefflichen Natursängern nachgeschrieben\", published by A. R. Friese in Dresden",
+    "It says the song appears \"neben drei weiteren Volksliedern\", i.e. as one of four songs of the collection — the figure that conflicts with the five numbered items of the digitized copy",
+    "It states that how the sheets entered the library is unknown (probably a collector's bequest)"
+   ],
+   "limits": [
+    "An institutional description, not a collation: the library gives no year beyond \"the 1830s\" and no statement about the copy's issue",
+    "Its \"alongside three other songs\" stands against the five numbered items in its own digitization; the discrepancy is recorded, not resolved"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-RISM-650004799",
+   "title": "RISM Online, record 650004799: Stille Nacht, V (4), HocG 145a-g (manuscript copy, A-ST Mus.ms. 198, Stams, 1849) — with a note citing the Friese print",
+   "url": "https://opac.rism.info/id/rismid/rism650004799",
+   "type": "International scholarly catalogue record; catalogues a manuscript copy and, in its notes, the print from which that copy's fourth item derives",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Note, verbatim: \"Druckausgabe (Partitur, in C-Dur): [no.4] in: 'Vier ächte Tyroler-Lieder […] Gesungen von den Geschwistern Strasser […]', Dresden: August Robert Friese [1833c], Verlagsnummer 81\" — a scholarly catalogue dating the undated print to about 1833 and giving the plate number",
+    "The record confirms C major for the print and D major for Gruber's original, and gives the Stams manuscript as \"Vorliegend Liedfassung der Geschwister Strasser\"",
+    "It dates the manuscript copy 1849 (copyist's note \"P. Wilhelm mpia 1849\") and lists GWV/HocG 145a-g, so the Strasser version had entered an Austrian monastic library within sixteen years of the print",
+    "The print is cited as \"[no.4]\", i.e. as the fourth item of the collection — a different count from the five numbered items of the digitized DAV copy"
+   ],
+   "limits": [
+    "The record catalogues the manuscript, not the print: the print's year is a cataloguer's bracketed estimate, [1833c], not a printed date",
+    "The \"[no.4]\" numbering disagrees with the DAV digitization and is recorded as a discrepancy",
+    "No image of the print is given in the record, so it adds no text readings"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-MAIER-BIBLIOGRAFIE",
+   "title": "Cornelia Maier, Gesamtbibliografie zur Weihnachts- und Hirtenliedforschung (brauch.at), entry \"[Friese Tyroler-Lieder]\"",
+   "url": "https://www.brauch.at/folge01/bi01.html",
+   "type": "Scholarly bibliography of the carol literature; read as its entry on the Friese print and its list of the standard studies",
+   "evidenceClass": "C",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Its entry reads: \"[Friese Tyroler-Lieder] Friese, A. R.: Vier ächte Tyroler-Lieder für Sopran-Solo oder für vier Stimmen mit willkührlicher Begleitung des PIANO-FORTE Gesungen von den Geschwistern Strasser aus dem Zillerthale [...] Treu diesen trefflichen Natursängern nachgeschrieben. Dresden o. J. [nach 1832]\" — a fourth independent dating formula, \"no year [after 1832]\", built on the print's own title",
+    "The same bibliography lists the standard studies used across this dossier (Hintermaier 1987, Denkmäler der Musik in Salzburg 4; Hochradner/Walterskirchen 1992 and 1995; Gassner 1968), which is how those titles can be cited with their series"
+   ],
+   "limits": [
+    "A bibliography, not a catalogue of copies: it describes the print by its title page and supplies no holding library",
+    "Class C: context and corroboration of the dating formulas, never the sole support of a claim"
+   ]
+  },
+  {
    "id": "SRC-HYMH004-WESLEY-1739",
    "title": "John and Charles Wesley, Hymns and Sacred Poems (London: William Strahan, 1739), \"Hymn for Christmas-Day\" — the ECCO/BIM scan, leaf 219",
    "url": "https://archive.org/details/bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1739_1",
@@ -5237,6 +5403,31 @@
     "Read through the archive.org full-text search of the scan (phrase matches with page and coordinates) together with the OCR text; the page images were not examined, so letter-level slips of the OCR remain possible",
     "Only the leaves carrying the hymn and the phrase matches were read, not the whole volume",
     "This is the volume of 1739; the second edition of the same year differs in one reading (\"heaven-born\" for \"heav'nly\") and was not read"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WATTS-1719-BIM",
+   "title": "Isaac Watts, The Psalms of David imitated in the language of the New Testament … (London, 1719) — Bible in America/ECCO scan bim_eighteenth-century_the-psalms-of-david-imit_1719, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_the-psalms-of-david-imit_1719",
+   "type": "Primary print of the first edition, read by full-text search over the digitized copy; the copy's OCR renders long s as ſ",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Search for \"wonders\" returns, on scan page 284, the closing stanza of the hymn: \"He rules the World with Truth and Grace, / And makes the Nations prove / The Glories of his Righteousneſs, / And Wonders of his Love\"",
+    "The same page's running head is OCR'd as fragments of \"PSALM 98\" (\"50 0. 8\"), consistent with the psalm attribution",
+    "The volume is the 1719 London edition (title: \"The Psalms of David imitated in the language of the New Testament … By I. Watts. 1719\"), so the hymn's presence in the first edition is now read in the print, not only in a reference work",
+    "The index works and is usable: control searches (\"PSALM\", \"wonders\") return many pages, unlike the noisy non-BIM copy tried earlier"
+   ],
+   "limits": [
+    "Only the closing stanza was pinned, on scan page 284; the hymn's opening page was not isolated, because the phrase searches (\"Joy to the world\", \"sounding joy\") fail on this OCR's long-s and Fraktur artefacts",
+    "The scan page is the BookReader index, not the printed page: page_numbers.json was not read, so the printed page number is not established",
+    "The wording of the whole hymn was not collated against the print"
    ]
   },
   {
@@ -6629,7 +6820,7 @@
    "id": "SRC-HYMH004-WHITEFIELD-1798B",
    "title": "George Whitefield, A Collection of Hymns for Social Worship (1798) - archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1798_3, read through the item's full-text index",
    "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1798_3",
-   "type": "Primary print, a posthumous edition of the same collection (Whitefield died in 1770)",
+   "type": "Primary print: the same posthumous 1798 edition of the Tabernacle collection as SRC-HYMH004-WHITEFIELD-1798, scanned from a second microfilm reel (identified in pass 47), read through the item's full-text index",
    "evidenceClass": "A1",
    "accessState": "PARTIAL_OBJECT",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -6641,11 +6832,14 @@
    "supports": [
     "The hymn is present: the contents page (leaf 19) lists \"Hark! the herald angels ſing\", and leaf 49 carries a broken reading \"Jark, 192 herald- angels [ſing] / Glory [to] [the] [new-born] King\"",
     "This copy is much larger than the others: the neighbouring nativity hymn is numbered CLXXXIX (leaf 190), i.e. the collection has been expanded far beyond the 31-odd hymns of 1753",
-    "The word \"welkin\" returns no match anywhere in the volume"
+    "The word \"welkin\" returns no match anywhere in the volume",
+    "Identity closed by the item metadata: both scans carry the same sim_pubid, 24073 — the Bible in America microfilm's bibliographic record id — while their sources differ (IA40310317-17 for the 317-image copy, IA40313204-05 for this 323-image one), so these are two reels of one publication record",
+    "\"Issue 3\" is a slot in the microfilm canister, not an edition state: the item's own previous/next links in that sequence are unrelated books (Bradford, 1792; Stennett, 1713)",
+    "The record carries no collection-catalog-number and a short generic title, which is why it looked like an unrecorded edition; that is a cataloguing gap of this scan, not evidence of a separate edition"
    ],
    "limits": [
     "Only fragments of the hymn's own page are legible, so nothing is claimed about its wording in this copy beyond the presence of the opening line",
-    "The item's identity is not established in this pass: an expanded collection of 189-plus hymns printed under the same title may be a later recension of the Tabernacle book or a different compilation, and the title page was not read"
+    "The title page of this copy was not read: the identity rests on the shared sim_pubid plus the shared collection, not on a collation of the two scans; the six-image difference between the copies is unexplained (an extra gathering, a plate, or a scanning difference)"
    ]
   },
   {
