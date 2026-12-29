@@ -3088,3 +3088,14 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - с. 231–232 — рубрики о запевающем: Солсбери («gradatim per singulas personas descendendo»), Флёри (аббат → огородник → библиотекарь), Руан 1686, Анжер 1731.
 - с. 233–234 — «De faciendo O» (собор Св. Павла), сарумский статут 1224 г., «Rites of Durham», Бери-Сент-Эдмундс, Флёри, парижский колокол.
 
+## PHOS-009: Грин, приложения — гимн, английские переводы, границы обряда (2026-12-28)
+
+- Тот же `SRC-PHOS-VE-GREEN-1885`, прочитан до с. 241 (статья и приложения A–H; не читана только рубрика «Proofs and Authorities»).
+- с. 239–240, приложение (F) — пять строф нашего текста с припевом «Gaude, gaude, Emmanuel / Nascetur pro te, Israel»; печатный источник назван прямо: Daniel, Thesaurus Hymnologicus, t. ii, p. 336 (у Грина — изд. 1855); вопрос о двух недостающих строфах (Sapientia, Rex Gentium) поставлен как открытый; «history … seems to be unknown, but it has been ascribed to the thirteenth century».
+- с. 237–239, приложение (E) — Harley MS 45: латинский текст восьми сарумских «O» с анонимным метрическим английским переводом каждого.
+- с. 237, приложение (D) — Harley MS 1706, календарь Лидгейта: «Thy worthy swete songe O sapience».
+- с. 236, приложение (A) — мозарабский и амвросианский бревиарии великих «O» не знают; Киньонес 1535 — три антифона; Пий V, булла 25.06.1568.
+- с. 236, приложение (B) — Ратисбонский и Мехлинский веспералы; Мехлинский англичане знают по «Musical Accompaniment to the Hymnal Noted» Гелмора (о напевах «O», не о VENI EMMANUEL).
+- с. 235 — Ньюмен: *Loss and Gain* (1853), письмо Пьюзи (1866) «the great Antiphons, the heralds of Christmas»; лекции Чарльза Уэста (1871).
+- с. 240, приложения (G), (H) — Линкольн, «lady-bells»; Обри о школьном празднике «O Sapientia».
+
