@@ -5115,7 +5115,8 @@
    "sourceIds": [
     "SRC-HYMH004-HA-ADESTE",
     "SRC-HYMH004-EVENING-OFFICE-1719",
-    "SRC-HYMH004-EVENING-OFFICE-1773-BL"
+    "SRC-HYMH004-EVENING-OFFICE-1773-BL",
+    "SRC-HYMH004-EVENING-OFFICE-OL-RECORDS"
    ],
    "notes": [
     "Correction to the method used until pass 54: \"Adeste\" is not a usable probe. In the 1773 volume that certainly contains the hymn, the query \"Adeste\" returns zero hits while \"fideles\" and \"adoremus\" hit it — the incipit is set as \"A-deſte\" across a line break. The negatives recorded in pass 52 for the 1719 edition were therefore re-run with \"triumphantes\" (the hymn's own rare word) and hold, but the incipit must never be used as evidence of absence.",
@@ -5123,18 +5124,23 @@
     "What the 1773 reading adds beyond dating: the first printed English of the hymn is a prose rendering that is not the Oakeley text of 1841 and not Murray's of 1852 — the hymn's English-language life begins in 1760/1773 with a crib-like translation, which is a separate strand from the 19th-century hymn.",
     "The royal prayer immediately after the hymn (\"for the KING … O Lord\") is visible in the same snippet that gives the last stanza, which independently supports the Jacobite-context argument of Zon and the Hymnology Archive without relying on them.",
     "Negative control read at first hand: in the 1719, 1737 and 1748 editions of the same book the hymn is absent while the indices work, and the Benediction-prose section is already present in 1737/1748 — so the print of 1760 is an insertion into a living repertoire.",
-    "This sharpens the attribution argument rather than settling it: the compilation predates Wade, so \"the 1760 book is thought to be his\" concerns that edition, and the 1773 issue's \"Printed for J.F.W.\" remains the only explicit mark."
+    "This sharpens the attribution argument rather than settling it: the compilation predates Wade, so \"the 1760 book is thought to be his\" concerns that edition, and the 1773 issue's \"Printed for J.F.W.\" remains the only explicit mark.",
+    "Pagination conflict, recorded and not resolved (pass 56): the only catalogued pagination of the 1760 edition is \"[2], ii, [12], 322, [24] p.\" (Columbia, ESTC N31157), which has no page 335 — yet that is the page Zon cites for the first printing. The 1773 edition has 360 pages and the hymn stands at 344-345, so \"359-60\" does not fit it either. Either both citations belong to copies with extended prelims, or one of them is a slip; until a 1760 copy is collated, the locator for the first print stays a citation, not an observation.",
+    "New lead that could move the date: a SIXTH edition corrected, printed for T. Meighan, is dated 1759 — one year BEFORE the edition called the first printing. The hymn literature read so far never mentions it. If the hymn is in the 1759 book, \"first printed 1760\" is wrong; nothing read yet says it is, and nothing says it is not.",
+    "Practical consequence: do not write \"первая печать — 1760\" without the qualifier \"по литературе\"; the earliest edition whose contents were actually checked is 1748 (hymn absent), and the earliest that certainly contains the hymn is 1773 (read)."
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "The 1760 volume was not opened; the statement rests on one B1 reference work with reproductions.",
-    "Do not write \"Wade published it in 1760\": the producer's identity is an inference, and the tested thesis already says \"first printed text\", which is what the evidence supports."
+    "The 1760 edition was not read: not digitized in archive.org (which holds 1719, 1737, 1738, 1748 of this book), not in Google Books under the queries available, HathiTrust unreachable in this session. Its pagination is known only from a catalogue record.",
+    "The 1759 sixth edition is an unchecked predecessor: the claim that 1760 is the first print is the literature's, and this register has not tested it against 1759.",
+    "The 1773 reading is snippet-view: OCR windows with page numbers, not page images.",
+    "The English text of 1773 is quoted from snippets and is cut at the window's edges; it is enough to establish the wording \"Draw near ye faithful Christians\" and the refrain, not to collate stanzas."
    ],
    "projectLevel": true,
    "evidenceGap": "The 1760 edition itself has not been read: it is in no digitized collection found (archive.org holds only 1719, 1737, 1738 and 1748 of this book; the HathiTrust and Google Books catalogue endpoints could not be queried), and Zon's \"p. [335]\" is a citation, not an observation. What is read at first hand is the 1773 issue (snippet view) and the three earlier editions (full-text indices).",
-   "nextCheck": "Find the 1760 edition: ESTC/ECCO record for the title, the British Library copy's shelfmark, or a HathiTrust full-view copy — and with it check whether the 1760 pagination is the \"359-60\" that the secondary citation gives."
+   "nextCheck": "Collate the 1759 sixth edition (ESTC record; Meighan imprint) for the hymn — it is the one edition that could overturn the 1760 date — then the 1760 edition itself (Columbia copy, ESTC N31157), whose pagination is now known."
   },
   {
    "id": "CLM-HYMH004-AF-04",

@@ -5488,6 +5488,31 @@
    ]
   },
   {
+   "id": "SRC-HYMH004-EVENING-OFFICE-OL-RECORDS",
+   "title": "Open Library / library MARC records for The Evening-office of the Church: the 1760 edition (Columbia University copy, ESTC N31157), the 1773 edition (Toronto copy), the 1759 sixth edition and the 1737 fourth edition",
+   "url": "https://openlibrary.org/works/OL33002644W/editions.json",
+   "type": "Library catalogue records aggregated by Open Library (Columbia and Toronto MARC), used for pagination, ESTC numbers and known copies",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The 1760 edition has a catalogued pagination after all: Columbia University's record (ESTC N31157, OCLC 1015527380) gives \"[2], ii, [12], 322, [24] pages\", title within line border, engraved head pieces, Latin and English in parallel columns, provenance bookplate \"Ex libris bibliothecae Collegii Sancti Cuthberti\"",
+    "The 1773 edition is catalogued as \"[18], 360 p.\" (Toronto copy, stamped \"Bequest of Rev. Canon Scadding, D.D. Toronto, 1901\") — consistent with the British Library copy's 360 pages and with the hymn standing at pp. 344-345",
+    "There is an edition the hymn literature does not discuss: the SIXTH edition corrected, \"Printed for T. Meighan\", 1759, \"xii, 410, [34] p., plates\"",
+    "The 1737 fourth edition is 563 [i.e. 533] pages; the 1748 fifth edition is recorded without pagination; a 1762 second edition of a differently titled recension (J. Marmaduke) also exists"
+   ],
+   "limits": [
+    "Catalogue data only: no page was read, and neither the 1760 nor the 1759 edition is digitized in any collection found",
+    "Open Library merges records of unequal quality; the 1760 pagination rests on a single MARC record (Columbia) and the ESTC number N31157 is quoted from that record's note, not read in ESTC itself",
+    "The 1759 \"sixth edition\" being earlier than the 1760 print is unexplained by the literature read so far; edition numbering and imprint years in this series do not run in step"
+   ]
+  },
+  {
    "id": "SRC-PHOS-VE-TRIPLEX-1693-SCAN",
    "title": "Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009",
    "url": "https://www.google.com/books/edition/Triplex_Horologium_Iuventutis_studiosae/bJI8AAAAcAAJ",
