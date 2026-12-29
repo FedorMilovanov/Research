@@ -4964,12 +4964,13 @@
     "Title: \"A collection of hymns for social worship, more particularly design'd for the use of the Tabernacle congregation, in London. By George Whitefield\" (1754); 159 images",
     "The table of contents indexes hymns by first line and page, e.g. \"What News the Angels bring 25\", \"With Joy we meditate the Grace 29\", \"Come, sweet Day of Rest 14\", \"Why should the Children of a King 23\"",
     "The volume opens the hymn section with \"FOR Public Worship\" and hymns I-IV on public worship, so the four-stanza Christmas hymns sit where the 1753 edition puts them",
-    "Full-text search for \"welkin\" returns no hit, as in the 1753 edition"
+    "Full-text search for \"welkin\" returns no hit, as in the 1753 edition",
+    "Leaf 35 carries the hymn itself: \"HYMN XXXI. The Same. [H]ARK ! the Herald Angels [ſing] / Glory to the new-born King! / [P]eace on Earth and Mercy mild\" - so this edition prints the 1753 words intact and heads the hymn \"The Same\" as well",
+    "The word \"welkin\" returns no match anywhere in the volume"
    ],
    "limits": [
-    "Read the table of contents and the first hymns (chunk 1 of 17) only; the Christmas hymns themselves were not read in this edition",
-    "It is a later edition, not the first: its page numbers corroborate the 1753 placement but cannot by themselves prove the 1753 folios",
-    "Same OCR conditions as the 1753 scan; page numbers appear only in the index, which OCR read cleanly"
+    "Read the table of contents, the first hymns (chunk 1 of 17) and now the hymn's own page through the item's full-text index; the rest of the volume was not read",
+    "Read through the full-text index only; the page images were not examined"
    ]
   },
   {
@@ -6565,6 +6566,76 @@
     "с. 233–234 — «питансы великих O»: статут собора Св. Павла «De faciendo O», сарумский статут 1224 г., «Rites of Durham» («a sollemne banquett of figs and reysinges, aile and caikes»), Бери-Сент-Эдмундс (девять питансовых дней, «facere suum O»), Флёри, Париж (колокол при «O» у Magnificat)"
    ],
    "limits": "Читался OCR-слой (скан Internet Archive, UofT). Прочитаны с. 217–234; приложения с текстами и метрическими переводами (в том числе староанглийский перевод восьми великих «O») не читались. Числа и перечни церквей даны так, как их печатает Грин: это его сводка по бревиариям и уставам, а не наши собственные подсчёты. RIGHTS_HOLD на перепечатку изображения сохраняется."
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1790",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1790) - archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1790, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1790",
+   "type": "Primary print, a posthumous edition of the same collection (Whitefield died in 1770)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 35 opens the hymn as \"HY M-N XI. The Same. ARK, the Herald-Angels ſing, / Glory to the new-bora [King]! / [P]eace on Earth, and Mercy mild\" - the 1753 words, with the hymn's number unreadable in this copy's OCR",
+    "Leaf 36 carries \"Mild he lays his Glory by, / Born that Men no more may die; / Born to raiſe the Sons of Earth, / Born to give them ſecond Birth\"",
+    "The heading \"Names of the holy\" returns no match: this copy still calls the hymn \"The Same\"",
+    "The word \"welkin\" returns no match anywhere in the volume"
+   ],
+   "limits": [
+    "Read through the full-text index only; the page images were not examined",
+    "The hymn's number in this edition is not established: the OCR gives \"HY M-N XI\", which could be XXXI, XL or XLI, so no numbering claim is made"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1798",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1798) - archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1798, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1798",
+   "type": "Primary print, a posthumous edition of the same collection (Whitefield died in 1770)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 47 carries \"Glory to the new born King ; Peace on carth, [and] mercy mild, God and [s]inners reconcil'd\"",
+    "Leaf 48 carries \"[Mild h]e lays [his] glory by, / [B]orn that men no more may die; / Born to raiſe the ſons of [e]arth, / [B]orn to give them ſecond birth\"",
+    "The heading \"Names of the holy\" returns no match, and the word \"welkin\" returns no match either"
+   ],
+   "limits": [
+    "Read through the full-text index only; the page images were not examined",
+    "This copy's OCR is poor in exactly the lines that matter (the opening line comes out as \"Jark, 192 herald- angels\"), so the quotations are restored from the visible letters"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1798B",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1798) - archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1798_3, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1798_3",
+   "type": "Primary print, a posthumous edition of the same collection (Whitefield died in 1770)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The hymn is present: the contents page (leaf 19) lists \"Hark! the herald angels ſing\", and leaf 49 carries a broken reading \"Jark, 192 herald- angels [ſing] / Glory [to] [the] [new-born] King\"",
+    "This copy is much larger than the others: the neighbouring nativity hymn is numbered CLXXXIX (leaf 190), i.e. the collection has been expanded far beyond the 31-odd hymns of 1753",
+    "The word \"welkin\" returns no match anywhere in the volume"
+   ],
+   "limits": [
+    "Only fragments of the hymn's own page are legible, so nothing is claimed about its wording in this copy beyond the presence of the opening line",
+    "The item's identity is not established in this pass: an expanded collection of 189-plus hymns printed under the same title may be a later recension of the Tabernacle book or a different compilation, and the title page was not read"
+   ]
   }
  ]
 }
