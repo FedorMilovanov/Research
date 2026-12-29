@@ -371,6 +371,32 @@ VENI EMMANUEL, — но показывает, как рано книгу Гел�
 поэмах). То есть Берджерт в 1921 г. спорит именно с Турстоном, и теперь обе стороны прочитаны, а не
 пересказаны через Феннера.
 
+**Календарная заметка: почему 16 декабря (Турстон, с. 617–618).** Турстон открывает статью именно
+с этого: «There is, in fact, nothing in the existing English Book of Common Prayer to throw any light
+upon this mysterious phrase O Sapientia. It is really an accidental survival of an entry in the old
+Sarum Calendar … The words O Sapientia are simply the initial words of the first antiphon of the
+series». Число объясняет дату: Сарум и Йорк знали **восемь** антифонов и начинали 16 декабря; Рим
+знает семь и начинает 17-го; в Аррасе, Отёне, Кёльне, Ле-Мане, Сансе, Сиене, Туре — девять, у
+некоторых двенадцать. Это же место показывает, чего стоит наша опора на Грина: Турстон прямо
+предупреждает, что сводку Грина надо сверять с Гротефендом (*Zeitrechnung*, i. 140, iii. 203) —
+«The statements made by these authorities are not always in entire agreement».
+
+**Что Турстон даёт сверх Грина по тексту и по составу.** Он печатает все семь антифонов в переводе
+**кардинала Ньюмена** («O eternal Wisdom which proceedest from the mouth of the Most High…»), с его
+же передачей «expectatio» как «the gatherer», и отделяет первичную серию от добавочных: семь —
+те, «which … alone appear in the *Liber Responsalis* attributed to St. Gregory» и потому одни
+остались в римском бревиарии, а «O Virgo Virginum» (антифонарий Амалария Мецкого, ок. 820),
+«O Rex Pacifice», «O Jerusalem», «O Mundi Domina», «O Gabriel» — «apparently, subsequent imitations»,
+но ранние, потому что их тоже использует Киневульф. Иллюстрация того, что значило пение антифонов:
+рассказ Беды о Кеолфриде, который после мора велел петь псалмы без антифонов, неделю плакал и
+вернул их.
+
+**Откуда взялся довод о Киневульфе.** Он не Турстона: это открытие **A. E. Cook** (Yale), издание
+«Христа» 1900 г. — «the first division or canto of the poem is seen to be founded almost exclusively
+upon the text of the “Great O's”, which are simply paraphrased one after another». Турстон его
+пересказывает и делает вывод о датировке; издание Кука у нас не открывалось, и это записано как
+граница.
+
 **И у Турстона есть довод о датировке, которого нет у Грина.** Поэма Киневульфа «Христос»
 развёртывает идеи четырёх великих «O» — Emmanuel, Clavis David, Oriens, Rex Gentium; отсюда: «the
 Latin text of these “great O's” must have been familiar to the Anglo-Saxon poet, who probably wrote
