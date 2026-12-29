@@ -3214,3 +3214,8 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 - `CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED` — добавлено примечание о спорной колонцифре «886» и тесте на монотонность; локатор не переставлялся.
 - `CLM-PHOS-VE-TENEBRAS-VARIANT` — Даниэль печатает «noctis» дважды; «noctis» — чтение печатной традиции XIX в., не ошибка одного свидетеля.
 
+## PHOS-009: локатор Даниэля — 336 (2026-12-28)
+
+- `CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED` переписан: тема «Appendix III, с. 336; спор о локаторе закрыт тестом на монотонность»; в `limits` записано, что подтверждение машинное.
+- `SRC-PHOS-VE-DANIEL-1844`: `LOCATOR_HOLD` снят — известен адрес, известна страница, нет только глазной сверки с изображением.
+

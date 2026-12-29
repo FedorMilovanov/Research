@@ -3128,3 +3128,9 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Подтверждены чтения: «Veni o lesse virgula», «Dirasque noctis tenebras» (дважды noctis), «Regna reclude coelica», строфа 5 «In Maiestate gloriae».
 - Колонцифра перед номером III в OCR читается «886»; вопрос «336 или 386» остаётся открытым (записан в `limits` у источника и в примечании к `CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED`).
 
+## PHOS-009: спор о странице Даниэля закрыт — 336, а не 386 (2026-12-28)
+
+- `SRC-PHOS-VE-DANIEL-1844-APPENDIX`: локатор уточнён до с. 336–338; колонцифра в OCR читается «886», но последовательность номеров и страниц монотонна только при чтении 336 (III — 336; IX–XVIII — 340–349; XXVII–XXXIV — 381–389).
+- `SRC-PHOS-VE-DANIEL-1844`: снят `LOCATOR_HOLD`; `locatorState` остаётся `COARSE_LOCATOR_ONLY`, потому что страница подтверждена машинным чтением и тестом, а не изображением. Прежнее «на с. 336 секвенция CCLXXIV» — вывод из нумерации, а не чтение колонцифры.
+- `OPEN_HOLDS`: `LOCATOR=74/55`.
+
