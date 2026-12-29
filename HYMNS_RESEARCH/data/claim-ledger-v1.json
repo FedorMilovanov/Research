@@ -5110,17 +5110,20 @@
   {
    "id": "CLM-HYMH004-AF-03",
    "topic": "Adeste fideles: the first printed text",
-   "claim": "The Latin text was first printed in The Evening Office of the Church, in Latin and English, Containing the Vespers or Even-Song, for All Sundays and Festivals of Obligation (1760), text only, in four stanzas, in parallel Latin and English columns. A page locator now exists in the secondary literature: Zon's note 29 cites \"The Evening-Office (1760), p. [335]\" as \"the first known printing of the text to Adeste fideles\", and his note 30 names a second print, The Evening-Office (1773), pp. 359-60.",
+   "claim": "The Latin text was first printed in The Evening Office of the Church, in Latin and English, Containing the Vespers or Even-Song, for All Sundays and Festivals of Obligation (1760), text only, in four stanzas, in parallel Latin and English columns. A page locator now exists in the secondary literature: Zon's note 29 cites \"The Evening-Office (1760), p. [335]\" as \"the first known printing of the text to Adeste fideles\", and his note 30 names a second print, The Evening-Office (1773), pp. 359-60. The book into which the hymn was inserted is itself older: an edition of The Evening-Office of the Church with the same title exists from 1719, and the hymn's word is absent from it.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
-    "SRC-HYMH004-HA-ADESTE"
+    "SRC-HYMH004-HA-ADESTE",
+    "SRC-HYMH004-EVENING-OFFICE-1719"
    ],
    "notes": [
     "This is the text layer: no music in 1760.",
     "The same source notes that the volume is only believed to have been produced by Wade, partly because the 1773 edition was \"Printed for J.F.W.\"; the producer of the 1760 edition is not documented.",
     "The page number is Zon's (class C: a third-party transcription of the article), not a collation of the 1760 volume; the brackets around [335] are his",
     "Stephan (1947) independently puts the first printing later still — \"the first printed editions of the 'Essay or Instruction for Learning the Church Plain Chant' of 1782 and 1789\" — that is, he knows no printed hymn before 1782 at all, which is a negative for the 1760 text and is recorded as such rather than adopted",
-    "The Hymnology Archive adds the attribution argument: the 1773 edition of the Evening Office was \"clearly labeled 'Printed for J.F.W.'\", which is why the compilation is thought to be Wade's own"
+    "The Hymnology Archive adds the attribution argument: the 1773 edition of the Evening Office was \"clearly labeled 'Printed for J.F.W.'\", which is why the compilation is thought to be Wade's own",
+    "Negative control read at first hand (pass 52): in the 1719 edition of the same book, \"Adeste\" returns no match, while the index demonstrably works (\"Vesper\" gives hits on scan pages 347 and 351). The hymn's first print in 1760 is therefore an insertion into a reissued devotional, not the debut of a new compilation",
+    "This sharpens the attribution argument rather than settling it: the compilation predates Wade, so the 1760 book being \"thought to be his\" concerns that particular edition, and the 1773 issue's \"Printed for J.F.W.\" remains the only explicit mark"
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5727,7 +5730,8 @@
    "sourceIds": [
     "SRC-HYMH004-DAV-VIER-TYROLER-LIEDER",
     "SRC-HYMH004-DAV-MUSEUM-STILLE-NACHT",
-    "SRC-HYMH004-RISM-650004799"
+    "SRC-HYMH004-RISM-650004799",
+    "SRC-HYMH004-SALZBURGERLAND-VERBREITUNG"
    ],
    "notes": [
     "This is the first time the first print has been read rather than described: the layer that the whole Silent Night dossier turns on is now an A1 object with a named exemplar.",
@@ -5735,7 +5739,9 @@
     "Item numbering is a real discrepancy, not a reading error: the digitized copy numbers the song \"5.\" and the library describes the collection as four songs \"neben drei weiteren Volksliedern\", while RISM cites the print as \"[no.4]\" for plate 81. Either two issues exist, or one of the two counts is a cataloguer's slip.",
     "The print's anonymity is verified rather than assumed: no author's or composer's name appears on the title page, and the only personal names are the performers'.",
     "The year is not printed anywhere on the sheet; every year in the literature is an inference. The bracketed \"[1833c]\" of RISM is the most carefully qualified of them.",
-    "The wording of the stanzas was not collated: the digitization's OCR interleaves the four voice columns, so readings like \"heilige\" against \"hochheilige\" cannot be settled from it — SN-08 keeps its own basis."
+    "The wording of the stanzas was not collated: the digitization's OCR interleaves the four voice columns, so readings like \"heilige\" against \"hochheilige\" cannot be settled from it — SN-08 keeps its own basis.",
+    "The numbering discrepancy now has a documented explanation, probable but not proven: the Salzburg chronology describes the OTHER issue of the same publication — \"für eine Singstimme mit Begleitung des Pianoforte und der Gitarre\" — while the Alpine Club copy is the four-voice issue \"für Sopran-Solo oder für vier Stimmen\", No. 81. Two issues with two title forms can perfectly well number the songs differently, and the Salzburg text speaks of four songs, as the RISM \"[no.4]\" does",
+    "What would settle it: a copy of the voice-and-piano/guitar issue with its title page and numbering. Until then the discrepancy is recorded as explained-in-principle, not resolved"
    ],
    "holds": [
     "ARCHIVE_HOLD",

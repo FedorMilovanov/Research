@@ -4817,22 +4817,26 @@
    "url": "https://www.salzburgerland.com/de/verbreitung/",
    "type": "Tourism-board web page repeating the Stille Nacht research chronology, including the 2016 find of a Greis broadsheet",
    "evidenceClass": "C",
-   "accessState": "LINK_ONLY",
-   "locatorState": "LOCATOR_MISSING",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
    "rightsState": "RIGHTS_UNKNOWN",
    "publicationState": "REFERENCE",
    "holds": [
-    "RIGHTS_HOLD",
     "PUBLICATION_HOLD",
-    "EVIDENCE_HOLD"
+    "RIGHTS_HOLD"
    ],
    "supports": [
     "A link is registered because a search-index extract of the page dates a Joseph Greis broadsheet \"Vier schöne neue Weihnachtslieder\" (Steyr) to 1827-1832 and calls it the earliest text print of the song",
-    "The same extract places the Friese print between 1832 and 1834 and the Berlin inquiry of 1854 in the Michael Haydn context"
+    "The same extract places the Friese print between 1832 and 1834 and the Berlin inquiry of 1854 in the Michael Haydn context",
+    "Read at last (pass 53), and it turns out to describe a DIFFERENT issue of the Friese print from the one digitized by the Alpine Club library: here the title is \"Vier ächte Tyroler Lieder für eine Singstimme mit Begleitung des Pianoforte und der Gitarre gesungen von den Geschwister Strasser aus dem Zillerthale\", dated \"zwischen 1832 und 1834\" — the voice-with-piano-or-guitar issue, where the DAV copy read in pass 50 is \"für Sopran-Solo oder für vier Stimmen mit willkührlicher Begleitung des Piano-Forte\", No. 81",
+    "It states that Friese had \"vier ihrer Lieder aufzeichnen, darunter auch Stille Nacht\" — four songs including this one, which is the count that the RISM note's \"[no.4]\" implies",
+    "Its datings read: Greis broadsheet 1827-1832, Friese collection 1832-1834, reception in the Leipzig Catholic hymnal 1838, New York text print 1840",
+    "It records the 1840 New York find by Martin Reiter (Liederbuch für die Jugend, no. 22, text only, three stanzas \"stark verändert\")"
    ],
    "limits": [
-    "The page was NOT opened: the registered address comes from a search result, so the entry is LINK_ONLY with no locator. Class C",
-    "It is a tourism-board text, not a research publication; the underlying claim (the Greis broadsheet as the oldest text print) belongs to the Stille Nacht research community and must be checked against the Society's own pages or the antiquarian record"
+    "A tourism-board chronology, class C: it aggregates the research community's findings without apparatus or references",
+    "It gives no holding library for the issue it describes, so its title form cannot be checked against a copy",
+    "It says nothing about item numbering inside the collection"
    ]
   },
   {
@@ -5428,6 +5432,31 @@
     "Only the closing stanza was pinned, on scan page 284; the hymn's opening page was not isolated, because the phrase searches (\"Joy to the world\", \"sounding joy\") fail on this OCR's long-s and Fraktur artefacts",
     "The scan page is the BookReader index, not the printed page: page_numbers.json was not read, so the printed page number is not established",
     "The wording of the whole hymn was not collated against the print"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-EVENING-OFFICE-1719",
+   "title": "The Evening-Office of the Church in Latin and English. Containing the Vespers, or Even-Song for all Sundays and Festivals of Obligation (1719) — Bible in America/ECCO scan bim_eighteenth-century_the-evening-office-of-th_catholic-church_1719",
+   "url": "https://archive.org/details/bim_eighteenth-century_the-evening-office-of-th_catholic-church_1719",
+   "type": "Primary print, an earlier edition of the very compilation in which the hymn was first printed in 1760; read through the item's full-text index as a negative control",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The compilation itself is older than the hymn's print: an edition of The Evening-Office of the Church with the same title and the same stated scope exists from 1719, forty-one years before the 1760 edition that is cited as the hymn's first printing",
+    "Search for \"Adeste\" returns no match anywhere in the volume, while the index itself works: \"Vesper\" returns genuine hits (e.g. \"V. Vesperina oratio ascendat ad te Domine\" on scan page 347, \"In the First Vespers\" on page 351)",
+    "So the 1760 appearance of the hymn is an insertion into a reissued devotional book, not the creation of a new compilation — which is consistent with the reference literature's account that the book is thought to have been produced by Wade",
+    "The volume's bilingual Latin-and-English layout (the same as the 1760 edition's) is visible in the indexed text"
+   ],
+   "limits": [
+    "The 1719 copy was read only through its full-text index; no page was read continuously and no image was examined",
+    "The absence of \"Adeste\" is a search result, not a collation: the OCR renders long s as ſ, so an OCR variant could in principle hide the word — the control query on the same index shows it does work, but a phrase-level check was not made",
+    "The 1760 and 1773 editions themselves were not found in any digitized collection (the same result as the earlier pass), so the comparison is between a 1719 edition and the 1760 edition's description, not between two printed pages"
    ]
   },
   {
