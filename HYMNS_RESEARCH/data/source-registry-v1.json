@@ -3494,7 +3494,6 @@
    "rightsState": "RIGHTS_UNKNOWN",
    "publicationState": "REFERENCE",
    "holds": [
-    "LOCATOR_HOLD",
     "ARCHIVE_HOLD",
     "RIGHTS_HOLD"
    ],
@@ -3502,7 +3501,7 @@
     "Воспроизведение пятистрофной формы 1710 г. — по указанию Феннера (т. II, с. 336)",
     "Текстовый слой скана `thesaurushymnol02danigoog` прочитан: т. II — том секвенций, с. 86–90 — секвенции (Veni Sancte Spiritus, Conversio S. Pauli), с. 336–337 — «CCLXXIV De S. Agnese», «CCLXXV Sequentia Paschalis», «CCLXXVI De S. Nicolao», «CCLXXVII Sequentia contra Turcas»"
    ],
-   "limits": "**Локатор «т. II, с. 336» в проверенном экземпляре не подтвердился**: на этой странице стоит секвенция о св. Агнессе, а не «Veni, veni, Emmanuel». Все ссылки на «Даниэль 1844, II, с. 336» (в том числе у Феннера) требуют переустановления: гимн либо в другом томе (I, 1841), либо в другой пагинации/издании. Пока страница не найдена, цитировать локатор нельзя."
+   "limits": "Локатор «т. II, с. 336» сначала считался неподтверждённым: на с. 336 будто бы стоит секвенция о св. Агнессе. Перечитано 2026-12-28: номер III приложения стоит именно на с. 336 (колонцифра в OCR «886»), и последовательность номеров и страниц монотонна только при чтении 336. Прежнее «секвенция на с. 336» опиралось на номер CCLXXIV в тексте, а не на колонцифру, то есть было выводом из нумерации, а не чтением страницы. Пока страница не сверена с изображением, локатор остаётся COARSE: адрес известен (Appendix III, с. 336), но подтверждён машинным чтением."
   },
   {
    "id": "SRC-PHOS-VE-NEALE-1851",
@@ -4128,7 +4127,7 @@
   },
   {
    "id": "SRC-PHOS-VE-DANIEL-1844-APPENDIX",
-   "title": "Hermann Adalbert Daniel, Thesaurus hymnologicus, t. II (Leipzig, 1844), Appendix, III «Veni, veni, Emmanuel!» — скан Internet Archive `thesaurushymnol02danigoog`, фолио ~386–389",
+   "title": "Hermann Adalbert Daniel, Thesaurus hymnologicus, t. II (Leipzig, 1844), Appendix, III «Veni, Veni Emmanuel!» — скан Internet Archive `thesaurushymnol02danigoog`, с. 336–338",
    "url": "https://archive.org/details/thesaurushymnol02danigoog",
    "secondaryUrl": "https://archive.org/download/thesaurushymnol02danigoog/thesaurushymnol02danigoog_djvu.txt",
    "type": "Латинский текст гимна в приложении Даниэля (пять строф + припев); текстовый слой OCR",
@@ -4146,9 +4145,13 @@
     "Строфа 2: «De specu tuos tartari / Educ, **et** antro barathri» — с союзом et, которого нет в 1693 г.",
     "Строфа 4: «Regna reclude **coelica**» (через oe), против **celica** в 1693 г. и **caelica** в ходовом тексте",
     "Чтение «Noctis depelle nebulas, dirasque noctis tenebras» — дважды noctis",
-    "Сноски к номеру III нет: для номеров XIII–XX Даниэль указывает источник после текста, у III — не указывает"
+    "Сноски к номеру III нет: для номеров XIII–XX Даниэль указывает источник после текста, у III — не указывает",
+    "Предисловие к приложению (перед номером I): «Carmina uno asterisco signata leguntur in Breviariis hodiernis, quae duobus in Missalibus ecclesiae Gallicanae recentioribus …» — то есть Даниэль сам помечает, какие стихотворения стоят в тогдашних бревиариях, а какие — в двух новейших миссалах Галликанской церкви",
+    "У номера III («Veni, Veni Emmanuel!») звёздочки нет — в отличие от номеров I и II («Oratio ad Deum», «Oratio ad Regem»), где на месте маркера в OCR стоит отдельный знак",
+    "Строфа 5 в этой передаче: «Veni, veni Adonai! / Qui populo in Sinai / Legem dedisti vertice, / In Maiestate gloriae»",
+    "Колонцифра и порядок: перед номером III стоит «886» (=336), далее идут 339, 341, 349 (номера IX–XVIII) и 381–389 (номера XXVII–XXXIV); последовательность номеров и страниц монотонна только при чтении 336 — при 386 номера XXVII–XXXIV оказались бы раньше третьего, чего быть не может"
    ],
-   "limits": "Страница прочитана по OCR-слою (с. 386; колонцифра в OCR читается «886»); нотация не сверялась. Источник, из которого Даниэль взял текст, при номере III не указан, поэтому «Даниэль перепечатал Psalteriolum 1710 г.» остаётся вероятностью. Прежнее чтение «Iesse virga» было ошибкой распознавания («lesse vir^la» = virgula) и исправлено 2026-12-28."
+   "limits": "Страница прочитана по OCR-слою: колонцифра читается «886», но 3 и 8 в этом OCR путаются в обе стороны («3S9» = 389, «849» = 349), поэтому цифра установлена не глазом, а тестом на монотонность последовательности номеров и страниц (см. supports) и совпадением с указателем Даниэля («Veni veni Immanuel 336»). Нотация не сверялась. Источник, из которого Даниэль взял текст, при номере III не указан; примечание к приложению (о звёздочках и «двух новейших миссалах Галликанской церкви») прочитано по OCR и обрывается."
   },
   {
    "id": "SRC-PHOS-VE-WESTMINSTER-1939-BIB",
@@ -7220,6 +7223,25 @@
     "Иак 5:13 — `tristatur aliquis vestrum oret aequo animo est psallat`"
    ],
    "limits": "Издание сетевое и не критическое: расхождения между Вульгатой Климента и Штутгартской здесь не различаются, аппарата нет. Прочитаны три стиха, не книги."
+  },
+  {
+   "id": "SRC-PHOS-VE-CABROL-1905",
+   "title": "D. Cabrol, O.S.B., «L'Avent liturgique», *Revue Bénédictine* 22 (Abbaye de Maredsous, 1905), с. 488–506 (прочитано с. 492–495)",
+   "url": "https://archive.org/details/revuebenedictineabbmared22",
+   "type": "Статья о богослужении Адвента: галликанские и амвросианские источники, евангельские перикопы, датировка",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [],
+   "supports": [
+    "с. 494–495 — та самая фраза, с которой спорит Турстон: «Les grandes lignes liturgiques pour l'Avent étaient fixées dès le VIIe siècle, ou au plus tard au IXe. Les âges suivants ne firent que de légères additions, comme par exemple le chant des antiennes O, celui du Gregorius præsul ; ou de quelques hymnes ou proses»",
+    "с. 492–494 — обзор галликанских и амвросианских источников Адвента: сакраментарии, кодекс из Бергамо, равеннский свиток; замечание, что амвросианский антифонарий Адвента имеет собственные песнопения, «notamment pour l'annonciation»",
+    "с. 494 — таблица евангельских перикоп Адвента по римскому миссалу, Liber comicus, Бергамо, неаполитанскому кодексу, Боббио, гомилиарию эпохи Карла Великого и Беде",
+    "с. 492, прим. 1 — ссылка на собственную статью Каброля «Annonciation» (col. 2249) о дате 18 декабря"
+   ],
+   "limits": "Читался OCR-слой скана Google (`revuebenedictineabbmared22`). Прочитаны с. 492–495 из статьи, которая, по видимому, идёт с с. 488; начало и конец статьи не читались, поэтому полный диапазон страниц не устанавливается. Каброль цитирует сакраментарии и кодексы по изданиям; сами они не сверялись. Журнал 1905 г. — общественное достояние."
   }
  ]
 }

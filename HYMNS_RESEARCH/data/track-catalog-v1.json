@@ -904,7 +904,8 @@
     "SRC-PHOS-VE-WESTMINSTER-1939-BIB",
     "SRC-PHOS-VE-DANIEL-1841-PROLEGOMENA",
     "SRC-PHOS-VE-GREEN-1885",
-    "SRC-PHOS-VE-THURSTON-1905"
+    "SRC-PHOS-VE-THURSTON-1905",
+    "SRC-PHOS-VE-CABROL-1905"
    ],
    "claimIds": [
     "CLM-PHOS-VE-ANTIPHONS-DATING",
@@ -950,7 +951,8 @@
     "CLM-PHOS-VE-GREAT-O-ROMAN-ONLY",
     "CLM-PHOS-VE-CYNEWULF-WITNESS",
     "CLM-PHOS-VE-THURSTON-INTONING",
-    "CLM-PHOS-VE-KALENDAR-NOTE"
+    "CLM-PHOS-VE-KALENDAR-NOTE",
+    "CLM-PHOS-VE-DANIEL-ASTERISK-NOTE"
    ],
    "qaStatus": "OPEN",
    "textChainNote": "The card is the inverse of PHOS-008 on the two things the series is built on. There the singing of the hymn is witnessed and the melody is lost; here the melody is written down and there is no witness of this Latin text being sung before 1856. What we can prove is narrower than the popular account and, in a way, better: the antiphons are old, the versification is 17th-century, the tune is a funeral trope found in 1966, and the hymn as the world sings it is a 1856–1861 Anglo-Catholic construction. Singing the Latin five stanzas means singing a text whose own tradition of singing must be dated honestly in the caption.",
