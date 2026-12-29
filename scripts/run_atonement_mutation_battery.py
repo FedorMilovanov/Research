@@ -356,15 +356,16 @@ def cases():
     # сверка обязана краснеть. Поймано кругом 30 (до перестановки роли молчало).
     def m_mirrorname_md5():
         raw = json.loads(IDX.read_text(encoding="utf-8"))
-        live = [r for r in raw["records"] if r.get("role") == "registry-mirror" and not r.get("lagBehindGit")
-                and "35_four_point" in str(r.get("gitFile", ""))]
-        if len(live) != 1:
-            raise AssertionError("не проверен: живых зеркал с ролью registry-mirror найдено %d, ожидалось одно"
-                                 % len(live))
-        rec = live[0]
+        candidates = [r for r in raw["records"]
+                      if r.get("role") == "registry-mirror"
+                      and r.get("lagBehindGit") is True
+                      and "35_four_point" in str(r.get("gitFile", ""))
+                      and re.search(r"md5 [0-9a-f]{32}", str(r.get("name", "")))]
+        if not candidates:
+            raise AssertionError("not checked: no historical registry-mirror with an md5 name")
+        rec = candidates[0]
+        rec["lagBehindGit"] = False
         m = re.search(r"md5 ([0-9a-f]{32})", str(rec["name"]))
-        if not m:
-            raise AssertionError("не проверен: в имени зеркала нет md5 — подложить ложь некуда")
         rec["name"] = rec["name"].replace(m.group(1), "0" * 32)
         IDX.write_text(json.dumps(raw, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
@@ -377,14 +378,16 @@ def cases():
     # «я завела запись с нужной ролью». Случай обязан дать PASS.
     def m_mirror_role_stripped():
         raw = json.loads(IDX.read_text(encoding="utf-8"))
-        live = [r for r in raw["records"] if r.get("role") == "registry-mirror" and not r.get("lagBehindGit")
-                and "35_four_point" in str(r.get("gitFile", ""))]
-        if len(live) != 1:
-            raise AssertionError("не проверен: живых зеркал с ролью registry-mirror найдено %d" % len(live))
-        rec = live[0]
+        candidates = [r for r in raw["records"]
+                      if r.get("role") == "registry-mirror"
+                      and r.get("lagBehindGit") is True
+                      and "35_four_point" in str(r.get("gitFile", ""))
+                      and re.search(r"md5 [0-9a-f]{32}", str(r.get("name", "")))]
+        if not candidates:
+            raise AssertionError("not checked: no historical registry-mirror with an md5 name")
+        rec = candidates[0]
+        rec["lagBehindGit"] = False
         m = re.search(r"md5 ([0-9a-f]{32})", str(rec["name"]))
-        if not m:
-            raise AssertionError("не проверен: в имени зеркала нет md5")
         rec["name"] = rec["name"].replace(m.group(1), "0" * 32)
         rec["role"] = "mirror-of-git"
         IDX.write_text(json.dumps(raw, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -539,13 +542,13 @@ def cases():
         raw = LANE_REG["ot"].read_text(encoding="utf-8")
         start = raw.find('"cards": [')
         if start == -1:
-            raise AssertionError("не проверен: в ot-корпусе нет списка cards")
-        i = raw.find('"holds": ["EVIDENCE_HOLD"', start)
-        if i == -1:
-            raise AssertionError("не проверен: у первой карточки нет однострочного holds")
+            raise AssertionError("not checked: no cards list in ot corpus")
+        m = re.search(r'"holds":\s*\[\s*"EVIDENCE_HOLD"', raw[start:])
+        if not m:
+            raise AssertionError("not checked: no holds array beginning with EVIDENCE_HOLD")
         if "ZZZ_UNSEEN_HOLD" in raw:
-            raise AssertionError("не проверен: маркер уже в файле")
-        j = i + len('"holds": [')
+            raise AssertionError("not checked: mutation marker already present")
+        j = start + m.end() - len('"EVIDENCE_HOLD"')
         LANE_REG["ot"].write_text(raw[:j] + '"ZZZ_UNSEEN_HOLD", ' + raw[j:], encoding="utf-8")
 
     add("cardStateWithoutRegisterReshoot", "сверка с машинными карточками разошлась", m_card_state_without_reshoot,
