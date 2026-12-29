@@ -4146,9 +4146,12 @@
     "Строфа 2: «De specu tuos tartari / Educ, **et** antro barathri» — с союзом et, которого нет в 1693 г.",
     "Строфа 4: «Regna reclude **coelica**» (через oe), против **celica** в 1693 г. и **caelica** в ходовом тексте",
     "Чтение «Noctis depelle nebulas, dirasque noctis tenebras» — дважды noctis",
-    "Сноски к номеру III нет: для номеров XIII–XX Даниэль указывает источник после текста, у III — не указывает"
+    "Сноски к номеру III нет: для номеров XIII–XX Даниэль указывает источник после текста, у III — не указывает",
+    "Предисловие к приложению (перед номером I): «Carmina uno asterisco signata leguntur in Breviariis hodiernis, quae duobus in Missalibus ecclesiae Gallicanae recentioribus …» — то есть Даниэль сам помечает, какие стихотворения стоят в тогдашних бревиариях, а какие — в двух новейших миссалах Галликанской церкви",
+    "У номера III («Veni, Veni Emmanuel!») звёздочки нет — в отличие от номеров I и II («Oratio ad Deum», «Oratio ad Regem»), где на месте маркера в OCR стоит отдельный знак",
+    "Строфа 5 в этой передаче: «Veni, veni Adonai! / Qui populo in Sinai / Legem dedisti vertice, / In Maiestate gloriae»"
    ],
-   "limits": "Страница прочитана по OCR-слою (с. 386; колонцифра в OCR читается «886»); нотация не сверялась. Источник, из которого Даниэль взял текст, при номере III не указан, поэтому «Даниэль перепечатал Psalteriolum 1710 г.» остаётся вероятностью. Прежнее чтение «Iesse virga» было ошибкой распознавания («lesse vir^la» = virgula) и исправлено 2026-12-28."
+   "limits": "Страница прочитана по OCR-слою (с. 386; колонцифра в OCR читается «886»); нотация не сверялась. Источник, из которого Даниэль взял текст, при номере III не указан, поэтому «Даниэль перепечатал Psalteriolum 1710 г.» остаётся вероятностью. Прежнее чтение «Iesse virga» было ошибкой распознавания («lesse vir^la» = virgula) и исправлено 2026-12-28. Примечание к приложению прочитано по OCR и обрывается на словах «quae duobus in Missalibus ecclesiae Gallicanae recentioribus» — чем именно кончается фраза и к чему относится «quae», из OCR не видно. Колонцифра перед номером III в OCR читается «886»; ниже по тому идут 339, 341, 349, 381–389, и монотонность последовательности не позволяет однозначно решить, 336 это или 386 (см. примечание у CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED)."
   },
   {
    "id": "SRC-PHOS-VE-WESTMINSTER-1939-BIB",
