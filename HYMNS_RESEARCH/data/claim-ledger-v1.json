@@ -5187,7 +5187,7 @@
   {
    "id": "CLM-HYMH004-HK-01",
    "topic": "Hark! The Herald Angels Sing: Whitefield 1753",
-   "claim": "In the 1753 Strahan edition of Whitefield's hymnal the hymn stands as hymn XXXI, \"Christ's Birth\", in EIGHT four-line stanzas — Wesley's ten minus the eighth and the tenth — and begins \"HARK! the Herald Angels sing / Glory to the new-born King\", Whitefield's new opening couplet, not Wesley's \"Hark how all the welkin rings\"; the word \"welkin\" occurs nowhere in the volume. Whitefield also rewrote the second stanza's closing couplet: Wesley's \"Universal Nature say, / CHRIST the Lord is born to Day!\" (Hymns and Sacred Poems, 1739, leaf 219 of the ECCO scan, read by me on 2026-12-28) became \"Nature rise and worship him, / Who is born at Bethlehem\" — so the line \"With th' angelic host proclaim\" is absent from BOTH the 1739 text and this print, and the attribution of that line to Wesley is wrong. The readings the reference literature names are all present: \"Light and Life around he brings\", \"Fix in us thy heav'nly Home\", \"Work it in us by thy Love\".",
+   "claim": "In the 1753 Strahan edition of Whitefield's hymnal the hymn stands as hymn XXXI, printed under the heading \"The Same\", in EIGHT four-line stanzas — Wesley's ten minus the eighth and the tenth — and begins \"HARK! the Herald Angels sing / Glory to the new-born King\", Whitefield's new opening couplet, not Wesley's \"Hark how all the welkin rings\"; the word \"welkin\" occurs nowhere in the volume. Whitefield also rewrote the second stanza's closing couplet: Wesley's \"Universal Nature say, / CHRIST the Lord is born to Day!\" (Hymns and Sacred Poems, 1739, leaf 219 of the ECCO scan, read by me on 2026-12-28) became \"Nature rise and worship him, / Who is born at Bethlehem\" — so the line \"With th' angelic host proclaim\" is absent from BOTH the 1739 text and this print, and the attribution of that line to Wesley is wrong. The readings the reference literature names are all present: \"Light and Life around he brings\", \"Fix in us thy heav'nly Home\", \"Work it in us by thy Love\".",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-WESLEY-1739",
@@ -5200,7 +5200,8 @@
     "The tested sentence \"changed only the opening couplet and dropped stanzas 8 and 10\" is therefore HALF right: the drop of 8 and 10 is confirmed in the print, and the \"only\" is refuted by the further readings listed above, one of which (stanza 2) is a substantive rewrite, not a stylistic touch.",
     "The hymn's placement immediately after \"Christ's Birth\" (hymn XXX) and before \"What good news the angels bring\" confirms it was printed as a Christmas hymn.",
     "Consequence for the next layer: because Whitefield removed \"With th' angelic host proclaim\", that line is not Whitefield's but Wesley's, and it re-enters with Madan in 1760 — which changes how the modern text's descent must be told (see CLM-HYMH004-HK-04).",
-    "Sentence corrected on 2026-12-28: the line \"With th' angelic host proclaim\" was called Wesley's; it is not. Caught by the CRIT-004 lane (PR #705, §4.24 \"спор с соседом, решённый чтением 1739 года\"); verified by me in the 1739 print itself (SRC-HYMH004-WESLEY-1739, leaf 219), not by accepting the neighbour's word."
+    "Sentence corrected on 2026-12-28: the line \"With th' angelic host proclaim\" was called Wesley's; it is not. Caught by the CRIT-004 lane (PR #705, §4.24 \"спор с соседом, решённый чтением 1739 года\"); verified by me in the 1739 print itself (SRC-HYMH004-WESLEY-1739, leaf 219), not by accepting the neighbour's word.",
+    "Title corrected 2026-12-28 (pass 44). The hymn was described as hymn XXXI \"Christ's Birth\"; the heading printed above the hymn is in fact \"HYMN XXXI. The Same.\" (leaf 35 of the second copy, read directly), while the words \"CHRIST'S BIRTH\" stand on the previous page 34 as a heading of their own, above the preceding hymn (OCR: \"HYMN IX bak CnnrisT's Birth\", the number unreadable). So the nativity label belongs to the hymn or section before ours, and \"The Same\" is a cross-reference to it, not a title of this hymn. This matters because cards that cite the hymn as \"Christ's Birth\" would be citing the wrong entry."
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -6761,7 +6762,7 @@
   },
   {
    "id": "CLM-HYMH004-HK-11",
-   "claim": "Across the whole series of the Whitefield collection the wording fixed in 1753 is the wording that stayed. The opening couplet \"Hark! the Herald-Angels sing / Glory to the new-born King\" stands in the editions of 1753, 1758, 1761, 1764, 1775, 1785, 1795 and 1800; Whitefield's substituted second-stanza couplet \"... Nature rise and worship him, / Who is born at Bethlehem\" stands in 1753, 1764, 1775 and 1785; the stanza \"Mild he lays his Glory by, / Born that Men no more may die\" stands in 1761, 1764, 1775, 1785, 1795 and 1800. In none of the eight editions read does the word \"welkin\" occur at all: Wesley's original opening was never printed inside this collection, so the \"herald\" line did not displace a printed \"welkin\" line in Whitefield's book - the collection carried the revised text from the start and kept it for nearly fifty years, through posthumous editions printed three decades after Whitefield's death. The one thing that does change is the paratext: from 1761 to 1795 the hymn is headed \"HYMN XXXI. The Same\", i.e. it is presented as the companion of the preceding nativity hymn, while the edition of 1800 re-labels it \"XXXI. Names of the holy Child\" without touching the words.",
+   "claim": "Across the whole series of the Whitefield collection the wording fixed in 1753 is the wording that stayed. The opening couplet \"Hark! the Herald-Angels sing / Glory to the new-born King\" stands in the editions of 1753, 1754, 1758, 1761, 1764, 1775, 1785, 1790, 1795, 1798 and 1800, and is still present (though barely legible) in the expanded 1798 copy that numbers its nativity hymns up to CLXXXIX; Whitefield's substituted second-stanza couplet \"... Nature rise and worship him, / Who is born at Bethlehem\" stands in 1753, 1764, 1775 and 1785; the stanza \"Mild he lays his Glory by, / Born that Men no more may die\" stands in 1761, 1764, 1775, 1785, 1790, 1795, 1798 and 1800. In none of the twelve editions read does the word \"welkin\" occur at all: Wesley's original opening was never printed inside this collection, so the \"herald\" line did not displace a printed \"welkin\" line in Whitefield's book - the collection carried the revised text from the start and kept it for nearly fifty years, through posthumous editions printed three decades after Whitefield's death. The paratext does move: from 1761 to 1798 the hymn is headed \"HYMN ... The Same\", i.e. it is presented as the companion of the preceding nativity hymn (the hymn's number itself is not legible in the 1790 copy), and only the edition of 1800 re-labels it \"XXXI. Names of the holy Child\" without touching the words; neither the 1790 nor the 1798 copy knows that descriptive heading.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "holds": [
     "PUBLICATION_HOLD"
@@ -6769,19 +6770,25 @@
    "sourceIds": [
     "SRC-HYMH004-WHITEFIELD-1753",
     "SRC-HYMH004-WHITEFIELD-1753B",
+    "SRC-HYMH004-WHITEFIELD-1754",
     "SRC-HYMH004-WHITEFIELD-1758",
     "SRC-HYMH004-WHITEFIELD-1761",
     "SRC-HYMH004-WHITEFIELD-1764",
     "SRC-HYMH004-WHITEFIELD-1775",
     "SRC-HYMH004-WHITEFIELD-1785",
+    "SRC-HYMH004-WHITEFIELD-1790",
     "SRC-HYMH004-WHITEFIELD-1795",
+    "SRC-HYMH004-WHITEFIELD-1798",
+    "SRC-HYMH004-WHITEFIELD-1798B",
     "SRC-HYMH004-WHITEFIELD-1800"
    ],
    "projectLevel": true,
    "notes": [
     "Added 2026-12-28 (pass 41), continuing the edition ladder. Method: phrase searches in each item's full-text index with page coordinates, i.e. the same OCR-level access as the earlier passes; no page image was examined.",
     "Scope limits: the sampling covers one quoted line per stanza-level feature, not a line-by-line collation; two editions (1758, 1761) have gaps (see their source records) and nothing is claimed about the editions between the sampled years. The editions of 1790-1800 in the same family were not read.",
-    "Extended 2026-12-28 (pass 42) with the editions of 1795 and 1800, which close the ladder: both keep the words, and 1800 supplies the only paratextual change found in the series - the heading \"XXXI. Names of the holy Child\" instead of \"The Same\". Scope limits unchanged: one quoted line per feature, OCR-level access, no page images; the 1790 edition and the two 1798 copies were not read."
+    "Extended 2026-12-28 (pass 42) with the editions of 1795 and 1800, which close the ladder: both keep the words, and 1800 supplies the only paratextual change found in the series - the heading \"XXXI. Names of the holy Child\" instead of \"The Same\". Scope limits unchanged: one quoted line per feature, OCR-level access, no page images; the 1790 edition and the two 1798 copies were not read.",
+    "Extended 2026-12-28 (pass 43) with the 1790 edition and both 1798 copies, which closes the ladder for the eighteenth century: the words do not move anywhere, and the descriptive heading \"Names of the holy Child\" is a feature of the 1800 copy alone among the editions read. The expanded 1798 copy is recorded as partially read only - its hymn page is largely illegible and its identity (same book enlarged, or a different compilation under the same title) is not established.",
+    "Pass 44 added the 1754 edition to the wording ladder (its hymn page, leaf 35, was read directly for the first time) and recorded that it too heads the hymn \"HYMN XXXI. The Same\"."
    ]
   },
   {
