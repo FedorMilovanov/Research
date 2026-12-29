@@ -52,3 +52,24 @@
 | P2 | `cana` — [досье](GEO-DOSSIER-cana.md) | Хирбет-Кана / Кафр-Канна; остаётся Product data debt |
 | P2 | `mount-beatitudes` — [досье](GEO-DOSSIER-mount-beatitudes.md) | традиционная и альтернативная локализации разведены |
 | P0 active | `pihahiroth` — [досье](GEO-DOSSIER-pihahiroth.md) | owner-review, primary-source strengthening, locator and rights work |
+
+## Отдельная очередь отсутствующих досье по правилу 4
+
+**Контрольный снимок:** Product `gb-is-my-strength` MAIN `1a9b1ecc492639e521ecacff04434e5443861110`; Research MAIN `3402b737ed4e2da98ba0965cbc725ef17bb82475` (2026-12-24). Перечень повторно сверен по 32 отдельным каноническим карточкам Product. На указанном Research MAIN нет одноимённых `GEO-DOSSIER-<id>.md` ни для одной из этих 32 позиций. Все они удовлетворяют правилу 4: `identifications > 1` либо хотя бы один статус локализации отличен от `consensus`. Всего в этих карточках — 103 идентификации.
+
+Это очередь **создания исследовательских досье**, а не рейтинг достоверности мест и не разрешение на изменение Product, карты, подписей или публикации. Каждый кандидат, альтернатива, minor и rejected должен сохранять свой исходный статус; само наличие записи в очереди не повышает её статус.
+
+| Число идентификаций | Place ID (внутри группы — без ранжирования) | Количество мест |
+|---:|---|---:|
+| 9 | `zoar` | 1 |
+| 7 | `etham`, `ophrah` | 2 |
+| 5 | `aaron-mount`, `ai`, `rephidim` | 3 |
+| 4 | `elim`, `gerar`, `lahairoi`, `marah`, `mizpah-gilead`, `rameses`, `succoth` | 7 |
+| 3 | `bethel`, `golgotha`, `hovah`, `mamre`, `plains-moab`, `shur` | 6 |
+| 2 | `beersheba`, `capernaum`, `gibeah`, `kishon`, `mizpah-judah`, `timnah` | 6 |
+| 1 | `beit-shean`, `beth-zur`, `bethany`, `harod`, `jezreel`, `kir-haraseth`, `resen` | 7 |
+| **Итого** | **32 уникальных места** | **32** |
+
+**Первый приоритет очереди — `zoar` (9 идентификаций)**: `candidate`, `alternative`, шесть `minor`, один `rejected`. Это приоритет полноты документирования по числу конкурирующих идентификаций, а не утверждение о предпочтительной локализации. Для семи карточек с одной идентификацией включение обусловлено статусом, отличным от `consensus` (включая `resen` с `candidate`).
+
+**Правило актуализации:** перед началом каждого досье заново сверить карточку Product и наличие файла в Research MAIN; этот перечень привязан к двум указанным SHA и не считается бессрочным. Новое досье должно следовать стандарту выше и отдельно фиксировать evidence/access/locator/rights/publication. Product остаётся read-only до отдельного owner-approved решения.
