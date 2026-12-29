@@ -355,6 +355,44 @@ pure» и «differs but little» от Мехлинского, а Мехлинс�
 «Musical Accompaniment to the Hymnal Noted» Гелмора. Это про распевы самих антифонов, не про
 VENI EMMANUEL, — но показывает, как рано книгу Гелмора стали читать как источник распевов.
 
+**Турстон, 1905: то самое место, на которое ссылается Берджерт — прочитано.** Статья, которую
+Берджерт цитировал, найдена: **Herbert Thurston, S.J., «The Great Antiphons, Heralds of Christmas»,
+*The Month*, vol. CVI, no. 498 (декабрь 1905)**, с. 625. Турстон разбирает акростих сам:
+
+> «A curious point which occurs for discussion in connection with the “Great O's” is the acrostic,
+> which, as various keen-eyed commentators have pointed out, is formed by the Roman set of seven
+> antiphons taken in their inverse order … If we look at the initial letters which follow the O and
+> read them upwards we obtain the words ERO CRAS, which may be translated: “I shall be (with you)
+> to-morrow.” Was this acrostic intentional? … I am tempted to believe that the effect may very
+> probably have been designed.»
+
+Довод «за» у него не тот, что у Феннера: не «средневековые авторы любили акростихи» вообще, а
+конкретно Эннодий и Седулий плюс рунические подписи самого Киневульфа (имя «Kynwulf» в четырёх
+поэмах). То есть Берджерт в 1921 г. спорит именно с Турстоном, и теперь обе стороны прочитаны, а не
+пересказаны через Феннера.
+
+**И у Турстона есть довод о датировке, которого нет у Грина.** Поэма Киневульфа «Христос»
+развёртывает идеи четырёх великих «O» — Emmanuel, Clavis David, Oriens, Rex Gentium; отсюда: «the
+Latin text of these “great O's” must have been familiar to the Anglo-Saxon poet, who probably wrote
+before A.D. 800». С этим Турстон спорит с Домом Кабролем, который в *Revue Bénédictine* (октябрь
+1905, с. 494) отнёс пение «O» к поздним добавлениям VII–IX вв.: «Every indication seems to me to show
+that these antiphons are much older than the ninth century, and I know no valid reason for regarding
+them as posterior to the rest of the Roman Antiphonary or to the time of Pope Gregory the Great
+himself». Одерика Сиенского он при этом отводит как поздний авторитет: «we cannot put much trust in
+so late an authority». Спор не закрыт и после 1905 г.
+
+**Прочее у Турстона (с. 626–630), чего нет у Грина.** Вопрос, писать ли по-английски «great Oh's»,
+и испанское имя праздника *Nuestra Señora de la O* (с объяснением через Толедский собор 656 г.,
+перенёсший Благовещение на 18 декабря); в мозарабском обряде вместо антифонов — долгий возглас «O!»;
+Гонорий Августодунский: «Septem O admirando potius quam vocando cantantur». Таблица запевания на три
+церкви — Флёри, Руанский собор, Бери-Сент-Эдмундс (у Бери вместо «magister operis» —
+«Guardians of the Shrine», и «Nine antiphons seem to have been sung at Bury St. Edmunds»). И счета
+«за своё O» с суммами: Рамси — 5s. 2d. на пиво, рыбу, пряности и миндаль; Абингдон — 20s. за
+O Radix Jesse и 30s. за O Rex Gentium; «Lignar» — 23s. 2d. за O Emmanuel; Сент-Суизин — 19s. на вино
+и пряности; Вустер — доход с мельницы; Бери-Сент-Эдмундс — неопубликованное «De modo faciendi O»
+(Harl. 1005, fol. 64b): 22 галлона пива в трапезной против двух в покоях приора, «smelt in pane»
+третьим блюдом, общий расход £49 19s. 9d.
+
 Феннер называет это «a clever acrostic device», но тут же фиксирует спор: довод «за» — привычка
 средневековых авторов прятать акростихи (Киневульф заканчивал поэмы акростихом на своё имя),
 довод «против» — формулировка Берджерта: «no ecclesiastical writer of that age [the early Middle
@@ -1018,7 +1056,7 @@ himself, using fragments of plainsong») — тоже не доказано, н�
 
 | Дата | Событие | Состояние |
 |---|---|---|
-| VIII в. (предположительно) | складываются семь великих «O»-антифонов | B1 |
+| до 800 | семь великих «O»-антифонов уже известны: Киневульф, «Христос», парафразирует четыре из них; житие Алкуина (ум. 804) даёт «O Clavis David» | A1 в передаче Турстона 1905 (`CLM-PHOS-VE-CYNEWULF-WITNESS`); спор с Кабролем не закрыт |
 | 860–877 | BnF Latin 17436: семь антифонов + добавки, л. 36 | каталог подтверждает шифр и даты |
 | ок. 1500 | BnF Latin 10581, «Rituel à l'usage d'une abbaye de femmes»: троп «Bone Jesu dulcis cunctis», ff. 89v–101r, с будущим напевом VENI EMMANUEL | **каталог BnF прочитан 2026-12-27** |
 | 1633 | *Psalteriolum Cantionum Catholicarum*, 1-е изд., Кёльн (утрачено) | A1 в цитате Саутвелла 1676 |
