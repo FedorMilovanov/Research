@@ -5360,6 +5360,28 @@
    ]
   },
   {
+   "id": "SRC-HYMH004-MAIER-BIBLIOGRAFIE",
+   "title": "Cornelia Maier, Gesamtbibliografie zur Weihnachts- und Hirtenliedforschung (brauch.at), entry \"[Friese Tyroler-Lieder]\"",
+   "url": "https://www.brauch.at/folge01/bi01.html",
+   "type": "Scholarly bibliography of the carol literature; read as its entry on the Friese print and its list of the standard studies",
+   "evidenceClass": "C",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Its entry reads: \"[Friese Tyroler-Lieder] Friese, A. R.: Vier ächte Tyroler-Lieder für Sopran-Solo oder für vier Stimmen mit willkührlicher Begleitung des PIANO-FORTE Gesungen von den Geschwistern Strasser aus dem Zillerthale [...] Treu diesen trefflichen Natursängern nachgeschrieben. Dresden o. J. [nach 1832]\" — a fourth independent dating formula, \"no year [after 1832]\", built on the print's own title",
+    "The same bibliography lists the standard studies used across this dossier (Hintermaier 1987, Denkmäler der Musik in Salzburg 4; Hochradner/Walterskirchen 1992 and 1995; Gassner 1968), which is how those titles can be cited with their series"
+   ],
+   "limits": [
+    "A bibliography, not a catalogue of copies: it describes the print by its title page and supplies no holding library",
+    "Class C: context and corroboration of the dating formulas, never the sole support of a claim"
+   ]
+  },
+  {
    "id": "SRC-HYMH004-WESLEY-1739",
    "title": "John and Charles Wesley, Hymns and Sacred Poems (London: William Strahan, 1739), \"Hymn for Christmas-Day\" — the ECCO/BIM scan, leaf 219",
    "url": "https://archive.org/details/bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1739_1",

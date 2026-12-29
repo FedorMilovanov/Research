@@ -4949,7 +4949,8 @@
     "SRC-HYMH004-HOCHRADNER-EXPERTISE",
     "SRC-HYMH004-DAV-VIER-TYROLER-LIEDER",
     "SRC-HYMH004-DAV-MUSEUM-STILLE-NACHT",
-    "SRC-HYMH004-RISM-650004799"
+    "SRC-HYMH004-RISM-650004799",
+    "SRC-HYMH004-MAIER-BIBLIOGRAFIE"
    ],
    "notes": [
     "This is the music print: the title describes a setting for four voices or for voice with pianoforte or guitar, not a text-only publication. The text-only layer is a separate record (CLM-HYMH004-SN-06).",
@@ -4958,7 +4959,8 @@
     "The route to the print is now read in detail: Gewandhaus 19 January 1832, own concert 15 December 1832 in the Hotel de Pologne, the Leipzig Tageblatt reader's request and its review, and Friese in the audience. The expert dates the Strassers' Leipzig fair appearance to 1831 and their return to December of the following year.",
     "Wording sharpened on 2026-12-28 against the parallel CRIT-004 lane's \"first print = 1832\": the word \"first\" is true only of the MUSIC print. The oldest known TEXT-ONLY print is the Greis broadsheet (Steyr, not before September 1827 and before 1832, six stanzas) — CLM-HYMH004-SN-06. Without the layer word the two records look contradictory; with it they are one chronology.",
     "Read at first hand (pass 50): the digitized DAV copy of the print gives the title page with \"No. 81\" and \"Dresden bei A. R. Friese\" and no year, and the three stanzas in the order 1, 6, 2 — the selection that earlier rested on secondary descriptions",
-    "The year remains inferred, but the disagreement is now bounded on both sides: nothing is printed, the holding library says only \"the 1830s\", the Society says 1832, the expert and the Tirol portal \"vermutlich 1833\", and RISM's scholarly catalogue gives \"[1833c]\" for the same plate number"
+    "The year remains inferred, but the disagreement is now bounded on both sides: nothing is printed, the holding library says only \"the 1830s\", the Society says 1832, the expert and the Tirol portal \"vermutlich 1833\", and RISM's scholarly catalogue gives \"[1833c]\" for the same plate number",
+    "A scholarly bibliography gives yet another formula — \"Dresden o. J. [nach 1832]\" — which is the most conservative of all: no year, a terminus post quem taken from the Strassers' Leipzig concerts (class C, Maier's Gesamtbibliografie)"
    ],
    "evidenceGap": "Whether the printed sheet itself carries a year is unknown and there is no consensus to fall back on: five read sources give 1832, \"vermutlich 1833\", \"1832-1834\" (twice, once by the musicologist) and \"[1833]\".",
    "nextCheck": "Examine a title-page facsimile at full resolution (the Tirol portal and the Hymnology Archive each print one) or a library record with the imprint; then fix one form, most likely \"[1832-1834], generally cited as 1833\".",
