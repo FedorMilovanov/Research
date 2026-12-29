@@ -3521,9 +3521,12 @@
     "«Draw nigh, draw nigh, Emmanuel, / And loose Thy captive Israel» — первая редакция зачина",
     "«Rejoice! rejoice! Emmanuel / Is born for thee, O Israel!» — припев 1851 г.",
     "«This Advent Hymn is little more than a versification of some of the Christmas antiphons commonly called the O's» — авторское признание производности",
-    "Пять строф; в оглавлении — «Veni, Veni, Emmanuel»"
+    "Пять строф; в оглавлении — «Veni, Veni, Emmanuel»",
+    "Введение, с. vii–ix: «The following translations are entirely from the mediaeval period of hymnology» — при том что латинский текст гимна относится к XVII в.",
+    "«Notice», с. xi: благодарности Тренчу («Sacred Latin Poetry») за материал и notes; Даниэль не упомянут",
+    "Оглавление: «*Veni, Veni, Emmanuel» помечен звёздочкой — «a belief that the piece so marked has not previously appeared in an English Translation»"
    ],
-   "limits": "Читался текстовый слой (OCR), не изображение страницы: OCR даёт «Is bom», «Son of Gid». Права на конкретный скан не проверялись."
+   "limits": "Читался текстовый слой (OCR), не изображение страницы: OCR даёт «Is bom», «Son of Gid». Права на конкретный скан не проверялись. Прочитаны также титульный лист, введение, «Notice» и оглавление (2026-12-28): Даниэль нигде не назван."
   },
   {
    "id": "SRC-PHOS-VE-HYMNAL-NOTED-P2",
@@ -4138,12 +4141,14 @@
     "RIGHTS_HOLD"
    ],
    "supports": [
-    "Appendix III: «Veni, veni, Emmanuel! Captivum solve Israel…», припев «Gaude, gaude, Emmanuel, Nascetur pro te, Israel»",
-    "Пять строф: Emmanuel; Iesse virga; Oriens; clavis Davidica; Adonai",
+    "Appendix III, с. 386: «Veni, veni, Emmanuel! Captivum solve Israel…», припев «Gaude, gaude, Emmanuel / Nascetur pro te, Israel»; в строфах 2–5 припев сокращён — «Gaude, gaude, Emmanuel etc.»",
+    "Пять строф: Emmanuel; Iesse **virgula**; Oriens; clavis Davidica; Adonai",
+    "Строфа 2: «De specu tuos tartari / Educ, **et** antro barathri» — с союзом et, которого нет в 1693 г.",
+    "Строфа 4: «Regna reclude **coelica**» (через oe), против **celica** в 1693 г. и **caelica** в ходовом тексте",
     "Чтение «Noctis depelle nebulas, dirasque noctis tenebras» — дважды noctis",
-    "Припев с «Nascetur» (а не «est natus»)"
+    "Сноски к номеру III нет: для номеров XIII–XX Даниэль указывает источник после текста, у III — не указывает"
    ],
-   "limits": "Страница прочитана по OCR-слою; нотация и выходные данные на листе не сверялись. Источник, из которого Даниэль взял текст, на прочитанном развороте не указан (вероятно Psalteriolum cantionum, но это не подтверждено). Пагинация приложения в скане сбита: указатель Даниэля отсылает к с. 336, а текст стоит на фолио ~386–389."
+   "limits": "Страница прочитана по OCR-слою (с. 386; колонцифра в OCR читается «886»); нотация не сверялась. Источник, из которого Даниэль взял текст, при номере III не указан, поэтому «Даниэль перепечатал Psalteriolum 1710 г.» остаётся вероятностью. Прежнее чтение «Iesse virga» было ошибкой распознавания («lesse vir^la» = virgula) и исправлено 2026-12-28."
   },
   {
    "id": "SRC-PHOS-VE-WESTMINSTER-1939-BIB",
@@ -5299,22 +5304,24 @@
   {
    "id": "SRC-PHOS-VE-BURGERT-1921",
    "title": "Edward Burgert, The Dependence of Part I of Cynewulf's Christ upon the Antiphonary (Washington, D.C.: Catholic University of America, 1921), с. 51, 62–63",
-   "url": "https://books.google.com/books?id=qbILAAAAYAAJ",
-   "type": "Монография о зависимости поэмы Киневульфа от антифонария; известна по цитатам у Феннера",
+   "url": "https://archive.org/details/dependenceofpart00burg",
+   "type": "Монография о зависимости поэмы Киневульфа от антифонария (Catholic University of America, 1921); читана по OCR интернет-архива",
    "evidenceClass": "A1",
-   "accessState": "CATALOG_ONLY",
+   "accessState": "PARTIAL_OBJECT",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
    "rightsState": "RIGHTS_UNKNOWN",
    "publicationState": "REFERENCE",
    "holds": [
-    "ARCHIVE_HOLD",
     "RIGHTS_HOLD"
    ],
    "supports": [
-    "Довод против намеренности акростиха: «no ecclesiastical writer of that age [the early Middle Ages] is known to have pointed out the acrostic in question» (с. 63) — в передаче Феннера",
-    "Схема соответствия строк «Christ I» и антифонов (с. 51), включая добавочные «O Hierusalem», «O Virgo virginum», «O Rex Pacifice», «O mundi Domina»"
+    "с. 63, дословно: «some vigilant observers have pointed out that the seven O's in the Gregorian order form an acrostic if taken inversely … we obtain the words Ero cras» — акростих у Берджерта описан как факт, а не как отвергнутая гипотеза",
+    "Там же ссылки на первое печатное обсуждение: Everard Green, «On the words O Sapientia in the Kalendar», Archaeologia xlix, 223 (прим.), и H. Thurston, «The Great Antiphons: Heralds of Christmas», The Month cvi, 625 — Турстон считает намеренность вероятной",
+    "Там же: «no ecclesiastical writer of that age is known to have pointed out the acrostic in question» — утверждение о молчании средневековых свидетелей, а не об отсутствии акростиха",
+    "с. 49–51: список великих антифонов Liber Responsalis (Sapientia, Adonai, Radix, Clavis, Oriens, Rex gentium, Emmanuel), отсутствие трёх первых в «Christ I» объясняется утраченными листами Эксетерской книги",
+    "с. 62–65: варианты порядка антифонов (Амаларий/Мец, антифонарии Лукки и Толедо) и таблица порядков"
    ],
-   "limits": "Монография не открывалась: и схема, и фраза об акростихе известны только по цитате у Феннера (B1). Прямая проверка сняла бы зависимость от одного вторичного свидетеля."
+   "limits": "Читался OCR-слой интернет-архива, не изображение; страницы установлены по колонцифрам. Экземпляр Google Books (`qbILAAAAYAAJ`) не открывался — ссылка заменена на интернет-архив. Поиск Грина и Турстона по интернет-архиву пуст: запрос «ero cras» даёт единственный современный аудиоматериал, «the great antiphons» — только Britt, *The Hymns of the Breviary and Missal* (1922); HathiTrust из песочницы недоступен."
   },
   {
    "id": "SRC-PHOS-VE-MDZ-1693-OCR",
@@ -6589,6 +6596,431 @@
     "The absence of Wesley's stanzas 8 and 10 was established by two negative full-text queries ('display thy', 'regain'), which is weaker than reading every line of the page: an OCR failure cannot be excluded with absolute certainty, though the eight stanzas transcribed in order leave no gap.",
     "The book is the 1753 first edition of the collection; later Whitefield editions (1754-1801) are not collated and may differ."
    ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1753B",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (London: William Strahan, 1753) — a SECOND copy, archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1753, 157 images, page-number index with confidence 39",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1753",
+   "type": "Primary print, a different copy of the same 1753 edition, with a machine page-number index",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The hymn's heading stands on leaf 35 of the scan: \"ARK | the Herald Angels ſing / Glory to the new-born King\" (full-text search with page and coordinates)",
+    "Stanza 7 continues on leaf 36: \"Come Deſire of Nations, come / Fix in us thy heav'nly Home ; Riſe the Woman's conqu'ring Seed, / Bruiſe in us the Serpent's Head\" — so the hymn runs over two leaves, 35 and 36",
+    "Its neighbours fix the same leaf order: leaf 34 carries \"HY ſhould the Children of a King, Go mourning all their Days\" and leaf 36 opens \"HAT good News the Angels bring\"",
+    "The volume's own contents page (leaf 10) gives these neighbours as pages 23 and 25: \"Why ſhould the Children of a King 23 29 What good News the Angels bring\" — so leaf 34 = p. 23 and leaf 36 = p. 25",
+    "The item's machine page-number index maps leaf 35 to page \"24\" and leaf 36 to \"25\"; the mapping is anchored by reads on leaf 27 = page 16 (confidence 88) and leaf 31 = page 20 (confidence 74), and the sequence is continuous between them"
+   ],
+   "limits": [
+    "The page numbers on the leaves themselves are not legible in the OCR (that is why the index has confidence 39 overall); the pagination is established by three consistent routes — contents page, machine index, adjacency — not by reading the folio numerals off the page",
+    "This is a second copy of the same edition: its agreement with SRC-HYMH004-WHITEFIELD-1753 (where the hymn also begins on leaf 35) shows that the two scans share the edition's pagination; it does not settle which issue either copy belongs to",
+    "Read through full-text search and the page-number file only; the page images were not examined"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1764",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1764) — archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1764, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1764",
+   "type": "Primary print, an edition eleven years after 1753 — the same collection revised and enlarged",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 33 carries the heading \"HYMN XXXI. The ſame. ARK! the Herald-Angels ſi[ng] / Glory to the new-born King\" — Whitefield's 1753 opening couplet, eleven years on, printed as hymn XXXI and headed \"The same\", i.e. as the companion of the preceding nativity hymn",
+    "Leaf 33 also carries \"Joyful all Nations riſe, / Join the Triumphs of the Skies; Nature riſe and worſhip [him]\", the second-stanza couplet that Whitefield had substituted for Wesley's \"Universal Nature say\"",
+    "Leaf 34 carries \"1 Mild he lays his Glory by, / Born that Men no more may die\", unchanged from 1753",
+    "The word \"welkin\" returns no match anywhere in the volume, and the phrase \"angelic host\" returns no match either: neither Wesley's 1739 text nor Madan's 1760 couplet is printed in this collection",
+    "The only occurrences of \"Hark\" are the contents page (leaf 5) and the hymn itself (leaf 33) — there is no second, parallel version of the text in the book"
+   ],
+   "limits": [
+    "Read through the full-text index (quoted phrase searches with page coordinates), not through the page images; the OCR is noisy and the heading is partly broken (\"ſi\" for \"ſing\")",
+    "The item's page-number map is empty (its overall confidence is 0, every entry null), so the locator is the leaf, not a printed page; the printed page of this leaf is not established",
+    "Three quoted phrases and two single words were checked; the rest of the hymn's stanzas were not collated line by line against 1753, so \"unchanged\" is asserted only for the lines actually read",
+    "This is one later edition among the twenty-odd Whitefield-family scans; nothing is claimed here about the editions after 1764"
+   ]
+  },
+  {
+   "id": "SRC-HF-POSTS-VCM",
+   "title": "Тексты постов @hymnsforgod (VCM, cycle-2027-01-christmas)",
+   "url": "https://github.com/FedorMilovanov/video-channel-manager/blob/main/content/telegram/hymnsforgod/cycle-2027-01-christmas/",
+   "type": "Six Telegram posts + Veni Emmanuel article for Christmas 2027 cycle",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Full text of 6 Christmas carol posts for @hymnsforgod",
+    "Veni Emmanuel article with biblical references"
+   ],
+   "limits": [
+    "Cloned from video-channel-manager repo; original posts not independently verified"
+   ]
+  },
+  {
+   "id": "SRC-HF-RULES-17",
+   "title": "RULES.md §17 «Вероучение канала»",
+   "url": "https://github.com/FedorMilovanov/Research/blob/main/projects/lord-god-strength/RULES.md",
+   "type": "Theological framework statement for @hymnsforgod channel",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Protestant, Baptist, Reformed theological framework",
+    "Revised dispensationalism"
+   ],
+   "limits": [
+    "Internal project document; not peer-reviewed theology"
+   ]
+  },
+  {
+   "id": "SRC-HF-PHOS-003",
+   "title": "Досье PHOS-003 «Gloria in excelsis Deo»",
+   "url": "https://github.com/FedorMilovanov/Research/blob/main/HYMNS_RESEARCH/RESEARCH/DOSSIER_PHOS-003_GLORIA.md",
+   "type": "Research dossier on Gloria in excelsis Deo",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Liturgical edition of Luke 2:14",
+    "εὐδοκίας vs εὐδοκία textual variant"
+   ],
+   "limits": [
+    "PHOS-003 conclusions; cross-check with primary sources"
+   ]
+  },
+  {
+   "id": "SRC-HF-SING-001",
+   "title": "SING-001 «Почему мы поём»",
+   "url": "https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-001_WHY_DO_WE_SING.md",
+   "type": "Research dossier on biblical commands to sing",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Eph 5:19, Col 3:16 commands to sing",
+    "Three Greek words: ψαλμός, ὕμνος, ᾠδή"
+   ],
+   "limits": [
+    "SING-001 conclusions; cross-check with primary biblical text"
+   ]
+  },
+  {
+   "id": "SRC-HF-SING-002",
+   "title": "SING-002 «Песнь новая»",
+   "url": "https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-002_NEW_SONG.md",
+   "type": "Research dossier on 'new song' in Psalms",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "ᾆσμα καινόν appears 5x in Psalter",
+    "Ps 98 (MT) = 97 (LXX) numbering"
+   ],
+   "limits": [
+    "SING-002 conclusions; cross-check with primary biblical text"
+   ]
+  },
+  {
+   "id": "SRC-HF-SING-003",
+   "title": "SING-003 «Псалом в собрании»",
+   "url": "https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-003_PSALM_IN_THE_ASSEMBLY.md",
+   "type": "Research dossier on singing in assembly",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "1 Cor 14 instructions for assembly singing",
+    "Heb 2:12 — Christ singing"
+   ],
+   "limits": [
+    "SING-003 conclusions; cross-check with primary biblical text"
+   ]
+  },
+  {
+   "id": "SRC-HF-SING-007",
+   "title": "SING-007 «Пение вне собрания»",
+   "url": "https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-007_SINGING_OUTSIDE_THE_ASSEMBLY.md",
+   "type": "Research dossier on singing outside assembly",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "James 5:13 — the only command to sing"
+   ],
+   "limits": [
+    "SING-007 conclusions; cross-check with primary biblical text"
+   ]
+  },
+  {
+   "id": "SRC-HF-SING-008",
+   "title": "SING-008 «Пение, которое Бог не принимает»",
+   "url": "https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-008_SINGING_GOD_DOES_NOT_ACCEPT.md",
+   "type": "Research dossier on rejected singing",
+   "evidenceClass": "A2",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Amos 5:23, Isa 1:13 — God rejects singing with wickedness"
+   ],
+   "limits": [
+    "SING-008 conclusions; cross-check with primary biblical text"
+   ]
+  },
+  {
+   "id": "SRC-HF-SBLGNT",
+   "title": "SBLGNT — Greek New Testament (Luke 2:13–14)",
+   "url": "https://github.com/sblgnt/sblgnt",
+   "type": "Critical edition of Greek New Testament text",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "Luke 2:13: αἰνοῦντες (praising, not singing)",
+    "Luke 2:14: εὐδοκίας (genitive, critical text)"
+   ],
+   "limits": [
+    "Only Luke 2:13-14 read; full NT not inspected"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1758",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1758) — archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1758, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1758",
+   "type": "Primary print, an edition of the same collection",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The hymn stands on leaf 35: \"ARK! the Herald Angels [ſing] … Peace on Earth, and [Mercy] mild, / God and Sinners reconcil'd\" — the 1753 opening, five years on",
+    "The word \"welkin\" returns no match anywhere in the volume"
+   ],
+   "limits": [
+    "This is the poorest OCR of the family read so far: the opening couplet itself comes out as \"Hark! the herald \\\"Angels ail\" in the contents page and the hymn's own lines are broken, so nothing beyond the opening words is asserted from this copy",
+    "Read through the full-text index only; the page images were not examined"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1761",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1761) — archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1761, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1761",
+   "type": "Primary print, an edition of the same collection",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 33 opens the hymn with \"The ſame. … the Herald-Angels ſi[ng]\", i.e. the later heading form that presents the hymn as the companion of the preceding one",
+    "Leaf 34 carries \"[23]1 Mild he lays his Glory by, / Born that Men no more may [die]\", unchanged from 1753",
+    "The word \"welkin\" returns no match anywhere in the volume"
+   ],
+   "limits": [
+    "Read through the full-text index only; the page images were not examined",
+    "The second-stanza couplet (\"Nature rise and worship him\") was not located in this copy: \"Nature riſe\" returns no match, which may be OCR loss rather than a textual change, so no claim is made about that couplet here"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1775",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1775) — archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1775, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1775",
+   "type": "Primary print, an edition of the same collection (posthumous: Whitefield died in 1770)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 35 carries \"H Y.M.N XXXI. The Same. [H]A[r]k the Herald-Angels ſing / Glory t[o] the new-born King!\", and also \"Joyful all ye nations riſe, [Join] the Triumphs of the Skies; [N]ature riſe and worſhip him\"",
+    "Leaf 36 carries \"Mild he lays his Glory by\"",
+    "The word \"welkin\" returns no match anywhere in the volume"
+   ],
+   "limits": [
+    "Read through the full-text index only; the page images were not examined",
+    "The initial letters of several lines are cut away in the OCR (\"ature\", \"A[r]k\"), so the quotations are restored from the visible remainder rather than read cleanly"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1785",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1785) — archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1785, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1785",
+   "type": "Primary print, an edition of the same collection (posthumous: Whitefield died in 1770)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 35 carries \"HYMN XXXI. The Same. [H]ARK the Herald-Angels ſing / Glory to the new-born King! / Peace on Earth, and Mercy mild, / God and Sinners reconciled\" and, further down, \"Join the Tr[iumphs] of the Skies; Nature riſe and worſhip him, / Who was born at Bethlehem\"",
+    "Leaf 36 carries \"Mild he lays his Glory by, / Born that Men no more may die\"",
+    "The word \"welkin\" returns no match anywhere in the volume"
+   ],
+   "limits": [
+    "A posthumous edition (Whitefield died in 1770), so its agreement shows the text was kept by whoever continued the collection, not that Whitefield himself re-approved it",
+    "Read through the full-text index only; the page images were not examined"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1795",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1795) - archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1795, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1795",
+   "type": "Primary print, a posthumous edition of the same collection (Whitefield died in 1770)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 41 carries \"HYMN XXXI. The Same. ARK! the Herald-angels ſing, / Glory to the new-born king; / Peace on earth, and mercy mild\"",
+    "Leaf 42 carries \"[2]5 Mild he lays his glory by, / Born, that men no more may die; / Born to raiſe the ſons of earth, / Born to give them ſecond birth\"",
+    "The word \"welkin\" returns no match anywhere in the volume"
+   ],
+   "limits": [
+    "Read through the full-text index only; the page images were not examined",
+    "The second-stanza couplet (\"Nature rise and worship him\") was not tested in this copy"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WHITEFIELD-1800",
+   "title": "George Whitefield, A Collection of Hymns for Social Worship (1800) - archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1800, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1800",
+   "type": "Primary print, a posthumous edition of the same collection (Whitefield died in 1770)",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Leaf 47 carries a heading that is no longer \"The Same\" but \"XXXI. Names of the holy Child\", followed by the unchanged words \"[H]ark! the herald-angels ſing, / Glory to the new-born King; / Peace on earth, and mercy mild, / God and ſinners reconcil'd\"",
+    "Leaf 48 carries \"Mild he lays his glory by, / [B]orn that men no more may die; / Born to raiſe the ſons of earth, / [B]orn to give them ſecond birth\"",
+    "The word \"welkin\" returns no match anywhere in the volume"
+   ],
+   "limits": [
+    "Read through the full-text index only; this copy's OCR is rough (\"HARK\" comes out as \"FAKE !\", \"Born\" as \"Zorn\", and \"no more may die\" is spaced as \"may d ie\"), so the quotations are restored from the visible letters",
+    "The heading change is the one place in the whole ladder where the paratext differs from 1753; the words of the hymn itself do not"
+   ]
+  },
+  {
+   "id": "SRC-PHOS-VE-DANIEL-1841-PROLEGOMENA",
+   "title": "Hermann Adalbert Daniel, *Thesaurus hymnologicus*, t. I (Leipzig, 1841), Prolegomena: перечень рукописей, бревиариев, миссалов и «subsidia litteraria»",
+   "url": "https://archive.org/details/thesaurushymnol00vormgoog",
+   "type": "Предисловие-обзор источников к тому I (и, по указанию самого Даниэля, ко всему изданию): с. VII–XXIV",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "с. VII (предисловие к т. II): «Reliqui libri qui mihi ad manum erant, uno excepto, commemorati sunt in Prolegomenis Tomo primo praemissis» — перечень использованных книг находится в пролегоменах тома I",
+    "Перечень «Subsidia litteraria quae hymnos collectos et explicatos continent» (с. XIX–XXIV), номера I–XVII, заканчивается «Lateinische Anthologie» Керлайна (Франкфурт, 1840)",
+    "Последний из поздних сборников в списке — Walraff, «Cantus hymnorum sacrorum» (Кёльн, 1806), о котором Даниэль прямо говорит, что он полезен «iis, qui in hymnis, quos post Lutheri aetatem protulit ecclesia, cognoscendis studia posuerunt» — то есть именно для гимнов после Реформации",
+    "«Psalteriolum cantionum catholicarum» в перечне отсутствует: ни в разделе бревиариев и миссалов, ни в «subsidia litteraria»"
+   ],
+   "limits": "Читался OCR-слой (интернет-архив, скан Google). Просмотрены разделы о рукописях, печатных миссалах и «subsidia litteraria» (с. VII–XXIV, номера I–XVII); список мог продолжаться в невидимой части разворота, поэтому вывод «Псалтериолума в перечне нет» держится на прочитанном тексте, а не на полнотекстовом поиске по тому."
+  },
+  {
+   "id": "SRC-PHOS-VE-GREEN-1885",
+   "title": "Everard Green, F.S.A., «On the words “O Sapientia” in the Kalendar», *Archaeologia* 49 (London: Society of Antiquaries, 1885), с. 217–240 (читано, 1884 г., 11 декабря)",
+   "url": "https://archive.org/details/archaeologiaopt149sociuoft",
+   "type": "Статья в трудах Общества антиквариев: история великих «O»-антифонов, их число по церквам, календарные заметки, акростих",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "RIGHTS_UNKNOWN",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "RIGHTS_HOLD"
+   ],
+   "supports": [
+    "с. 223, прим. a — первое найденное печатное обсуждение акростиха: «If the first letter after each O, of the Gregorian O's, is read in the inverse order, that is upwards, the words Ero cras are formed», с напечатанной колонкой букв S-A-R-C-O-R-E → «Ero Cras»",
+    "Там же: акростих «gives not a little colouring to the words “cras” and “crastina”, which occur eighteen times in the Breviary Services for the Vigil of Christmas»",
+    "с. 220–221 — число «O» по церквам: семь (Рим, Лион, Тулон, Прага; бенедиктинцы, картузианцы, цистерцианцы, норбертинцы, францисканцы, доминиканцы, кармелиты), восемь (Анжер, Лангр, Суассон, Труа, Безансон, Байё, Реймс, Орлеан, Руан, Париж, Санта-Джустина в Падуе), девять (Сиена, Кутанс, Отён, Вьен, Тур, Фрежюс, Лизьё, Ле-Ман, Амьен, Аррас, Авранш, Санс, Осер), двенадцать (Чивидале, Аквилея, Бамберг, Фрайзинг, Аугсбург, Льеж, Констанц, Регенсбург, Зальцбург)",
+    "с. 221 — датировка: «very certain that they date from before the year 804 A.D., as one of them, O Clavis David, is mentioned in the life of Alcuin»; атрибуция Григорию — по Одерику Сиенскому (1213): «has tantum septem posuit Gregorius in antiphonario»",
+    "с. 224 — восьмой антифон «O Virgo Virginum» из Мецкого антифонария у Амалария (до 820); Пием V исключён, в 1725 возвращён как антифон праздника Expectatio",
+    "с. 221 — замечание о современной ему практике: восемь «O», «in an English form», с 1852 г. попадают в английские гимнники",
+    "с. 222, прим. a — ссылка на староанглийский метрический перевод восьми великих «O» Сарумского бревиария в приложении (E)",
+    "с. 226–229 — инвентарь восемнадцати великих «O»: кроме семи и «O Virgo Virginum» — O Gabriel, O Rex Pacifice, O Jerusalem, O Mundi Domina, O Thoma Didyme (XIII в.), O Summe Artifex (Льеж, «двенадцатый», 23 декабря), O Beata Infantia (Бек, Лир, Клюни, Корби, Кентербери при Ланфранке) и пять французских с 1680 г. (O Sancte Sanctorum, O Pastor Israel, O Bone Pastor qui requiris, O Bone Pastor visita, O Domine fac mirabilia)",
+    "с. 231–232 — рубрики о том, кто запевал: Солсбери («Excellentior persona … incipiat Antiphonam», далее «gradatim per singulas personas descendendo»), Флёри по Мартену (аббат, приор, огородник, келарь, казначей, препозит, библиотекарь, magister operis), Руан по Поммере 1686 (канцлер … архиепископ), Анжер по церемониалу 1731 (maître-école … епископ с «O Bone Pastor»)",
+    "с. 233–234 — «питансы великих O»: статут собора Св. Павла «De faciendo O», сарумский статут 1224 г., «Rites of Durham» («a sollemne banquett of figs and reysinges, aile and caikes»), Бери-Сент-Эдмундс (девять питансовых дней, «facere suum O»), Флёри, Париж (колокол при «O» у Magnificat)"
+   ],
+   "limits": "Читался OCR-слой (скан Internet Archive, UofT). Прочитаны с. 217–234; приложения с текстами и метрическими переводами (в том числе староанглийский перевод восьми великих «O») не читались. Числа и перечни церквей даны так, как их печатает Грин: это его сводка по бревиариям и уставам, а не наши собственные подсчёты. RIGHTS_HOLD на перепечатку изображения сохраняется."
   }
  ]
 }

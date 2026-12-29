@@ -1833,7 +1833,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 ## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
 
-Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 28 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
+Полные поля (`supports`, `limits`, `type`, URL) — в `data/source-registry-v1.json`; ниже компактный вид, чтобы записи невидимыми не остались. Все 36 записей несут `PUBLICATION_HOLD` — исследование закрывает вопрос, но не разрешает публикацию.
 
 | SRC | Что это | Класс | Доступ | Локатор | Права |
 |---|---|---|---|---|---|
@@ -1863,6 +1863,14 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 | SRC-HYMH004-STILLENACHT-GREIS-2017 | Stille Nacht Gesellschaft, «Erster Stille-Nacht-Textdruck in Steyr vor 1832 bewiesen» (23.08.2017): листок Greis — до 1832, шесть строф | A3 | полностью (страница) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-AM-1861 | *Hymns Ancient and Modern* 1861, Monk — экземпляр Бейкера (`modeance00chur`): гимны 42 «O come, all ye faithful» (4 строфы, тройной рефрен) и 43 «Hark! the herald-angels sing» (3 строфы + рефрен, два напева); в нотном экземпляре `hymnsancientmode00unse` напев подписан «Proper Tune — W. H. Monk … 42» | A1 | частично | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-WESLEY-1739 | Уэсли, *Hymns and Sacred Poems* (Strahan, 1739), «Hymn for Christmas-Day», лист 219 скана ECCO/BIM (`bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1739_1`): зачин «HARK how all the Welkin rings», вторая строфа кончается «Universal Nature say / CHRIST, the Lord, is born to Day!» — строки «With th' angelic host proclaim» в 1739 г. **нет** | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1764 | Уайтфилд, *A Collection of Hymns for Social Worship* (1764), `…_whitefield-george_1764`: гимн — **HYMN XXXI. The ſame** на листе 33 («ARK! the Herald-Angels ſing»), там же «Nature riſe and worſhip him», на листе 34 — «Mild he lays his Glory by»; слова «welkin» и оборота «angelic host» в томе нет вовсе; карта страниц пуста (confidence 0) ⇒ локатор — лист, печатная страница не установлена | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1758 | *A Collection of Hymns for Social Worship* (1758), `…_whitefield-george_1758`: гимн на листе 35, «ARK! the Herald Angels …»; OCR этого скана самый шумный в семействе; «welkin» — 0 совпадений | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1761 | то же (1761), `…_whitefield-george_1761`: лист 33 — «The ſame. … the Herald-Angels …», лист 34 — «Mild he lays his Glory by»; «welkin» — 0 | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1775 | то же (1775), `…_whitefield-george_1775`: лист 35 — «HYMN XXXI. The Same. … Glory to the new-born King» и «Nature riſe and worſhip him»; лист 36 — «Mild he lays his Glory by»; «welkin» — 0 | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1785 | то же (1785, посмертное), `…_whitefield-george_1785`: лист 35 — «HYMN XXXI. The Same. … Peace on Earth, and Mercy mild, / God and Sinners reconciled» и «Nature riſe and worſhip him, / Who was born at Bethlehem»; лист 36 — «Mild he lays his Glory by»; «welkin» — 0 | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1795 | то же (1795, посмертное), `…_whitefield-george_1795`: лист 41 — «HYMN XXXI. The Same. … Peace on earth, and mercy mild», лист 42 — «Mild he lays his glory by…»; «welkin» — 0 | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1800 | то же (1800, посмертное), `…_whitefield-george_1800`: лист 47 — **заголовок иной: «XXXI. Names of the holy Child»** при тех же словах «… Glory to the new-born King…», лист 48 — «Mild he lays his glory by»; «welkin» — 0; OCR шумный («HARK» → «FAKE !») | A1 | частично (OCR) | точный (лист) | PUBLICATION_ELIGIBLE |
+| SRC-HYMH004-WHITEFIELD-1753B | Уайтфилд, *A Collection of Hymns for Social Worship* (Strahan, 1753) — **вторая копия** того же издания (`bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1753`, 157 изображений, машинный указатель страниц, confidence 39): гимн начинается на листе 35 («ARK \| the Herald Angels ſing»), строфа 7 «Fix in us thy heav'nly Home» — на листе 36 ⇒ с. 24–25; соседи по оглавлению — с. 23 и 25 | A1 | частично (OCR) | точный | PUBLICATION_ELIGIBLE |
 | SRC-HYMH004-BEATTIE-CAROLS | каталог Бити, item 01 (Уайтфилд 1753) | C | частично | грубый | RIGHTS_UNKNOWN |
 | SRC-HYMH004-SALZBURGERLAND-VERBREITUNG | SalzburgerLand, «Verbreitung» — только ссылка | C | ссылка | нет | RIGHTS_UNKNOWN |
 
@@ -3252,3 +3260,165 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - HOLDs: RIGHTS_HOLD
 - Supports: С. 395, «Ein andres Adventlied. Veni, veni, Emmanuel» (в указателе — с. 395): «komm, o komm, Emmanuel! Erlös aus Banden Israel…»; Припев в немецком переводе: «Frohlock, es wird Emmanuel / Für dich geboren, Israel!» — будущее время («wird geboren») за 10 лет до Мора и за 12 лет до семистрофного латинского текста 1878 г.; Сборник печатает гимн без указания источника — то есть в 1868 г. немецкому читателю он уже дан как «старое» песнопение, но без адреса
 - Limits / caveats: Немецкий перевод, а не латинский текст: для истории припева это свидетельство рецепции, а не редакции. Источник, по которому сделан перевод, в книге не назван.
+
+## PHOS-009: Берджерт 1921 прочитан напрямую (2026-12-28)
+
+- `SRC-PHOS-VE-BURGERT-1921` — **страница открыта**: интернет-архив `dependenceofpart00burg` (Catholic University of America, 1921), OCR, с. 49–51 и 62–65. `ARCHIVE_HOLD` снят, `CATALOG_ONLY` → `PARTIAL_OBJECT`; остаётся `RIGHTS_HOLD` (перепечатка изображений не проверена).
+- Что даёт чтение: с. 63 описывает акростих *Ero cras* как установленный факт и ссылается на Эверарда Грина (*Archaeologia* xlix, 223 прим.) и Турстона (*The Month*, cvi, 625). Фраза «no ecclesiastical writer of that age is known to have pointed out the acrostic» идёт **после** и говорит о молчании средневековых свидетелей, а не об отсутствии акростиха.
+- Что осталось: сами Грин (1885/86) и Турстон не открыты; поиск по интернет-архиву пуст (полнотекстовый индекс старых журналов «ero cras» не содержит), HathiTrust из песочницы недоступен → `LOCATOR_HOLD` без изменений.
+
+## PHOS-009: страница Даниэля перечитана и сверена (2026-12-28)
+
+- `SRC-PHOS-VE-DANIEL-1844-APPENDIX` — **с. 386** (колонцифра в OCR читается «886»), Appendix III: пять строф, припев «Nascetur pro te, Israel». `EXACT_LOCATOR_VERIFIED` теперь стоит на реальной странице.
+- **Исправление прежнего чтения:** «Iesse virga» было ошибкой распознавания («lesse vir^la»); Даниэль печатает **virgula**, как и ходовой текст. Остаются два расхождения: «Educ, **et** antro barathri» и «Regna reclude **coelica**».
+- **Сноски к номеру III нет.** Для номеров XIII–XX Даниэль называет источник после текста («Ex libro saepius commemorato…», «Cf. Levis Anecdota Sacra…»), у III — не называет, поэтому перепечатка Псалтериолума 1710 г. остаётся вероятностью.
+
+
+---
+
+## HF-001: Верификация @hymnsforgod — источники
+
+## SRC-HF-POSTS-VCM — Тексты постов @hymnsforgod (VCM, cycle-2027-01-christmas)
+
+- URL: https://github.com/FedorMilovanov/video-channel-manager/blob/main/content/telegram/hymnsforgod/cycle-2027-01-christmas/
+- Source role/type: Six Telegram posts + Veni Emmanuel article for Christmas 2027 cycle
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Full text of 6 Christmas carol posts for @hymnsforgod; Veni Emmanuel article with biblical references
+- Limits / caveats: Cloned from video-channel-manager repo; original posts not independently verified
+
+## SRC-HF-RULES-17 — RULES.md §17 «Вероучение канала»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/projects/lord-god-strength/RULES.md
+- Source role/type: Theological framework statement for @hymnsforgod channel
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Protestant, Baptist, Reformed theological framework; Revised dispensationalism
+- Limits / caveats: Internal project document; not peer-reviewed theology
+
+## SRC-HF-PHOS-003 — Досье PHOS-003 «Gloria in excelsis Deo»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/HYMNS_RESEARCH/RESEARCH/DOSSIER_PHOS-003_GLORIA.md
+- Source role/type: Research dossier on Gloria in excelsis Deo
+- Evidence class: A2
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Liturgical edition of Luke 2:14; εὐδοκίας vs εὐδοκία textual variant
+- Limits / caveats: PHOS-003 conclusions; cross-check with primary sources
+
+## SRC-HF-SING-001 — SING-001 «Почему мы поём»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-001_WHY_DO_WE_SING.md
+- Source role/type: Research dossier on biblical commands to sing
+- Evidence class: A2
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Eph 5:19, Col 3:16 commands to sing; Three Greek words: ψαλμός, ὕμνος, ᾠδή
+- Limits / caveats: SING-001 conclusions; cross-check with primary biblical text
+
+## SRC-HF-SING-002 — SING-002 «Песнь новая»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-002_NEW_SONG.md
+- Source role/type: Research dossier on 'new song' in Psalms
+- Evidence class: A2
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: ᾆσμα καινόν appears 5x in Psalter; Ps 98 (MT) = 97 (LXX) numbering
+- Limits / caveats: SING-002 conclusions; cross-check with primary biblical text
+
+## SRC-HF-SING-003 — SING-003 «Псалом в собрании»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-003_PSALM_IN_THE_ASSEMBLY.md
+- Source role/type: Research dossier on singing in assembly
+- Evidence class: A2
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: 1 Cor 14 instructions for assembly singing; Heb 2:12 — Christ singing
+- Limits / caveats: SING-003 conclusions; cross-check with primary biblical text
+
+## SRC-HF-SING-007 — SING-007 «Пение вне собрания»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-007_SINGING_OUTSIDE_THE_ASSEMBLY.md
+- Source role/type: Research dossier on singing outside assembly
+- Evidence class: A2
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: James 5:13 — the only command to sing
+- Limits / caveats: SING-007 conclusions; cross-check with primary biblical text
+
+## SRC-HF-SING-008 — SING-008 «Пение, которое Бог не принимает»
+
+- URL: https://github.com/FedorMilovanov/Research/blob/main/SUNO_HYMNS/SING/SING-008_SINGING_GOD_DOES_NOT_ACCEPT.md
+- Source role/type: Research dossier on rejected singing
+- Evidence class: A2
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Amos 5:23, Isa 1:13 — God rejects singing with wickedness
+- Limits / caveats: SING-008 conclusions; cross-check with primary biblical text
+
+## SRC-HF-SBLGNT — SBLGNT — Greek New Testament (Luke 2:13–14)
+
+- URL: https://github.com/sblgnt/sblgnt
+- Source role/type: Critical edition of Greek New Testament text
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: Luke 2:13: αἰνοῦντες (praising, not singing); Luke 2:14: εὐδοκίας (genitive, critical text)
+- Limits / caveats: Only Luke 2:13-14 read; full NT not inspected
+
+## PHOS-009: пролегомены Даниэля (т. I, 1841) — Псалтериолума в его источниках нет (2026-12-28)
+
+- Новый источник `SRC-PHOS-VE-DANIEL-1841-PROLEGOMENA` (интернет-архив `thesaurushymnol00vormgoog`, с. VII–XXIV): перечень рукописей, печатных миссалов и «subsidia litteraria» (номера I–XVII, последний — Kehrein 1840).
+- Сам Даниэль в предисловии к т. II отсылает за списком книг именно туда: «Reliqui libri qui mihi ad manum erant, uno excepto, commemorati sunt in Prolegomenis Tomo primo praemissis».
+- `Psalteriolum cantionum catholicarum` в перечне отсутствует; последний поздний сборник — Walraff, «Cantus hymnorum sacrorum» (Кёльн, 1806), названный полезным для гимнов «post Lutheri aetatem».
+- Следствие: перепечатка Псалтериолума Даниэлем не документирована. `RIGHTS_HOLD` (перепечатка скана) остаётся, `LOCATOR_HOLD` по с. XXIV — на сверку печатного разворота.
+
+## PHOS-009: *Mediaeval Hymns and Sequences* (1851) — прочитано введение и «Notice» (2026-12-28)
+
+- `SRC-PHOS-VE-NEALE-1851`: `supports` дополнены тремя местами — заявление «entirely from the mediaeval period», благодарность Тренчу в «Notice», звёздочка «не появлялось в английском переводе ранее» в оглавлении.
+- Установлено: **Даниэль у Неэла не назван**; латинский источник перевода не указан.
+
+## PHOS-009: Грин (Archaeologia 49, 1885) прочитан — первоисточник акростиха (2026-12-28)
+
+- Новый источник `SRC-PHOS-VE-GREEN-1885`: Everard Green, «On the words “O Sapientia” in the Kalendar», *Archaeologia* 49 (1885), с. 217–240; читано по OCR скана `archaeologiaopt149sociuoft`, с. 217–225.
+- с. 223, прим. a — **печатный первоисточник акростиха**: колонка S-A-R-C-O-R-E и вывод «Ero cras», со ссылкой на «cras/crastina» (18 раз в службах сочельника). На это место ссылается Берджерт 1921.
+- с. 220–221 — число «O» по бревиариям (7 / 8 / 9 / 12) с перечнями церквей; восьмой антифон «O Virgo Virginum» из Мецкого антифонария у Амалария (до 820), исключён Пием V, возвращён в 1725.
+- с. 221 — датировка: «before the year 804» (O Clavis David в житии Алкуина) и атрибуция Григорию по Одерику Сиенскому (1213).
+- `RIGHTS_HOLD` на перепечатку изображения сохраняется; прочитано с. 217–225, приложения статьи не читались.
+
+## PHOS-009: Грин, продолжение — восемнадцать антифонов, кто запевал, «O»-питансы (2026-12-28)
+
+- Тот же `SRC-PHOS-VE-GREEN-1885`, дочитан до с. 234.
+- с. 226–229 — инвентарь: кроме семи и «O Virgo Virginum» — O Gabriel, O Rex Pacifice, O Jerusalem, O Mundi Domina, O Thoma Didyme, O Summe Artifex (Льеж, «двенадцатый»), O Beata Infantia (Бек, Клюни, Корби, Кентербери при Ланфранке) и пять французских с 1680 г. Всего восемнадцать текстов, то есть «великие антифоны» — род, а не одна серия.
+- с. 231–232 — рубрики о запевающем: Солсбери («gradatim per singulas personas descendendo»), Флёри (аббат → огородник → библиотекарь), Руан 1686, Анжер 1731.
+- с. 233–234 — «De faciendo O» (собор Св. Павла), сарумский статут 1224 г., «Rites of Durham», Бери-Сент-Эдмундс, Флёри, парижский колокол.
+

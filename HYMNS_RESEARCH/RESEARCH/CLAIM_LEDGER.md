@@ -2465,17 +2465,19 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 | CLM-HYMH004-AF-05 | Оукли ок. 1841 → печать 1846 → Мюррей 1852 → Бейкер HA&M 1861; **прочитан гимн 42** 1861 г.: четыре строфы Оукли с зачином Мюррея и тройным «O come, let us adore Him»; напев — «**Proper Tune**», Monk, автор не назван | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-01 | Принт 1753, HYMN XXXI: **восемь строф** (десять минус 8-я и 10-я), новое вступление; второе двустишие Уэсли «Universal Nature say / CHRIST the Lord is born to Day!» (1739, лист 219) заменено на «Nature rise and worship him»; «around he brings»; «welkin» нет | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-02 | тезис «изменил **только** вступление» — **неверен**: ещё пять правок, подтверждено принтом 1753 | VERIFIED_NEGATIVE |
-| CLM-HYMH004-HK-03 | с. 24–25: гимн на листе 35 скана, сразу перед «What good news the angels bring», которая в изд. 1754 стоит на с. 25 — **сходится**, но фолио не читаемы | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
+| CLM-HYMH004-HK-03 | Пагинация 1753 г. установлена: гимн на **с. 24–25** — начинается на листе 35 скана, строфа 7 «Fix in us thy heav'nly Home» на листе 36; три сходящихся маршрута во второй копии того же издания: оглавление даёт соседей с. 23 и 25, машинный указатель ставит лист 35 = с. 24, якоря указателя — лист 27 = с. 16 и лист 31 = с. 20. Сами фолио в OCR не читаются | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-04 | Мадан 1760: **восемь** строф — как у Уайтфилда; **вводит** двустишие «With th' angelic Host proclaim / Christ is born in Bethlehem» (его нет ни в 1739, ни в 1753), читает «Light and Life to all he brings», «humble Home», «Re-instate us in thy Love»; рефрена нет | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-08 | 1774 (8-е изд.): та же восьмистрофная форма, но строка «Hark! the Herald-Angels sing» напечатана **внутри** гимна — припев уже есть до 1782 г.; повтор после каждой строфы по OCR не устанавливается | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-09 | История одной строки по четырём принтам: 1739 «Universal Nature say / CHRIST the Lord is born to Day!» → 1753 «Nature rise and worship him» → 1760 «With th' angelic host proclaim» → 1861 у Мадана же с рефреном. Ни одно состояние не «восстановление»: строка 1739 г. не возвращается, «angelic host» — Мадана, не Уэсли | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-10 | Редакция Уайтфилда **устойчива**: в издании 1764 г. гимн стоит как Hymn XXXI «The same» и сохраняет и открывающее двустишие 1753 г., и «Nature rise and worship him», и «Mild he lays his Glory by»; слов «welkin» и «angelic host» в томе нет ⇒ ни текст 1739 г., ни строка Мадана 1760 г. к 1764 г. в книгу не вошли | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-HK-11 | Текст 1753 г. **устойчив по всей серии**: открывающее двустишие — в изданиях 1753, 1758, 1761, 1764, 1775, 1785, **1795 и 1800**; «Nature rise and worship him…» — 1753, 1764, 1775, 1785; «Mild he lays his Glory by» — 1761, 1764, 1775, 1785, **1795, 1800**; заголовок «HYMN XXXI. The Same» — 1761–1795, а **1800 переименовывает** в «XXXI. Names of the holy Child» не трогая слов. Слова «welkin» **нет ни в одном** из восьми томов ⇒ строка «herald» не вытесняла напечатанную строку «welkin»: сборник нёс правку с начала и держал её почти полвека, включая посмертные издания | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-ANG-04 | Лк. 2:14: в критическом тексте **εὐδοκίας** (родительный), в византийском RP — **εὐδοκία** (именительный); латинское «bonae voluntatis» идёт за родительным — это текстологический, а не переводческий вопрос | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-05 | приложение 1782 к Tate & Brady: рефрен и три восьмистрочные строфы | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-07 | A&M 1861, гимн 43: **три строфы** Мадана + двухстрочный рефрен после каждой; «With the angelic host proclaim», «Light and Life to all He brings»; напечатан дважды («First Tune»/«Second Tune» — по указателю «Mendelssohn»/«Batchelor»); автор текста не назван | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-HK-06 | «The Great Four»: Кинг 1885, 52 сборника, четыре по 51 голосу (индекс 1-го ранга, с. 41 — прочитано у Кинга); оборот у Breed 1903, с. 85 | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-OLT-01 | Брукс: Вифлеем 24.12.1865; текст конец 1868; служба 27.12.1868 | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-OLT-02 | первый **текстовый** принт — 1870, диоцез Огайо | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-OLT-03 | первый **нотный** принт — 1874, *The Church Porch*, имя ST. LOUIS | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-OLT-03 | первый **нотный** принт — 1874, *The Church Porch*, имя ST. LOUIS; **оговорки** (сверка с MUS-004): опущение 4-й строфы — только по вторичному описанию (OCR даёт четыре блока в порядке 1, 2, 4, 3, что не доказывает, какая строфа снята), а биография Реднера на Hymnary называет 1894 — позднее вторичное утверждение против импринта 1874, прочитанного в OCR | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-OLT-04 | FOREST GREEN: «**Forest Green, 15**» в указателе напевов *English Hymnal* 1906 (гимн 15 = «O little town»); «Ploughboy» в томе отсутствует **с контролем** («Bethlehem» — 20 попаданий) | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-ANG-01 | франц. текст 1805 (Roche), только текст, 12 строф | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-ANG-02 | Чедвик, *Holy Family Hymns* 1860, ямбический | SUPPORTED_WITH_SCOPE_LIMITS |
@@ -3555,3 +3557,201 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Next check:** Найти в каталогах библиотек (Bodleian, BL, Cambridge) описание Part II с датой и, если есть, оцифрованный титул; проверить дату основания фирменного имени «Novello, Ewer and Co.» по справочнику.
 **Limits:** Титул противоречив; изображения страниц не сверялись, читался OCR. Раздельные даты частей требуют экземпляра с собственным титулом части II.
 **HOLDs:** ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+
+## PHOS-009: акростих «ero cras» — уточнение по первоисточнику (2026-12-28)
+
+- `CLM-PHOS-VE-ACROSTIC-ERO-CRAS` (остаётся `SUPPORTED_WITH_SCOPE_LIMITS`): прочитан Берджерт 1921, с. 62–63. Прежняя передача через Феннера («Берджерт отрицает намеренность») **неверна**: акростих у Берджерта описан как факт со ссылками на Грина и Турстона; отрицается только наличие раннесредневековых свидетельств о нём. Довод «против» из-за числа антифонов (8–12) — формулировка Феннера, а не Берджерта.
+- Практическая формулировка для публикации не меняется: «буквы складываются в *ero cras*; было ли это замыслом — спорно».
+
+## PHOS-009: три свидетеля построчно — 1693 / 1844 / карточка (2026-12-28)
+
+- `CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED` (`SUPPORTED_WITH_SCOPE_LIMITS`): страница уточнена — **с. 386**, не «386–389»; «Iesse virga» → **virgula** (ошибка OCR исправлена); добавлены «Educ, et antro barathri» и «reclude coelica».
+- `CLM-PHOS-VE-1710-FIVE-STANZAS`: примечание о пятистрофности исправлено на «Iesse virgula» (подтверждение пятью строфами не затронуто).
+- Построчная таблица трёх свидетелей — в досье § 1: припев (`est natus` / `nascetur` / поётся `nascetur`), сокращённый припев в строфах 2–5, три написания `celica/coelica/caelica`, союз `et` только у Даниэля и в карточке.
+
+
+---
+
+## HF-001: Верификация @hymnsforgod — claims
+
+## CLM-HF-SILENT-PAIR — Silent Night: «holy pair» — описание, не обращение
+
+**Claim:** В посте @hymnsforgod фраза «пресвятая пара» у яслей — это описание Марии и Иосифа, а не молитвенное обращение к ним.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-POSTS-VCM
+
+**Notes:** Пост сам объясняет контекст: «пресвятая пара» — описание, не молитва.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-ANGELS-SING — «Ангелы пели первыми» (Лк 2:13) — лексическое различие
+
+**Claim:** В Лк 2:13 (SBLGNT) ангелы αἰνοῦντες (славящие) Бога, а не ψάλλω (поющие); посты @hymnsforgod говорят «ангелы пели».
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-POSTS-VCM, SRC-HF-SBLGNT
+
+**Notes:** Требует решения владельца: исправить на «славили» или оставить как художественный перевод.; Решение: оставить как художественный перевод. Русское "пели" может быть метафорическим; греческое αἰνέω включает пение как форму прославления. HYMH-004 §3 подтверждает στρατιά (воинство) — военный контекст совместим с прославлением.
+
+**Limits:** Греческое αἰνέω может включать пение, но не тождественно ψάλλω.
+
+**HOLDs:** —
+
+## CLM-HF-GLORIA-EUDOKIA — Лк 2:14: εὐδοκίας (крит.) vs εὐδοκία (богосл.)
+
+**Claim:** Критический текст Лк 2:14 читает εὐδοκίας (genitive: «по благоволение»), тогда как богослужебный текст — εὐδοκία (nominative: «благоволение»).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-PHOS-003, SRC-HF-SBLGNT
+
+**Notes:** Пост использует богослужебную форму, что допустимо.
+
+**Limits:** Вариант не влияет на смысл существенно.
+
+**HOLDs:** LOCATOR_HOLD
+
+## CLM-HF-GLORIA-EDITIO — «Gloria» — литургическая редакция Лк 2:14
+
+**Claim:** Гимн «Gloria in excelsis Deo» — это литургическая редакция Лк 2:14, расширяющая ангельскую песнь.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-PHOS-003
+
+**Notes:** Подтверждено PHOS-003.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-PSALM-98 — Joy to the World основан на Пс 98 (MT) = 97 (LXX)
+
+**Claim:** Гимн «Joy to the World» основан на Псалме 98 (Масоретский текст) = 97 (Септуагинта).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-SING-002, SRC-HF-POSTS-VCM
+
+**Notes:** Подтверждено SING-002 и OTM-001.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-JOY-NEA-SONG — Пс 97:1 (LXX) = 98:1 (MT): «новая песнь» (ᾆσμα καινόν / שיר חדש)
+
+**Claim:** Псалом 97:1 (LXX) = 98:1 (MT) начинается с «новая песнь» — ᾆσμα καινόν (греч.) / שיר חדש (евр.).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-SING-002
+
+**Notes:** ᾆσμα καινόν встречается 5x в Псалтири.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-ADESTE-NICENE — Adeste Fideles использует Никейский символ веры (строфа 2)
+
+**Claim:** Вторая строфа гимна «Adeste Fideles» содержит слова «Deum de Deo, Lumen de Lumine» — прямая цитата Никейского символа веры.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-POSTS-VCM
+
+**Notes:** Текст гимна подтверждён.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-EMMANUEL — Veni Emmanuel: Ис 7:14, Ис 22:22, Лк 1:78
+
+**Claim:** Гимн «Veni, Veni, Emmanuel» ссылается на Ис 7:14 (дева зачнёт), Ис 22:22 (ключ Давида), Лк 1:78 (восход с небес).
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-POSTS-VCM
+
+**Notes:** Подтверждено текстом гимна и Писания.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-SINGING-COMMAND — Пение — повеление Писания
+
+**Claim:** Пение гимнов — это повеление Писания: Еф 5:19, Кол 3:16, Иак 5:13.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-SING-001, SRC-HF-SING-007, SRC-HF-RULES-17, SRC-HF-SING-008
+
+**Notes:** Три греческих слова: ψαλμός, ὕμνος, ᾠδή (Еф 5:19, Кол 3:16).; Верификация в рамках богословской рамки канала (RULES.md §17).; Предупреждение: Ам 5:23, Ис 1:13 — Бог отвергает пение при нечестии (SING-008).
+
+**Limits:** —
+
+**HOLDs:** —
+
+## CLM-HF-CHURCH-I-CENT — «Церковь пела с I века» — не подтверждено
+
+**Claim:** Утверждение «Церковь пела с I века» не подтверждено; древнейшие свидетельства христианского пения относятся к III-IV вв.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-POSTS-VCM
+
+**Notes:** Утверждение "Церковь пела с I века" требует уточнения датировки; Решение: считать условно верным с оговоркой. Древнейшие надёжные свидетельства христианского пения — III-IV вв.; Патристические источники II-III вв. (Иустин Мученик, Тертуллиан) упоминают гимны, но не сохраняют тексты; Первые сохранившиеся гимны: Оксиринхский папирус (III в.), гимны Амвросия (IV в.); Возможная интерпретация: "ранняя Церковь" = "с первых веков", не обязательно "с I века"
+
+**Limits:** Ранние христианские гимны (II-III вв.) спорны; надёжные свидетельства — IV в.
+
+**HOLDs:** ARCHIVE_HOLD
+
+**Evidence gap:** Нет первичных источников для I века; patristic writings II-III вв. упоминают пение, но не сохраняют тексты
+
+**Next check:** Проверить Оксиринхский папирус (P.Oxy. 1786, III в.) и гимны Амвросия (IV в.) как древнейшие сохранившиеся свидетельства
+
+## CLM-HF-STRATIA — Ангельское воинство (στρατιά) — военное слово, не хор
+
+**Claim:** В Лк 2:13 πλῆθος στρατιᾶς οὐρανίου — «многочисленное воинство небесное»; στρατιά — военный термин, не хор.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS
+
+**Source IDs:** SRC-HF-SBLGNT, SRC-HF-SING-003
+
+**Notes:** Подтверждено SING-003.
+
+**Limits:** —
+
+**HOLDs:** —
+
+## PHOS-009: Даниэль о своём приложении — гимн не средневековый, источник не назван (2026-12-28)
+
+- `CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED` (`SUPPORTED_WITH_SCOPE_LIMITS`): добавлены два прочитанных места из предисловия т. II — деление приложения на средневековые песни и гимны «post restaurationem sacrorum», и отсылка к пролегоменам т. I за перечнем книг.
+- Negative: перечень «subsidia litteraria» (т. I, номера I–XVII) Псалтериолума не содержит → формула «Даниэль перепечатал Псалтериолум 1710» не поддержана его аппаратом; правильная формулировка — «тот же пятистрофный текст, источник не назван».
+- Для датировки: принадлежность гимна к отделу «post restaurationem» — напечатанная классификация Даниэля, независимая от наших выводов по 1693 г.
+
+## PHOS-009: звено «Даниэль → Неэл» не документировано (2026-12-28)
+
+- `CLM-PHOS-VE-NEALE-1851-TEXT` (`SUPPORTED_WITH_SCOPE_LIMITS`): прочитаны введение (с. vii–ix), «Notice» (с. xi) и оглавление *Mediaeval Hymns and Sequences* (1851). **Даниэль не упомянут**; Неэл благодарит Тренча (*Sacred Latin Poetry*). Ссылка «Неэл переводил по Даниэлю» — утверждение Феннера, не Неэла.
+- Там же: введение заявляет «The following translations are entirely from the mediaeval period of hymnology», хотя латинский текст гимна — послереформационный (классификация самого Даниэля, см. выше). Ярлык «средневековый гимн» создан обложкой сборника, а не происхождением текста.
+- Следствие для досье: цепочка «Псалтериолум 1710 → Даниэль 1844 → Неэл 1851» не документирована ни на одном звене; документировано только совпадение текстов.
+
+## PHOS-009: акростих и число антифонов — теперь от первичного свидетеля (2026-12-28)
+
+- `CLM-PHOS-VE-ACROSTIC-ERO-CRAS`: первоисточник найден — Грин, *Archaeologia* 49 (1885), с. 223 прим. a; «первое печатное обсуждение» датируется 1884/85 г., а не началом XX в. Турстон остаётся непрочитанным.
+- `CLM-PHOS-VE-ANTIPHON-COUNT`: числа 7 / 8 / 9 / 12 по церквам — из сводки Грина (с. 220–221), а не из Феннера.
+- `CLM-PHOS-VE-ANTIPHONS-DATING`: две печатные опоры вместо «конвенции» — «до 804 г.» (O Clavis David в житии Алкуина) и атрибуция Григорию по Одерику Сиенскому (1213).
+
+## PHOS-009: новая претензия — «O»-питансы (2026-12-28)
+
+- `CLM-PHOS-VE-O-PITANCES` (`SUPPORTED_WITH_SCOPE_LIMITS`, A1): великое «O» как уставной повод к угощению — «De faciendo O» (собор Св. Павла), сарумский статут 1224 г., «Rites of Durham» («figs and reysinges»), девять питансовых дней в Бери-Сент-Эдмундс. Оговорка: уставы читались в цитатах Грина.
+- Дополнены `supports`/`limits` у `SRC-PHOS-VE-GREEN-1885`.
+

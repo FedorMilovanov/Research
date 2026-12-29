@@ -1,6 +1,6 @@
 # OPEN_HOLDS — открытые HOLD-ы реестров SUNO_HYMNS
 
-Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-12-28. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
+Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-12-29. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
 
 Смысл сводки: HOLD — это обещание, которое ещё не исполнено. Список ниже — перечень того, что в текстах рубрики **нельзя** выдавать за проверенное.
 
@@ -15,10 +15,10 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 63 | 82 |
+| `ARCHIVE_HOLD` | 62 | 83 |
 | `LOCATOR_HOLD` | 78 | 64 |
 | `EVIDENCE_HOLD` | 27 | 49 |
-| `RIGHTS_HOLD` | 233 | 86 |
+| `RIGHTS_HOLD` | 244 | 86 |
 
 `RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
 
@@ -112,8 +112,6 @@
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-BERRY-1966` — Mother Thomas More (Mary Berry), «O come, O come, Emmanuel», The Musical Times 107/1483 (сентябрь 1966), с. 772  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
-- `SRC-PHOS-VE-BURGERT-1921` — Edward Burgert, The Dependence of Part I of Cynewulf's Christ upon the Antiphonary (Washington, D.C.: Catholic University of America, 1921), с. 51, 62–63  
-  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-CAECILIA-1874-MDZ` — MDZ / BSB `bsb11179857` — *Cäcilia. Organ für katholische Kirchenmusik*, 13.1874 (Trier: Grach), 122 скана  
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-COFFIN-1916` — Henry Sloane Coffin, Ambrose White Vernon (eds.), Hymns of the Kingdom of God, revised (New York: A. S. Barnes Company, 1916), № 37  
@@ -190,6 +188,8 @@
 - `CLM-CRIT-004-SILENT-HOCHHEILIG` — Silent Night: «пресвятая пара» как перевод «hochheilige Paar»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-CRIT-004-WESLEY-1739-EDITIONS` — Wesley 1739: какой экземпляр я читал и на какой странице  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-HF-CHURCH-I-CENT` — «Церковь пела с I века» — не подтверждено  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-MUS-ADESTE-AUTHORSHIP` — Adeste Fideles — attribution is not proof  
   статус: `EVIDENCE_HOLD`
@@ -509,9 +509,9 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-DUTCH-004-TEXT` — DUTCH-004 source text and title  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
-- `CLM-HYMH004-AF-02` — Adeste fideles: what "Cantus Diversi 1751" is  
+- `CLM-HF-GLORIA-EUDOKIA` — Лк 2:14: εὐδοκίας (крит.) vs εὐδοκία (богосл.)  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
-- `CLM-HYMH004-HK-03` — Hark! The Herald Angels Sing: pagination of the 1753 first issue  
+- `CLM-HYMH004-AF-02` — Adeste fideles: what "Cantus Diversi 1751" is  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-SN-02` — Silent Night: Gruber-Autograph VII  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`

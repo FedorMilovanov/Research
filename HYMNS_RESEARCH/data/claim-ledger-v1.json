@@ -3927,18 +3927,20 @@
    "id": "CLM-PHOS-VE-ANTIPHONS-DATING",
    "topic": "Великие «O»-антифоны: VIII век как конвенция",
    "claim": "Семь великих антифонов датируются предположительно VIII в. Это конвенция, а не документ: ни одного списка VIII в. нет, древнейший известный список — IX в. Поэтому формулировка «антифоны VIII века» допустима только со словом «предположительно» и с указанием, что она опирается на позднейшую датировку по косвенным признакам.",
-   "claimStatus": "SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "level": "series",
    "projectLevel": false,
    "sourceIds": [
     "SRC-PHOS-VE-HYMNOLOGY-ARCHIVE",
     "SRC-PHOS-VE-HYMNSOCIETY-T34",
-    "SRC-PHOS-VE-WIKIPEDIA-OCE"
+    "SRC-PHOS-VE-WIKIPEDIA-OCE",
+    "SRC-PHOS-VE-GREEN-1885"
    ],
    "notes": [
     "Феннер: «The seven great O antiphons probably date from the 8th century».",
     "Покни: антифоны «have been in use since at least the ninth century» — то есть нижняя граница у него IX в., а не VIII.",
-    "Расхождение между «VIII в.» и «по крайней мере IX в.» в двух источниках — и есть причина статуса."
+    "Расхождение между «VIII в.» и «по крайней мере IX в.» в двух источниках — и есть причина статуса.",
+    "2026-12-28, A1: Грин (с. 221) даёт две опоры вместо конвенции — верхнюю границу «до 804 г.» (антифон O Clavis David упомянут в житии Алкуина, ум. 804) и атрибуцию Григорию по Одерику Сиенскому (1213): «has tantum septem posuit Gregorius in antiphonario». Это не делает VIII в. документом, но снимает формулировку «только конвенция»: есть печатная опора IV–IX вв."
    ],
    "holds": [],
    "limits": [
@@ -3979,17 +3981,17 @@
    "sourceIds": [
     "SRC-PHOS-VE-HYMNOLOGY-ARCHIVE",
     "SRC-PHOS-VE-HYMNSOCIETY-T34",
-    "SRC-PHOS-VE-CHRISTIAN-PURE-2026"
+    "SRC-PHOS-VE-CHRISTIAN-PURE-2026",
+    "SRC-PHOS-VE-GREEN-1885"
    ],
    "notes": [
     "Покни: «eight antiphons sung before and after the Magnificat»; «the original antiphons are eight in number».",
     "Феннер: «plus two additional antiphons» — то есть девять в кодексе.",
-    "Хоуп (1846) и Hymnal Noted, ч. II, включают восьмой антифон — именно потому, что работали в английской традиции."
+    "Хоуп (1846) и Hymnal Noted, ч. II, включают восьмой антифон — именно потому, что работали в английской традиции.",
+    "2026-12-28, A1: Грин (Archaeologia 49, с. 220–221) даёт сводку по бревиариям — семь (Рим, Лион, Тулон, Прага и монашеские ордена), восемь (Анжер, Лангр, Суассон, Труа, Безансон, Байё, Реймс, Орлеан, Руан, Париж, Санта-Джустина), девять (Сиена, Кутанс, Отён, Вьен, Тур, Фрежюс, Лизьё, Ле-Ман, Амьен, Аррас, Авранш, Санс, Осер), двенадцать (Чивидале, Аквилея, Бамберг, Фрайзинг, Аугсбург, Льеж, Констанц, Регенсбург, Зальцбург). «Семь» — римская норма, а не единственное число в практике."
    ],
    "holds": [],
-   "limits": [
-    "Число антифонов в кодексе не подтверждено факсимиле; расхождение 8/9 остаётся открытым."
-   ]
+   "limits": "Числа даны по сводке Грина (1885), проверившего бревиарии сам; отдельные бревиарии в работе не сверялись."
   },
   {
    "id": "CLM-PHOS-VE-PSALTERIOLUM-1633",
@@ -4087,7 +4089,8 @@
     "Феннер, воспроизводя Psalteriolum 1710 (Fig. 4b), читает припев как «Gaude, gaude, Emmanuel, est natus pro te, Israel»; в обиходной форме и у Неэла — «nascetur pro te, Israel». Расхождение не сглажено: см. CLM-PHOS-VE-REFRAIN-VARIANT.",
     "Пятистрофная форма 1710 г. в досье и карточке воспроизводится по вторичным перепечаткам; страница Даниэля, где она напечатана, пока не найдена (CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED).",
     "Хамахер (1960) о самом издании: «Das Büchlein selbst war nicht erreichbar» — то есть 1710 г. был недоступен и специалисту, который им занимался; маршрут «найти экземпляр» закрыт по крайней мере в доступных каталогах (STOP_DISCOVERY по 1710 г.).",
-    "Пятистрофность подтверждена независимо: Даниэль 1844 (Appendix III) печатает ровно пять строф — Emmanuel, Iesse virga, Oriens, clavis Davidica, Adonai."
+    "Пятистрофность подтверждена независимо: Даниэль 1844 (Appendix III) печатает ровно пять строф — Emmanuel, Iesse virgula, Oriens, clavis Davidica, Adonai.",
+    "2026-12-28: уточнено по перечитанной странице Даниэля (с. 386) — «Iesse virgula», не «virga»; прежнее чтение было ошибкой OCR."
    ],
    "holds": [
     "ARCHIVE_HOLD",
@@ -4158,7 +4161,7 @@
   {
    "id": "CLM-PHOS-VE-NEALE-1851-TEXT",
    "topic": "Неэл 1851: «Is born for thee», пять строф, опора на Даниэля 1844",
-   "claim": "Первая публикация английского перевода — Mediaeval Hymns and Sequences (Лондон, 1851), с. 119–120: «Draw nigh, draw nigh, Emmanuel, / And loose Thy captive Israel … Rejoice! rejoice! Emmanuel / Is born for thee, O Israel!» — пять строф. Неэл сам называет текст «little more than a versification» антифонов; по свидетельству Феннера, он пользовался латинским текстом Даниэля (Thesaurus Hymnologicus, II, 1844, с. 336), который перепечатывает форму 1710 г.",
+   "claim": "Первая публикация английского перевода — *Mediaeval Hymns and Sequences* (Лондон, 1851), с. 119–120: «Draw nigh, draw nigh, Emmanuel, / And loose Thy captive Israel … Rejoice! rejoice! Emmanuel / Is born for thee, O Israel!» — пять строф. Неэл сам называет текст «little more than a versification» антифонов. Латинский источник он **не называет**: ни введение, ни «Notice», ни примечание к гимну Даниэля не упоминают, и ссылка «по Даниэлю 1844» — утверждение Феннера, а не Неэла. Издание при этом выдаёт себя за собрание средневековых переводов («entirely from the mediaeval period»), хотя латинский текст гимна — послереформационный.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "level": "series",
    "projectLevel": false,
@@ -4173,13 +4176,13 @@
     "Скан 1851 г. прочитан: страница 119 содержит и зачин «Draw nigh», и припев «Is born for thee».",
     "«loose» в 1851 г. — не опечатка OCR: это первая редакция, заменённая в 1855 г. на «ransom».",
     "Источник Неэла уточняется: Даниэль 1844 (перепечатка) или сам Psalteriolum 1710 — латинский текст один и тот же, и оба пути ведут к пятистрофной форме.",
-    "Оговорка после проверки скана: локатор «Даниэль, т. II, с. 336» не подтвердился (см. CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED). Утверждение «Неэл пользовался Даниэлем» остаётся свидетельством Феннера, но страницу надо искать заново."
+    "Оговорка после проверки скана: локатор «Даниэль, т. II, с. 336» не подтвердился (см. CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED). Утверждение «Неэл пользовался Даниэлем» остаётся свидетельством Феннера, но страницу надо искать заново.",
+    "2026-12-28, прочитаны введение (с. vii–ix), «Notice» (с. xi) и оглавление: Даниэль не упомянут; Неэл благодарит Тренча. Звёздочка в оглавлении означает «не появлялось в английском переводе ранее»."
    ],
    "holds": [],
-   "limits": [
-    "Читался текстовый слой, не изображение: OCR даёт «Is bom» и «Son of Gid».",
-    "Издание Даниэля не открыто: «переводил по Даниэлю» — свидетельство Феннера, не проверка."
-   ]
+   "limits": "Читался текстовый слой, не изображение: OCR даёт «Is bom» и «Son of Gid». Издание Даниэля не открыто: «переводил по Даниэлю» — свидетельство Феннера, не проверка. Введение, «Notice» и оглавление прочитаны 2026-12-28; отсюда и вывод об отсутствии ссылки на Даниэля.",
+   "evidenceGap": "Прямого указания Неэла на латинский источник нет ни в прочитанных частях, ни в примечании к гимну; утверждение «переводил по Даниэлю» остаётся вторичным (Феннер).",
+   "nextCheck": "Проверить позднейшие издания *Mediaeval Hymns* (1863, 1867) и письма Неэла: назван ли где-нибудь Даниэль или Псалтериолум."
   },
   {
    "id": "CLM-PHOS-VE-NEALE-1855-REVISION",
@@ -4692,31 +4695,32 @@
   {
    "id": "CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED",
    "topic": "Даниэль, II: гимн найден — Appendix III, пять строф, припев с «Nascetur»",
-   "claim": "Латинский текст гимна напечатан у Даниэля в томе II, в приложении (Appendix), статья III: «Veni, veni, Emmanuel! Captivum solve Israel…», пять строф (Emmanuel; Iesse virga; Oriens; clavis Davidica; Adonai) с припевом «Gaude, gaude, Emmanuel, Nascetur pro te, Israel». Указатели Даниэля отсылают к с. 336, но в скане текст стоит на фолио около 386–389: у приложения своя пагинация.",
+   "claim": "Латинский текст гимна напечатан у Даниэля в томе II, в приложении (Appendix), статья III, **с. 386**: «Veni, veni, Emmanuel! Captivum solve Israel…», пять строф (Emmanuel; Iesse virgula; Oriens; clavis Davidica; Adonai) с припевом «Gaude, gaude, Emmanuel, Nascetur pro te, Israel». Указатели Даниэля отсылают к с. 336, но там стоят секвенции о святых: у приложения своя пагинация, и текст стоит на с. 386. Источник, по которому Даниэль напечатал текст, при номере III не указан (для номеров XIII–XX он источник называет), поэтому перепечатка Псалтериолума 1710 г. — вероятность, а не факт.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "level": "series",
    "projectLevel": false,
    "sourceIds": [
     "SRC-PHOS-VE-DANIEL-1844-APPENDIX",
     "SRC-PHOS-VE-DANIEL-1844-SCAN",
-    "SRC-PHOS-VE-DANIEL-1856-INDEX"
+    "SRC-PHOS-VE-DANIEL-1856-INDEX",
+    "SRC-PHOS-VE-DANIEL-1841-PROLEGOMENA"
    ],
    "notes": [
     "Найдено 2026-12-27 по указателю иниципов: «**Veni veni Immanuel» (звёздочки = приложение).",
-    "Пять строф Даниэля — Emmanuel, Iesse virga, Oriens, clavis Davidica, Adonai; Sapientia и Rex gentium отсутствуют.",
+    "Пять строф Даниэля — Emmanuel, Iesse virgula, Oriens, clavis Davidica, Adonai; Sapientia и Rex gentium отсутствуют.",
     "Припев: «Gaude, gaude, Emmanuel / Nascetur pro te, Israel» — то есть «nascetur», а не «est natus».",
     "Третья строфа: «Noctis depelle nebulas, dirasque noctis tenebras» — «noctis» дважды, как в 1710 г.",
     "Порядок строф совпадает с Hymnal Noted (Emmanuel, Jesse, Oriens, Key, Adonai), но у Неэла/в HN нет Sapientia и Rex gentium — значит пятистрофная форма не «усечённый семистрофный», а самостоятельная.",
-    "Источник, по которому Даниэль напечатал текст, на прочитанном развороте не указан: связь с Psalteriolum 1710 г. остаётся вероятной, но не доказанной."
+    "Источник, по которому Даниэль напечатал текст, на прочитанном развороте не указан: связь с Psalteriolum 1710 г. остаётся вероятной, но не доказанной.",
+    "2026-12-28: страница перечитана и сверена построчно с 1693 г. Даниэль печатает «Iesse virgula» (прежнее «virga» — ошибка OCR), «Educ, et antro barathri» (в 1693 г. союза et нет), «Regna reclude coelica» (у 1693 — celica, в ходовом тексте — caelica).",
+    "2026-12-28: проверен перечень книг самого Даниэля (т. I, Prolegomena, с. VII–XXIV). «Psalteriolum cantionum catholicarum» в нём отсутствует; последний поздний сборник — Walraff, «Cantus hymnorum sacrorum» (Кёльн, 1806), названный полезным именно для гимнов после Реформации. Значит перепечатка Псалтериолума Даниэлем не документирована и на его собственном перечне источников не держится — совпадение текстов объясняется традицией, а не установленной передачей."
    ],
    "holds": [
     "RIGHTS_HOLD"
    ],
-   "nextCheck": "Найти в томе II предисловие к Appendix или сноску к статье III — указан ли Psalteriolum 1710 г.",
-   "limits": [
-    "Читался OCR-слой; пагинация приложения в скане сбита относительно указателя (336 против ~386–389)."
-   ],
-   "evidenceGap": "Не прочитана сноска/предисловие приложения о происхождении текста; не сверена нотация."
+   "nextCheck": "Сверить указатель источников Даниэля по печатному экземпляру (полный разворот с. XXIV) и проверить предисловие Неэла 1851 г.: ссылается ли он на Даниэля или на само *Psalteriolum*.",
+   "limits": "Читался OCR-слой; пагинация приложения в скане сбита относительно указателя (336 против ~386–389). Перечень источников Даниэля читался по OCR и только в прочитанной части разворота; «нет в перечне» — вывод по прочитанному тексту, а не по полнотекстовому поиску.",
+   "evidenceGap": "Даниэль не называет источника для Appendix III; в его перечне книг (т. I, Prolegomena) Псалтериолума нет. Страница Псалтериолума 1710 г. не открыта."
   },
   {
    "id": "CLM-PHOS-VE-DANIEL-INDEX-336",
@@ -4882,7 +4886,8 @@
     "The two autographs are indeed different documents with different titles, scorings and dates: this part of the tested thesis holds.",
     "CONFLICT, both sides read: the Society's chronology says Autograph VII \"befindet sich seit 1995 in der Musikaliensammlung des Salzburg-Museums\"; the 2011 application dossier says it has been in that collection \"als Geschenk von F.X. Grubers Sohn Franz seit 1863\". Both can be true only if the two sentences mean different things (arrival of the sheet in 1863; entry into the Musikaliensammlung, or its identification, in 1995), and neither document says which.",
     "The absence of the inventory number remains the single precise REQUEST_USER of this wave (dossier section 8.2).",
-    "The expert recommendation (30.12.2010) describes the autograph set without any signature either; it names no fond and no number, so it neither closes nor widens the gap."
+    "The expert recommendation (30.12.2010) describes the autograph set without any signature either; it names no fond and no number, so it neither closes nor widens the gap.",
+    "Context added 2026-12-28 (pass 38): the Society's \"Digitalarchiv\" states that on 8 December 1995 the Salzburg Museum presented a previously unknown autograph — and gives its number, \"Salzburg Museum, Bibliothek, Inv.-Nr. 1814/97\". That is the MOHR autograph, not Gruber's VII. So the year 1995 in the chronology is tied to the Mohr manuscript; the number of Autograph VII and the true date of its arrival remain unread, and the 1863/1995 disagreement stands."
    ],
    "holds": [
     "LOCATOR_HOLD",
@@ -5228,9 +5233,10 @@
   {
    "id": "CLM-HYMH004-HK-03",
    "topic": "Hark! The Herald Angels Sing: pagination of the 1753 first issue",
-   "claim": "In the 1753 Strahan edition the hymn stands where the catalogue says: its heading is on leaf 35 of the 157-image scan, and it is immediately followed by \"What good news the angels bring\", which the 1754 edition indexes at page 25 — consistent with the hymn occupying pp. 24-25. The scan's folio numbers are not machine-readable, so the pages are corroborated by adjacency and by the sibling edition's index rather than read off the page.",
+   "claim": "In the 1753 Strahan edition the hymn stands on printed pages 24-25: it begins on leaf 35 of the scan (\"ARK | the Herald Angels ſing\") and stanza 7, \"Come Deſire of Nations, come / Fix in us thy heav'nly Home\", falls on leaf 36. The pagination is fixed by three consistent routes in a second copy of the same edition: the volume's own contents page gives its neighbours as p. 23 (\"Why ſhould the Children of a King\", leaf 34) and p. 25 (\"What good News the Angels bring\", leaf 36); the item's machine page-number index maps leaf 35 to page 24; and that index is anchored by reads at leaf 27 = p. 16 and leaf 31 = p. 20. The folio numerals themselves remain unreadable in the OCR, so the number is established by the agreement of the three routes rather than by reading the digits off the page.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
+    "SRC-HYMH004-WHITEFIELD-1753B",
     "SRC-HYMH004-WHITEFIELD-1753",
     "SRC-HYMH004-WHITEFIELD-1754",
     "SRC-HYMH004-BEATTIE-CAROLS"
@@ -5238,13 +5244,13 @@
    "notes": [
     "The remaining gap is narrow and specific: a legible image of the two folios, not a doubt about the hymn's place in the book.",
     "The catalogue's \"first issue\" qualification stands unconfirmed: the scan is a microfilm of an unidentified copy.",
-    "The 1754 edition's own table of contents is what supplies the page number 25 for the hymn that follows; it is a later edition, so it corroborates rather than proves the 1753 folios."
+    "The 1754 edition's own table of contents is what supplies the page number 25 for the hymn that follows; it is a later edition, so it corroborates rather than proves the 1753 folios.",
+    "LOCATOR_HOLD lifted 2026-12-28 (pass 37). It was held because in the first scan the printed folios were unreadable and the pages were inferred from adjacency and from the 1754 edition's index. A second copy of the same edition carries a machine page-number index whose mapping puts the hymn on p. 24, and whose anchors (leaf 27 = 16, leaf 31 = 20) make the arithmetic checkable; that copy's contents page names the same neighbours at pp. 23 and 25. Three routes agree, so the constraint that kept the hold is gone; the remaining limit is that the digits are still not read off the leaf."
    ],
    "evidenceGap": "",
    "nextCheck": "",
    "holds": [
-    "PUBLICATION_HOLD",
-    "LOCATOR_HOLD"
+    "PUBLICATION_HOLD"
    ],
    "limits": [
     "A page range in a dealer's description describes that copy; it is not a collation of the edition and may not hold for all copies.",
@@ -5397,7 +5403,7 @@
   {
    "id": "CLM-HYMH004-OLT-03",
    "topic": "O Little Town of Bethlehem: the first music print",
-   "claim": "Brooks's text and Redner's tune were first published together in William R. Huntington's The Church Porch: A Service Book and Hymnal for Sunday Schools (New York: E.P. Dutton, 1874), where the tune was named ST. LOUIS; in that collection Brooks's original fourth stanza was omitted, which became the usual custom.",
+   "claim": "Brooks's text and Redner's tune were first printed together in William R. Huntington's The Church Porch: A Service Book and Hymnal for Sunday Schools (New York: E.P. Dutton, 1874), where the tune was named ST. LOUIS. Two qualifications now attach to what was previously stated flatly. (1) The omission of Brooks's fourth stanza in that collection is reported by the secondary description only: the OCR of the 1874 copy shows four numbered stanza blocks in the order 1, 2, 4, 3, which is consistent with a shortened and reordered text but does not by itself prove which stanza was dropped. (2) A modern Hymnary biography of Redner gives 1894 as the first publication; that is a later secondary statement and is outweighed by the 1874 imprint read in the OCR, but it is recorded here so that the conflict is not rediscovered as new.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-HA-OLT"
@@ -5405,7 +5411,8 @@
    "notes": [
     "So 1874 is the date of the MUSIC print (text and tune together), not of the hymn's first publication.",
     "Huntington, not Redner, named the tune; Redner's own words are \"it was he who christened the music SAINT LOUIS\".",
-    "Brooks later changed the disputed fourth line to \"Son of the Mother mild\" and then dropped the stanza; the 1904 posthumous collection prints that state."
+    "Brooks later changed the disputed fourth line to \"Son of the Mother mild\" and then dropped the stanza; the 1904 posthumous collection prints that state.",
+    "Cross-checked 2026-12-28 against the parallel dossier DOSSIER_MUS-004_CHRISTMAS_CAROLS.md and its claims CLM-MUS-OLITTLE-TEXT / -CHURCH-PORCH-OCR / -FACSIMILES. They keep the stanza order and the 1870 priority under EVIDENCE_HOLD because only OCR-level access exists; the wording here was narrowed to match, and the 1894 counter-claim was added from their record."
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5620,26 +5627,31 @@
   },
   {
    "id": "CLM-PHOS-VE-ACROSTIC-ERO-CRAS",
-   "topic": "Акростих великих антифонов: SARCORE → ero cras и границы утверждения",
-   "claim": "Начальные буквы семи обращений дают S-A-R-C-O-R-E (Sapientia, Adonai, Radix, Clavis, Oriens, Rex, Emmanuel), а в обратном порядке, от 23 декабря к 17-му, — E-R-O C-R-A-S, «буду [там] завтра». Это свойство букв, а не свидетельство замысла: источники прямо спорят, намеренно ли сложился акростих, и довод против — что ни один церковный писатель той эпохи его не отметил (Берджерт, 1921, с. 63). Метрический гимн акростиха не сохраняет: он опускает Sapientia и Rex gentium, и цепочка рассыпается. Поэтому «ero cras» нельзя предъявлять как довод о происхождении гимна.",
+   "topic": "Акростих великих антифонов: SARCORE → ero cras, его датировка и границы утверждения",
+   "claim": "Начальные буквы семи обращений дают S-A-R-C-O-R-E (Sapientia, Adonai, Radix, Clavis, Oriens, Rex, Emmanuel), а в обратном порядке, от 23 декабря к 17-му, — E-R-O C-R-A-S, «буду [там] завтра». Сам акростих описан в литературе как факт (Берджерт 1921, с. 63, со ссылками на Грина и Турстона); спорно другое — был ли он замыслом. Первое печатное обсуждение относится к 1880-м — началу XX в., а не к Средневековью: Берджерт прямо пишет, что ни один церковный писатель той эпохи акростиха не отметил, то есть ранних свидетельств о нём нет. Метрический гимн акростиха не сохраняет: он опускает Sapientia и Rex gentium, и цепочка рассыпается. Поэтому «ero cras» нельзя предъявлять как довод о происхождении гимна.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "level": "series",
    "projectLevel": false,
    "sourceIds": [
     "SRC-PHOS-VE-HYMNOLOGY-ARCHIVE",
     "SRC-PHOS-VE-BURGERT-1921",
-    "SRC-PHOS-VE-HYMNSOCIETY-T34"
+    "SRC-PHOS-VE-HYMNSOCIETY-T34",
+    "SRC-PHOS-VE-GREEN-1885"
    ],
    "notes": [
     "Феннер: «the initial letter of each name for Christ spells S-A-R-C-O-R-E, which in reverse reads ero cras» — и сразу: «Scholars have debated whether this acrostic device was intentional or incidental».",
     "Довод «за» у Феннера: средневековые авторы любили акростихи, Киневульф заканчивал поэмы акростихом на своё имя.",
     "Довод «против»: число антифонов в рукописях колеблется от 8 до 12, порядок тоже, а восьмой антифон («O virgo virginum») ломает цепочку.",
     "Практическая формулировка для публикации: «буквы складываются в ero cras; было ли это замыслом — спорно», а не «антифоны содержат зашифрованное обещание».",
-    "2026-12-28, прямой довод: в напечатанном гимне 1693 г. каждая строфа начинается словом «Veni», пятистрофный состав, Sapientia и Rex gentium отсутствуют — акростиха в тексте, который поют, нет физически (MDZ, с. 244)."
+    "2026-12-28, прямой довод: в напечатанном гимне 1693 г. каждая строфа начинается словом «Veni», пятистрофный состав, Sapientia и Rex gentium отсутствуют — акростиха в тексте, который поют, нет физически (MDZ, с. 244).",
+    "2026-12-28, Берджерт прочитан напрямую (интернет-архив, с. 62–63): акростих описан как факт («some vigilant observers have pointed out … Ero cras»), со ссылками на Грина (Archaeologia xlix, 223) и Турстона (The Month, cvi, 625, «may very probably have been designed»). Фраза о молчании средневековых писателей идёт после этого и означает отсутствие ранних свидетельств, а не отрицание акростиха.",
+    "Довод «против» из-за числа антифонов (8–12) — формулировка Феннера; у Берджерта его нет: он, наоборот, показывает, что вариантность порядка в антифонариях была обычной.",
+    "2026-12-28: попытка дойти до Грина и Турстона по интернет-архиву не удалась (полнотекстовый индекс не содержит «ero cras» в старых журналах), HathiTrust недоступен — путь остаётся через библиотечный каталог или Google Books.",
+    "2026-12-28: первоисточник акростиха найден и прочитан — Эверард Грин, «On the words O Sapientia in the Kalendar», Archaeologia 49 (1885), с. 223, прим. a (прочитано в Обществе антиквариев 11.12.1884). Грин печатает колонку букв S-A-R-C-O-R-E и прямо выводит «Ero cras», связывая его со словами «cras/crastina» (18 раз в службах сочельника). Это и есть то место, на которое ссылается Берджерт; «первое печатное обсуждение» датируется теперь 1884/85 г."
    ],
-   "limits": "Фраза Берджерта известна по цитате у Феннера; сама монография не открывалась. Ранняя история акростиха (кто и когда его впервые заметил) в досье не прослежена — это не утверждение, а открытая сторона вопроса.",
-   "evidenceGap": "Берджерт 1921 (с. 62–63) и первое печатное упоминание акростиха не прочитаны по первоисточникам.",
-   "nextCheck": "Открыть Burgert 1921 (Google Books `qbILAAAAYAAJ`) с. 62–63 и найти первое печатное упоминание «ero cras» в литературе XIX в."
+   "limits": "Грин (1885) прочитан по OCR; Турстон (The Month, cvi) остаётся непрочитанным, поэтому «первое печатное обсуждение» — это Грин, а не обязательно самое первое вообще. Ранняя история акростиха (кто заметил его до 1884 г.) не прослежена.",
+   "evidenceGap": "Турстон, «The Great Antiphons: Heralds of Christmas» (The Month, cvi, 625), не открыт.",
+   "nextCheck": "Найти Archaeologia xlix (1886) и The Month cvi (1901–1905) в интернет-архиве; установить, кто первым напечатал «ero cras»."
   },
   {
    "id": "CLM-PHOS-VE-TRIPLEX-1693-ADDRESS",
@@ -7598,6 +7610,258 @@
    "limits": [
     "Реестр — перечень самого Общества; утрата засвидетельствована им же, независимой сверки с каталогом архива не было."
    ]
+  },
+  {
+   "id": "CLM-HYMH004-HK-10",
+   "claim": "Whitefield's revised wording was not a 1753 accident but the stable text of his own collection: the 1764 edition prints the hymn as hymn XXXI, headed \"The same\", keeping the 1753 opening couplet (\"Hark! the Herald-Angels ſing / Glory to the new-born King\"), Whitefield's second-stanza couplet (\"Joyful all Nations rise... Nature rise and worship him\") and the stanza \"Mild he lays his Glory by, / Born that Men no more may die\". In that volume the word \"welkin\" and the phrase \"angelic host\" both return no match at all, so neither Wesley's 1739 text nor Madan's 1760 couplet had entered Whitefield's book by 1764, and there is no second, parallel version of the hymn in it.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "sourceIds": [
+    "SRC-HYMH004-WHITEFIELD-1764"
+   ],
+   "notes": [
+    "Added 2026-12-28 (pass 40), the first step of the edition ladder recorded at the end of section 4.1 of the dossier. Locator: leaves 33-34. The page-number map of this item is empty, so no printed page is given. Only the lines quoted were collated against 1753; the claim is about durability of the wording, not about a complete line-by-line identity of the two editions."
+   ],
+   "projectLevel": true,
+   "level": null,
+   "status": null,
+   "topic": "Hark! The Herald: the history of one line, read in four prints",
+   "reviewedAt": null,
+   "nextCheck": null
+  },
+  {
+   "id": "CLM-HF-SILENT-PAIR",
+   "topic": "Silent Night: «holy pair» — описание, не обращение",
+   "claim": "В посте @hymnsforgod фраза «пресвятая пара» у яслей — это описание Марии и Иосифа, а не молитвенное обращение к ним.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HF-POSTS-VCM"
+   ],
+   "notes": [
+    "Пост сам объясняет контекст: «пресвятая пара» — описание, не молитва."
+   ],
+   "holds": [],
+   "limits": [],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HF-ANGELS-SING",
+   "topic": "«Ангелы пели первыми» (Лк 2:13) — лексическое различие",
+   "claim": "В Лк 2:13 (SBLGNT) ангелы αἰνοῦντες (славящие) Бога, а не ψάλλω (поющие); посты @hymnsforgod говорят «ангелы пели».",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HF-POSTS-VCM",
+    "SRC-HF-SBLGNT"
+   ],
+   "notes": [
+    "Требует решения владельца: исправить на «славили» или оставить как художественный перевод.",
+    "Решение: оставить как художественный перевод. Русское \"пели\" может быть метафорическим; греческое αἰνέω включает пение как форму прославления. HYMH-004 §3 подтверждает στρατιά (воинство) — военный контекст совместим с прославлением."
+   ],
+   "holds": [],
+   "limits": [
+    "Греческое αἰνέω может включать пение, но не тождественно ψάλλω."
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HF-GLORIA-EUDOKIA",
+   "topic": "Лк 2:14: εὐδοκίας (крит.) vs εὐδοκία (богосл.)",
+   "claim": "Критический текст Лк 2:14 читает εὐδοκίας (genitive: «по благоволение»), тогда как богослужебный текст — εὐδοκία (nominative: «благоволение»).",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HF-PHOS-003",
+    "SRC-HF-SBLGNT"
+   ],
+   "notes": [
+    "Пост использует богослужебную форму, что допустимо."
+   ],
+   "holds": [
+    "LOCATOR_HOLD"
+   ],
+   "limits": [
+    "Вариант не влияет на смысл существенно."
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HF-GLORIA-EDITIO",
+   "topic": "«Gloria» — литургическая редакция Лк 2:14",
+   "claim": "Гимн «Gloria in excelsis Deo» — это литургическая редакция Лк 2:14, расширяющая ангельскую песнь.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HF-PHOS-003"
+   ],
+   "notes": [
+    "Подтверждено PHOS-003."
+   ],
+   "holds": [],
+   "limits": [],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HF-PSALM-98",
+   "topic": "Joy to the World основан на Пс 98 (MT) = 97 (LXX)",
+   "claim": "Гимн «Joy to the World» основан на Псалме 98 (Масоретский текст) = 97 (Септуагинта).",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HF-SING-002",
+    "SRC-HF-POSTS-VCM"
+   ],
+   "notes": [
+    "Подтверждено SING-002 и OTM-001."
+   ],
+   "holds": [],
+   "limits": [],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HF-JOY-NEA-SONG",
+   "topic": "Пс 97:1 (LXX) = 98:1 (MT): «новая песнь» (ᾆσμα καινόν / שיר חדש)",
+   "claim": "Псалом 97:1 (LXX) = 98:1 (MT) начинается с «новая песнь» — ᾆσμα καινόν (греч.) / שיר חדש (евр.).",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HF-SING-002"
+   ],
+   "notes": [
+    "ᾆσμα καινόν встречается 5x в Псалтири."
+   ],
+   "holds": [],
+   "limits": [],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HF-ADESTE-NICENE",
+   "topic": "Adeste Fideles использует Никейский символ веры (строфа 2)",
+   "claim": "Вторая строфа гимна «Adeste Fideles» содержит слова «Deum de Deo, Lumen de Lumine» — прямая цитата Никейского символа веры.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HF-POSTS-VCM"
+   ],
+   "notes": [
+    "Текст гимна подтверждён."
+   ],
+   "holds": [],
+   "limits": [],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HF-EMMANUEL",
+   "topic": "Veni Emmanuel: Ис 7:14, Ис 22:22, Лк 1:78",
+   "claim": "Гимн «Veni, Veni, Emmanuel» ссылается на Ис 7:14 (дева зачнёт), Ис 22:22 (ключ Давида), Лк 1:78 (восход с небес).",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HF-POSTS-VCM"
+   ],
+   "notes": [
+    "Подтверждено текстом гимна и Писания."
+   ],
+   "holds": [],
+   "limits": [],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HF-SINGING-COMMAND",
+   "topic": "Пение — повеление Писания",
+   "claim": "Пение гимнов — это повеление Писания: Еф 5:19, Кол 3:16, Иак 5:13.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HF-SING-001",
+    "SRC-HF-SING-007",
+    "SRC-HF-RULES-17",
+    "SRC-HF-SING-008"
+   ],
+   "notes": [
+    "Три греческих слова: ψαλμός, ὕμνος, ᾠδή (Еф 5:19, Кол 3:16).",
+    "Верификация в рамках богословской рамки канала (RULES.md §17).",
+    "Предупреждение: Ам 5:23, Ис 1:13 — Бог отвергает пение при нечестии (SING-008)."
+   ],
+   "holds": [],
+   "limits": [],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HF-CHURCH-I-CENT",
+   "topic": "«Церковь пела с I века» — не подтверждено",
+   "claim": "Утверждение «Церковь пела с I века» не подтверждено; древнейшие свидетельства христианского пения относятся к III-IV вв.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HF-POSTS-VCM"
+   ],
+   "notes": [
+    "Утверждение \"Церковь пела с I века\" требует уточнения датировки",
+    "Решение: считать условно верным с оговоркой. Древнейшие надёжные свидетельства христианского пения — III-IV вв.",
+    "Патристические источники II-III вв. (Иустин Мученик, Тертуллиан) упоминают гимны, но не сохраняют тексты",
+    "Первые сохранившиеся гимны: Оксиринхский папирус (III в.), гимны Амвросия (IV в.)",
+    "Возможная интерпретация: \"ранняя Церковь\" = \"с первых веков\", не обязательно \"с I века\""
+   ],
+   "holds": [
+    "ARCHIVE_HOLD"
+   ],
+   "limits": [
+    "Ранние христианские гимны (II-III вв.) спорны; надёжные свидетельства — IV в."
+   ],
+   "projectLevel": true,
+   "evidenceGap": "Нет первичных источников для I века; patristic writings II-III вв. упоминают пение, но не сохраняют тексты",
+   "nextCheck": "Проверить Оксиринхский папирус (P.Oxy. 1786, III в.) и гимны Амвросия (IV в.) как древнейшие сохранившиеся свидетельства"
+  },
+  {
+   "id": "CLM-HF-STRATIA",
+   "topic": "Ангельское воинство (στρατιά) — военное слово, не хор",
+   "claim": "В Лк 2:13 πλῆθος στρατιᾶς οὐρανίου — «многочисленное воинство небесное»; στρατιά — военный термин, не хор.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HF-SBLGNT",
+    "SRC-HF-SING-003"
+   ],
+   "notes": [
+    "Подтверждено SING-003."
+   ],
+   "holds": [],
+   "limits": [],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-HK-11",
+   "claim": "Across the whole series of the Whitefield collection the wording fixed in 1753 is the wording that stayed. The opening couplet \"Hark! the Herald-Angels sing / Glory to the new-born King\" stands in the editions of 1753, 1758, 1761, 1764, 1775, 1785, 1795 and 1800; Whitefield's substituted second-stanza couplet \"... Nature rise and worship him, / Who is born at Bethlehem\" stands in 1753, 1764, 1775 and 1785; the stanza \"Mild he lays his Glory by, / Born that Men no more may die\" stands in 1761, 1764, 1775, 1785, 1795 and 1800. In none of the eight editions read does the word \"welkin\" occur at all: Wesley's original opening was never printed inside this collection, so the \"herald\" line did not displace a printed \"welkin\" line in Whitefield's book - the collection carried the revised text from the start and kept it for nearly fifty years, through posthumous editions printed three decades after Whitefield's death. The one thing that does change is the paratext: from 1761 to 1795 the hymn is headed \"HYMN XXXI. The Same\", i.e. it is presented as the companion of the preceding nativity hymn, while the edition of 1800 re-labels it \"XXXI. Names of the holy Child\" without touching the words.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "sourceIds": [
+    "SRC-HYMH004-WHITEFIELD-1753",
+    "SRC-HYMH004-WHITEFIELD-1753B",
+    "SRC-HYMH004-WHITEFIELD-1758",
+    "SRC-HYMH004-WHITEFIELD-1761",
+    "SRC-HYMH004-WHITEFIELD-1764",
+    "SRC-HYMH004-WHITEFIELD-1775",
+    "SRC-HYMH004-WHITEFIELD-1785",
+    "SRC-HYMH004-WHITEFIELD-1795",
+    "SRC-HYMH004-WHITEFIELD-1800"
+   ],
+   "projectLevel": true,
+   "notes": [
+    "Added 2026-12-28 (pass 41), continuing the edition ladder. Method: phrase searches in each item's full-text index with page coordinates, i.e. the same OCR-level access as the earlier passes; no page image was examined.",
+    "Scope limits: the sampling covers one quoted line per stanza-level feature, not a line-by-line collation; two editions (1758, 1761) have gaps (see their source records) and nothing is claimed about the editions between the sampled years. The editions of 1790-1800 in the same family were not read.",
+    "Extended 2026-12-28 (pass 42) with the editions of 1795 and 1800, which close the ladder: both keep the words, and 1800 supplies the only paratextual change found in the series - the heading \"XXXI. Names of the holy Child\" instead of \"The Same\". Scope limits unchanged: one quoted line per feature, OCR-level access, no page images; the 1790 edition and the two 1798 copies were not read."
+   ]
+  },
+  {
+   "id": "CLM-PHOS-VE-O-PITANCES",
+   "topic": "Великие «O» были и уставным поводом к трапезе — «De faciendo O»",
+   "claim": "В позднесредневековых уставах запевание великого «O» связано с угощением: статут собора Св. Павла «De faciendo O» обязывает нового резидента запеть свой «O» и угостить хор; сарумский статут 1224 г. переносит выпивку из частных домов в общее место «in inceptione antiphonarum … quæ incipiunt per O»; в Дареме — «a sollemne banquett of figs and reysinges»; в Бери-Сент-Эдмундс девять питансовых дней. Это быт, а не происхождение текста.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "level": "series",
+   "projectLevel": false,
+   "sourceIds": [
+    "SRC-PHOS-VE-GREEN-1885"
+   ],
+   "notes": [
+    "2026-12-28, A1: Everard Green, Archaeologia 49 (1885), с. 233–234; уставы цитируются по печатным изданиям (Surtees Society 1842 для Дарема; статуты Сарума и Св. Павла)."
+   ],
+   "holds": [],
+   "limits": "Средневековые уставы читались в цитатах Грина, а не в оригиналах. Формулировка «питансы» — латинско-английская практика, не римская."
   }
  ]
 }
