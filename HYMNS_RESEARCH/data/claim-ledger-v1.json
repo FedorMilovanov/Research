@@ -6825,7 +6825,8 @@
     "Scope limits: the sampling covers one quoted line per stanza-level feature, not a line-by-line collation; two editions (1758, 1761) have gaps (see their source records) and nothing is claimed about the editions between the sampled years. The editions of 1790-1800 in the same family were not read.",
     "Extended 2026-12-28 (pass 42) with the editions of 1795 and 1800, which close the ladder: both keep the words, and 1800 supplies the only paratextual change found in the series - the heading \"XXXI. Names of the holy Child\" instead of \"The Same\". Scope limits unchanged: one quoted line per feature, OCR-level access, no page images; the 1790 edition and the two 1798 copies were not read.",
     "Extended 2026-12-28 (pass 43) with the 1790 edition and both 1798 copies, which closes the ladder for the eighteenth century: the words do not move anywhere, and the descriptive heading \"Names of the holy Child\" is a feature of the 1800 copy alone among the editions read. The expanded 1798 copy is recorded as partially read only - its hymn page is largely illegible and its identity (same book enlarged, or a different compilation under the same title) is not established.",
-    "Pass 44 added the 1754 edition to the wording ladder (its hymn page, leaf 35, was read directly for the first time) and recorded that it too heads the hymn \"HYMN XXXI. The Same\"."
+    "Pass 44 added the 1754 edition to the wording ladder (its hymn page, leaf 35, was read directly for the first time) and recorded that it too heads the hymn \"HYMN XXXI. The Same\".",
+    "The \"expanded copy of 1798\" is the same edition as the other 1798 scan: both items carry sim_pubid 24073, and \"Issue 3\" is only a microfilm-canister slot (its neighbours are unrelated books). It is therefore a second copy of one witness, not a separate recension — the fragmentary readings from it must not be counted as a twelfth witness."
    ]
   },
   {

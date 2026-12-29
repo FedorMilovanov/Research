@@ -6667,7 +6667,7 @@
    "id": "SRC-HYMH004-WHITEFIELD-1798B",
    "title": "George Whitefield, A Collection of Hymns for Social Worship (1798) - archive.org item bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1798_3, read through the item's full-text index",
    "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-hymns-fo_whitefield-george_1798_3",
-   "type": "Primary print, a posthumous edition of the same collection (Whitefield died in 1770)",
+   "type": "Primary print: the same posthumous 1798 edition of the Tabernacle collection as SRC-HYMH004-WHITEFIELD-1798, scanned from a second microfilm reel (identified in pass 47), read through the item's full-text index",
    "evidenceClass": "A1",
    "accessState": "PARTIAL_OBJECT",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -6679,11 +6679,14 @@
    "supports": [
     "The hymn is present: the contents page (leaf 19) lists \"Hark! the herald angels ſing\", and leaf 49 carries a broken reading \"Jark, 192 herald- angels [ſing] / Glory [to] [the] [new-born] King\"",
     "This copy is much larger than the others: the neighbouring nativity hymn is numbered CLXXXIX (leaf 190), i.e. the collection has been expanded far beyond the 31-odd hymns of 1753",
-    "The word \"welkin\" returns no match anywhere in the volume"
+    "The word \"welkin\" returns no match anywhere in the volume",
+    "Identity closed by the item metadata: both scans carry the same sim_pubid, 24073 — the Bible in America microfilm's bibliographic record id — while their sources differ (IA40310317-17 for the 317-image copy, IA40313204-05 for this 323-image one), so these are two reels of one publication record",
+    "\"Issue 3\" is a slot in the microfilm canister, not an edition state: the item's own previous/next links in that sequence are unrelated books (Bradford, 1792; Stennett, 1713)",
+    "The record carries no collection-catalog-number and a short generic title, which is why it looked like an unrecorded edition; that is a cataloguing gap of this scan, not evidence of a separate edition"
    ],
    "limits": [
     "Only fragments of the hymn's own page are legible, so nothing is claimed about its wording in this copy beyond the presence of the opening line",
-    "The item's identity is not established in this pass: an expanded collection of 189-plus hymns printed under the same title may be a later recension of the Tabernacle book or a different compilation, and the title page was not read"
+    "The title page of this copy was not read: the identity rests on the shared sim_pubid plus the shared collection, not on a collation of the two scans; the six-image difference between the copies is unexplained (an extra gathering, a plate, or a scanning difference)"
    ]
   },
   {
