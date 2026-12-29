@@ -3134,3 +3134,10 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - `SRC-PHOS-VE-DANIEL-1844`: снят `LOCATOR_HOLD`; `locatorState` остаётся `COARSE_LOCATOR_ONLY`, потому что страница подтверждена машинным чтением и тестом, а не изображением. Прежнее «на с. 336 секвенция CCLXXIV» — вывод из нумерации, а не чтение колонцифры.
 - `OPEN_HOLDS`: `LOCATOR=74/55`.
 
+## PHOS-009: Каброль 1905 прочитан — вторая сторона спора о датировке (2026-12-28)
+
+- Новый источник `SRC-PHOS-VE-CABROL-1905`: D. Cabrol, «L'Avent liturgique», *Revue Bénédictine* 22 (1905); читано по OCR `revuebenedictineabbmared22`, с. 492–495.
+- с. 494–495 — фраза, на которую отвечает Турстон: «Les grandes lignes liturgiques pour l'Avent étaient fixées dès le VIIe siècle, ou au plus tard au IXe. Les âges suivants ne firent que de légères additions, comme par exemple le chant des antiennes O…».
+- с. 492–494 — обзор галликанских и амвросианских источников Адвента и таблица евангельских перикоп по шести литургиям.
+- Начало и конец статьи не читались; сами сакраментарии не сверялись.
+

@@ -422,6 +422,20 @@ upon the text of the “Great O's”, which are simply paraphrased one after ano
 пересказывает и делает вывод о датировке; издание Кука у нас не открывалось, и это записано как
 граница.
 
+**Каброль, 1905: та сторона, с которой Турстон спорит — прочитана (2026-12-28).** Дом Каброль
+изложил свой взгляд в том же 1905 г. в *Revue Bénédictine* («L'Avent liturgique», т. 22, с. 494–495):
+
+> «Les grandes lignes liturgiques pour l'Avent étaient fixées dès le VIIe siècle, ou au plus tard au
+> IXe. Les âges suivants ne firent que de légères additions, comme par exemple le chant des antiennes
+> O, celui du Gregorius præsul ; ou de quelques hymnes ou proses.»
+
+То есть для Каброля пение великих «O» — как раз одно из поздних «лёгких добавлений» к уже сложившемуся
+Адвенту. Турстон в декабрьском номере *The Month* отвечает именно на эту фразу. Теперь датировка в
+досье — не «конвенция», а спор двух текстов одного года, и оба прочитаны: Каброль (после VII–IX вв.) и
+Турстон (Киневульф, Алкуин — до 800 г.). Ни одна сторона не опирается на литургический памятник,
+современный событиям, поэтому наша формула остаётся «VII–IX вв., предположительно», но уже с обеими
+цитатами, а не с пересказом одной.
+
 **И у Турстона есть довод о датировке, которого нет у Грина.** Поэма Киневульфа «Христос»
 развёртывает идеи четырёх великих «O» — Emmanuel, Clavis David, Oriens, Rex Gentium; отсюда: «the
 Latin text of these “great O's” must have been familiar to the Anglo-Saxon poet, who probably wrote

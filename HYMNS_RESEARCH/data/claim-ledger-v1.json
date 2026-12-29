@@ -3935,19 +3935,19 @@
     "SRC-PHOS-VE-HYMNSOCIETY-T34",
     "SRC-PHOS-VE-WIKIPEDIA-OCE",
     "SRC-PHOS-VE-GREEN-1885",
-    "SRC-PHOS-VE-THURSTON-1905"
+    "SRC-PHOS-VE-THURSTON-1905",
+    "SRC-PHOS-VE-CABROL-1905"
    ],
    "notes": [
     "Феннер: «The seven great O antiphons probably date from the 8th century».",
     "Покни: антифоны «have been in use since at least the ninth century» — то есть нижняя граница у него IX в., а не VIII.",
     "Расхождение между «VIII в.» и «по крайней мере IX в.» в двух источниках — и есть причина статуса.",
     "2026-12-28, A1: Грин (с. 221) даёт две опоры вместо конвенции — верхнюю границу «до 804 г.» (антифон O Clavis David упомянут в житии Алкуина, ум. 804) и атрибуцию Григорию по Одерику Сиенскому (1213): «has tantum septem posuit Gregorius in antiphonario». Это не делает VIII в. документом, но снимает формулировку «только конвенция»: есть печатная опора IV–IX вв.",
-    "2026-12-28: Турстон (1905, с. 621–622) добавляет к датировке не конвенцию, а довод: Киневульф, «Христос» (до 800 г.) парафразирует четыре антифона, значит латинский текст старше 800 г.; Каброль (Revue Bénédictine, окт. 1905) считал иначе, и спор не закрыт. См. CLM-PHOS-VE-CYNEWULF-WITNESS."
+    "2026-12-28: Турстон (1905, с. 621–622) добавляет к датировке не конвенцию, а довод: Киневульф, «Христос» (до 800 г.) парафразирует четыре антифона, значит латинский текст старше 800 г.; Каброль (Revue Bénédictine, окт. 1905) считал иначе, и спор не закрыт. См. CLM-PHOS-VE-CYNEWULF-WITNESS.",
+    "2026-12-28: датировка стала спором двух современных друг другу текстов 1905 г.: Каброль относит пение «O» к «лёгким добавлениям» после VII–IX вв., Турстон возражает Киневульфом и Алкуином. Обе цитаты приведены в досье."
    ],
    "holds": [],
-   "limits": [
-    "Обе опоры — B1/A2 без первичного документа; тезис не может быть единственной опорой спорной датировки."
-   ]
+   "limits": "Две датировки (после VII–IX вв. у Каброля; до 800 г. у Турстона) существуют одновременно; ни одна не опирается на литургический памятник, современный событиям. Наша формулировка «VII–IX вв., предположительно» — компромисс между ними, а не доказанное решение."
   },
   {
    "id": "CLM-PHOS-VE-OLDEST-LIST-BNF17436",
@@ -6878,13 +6878,15 @@
    "level": "series",
    "projectLevel": false,
    "sourceIds": [
-    "SRC-PHOS-VE-THURSTON-1905"
+    "SRC-PHOS-VE-THURSTON-1905",
+    "SRC-PHOS-VE-CABROL-1905"
    ],
    "notes": [
     "Турстон, с. 621–622: «it is plain that the Latin text of these “great O’s” must have been familiar to the Anglo-Saxon poet, who probably wrote before A.D. 800».",
     "Полемика: Каброль, Revue Bénédictine, октябрь 1905, с. 494 — «subsequent ages made only slight additions to the Advent liturgy as established between the seventh and ninth centuries, as for example the singing of the O antiphons»; Турстон: «Every indication seems to me to show that these antiphons are much older than the ninth century».",
     "Это довод о тексте, а не о напеве: Киневульф парафразирует слова антифонов, музыка не свидетельствуется.",
-    "2026-12-28: Турстон опирается на открытие A. E. Cook (издание «Христа» 1900 г.): первая песнь поэмы «is seen to be founded almost exclusively upon the text of the “Great O's”, which are simply paraphrased one after another» (с. 620–621). Издание Кука не открывалось."
+    "2026-12-28: Турстон опирается на открытие A. E. Cook (издание «Христа» 1900 г.): первая песнь поэмы «is seen to be founded almost exclusively upon the text of the “Great O's”, which are simply paraphrased one after another» (с. 620–621). Издание Кука не открывалось.",
+    "2026-12-28: сторона Каброля прочитана напрямую — «L'Avent liturgique», Revue Bénédictine 22 (1905), с. 494–495: «Les grandes lignes liturgiques pour l'Avent étaient fixées dès le VIIe siècle, ou au plus tard au IXe. Les âges suivants ne firent que de légères additions, comme par exemple le chant des antiennes O». Турстон отвечает именно на эту фразу; теперь спор идёт между двумя прочитанными текстами одного года."
    ],
    "holds": [],
    "limits": "Поэма читалась только в переводах Голланца и Уитмана, приведённых Турстоном; датировка «до 800 г.» — его формулировка («probably wrote before A.D. 800»), а не наша. Спор с Кабролем не разрешён: обе датировки остаются в литературе. Атрибуция открытия — A. E. Cook (Yale, изд. 1900), по указанию Турстона; само издание Кука не читалось."
