@@ -1,4 +1,6 @@
-# Portfolio (EN) — working draft
+# Portfolio
+
+> Engineering totals are a historical 1 November 2026 snapshot. The ChatGPT Plus reliability case was added on 22 December 2026; aggregate totals were not recalculated. (EN) — working draft
 
 > CI census updated: 221,596 GitHub Actions runs currently available via the API for ten repositories in 2026 through 2026-11-03 21:05:16 UTC. Other portfolio metrics retain their 2026-11-01 snapshot. Previously deleted runs are not recoverable. See CI_RUNS_2026-11-03.csv and tools/measure_ci_runs.py.
 
@@ -125,6 +127,22 @@ An Astro SSG library on the French pastry tradition: chefs, techniques, recipes,
 Two systems that exist because agents generate reports faster than humans can read them. AuditRepo: passes → evidence → verification → dedup and root-cause → compact working MASTER → decision → verify → retire. Research: an evidence model with source classes A1–D, independent axes for access, locator, rights and publication, and typed HOLD flags. One root-authority document per repository; never selected by a date in a filename; read-only validators.
 
 **Scale.** 2,786 files and 120 MB of evidence · 2,076 documents and ≈3.9M words.
+
+**Recent delivery.** AuditRepo PR [#762](https://github.com/FedorMilovanov/AuditRepo/pull/762) was merged into MAIN: 118 commits and 566 changed files; merge HEAD `221c7d986dfdd98a5d69fa8e7171b373401908c9`. This is a verified tooling delivery, not a count of active tasks.
+
+**Applied investigation: ChatGPT Plus shared-usage reliability and Instant continuity.**
+
+**The problem.** My concern was not a request for a predictable deduction formula; it was whether a subscription provides enough sustained, uninterrupted working time. Rapid allowance depletion was not observed only during large engineering work on GB. I also noticed substantial usage during lower-complexity tasks such as MP3 retrieval, textology research and SUNO preparation. In a separate extended Astra session on the GB project, the interface appeared to show most of the five-hour allowance being consumed.
+
+**A distinct incident on 22 December 2026.** Approximately 3–4 ordinary SUNO and textology chats had **GPT-6.2 Sol Instant selected, not Default**; Higher Intelligence and Persistent were off. After Continue following the five-hour reset, the interface appeared to show GPT-6.3 Astra High; Astra was visible in at least two chats. During those continuations, the aggregate allowance indicator fell by approximately 40 percentage points. The chat count and meter change are estimates, not per-task usage records.
+
+**Separating policy from observation.** OpenAI's documentation distinguishes ordinary Instant text, which does not draw on the shared allowance, from higher-reasoning and advanced-model activity, which does. It also documents that existing conversations may become unavailable after a shared limit is reached even when a new Instant chat remains available. The model-selection article separately says that a Sol chat stays on Sol unless the user changes models. This makes the observed behavior worth investigating, but does not by itself prove which backend model served each turn.
+
+**What I did.** I compared the published rules with the account-side timeline and independent public reports, preserved evidence links and uncertainty boundaries, and published a technical report plus a cumulative evidence register. The product question is framed around sustained usable work time and continuity of context — not simply a desire for a more predictable deduction formula.
+
+**Evidence boundary.** The approximately 40-point change is an aggregate UI observation, not a per-task charge. No server-side per-turn record establishes the backend model, exact debit, routing cause or a billing error. No compensation is confirmed; Pro 100/200 performance was not tested and is not forecast here.
+
+**Evidence.** [AuditRepo #773](https://github.com/FedorMilovanov/AuditRepo/issues/773) · [public technical report #68583](https://github.com/openai/codex/issues/68583) · [shared usage rules](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits) · [model selection](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt) · [ChatGPT Plus](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus).
 
 ---
 

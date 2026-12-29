@@ -339,3 +339,33 @@
 | **Итого** | **221 596** | **348** |
 
 Machine-readable evidence: [CI_RUNS_2026-11-03.csv](CI_RUNS_2026-11-03.csv), воспроизводимый инструмент: [tools/measure_ci_runs.py](tools/measure_ci_runs.py), claim C-014 в CLAIMS.csv. Это число доступных на момент проверки runs; ранее удалённые GitHub workflow runs невосстановимы по API. Разницу с прежним числом **нельзя трактовать как прирост за два дня**. Внешние аудитории, выручка и процент успешности CI остаются вне этого доказательства.
+
+## 13. Дополнение 22.12.2026: надёжность ChatGPT Plus и поставка AuditRepo #762
+
+### C-042 — публичное досье по общей квоте и непрерывности Instant
+- **Что подтверждено:** опубликовано накопительное досье [AuditRepo #773](https://github.com/FedorMilovanov/AuditRepo/issues/773) и связанное публичное техническое обращение [#68583](https://github.com/openai/codex/issues/68583).
+- **Метод:** read-back публичных записей; сопоставление с официальными статьями OpenAI об общей квоте и выборе модели.
+- **Граница:** подтверждено наличие и публикация досье, но не backend-модель каждого запроса, per-turn списание или ошибка биллинга.
+
+### C-043 — число коммитов в AuditRepo PR #762
+- **Источник:** [merged PR #762](https://github.com/FedorMilovanov/AuditRepo/pull/762), состояние CLOSED/MERGED, merge HEAD `221c7d986dfdd98a5d69fa8e7171b373401908c9`.
+- **Метод:** GitHub Pull Request commits API, `per_page=100`: первая страница — 100 коммитов, вторая — 18; итог **118**.
+- **Статус:** CONFIRMED.
+
+### C-044 — число изменённых файлов в AuditRepo PR #762
+- **Источник:** GitHub Pull Request API metadata для [PR #762](https://github.com/FedorMilovanov/AuditRepo/pull/762).
+- **Метод:** поле `changed_files`; значение **566**.
+- **Статус:** CONFIRMED. Это число файлов в diff данного PR, не количество продуктов или текущих активных задач.
+
+### Ограничения пользовательского кейса ChatGPT Plus
+- Выбранная модель зафиксирована как **GPT-6.2 Sol Instant, не Default**; Higher Intelligence и Persistent были выключены.
+- После Continue интерфейс отображал GPT-6.3 Astra High; 3–4 чата и около 40 процентных пунктов общего индикатора — приблизительные пользовательские наблюдения.
+- Более простые задачи (поиск MP3, текстология, подготовка SUNO) и отдельная длительная Astra-сессия на GB также описаны как пользовательский опыт.
+- Эти наблюдения не являются серверной per-turn телеметрией и не доказывают фактическую backend-модель, точную стоимость задач, ошибку биллинга или право на компенсацию.
+
+### Состояние публикации на 22.12.2026
+- Research bilingual portfolio + claims: [PR #684](https://github.com/FedorMilovanov/Research/pull/684).
+- GitHub profile README: [PR #6](https://github.com/FedorMilovanov/FedorMilovanov/pull/6).
+- Website poetry/cinema section: [PR #7](https://github.com/FedorMilovanov/FedorMilovanov.github.io/pull/7).
+- Website product-reliability section (stacked on #7): [PR #10](https://github.com/FedorMilovanov/FedorMilovanov.github.io/pull/10).
+- Все перечисленные PR остаются предложениями к проверке владельцем; main не изменён этими PR, merge/deploy не выполнены.
