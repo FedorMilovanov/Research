@@ -3194,3 +3194,10 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 - `CLM-PHOS-VE-GREAT-O-ROMAN-ONLY` — мозарабский и амвросианский бревиарии великих «O» не знают; Киньонес 1535 (три антифона) отменён Пием V в 1568 г.
 - Уточнены примечания у `CLM-PHOS-VE-KNOX-FIRST-FULL` и `CLM-PHOS-VE-MELODY-NOT-ADVENT` (Грин о Мехлинском весперале и книге Гелмора — о напевах «O», не о нашем напеве).
 
+## PHOS-009: Турстон 1905 — две новые претензии, пробел закрыт (2026-12-28)
+
+- `CLM-PHOS-VE-ACROSTIC-ERO-CRAS` — `evidenceGap` снят: Турстон прочитан напрямую, `limits` переписан на реальное расхождение Турстон ↔ Берджерт.
+- `CLM-PHOS-VE-CYNEWULF-WITNESS` (новая) — Киневульф, «Христос» (до 800 г.) парафразирует Emmanuel, Clavis David, Oriens, Rex Gentium; Турстон против Каброля о датировке.
+- `CLM-PHOS-VE-THURSTON-INTONING` (новая) — таблица запевания на три церкви и счета «faciendo suum O» с суммами.
+- `CLM-PHOS-VE-ANTIPHONS-DATING`, `CLM-PHOS-VE-GREAT-O-ROMAN-ONLY`, `CLM-PHOS-VE-O-PITANCES` — добавлен второй, независимый свидетель (1905 к 1885).
+

@@ -3934,13 +3934,15 @@
     "SRC-PHOS-VE-HYMNOLOGY-ARCHIVE",
     "SRC-PHOS-VE-HYMNSOCIETY-T34",
     "SRC-PHOS-VE-WIKIPEDIA-OCE",
-    "SRC-PHOS-VE-GREEN-1885"
+    "SRC-PHOS-VE-GREEN-1885",
+    "SRC-PHOS-VE-THURSTON-1905"
    ],
    "notes": [
     "Феннер: «The seven great O antiphons probably date from the 8th century».",
     "Покни: антифоны «have been in use since at least the ninth century» — то есть нижняя граница у него IX в., а не VIII.",
     "Расхождение между «VIII в.» и «по крайней мере IX в.» в двух источниках — и есть причина статуса.",
-    "2026-12-28, A1: Грин (с. 221) даёт две опоры вместо конвенции — верхнюю границу «до 804 г.» (антифон O Clavis David упомянут в житии Алкуина, ум. 804) и атрибуцию Григорию по Одерику Сиенскому (1213): «has tantum septem posuit Gregorius in antiphonario». Это не делает VIII в. документом, но снимает формулировку «только конвенция»: есть печатная опора IV–IX вв."
+    "2026-12-28, A1: Грин (с. 221) даёт две опоры вместо конвенции — верхнюю границу «до 804 г.» (антифон O Clavis David упомянут в житии Алкуина, ум. 804) и атрибуцию Григорию по Одерику Сиенскому (1213): «has tantum septem posuit Gregorius in antiphonario». Это не делает VIII в. документом, но снимает формулировку «только конвенция»: есть печатная опора IV–IX вв.",
+    "2026-12-28: Турстон (1905, с. 621–622) добавляет к датировке не конвенцию, а довод: Киневульф, «Христос» (до 800 г.) парафразирует четыре антифона, значит латинский текст старше 800 г.; Каброль (Revue Bénédictine, окт. 1905) считал иначе, и спор не закрыт. См. CLM-PHOS-VE-CYNEWULF-WITNESS."
    ],
    "holds": [],
    "limits": [
@@ -5638,7 +5640,8 @@
     "SRC-PHOS-VE-HYMNOLOGY-ARCHIVE",
     "SRC-PHOS-VE-BURGERT-1921",
     "SRC-PHOS-VE-HYMNSOCIETY-T34",
-    "SRC-PHOS-VE-GREEN-1885"
+    "SRC-PHOS-VE-GREEN-1885",
+    "SRC-PHOS-VE-THURSTON-1905"
    ],
    "notes": [
     "Феннер: «the initial letter of each name for Christ spells S-A-R-C-O-R-E, which in reverse reads ero cras» — и сразу: «Scholars have debated whether this acrostic device was intentional or incidental».",
@@ -5649,10 +5652,10 @@
     "2026-12-28, Берджерт прочитан напрямую (интернет-архив, с. 62–63): акростих описан как факт («some vigilant observers have pointed out … Ero cras»), со ссылками на Грина (Archaeologia xlix, 223) и Турстона (The Month, cvi, 625, «may very probably have been designed»). Фраза о молчании средневековых писателей идёт после этого и означает отсутствие ранних свидетельств, а не отрицание акростиха.",
     "Довод «против» из-за числа антифонов (8–12) — формулировка Феннера; у Берджерта его нет: он, наоборот, показывает, что вариантность порядка в антифонариях была обычной.",
     "2026-12-28: попытка дойти до Грина и Турстона по интернет-архиву не удалась (полнотекстовый индекс не содержит «ero cras» в старых журналах), HathiTrust недоступен — путь остаётся через библиотечный каталог или Google Books.",
-    "2026-12-28: первоисточник акростиха найден и прочитан — Эверард Грин, «On the words O Sapientia in the Kalendar», Archaeologia 49 (1885), с. 223, прим. a (прочитано в Обществе антиквариев 11.12.1884). Грин печатает колонку букв S-A-R-C-O-R-E и прямо выводит «Ero cras», связывая его со словами «cras/crastina» (18 раз в службах сочельника). Это и есть то место, на которое ссылается Берджерт; «первое печатное обсуждение» датируется теперь 1884/85 г."
+    "2026-12-28: первоисточник акростиха найден и прочитан — Эверард Грин, «On the words O Sapientia in the Kalendar», Archaeologia 49 (1885), с. 223, прим. a (прочитано в Обществе антиквариев 11.12.1884). Грин печатает колонку букв S-A-R-C-O-R-E и прямо выводит «Ero cras», связывая его со словами «cras/crastina» (18 раз в службах сочельника). Это и есть то место, на которое ссылается Берджерт; «первое печатное обсуждение» датируется теперь 1884/85 г.",
+    "2026-12-28: Турстон прочитан напрямую (The Month, cvi, дек. 1905, с. 625): акростих он разбирает сам, называет его «a curious point», перечисляет антифоны в обратном порядке, выводит ERO CRAS с переводом «I shall be (with you) to-morrow», и склоняется к тому, что «the effect may very probably have been designed», опираясь на моду на акростихи у Эннодия, Седулия и на рунические подписи Киневульфа. Берджерт цитирует Турстона, а не наоборот — теперь это проверено, а не взято из пересказа."
    ],
-   "limits": "Грин (1885) прочитан по OCR; Турстон (The Month, cvi) остаётся непрочитанным, поэтому «первое печатное обсуждение» — это Грин, а не обязательно самое первое вообще. Ранняя история акростиха (кто заметил его до 1884 г.) не прослежена.",
-   "evidenceGap": "Турстон, «The Great Antiphons: Heralds of Christmas» (The Month, cvi, 625), не открыт.",
+   "limits": "Турстон (1905) и Грин (1885) склоняются к намеренности; Берджерт (1921, с. 63) возражает, что ни один церковный писатель той эпохи акростих не отметил. Ни та, ни другая сторона не называет средневекового свидетеля, который бы акростих указал, — поэтому формулировка досье остаётся «буквы складываются в ero cras; было ли это замыслом — спорно».",
    "nextCheck": "Найти Archaeologia xlix (1886) и The Month cvi (1901–1905) в интернет-архиве; установить, кто первым напечатал «ero cras»."
   },
   {
@@ -6787,10 +6790,12 @@
    "level": "series",
    "projectLevel": false,
    "sourceIds": [
-    "SRC-PHOS-VE-GREEN-1885"
+    "SRC-PHOS-VE-GREEN-1885",
+    "SRC-PHOS-VE-THURSTON-1905"
    ],
    "notes": [
-    "2026-12-28, A1: Everard Green, Archaeologia 49 (1885), с. 233–234; уставы цитируются по печатным изданиям (Surtees Society 1842 для Дарема; статуты Сарума и Св. Павла)."
+    "2026-12-28, A1: Everard Green, Archaeologia 49 (1885), с. 233–234; уставы цитируются по печатным изданиям (Surtees Society 1842 для Дарема; статуты Сарума и Св. Павла).",
+    "2026-12-28: Турстон (с. 628–630) даёт то же явление подробнее и с суммами (Рамси, Абингдон, Сент-Суизин, Вустер, Бери £49 19s. 9d., «De modo faciendi O» по Harl. 1005) — теперь у претензии два независимых свидетеля, 1885 и 1905."
    ],
    "holds": [],
    "limits": "Средневековые уставы читались в цитатах Грина, а не в оригиналах. Формулировка «питансы» — латинско-английская практика, не римская."
@@ -6840,14 +6845,53 @@
    "level": "series",
    "projectLevel": false,
    "sourceIds": [
-    "SRC-PHOS-VE-GREEN-1885"
+    "SRC-PHOS-VE-GREEN-1885",
+    "SRC-PHOS-VE-THURSTON-1905"
    ],
    "notes": [
     "Грин, приложение (A), с. 236: «in the Mozarabic Breviary and in the Ambrosian Breviary, which last is still the proud possession of the See of Milan, no great O's are to be found».",
-    "О Киньонесе: «in the first edition of 1535 no antiphons are to be found; and in the later editions … the great O's of Advent reduced to the three last»; булла Пия V «Quod a nobis postulat» датирована 25 июня 1568 г., книга была в употреблении 33 года (1535–1568)."
+    "О Киньонесе: «in the first edition of 1535 no antiphons are to be found; and in the later editions … the great O's of Advent reduced to the three last»; булла Пия V «Quod a nobis postulat» датирована 25 июня 1568 г., книга была в употреблении 33 года (1535–1568).",
+    "2026-12-28: Турстон (The Month, cvi, с. 626) подтверждает независимо от Грина: «in the Mozarabic, or distinctly Spanish rite, it appears that our set of O antiphons have never been in use», вместо них — долгий возглас «O!»; там же испанское имя праздника Nuestra Señora de la O и Толедский собор 656 г. как объяснение даты 18 декабря."
    ],
    "holds": [],
    "limits": "Изложено по Грину (1885); сами бревиарии (мозарабский, амвросианский, Киньонеса) не открывались."
+  },
+  {
+   "id": "CLM-PHOS-VE-CYNEWULF-WITNESS",
+   "topic": "Киневульф, «Христос» (до 800 г.) — независимый свидетель латинского текста антифонов",
+   "claim": "Англосаксонская поэма «Христос» Киневульфа развёртывает идеи четырёх великих «O» (Emmanuel, Clavis David, Oriens, Rex Gentium), и это значит, что латинский текст антифонов был знаком поэту, писавшему, вероятно, до 800 г. Отсюда Турстон (1905) отвергает мнение Каброля, относившего пение «O» к позднейшим добавлениям VII–IX вв., и не видит оснований считать антифоны моложе остального римского антифонария или времени Григория Великого.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "level": "series",
+   "projectLevel": false,
+   "sourceIds": [
+    "SRC-PHOS-VE-THURSTON-1905"
+   ],
+   "notes": [
+    "Турстон, с. 621–622: «it is plain that the Latin text of these “great O’s” must have been familiar to the Anglo-Saxon poet, who probably wrote before A.D. 800».",
+    "Полемика: Каброль, Revue Bénédictine, октябрь 1905, с. 494 — «subsequent ages made only slight additions to the Advent liturgy as established between the seventh and ninth centuries, as for example the singing of the O antiphons»; Турстон: «Every indication seems to me to show that these antiphons are much older than the ninth century».",
+    "Это довод о тексте, а не о напеве: Киневульф парафразирует слова антифонов, музыка не свидетельствуется."
+   ],
+   "holds": [],
+   "limits": "Поэма читалась только в переводах Голланца и Уитмана, приведённых Турстоном; датировка «до 800 г.» — его формулировка («probably wrote before A.D. 800»), а не наша. Спор с Кабролем не разрешён: обе датировки остаются в литературе."
+  },
+  {
+   "id": "CLM-PHOS-VE-THURSTON-INTONING",
+   "topic": "Турстон 1905: таблица запевания и счета «faciendo suum O»",
+   "claim": "Турстон даёт таблицу того, кто запевал каждое «O» во Флёри, Руанском соборе и Бери-Сент-Эдмундс (аббат/приор → канцлер/декан → архидиакон Вексена → архиепископ и т. д.), и приводит монастырские счета «за своё O»: в Рамси — 5s. 2d. на пиво, рыбу, пряности и миндаль; в Абингдоне 20s. за O Radix Jesse и 30s. за O Rex Gentium; «Lignar» платил 23s. 2d. за O Emmanuel; в Сент-Суизине 19s. на вино и пряности; в Вустере под это отписали доход с мельницы; в Бери-Сент-Эдмундс общий расход £49 19s. 9d. Это быт, а не происхождение текста.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "level": "series",
+   "projectLevel": false,
+   "sourceIds": [
+    "SRC-PHOS-VE-THURSTON-1905"
+   ],
+   "notes": [
+    "Турстон, с. 627–628: таблица «Fleury / Rouen Cathedral / Bury St. Edmunds» на восемь антифонов, включая O Virgo Virginum (в Бери — «Guardians of the Shrine»).",
+    "Там же: «Nine antiphons seem to have been sung at Bury St. Edmunds» — у Грина (1885) для Бери названо девять питансовых дней, то есть счёт дней и счёт антифонов сходятся, но это разные величины.",
+    "С. 629: неопубликованное «De modo faciendi O» из Harl. 1005, fol. 64b — 22 галлона пива в трапезной против 2 в покоях приора, «smelt in pane» как третье блюдо, требование к камерарию при невозможности «recompenset».",
+    "С. 630: Дарем — «a solemme banquett … of figs and raysinges, aile and caikes»."
+   ],
+   "holds": [],
+   "limits": "Суммы и уставы читались в передаче Турстона (по Кирку, Китчену, архидиакону Хейлу, Harl. 1005); сами отчётные книги не открывались. Пересчёт на современные деньги не делался."
   }
  ]
 }
