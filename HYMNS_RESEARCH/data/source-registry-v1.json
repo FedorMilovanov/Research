@@ -4977,7 +4977,7 @@
    "id": "SRC-HYMH004-ZON-1996",
    "title": "Bennett Zon, \"The origin of 'Adeste fideles'\", Early Music 24/2 (Oxford University Press, May 1996), pp. 279-288, doi:10.1093/earlyj/XXIV.2.279",
    "url": "https://go.gale.com/ps/i.do?id=GALE%7CA18378884&v=2.1&it=r&p=AONE",
-   "type": "The standard modern study of the hymn's origin; read here only as the search-engine extract of the Gale Academic OneFile record, which reproduces long verbatim passages",
+   "type": "The standard modern study of the hymn's origin; read here as two search-engine extracts of the same article (the Gale Academic OneFile record and the Free Online Library reprint, the latter carrying the body with its endnotes)",
    "evidenceClass": "C",
    "accessState": "PARTIAL_OBJECT",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -4993,12 +4993,53 @@
     "\"Stephan judges that the first manuscript to include Adeste dates from around 1745\" — the undated manuscript reproduced in Stephan's 1947 article",
     "\"the well-known duple-metred tune first found in print in An Essay on the Church Plain Chant (1782)\" — an independent statement of the first printed music",
     "\"Wade ascribes authorship to no tune in any of his volumes\" — the compiler never names himself as author",
-    "Wade's manuscripts \"point to England instead\" of Douai, and their Masses carry foreign embassy chapel headings (Missa Sardonica, Hyspanica, Italica, Portugallis, Polonica)"
+    "Wade's manuscripts \"point to England instead\" of Douai, and their Masses carry foreign embassy chapel headings (Missa Sardonica, Hyspanica, Italica, Portugallis, Polonica)",
+    "The Free Online Library reprint prints the shelfmark in full: \"Cantus Diversi (1751) [Lancashire, Stonyhurst College Archives, Ms. C VII. 7]\" — the final \"7\" that the Gale extract cut off",
+    "Footnote 29: \"The Evening-Office (1760), p. [335]. This is the first known printing of the text to Adeste fideles\" — a page locator for the first text print",
+    "Footnote 30: \"The Evening-Office (1773) [Rogers], pp. 359-60\" — a second, later text print named in the notes",
+    "On Stephan: \"misreading Wade's obituary, Stephan promotes the plausible view that Wade was author of at least the text, if not the tune\"; the obituary means \"contemporary church music and plainchant\", not Latin",
+    "The seven earliest versions are listed in order: Modus Intonandi Gloria Patri (1750); Vesperale Novum (1750); Cantus Diversi (1751); Vesperale Novum (1754); Antiphonae (1760); Cantus Diversi (1761); The Heptenstall Vesperal",
+    "Wade's surviving work is dated \"from 1737 to 1774\", and the manuscripts carry Masses with foreign embassy chapel headings, which the article reads against Bernard Ward's Douai residency"
    ],
    "limits": [
     "Not the article itself: only a search-engine extract of the Gale record, whose text is verbatim but partial. The article must be opened before anything here is quoted in a product.",
     "Class C accordingly: context and corroboration, never the sole support of a claim.",
-    "The extract merges the article's body with Gale's own abstract and keywords; the sentence boundaries inside it cannot be relied on."
+    "The extract merges the article's body with Gale's own abstract and keywords; the sentence boundaries inside it cannot be relied on.",
+    "The fuller Free Online Library reprint reproduces the article's body with its endnotes but is still a third-party transcription; the publisher's PDF was not opened, so class C is unchanged",
+    "The reprint's endnotes let the article be cited by note number (29, 30) rather than by page of the journal"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-STEPHAN-1947",
+   "title": "Dom John Stephan, OSB, \"Adeste Fideles: A Study on its Origin and Development\" (Buckfast Abbey, 1947) — the founding study of the hymn's manuscript sources, read as a full-text web transcription",
+   "url": "https://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/Images/Stephan/adeste_fideles_a_study_on_its_or.htm",
+   "type": "Monograph, read here as a web transcription of the 1947 booklet (chapters I-III and the argument about the Stonyhurst copy); the booklet's photographic plates are not part of the transcription",
+   "evidenceClass": "B1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD",
+    "ARCHIVE_HOLD"
+   ],
+   "supports": [
+    "\"At present the earliest known Mss. sources are: 1. the Conglowes copy, of 1746 (or 1749, according to Dr. Grattan Flood); 2. the Stonyhurst copy, of 1750; 3. the Henry Watson Music Library copy, of 1751; 4 and 5. the two copies preserved at St. Edmund's College, Old Hall, date 1760; 6. the JACOBITE Ms.\" — the Stonyhurst manuscript is dated 1750 here and the Manchester copy 1751, so the two years are not variants of one slip",
+    "\"The Stonyhurst copy (of 1750) i.e. only a few years later, has the name altered to JOSEPHUM, which can be explained by the likely supposition that this particular copy … was written for the benefit of the English College at Lisbon, where King John V had died in that year\" — an explicit date statement plus the reasoning behind it",
+    "\"A closer examination of the Stonyhurst Ms. reveals that this copy was made by J. F. Wade for the use of the English College at Lisbon\" — the study rests on the manuscript itself, examined through a photograph supplied by the college",
+    "Five of the six copies \"are signed and dated by the writer himself\"; the sixth (Maurice Frost's) lost its title page — so a date given for the Stonyhurst copy can in principle be read off its own title page",
+    "All the signed manuscripts carry \"Ad usum Chori Anglorum—Joannes Franciscus Wade scripsit\", and \"scripsit need not only connote the meaning of copied, but may also include composed\"",
+    "\"All the MSS. which have come down to us are in Wade's handwriting, and, with the exception of the chorus in the Jacobite Ms., the text is invariably the same in each of them, with only slight differences in the punctuation\" — the manuscript tradition is textually stable apart from the chorus",
+    "The chorus of the undated manuscript reads \"Venite adorate\" twelve times over, while the later copies correct it to \"Venite adoremus\" — the direction of change is stated explicitly",
+    "On the manuscript allegedly at Glasgow: the study prints the Glasgow librarian's answer that there is \"no trace whatsoever that such a Ms. is now, or has ever been, in the Euing Collection\", i.e. it declares that reference faked",
+    "It denies any print before 1782: the manuscripts' text \"was reproduced with exact faithfulness in the first printed editions of the 'Essay or Instruction for Learning the Church Plain Chant' of 1782 and 1789\"",
+    "The earliest literary echoes it accepts are an \"Air Anglois\" in a Paris theatre (1744) and a Dublin tradition of 1748; it knows no printed hymn text before 1782"
+   ],
+   "limits": [
+    "Read as a web transcription: no page numbers of the 1947 booklet are preserved, and the plates (Fig. 2 and the reproduction of the Stonyhurst page) are not visible, so neither can be checked here",
+    "Class B1: a secondary study of documents, not the documents; its conclusions are dated and partly superseded (Zon 1996, corrected below)",
+    "The transcription runs to eight chunks; chapters IV-V and the endnotes were not read in this pass",
+    "Contested points recorded rather than adopted: the Lisbon explanation of JOSEPHUM (rejected by the Hymnology Archive, which reads the embassy-chapel headings as evidence of London use), the denial of the Glasgow Euing manuscript (contradicted by Zon 1996 and the Glasgow catalogue entry quoted there), and the reading of Wade's obituary (Zon: Wade taught church song, not Latin)"
    ]
   },
   {

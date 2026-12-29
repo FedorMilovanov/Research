@@ -5048,7 +5048,9 @@
    "notes": [
     "The spread of dates for the lost copy is the one genuinely live disagreement in this claim and is recorded as such, not averaged.",
     "Zon's own list of \"the earliest versions\" starts in 1750, because he lists only dated manuscripts; the undated Jacobite copy sits outside that list.",
-    "Wade ascribes authorship to no tune in any of his volumes (Zon), which is why the attribution question cannot be settled from the manuscripts alone."
+    "Wade ascribes authorship to no tune in any of his volumes (Zon), which is why the attribution question cannot be settled from the manuscripts alone.",
+    "The witness list in this claim says \"Cantus Diversi 1751, Stonyhurst\": that year follows Zon (1996) and the Hymnology Archive, while Stephan (1947) dates the same copy 1750 — the disagreement is recorded in AF-07 and should be cited, not flattened",
+    "Stephan (1947) prints the Glasgow librarian's denial that any Wade manuscript is, or ever was, in the Euing Collection, which contradicts the Glasgow entry (GB 247 MS Euing R.d.90²) quoted by Zon and used in the reference literature; both statements stand in the register as a conflict"
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5062,7 +5064,7 @@
   {
    "id": "CLM-HYMH004-AF-02",
    "topic": "Adeste fideles: what \"Cantus Diversi 1751\" is",
-   "claim": "The \"Cantus Diversi\" of 1751 is a manuscript, not a printed book: Stonyhurst College Archives, MS C vii 7, pp. 181-183, made probably for Nicholas King, in triple metre, with the refrain already revised to \"Venite adoremus\". The shelfmark is confirmed independently by Zon (1996) and by the reference literature, and the holding institution's 2024 descriptive catalogue places its C VII section at p. 158 — but that catalogue's entry has not been read.",
+   "claim": "The \"Cantus Diversi\" of 1751 is a manuscript, not a printed book: Stonyhurst College Archives, MS C vii 7, pp. 181-183, made probably for Nicholas King, in triple metre, with the refrain already revised to \"Venite adoremus\". The shelfmark now rests on two independent exact-locator descriptions (Zon 1996 prints \"Ms. C VII. 7\"; the Hymnology Archive gives \"MS C vii 7, pp. 181-183\") and on a reproduction of one of its pages in Stephan's 1947 study. Its year is another matter: see AF-07.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-HA-ADESTE",
@@ -5072,29 +5074,35 @@
    "notes": [
     "The manuscript/print confusion is the single most common error about this hymn: ESTC cannot settle it, because ESTC catalogues printed books.",
     "Zon's list places this manuscript third among the earliest dated witnesses, after the two 1750 volumes.",
-    "Stephan's inference that the copy was made for the English College at Lisbon is doubted by the reference literature, which reads the embassy-chapel headings in the same volume as evidence of London use."
+    "Stephan's inference that the copy was made for the English College at Lisbon is doubted by the reference literature, which reads the embassy-chapel headings in the same volume as evidence of London use.",
+    "\"Downgraded, not cleared\": the locator moved from LOCATOR_HOLD to ARCHIVE_HOLD in pass 45 — the shelfmark and pages are now attested by two exact-locator descriptions, but the manuscript itself has still not been examined and the holding institution's 2024 catalogue entry remains unread",
+    "The remaining locator gap is measured, not guessed: the catalogue's own table of contents puts section C VII at p. 158, while the PDF reader returns only its first 32 pages",
+    "The 2024 catalogue warns in its introduction that some Stonyhurst manuscripts were moved to the Province Archives in London around 2000 and that items in italics are missing or removed; the entry for C VII 7 must still be read to rule that out, which is why the hold is renamed rather than dropped"
    ],
    "holds": [
-    "LOCATOR_HOLD",
+    "ARCHIVE_HOLD",
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "The manuscript and the catalogue entry were not examined; pages 181-183 are the reference literature's, not a collation.",
-    "Zon's extract prints the shelfmark truncated (\"Ms. C VII\"), so the final \"7\" rests on the reference literature."
+    "The manuscript was not examined; pages 181-183 are the reference literature's, not a collation, and no facsimile of them was read (Stephan's plate is not visible in the transcription)",
+    "The year is disputed between the two descriptions that agree on everything else: 1750 in Stephan (1947), 1751 in Zon (1996) and the Hymnology Archive (2020) — see AF-07",
+    "Stephan's \"made for the English College at Lisbon\" is doubted by the reference literature, which reads the embassy-chapel headings in the same volume as evidence of London use"
    ],
    "projectLevel": true
   },
   {
    "id": "CLM-HYMH004-AF-03",
    "topic": "Adeste fideles: the first printed text",
-   "claim": "The Latin text was first printed in The Evening Office of the Church, in Latin and English, Containing the Vespers or Even-Song, for All Sundays and Festivals of Obligation (1760), text only, in four stanzas, in parallel Latin and English columns.",
+   "claim": "The Latin text was first printed in The Evening Office of the Church, in Latin and English, Containing the Vespers or Even-Song, for All Sundays and Festivals of Obligation (1760), text only, in four stanzas, in parallel Latin and English columns. A page locator now exists in the secondary literature: Zon's note 29 cites \"The Evening-Office (1760), p. [335]\" as \"the first known printing of the text to Adeste fideles\", and his note 30 names a second print, The Evening-Office (1773), pp. 359-60.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-HA-ADESTE"
    ],
    "notes": [
     "This is the text layer: no music in 1760.",
-    "The same source notes that the volume is only believed to have been produced by Wade, partly because the 1773 edition was \"Printed for J.F.W.\"; the producer of the 1760 edition is not documented."
+    "The same source notes that the volume is only believed to have been produced by Wade, partly because the 1773 edition was \"Printed for J.F.W.\"; the producer of the 1760 edition is not documented.",
+    "The page number is Zon's (class C: a third-party transcription of the article), not a collation of the 1760 volume; the brackets around [335] are his",
+    "Stephan (1947) independently puts the first printing later still — \"the first printed editions of the 'Essay or Instruction for Learning the Church Plain Chant' of 1782 and 1789\" — that is, he knows no printed hymn before 1782 at all, which is a negative for the 1760 text and is recorded as such rather than adopted"
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5181,6 +5189,34 @@
     "Read from OCR of a microfilmed copy; the notation could not be read, so nothing is claimed about the melody's metre or its identity with Wade's later form.",
     "The two-column layout interleaves in the OCR: stanzas 1 and 2 are quoted whole, stanzas 3–4 only in fragments, and their order is not certain.",
     "This copy is Part Second only; Parts First and Third were not read."
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-AF-07",
+   "topic": "Adeste fideles: the year of the Stonyhurst manuscript — 1750 against 1751",
+   "claim": "Two exact-locator descriptions of the same Stonyhurst manuscript disagree about its year. Stephan (1947) prints, \"the Stonyhurst copy, of 1750\", repeats the year in his argument (\"the Stonyhurst copy (of 1750) … has the name altered to JOSEPHUM … where King John V had died in that year\"), and lists the Henry Watson Music Library copy separately as 1751. Zon (1996) and the Hymnology Archive (2020) call the same Stonyhurst manuscript Cantus Diversi (1751). Both sides agree it is Wade's manuscript, at Stonyhurst, MS C vii 7, in triple metre, with the refrain revised to \"Venite adoremus\". No source read quotes the manuscript's own title-page date, and Stephan's reproduction of the page cannot be read in the available transcription, so the question stays open.",
+   "claimStatus": "RESEARCH_OPEN",
+   "sourceIds": [
+    "SRC-HYMH004-STEPHAN-1947",
+    "SRC-HYMH004-ZON-1996",
+    "SRC-HYMH004-HA-ADESTE"
+   ],
+   "notes": [
+    "Stephan's 1750 is not a slip for the Manchester volume: he lists that copy separately, as 1751, in the same sentence of the same list.",
+    "The two statements are not of the same kind. Stephan's is a date assertion about the copy, supported by an argument (the JOSEPHUM prayer explained by John V's death in 1750); the later descriptions give 1751 without quoting a title page, and the 1751 may descend from Lightwood's note that Wade was a \"pensioner\" in Nicholas King's house in 1751 rather than from the manuscript's own date.",
+    "Practical rule for cards: write \"Cantus Diversi, Stonyhurst MS C vii 7 (dated 1751 by Zon and Fenner, 1750 by Stephan)\" or name the source followed. A bare \"1751\" silently drops a published disagreement; a bare \"1750\" drops the modern consensus.",
+    "The same literature disagrees about whether the Glasgow Euing Wade manuscript exists at all (Stephan: \"no trace whatsoever\"; Zon and the Glasgow catalogue: GB 247 MS Euing R.d.90²), so the manuscript list of this hymn cannot be quoted as settled.",
+    "Nothing here changes the layers of the printed hymn: the first printed text remains the Evening Office of 1760, whatever the manuscript's year."
+   ],
+   "holds": [
+    "EVIDENCE_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "limits": [
+    "Neither the manuscript nor a readable reproduction was examined; the year rests on two descriptions that disagree.",
+    "Stephan's booklet was read as a web transcription without its plates, so the reproduced page (which would show the date) could not be checked.",
+    "The disagreement was not traced to a library: the Stonyhurst 2024 catalogue entry for C VII 7 remains unread (see AF-02)."
    ],
    "projectLevel": true
   },
