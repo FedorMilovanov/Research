@@ -15,7 +15,7 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 57 | 68 |
+| `ARCHIVE_HOLD` | 58 | 68 |
 | `LOCATOR_HOLD` | 74 | 54 |
 | `EVIDENCE_HOLD` | 25 | 42 |
 | `RIGHTS_HOLD` | 238 | 76 |
@@ -110,6 +110,8 @@
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-DANIEL-1844-SCAN` — Hermann Adalbert Daniel, Thesaurus hymnologicus, t. II (Leipzig: J. T. Loeschke, 1844) — скан Internet Archive `thesaurushymnol02danigoog` (New York Public Library, Google)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-DRIVE-ARCHIVE-2026-12` — Google Drive, архив «РУССКИЕ БАПТИСТЫ»: лист управления каталога (первая вкладка) и сквозной поиск Drive по именам файлов и по полному тексту  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `PRIVATE_STUDY_ONLY`
 - `SRC-PHOS-VE-FENNER-2014` — Chris Fenner, «VENI EMMANUEL and its manuscript sources», The Hymn 65/1 (зима 2014), 21–26  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-GUILLOUX-2012` — Fabien Guilloux, «Musique et liturgie aux cordelières de Saint-Marcel, à propos de quatre processionnaux manuscrits (15e-17e siècles)», Archivum franciscanum historicum 105 (2012), 9–50  

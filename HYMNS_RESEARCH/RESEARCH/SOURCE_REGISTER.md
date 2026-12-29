@@ -3155,3 +3155,16 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - с. xcvi — «the Antiphons which he loved bear traces of monastic influence»; «would, on the recurrence of each Advent season, join in the chanting of the Antiphons which he so aptly paraphrased».
 - Таблица дат: «750 (ca.). Cynewulf born», «825 (ca.). Cynewulf dies», «735–804. Alcuin's life».
 - Граница: прочитано введение, не поэма и не примечания; отдельного раздела с перечнем антифонов не встретилось.
+
+## PHOS-009: архивный каталог Drive запрошен — песенного раздела нет (2026-12-28)
+
+- `SRC-PHOS-VE-DRIVE-ARCHIVE-2026-12` — Google Drive, архив «РУССКИЕ БАПТИСТЫ»: прочитан лист управления
+  (первая вкладка) и выполнены два сквозных поиска. Класс A1, `PARTIAL_OBJECT`, `COARSE_LOCATOR_ONLY`,
+  `PRIVATE_STUDY_ONLY`, `REFERENCE`; holds: `ARCHIVE_HOLD`, `PUBLICATION_HOLD`.
+- Что видно: потоки архива — «NEW PDF», «PERIODICALS», «PHOTO ARCHIVE / ARTICLE-READY», «Missing Downloads»,
+  «Article Dossiers», «Links», «Official PDF Sources»; периодика — «Баптист» 1907–1910, «Христианин»
+  1906–1910, «Утренняя звезда» 1910, «Братский вестник» 1945. Песенного раздела нет.
+- Поиск по именам файлов на «Гусли» / «песенник» — 0 совпадений; поиск по полному тексту на «Эммануил» —
+  4 файла, все четыре — внутренние аудиторские отчеты о статье цикла от 2026-12-27 (не первоисточники,
+  адреса и идентификаторы приватны и в репозиторий не внесены).
+- Граница: экспорт таблицы через коннектор отдаёт только первую вкладку; остальные листы не читались.
