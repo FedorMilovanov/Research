@@ -7002,9 +7002,9 @@
    "url": "https://archive.org/details/archaeologiaopt149sociuoft",
    "type": "Статья в трудах Общества антиквариев: история великих «O»-антифонов, их число по церквам, календарные заметки, акростих",
    "evidenceClass": "A1",
-   "accessState": "PARTIAL_OBJECT",
+   "accessState": "FULL_OBJECT_VERIFIED",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
-   "rightsState": "RIGHTS_UNKNOWN",
+   "rightsState": "PUBLICATION_ELIGIBLE",
    "publicationState": "REFERENCE",
    "holds": [
     "RIGHTS_HOLD"
@@ -7029,7 +7029,7 @@
     "с. 240, приложения (G) и (H) — в Линкольне при «O» звонили в «lady-bells» пять раз; Обри (1686–7) о западном обычае: «O Sapientia (Decemb. 16) is a great day observed by the Schoole-boies»",
     "с. 240–241 — таблица евангельских и ветхозаветных оснований семи «O» по Вульгате (Eccl. xxiv, Sap. viii, Judith xvi и т. д.); OCR перепутал колонки, точное соответствие стиха антифону требует страницы-изображения"
    ],
-   "limits": "Читался OCR-слой (скан Internet Archive, UofT). Прочитаны с. 217–241, то есть статья и приложения (A)–(H) целиком, кроме последней части «Proofs and Authorities» (с. 241 и далее). Средневековые уставы и бревиарии цитируются Грином по печатным изданиям, сами издания не сверялись. Таблица вульгатных оснований в OCR идёт перепутанными колонками. RIGHTS_HOLD на перепечатку изображения сохраняется."
+   "limits": "Читался OCR-слой (скан Internet Archive, UofT). Прочитаны с. 217–241, то есть статья и приложения (A)–(H) целиком, кроме последней части «Proofs and Authorities» (с. 241 и далее). Средневековые уставы и бревиарии цитируются Грином по печатным изданиям, сами издания не сверялись. Таблица вульгатных оснований в OCR идёт перепутанными колонками. 2026-12-27: права сняты с «неизвестно» по определению самого хранилища — `possible-copyright-status: NOT_IN_COPYRIGHT`, `copyright-evidence`: «no visible notice of copyright; stated date is 1885» (запись 2007 г., регион US), полный текст отдаётся без абонемента, 296 листов, `_djvu.txt` 659 031 Б. `RIGHTS_HOLD` сужен: он теперь про перепечатку изображения скана (лицензии на скан в метаданных нет), а не про цитирование текста."
   },
   {
    "id": "SRC-HF-BIBLEHUB-GNT",

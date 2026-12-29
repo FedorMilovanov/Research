@@ -129,3 +129,9 @@ python3 SUNO_HYMNS/scripts/check_revision_consistency.py
 `OPEN_HOLDS` пересобран (ARCHIVE=63/82 LOCATOR=78/64 EVIDENCE=27/49 RIGHTS=233/86);
 `validate_department_layout.py --check` — PASS. Числа держателей зависят от числа тезисов: сверять
 `render_hold_ledger.py`, а не строку выше.
+
+**Обновление 2026-12-27, после слияния #727.** #705 влит в main (merge `4d6eb22`, затем моё слияние main в ветку —
+`b9865292`). Счёт на слитом дереве: **310 источников / 371 тезис**, 5 псевдонимов (305 различных свидетелей),
+9 работ / 21 кандидат / 2 соседних в `track-catalog-v1.json`; `audit` — «ПРОБЛЕМ НЕТ»; `OPEN_HOLDS` пересобран
+(ARCHIVE=62/83 LOCATOR=78/64 EVIDENCE=27/49 RIGHTS=246/86); `validate_department_layout.py` — PASS.
+Строки выше («248 / 307», «285 / 351») — история порядка вливаний, не текущее число.

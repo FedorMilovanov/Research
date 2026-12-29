@@ -14,7 +14,8 @@
 3. **Миграция в HYMNS_RESEARCH/** — из `HYMNSFORGOD_VERIFICATION/` в согласованную структуру
 4. **Синхронизация с HYMH-004** — publication layers тех же гимнов; 6 точек согласования
 5. **Реестровые записи** — 9 9 HF sources + 11 11 HF claims добавлены в JSON-реестры
-6. **Валидация пройдена** — `validate_project_registry.py` ✅ (277 sources, 307 claims)
+6. **Валидация пройдена** — `validate_project_registry.py` ✅ (на момент сдачи полосы: 277 sources, 307 claims;
+   в общем реестре на 2026-12-27 — **310 sources, 371 claims**, сверять по гейту, а не по этому файлу)
 
 ---
 
@@ -24,6 +25,9 @@
 |--------|-----|--------------|
 | `source-registry-v1.json` | 268 sources | 277 sources (+9) |
 | `claim-ledger-v1.json` | 296 claims | 307 claims (+11) |
+
+Таблица — срез на момент полосы HF-001 (+9 источников, +11 тезисов), а не текущее состояние:
+остальные полосы писали в те же файлы, и на 2026-12-27 гейт печатает **310 sources / 371 claims**.
 
 ---
 
@@ -50,8 +54,8 @@
 ```
 HYMNS_RESEARCH/
 ├── data/
-│   ├── source-registry-v1.json     (277 sources: +9 9 HF sources)
-│   └── claim-ledger-v1.json        (307 claims: +11 11 HF claims)
+│   ├── source-registry-v1.json     (277 sources на момент полосы: +9 HF sources)
+│   └── claim-ledger-v1.json        (307 claims на момент полосы: +11 HF claims)
 ├── RESEARCH/
 │   ├── DOSSIER_HF-001_HYMNSFORGOD_VERIFICATION.md  ← основное досье
 │   ├── DOSSIER_HYMH-004_SIX_CAROLS_PUBLICATION_LAYERS.md  ← из PR #702
