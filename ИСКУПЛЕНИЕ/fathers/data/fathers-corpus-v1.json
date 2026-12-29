@@ -1674,11 +1674,13 @@
     {
       "cardId": "21",
       "father": "John Calvin",
-      "work": "Commentarii in Epistolas canonicas on 1 John 2:2 (Genève: Jean Crespin, 1551; CO 55:310) & Rom. 5:18 (CO 49:100)",
+      "work": "Commentarii in Epistolas canonicas on 1 John 2:2 (Genève: Jean Crespin, 1551; CO 55:310) & Rom. 5:18 (CO 49, col. 101 — A1 / EXACT_LOCATOR_VERIFIED / PARTIAL_OBJECT; CO 49, col. 100 contains the Rom. 5:18 lemma)",
       "language": "Latin",
-      "edition": "calviniopera.droz.org (Index Aureliensis 129.853) + Cox/Beman & Goodwin 1651 Latin (CO 55 print scan LOCATOR_HOLD)",
-      "keyPhrase": "Omitto phreneticorum deliria... Sufficienter pro toto mundo passum esse Christum, sed pro electis tantum efficaciter; Communem omnium gratiam facit, quia omnibus exposita est, non quod ad omnes extendatur re ipsa",
-      "verification": "Resolves docs/research/atonement/21_ §16.5 open publication date (1551) and verifies opening Latin of 1 John 2:2 & Rom. 5:18"
+      "edition": "UNIGE Archive ouverte unige:650, Tome 49 (bf_433x_77.pdf; PDF p. 85; SHA-256 8a20b17192977adccc8e5af7f9cf80f9ecc16009ddba981467b021bdf752463c); Cox/Beman & Goodwin 1651; Klempa 1962; Beach 2011; CO 55:310 second half print scan LOCATOR_HOLD",
+      "keyPhrase": "Omitto phreneticorum deliria... Sufficienter pro toto mundo passum esse Christum, sed pro electis tantum efficaciter; Communem omnium gratiam facit, quia omnibus exposita est, non quod ad omnes extendatur re ipsa. Nam etsi passus est Christus pro peccatis totius mundi, atque omnibus indifferenter Dei benignitate offertur, non tamen omnes apprehendunt.",
+      "verification": "Resolves docs/research/atonement/21_ §16.5 publication date (1551); 1 John 2:2 Latin opening is attested by printed transmissions; Rom. 5:18 wording and punctuation visually verified in UNIGE Tome 49 (CO XLIX, 1892), PDF p. 85, col. 101; exact locator A1 / EXACT_LOCATOR_VERIFIED / PARTIAL_OBJECT; prior col. 100 is the Rom. 5:18 lemma; CO 55:310 second half remains LOCATOR_HOLD; rights and publication unchanged — see docs/research/atonement/34_ §4.271",
+      "locatorState": "CO 49, col. 101 — EXACT_LOCATOR_VERIFIED; CO 55:310 second half — LOCATOR_HOLD",
+      "evidenceClass": "A1 / PARTIAL_OBJECT"
     }
   ],
   "falseFriendRegister": [
@@ -4782,7 +4784,7 @@
         "код": "9@21_ORIGINAL_LANGUAGE_CLOSURES_PATRISTIC_AND_REFORMED_2026-11-15",
         "лан": "fathers",
         "файл": "ИСКУПЛЕНИЕ/fathers/21_ORIGINAL_LANGUAGE_CLOSURES_PATRISTIC_AND_REFORMED_2026-11-15.md",
-        "строка": 148,
+        "строка": 150,
         "срез": "9. Постреформационная латынь XVII в. и реестр честных остаточных удержаний",
         "класс": "УДЕРЖИВАЕТСЯ",
         "маркеров": 1,
@@ -4798,9 +4800,9 @@
     ],
     "какЧитать": "покрытоМашинно — сколько кодов строк найдено в машинных списках того же реестра (карточки, молчания, заявки): сверка двух учётов лана, а не похвала сама себе",
     "recheckCommand": "python3 -B scripts/atonement_claim_register.py --check fathers",
-    "measuredAt": "2026-11-20T22:36:53Z",
-    "checkedAt": "2026-11-20T22:36:53Z",
-    "предыдущийСъём": "2026-11-20T22:23:37Z"
+    "measuredAt": "2026-12-05T19:38:51Z",
+    "checkedAt": "2026-12-05T19:38:51Z",
+    "предыдущийСъём": "2026-12-05T19:37:31Z"
   },
   "patristicAndMedievalPrimaryDossierWave10": {
     "recordedAtUtc": "2026-11-15T17:05:00Z",
