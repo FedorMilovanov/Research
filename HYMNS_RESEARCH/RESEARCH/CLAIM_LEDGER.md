@@ -1958,14 +1958,15 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ## HYMH-004 — шесть рождественских гимнов (волна 2026-12-27)
 
-28 тезисов, ID от `CLM-HYMH004-SN-01` до `CLM-HYMH004-JTW-01`, все `projectLevel: true`. Полные поля (`notes`, `limits`, `evidenceGap`, `nextCheck`, `holds`) — в `data/claim-ledger-v1.json`. Компактный вид:
+37 тезисов, ID от `CLM-HYMH004-SN-01` до `CLM-HYMH004-HK-11`, все `projectLevel: true`. Полные поля (`notes`, `limits`, `evidenceGap`, `nextCheck`, `holds`) — в `data/claim-ledger-v1.json`. Компактный вид:
 
 | CLM | Что утверждается | Статус |
 |---|---|---|
 | CLM-HYMH004-SN-01 | автограф Мора, ок. 1820–1825, Salzburg Museum BIB HS 1814-97, опознан 1995 | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-SN-02 | Gruber-Autograph VII, ок. 1860, Salzburg Museum; **номера нет**, и два документа расходятся в дате поступления (1863 против 1995) | SUPPORTED_WITH_SCOPE_LIMITS + LOCATOR_HOLD |
 | CLM-HYMH004-SN-03 | один автограф Мора + четыре Грубера (все в D-dur, кроме Es-dur 1836); I, III, VI утрачены; «Authentische Veranlassung» — концепт и беловик в Hallein | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-SN-04 | первопечать **с нотами** — **August Robert Friese**, Дрезден, лист без даты: 1832 / «vermutlich 1833» / «1832–1834» (дважды, в т.ч. у музыковеда); Verlagsnr. 81 (4 голоса) и 118 (голос + фп./гитара); C-dur, без имён создателей, три строфы 1/6/2; «первая» — только для **нотной** печати: текстовый принт Грейса старше (SN-06) | SUPPORTED_WITH_SCOPE_LIMITS + EVIDENCE_HOLD |
+| CLM-HYMH004-SN-04 | первопечать **с нотами** — **August Robert Friese**, Дрезден, лист без даты: 1832 / «vermutlich 1833» / «1832–1834» (дважды, в т.ч. у музыковеда) / «[1833c]» (RISM); Verlagsnr. 81 (4 голоса) и 118 (голос + фп./гитара); C-dur, без имён создателей, три строфы 1/6/2 — **сам принт прочитан** (DAV 55 C 1801, проход 50); «первая» — только для **нотной** печати: текстовый принт Грейса старше (SN-06) | SUPPORTED_WITH_SCOPE_LIMITS + EVIDENCE_HOLD |
+| CLM-HYMH004-SN-09 | **Первопечать прочитана своими глазами** (экземпляр DAV, sig. 55 C 1801): титул без года и без имён (только «No. 81», «Dresden bei A. R. Friese», исполнители — братья Штрассер); гимн — номер **5.**, три строфы в порядке 1, 6, 2; RISM даёт для той же печати «[1833c]» и Verlagsnummer 81, библиотека — «1830er Jahre». Расхождение счёта: в дигитализации номер 5, в описании библиотеки «ещё три песни», у RISM «[no.4]» | SUPPORTED_WITH_SCOPE_LIMITS + ARCHIVE_HOLD |
 | CLM-HYMH004-SN-05 | атрибуция Михаилу Гайдну принадлежит запросу 1854 г., не принту (глоссарий Хохраднера, его же экспертиза, HA) | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-SN-06 | первый **текстовый** принт — листок Greis (Steyr, после IX.1827 и до 1832, шесть строф по порядку Мора), это **раньше** первого нотного (Фризе, 1832–1834, три строфы 1, 6, 2) | SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION |
 | CLM-HYMH004-SN-08 | Первая строфа по транскрипции Автографа VII (Общество, «Texte & Noten»): «Nur das traute **heilige** Paar. / Holder **Knab** im **lockigten** Haar» — не «hochheilige», не «Knabe», не «lockigen». Широко печатаемая форма — позднейшая редакция, слой надо называть; листовка Грейса даёт третье чтение «lockichten», Фризе — «lockigen» | SUPPORTED_WITH_SCOPE_LIMITS |
@@ -1997,7 +1998,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 | CLM-HYMH004-ANG-01 | франц. текст 1805 (Roche), только текст, 12 строф | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-ANG-02 | Чедвик, *Holy Family Hymns* 1860, ямбический | SUPPORTED_WITH_SCOPE_LIMITS |
 | CLM-HYMH004-ANG-03 | *Crown of Jesus* 1862, правка неизвестным лицом | SUPPORTED_WITH_SCOPE_LIMITS |
-| CLM-HYMH004-JTW-01 | Уоттс 1719, первый из двух гимнов на Пс 98, парафраз ст. 4–9 | SUPPORTED_WITH_SCOPE_LIMITS |
+| CLM-HYMH004-JTW-01 | «Joy to the world» — гимн Уоттса на Пс 98, **второй** из двух гимнов на этот псалом (Part II), парафраз Пс 98:4–9; **прочитан в принте 1719 г.** — заключительная строфа «He rules the World with Truth and Grace … And Wonders of his Love» на скане с. 284 | SUPPORTED_WITH_SCOPE_LIMITS |
 
 **Три поправки к проверяемым тезисам:** (1) Уайтфилд изменил не только вступление (HK-02); (2) у «O Little Town» текстовый принт 1870 старше нотного 1874 (OLT-02/03); (3) атрибуция Гайдну относится к запросу 1854 г., а не к принту 1832/[1833] (SN-05). Плюс методическая: ESTC не подтверждает рукописи — *Cantus Diversi* 1751 подтверждается только каталогом архива (AF-02).
 

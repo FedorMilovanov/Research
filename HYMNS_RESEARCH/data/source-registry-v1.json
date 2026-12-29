@@ -5284,6 +5284,82 @@
    ]
   },
   {
+   "id": "SRC-HYMH004-DAV-VIER-TYROLER-LIEDER",
+   "title": "Vier ächte Tyroler-Lieder für Sopran-Solo oder für vier Stimmen mit willkührlicher Begleitung des Piano-Forte … Gesungen von den Geschwistern Strasser aus dem Zillerthale (Dresden: A. R. Friese, no date), No. 81 — digitized copy of the first print, Bibliothek des Deutschen Alpenvereins, sig. 55 C 1801",
+   "url": "http://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/13_Liederbuecher/VieraechteTyrolerLieder.pdf",
+   "type": "Primary print, read as the library's digitized PDF (the whole songbook, five numbers); the copy is the one the Alpine Club library dates to the 1830s",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Title page, verbatim in the digitization: \"VIER ächte Tyroler-Lieder für Sopran-Solo oder für vier Stimmen mit willkührlicher Begleitung des PIANO-FORTE … Gesungen von den Geschwistern Strasser aus dem Zillerthale. No. 81. Treu diesen trefflichen Natursängern nachgeschrieben. Part. u. Stimmen. Pr. R. Gr. Dresden bei A. R. Friese.\" — no year, no author, no composer",
+    "The songbook carries five numbered items; the Christmas song stands under the heading \"5.\" with the text \"Stille Nacht, heilige Nacht!\" and three stanzas",
+    "The three stanzas are, in this order, the first (\"Alles schläft; einsam wacht … schlaf in himmlischer Ruh\"), the sixth (\"Hirten erst kundgemacht … Jesus der Retter ist da\") and the second (\"Gottes Sohn, o wie lacht … Jesus in deiner Geburt\") of the six-strophe original — the selection 1, 6, 2 is now read in the print itself, not taken from the literature",
+    "The setting is for four voices (S, A, T, B) with pianoforte, and the title also offers the alternative for solo soprano — matching the \"vier Stimmen\" and Verlagsnummer 81 known from the secondary sources",
+    "Being a digitization of a named copy, the print now has a located exemplar: Bibliothek des Deutschen Alpenvereins, sig. 55 C 1801"
+   ],
+   "limits": [
+    "The PDF is an image-and-OCR derivative: the notes are set in columns that the OCR interleaves, so the wording of individual stanzas is only partly legible and was not collated; only the stanza order and the title page were read with confidence",
+    "The copy is undated in print, and nothing on the title page supplies a year; the digitizing library dates it only to \"the 1830s\"",
+    "The numbering differs from the catalogue: here the song is item 5, while the RISM note on a related manuscript cites it as \"[no.4]\" (see SN-09)",
+    "The digitization is presented on the library's web server without statement of the copy's own shelf history beyond the siglum"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-DAV-MUSEUM-STILLE-NACHT",
+   "title": "Andreas Kaiser, \"Frühe Überlieferung eines Welthits\" — Archiv/Bibliothek des Deutschen Alpenvereins, on its copy of Vier ächte Tyroler Lieder (sig. 55 C 1801)",
+   "url": "https://www.alpenverein.de/museum/sammlungen/lieblingsstuecke/fruehe-ueberlieferung-eines-welthits",
+   "type": "The holding library's own description of the copy that it has digitized",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The library states that it owns \"eines frühen Drucks des Notenblatts mit Text zu 'Stille Nacht, heilige Nacht' aus den 1830er Jahren\", sig. 55 C 1801",
+    "It quotes the collection's full title in the form \"Vier ächte Tyroler Lieder für Sopran-Solo oder für vier Stimmen mit willkührlicher Begleitung des Piano-Forte. Gesungen von den Geschwistern Strasser aus dem Zillerthale. Treu diesen trefflichen Natursängern nachgeschrieben\", published by A. R. Friese in Dresden",
+    "It says the song appears \"neben drei weiteren Volksliedern\", i.e. as one of four songs of the collection — the figure that conflicts with the five numbered items of the digitized copy",
+    "It states that how the sheets entered the library is unknown (probably a collector's bequest)"
+   ],
+   "limits": [
+    "An institutional description, not a collation: the library gives no year beyond \"the 1830s\" and no statement about the copy's issue",
+    "Its \"alongside three other songs\" stands against the five numbered items in its own digitization; the discrepancy is recorded, not resolved"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-RISM-650004799",
+   "title": "RISM Online, record 650004799: Stille Nacht, V (4), HocG 145a-g (manuscript copy, A-ST Mus.ms. 198, Stams, 1849) — with a note citing the Friese print",
+   "url": "https://opac.rism.info/id/rismid/rism650004799",
+   "type": "International scholarly catalogue record; catalogues a manuscript copy and, in its notes, the print from which that copy's fourth item derives",
+   "evidenceClass": "A3",
+   "accessState": "FULL_OBJECT_VERIFIED",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Note, verbatim: \"Druckausgabe (Partitur, in C-Dur): [no.4] in: 'Vier ächte Tyroler-Lieder […] Gesungen von den Geschwistern Strasser […]', Dresden: August Robert Friese [1833c], Verlagsnummer 81\" — a scholarly catalogue dating the undated print to about 1833 and giving the plate number",
+    "The record confirms C major for the print and D major for Gruber's original, and gives the Stams manuscript as \"Vorliegend Liedfassung der Geschwister Strasser\"",
+    "It dates the manuscript copy 1849 (copyist's note \"P. Wilhelm mpia 1849\") and lists GWV/HocG 145a-g, so the Strasser version had entered an Austrian monastic library within sixteen years of the print",
+    "The print is cited as \"[no.4]\", i.e. as the fourth item of the collection — a different count from the five numbered items of the digitized DAV copy"
+   ],
+   "limits": [
+    "The record catalogues the manuscript, not the print: the print's year is a cataloguer's bracketed estimate, [1833c], not a printed date",
+    "The \"[no.4]\" numbering disagrees with the DAV digitization and is recorded as a discrepancy",
+    "No image of the print is given in the record, so it adds no text readings"
+   ]
+  },
+  {
    "id": "SRC-HYMH004-WESLEY-1739",
    "title": "John and Charles Wesley, Hymns and Sacred Poems (London: William Strahan, 1739), \"Hymn for Christmas-Day\" — the ECCO/BIM scan, leaf 219",
    "url": "https://archive.org/details/bim_eighteenth-century_hymns-and-sacred-poems-_wesley-john_1739_1",
@@ -5305,6 +5381,31 @@
     "Read through the archive.org full-text search of the scan (phrase matches with page and coordinates) together with the OCR text; the page images were not examined, so letter-level slips of the OCR remain possible",
     "Only the leaves carrying the hymn and the phrase matches were read, not the whole volume",
     "This is the volume of 1739; the second edition of the same year differs in one reading (\"heaven-born\" for \"heav'nly\") and was not read"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-WATTS-1719-BIM",
+   "title": "Isaac Watts, The Psalms of David imitated in the language of the New Testament … (London, 1719) — Bible in America/ECCO scan bim_eighteenth-century_the-psalms-of-david-imit_1719, read through the item's full-text index",
+   "url": "https://archive.org/details/bim_eighteenth-century_the-psalms-of-david-imit_1719",
+   "type": "Primary print of the first edition, read by full-text search over the digitized copy; the copy's OCR renders long s as ſ",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "COARSE_LOCATOR_ONLY",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "Search for \"wonders\" returns, on scan page 284, the closing stanza of the hymn: \"He rules the World with Truth and Grace, / And makes the Nations prove / The Glories of his Righteousneſs, / And Wonders of his Love\"",
+    "The same page's running head is OCR'd as fragments of \"PSALM 98\" (\"50 0. 8\"), consistent with the psalm attribution",
+    "The volume is the 1719 London edition (title: \"The Psalms of David imitated in the language of the New Testament … By I. Watts. 1719\"), so the hymn's presence in the first edition is now read in the print, not only in a reference work",
+    "The index works and is usable: control searches (\"PSALM\", \"wonders\") return many pages, unlike the noisy non-BIM copy tried earlier"
+   ],
+   "limits": [
+    "Only the closing stanza was pinned, on scan page 284; the hymn's opening page was not isolated, because the phrase searches (\"Joy to the world\", \"sounding joy\") fail on this OCR's long-s and Fraktur artefacts",
+    "The scan page is the BookReader index, not the printed page: page_numbers.json was not read, so the printed page number is not established",
+    "The wording of the whole hymn was not collated against the print"
    ]
   },
   {

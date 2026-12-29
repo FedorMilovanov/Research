@@ -4939,21 +4939,26 @@
   {
    "id": "CLM-HYMH004-SN-04",
    "topic": "Silent Night: the first print",
-   "claim": "The first print of the song WITH MUSIC is the songbook \"Vier ächte Tyroler Lieder\" of August Robert Friese (Dresden and Leipzig), containing the Strasser siblings' three-stanza version in C major (stanzas 1, 6 and 2 of six) and naming neither the poet nor the composer; prints of the period called the song a \"Tirolerlied\" or gave no origin at all. The sheet is undated and the year is inferred: the Society's chronology says 1832, its application dossier \"Vermutlich\" 1833 and elsewhere \"zwischen 1832 und 1834\", the musicologist's recommendation \"zwischen 1832 und 1834 bei August Robert Friese in Dresden\", the Tirol music-history portal \"vermutlich 1833\" with the Verlagsnummern 81 (four voices) and 118 (voice with piano or guitar), and the Hymnology Archive prints \"[1833]\" with the year supplied.",
+   "claim": "The first print of the song WITH MUSIC is the songbook \"Vier ächte Tyroler Lieder\" of August Robert Friese (Dresden and Leipzig), containing the Strasser siblings' three-stanza version in C major (stanzas 1, 6 and 2 of six) and naming neither the poet nor the composer; prints of the period called the song a \"Tirolerlied\" or gave no origin at all. The sheet is undated and the year is inferred: the Society's chronology says 1832, its application dossier \"Vermutlich\" 1833 and elsewhere \"zwischen 1832 und 1834\", the musicologist's recommendation \"zwischen 1832 und 1834 bei August Robert Friese in Dresden\", the Tirol music-history portal \"vermutlich 1833\" with the Verlagsnummern 81 (four voices) and 118 (voice with piano or guitar), and the Hymnology Archive prints \"[1833]\" with the year supplied. The print itself has now been read: its title page carries no year and no author, and the song stands there in three stanzas in the order 1, 6, 2.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
     "SRC-HYMH004-HA-SILENTNIGHT",
     "SRC-HYMH004-UNESCO-BEWERBUNG",
     "SRC-HYMH004-MUSIKLAND-TIROL",
-    "SRC-HYMH004-HOCHRADNER-EXPERTISE"
+    "SRC-HYMH004-HOCHRADNER-EXPERTISE",
+    "SRC-HYMH004-DAV-VIER-TYROLER-LIEDER",
+    "SRC-HYMH004-DAV-MUSEUM-STILLE-NACHT",
+    "SRC-HYMH004-RISM-650004799"
    ],
    "notes": [
     "This is the music print: the title describes a setting for four voices or for voice with pianoforte or guitar, not a text-only publication. The text-only layer is a separate record (CLM-HYMH004-SN-06).",
     "The Strassers are named on the title as the performers whose version was taken down; that is not an attribution of authorship.",
     "C major and the reduced three stanzas were kept in later reprints; the form that in the end displaced the original is essentially Wichern's revision, recognisable by the final line beginning on the ninth rather than the seventh.",
     "The route to the print is now read in detail: Gewandhaus 19 January 1832, own concert 15 December 1832 in the Hotel de Pologne, the Leipzig Tageblatt reader's request and its review, and Friese in the audience. The expert dates the Strassers' Leipzig fair appearance to 1831 and their return to December of the following year.",
-    "Wording sharpened on 2026-12-28 against the parallel CRIT-004 lane's \"first print = 1832\": the word \"first\" is true only of the MUSIC print. The oldest known TEXT-ONLY print is the Greis broadsheet (Steyr, not before September 1827 and before 1832, six stanzas) — CLM-HYMH004-SN-06. Without the layer word the two records look contradictory; with it they are one chronology."
+    "Wording sharpened on 2026-12-28 against the parallel CRIT-004 lane's \"first print = 1832\": the word \"first\" is true only of the MUSIC print. The oldest known TEXT-ONLY print is the Greis broadsheet (Steyr, not before September 1827 and before 1832, six stanzas) — CLM-HYMH004-SN-06. Without the layer word the two records look contradictory; with it they are one chronology.",
+    "Read at first hand (pass 50): the digitized DAV copy of the print gives the title page with \"No. 81\" and \"Dresden bei A. R. Friese\" and no year, and the three stanzas in the order 1, 6, 2 — the selection that earlier rested on secondary descriptions",
+    "The year remains inferred, but the disagreement is now bounded on both sides: nothing is printed, the holding library says only \"the 1830s\", the Society says 1832, the expert and the Tirol portal \"vermutlich 1833\", and RISM's scholarly catalogue gives \"[1833c]\" for the same plate number"
    ],
    "evidenceGap": "Whether the printed sheet itself carries a year is unknown and there is no consensus to fall back on: five read sources give 1832, \"vermutlich 1833\", \"1832-1834\" (twice, once by the musicologist) and \"[1833]\".",
    "nextCheck": "Examine a title-page facsimile at full resolution (the Tirol portal and the Hymnology Archive each print one) or a library record with the imprint; then fix one form, most likely \"[1832-1834], generally cited as 1833\".",
@@ -4963,8 +4968,7 @@
    ],
    "limits": [
     "Written \"[1833]\" only with the brackets: without them the supplied year is passed off as an imprint.",
-    "\"Without the names of the creators\" is the Society's wording (\"ohne die Namen der Schöpfer\"); the Hymnology Archive supports it indirectly through the unattributed 1838 reprint.",
-    "Two further Friese issues are reported (Verlagsnummer 81 for four voices, 118 for voice and piano or guitar), but only from a tourism page that was not opened."
+    "\"Without the names of the creators\" is the Society's wording (\"ohne die Namen der Schöpfer\"); the Hymnology Archive supports it indirectly through the unattributed 1838 reprint."
    ],
    "projectLevel": true
   },
@@ -5596,24 +5600,28 @@
   {
    "id": "CLM-HYMH004-JTW-01",
    "topic": "Joy to the World: Watts 1719",
-   "claim": "\"Joy to the world, the Lord is come\" is Isaac Watts's hymn on Psalm 98, published in The Psalms of David Imitated in the Language of the New Testament (1719) as the first of two hymns formed on that psalm; it paraphrases Psalm 98:4-9.",
+   "claim": "\"Joy to the world, the Lord is come\" is Isaac Watts's hymn on Psalm 98, published in The Psalms of David Imitated in the Language of the New Testament (London, 1719) as the second of the two hymns he formed on that psalm (\"Psalm 98, Part II\"), paraphrasing Psalm 98:4-9. Its closing stanza (\"He rules the World with Truth and Grace … And Wonders of his Love\") is now read in the 1719 print itself.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
-    "SRC-HYMH004-HA-JOY"
+    "SRC-HYMH004-HA-JOY",
+    "SRC-HYMH004-WATTS-1719-BIM"
    ],
    "notes": [
     "Watts's own note is quoted: \"In these two hymns which I have formed out of the 98th Psalm, I have fully exprest what I esteem to be the first and chief sense of the holy Scriptures, both in this and the 96th Psalm\".",
     "The tested description \"Psalm 98, part 2, verses 4-9\" matches: second of the two psalms-hymns, paraphrase covering vv. 4-9.",
     "By the numbering of the Septuagint and the Church Slavonic Psalter the same psalm is Psalm 97; the Russian reference in the thesis is a numbering difference, not a different text.",
-    "David W. Music's reading, quoted in the source, holds that Watts probably did not intend a Christmas hymn, since Calvinistic Independents did not keep Christmas."
+    "David W. Music's reading, quoted in the source, holds that Watts probably did not intend a Christmas hymn, since Calvinistic Independents did not keep Christmas.",
+    "Read at first hand (pass 51): the full-text index of the 1719 BIM scan returns the hymn's closing stanza on scan page 284, so the hymn's presence in the first edition no longer rests on the reference work",
+    "Self-correction recorded in the same pass: the claim used to say \"the first of two hymns formed on that psalm\" while its own note described \"Psalm 98, part 2\". The print settles it in favour of Part II, and the wording above is corrected rather than left standing",
+    "A negative worth keeping: the searches \"Joy to the world\" and \"sounding joy\" return nothing in either BIM copy, because this OCR renders long s as ſ and mangles Fraktur; the hymn was found through \"wonders\". Any future pass that concludes \"the hymn is absent\" from a phrase search here would be wrong"
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "One B1 source with a reproduction of the 1719 page; the 1719 edition was not opened.",
-    "The tune (ANTIOCH/COMFORT, Mason 1836) is the MUS- lane and is deliberately not assessed here.",
-    "Watts's 1719 volume was not read: the archive.org copy (chrtwimi00watt) has noisy OCR and two search passes produced no clean hit, so the paraphrase description rests on the reference literature."
+    "Only the closing stanza was pinned, on scan page 284 of the digitized copy; the opening stanza's page was not isolated and the printed page number was not established (page_numbers.json not read).",
+    "The full hymn text was not collated against the print; what is verified is presence, the closing stanza's wording and the psalm attribution.",
+    "The tune (ANTIOCH/COMFORT, Mason 1836) is the MUS- lane and is deliberately not assessed here."
    ],
    "projectLevel": true
   },
@@ -5703,6 +5711,35 @@
    ],
    "holds": [
     "PUBLICATION_HOLD"
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-SN-09",
+   "topic": "Silent Night: the Friese print read at first hand — what its own pages say",
+   "claim": "The undated Friese songbook \"Vier ächte Tyroler-Lieder\" is now read from a digitized copy of a located exemplar (Bibliothek des Deutschen Alpenvereins, sig. 55 C 1801). Its title page names the Strasser siblings as the singers, gives \"No. 81\" and \"Dresden bei A. R. Friese\", and carries neither a year nor the poet's or composer's name. In this copy the Christmas song is the fifth numbered item, its heading \"Stille Nacht, heilige Nacht!\" repeated over three stanzas which are stanzas 1, 6 and 2 of the six-strophe original. A scholarly catalogue of a related manuscript dates the same print \"[1833c]\" with Verlagsnummer 81, while the holding library dates its copy only to the 1830s.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HYMH004-DAV-VIER-TYROLER-LIEDER",
+    "SRC-HYMH004-DAV-MUSEUM-STILLE-NACHT",
+    "SRC-HYMH004-RISM-650004799"
+   ],
+   "notes": [
+    "This is the first time the first print has been read rather than described: the layer that the whole Silent Night dossier turns on is now an A1 object with a named exemplar.",
+    "The three stanzas read as \"Alles schläft; einsam wacht … schlaf in himmlischer Ruh\" / \"Hirten erst kundgemacht … Jesus der Retter ist da\" / \"Gottes Sohn, o wie lacht … Jesus in deiner Geburt\" — 1, 6, 2 of the six-strophe autograph, as the literature said, now visible on the sheet.",
+    "Item numbering is a real discrepancy, not a reading error: the digitized copy numbers the song \"5.\" and the library describes the collection as four songs \"neben drei weiteren Volksliedern\", while RISM cites the print as \"[no.4]\" for plate 81. Either two issues exist, or one of the two counts is a cataloguer's slip.",
+    "The print's anonymity is verified rather than assumed: no author's or composer's name appears on the title page, and the only personal names are the performers'.",
+    "The year is not printed anywhere on the sheet; every year in the literature is an inference. The bracketed \"[1833c]\" of RISM is the most carefully qualified of them.",
+    "The wording of the stanzas was not collated: the digitization's OCR interleaves the four voice columns, so readings like \"heilige\" against \"hochheilige\" cannot be settled from it — SN-08 keeps its own basis."
+   ],
+   "holds": [
+    "ARCHIVE_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "limits": [
+    "The exemplar was not examined: a digitized derivative was read, and its OCR garbles the column layout.",
+    "Only the title page and the stanza order were read with confidence; the musical text, the key signature and the imprint's exact lettering were not collated.",
+    "The second issue (Verlagsnummer 118, voice with piano or guitar) was not seen at all."
    ],
    "projectLevel": true
   },

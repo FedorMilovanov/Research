@@ -15,7 +15,7 @@
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 57 | 67 |
+| `ARCHIVE_HOLD` | 57 | 68 |
 | `LOCATOR_HOLD` | 74 | 54 |
 | `EVIDENCE_HOLD` | 25 | 42 |
 | `RIGHTS_HOLD` | 238 | 76 |
@@ -148,6 +148,8 @@
 - `CLM-HYMH004-AF-02` — Adeste fideles: what "Cantus Diversi 1751" is  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-AF-08` — Adeste fideles: the Glasgow Euing manuscript exists — Stephan's 1947 denial is wrong  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-HYMH004-SN-09` — Silent Night: the Friese print read at first hand — what its own pages say  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-MUS-ADESTE-AUTHORSHIP` — Adeste Fideles — attribution is not proof  
   статус: `EVIDENCE_HOLD`
