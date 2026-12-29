@@ -5110,20 +5110,20 @@
   {
    "id": "CLM-HYMH004-AF-03",
    "topic": "Adeste fideles: the first printed text",
-   "claim": "The Latin text was first printed in The Evening Office of the Church, in Latin and English, Containing the Vespers or Even-Song, for All Sundays and Festivals of Obligation (1760), text only, in four stanzas, in parallel Latin and English columns. A page locator now exists in the secondary literature: Zon's note 29 cites \"The Evening-Office (1760), p. [335]\" as \"the first known printing of the text to Adeste fideles\", and his note 30 names a second print, The Evening-Office (1773), pp. 359-60. The book into which the hymn was inserted is itself older: an edition of The Evening-Office of the Church with the same title exists from 1719, and the hymn's word is absent from it.",
+   "claim": "The hymn's first TEXT print is The Evening Office of the Church (1760), four stanzas, text only — attested by the reference literature and located only as \"p. [335]\" in Zon's citation, since the 1760 edition is not digitized. The SECOND print, the 1773 issue (\"Printed for J.F.W.\"), is now read at first hand in the British Library copy digitized by Google: the hymn stands on pp. 344-345 under \"A PROSE on the NATIVITY of our LORD\", Latin and English in parallel columns, the English being an anonymous prose rendering (\"Draw near ye faithful Christians, / With Joy to Bethlehem come\") with the refrain \"Come, let's adore the Three in One\" and the prayer for the king immediately after it. The book into which the hymn came is two generations older than 1760: editions of 1719, 1737 and 1748 exist, none of them contains the hymn, and the section it was printed in — proses sung before Benediction — is already announced on the 1737 title page. The hymn therefore entered an existing repertoire between 1748 and 1760, in a book that was reprinted, not created, for it.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-HA-ADESTE",
-    "SRC-HYMH004-EVENING-OFFICE-1719"
+    "SRC-HYMH004-EVENING-OFFICE-1719",
+    "SRC-HYMH004-EVENING-OFFICE-1773-BL"
    ],
    "notes": [
-    "This is the text layer: no music in 1760.",
-    "The same source notes that the volume is only believed to have been produced by Wade, partly because the 1773 edition was \"Printed for J.F.W.\"; the producer of the 1760 edition is not documented.",
-    "The page number is Zon's (class C: a third-party transcription of the article), not a collation of the 1760 volume; the brackets around [335] are his",
-    "Stephan (1947) independently puts the first printing later still — \"the first printed editions of the 'Essay or Instruction for Learning the Church Plain Chant' of 1782 and 1789\" — that is, he knows no printed hymn before 1782 at all, which is a negative for the 1760 text and is recorded as such rather than adopted",
-    "The Hymnology Archive adds the attribution argument: the 1773 edition of the Evening Office was \"clearly labeled 'Printed for J.F.W.'\", which is why the compilation is thought to be Wade's own",
-    "Negative control read at first hand (pass 52): in the 1719 edition of the same book, \"Adeste\" returns no match, while the index demonstrably works (\"Vesper\" gives hits on scan pages 347 and 351). The hymn's first print in 1760 is therefore an insertion into a reissued devotional, not the debut of a new compilation",
-    "This sharpens the attribution argument rather than settling it: the compilation predates Wade, so the 1760 book being \"thought to be his\" concerns that particular edition, and the 1773 issue's \"Printed for J.F.W.\" remains the only explicit mark"
+    "Correction to the method used until pass 54: \"Adeste\" is not a usable probe. In the 1773 volume that certainly contains the hymn, the query \"Adeste\" returns zero hits while \"fideles\" and \"adoremus\" hit it — the incipit is set as \"A-deſte\" across a line break. The negatives recorded in pass 52 for the 1719 edition were therefore re-run with \"triumphantes\" (the hymn's own rare word) and hold, but the incipit must never be used as evidence of absence.",
+    "Page correction: the secondary citation of \"pp. 359-60\" for the 1773 print does not match the object — the hymn is at pp. 344-345 in the British Library copy. Either the citation belongs to the 1760 edition or to another copy; recorded, not resolved.",
+    "What the 1773 reading adds beyond dating: the first printed English of the hymn is a prose rendering that is not the Oakeley text of 1841 and not Murray's of 1852 — the hymn's English-language life begins in 1760/1773 with a crib-like translation, which is a separate strand from the 19th-century hymn.",
+    "The royal prayer immediately after the hymn (\"for the KING … O Lord\") is visible in the same snippet that gives the last stanza, which independently supports the Jacobite-context argument of Zon and the Hymnology Archive without relying on them.",
+    "Negative control read at first hand: in the 1719, 1737 and 1748 editions of the same book the hymn is absent while the indices work, and the Benediction-prose section is already present in 1737/1748 — so the print of 1760 is an insertion into a living repertoire.",
+    "This sharpens the attribution argument rather than settling it: the compilation predates Wade, so \"the 1760 book is thought to be his\" concerns that edition, and the 1773 issue's \"Printed for J.F.W.\" remains the only explicit mark."
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5132,7 +5132,9 @@
     "The 1760 volume was not opened; the statement rests on one B1 reference work with reproductions.",
     "Do not write \"Wade published it in 1760\": the producer's identity is an inference, and the tested thesis already says \"first printed text\", which is what the evidence supports."
    ],
-   "projectLevel": true
+   "projectLevel": true,
+   "evidenceGap": "The 1760 edition itself has not been read: it is in no digitized collection found (archive.org holds only 1719, 1737, 1738 and 1748 of this book; the HathiTrust and Google Books catalogue endpoints could not be queried), and Zon's \"p. [335]\" is a citation, not an observation. What is read at first hand is the 1773 issue (snippet view) and the three earlier editions (full-text indices).",
+   "nextCheck": "Find the 1760 edition: ESTC/ECCO record for the title, the British Library copy's shelfmark, or a HathiTrust full-view copy — and with it check whether the 1760 pagination is the \"359-60\" that the secondary citation gives."
   },
   {
    "id": "CLM-HYMH004-AF-04",

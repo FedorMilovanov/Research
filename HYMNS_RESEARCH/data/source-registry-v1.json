@@ -5436,9 +5436,9 @@
   },
   {
    "id": "SRC-HYMH004-EVENING-OFFICE-1719",
-   "title": "The Evening-Office of the Church in Latin and English. Containing the Vespers, or Even-Song for all Sundays and Festivals of Obligation (1719) — Bible in America/ECCO scan bim_eighteenth-century_the-evening-office-of-th_catholic-church_1719",
+   "title": "The Evening-Office of the Church in Latin and English (Thomas Meighan, 1719; fourth edition 1737; fifth edition 1748) — Bible in America/ECCO scans read as negative controls for the hymn",
    "url": "https://archive.org/details/bim_eighteenth-century_the-evening-office-of-th_catholic-church_1719",
-   "type": "Primary print, an earlier edition of the very compilation in which the hymn was first printed in 1760; read through the item's full-text index as a negative control",
+   "type": "Three earlier editions of the very compilation in which the hymn was first printed in 1760, read through the items' full-text indices as negative controls",
    "evidenceClass": "A1",
    "accessState": "PARTIAL_OBJECT",
    "locatorState": "COARSE_LOCATOR_ONLY",
@@ -5448,15 +5448,43 @@
     "PUBLICATION_HOLD"
    ],
    "supports": [
-    "The compilation itself is older than the hymn's print: an edition of The Evening-Office of the Church with the same title and the same stated scope exists from 1719, forty-one years before the 1760 edition that is cited as the hymn's first printing",
-    "Search for \"Adeste\" returns no match anywhere in the volume, while the index itself works: \"Vesper\" returns genuine hits (e.g. \"V. Vesperina oratio ascendat ad te Domine\" on scan page 347, \"In the First Vespers\" on page 351)",
-    "So the 1760 appearance of the hymn is an insertion into a reissued devotional book, not the creation of a new compilation — which is consistent with the reference literature's account that the book is thought to have been produced by Wade",
-    "The volume's bilingual Latin-and-English layout (the same as the 1760 edition's) is visible in the indexed text"
+    "The compilation is older than the hymn's print and has a continuous edition history: 1719 (ESTC t129572, Thomas Meighan's advertisements on the last three leaves), the fourth edition corrected 1737 (ESTC t198223) and a fifth edition corrected 1748 — four BIM scans in all, and none of the three earlier ones contains the hymn",
+    "The hymn is absent from all three: \"triumphantes\" returns no match in 1719, in 1737 and in 1748, and \"Adeste\" likewise, while the indices demonstrably work (\"Vesper\" gives hits on scan pages 347 and 351 in 1719, 306 and 313 in 1737, 43/88/150/156/270 in 1748)",
+    "The section the hymn belongs to already existed before the hymn: the 1737 title page announces \"…the Litanies of the Blessed Virgin Mary, Tota Pulchra, and other Proses which are Sung before the BENEDICTION\", and in 1748 \"Tota pulchra\" is a numbered item with its own index entry (pp. 407, 420)",
+    "So the 1760 print is not the invention of a genre: the hymn was added to a repertoire of proses sung before Benediction that had been printed for at least twenty-three years — which makes the addition a repertoire decision, not a new publication project"
    ],
    "limits": [
-    "The 1719 copy was read only through its full-text index; no page was read continuously and no image was examined",
-    "The absence of \"Adeste\" is a search result, not a collation: the OCR renders long s as ſ, so an OCR variant could in principle hide the word — the control query on the same index shows it does work, but a phrase-level check was not made",
-    "The 1760 and 1773 editions themselves were not found in any digitized collection (the same result as the earlier pass), so the comparison is between a 1719 edition and the 1760 edition's description, not between two printed pages"
+    "Read only through full-text indices, never page by page; the absence of a word is a search result, not a collation",
+    "The 1719 and 1737 volumes have working indices; the 1748 index is noisier (its \"Proses\" heading is not findable at all), so the 1748 negative rests on \"triumphantes\" plus the working \"Vesper\" control",
+    "The window is bounded from below by 1748 and from above by 1760 as described in secondary literature — the 1760 edition itself is still not digitized anywhere found",
+    "The 1738 fourth edition (a second state of the 1737 edition) was listed but not searched"
+   ]
+  },
+  {
+   "id": "SRC-HYMH004-EVENING-OFFICE-1773-BL",
+   "title": "The Evening-office of the Church, in Latin and English… (J. F. W., 1773) — British Library copy digitized by Google Books, volume id tU32QACvHKMC",
+   "url": "https://books.google.com/books?id=tU32QACvHKMC",
+   "type": "Primary print, the second edition of the book that first printed the hymn; read through Google Books' in-volume search (snippet view) with page numbers",
+   "evidenceClass": "A1",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
+   "rightsState": "PUBLICATION_ELIGIBLE",
+   "publicationState": "REFERENCE",
+   "holds": [
+    "PUBLICATION_HOLD"
+   ],
+   "supports": [
+    "The hymn IS in this edition and is now read at first hand, not only through Zon and the Hymnology Archive: search for \"fideles\" returns p. 344 — \"…Fideles, læti triumphantes: venite, venite in Bethlehem. DRAW: RAW near ye faithful Christians, With Joy to Bethlehem come: * Natum vidéte Regem Angelorum; venite, adoremus. R. Venite, adoremus\", with the running head \"PROSES\" and the heading \"A PROSE on the NATIVITY of our LORD\"",
+    "Page 345 carries the English of the last stanza and the royal prayer immediately after: \"…Three in One. To Jesus of a Virgin born. The Father's only Son: The Word's made Flesh, and dwells with us: Be ever Honour done: Come let's adore: come let's adore; Come, let's adore the Three in One. for the KING. V. O Lord…\" — the hymn is followed directly by the prayer for the king, as the Hymnology Archive says",
+    "The English is a prose rendering with the refrain repeated and an asterisk marking the repeat, not the later Oakeley text: \"Draw near ye faithful Christians, / With Joy to Bethlehem come\" — the first printed English translation, in 1773 still in this form",
+    "So the second print's pagination is pp. 344-345, which contradicts the secondary citation of \"pp. 359-60\" recorded in pass 46; the object wins",
+    "Methodological finding with consequences for every earlier negative: the query \"Adeste\" returns ZERO hits in this very volume while \"fideles\" and \"adoremus\" hit the hymn — the printed incipit is broken across a line (\"A-deſte\"), so the incipit cannot be used as a negative probe"
+   ],
+   "limits": [
+    "Snippet view only: the snippets are OCR strings returned by the in-volume search, not page images, and a snippet is a window, not a transcription — words at the window's edge are cut",
+    "Page numbers are Google's printed-page numbers; a spot check against the book's own folios was not possible in snippet view",
+    "The volume is the British Library copy (\"Original from The British Library\", digitized 13 Dec 2016, 360 pp.); whether other copies of the 1773 issue agree page for page was not checked",
+    "Why the secondary citation gives 359-60 is not resolved: it may be the 1760 edition's pagination, which remains unread"
    ]
   },
   {
