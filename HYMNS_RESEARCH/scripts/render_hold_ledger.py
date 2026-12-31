@@ -114,6 +114,20 @@ def main():
     append_ids(out, "Источники", [s for s in sources if "PUBLICATION_HOLD" in s.get("holds", [])])
     append_ids(out, "Тезисы", [c for c in claims if "PUBLICATION_HOLD" in c.get("holds", [])])
 
+    # publicationState and holds are independent axes in the root evidence policy.
+    # An ID can occur on both axes. Preserve the explicit HOLD counts above.
+    by_state = [s for s in sources if s.get("publicationState") == "BLOCKED"]
+    by_flag = {s["id"] for s in sources if "PUBLICATION_HOLD" in s.get("holds", [])}
+    overlap = {s["id"] for s in by_state} & by_flag
+    out.extend(["## Статус публикации источников", ""])
+    out.append(f"Число записей со статусом `BLOCKED` составляет {len(by_state)}. Из них также имеют "
+               f"`PUBLICATION_HOLD` — {len(overlap)}. Всего записей с одним или обоими ограничениями — "
+               f"{len(by_state) + len(by_flag) - len(overlap)}. "
+               "Сводка выше считает только явные отметки в `holds`. "
+               "Здесь перечислены ID со статусом `BLOCKED` независимо от этих отметок.")
+    out.append("")
+    append_ids(out, "Источники со статусом `BLOCKED`", by_state)
+
     rights = [s for s in sources if "RIGHTS_HOLD" in s.get("holds", [])]
     blocked = [s for s in rights if s.get("rightsState") == "PERMISSION_REQUIRED"
                and s.get("accessState") != "FULL_OBJECT_VERIFIED"]

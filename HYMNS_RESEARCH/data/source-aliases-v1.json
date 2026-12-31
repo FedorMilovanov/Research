@@ -128,6 +128,20 @@
    "why": "Обе записи описывают страницу общества Stille Nacht с описаниями автографов. Изображения рукописей Мора и Грубера не отождествляем со страницей или друг с другом.",
    "holds_carried": [],
    "branch": "arena/b28ef950-research (сверка #705 на 3296b60a, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-PHOS-VE-DANIEL-1844-SCAN",
+   "canonical": "SRC-PHOS-VE-DANIEL-1844",
+   "why": "Thesaurus hymnologicus, II, NYPL, 1844. Один экземпляр в Internet Archive (thesaurushymnol02danigoog) и Google Books (5CcPAAAAIAAJ). Первое чтение OCR, позднейшая поправка и изображение относятся к одному тому. Ошибка в пагинации не образует второго экземпляра.",
+   "holds_carried": [],
+   "branch": "arena/b28ef950-research (сверка #705 на 6312cab0, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-PHOS-VE-DANIEL-1844-APPENDIX",
+   "canonical": "SRC-PHOS-VE-DANIEL-1844",
+   "why": "Thesaurus hymnologicus, II, NYPL, 1844. Один экземпляр в Internet Archive (thesaurushymnol02danigoog) и Google Books (5CcPAAAAIAAJ). Статья III на с. 336 представляет часть того же скана. Одна ссылка на том и другая на статью в нём не дают двух подтверждений.",
+   "holds_carried": [],
+   "branch": "arena/b28ef950-research (сверка #705 на 6312cab0, 01.01.2027)"
   }
  ],
  "_policy": "Псевдоним объявляется только тогда, когда совпадение установлено по URL и предмету, а не по названию. Расхождение в holds — не повод не объявлять псевдоним, а повод перечислить holds_carried."

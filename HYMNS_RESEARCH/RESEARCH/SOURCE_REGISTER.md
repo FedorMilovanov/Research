@@ -1925,18 +1925,19 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Supports: Шифр и состав: «Graduale (1-30v) et antiphonarium (31v-107v) [Antiphonaire de Charles le Chauve]»; Датировка: «860-877»; 109 feuillets; Происхождение: «France (Saint-Médard de Soissons?, école palatine)»; «Compiègne : Ex-libris Monasterii Compendien. S. Mauri»; «remis à la BnF en 1803»; Следствие для досье: «IX век» можно писать, но каталог даёт вилку 860–877 и дворцовую школу Карла Лысого
 - Limits / caveats: Нотис не упоминает ни л. 36, ни заголовок «Antiphonae majores in Evangelio», ни отождествление с «Liber Responsalis» св. Григория; фолиация и состав антифонов держатся на B1. Факсимиле не открывалось.
 
-## SRC-PHOS-VE-PSALTERIOLUM — Psalteriolum Cantionum Catholicarum (Кёльн: 1-е изд. 1633 — утрачено; 7-е изд. 1710, с. 269; переиздания до 1868)
+## SRC-PHOS-VE-PSALTERIOLUM — Psalteriolum Cantionum Catholicarum, Sirenes Adventuales, Siren II, с. 269–270. Атрибуция Кёльну 1710 года по подписи к Fig. 4b
 
 - URL: https://hymnsocietygbi.org.uk/1970/04/treasure-no-34-veni-veni-emmanuel/
-- Source role/type: Печатный первоисточник латинского текста; сам экземпляр не открыт
+- Secondary URL: https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1542743153394-E1AO9KFTL330PI0XNABA/VeniEmmanuel-Psalteriolum1710-2.jpg
+- Source role/type: Изображения двух печатных страниц в Hymnology Archive, раздел IV, Fig. 4b, сверены 01.01.2027.
 - Evidence class: A1
-- Access state: CATALOG_ONLY
+- Access state: PARTIAL_OBJECT
 - Locator state: EXACT_LOCATOR_VERIFIED
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: ARCHIVE_HOLD, EVIDENCE_HOLD, RIGHTS_HOLD
-- Supports: Пять строф с припевом: «Veni, veni Emmanuel; captivum solve Israel … gaude, gaude: Emmanuel nascetur pro te, Israel»; Локатор: 7-е издание, Кёльн, 1710, с. 269 (так у Покни и у Феннера); «In this Latin metrical version there are only five verses with the refrain»; Переиздания до 1868 — по Deutsche Biographie и de.wikipedia
-- Limits / caveats: Экземпляр 1710 г. не открыт: отсутствие строф Sapientia и Rex gentium в 1710 г. пока держится на двух вторичных описаниях. Хамахер (1960) знал только 8-е изд., 1718.
+- Supports: На с. 269 под Siren II стоят строфы 1–4, припев est natus и знак & после educ. В строфе 3 дважды noctis. На с. 270 окончание, строфа 5, затем заголовок Siren III. Вторая страница репродукции — https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1542743180874-0NF74X8JE93TUQY2F9DD/VeniEmmanuel-Psalteriolum1710-3.jpg
+- Limits / caveats: Проверен текст на изображениях, титула и шифра экземпляра на них нет. Атрибуцию к седьмому изданию нельзя подтвердить этими листами. Сведения Покни о с. 269 и более позднем издании у Хамахера относятся к истории публикаций. Сохраняются все ограничения.
 
 ## SRC-PHOS-VE-HAMACHER-1960 — Theo Hamacher, «Das Psalteriolum cantionum, das Geistliche Psälterlein u. ihr Herausgeber P. Johannes Heringsdorf SJ», Westfälische Zeitschrift 110 (1960), 285 ff.
 
@@ -1980,15 +1981,16 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 ## SRC-PHOS-VE-TRIPLEX-1693 — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.
 
 - URL: https://oldroman.co/living-the-catholic-year/advent-hymns-veni-veni-emmanuel/
-- Source role/type: Печатный первоисточник; сам сборник не открыт, известен по двум описаниям
+- Secondary URL: https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/252c2947-f302-4f52-9573-0fc41c0482dd/VeniEmmanual-Triplex-1793d.jpg
+- Source role/type: Изображение печатной с. 244, № 2, у Феннера в разделе IV, Fig. 4a. Сверено 01.01.2027.
 - Evidence class: A1
-- Access state: CATALOG_ONLY
-- Locator state: COARSE_LOCATOR_ONLY
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: ARCHIVE_HOLD, EVIDENCE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
-- Supports: «An early printed witness to the metrical Latin hymn occurs in the Triplex Horologium Juventutis Studiosae, published in Westphalia in 1693»; «Both witnesses contain five stanzas» — то же число строф, что в 1710; Феннер: «An early printed witness … published in Westphalia in 1693»
-- Limits / caveats: Ни один каталог не проверен; существование сборника и его содержание известны только по двум вторичным описаниям. Называть 1693 «находкой» нельзя: это свидетельство, указанное в литературе.
+- Supports: Пять строф. В первом припеве est natus. В строфе 2 между Educ и antro виден знак &, пропущенный в прежней передаче по OCR. В строфе 3 дважды noctis.
+- Limits / caveats: Феннер датирует страницу 1693 годом. Имя файла содержит 1793. На репродукции нет титула и шифра. Тождество с экземпляром BSB по этой фотографии не установлено. LOCATOR_HOLD сохранён для привязки листа к экземпляру.
 
 ## SRC-PHOS-VE-MOHR — Joseph Hermann Mohr, Cäcilia (1874) и Cantiones Sacrae (1878) — семистрофная форма; припев этой формы в описаниях расходится
 
@@ -2006,15 +2008,17 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 ## SRC-PHOS-VE-DANIEL-1844 — Hermann Adalbert Daniel, Thesaurus Hymnologicus, t. II (Leipzig, 1844), с. 336
 
 - URL: https://archive.org/details/thesaurushymnol02danigoog
-- Source role/type: Научное издание гимнов XIX в.; текстовый слой скана проверен — цитируемая страница не совпала
+- Secondary URL: https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA336
+- Source role/type: Печатное издание. На изображении с. 336 проверены номер, границы и все пять строф.
 - Evidence class: A1
 - Access state: PARTIAL_OBJECT
-- Locator state: COARSE_LOCATOR_ONLY
+- Locator state: EXACT_LOCATOR_VERIFIED
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
-- HOLDs: LOCATOR_HOLD, ARCHIVE_HOLD, RIGHTS_HOLD
-- Supports: Воспроизведение пятистрофной формы 1710 г. — по указанию Феннера (т. II, с. 336); Текстовый слой скана `thesaurushymnol02danigoog` прочитан: т. II — том секвенций, с. 86–90 — секвенции (Veni Sancte Spiritus, Conversio S. Pauli), с. 336–337 — «CCLXXIV De S. Agnese», «CCLXXV Sequentia Paschalis», «CCLXXVI De S. Nicolao», «CCLXXVII Sequentia contra Turcas»
-- Limits / caveats: **Локатор «т. II, с. 336» в проверенном экземпляре не подтвердился**: на этой странице стоит секвенция о св. Агнессе, а не «Veni, veni, Emmanuel». Все ссылки на «Даниэль 1844, II, с. 336» (в том числе у Феннера) требуют переустановления: гимн либо в другом томе (I, 1841), либо в другой пагинации/издании. Пока страница не найдена, цитировать локатор нельзя.
+- HOLDs: ARCHIVE_HOLD, RIGHTS_HOLD
+- Supports: Том II, Appendix, III, De Adventu Domini целиком на с. 336. Перед ним конец № II, за ним на той же странице № IV. Номер V начинается на с. 337. Том II, с. [388], примечание к Index carminum и с. 393, левая колонка. Две звёздочки перед строкой указывают на приложение. Указана с. 336.
+- Limits / caveats: Сверка 01.01.2027. Прежняя привязка секвенции CCLXXIV к с. 336 и альтернативное чтение с. 386 по OCR отклонены по изображению. Прямое происхождение из Psalteriolum 1710 года и использование Даниэля Неэлом не установлены.
+- Проверенные страницы: [335](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA335), [336](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA336), [337](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA337), [350](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA350), [357](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA357), [388](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA388), [393](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA393)
 
 ## SRC-PHOS-VE-NEALE-1851 — J. M. Neale, Mediaeval Hymns and Sequences (London: Joseph Masters, 1851), с. 119–120
 
@@ -2376,43 +2380,46 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 - URL: https://archive.org/details/thesaurushymnol01danigoog
 - Secondary URL: https://archive.org/download/thesaurushymnol01danigoog/thesaurushymnol01danigoog_djvu.txt
-- Source role/type: Сводный указатель иниципов Даниэля по всем томам; текстовый слой OCR прочитан
+- Source role/type: Сводный указатель. Изображения т. V, с. [360] и 410, проверены 01.01.2027.
 - Evidence class: A1
 - Access state: PARTIAL_OBJECT
 - Locator state: EXACT_LOCATOR_VERIFIED
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: RIGHTS_HOLD
-- Supports: Указатель иниципов: «Veni veni Immanuel II, 336. IV, 316. — N.»; Пометка «N.» = текст приведён по Неэлу (Sequentiae); Идентификатор `thesaurushymnol01danigoog` вводит в заблуждение: это не том I, а том с Supplementa и указателями, 1856
-- Limits / caveats: Читались только указатели (буквы C, P–Q, S–T, U–V); сам гимн в этом томе не найден по индексу — он отсылает к т. II, с. 336 и т. IV, с. 316. Номер тома спорен внутри самого экземпляра: титул — «Supplementa…», колонтитул — «Daniel, Thes. Hymn. V», в письме Неэла — «Thes. Hymn. IV».
+- Supports: Строка Veni veni Immanuel на с. 410 в левой колонке отсылает к II, 336 и IV, 316. После тире напечатано N. В разделе II, Elenchus, на с. [360] перед с. 361 последний абзац относит буквы после тире к переводчикам. Под N. названа книга Неэла Mediaeval hymns.
+- Limits / caveats: Указатель ссылается на перевод. Прежнее толкование «Даниэль печатает латинский текст по Неэлу» отклонено. Страница IV, 316 здесь отдельно не проверялась.
+- Проверенные страницы: [360](https://books.google.com/books?id=zScPAAAAIAAJ&pg=PA360), [410](https://books.google.com/books?id=zScPAAAAIAAJ&pg=PA410)
 
-## SRC-PHOS-VE-DANIEL-1844-APPENDIX — Hermann Adalbert Daniel, Thesaurus hymnologicus, t. II (Leipzig, 1844), Appendix, III «Veni, veni, Emmanuel!» — скан Internet Archive `thesaurushymnol02danigoog`, фолио ~386–389
+## SRC-PHOS-VE-DANIEL-1844-APPENDIX — Hermann Adalbert Daniel, Thesaurus hymnologicus, т. II (Leipzig, 1844), Appendix, III, De Adventu Domini, с. 336
 
 - URL: https://archive.org/details/thesaurushymnol02danigoog
 - Secondary URL: https://archive.org/download/thesaurushymnol02danigoog/thesaurushymnol02danigoog_djvu.txt
-- Source role/type: Латинский текст гимна в приложении Даниэля (пять строф + припев); текстовый слой OCR
+- Source role/type: Печатный текст. Изображения с. 335–337 проверены 01.01.2027.
 - Evidence class: A1
 - Access state: PARTIAL_OBJECT
 - Locator state: EXACT_LOCATOR_VERIFIED
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: RIGHTS_HOLD
-- Supports: Appendix III: «Veni, veni, Emmanuel! Captivum solve Israel…», припев «Gaude, gaude, Emmanuel, Nascetur pro te, Israel»; Пять строф: Emmanuel; Iesse virga; Oriens; clavis Davidica; Adonai; Чтение «Noctis depelle nebulas, dirasque noctis tenebras» — дважды noctis; Припев с «Nascetur» (а не «est natus»)
-- Limits / caveats: Страница прочитана по OCR-слою; нотация и выходные данные на листе не сверялись. Источник, из которого Даниэль взял текст, на прочитанном развороте не указан (вероятно Psalteriolum cantionum, но это не подтверждено). Пагинация приложения в скане сбита: указатель Даниэля отсылает к с. 336, а текст стоит на фолио ~386–389.
+- Supports: Пять строф помещаются на с. 336. В первой строфе припев полностью, в остальных сокращён. Проверены чтения Nascetur, virgula, et, coelica и повтор noctis. На с. 335 оба номера I и II озаглавлены Oratio ad Deum. Вызов сноски стоит при слове Appendix. После названий I–III звёздочек нет. Для сравнения после заголовка № XXXVII на с. 357 напечатана одна звёздочка. Сноска на с. 335 заканчивается точкой. Пара uno asterisco / duobus противопоставляет отметки одной и двумя звёздочками. В указателе на с. [388] знаки перед началом текста имеют отдельную легенду.
+- Limits / caveats: В № III источник текста не указан. Прежний вывод о «двух миссалах» основан на ошибочном чтении. Распознавание не заменяет проверку знаков по печатному изображению.
+- Проверенные страницы: [335](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA335), [336](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA336), [337](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA337), [350](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA350), [357](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA357), [388](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA388), [393](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA393)
 
 ## SRC-PHOS-VE-DANIEL-1844-SCAN — Hermann Adalbert Daniel, Thesaurus hymnologicus, t. II (Leipzig: J. T. Loeschke, 1844) — скан Internet Archive `thesaurushymnol02danigoog` (New York Public Library, Google)
 
 - URL: https://archive.org/details/thesaurushymnol02danigoog
 - Secondary URL: https://archive.org/download/thesaurushymnol02danigoog/thesaurushymnol02danigoog_djvu.txt
-- Source role/type: Печатное издание 1844 г.; текстовый слой OCR прочитан выборочно (с. 86–90 и 336–337)
+- Source role/type: Тот же экземпляр NYPL. Проверены паспорт Internet Archive и выбранные изображения Google Books.
 - Evidence class: A1
 - Access state: PARTIAL_OBJECT
 - Locator state: EXACT_LOCATOR_VERIFIED
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: RIGHTS_HOLD, ARCHIVE_HOLD
-- Supports: Том II — свод секвенций с непрерывной арабской пагинацией; на с. 86–90 идут секвенции, на с. 336–337 — секвенции о святых; «Veni, veni, Emmanuel» на с. 336 тома II в этом экземпляре нет — ходовой локатор опровергнут, а не подтверждён
-- Limits / caveats: Читался только текстовый слой и только в двух местах: полный поиск по тому не проводился. Отсутствие гимна на с. 336 установлено, но место, где он напечатан, не найдено: нужен том I (1841) либо другое издание.
+- Supports: Идентификаторы thesaurushymnol02danigoog и 5CcPAAAAIAAJ связаны полем Source в описании Internet Archive. Издатель J. T. Loeschke, 1844 год, т. II. На с. 336 стоит № III. Номера XXVII–XXVIII начинаются на с. 350, № XXXVII на с. 357.
+- Limits / caveats: Сверка 01.01.2027. Ранний отрицательный вывод по OCR о с. 336 и позднейшая проверка последовательности по ошибочным с. 381–389 утратили силу. Изображения и OCR этого экземпляра учитываются вместе.
+- Проверенные страницы: [335](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA335), [336](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA336), [337](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA337), [350](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA350), [357](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA357), [388](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA388), [393](https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA393)
 
 ## SRC-PHOS-VE-HN-SCAN — The Hymnal Noted, Parts I & II (London: Novello) — скан Internet Archive `bub_gb_2E3Dya5ON5oC`, гимн 65 (или 30), с. 131
 
@@ -3254,7 +3261,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Что даёт чтение: с. 63 описывает акростих *Ero cras* как установленный факт и ссылается на Эверарда Грина (*Archaeologia* xlix, 223 прим.) и Турстона (*The Month*, cvi, 625). Фраза «no ecclesiastical writer of that age is known to have pointed out the acrostic» идёт **после** и говорит о молчании средневековых свидетелей, а не об отсутствии акростиха.
 - Что осталось: сами Грин (1885/86) и Турстон не открыты; поиск по интернет-архиву пуст (полнотекстовый индекс старых журналов «ero cras» не содержит), HathiTrust из песочницы недоступен → `LOCATOR_HOLD` без изменений.
 
-## PHOS-009: страница Даниэля перечитана и сверена (2026-12-28)
+## HISTORICAL · уточнено по изображениям 01.01.2027 · PHOS-009: страница Даниэля перечитана и сверена (2026-12-28)
 
 - `SRC-PHOS-VE-DANIEL-1844-APPENDIX` — **с. 386** (колонцифра в OCR читается «886»), Appendix III: пять строф, припев «Nascetur pro te, Israel». `EXACT_LOCATOR_VERIFIED` теперь стоит на реальной странице.
 - **Исправление прежнего чтения:** «Iesse virga» было ошибкой распознавания («lesse vir^la»); Даниэль печатает **virgula**, как и ходовой текст. Остаются два расхождения: «Educ, **et** antro barathri» и «Regna reclude **coelica**».
@@ -3493,7 +3500,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 **Что это меняет.** «Хоуп 1846» перестаёт быть только ссылкой на статью: книга найдена, описана и открыта, антифон стоит на той странице, которую называет указатель. Но имя автора в книге не напечатано — атрибуция внешняя, и текст перевода по-прежнему не прочитан. Для формулы Нила это сдвиг: вопрос «был ли перевод Хоупа опубликован» получает ответ «да, в 1846 г., с. 10–11», а вопрос «те ли это слова» остаётся открытым.
 
-## PHOS-009: примечание Даниэля о звёздочках и галликанских миссалах (2026-12-28)
+## HISTORICAL · уточнено по изображениям 01.01.2027 · PHOS-009: примечание Даниэля о звёздочках и галликанских миссалах (2026-12-28)
 
 - Перечитан разворот с номером III приложения к т. II (`thesaurushymnol02danigoog`, чанки 81–82).
 - Перед номером I стоит примечание: «Carmina uno asterisco signata leguntur in Breviariis hodiernis, quae duobus in Missalibus ecclesiae Gallicanae recentioribus …»; фраза в OCR обрывается.
@@ -3501,7 +3508,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Подтверждены чтения: «Veni o lesse virgula», «Dirasque noctis tenebras» (дважды noctis), «Regna reclude coelica», строфа 5 «In Maiestate gloriae».
 - Колонцифра перед номером III в OCR читается «886»; вопрос «336 или 386» остаётся открытым (записан в `limits` у источника и в примечании к `CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED`).
 
-## PHOS-009: спор о странице Даниэля закрыт — 336, а не 386 (2026-12-28)
+## HISTORICAL · уточнено по изображениям 01.01.2027 · PHOS-009: спор о странице Даниэля закрыт — 336, а не 386 (2026-12-28)
 
 - `SRC-PHOS-VE-DANIEL-1844-APPENDIX`: локатор уточнён до с. 336–338; колонцифра в OCR читается «886», но последовательность номеров и страниц монотонна только при чтении 336 (III — 336; IX–XVIII — 340–349; XXVII–XXXIV — 381–389).
 - `SRC-PHOS-VE-DANIEL-1844`: снят `LOCATOR_HOLD`; `locatorState` остаётся `COARSE_LOCATOR_ONLY`, потому что страница подтверждена машинным чтением и тестом, а не изображением. Прежнее «на с. 336 секвенция CCLXXIV» — вывод из нумерации, а не чтение колонцифры.

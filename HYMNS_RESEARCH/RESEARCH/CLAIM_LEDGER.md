@@ -2555,23 +2555,16 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Limits:** Вопрос о том, зависит ли 1693 от 1633 или наоборот, не решён.
 **HOLDs:** ARCHIVE_HOLD, EVIDENCE_HOLD, LOCATOR_HOLD
 
-### CLM-PHOS-VE-1710-FIVE-STANZAS — Форма 1710 г.: пять строф, без Sapientia и Rex gentium
+### CLM-PHOS-VE-1710-FIVE-STANZAS — Пять строф Siren II на с. 269–270 воспроизведения у Феннера
 
-**Claim:** В издании 1710 г. (с. 269) текст имеет пять строф с припевом и начинается с Emmanuel; антифоны Sapientia и Rex gentium опущены, припев — «Gaude, gaude! Emmanuel nascetur pro te, Israel». Это форма, которую перевели Неэл и Гелмор.
+**Claim:** В Fig. 4b на с. 269 после Siren I напечатаны четыре строфы Siren II, на с. 270 — пятая, затем начинается Siren III. Первая строфа содержит est natus. Обращений к Sapientia и Rex gentium в этих пяти строфах нет.
 
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-PSALTERIOLUM, SRC-PHOS-VE-HYMNSOCIETY-T34, SRC-PHOS-VE-OLDROMAN-2026, SRC-PHOS-VE-HAMACHER-1960, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE · **Level:** series
-**Notes:** Покни: «only five verses with the refrain, whereas the original antiphons are eight».
-**Notes:** Old Roman: «Both witnesses contain five stanzas … The antiphons addressed to divine Wisdom and the King of the Nations were omitted, whilst that addressed to Emmanuel was placed first».
-**Notes:** Хамахер (1960) знал только 8-е издание, 1718, — расхождение о «древнейшей сохранившейся копии» снято оговоркой.
-**Notes:** Феннер, воспроизводя Psalteriolum 1710 (Fig. 4b), читает припев как «Gaude, gaude, Emmanuel, est natus pro te, Israel»; в обиходной форме и у Неэла — «nascetur pro te, Israel». Расхождение не сглажено: см. CLM-PHOS-VE-REFRAIN-VARIANT.
-**Notes:** Пятистрофная форма 1710 г. в досье и карточке воспроизводится по вторичным перепечаткам; страница Даниэля, где она напечатана, пока не найдена (CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED).
-**Notes:** Хамахер (1960) о самом издании: «Das Büchlein selbst war nicht erreichbar» — то есть 1710 г. был недоступен и специалисту, который им занимался; маршрут «найти экземпляр» закрыт по крайней мере в доступных каталогах (STOP_DISCOVERY по 1710 г.).
-**Evidence gap:** Скан 1710 г. не открыт: пять строф и отсутствие Sapientia/Rex подтверждены двумя вторичными описаниями, не страницей.
-**Next check:** Открыть Psalteriolum, 7-е изд. (Кёльн, 1710), с. 269 — по копии, с которой работал Феннер, либо по каталогам Кёльна.
-**Limits:** Скан 1710 г. не открыт.
-**Limits:** «Древнейшая сохранившаяся копия — 1710» писать нельзя (Хамахер: 1718).
+**Notes:** 01.01.2027. Прежняя запись с nascetur перенесла чтение Даниэля на более раннюю страницу. Оно не подтверждается фотографией. Феннер относит листы к Кёльну 1710 года, Покни указывает седьмое издание и с. 269. Хамахер в 1960 году знал экземпляр 1718 года.
+**Limits:** Датировка и номер издания зависят от описаний. На самих изображениях нет титула и шифра.
+**Evidence gap:** Не установлено, какой экземпляр воспроизведён.
+**Next check:** Сверить титул и шифр именно того экземпляра, откуда взяты с. 269–270.
 **HOLDs:** ARCHIVE_HOLD, EVIDENCE_HOLD
-**Notes:** Пятистрофность подтверждена независимо: Даниэль 1844 (Appendix III) печатает ровно пять строф — Emmanuel, Iesse virga, Oriens, clavis Davidica, Adonai.
 
 ### CLM-PHOS-VE-MOHR-ADDITIONS — Строфы Sapientia, Rex gentium и «Mox veniet Emmanuel» — Мор, 1874/1878
 
@@ -2599,17 +2592,17 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Limits:** Читался OCR-слой; нотация не сверялась.
 **HOLDs:** LOCATOR_HOLD, ARCHIVE_HOLD
 
-### CLM-PHOS-VE-NEALE-1851-TEXT — Неэл 1851: «Is born for thee», пять строф, опора на Даниэля 1844
+### CLM-PHOS-VE-NEALE-1851-TEXT — Неэл 1851 года и вопрос о латинском источнике перевода
 
-**Claim:** Первая публикация английского перевода — Mediaeval Hymns and Sequences (Лондон, 1851), с. 119–120: «Draw nigh, draw nigh, Emmanuel, / And loose Thy captive Israel … Rejoice! rejoice! Emmanuel / Is born for thee, O Israel!» — пять строф. Неэл сам называет текст «little more than a versification» антифонов; по свидетельству Феннера, он пользовался латинским текстом Даниэля (Thesaurus Hymnologicus, II, 1844, с. 336), который перепечатывает форму 1710 г.
+**Claim:** В Mediaeval Hymns and Sequences (Лондон, 1851), с. 119–120, пять строф. Неэл говорит о переложении антифонов. В проверенных частях книги он не называет латинского издания, по которому переводил. Ссылку на Даниэля в этой связи даёт Феннер.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-DANIEL-1844, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-PSALTERIOLUM, SRC-PHOS-VE-DANIEL-1844-SCAN · **Level:** series
-**Notes:** Скан 1851 г. прочитан: страница 119 содержит и зачин «Draw nigh», и припев «Is born for thee».
-**Notes:** «loose» в 1851 г. — не опечатка OCR: это первая редакция, заменённая в 1855 г. на «ransom».
-**Notes:** Источник Неэла уточняется: Даниэль 1844 (перепечатка) или сам Psalteriolum 1710 — латинский текст один и тот же, и оба пути ведут к пятистрофной форме.
-**Notes:** Оговорка после проверки: указатели Даниэля дают «II, 336», но на самой странице стоит секвенция о Николае (см. CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED). Утверждение «Неэл пользовался Даниэлем» остаётся свидетельством Феннера, но страницу надо искать заново.
-**Limits:** Читался текстовый слой, не изображение: OCR даёт «Is bom» и «Son of Gid».
-**Limits:** Издание Даниэля не открыто: «переводил по Даниэлю» — свидетельство Феннера, не проверка.
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-DANIEL-1844, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-PSALTERIOLUM, SRC-PHOS-VE-DANIEL-1844-SCAN, SRC-PHOS-VE-DANIEL-1856-INDEX · **Level:** series
+**Notes:** 2026-12-28, прочитаны введение (с. vii–ix), «Notice» (с. xi) и оглавление: Даниэль не упомянут; Неэл благодарит Тренча. Звёздочка в оглавлении означает «не появлялось в английском переводе ранее».
+**Notes:** 01.01.2027. Страница 336 у Даниэля подтверждена изображением. Два ID этого тома в ссылках представляют один экземпляр. Буква N. в указателе 1856 года отсылает к английскому переводу.
+**Limits:** Текст Неэла в реестре прочитан по OCR. Ссылка в указателе Даниэля сама по себе не устанавливает направления зависимости.
+**Evidence gap:** Прямого указания Неэла на латинский источник нет ни в прочитанных частях, ни в примечании к гимну; утверждение «переводил по Даниэлю» остаётся вторичным (Феннер).
+**Next check:** Проверить позднейшие издания *Mediaeval Hymns* (1863, 1867) и письма Неэла: назван ли где-нибудь Даниэль или Псалтериолум.
+**HOLDs:** none
 
 ### CLM-PHOS-VE-NEALE-1855-REVISION — Ревизия 1855: «ransom» и «shall be born»
 
@@ -2807,19 +2800,14 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-PHOS-VE-REFRAIN-VARIANT — Припев: «nascetur» и «est natus» — два чтения, а не одно
 
-**Claim:** Латинский припев известен в двух чтениях: «Gaude, gaude! Emmanuel **nascetur** pro te, Israel» — форма, принятая Неэлом, Гелмором и всей позднейшей традицией, — и «Gaude, gaude, Emmanuel **est natus** pro te, Israel», которое Феннер читает в воспроизведении Psalteriolum 1710 г. (Fig. 4b) и которое грамматически иначе: «родился», а не «родится». Для поющего текста выбор чтения — решение владельца, а не следствие одной опоры.
+**Claim:** В двух ранних репродукциях у Феннера в первом припеве читается est natus («родился»). У Даниэля в томе II 1844 года на с. 336 напечатано nascetur («родится»).
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-HYMNS-AND-CAROLS, SRC-PHOS-VE-PSALTERIOLUM, SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-DANIEL-1844, SRC-PHOS-VE-MOHR-1878-SCAN · **Level:** series
-**Notes:** Оба чтения — свидетельства второго порядка: страница 1710 г. не открыта, читается по подписи к факсимиле.
-**Notes:** Разница смысловая: «nascetur» (родится) обращено в будущее, «est natus» (родился) — совершённое; в адвентском контексте это разные богословские акценты.
-**Notes:** Поющая карточка проекта использует «nascetur» — как в источниках XIX в., с которых начинается история гимна; это надо назвать, а не выдать за текст 1710 г.
-**Notes:** Против «est natus» теперь есть второй довод: перепечатка текста Даниэля 1844 г. (та самая страница, на которую ссылается Феннер) читается «Gaude, gaude, Emmanuel nascetur pro te, Israel». Чаша весов склоняется к «nascetur», но страница 1710 г. по-прежнему не открыта.
-**Evidence gap:** Страница Psalteriolum 1710 (с. 269) не открыта: чтение припева идёт от подписи к факсимиле у Феннера.
-**Next check:** Открыть Psalteriolum 1710, с. 269 (факсимиле Fig. 4b либо копию в немецком каталоге) и прочитать припев по буквам.
-**Limits:** Ни одна из сторон не подтверждена страницей издания.
-**Limits:** Различие «nascetur/est natus» не влияет на напев и на число строф.
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-HYMNS-AND-CAROLS, SRC-PHOS-VE-PSALTERIOLUM, SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-DANIEL-1844, SRC-PHOS-VE-MOHR-1878-SCAN, SRC-PHOS-VE-TRIPLEX-1693 · **Level:** series
+**Notes:** 01.01.2027. Обе формы проверены по печатным изображениям. Прежняя попытка перенести чтение Даниэля в 1710 год отклонена.
+**Limits:** Результат относится к трём изображениям. Ни авторство правки, ни прямое заимствование между изданиями не доказаны.
+**Evidence gap:** Не установлено, когда впервые появилось будущее время.
+**Next check:** Сверить промежуточные издания при наличии конкретного экземпляра с титулом.
 **HOLDs:** ARCHIVE_HOLD, EVIDENCE_HOLD
-**Notes:** Даниэль (1844, Appendix III) даёт «Nascetur pro te, Israel» — форма nascetur стоит в латинском тексте XIX в., а не только в 1710 г.
 
 ### CLM-PHOS-VE-MOHR-REFRAIN-CONFLICT — ЗАКРЫТО: припев Мора 1878 — «Gaude, gaude, o Israel! Mox veniet Emmanuel»
 
@@ -2835,40 +2823,32 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-PHOS-VE-TENEBRAS-VARIANT — «Dirasque noctis tenebras» и «Dirasque mortis tenebras» — две редакции одной строки
 
-**Claim:** В строфе об Oriens строка 4 читается двояко: «dirasque **noctis** tenebras» — форма, напечатанная в 1710 г. и перепечатанная Даниэлем (1844); «dirasque **mortis** tenebras» — форма, которую дают латинский текст Неэла (1851) и Мор (1878). Ни одна не является опечаткой: это редакции, и выбор между ними — редакторский.
+**Claim:** В третьей строфе на снимках Fig. 4a, 4b и на с. 336 Даниэля дважды читается noctis. В редакции Мора 1878 года в реестре отражено чтение mortis во втором месте.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-MOHR-1878-SCAN, SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-PSALTERIOLUM, SRC-PHOS-VE-DANIEL-1844 · **Level:** series
-**Notes:** Форма «noctis … noctis» не опечатка поющей карточки: двойное «noctis» стоит в перепечатке 1710 г. и в тексте Даниэля 1844.
-**Notes:** Мор меняет на «mortis» вместе с перестановкой строф и заменой припева — то есть его редакция последовательно правит текст.
-**Notes:** Страница 1710/1844 в этой сессии не читалась: форма «noctis» держится на воспроизведениях текста Даниэля.
-**Limits:** Ни одна из форм не сверена с изображением страницы 1710 или 1844 г.
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-MOHR-1878-SCAN, SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-PSALTERIOLUM, SRC-PHOS-VE-DANIEL-1844, SRC-PHOS-VE-DANIEL-1844-APPENDIX, SRC-PHOS-VE-TRIPLEX-1693 · **Level:** series
+**Notes:** 01.01.2027. Повтор noctis подтверждён изображениями. В прежней записи совпадение ошибочно подавалось как доказательство прямой перепечатки.
+**Limits:** Сам факт разночтения не позволяет установить намерение редактора. Латинское чтение нельзя восстанавливать обратным переводом с английского.
 **HOLDs:** ARCHIVE_HOLD
-**Notes:** Прямое подтверждение 2026-12-27: у Даниэля в третьей строфе «Noctis depelle nebulas, dirasque noctis tenebras» — noctis дважды (SRC-PHOS-VE-DANIEL-1844-APPENDIX).
 
-### CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED — Даниэль, II: гимн найден — Appendix III, пять строф, припев с «Nascetur»
+### CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED — Даниэль, т. II. Весь № III приложения напечатан на с. 336
 
-**Claim:** Латинский текст гимна напечатан у Даниэля в томе II, в приложении (Appendix), статья III: «Veni, veni, Emmanuel! Captivum solve Israel…», пять строф (Emmanuel; Iesse virga; Oriens; clavis Davidica; Adonai) с припевом «Gaude, gaude, Emmanuel, Nascetur pro te, Israel». Указатели Даниэля отсылают к с. 336, но в скане текст стоит на фолио около 386–389: у приложения своя пагинация.
+**Claim:** В издании 1844 года все пять строф De Adventu Domini помещены на с. 336 между окончанием № II и началом № IV. Номер V начинается на с. 337. В указателе на с. 393 стоит та же цифра 336.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-DANIEL-1844-APPENDIX, SRC-PHOS-VE-DANIEL-1844-SCAN, SRC-PHOS-VE-DANIEL-1856-INDEX · **Level:** series
-**Notes:** Найдено 2026-12-27 по указателю иниципов: «**Veni veni Immanuel» (звёздочки = приложение).
-**Notes:** Пять строф Даниэля — Emmanuel, Iesse virga, Oriens, clavis Davidica, Adonai; Sapientia и Rex gentium отсутствуют.
-**Notes:** Припев: «Gaude, gaude, Emmanuel / Nascetur pro te, Israel» — то есть «nascetur», а не «est natus».
-**Notes:** Третья строфа: «Noctis depelle nebulas, dirasque noctis tenebras» — «noctis» дважды, как в 1710 г.
-**Notes:** Порядок строф совпадает с Hymnal Noted (Emmanuel, Jesse, Oriens, Key, Adonai), но у Неэла/в HN нет Sapientia и Rex gentium — значит пятистрофная форма не «усечённый семистрофный», а самостоятельная.
-**Notes:** Источник, по которому Даниэль напечатал текст, на прочитанном развороте не указан: связь с Psalteriolum 1710 г. остаётся вероятной, но не доказанной.
-**Evidence gap:** Не прочитана сноска/предисловие приложения о происхождении текста; не сверена нотация.
-**Next check:** Найти в томе II предисловие к Appendix или сноску к статье III — указан ли Psalteriolum 1710 г.
-**Limits:** Читался OCR-слой; пагинация приложения в скане сбита относительно указателя (336 против ~386–389).
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-DANIEL-1844-APPENDIX, SRC-PHOS-VE-DANIEL-1844-SCAN, SRC-PHOS-VE-DANIEL-1856-INDEX, SRC-PHOS-VE-DANIEL-1841-PROLEGOMENA · **Level:** series
+**Notes:** 01.01.2027. Изображения заменяют прежний вывод по OCR. Чтения 386 и 886, отсылка к секвенции CCLXXIV и диапазон 336–338 ошибочны. В прежней проверке порядка страниц ошибочно ставились номера XXVII–XXXIV на с. 381–389. На с. 350 уже видны XXVII и XXVIII, на с. 357 начинается XXXVII.
+**Notes:** Записи SCAN и APPENDIX относятся к одному экземпляру. Том V подтверждает отсылку, но не даёт нового экземпляра печатного текста 1844 года.
+**Limits:** Прочитаны отдельные страницы и указатели. В № III источник текста не назван.
+**Evidence gap:** Прямая зависимость от конкретного издания Psalteriolum не установлена.
+**Next check:** Проверить комментарий в т. IV на с. 316, куда отсылает указатель.
 **HOLDs:** RIGHTS_HOLD
 
-### CLM-PHOS-VE-DANIEL-INDEX-336 — Указатели Даниэля: гимн в томе II на с. 336, текст приведён по Неэлу
+### CLM-PHOS-VE-DANIEL-INDEX-336 — Две звёздочки в указателе т. II и буква N. в т. V
 
-**Claim:** Сводный указатель иниципов в томе Даниэля 1856 г. (Supplementa + indices) содержит строку «Veni veni Immanuel II, 336. IV, 316. — N.»; указатель самого тома II повторяет её как «**Veni veni Immanuel 336», где звёздочки помечают тексты приложения, а «N.» — источник по Неэлу.
+**Claim:** В т. II на с. [388] две звёздочки перед началом текста обозначают приложение. На с. 393 они стоят перед Veni veni Immanuel, рядом указана с. 336. В т. V, с. 410, после двух отсылок к II, 336 и IV, 316 стоит тире и буква N. Легенда на с. [360] относит буквы после тире к переводчикам и прямо называет книгу Неэла.
 
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-DANIEL-1856-INDEX, SRC-PHOS-VE-DANIEL-1844-SCAN · **Level:** series
-**Notes:** Прочитано по OCR-слою двух указателей; страницы 336 и 316 относятся к разным томам одного свода.
-**Notes:** Пометка «N.» объясняет, почему Даниэль печатает гимн по Неэлу: это не средневековый источник, а английский переводчик.
-**Limits:** Указатель не даёт текста и не позволяет проверить чтение «nascetur».
+**Notes:** 01.01.2027. Прежняя расшифровка «латинский текст приведён по Неэлу» отклонена по легенде. Указатель 1856 года даёт ссылку на перевод, вышедший после тома 1844 года.
+**Limits:** Нельзя выводить из такой ссылки, по какому экземпляру работал сам Неэл.
 **HOLDs:** RIGHTS_HOLD
 
 ## OTM-001: Псалмовая основа рождественских гимнов и термины Псалтири
@@ -3010,32 +2990,30 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **HOLDs:** RIGHTS_HOLD
 ### CLM-PHOS-VE-1693-PAGE-TEXT — Страница 244 сборника 1693 г. прочитана: пять строф, припев «Est natus», акростиха нет
 
-**Claim:** В первом печатном свидетеле — *Triplex Horologium Iuventutis studiosae* (Monasterii Westphaliae: Deierlein, 1693), экземпляр Баварской государственной библиотеки Asc. 1437, с. 244 — гимн напечатан как № 2 раздела «Cantiones Sacrae. Pro Adventu» на одной странице: пять строф (Emmanuel, Jesse, Oriens, Clavis David, Adonai), припев в первой строфе выписан целиком — «Gaude gaude Emmanuel, Est natus pro te Israel», в строфах 2–5 стоит «Gaude, gaude, &c.». Sapientia и Rex gentium отсутствуют, каждая строфа начинается словом «Veni», то есть акростиха S-A-R-C-O-R-E в напечатанном гимне нет. Следствия: (1) чтение *est natus* — печатное с 1693 г., а *nascetur* — редакторская форма Даниэля 1844 г. и позднейшей гимнической традиции; (2) пятистрофная форма исходная, а не сокращение семистрофной; (3) «ero cras» нельзя предъявлять как довод о происхождении гимна — текст, который поют, этот акростих разрушает.
+**Claim:** На с. 244 под № 2 пять строф. В первом припеве стоит est natus, в остальных даны сокращения. Все пять строф начинаются с Veni. Порядок семи антифонов здесь не воспроизводится.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-MDZ-1693-OCR, SRC-PHOS-VE-TRIPLEX-1693-SCAN, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-DANIEL-1844-APPENDIX · **Level:** series
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-MDZ-1693-OCR, SRC-PHOS-VE-TRIPLEX-1693-SCAN, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-DANIEL-1844-APPENDIX, SRC-PHOS-VE-TRIPLEX-1693, SRC-PHOS-VE-PSALTERIOLUM · **Level:** series
 **Notes:** Прочитано 2026-12-28 через постраничный OCR MDZ: `https://api.digitale-sammlungen.de/ocr/bsb10261880/276` (canvas 276 = с. 244; с. 243 — конец гимна № 1 «En clara vox redarguit», с. 245 — уже следующий гимн «Pro Nativitate … Ad Stabulum pastores»).
-**Notes:** Чтение припева совпадает с воспроизведением Феннера (Fig. 4a/4b): две независимые передачи одного и того же «Est natus».
-**Notes:** У Неэла 1851 г. припев переведён «Is born for thee» — точно по *est natus*; «Shall be born» появляется в 1855 г. и далее, уже по традиции Даниэля.
-**Notes:** Оговорка: OCR путает соседние слова в той же строке, поэтому статус — SUPPORTED_WITH_SCOPE_LIMITS, а не FULL; глазная сверка с IIIF-изображением остаётся следующим шагом.
-**Evidence gap:** Нет глазной сверки OCR с изображением с. 244; страница 1710 г. по-прежнему не открыта.
-**Next check:** Открыть IIIF-изображение с. 244 (`api.digitale-sammlungen.de/iiif/image/v2/bsb10261880_00276/full/max/0/default.jpg`) и сверить припев по буквам.
-**Limits:** Машинное чтение; изображение страницы глазами не сверялось. Права на перепечатку страницы не проверялись.
-**HOLDs:** ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
+**Notes:** 01.01.2027. На снимке Fig. 4a после Educ перед antro виден знак &, отсутствующий в прежней передаче по OCR. На Fig. 4b он также стоит. В 1844 году союз напечатан буквами et.
+**Limits:** Фотография опубликована Феннером под датой 1693. Имя файла содержит 1793. Год издания и принадлежность экземпляру BSB по самой фотографии не устанавливаются.
+**Evidence gap:** Проверено изображение у Феннера. Требуется прямое сопоставление с листом BSB.
+**Next check:** Сверить особенности набора и дефекты бумаги с изображением BSB Asc. 1437, кадр 276.
+**HOLDs:** none
 
 ## PHOS-009: дрейф припева — четыре ступени (2026-12-28)
 
-### CLM-PHOS-VE-REFRAIN-DRIFT — Припев менял время четыре раза: est natus → nascetur → is born/shall be born/shall come → «придёт»
+### CLM-PHOS-VE-REFRAIN-DRIFT — Время глагола в латинских версиях и переводах
 
-**Claim:** Смысл припева дрейфовал в четыре ступени, и каждая ступень документирована своим свидетелем: (1) *Triplex Horologium* 1693, с. 244 — «Gaude, gaude! Emmanuel **est natus** pro te, Israel» (совершённое; подтверждается воспроизведением 1710 г. у Феннера); (2) Даниэль 1844, Appendix III — «**Nascetur** pro te, Israel» (будущее, редакторская форма XIX в.); (3) Неэл 1851 — «Is born for thee» (точный перевод *est natus*), *Hymnal Noted* 1855 — «Shall be born», *Hymns A&M* 1861 — «shall come to thee»; (4) русский текст RBC Music № 31471 (атрибуция Ясько) — «Ликуй, ликуй, Эммануил, / Придёт тебя, Израиль, спасти». То есть будущее время в припеве ввёл не Мор и не английские редакторы: оно началось у Даниэля на латинском, а семистрофная форма Мора (1878) меняет уже содержание припева («Mox veniet Emmanuel»), а не его время.
+**Claim:** Ранние листы Fig. 4a и 4b передают рождение как свершившееся событие, Даниэль в 1844 году употребляет будущее время. Перевод Неэла 1851 года и последующие английские редакции также расходятся во времени глагола. По их последовательности нельзя установить, кто и когда ввёл каждое из чтений.
 
-**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-MDZ-1693-OCR, SRC-PHOS-VE-DANIEL-1844-APPENDIX, SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-HN-SCAN, SRC-PHOS-VE-AM1861, SRC-PHOS-VE-HOLYCHORDS-31471, SRC-PHOS-VE-MOHR-1878-SCAN · **Level:** series
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-MDZ-1693-OCR, SRC-PHOS-VE-DANIEL-1844-APPENDIX, SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-HN-SCAN, SRC-PHOS-VE-AM1861, SRC-PHOS-VE-HOLYCHORDS-31471, SRC-PHOS-VE-MOHR-1878-SCAN, SRC-PHOS-VE-TRIPLEX-1693, SRC-PHOS-VE-PSALTERIOLUM · **Level:** series
 **Notes:** Ступени 1–2 и 4 прочитаны по сканам; ступень 3 — по сканам Неэла 1851 и A&M 1861 и по скану Hymnal Noted (части I–II в одном томе; раздельные титулы 1855/1856 не сверены).
-**Notes:** Практический вывод для карточки: припев на «est natus» — это стоять на первом печатном свидетеле; на «nascetur» — на традиции Даниэля; русское «придёт» — уже четвёртая ступень, и её нельзя выдавать за перевод 1693/1710 гг.
-**Notes:** Даниэль не «переводчик», а редактор латинского текста: он печатает будущее время в академическом собрании гимнов, откуда его берут английские переводчики.
+**Notes:** Hymnal Noted (с. 131) читается «Shall be born for thee, O Israel» — будущее время в английском тексте уже здесь, до A&M 1861; следовательно смена времени произошла внутри англиканской рецепции 1850-х, а не пришла вместе с «O come».
+**Notes:** 01.01.2027. Сверка трёх печатных образцов не подтверждает прежнее утверждение о введении будущего времени самим Даниэлем и заимствовании у него английскими переводчиками.
+**Limits:** Ступень 3 держится на трёх разных изданиях с разными датами, и раздельные титулы Hymnal Noted 1855/1856 остаются непроверенными; даты 1855/1856 — по каталогам.
 **Evidence gap:** Титульные листы Hymnal Noted 1855 и 1856 по отдельности не сверены; русского перевода как источника ступени 4 нет — только публикация 2018 г.
 **Next check:** Открыть титульные листы Hymnal Noted, ч. II (1855) и издания с напевами (1856) и зафиксировать раздельные даты.
-**Limits:** Ступень 3 держится на трёх разных изданиях с разными датами, и раздельные титулы Hymnal Noted 1855/1856 остаются непроверенными; даты 1855/1856 — по каталогам.
-**HOLDs:** LOCATOR_HOLD, RIGHTS_HOLD
+**HOLDs:** none
 
 ## MUS-004 — claims added 2026-12-27
 
@@ -3748,7 +3726,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **HOLDs:** —
 
 **Project-level:** yes
-## PHOS-009: Даниэль о своём приложении — гимн не средневековый, источник не назван (2026-12-28)
+## HISTORICAL · уточнено по изображениям 01.01.2027 · PHOS-009: Даниэль о своём приложении — гимн не средневековый, источник не назван (2026-12-28)
 
 - `CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED` (`SUPPORTED_WITH_SCOPE_LIMITS`): добавлены два прочитанных места из предисловия т. II — деление приложения на средневековые песни и гимны «post restaurationem sacrorum», и отсылка к пролегоменам т. I за перечнем книг.
 - Negative: перечень «subsidia litteraria» (т. I, номера I–XVII) Псалтериолума не содержит → формула «Даниэль перепечатал Псалтериолум 1710» не поддержана его аппаратом; правильная формулировка — «тот же пятистрофный текст, источник не назван».
@@ -3792,13 +3770,13 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 - `CLM-PHOS-VE-CYNEWULF-WITNESS` — открытие принадлежит A. E. Cook (изд. 1900), Турстон его пересказывает; издание Кука не читалось.
 - `CLM-PHOS-VE-HARLEIAN45-ENGLISH` — рядом поставлен прозаический перевод семи антифонов Ньюмена (по Турстону, с. 619–620).
 
-## PHOS-009: источник Даниэля — первая подсказка от него самого (2026-12-28)
+## HISTORICAL · уточнено по изображениям 01.01.2027 · PHOS-009: источник Даниэля — первая подсказка от него самого (2026-12-28)
 
 - `CLM-PHOS-VE-DANIEL-ASTERISK-NOTE` (новая) — примечание о звёздочках: помеченные стихотворения стоят в бревиариях, прочие — в «двух новейших миссалах Галликанской церкви»; наш гимн не помечен.
 - `CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED` — добавлено примечание о спорной колонцифре «886» и тесте на монотонность; локатор не переставлялся.
 - `CLM-PHOS-VE-TENEBRAS-VARIANT` — Даниэль печатает «noctis» дважды; «noctis» — чтение печатной традиции XIX в., не ошибка одного свидетеля.
 
-## PHOS-009: локатор Даниэля — 336 (2026-12-28)
+## HISTORICAL · уточнено по изображениям 01.01.2027 · PHOS-009: локатор Даниэля — 336 (2026-12-28)
 
 - `CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED` переписан: тема «Appendix III, с. 336; спор о локаторе закрыт тестом на монотонность»; в `limits` записано, что подтверждение машинное.
 - `SRC-PHOS-VE-DANIEL-1844`: `LOCATOR_HOLD` снят — известен адрес, известна страница, нет только глазной сверки с изображением.
@@ -3820,3 +3798,15 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
   вкладки не читались.
 - Следствие для формулировок: «нет в репозитории» → «нет в репозитории и в Drive»; печатные «Гусли» и
   «Песни христианина» 1910–1930-х гг. остаются непройденным маршрутом.
+
+## PHOS-009 · Проверка печатных изображений 01.01.2027
+
+### CLM-PHOS-VE-DANIEL-ASTERISK-NOTE — Как читать звёздочки в приложении и в указателе Даниэля
+
+**Claim:** Внизу с. 335 сноска к заголовку Appendix различает тексты, помеченные одной и двумя звёздочками. В первом случае названы бревиарии, во втором — галликанские миссалы. После заголовков № I, II и III на с. 335–336 нет ни одного такого знака. В самом указателе перед началом текста две звёздочки означают его включение в приложение.
+
+**Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-DANIEL-1844-APPENDIX · **Level:** series
+**Notes:** 01.01.2027. Сноска оканчивается точкой. Пара uno asterisco / duobus подразумевает во второй части asteriscis. Сочетание in Missalibus указывает, где читаются тексты. Ранний перевод «в двух миссалах» и отнесение к ним всех непомеченных текстов отклонены.
+**Notes:** Для сравнения в заголовке № XXXVII на с. 357 стоит одна звёздочка. В указателе перед его первой строкой на с. 393 стоят две.
+**Limits:** Отсутствие знака при № III не доказывает ни происхождения текста из миссала, ни отсутствия его в каком-либо бревиарии. История напева требует других источников.
+**HOLDs:** none

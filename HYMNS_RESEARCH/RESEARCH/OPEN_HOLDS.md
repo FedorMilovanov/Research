@@ -123,7 +123,7 @@
 - `SRC-PHOS-VE-COFFIN-1916` — Henry Sloane Coffin, Ambrose White Vernon (eds.), Hymns of the Kingdom of God, revised (New York: A. S. Barnes Company, 1916), № 37  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-DANIEL-1844` — Hermann Adalbert Daniel, Thesaurus Hymnologicus, t. II (Leipzig, 1844), с. 336  
-  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-DANIEL-1844-SCAN` — Hermann Adalbert Daniel, Thesaurus hymnologicus, t. II (Leipzig: J. T. Loeschke, 1844) — скан Internet Archive `thesaurushymnol02danigoog` (New York Public Library, Google)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-DRIVE-ARCHIVE-2026-12` — Google Drive, архив «РУССКИЕ БАПТИСТЫ»: лист управления каталога (первая вкладка) и сквозной поиск Drive по именам файлов и по полному тексту  
@@ -140,8 +140,8 @@
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-MUSIC-CHURCH-HYMNARY-1901` — The Music of the Church Hymnary, ed. J. Cowen, J. Love (London, 1901), с. 156 — о проверке лиссабонских миссалов  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
-- `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum (Кёльн: 1-е изд. 1633 — утрачено; 7-е изд. 1710, с. 269; переиздания до 1868)  
-  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum, Sirenes Adventuales, Siren II, с. 269–270. Атрибуция Кёльну 1710 года по подписи к Fig. 4b  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-PSALTERIOLUM-1715-GB` — Запись Google Books об издании Psalteriolum Cantionum Catholicarum (Fromart, 1715), 324 с. — без просмотра текста  
   доступ: `CATALOG_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-RAINBOW-1959` — Bernarr Rainbow, «Thomas Helmore—II. The mystery of Veni Emmanuel», The Musical Times 100/1401 (ноябрь 1959), 621–622  
@@ -149,7 +149,7 @@
 - `SRC-PHOS-VE-SIRENES-1715-VD18` — Sirenes, sive Hymnodia Sacra (Mainz: Mayerus, 1715), 142 с. — VD18 digital, Staatsbibliothek zu Berlin, Public Domain; приложение к Triplex Horologium  
   доступ: `CATALOG_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
-  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693-SCAN` — Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009  
   доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-WESTMINSTER-1939-BIB` — The Westminster Hymnal (London: Burns & Oates, 1939), «New, revised ed.» — библиографические записи Open Library OL17200206M (с предисловием Дэвида Мэтью) и OL14967099M (music ed., ISBN 0223302945, OCLC 233140422)  
@@ -315,7 +315,7 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-SIX-BOOKS-BETHLEHEM-DATING` — «Шестикнижное сказание» — вифлеемская традиция: не менее пяти сирийских рукописей V–VI вв., датировка IV веком  
   статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
-- `CLM-PHOS-VE-1710-FIVE-STANZAS` — Форма 1710 г.: пять строф, без Sapientia и Rex gentium  
+- `CLM-PHOS-VE-1710-FIVE-STANZAS` — Пять строф Siren II на с. 269–270 воспроизведения у Феннера  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-VE-BERRY-1966-FIND` — Берри 1966: BnF Latin 10581, «Bone Iesu dulcis cunctis»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
@@ -477,7 +477,7 @@
 - `SRC-PHOS-VE-MOHR-1878-SCAN` — Joseph Mohr, Cantiones Sacrae (Ratisbon – New York – Cincinnati: Frederick Pustet, 1878) — оцифрованный экземпляр University of Virginia (Internet Archive, CantionesSacrae)  
   доступ: `FULL_OBJECT_VERIFIED`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
-  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693-SCAN` — Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009  
   доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-B3` — Universitätsbibliothek Düsseldorf, MS B-3, л. 269r, ок. 810–829 — древнейший список семистрофной формы  
@@ -672,12 +672,12 @@
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-OTM-001-COOK-TITLES` — Stephen Cook — Titles of Psalms (6), Mikra: Biblical studies (2015)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
-- `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum (Кёльн: 1-е изд. 1633 — утрачено; 7-е изд. 1710, с. 269; переиздания до 1868)  
-  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum, Sirenes Adventuales, Siren II, с. 269–270. Атрибуция Кёльну 1710 года по подписи к Fig. 4b  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-PSALTERIOLUM-1715-GB` — Запись Google Books об издании Psalteriolum Cantionum Catholicarum (Fromart, 1715), 324 с. — без просмотра текста  
   доступ: `CATALOG_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
-  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-AUG372` — Проповедь 372 «На Рождество Господне», приписываемая Августину, — цитата шестой строфы с именем Амвросия  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-R-OVER-YSSEL-1630-WORK` — Over-Ysselsche sangen en dichten — 1630 edition as underlying work  
@@ -773,7 +773,7 @@
   статус: `EVIDENCE_HOLD`
 - `CLM-OTM-002-LEVITES-288` — OTM-002: Организация левитского хора (1 Пар 25:1–7)  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
-- `CLM-PHOS-VE-1710-FIVE-STANZAS` — Форма 1710 г.: пять строф, без Sapientia и Rex gentium  
+- `CLM-PHOS-VE-1710-FIVE-STANZAS` — Пять строф Siren II на с. 269–270 воспроизведения у Феннера  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-VE-MELODY-NOT-ADVENT` — Напев не адвентский: функция и датировка по письменным источникам  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
@@ -811,6 +811,16 @@
 - `CLM-HYMH004-OLT-01`, `CLM-HYMH004-OLT-02`, `CLM-HYMH004-OLT-03`, `CLM-HYMH004-OLT-04`, `CLM-HYMH004-SN-01`
 - `CLM-HYMH004-SN-02`, `CLM-HYMH004-SN-03`, `CLM-HYMH004-SN-04`, `CLM-HYMH004-SN-05`, `CLM-HYMH004-SN-06`
 - `CLM-HYMH004-SN-07`, `CLM-HYMH004-SN-08`, `CLM-HYMH004-SN-09`
+
+## Статус публикации источников
+
+Число записей со статусом `BLOCKED` составляет 11. Из них также имеют `PUBLICATION_HOLD` — 0. Всего записей с одним или обоими ограничениями — 60. Сводка выше считает только явные отметки в `holds`. Здесь перечислены ID со статусом `BLOCKED` независимо от этих отметок.
+
+**Источники со статусом `BLOCKED` (11)**
+
+- `SRC-MUS-CHOIX-1842-IMAGE`, `SRC-MUS-CHURCH-PORCH-1874-IMAGE`, `SRC-MUS-CUMMINGS-1856-IMAGE`, `SRC-MUS-DNAH-6445`, `SRC-MUS-ENGLISH-HYMNAL-1906-IMAGE`
+- `SRC-MUS-MASON-1836-IMAGE`, `SRC-MUS-MASON-1848-IMAGE`, `SRC-MUS-STILLE-GRUBER7-IMAGE`, `SRC-MUS-STILLE-MOHR-IMAGE`, `SRC-MUS-WEBBE-1782-IMAGE`
+- `SRC-MUS-WEBBE-1792-IMAGE`
 
 ## `RIGHTS_HOLD`: где права требуют отдельного решения
 

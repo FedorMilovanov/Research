@@ -62,6 +62,29 @@ class AliasTests(unittest.TestCase):
 
 
 class LedgerTests(unittest.TestCase):
+    def test_publication_state_and_hold_are_separate(self):
+        sources = [
+            {"id": "SRC-STATE", "publicationState": "BLOCKED", "holds": []},
+            {"id": "SRC-FLAG", "publicationState": "REFERENCE", "holds": ["PUBLICATION_HOLD"]},
+            {"id": "SRC-BOTH", "publicationState": "BLOCKED", "holds": ["PUBLICATION_HOLD"]},
+            {"id": "SRC-OTHER", "publicationState": "REFERENCE", "holds": []},
+        ]
+        with tempfile.TemporaryDirectory() as work, contextlib.redirect_stdout(io.StringIO()):
+            root = Path(work)
+            data = root / "data.json"
+            out = root / "out.md"
+            data.write_text(json.dumps({"sources": sources, "claims": []}), encoding="utf-8")
+            with patch.multiple(ledger, ROOT=root, OUT=out, SRC_JSON=data, CLM_JSON=data):
+                ledger.main()
+                result = out.read_text(encoding="utf-8")
+        self.assertIn("| `PUBLICATION_HOLD` | 2 | 0 |", result)
+        flags = result.split("\n## `PUBLICATION_HOLD`", 1)[1].split("\n## ", 1)[0]
+        states = result.split("\n## Статус публикации источников", 1)[1].split("\n## ", 1)[0]
+        self.assertCountEqual(re.findall(r"`(SRC-[^`]+)`", flags), ["SRC-BOTH", "SRC-FLAG"])
+        self.assertCountEqual(re.findall(r"`(SRC-[^`]+)`", states), ["SRC-BOTH", "SRC-STATE"])
+        self.assertIn("`PUBLICATION_HOLD` — 1.", states)
+        self.assertIn("ограничениями — 3.", states)
+
     def test_all_rows_and_unknown_hold(self):
         sources = json.loads(ledger.SRC_JSON.read_text(encoding="utf-8"))["sources"]
         claims = json.loads(ledger.CLM_JSON.read_text(encoding="utf-8"))["claims"]

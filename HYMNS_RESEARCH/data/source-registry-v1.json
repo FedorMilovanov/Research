@@ -3356,11 +3356,11 @@
   },
   {
    "id": "SRC-PHOS-VE-PSALTERIOLUM",
-   "title": "Psalteriolum Cantionum Catholicarum (Кёльн: 1-е изд. 1633 — утрачено; 7-е изд. 1710, с. 269; переиздания до 1868)",
+   "title": "Psalteriolum Cantionum Catholicarum, Sirenes Adventuales, Siren II, с. 269–270. Атрибуция Кёльну 1710 года по подписи к Fig. 4b",
    "url": "https://hymnsocietygbi.org.uk/1970/04/treasure-no-34-veni-veni-emmanuel/",
-   "type": "Печатный первоисточник латинского текста; сам экземпляр не открыт",
+   "type": "Изображения двух печатных страниц в Hymnology Archive, раздел IV, Fig. 4b, сверены 01.01.2027.",
    "evidenceClass": "A1",
-   "accessState": "CATALOG_ONLY",
+   "accessState": "PARTIAL_OBJECT",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
    "rightsState": "RIGHTS_UNKNOWN",
    "publicationState": "REFERENCE",
@@ -3370,12 +3370,11 @@
     "RIGHTS_HOLD"
    ],
    "supports": [
-    "Пять строф с припевом: «Veni, veni Emmanuel; captivum solve Israel … gaude, gaude: Emmanuel nascetur pro te, Israel»",
-    "Локатор: 7-е издание, Кёльн, 1710, с. 269 (так у Покни и у Феннера)",
-    "«In this Latin metrical version there are only five verses with the refrain»",
-    "Переиздания до 1868 — по Deutsche Biographie и de.wikipedia"
+    "На с. 269 под Siren II стоят строфы 1–4, припев est natus и знак & после educ. В строфе 3 дважды noctis. На с. 270 окончание, строфа 5, затем заголовок Siren III.",
+    "Вторая страница репродукции — https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1542743180874-0NF74X8JE93TUQY2F9DD/VeniEmmanuel-Psalteriolum1710-3.jpg"
    ],
-   "limits": "Экземпляр 1710 г. не открыт: отсутствие строф Sapientia и Rex gentium в 1710 г. пока держится на двух вторичных описаниях. Хамахер (1960) знал только 8-е изд., 1718."
+   "limits": "Проверен текст на изображениях, титула и шифра экземпляра на них нет. Атрибуцию к седьмому изданию нельзя подтвердить этими листами. Сведения Покни о с. 269 и более позднем издании у Хамахера относятся к истории публикаций. Сохраняются все ограничения.",
+   "secondaryUrl": "https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/1542743153394-E1AO9KFTL330PI0XNABA/VeniEmmanuel-Psalteriolum1710-2.jpg"
   },
   {
    "id": "SRC-PHOS-VE-HAMACHER-1960",
@@ -3442,10 +3441,10 @@
    "id": "SRC-PHOS-VE-TRIPLEX-1693",
    "title": "Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.",
    "url": "https://oldroman.co/living-the-catholic-year/advent-hymns-veni-veni-emmanuel/",
-   "type": "Печатный первоисточник; сам сборник не открыт, известен по двум описаниям",
+   "type": "Изображение печатной с. 244, № 2, у Феннера в разделе IV, Fig. 4a. Сверено 01.01.2027.",
    "evidenceClass": "A1",
-   "accessState": "CATALOG_ONLY",
-   "locatorState": "COARSE_LOCATOR_ONLY",
+   "accessState": "PARTIAL_OBJECT",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
    "rightsState": "RIGHTS_UNKNOWN",
    "publicationState": "REFERENCE",
    "holds": [
@@ -3455,11 +3454,10 @@
     "RIGHTS_HOLD"
    ],
    "supports": [
-    "«An early printed witness to the metrical Latin hymn occurs in the Triplex Horologium Juventutis Studiosae, published in Westphalia in 1693»",
-    "«Both witnesses contain five stanzas» — то же число строф, что в 1710",
-    "Феннер: «An early printed witness … published in Westphalia in 1693»"
+    "Пять строф. В первом припеве est natus. В строфе 2 между Educ и antro виден знак &, пропущенный в прежней передаче по OCR. В строфе 3 дважды noctis."
    ],
-   "limits": "Ни один каталог не проверен; существование сборника и его содержание известны только по двум вторичным описаниям. Называть 1693 «находкой» нельзя: это свидетельство, указанное в литературе."
+   "limits": "Феннер датирует страницу 1693 годом. Имя файла содержит 1793. На репродукции нет титула и шифра. Тождество с экземпляром BSB по этой фотографии не установлено. LOCATOR_HOLD сохранён для привязки листа к экземпляру.",
+   "secondaryUrl": "https://images.squarespace-cdn.com/content/v1/5b11858da2772cf01402ee6e/252c2947-f302-4f52-9573-0fc41c0482dd/VeniEmmanual-Triplex-1793d.jpg"
   },
   {
    "id": "SRC-PHOS-VE-MOHR",
@@ -3487,10 +3485,10 @@
    "id": "SRC-PHOS-VE-DANIEL-1844",
    "title": "Hermann Adalbert Daniel, Thesaurus Hymnologicus, t. II (Leipzig, 1844), с. 336",
    "url": "https://archive.org/details/thesaurushymnol02danigoog",
-   "type": "Научное издание гимнов XIX в.; текстовый слой скана проверен — цитируемая страница не совпала",
+   "type": "Печатное издание. На изображении с. 336 проверены номер, границы и все пять строф.",
    "evidenceClass": "A1",
    "accessState": "PARTIAL_OBJECT",
-   "locatorState": "COARSE_LOCATOR_ONLY",
+   "locatorState": "EXACT_LOCATOR_VERIFIED",
    "rightsState": "RIGHTS_UNKNOWN",
    "publicationState": "REFERENCE",
    "holds": [
@@ -3498,10 +3496,11 @@
     "RIGHTS_HOLD"
    ],
    "supports": [
-    "Воспроизведение пятистрофной формы 1710 г. — по указанию Феннера (т. II, с. 336)",
-    "Текстовый слой скана `thesaurushymnol02danigoog` прочитан: т. II — том секвенций, с. 86–90 — секвенции (Veni Sancte Spiritus, Conversio S. Pauli), с. 336–337 — «CCLXXIV De S. Agnese», «CCLXXV Sequentia Paschalis», «CCLXXVI De S. Nicolao», «CCLXXVII Sequentia contra Turcas»"
+    "Том II, Appendix, III, De Adventu Domini целиком на с. 336. Перед ним конец № II, за ним на той же странице № IV. Номер V начинается на с. 337.",
+    "Том II, с. [388], примечание к Index carminum и с. 393, левая колонка. Две звёздочки перед строкой указывают на приложение. Указана с. 336."
    ],
-   "limits": "Локатор «т. II, с. 336» сначала считался неподтверждённым: на с. 336 будто бы стоит секвенция о св. Агнессе. Перечитано 2026-12-28: номер III приложения стоит именно на с. 336 (колонцифра в OCR «886»), и последовательность номеров и страниц монотонна только при чтении 336. Прежнее «секвенция на с. 336» опиралось на номер CCLXXIV в тексте, а не на колонцифру, то есть было выводом из нумерации, а не чтением страницы. Пока страница не сверена с изображением, локатор остаётся COARSE: адрес известен (Appendix III, с. 336), но подтверждён машинным чтением."
+   "limits": "Сверка 01.01.2027. Прежняя привязка секвенции CCLXXIV к с. 336 и альтернативное чтение с. 386 по OCR отклонены по изображению. Прямое происхождение из Psalteriolum 1710 года и использование Даниэля Неэлом не установлены.",
+   "secondaryUrl": "https://books.google.com/books?id=5CcPAAAAIAAJ&pg=PA336"
   },
   {
    "id": "SRC-PHOS-VE-NEALE-1851",
@@ -4043,7 +4042,7 @@
    "title": "Hermann Adalbert Daniel, Thesaurus hymnologicus, t. II (Leipzig: J. T. Loeschke, 1844) — скан Internet Archive `thesaurushymnol02danigoog` (New York Public Library, Google)",
    "url": "https://archive.org/details/thesaurushymnol02danigoog",
    "secondaryUrl": "https://archive.org/download/thesaurushymnol02danigoog/thesaurushymnol02danigoog_djvu.txt",
-   "type": "Печатное издание 1844 г.; текстовый слой OCR прочитан выборочно (с. 86–90 и 336–337)",
+   "type": "Тот же экземпляр NYPL. Проверены паспорт Internet Archive и выбранные изображения Google Books.",
    "evidenceClass": "A1",
    "accessState": "PARTIAL_OBJECT",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -4054,10 +4053,10 @@
     "ARCHIVE_HOLD"
    ],
    "supports": [
-    "Том II — свод секвенций с непрерывной арабской пагинацией; на с. 86–90 идут секвенции, на с. 336–337 — секвенции о святых",
-    "«Veni, veni, Emmanuel» на с. 336 тома II в этом экземпляре нет — ходовой локатор опровергнут, а не подтверждён"
+    "Идентификаторы thesaurushymnol02danigoog и 5CcPAAAAIAAJ связаны полем Source в описании Internet Archive. Издатель J. T. Loeschke, 1844 год, т. II.",
+    "На с. 336 стоит № III. Номера XXVII–XXVIII начинаются на с. 350, № XXXVII на с. 357."
    ],
-   "limits": "Читался только текстовый слой и только в двух местах: полный поиск по тому не проводился. Отсутствие гимна на с. 336 установлено, но место, где он напечатан, не найдено: нужен том I (1841) либо другое издание."
+   "limits": "Сверка 01.01.2027. Ранний отрицательный вывод по OCR о с. 336 и позднейшая проверка последовательности по ошибочным с. 381–389 утратили силу. Изображения и OCR этого экземпляра учитываются вместе."
   },
   {
    "id": "SRC-PHOS-VE-HN-SCAN",
@@ -4109,7 +4108,7 @@
    "title": "Hermann Adalbert Daniel, Thesaurus hymnologicus — том с «Supplementa ad sequentiarum volumen et indices locupletissimos continens» (Leipzig: J. T. Loeschke, 1856; письмо Неэла «De sequentiis»), скан Internet Archive `thesaurushymnol01danigoog`",
    "url": "https://archive.org/details/thesaurushymnol01danigoog",
    "secondaryUrl": "https://archive.org/download/thesaurushymnol01danigoog/thesaurushymnol01danigoog_djvu.txt",
-   "type": "Сводный указатель иниципов Даниэля по всем томам; текстовый слой OCR прочитан",
+   "type": "Сводный указатель. Изображения т. V, с. [360] и 410, проверены 01.01.2027.",
    "evidenceClass": "A1",
    "accessState": "PARTIAL_OBJECT",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -4119,18 +4118,17 @@
     "RIGHTS_HOLD"
    ],
    "supports": [
-    "Указатель иниципов: «Veni veni Immanuel II, 336. IV, 316. — N.»",
-    "Пометка «N.» = текст приведён по Неэлу (Sequentiae)",
-    "Идентификатор `thesaurushymnol01danigoog` вводит в заблуждение: это не том I, а том с Supplementa и указателями, 1856"
+    "Строка Veni veni Immanuel на с. 410 в левой колонке отсылает к II, 336 и IV, 316. После тире напечатано N.",
+    "В разделе II, Elenchus, на с. [360] перед с. 361 последний абзац относит буквы после тире к переводчикам. Под N. названа книга Неэла Mediaeval hymns."
    ],
-   "limits": "Читались только указатели (буквы C, P–Q, S–T, U–V); сам гимн в этом томе не найден по индексу — он отсылает к т. II, с. 336 и т. IV, с. 316. Номер тома спорен внутри самого экземпляра: титул — «Supplementa…», колонтитул — «Daniel, Thes. Hymn. V», в письме Неэла — «Thes. Hymn. IV»."
+   "limits": "Указатель ссылается на перевод. Прежнее толкование «Даниэль печатает латинский текст по Неэлу» отклонено. Страница IV, 316 здесь отдельно не проверялась."
   },
   {
    "id": "SRC-PHOS-VE-DANIEL-1844-APPENDIX",
-   "title": "Hermann Adalbert Daniel, Thesaurus hymnologicus, t. II (Leipzig, 1844), Appendix, III «Veni, Veni Emmanuel!» — скан Internet Archive `thesaurushymnol02danigoog`, с. 336–338",
+   "title": "Hermann Adalbert Daniel, Thesaurus hymnologicus, т. II (Leipzig, 1844), Appendix, III, De Adventu Domini, с. 336",
    "url": "https://archive.org/details/thesaurushymnol02danigoog",
    "secondaryUrl": "https://archive.org/download/thesaurushymnol02danigoog/thesaurushymnol02danigoog_djvu.txt",
-   "type": "Латинский текст гимна в приложении Даниэля (пять строф + припев); текстовый слой OCR",
+   "type": "Печатный текст. Изображения с. 335–337 проверены 01.01.2027.",
    "evidenceClass": "A1",
    "accessState": "PARTIAL_OBJECT",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -4140,18 +4138,11 @@
     "RIGHTS_HOLD"
    ],
    "supports": [
-    "Appendix III, с. 386: «Veni, veni, Emmanuel! Captivum solve Israel…», припев «Gaude, gaude, Emmanuel / Nascetur pro te, Israel»; в строфах 2–5 припев сокращён — «Gaude, gaude, Emmanuel etc.»",
-    "Пять строф: Emmanuel; Iesse **virgula**; Oriens; clavis Davidica; Adonai",
-    "Строфа 2: «De specu tuos tartari / Educ, **et** antro barathri» — с союзом et, которого нет в 1693 г.",
-    "Строфа 4: «Regna reclude **coelica**» (через oe), против **celica** в 1693 г. и **caelica** в ходовом тексте",
-    "Чтение «Noctis depelle nebulas, dirasque noctis tenebras» — дважды noctis",
-    "Сноски к номеру III нет: для номеров XIII–XX Даниэль указывает источник после текста, у III — не указывает",
-    "Предисловие к приложению (перед номером I): «Carmina uno asterisco signata leguntur in Breviariis hodiernis, quae duobus in Missalibus ecclesiae Gallicanae recentioribus …» — то есть Даниэль сам помечает, какие стихотворения стоят в тогдашних бревиариях, а какие — в двух новейших миссалах Галликанской церкви",
-    "У номера III («Veni, Veni Emmanuel!») звёздочки нет — в отличие от номеров I и II («Oratio ad Deum», «Oratio ad Regem»), где на месте маркера в OCR стоит отдельный знак",
-    "Строфа 5 в этой передаче: «Veni, veni Adonai! / Qui populo in Sinai / Legem dedisti vertice, / In Maiestate gloriae»",
-    "Колонцифра и порядок: перед номером III стоит «886» (=336), далее идут 339, 341, 349 (номера IX–XVIII) и 381–389 (номера XXVII–XXXIV); последовательность номеров и страниц монотонна только при чтении 336 — при 386 номера XXVII–XXXIV оказались бы раньше третьего, чего быть не может"
+    "Пять строф помещаются на с. 336. В первой строфе припев полностью, в остальных сокращён. Проверены чтения Nascetur, virgula, et, coelica и повтор noctis.",
+    "На с. 335 оба номера I и II озаглавлены Oratio ad Deum. Вызов сноски стоит при слове Appendix. После названий I–III звёздочек нет. Для сравнения после заголовка № XXXVII на с. 357 напечатана одна звёздочка.",
+    "Сноска на с. 335 заканчивается точкой. Пара uno asterisco / duobus противопоставляет отметки одной и двумя звёздочками. В указателе на с. [388] знаки перед началом текста имеют отдельную легенду."
    ],
-   "limits": "Страница прочитана по OCR-слою: колонцифра читается «886», но 3 и 8 в этом OCR путаются в обе стороны («3S9» = 389, «849» = 349), поэтому цифра установлена не глазом, а тестом на монотонность последовательности номеров и страниц (см. supports) и совпадением с указателем Даниэля («Veni veni Immanuel 336»). Нотация не сверялась. Источник, из которого Даниэль взял текст, при номере III не указан; примечание к приложению (о звёздочках и «двух новейших миссалах Галликанской церкви») прочитано по OCR и обрывается."
+   "limits": "В № III источник текста не указан. Прежний вывод о «двух миссалах» основан на ошибочном чтении. Распознавание не заменяет проверку знаков по печатному изображению."
   },
   {
    "id": "SRC-PHOS-VE-WESTMINSTER-1939-BIB",
