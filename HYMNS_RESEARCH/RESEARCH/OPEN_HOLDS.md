@@ -151,7 +151,7 @@
 - `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693-SCAN` — Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009  
-  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-WESTMINSTER-1939-BIB` — The Westminster Hymnal (London: Burns & Oates, 1939), «New, revised ed.» — библиографические записи Open Library OL17200206M (с предисловием Дэвида Мэтью) и OL14967099M (music ed., ISBN 0223302945, OCLC 233140422)  
   доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-FONTAINE` — Жак Фонтен, «Ambroise de Milan: Hymnes» (Paris: Les Éditions du Cerf, 1992), с. 266–275  
@@ -479,7 +479,7 @@
 - `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693-SCAN` — Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009  
-  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-B3` — Universitätsbibliothek Düsseldorf, MS B-3, л. 269r, ок. 810–829 — древнейший список семистрофной формы  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-BNF12044` — BnF, Paris, Latin 12044, л. 7v, XII в. — мелодический инципит  

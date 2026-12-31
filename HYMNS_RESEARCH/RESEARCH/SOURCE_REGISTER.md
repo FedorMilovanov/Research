@@ -1990,7 +1990,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Publication state: REFERENCE
 - HOLDs: ARCHIVE_HOLD, EVIDENCE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
 - Supports: Пять строф. В первом припеве est natus. В строфе 2 между Educ и antro виден знак &, пропущенный в прежней передаче по OCR. В строфе 3 дважды noctis.
-- Limits / caveats: Феннер датирует страницу 1693 годом. Имя файла содержит 1793. На репродукции нет титула и шифра. Тождество с экземпляром BSB по этой фотографии не установлено. LOCATOR_HOLD сохранён для привязки листа к экземпляру.
+- Limits / caveats: Имя файла Fig. 4a содержит 1793. Год 1693 прочитан на титуле Google Books bJI8AAAAcAAJ. Репродукция с. 244 совпадает с изображением в этом томе и кадром 276 BSB. Это один печатный свидетель. Формальные ограничения сохранены.
 
 ## SRC-PHOS-VE-MOHR — Joseph Hermann Mohr, Cäcilia (1874) и Cantiones Sacrae (1878) — семистрофная форма; припев этой формы в описаниях расходится
 
@@ -2774,15 +2774,16 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 ## SRC-PHOS-VE-TRIPLEX-1693-SCAN — Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009
 
 - URL: https://www.google.com/books/edition/Triplex_Horologium_Iuventutis_studiosae/bJI8AAAAcAAJ
-- Source role/type: Печатный первоисточник 1693 г.; скан в полном доступе (просмотр и скачивание)
+- Secondary URL: https://books.google.com/books?id=bJI8AAAAcAAJ&pg=PA244
+- Source role/type: Google Books. Титул и с. 244 просмотрены в одном томе. Изображения сверены 01.01.2027.
 - Evidence class: A1
-- Access state: CATALOG_ONLY
-- Locator state: COARSE_LOCATOR_ONLY
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
-- Supports: Сборник 1693 г. существует и оцифрован целиком: издание Deierlein, 409 с., экземпляр Баварской государственной библиотеки, оцифровано 9 июля 2009 — метаданные записи Google Books; Место гимна — «с. 244» — по указанию участника обсуждения Википедии, найденному поиском внутри скана; третья сторона, не проверено; Феннер воспроизводит страницу 1693 г. (Fig. 4a) с припевом «Gaude, gaude, Emmanuel, est natus pro te, Israel» — то же чтение, что он даёт для 1710 г.; Тот же экземпляр оцифрован в MDZ с постраничным OCR — страница 244 прочитана там (см. SRC-PHOS-VE-MDZ-1693-OCR); у Google текстового маршрута нет
-- Limits / caveats: Страница читалась не в гугловском скане: `output=text` → HTTP 500, страница издания отдаёт только паспорт книги. Запись оставлена как второй адрес того же экземпляра.
+- Supports: На титуле Triplex Horologium видны место издания Monasterii Westphaliæ, имя издателя Deierlein и год 1693. Титул — https://books.google.com/books?id=bJI8AAAAcAAJ&printsec=frontcover На с. 244 под № 2 начинается и заканчивается гимн. Внизу виден кустод Pro. Начало с. 245 подтверждает переход к следующему разделу. Снимок в Google Books соответствует кадру 276 BSB и Fig. 4a у Феннера по расположению набора, пятнам бумаги и дефекту цифры 2 у второй строфы.
+- Limits / caveats: Сверены отдельные страницы. Прежний сбой текстового представления не относится к доступу к изображениям. Второй тираж не проверен. Имеющиеся ограничения сохранены до отдельной приёмки.
 
 ## SRC-PHOS-VE-PSALTERIOLUM-1715-GB — Запись Google Books об издании Psalteriolum Cantionum Catholicarum (Fromart, 1715), 324 с. — без просмотра текста
 
@@ -2828,15 +2829,15 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 - URL: https://www.digitale-sammlungen.de/en/view/bsb10261880
 - Secondary URL: https://api.digitale-sammlungen.de/ocr/bsb10261880/276
-- Source role/type: Печатный первоисточник; постраничный OCR (hOCR) и IIIF-изображения
+- Source role/type: MDZ, кадр 276. Проверены распознавание и изображение с. 244. Изображения сверены 01.01.2027.
 - Evidence class: A1
 - Access state: PARTIAL_OBJECT
 - Locator state: EXACT_LOCATOR_VERIFIED
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: RIGHTS_HOLD
-- Supports: С. 244 = гимн № 2 раздела «Cantiones Sacrae. Pro Adventu»: «Veni, veni Emmanuel. Captivum solve Israël … Gaude gaude Emmanuel, Est natus pro te Israel» — прочитано 2026-12-28; Пять строф в порядке Emmanuel → Jesse → Oriens → Clavis David → Adonai; Sapientia и Rex gentium отсутствуют; припев целиком только в строфе 1, далее «Gaude, gaude, &c.»; Каждая строфа начинается словом «Veni» — акростиха S-A-R-C-O-R-E в напечатанном гимне нет; Каталожные данные BSB: Dirckinck, Johann (1641–1716), Monasterii Westphaliae: Deierlein, 1693, шифр Asc. 1437, 460 сканов
-- Limits / caveats: Прочитан машинный OCR, а не изображение: в той же строке OCR путает соседние слова («Jeffè» вм. «Jesse», «cludecelica» вм. «reclude caelica»), поэтому чтение припева требует глазной сверки. Права на перепечатку изображения/OCR не проверялись.
+- Supports: С. 244 = гимн № 2 раздела «Cantiones Sacrae. Pro Adventu»: «Veni, veni Emmanuel. Captivum solve Israël … Gaude gaude Emmanuel, Est natus pro te Israel» — прочитано 2026-12-28 Пять строф в порядке Emmanuel → Jesse → Oriens → Clavis David → Adonai; Sapientia и Rex gentium отсутствуют; припев целиком только в строфе 1, далее «Gaude, gaude, &c.» Каждая строфа начинается словом «Veni» — акростиха S-A-R-C-O-R-E в напечатанном гимне нет Каталожные данные BSB: Dirckinck, Johann (1641–1716), Monasterii Westphaliae: Deierlein, 1693, шифр Asc. 1437, 460 сканов Изображение кадра 276 — https://api.digitale-sammlungen.de/iiif/image/v2/bsb10261880_00276/full/max/0/default.jpg
+- Limits / caveats: Несколько представлений одной страницы не увеличивают число свидетелей. Старые чтения года по OCR исключены по титульному листу того же тома в Google Books. Права на перепечатку не проверялись.
 
 ## MUS-004 — sources added 2026-12-27
 

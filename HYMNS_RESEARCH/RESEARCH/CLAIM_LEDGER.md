@@ -2995,9 +2995,10 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-MDZ-1693-OCR, SRC-PHOS-VE-TRIPLEX-1693-SCAN, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE, SRC-PHOS-VE-DANIEL-1844-APPENDIX, SRC-PHOS-VE-TRIPLEX-1693, SRC-PHOS-VE-PSALTERIOLUM · **Level:** series
 **Notes:** Прочитано 2026-12-28 через постраничный OCR MDZ: `https://api.digitale-sammlungen.de/ocr/bsb10261880/276` (canvas 276 = с. 244; с. 243 — конец гимна № 1 «En clara vox redarguit», с. 245 — уже следующий гимн «Pro Nativitate … Ad Stabulum pastores»).
 **Notes:** 01.01.2027. На снимке Fig. 4a после Educ перед antro виден знак &, отсутствующий в прежней передаче по OCR. На Fig. 4b он также стоит. В 1844 году союз напечатан буквами et.
-**Limits:** Фотография опубликована Феннером под датой 1693. Имя файла содержит 1793. Год издания и принадлежность экземпляру BSB по самой фотографии не устанавливаются.
-**Evidence gap:** Проверено изображение у Феннера. Требуется прямое сопоставление с листом BSB.
-**Next check:** Сверить особенности набора и дефекты бумаги с изображением BSB Asc. 1437, кадр 276.
+**Notes:** 01.01.2027. Проверены титул Google Books, изображение с. 244 и кадр 276 BSB. Совпадают расположение набора, дефект цифры 2 и пятна бумаги. Имя файла Fig. 4a не определяет дату издания.
+**Limits:** На титуле Google Books bJI8AAAAcAAJ прочитан 1693 год. Изображения с. 244 в Google Books, MDZ и Fig. 4a относятся к одному печатному свидетельству.
+**Evidence gap:** Тиражи 1693–1695 годов между собой не сверены.
+**Next check:** При наличии второго экземпляра сопоставить титул и набор с. 244.
 **HOLDs:** none
 
 ## PHOS-009: дрейф припева — четыре ступени (2026-12-28)
