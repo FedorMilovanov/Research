@@ -4555,19 +4555,22 @@
   {
    "id": "CLM-PHOS-VE-RBA-NO-WITNESS",
    "topic": "Разведка RUSSIAN_BAPTISTS_ARCHIVE: более ранних свидетелей нет",
-   "claim": "В корпусе RUSSIAN_BAPTISTS_ARCHIVE (и в связанном каталоге «БАПТИСТЫ РОССИИ») нет ни одного упоминания этого гимна: поиск по «Эммануил», «Еммануил», «Эмануил», «Emmanuel», «Приди, приди» не дал вхождений ни в реестрах, ни в картах страниц «Братского листка» 1906–1910 гг. Архив индексирует периодику, а не песенники, и поэтических текстов гимнов в нём не заведено.",
+   "claim": "В корпусе RUSSIAN_BAPTISTS_ARCHIVE (и в связанном каталоге «БАПТИСТЫ РОССИИ») нет ни одного упоминания этого гимна: поиск по «Эммануил», «Еммануил», «Эмануил», «Emmanuel», «Приди, приди» не дал вхождений ни в реестрах, ни в картах страниц «Братского листка» 1906–1910 гг. Архив индексирует периодику, а не песенники, и поэтических текстов гимнов в нём не заведено. Обход Google Drive (2026-12-28) дал тот же результат в своих границах: лист управления архивного каталога перечисляет только потоки периодики, фотографий, PDF-библиотеки и досье статей, песенного раздела в нём нет; поиск по именам файлов на «Гусли» и «песенник» — 0 совпадений; поиск по полному тексту на «Эммануил» вернул четыре файла, и все четыре — внутренние аудиторские отчеты о статье цикла (2026-12-27), а не свидетели текста гимна.",
    "claimStatus": "VERIFIED_NEGATIVE",
    "level": "project",
    "projectLevel": true,
-   "sourceIds": [],
+   "sourceIds": [
+    "SRC-PHOS-VE-DRIVE-ARCHIVE-2026-12"
+   ],
    "notes": [
     "Маршруты названы: полнотекстовый поиск по RUSSIAN_BAPTISTS_ARCHIVE/ и «БАПТИСТЫ РОССИИ/», реестры и CSV-карты страниц.",
-    "Направление HYMH-003 (евангельское пение) от этого прохода не получает ни одного нового свидетеля — это и есть честный отрицательный результат."
+    "Направление HYMH-003 (евангельское пение) от этого прохода не получает ни одного нового свидетеля — это и есть честный отрицательный результат.",
+    "Обход Drive 2026-12-28: каталог запрошен через коннектор, прочитан лист управления (первая вкладка) и выполнены два сквозных поиска — по именам файлов и по полному тексту. Найденные по «Эммануил» четыре файла — hymns-audit-*.md о статье цикла, они не являются первоисточником и в реестр источников не вносятся (приватные документы, адреса не копируются)."
    ],
    "holds": [],
    "limits": [
-    "Google Drive MASTER ARCHIVE CATALOG не запрашивался; песенники русских баптистов 1910–1930-х гг. в корпусе не заведены.",
-    "Отсутствие находки в репозитории не доказывает отсутствия более ранних свидетелей вообще."
+    "Google Drive обойдён 2026-12-28: прочитан только лист управления каталога (экспорт отдаёт первую вкладку), остальные вкладки не читались; песенники русских баптистов 1910–1930-х гг. в корпусе и в Drive по именам файлов не заведены.",
+    "Отсутствие находки в репозитории и в Drive не доказывает отсутствия более ранних свидетелей вообще — печатные песенники («Гусли», «Песни христианина») надо смотреть в библиотеках, а не в этом архиве."
    ]
   },
   {
@@ -4901,7 +4904,8 @@
     "CONFLICT, both sides read: the Society's chronology says Autograph VII \"befindet sich seit 1995 in der Musikaliensammlung des Salzburg-Museums\"; the 2011 application dossier says it has been in that collection \"als Geschenk von F.X. Grubers Sohn Franz seit 1863\". Both can be true only if the two sentences mean different things (arrival of the sheet in 1863; entry into the Musikaliensammlung, or its identification, in 1995), and neither document says which.",
     "The absence of the inventory number remains the single precise REQUEST_USER of this wave (dossier section 8.2).",
     "The expert recommendation (30.12.2010) describes the autograph set without any signature either; it names no fond and no number, so it neither closes nor widens the gap.",
-    "Context added 2026-12-28 (pass 38): the Society's \"Digitalarchiv\" states that on 8 December 1995 the Salzburg Museum presented a previously unknown autograph — and gives its number, \"Salzburg Museum, Bibliothek, Inv.-Nr. 1814/97\". That is the MOHR autograph, not Gruber's VII. So the year 1995 in the chronology is tied to the Mohr manuscript; the number of Autograph VII and the true date of its arrival remain unread, and the 1863/1995 disagreement stands."
+    "Context added 2026-12-28 (pass 38): the Society's \"Digitalarchiv\" states that on 8 December 1995 the Salzburg Museum presented a previously unknown autograph — and gives its number, \"Salzburg Museum, Bibliothek, Inv.-Nr. 1814/97\". That is the MOHR autograph, not Gruber's VII. So the year 1995 in the chronology is tied to the Mohr manuscript; the number of Autograph VII and the true date of its arrival remain unread, and the 1863/1995 disagreement stands.",
+    "A third independent listing of the autographs (bmc-stille-zeit.at) describes Autograph VII in the same words and likewise gives no inventory number, so the number is not merely missing from the sources read here — it is not published in any of them"
    ],
    "holds": [
     "LOCATOR_HOLD",
@@ -4927,7 +4931,8 @@
    "notes": [
     "Two independent institutional texts give the same count — \"vier Autographen\" by Gruber — which matches the Society's seven numbered minus the three it lists as lost.",
     "The D-major statement and its single E-flat exception are from the expert recommendation and are the cleanest short description of the surviving set.",
-    "\"Acht Autographen\" in common speech means the seven numbered Gruber items plus Mohr's; only five physical sheets survive."
+    "\"Acht Autographen\" in common speech means the seven numbered Gruber items plus Mohr's; only five physical sheets survive.",
+    "A third institutional listing (bmc-stille-zeit.at) repeats \"vier Autographe\" by Gruber and enumerates the same seven items with the same three losses (I, III, VI), so the count of four is corroborated outside the two texts already used"
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -4941,21 +4946,28 @@
   {
    "id": "CLM-HYMH004-SN-04",
    "topic": "Silent Night: the first print",
-   "claim": "The first print of the song WITH MUSIC is the songbook \"Vier ächte Tyroler Lieder\" of August Robert Friese (Dresden and Leipzig), containing the Strasser siblings' three-stanza version in C major (stanzas 1, 6 and 2 of six) and naming neither the poet nor the composer; prints of the period called the song a \"Tirolerlied\" or gave no origin at all. The sheet is undated and the year is inferred: the Society's chronology says 1832, its application dossier \"Vermutlich\" 1833 and elsewhere \"zwischen 1832 und 1834\", the musicologist's recommendation \"zwischen 1832 und 1834 bei August Robert Friese in Dresden\", the Tirol music-history portal \"vermutlich 1833\" with the Verlagsnummern 81 (four voices) and 118 (voice with piano or guitar), and the Hymnology Archive prints \"[1833]\" with the year supplied.",
+   "claim": "The first print of the song WITH MUSIC is the songbook \"Vier ächte Tyroler Lieder\" of August Robert Friese (Dresden and Leipzig), containing the Strasser siblings' three-stanza version in C major (stanzas 1, 6 and 2 of six) and naming neither the poet nor the composer; prints of the period called the song a \"Tirolerlied\" or gave no origin at all. The sheet is undated and the year is inferred: the Society's chronology says 1832, its application dossier \"Vermutlich\" 1833 and elsewhere \"zwischen 1832 und 1834\", the musicologist's recommendation \"zwischen 1832 und 1834 bei August Robert Friese in Dresden\", the Tirol music-history portal \"vermutlich 1833\" with the Verlagsnummern 81 (four voices) and 118 (voice with piano or guitar), and the Hymnology Archive prints \"[1833]\" with the year supplied. The print itself has now been read: its title page carries no year and no author, and the song stands there in three stanzas in the order 1, 6, 2.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
     "SRC-HYMH004-HA-SILENTNIGHT",
     "SRC-HYMH004-UNESCO-BEWERBUNG",
     "SRC-HYMH004-MUSIKLAND-TIROL",
-    "SRC-HYMH004-HOCHRADNER-EXPERTISE"
+    "SRC-HYMH004-HOCHRADNER-EXPERTISE",
+    "SRC-HYMH004-DAV-VIER-TYROLER-LIEDER",
+    "SRC-HYMH004-DAV-MUSEUM-STILLE-NACHT",
+    "SRC-HYMH004-RISM-650004799",
+    "SRC-HYMH004-MAIER-BIBLIOGRAFIE"
    ],
    "notes": [
     "This is the music print: the title describes a setting for four voices or for voice with pianoforte or guitar, not a text-only publication. The text-only layer is a separate record (CLM-HYMH004-SN-06).",
     "The Strassers are named on the title as the performers whose version was taken down; that is not an attribution of authorship.",
     "C major and the reduced three stanzas were kept in later reprints; the form that in the end displaced the original is essentially Wichern's revision, recognisable by the final line beginning on the ninth rather than the seventh.",
     "The route to the print is now read in detail: Gewandhaus 19 January 1832, own concert 15 December 1832 in the Hotel de Pologne, the Leipzig Tageblatt reader's request and its review, and Friese in the audience. The expert dates the Strassers' Leipzig fair appearance to 1831 and their return to December of the following year.",
-    "Wording sharpened on 2026-12-28 against the parallel CRIT-004 lane's \"first print = 1832\": the word \"first\" is true only of the MUSIC print. The oldest known TEXT-ONLY print is the Greis broadsheet (Steyr, not before September 1827 and before 1832, six stanzas) — CLM-HYMH004-SN-06. Without the layer word the two records look contradictory; with it they are one chronology."
+    "Wording sharpened on 2026-12-28 against the parallel CRIT-004 lane's \"first print = 1832\": the word \"first\" is true only of the MUSIC print. The oldest known TEXT-ONLY print is the Greis broadsheet (Steyr, not before September 1827 and before 1832, six stanzas) — CLM-HYMH004-SN-06. Without the layer word the two records look contradictory; with it they are one chronology.",
+    "Read at first hand (pass 50): the digitized DAV copy of the print gives the title page with \"No. 81\" and \"Dresden bei A. R. Friese\" and no year, and the three stanzas in the order 1, 6, 2 — the selection that earlier rested on secondary descriptions",
+    "The year remains inferred, but the disagreement is now bounded on both sides: nothing is printed, the holding library says only \"the 1830s\", the Society says 1832, the expert and the Tirol portal \"vermutlich 1833\", and RISM's scholarly catalogue gives \"[1833c]\" for the same plate number",
+    "A scholarly bibliography gives yet another formula — \"Dresden o. J. [nach 1832]\" — which is the most conservative of all: no year, a terminus post quem taken from the Strassers' Leipzig concerts (class C, Maier's Gesamtbibliografie)"
    ],
    "evidenceGap": "Whether the printed sheet itself carries a year is unknown and there is no consensus to fall back on: five read sources give 1832, \"vermutlich 1833\", \"1832-1834\" (twice, once by the musicologist) and \"[1833]\".",
    "nextCheck": "Examine a title-page facsimile at full resolution (the Tirol portal and the Hymnology Archive each print one) or a library record with the imprint; then fix one form, most likely \"[1832-1834], generally cited as 1833\".",
@@ -4965,8 +4977,7 @@
    ],
    "limits": [
     "Written \"[1833]\" only with the brackets: without them the supplied year is passed off as an imprint.",
-    "\"Without the names of the creators\" is the Society's wording (\"ohne die Namen der Schöpfer\"); the Hymnology Archive supports it indirectly through the unattributed 1838 reprint.",
-    "Two further Friese issues are reported (Verlagsnummer 81 for four voices, 118 for voice and piano or guitar), but only from a tourism page that was not opened."
+    "\"Without the names of the creators\" is the Society's wording (\"ohne die Namen der Schöpfer\"); the Hymnology Archive supports it indirectly through the unattributed 1838 reprint."
    ],
    "projectLevel": true
   },
@@ -5047,30 +5058,34 @@
   {
    "id": "CLM-HYMH004-AF-01",
    "topic": "Adeste fideles: the Wade manuscripts",
-   "claim": "The hymn survives first in John Francis Wade's manuscript collections, not in print. His dated witnesses run from 1749 to 1767 (Cantus Diversi 1749, Royal College of Music; Modus Intonandi Gloria Patri 1750, Glasgow; Vesperale Novum 1750; Cantus Diversi 1751, Stonyhurst; Vesperale Novum 1754, Smith College; Emory 1756/57; Antiphonae 1760; Cantus Diversi 1761; Heptenstal 1767), while the single oldest copy is an undated manuscript reproduced by Stephan in 1947 and now lost. Its date is given differently by different authorities: \"around 1745\" in Zon's account of Stephan's judgement, \"c.1743/44\" in the reference literature.",
+   "claim": "The hymn survives first in John Francis Wade's manuscript collections, not in print. His dated witnesses run from 1749 to 1767 (Cantus Diversi 1749, Royal College of Music; Modus Intonandi Gloria Patri 1750, Glasgow; Vesperale Novum 1750; Cantus Diversi 1751, Stonyhurst; Vesperale Novum 1754, Smith College; Emory 1756/57; Antiphonae 1760; Cantus Diversi 1761; Heptenstal 1767), while the single oldest copy is an undated manuscript reproduced by Stephan in 1947 and now lost. Its date is given differently by different authorities: \"around 1745\" in Zon's account of Stephan's judgement, \"c.1743/44\" in the reference literature. The copy long reported as untraceable in Glasgow is in fact held there: the repository's finding aid lists it as GB 247 MS Euing R.d.90 (superscript 2), dated 1750 (AF-08).",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-HA-ADESTE",
-    "SRC-HYMH004-ZON-1996"
+    "SRC-HYMH004-ZON-1996",
+    "SRC-HYMH004-GLASGOW-EUING-RD90-2"
    ],
    "notes": [
     "The spread of dates for the lost copy is the one genuinely live disagreement in this claim and is recorded as such, not averaged.",
     "Zon's own list of \"the earliest versions\" starts in 1750, because he lists only dated manuscripts; the undated Jacobite copy sits outside that list.",
-    "Wade ascribes authorship to no tune in any of his volumes (Zon), which is why the attribution question cannot be settled from the manuscripts alone."
+    "Wade ascribes authorship to no tune in any of his volumes (Zon), which is why the attribution question cannot be settled from the manuscripts alone.",
+    "The witness list in this claim says \"Cantus Diversi 1751, Stonyhurst\": that year follows Zon (1996) and the Hymnology Archive, while Stephan (1947) dates the same copy 1750 — the disagreement is recorded in AF-07 and should be cited, not flattened",
+    "The Euing question is settled against Stephan: the University of Glasgow's finding aid lists \"[John Francis Wade. Modus intonandi Gloria Patri in…]\", ref GB 247 MS Euing R.d.90 (superscript 2), dated 1750, so the 1947 denial was mistaken — see AF-08",
+    "In the Glasgow volume the hymn stands at pp. 48-50 (Hymnology Archive, reproducing the pages), which is a locator for the copy, not a collation of it"
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "Zon is read only through a search-engine extract of the Gale record (class C); the article itself was not opened.",
-    "None of the manuscripts was examined; all locations and dates are second-hand."
+    "Zon is read through two search-engine extracts (Gale, and the Free Online Library reprint with its endnotes), class C; the publisher's PDF was not opened.",
+    "None of the manuscripts was examined; all locations and dates are second-hand or catalogued, never collated."
    ],
    "projectLevel": true
   },
   {
    "id": "CLM-HYMH004-AF-02",
    "topic": "Adeste fideles: what \"Cantus Diversi 1751\" is",
-   "claim": "The \"Cantus Diversi\" of 1751 is a manuscript, not a printed book: Stonyhurst College Archives, MS C vii 7, pp. 181-183, made probably for Nicholas King, in triple metre, with the refrain already revised to \"Venite adoremus\". The shelfmark is confirmed independently by Zon (1996) and by the reference literature, and the holding institution's 2024 descriptive catalogue places its C VII section at p. 158 — but that catalogue's entry has not been read.",
+   "claim": "The \"Cantus Diversi\" of 1751 is a manuscript, not a printed book: Stonyhurst College Archives, MS C vii 7, pp. 181-183, made probably for Nicholas King, in triple metre, with the refrain already revised to \"Venite adoremus\". The shelfmark now rests on two independent exact-locator descriptions (Zon 1996 prints \"Ms. C VII. 7\"; the Hymnology Archive gives \"MS C vii 7, pp. 181-183\") and on a reproduction of one of its pages in Stephan's 1947 study. Its year is another matter: see AF-07.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-HA-ADESTE",
@@ -5080,29 +5095,38 @@
    "notes": [
     "The manuscript/print confusion is the single most common error about this hymn: ESTC cannot settle it, because ESTC catalogues printed books.",
     "Zon's list places this manuscript third among the earliest dated witnesses, after the two 1750 volumes.",
-    "Stephan's inference that the copy was made for the English College at Lisbon is doubted by the reference literature, which reads the embassy-chapel headings in the same volume as evidence of London use."
+    "Stephan's inference that the copy was made for the English College at Lisbon is doubted by the reference literature, which reads the embassy-chapel headings in the same volume as evidence of London use.",
+    "\"Downgraded, not cleared\": the locator moved from LOCATOR_HOLD to ARCHIVE_HOLD in pass 45 — the shelfmark and pages are now attested by two exact-locator descriptions, but the manuscript itself has still not been examined and the holding institution's 2024 catalogue entry remains unread",
+    "The remaining locator gap is measured, not guessed: the catalogue's own table of contents puts section C VII at p. 158, while the PDF reader returns only its first 32 pages",
+    "The 2024 catalogue warns in its introduction that some Stonyhurst manuscripts were moved to the Province Archives in London around 2000 and that items in italics are missing or removed; the entry for C VII 7 must still be read to rule that out, which is why the hold is renamed rather than dropped",
+    "Integration review for PR #705, 2027-01-01. The historical note above labels the change as pass 45. The HYMH-004 dossier at 4539db3, lines 490-491, assigns the date dispute to pass 45 and the shelfmark update to pass 46. The full shelfmark comes from a reprint of Zon, while pp. 181-183 are reported by the Hymnology Archive. The plate in Stephan was unavailable. The table of contents locates section C VII at p. 158 but does not locate entry C VII 7. Retain LOCATOR_HOLD, ARCHIVE_HOLD and PUBLICATION_HOLD until the entry, current custody and pagination can be checked. The year remains open under CLM-HYMH004-AF-07."
    ],
    "holds": [
+    "ARCHIVE_HOLD",
     "LOCATOR_HOLD",
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "The manuscript and the catalogue entry were not examined; pages 181-183 are the reference literature's, not a collation.",
-    "Zon's extract prints the shelfmark truncated (\"Ms. C VII\"), so the final \"7\" rests on the reference literature."
+    "The manuscript was not examined; pages 181-183 are the reference literature's, not a collation, and no facsimile of them was read (Stephan's plate is not visible in the transcription)",
+    "The year is disputed between the two descriptions that agree on everything else: 1750 in Stephan (1947), 1751 in Zon (1996) and the Hymnology Archive (2020) — see AF-07",
+    "Stephan's \"made for the English College at Lisbon\" is doubted by the reference literature, which reads the embassy-chapel headings in the same volume as evidence of London use"
    ],
    "projectLevel": true
   },
   {
    "id": "CLM-HYMH004-AF-03",
    "topic": "Adeste fideles: the first printed text",
-   "claim": "The Latin text was first printed in The Evening Office of the Church, in Latin and English, Containing the Vespers or Even-Song, for All Sundays and Festivals of Obligation (1760), text only, in four stanzas, in parallel Latin and English columns.",
+   "claim": "The Latin text was first printed in The Evening Office of the Church, in Latin and English, Containing the Vespers or Even-Song, for All Sundays and Festivals of Obligation (1760), text only, in four stanzas, in parallel Latin and English columns. A page locator now exists in the secondary literature: Zon's note 29 cites \"The Evening-Office (1760), p. [335]\" as \"the first known printing of the text to Adeste fideles\", and his note 30 names a second print, The Evening-Office (1773), pp. 359-60.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-HA-ADESTE"
    ],
    "notes": [
     "This is the text layer: no music in 1760.",
-    "The same source notes that the volume is only believed to have been produced by Wade, partly because the 1773 edition was \"Printed for J.F.W.\"; the producer of the 1760 edition is not documented."
+    "The same source notes that the volume is only believed to have been produced by Wade, partly because the 1773 edition was \"Printed for J.F.W.\"; the producer of the 1760 edition is not documented.",
+    "The page number is Zon's (class C: a third-party transcription of the article), not a collation of the 1760 volume; the brackets around [335] are his",
+    "Stephan (1947) independently puts the first printing later still — \"the first printed editions of the 'Essay or Instruction for Learning the Church Plain Chant' of 1782 and 1789\" — that is, he knows no printed hymn before 1782 at all, which is a negative for the 1760 text and is recorded as such rather than adopted",
+    "The Hymnology Archive adds the attribution argument: the 1773 edition of the Evening Office was \"clearly labeled 'Printed for J.F.W.'\", which is why the compilation is thought to be Wade's own"
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5129,7 +5153,8 @@
     "The tested alternative \"Webbe 1782/1792\" is thus not a choice: 1782 first, 1792 second.",
     "Zon independently states that the well-known duple-metre form of the tune is \"first found in print in An Essay on the Church Plain Chant (1782)\", which corroborates Webbe 1782 as the music print and separates it from the 1792 Motetts.",
     "The print itself is now read: the hymn appears in Part Second as \"Another Prose on the Nativity of our Lord. Sixth Tone. G. major.\", in Latin only, and its four stanzas each close with \"Venite adoremus\" — so the reference work's \"all four stanzas\" holds, and the English text is nowhere in 1782.",
-    "Like the 1861 hymnal, the 1782 print names no author and no composer for the hymn."
+    "Like the 1861 hymnal, the 1782 print names no author and no composer for the hymn.",
+    "Stephan (1947) names two editions of the Essay, \"of 1782 and 1789\", and says Webbe then printed the four voice parts in 1792: so a reprint of 1789 may stand between the first print and the Motetts, and must be checked before the 1782-1792 sequence is written as two steps"
    ],
    "holds": [
     "PUBLICATION_HOLD"
@@ -5530,24 +5555,28 @@
   {
    "id": "CLM-HYMH004-JTW-01",
    "topic": "Joy to the World: Watts 1719",
-   "claim": "\"Joy to the world, the Lord is come\" is Isaac Watts's hymn on Psalm 98, published in The Psalms of David Imitated in the Language of the New Testament (1719) as the first of two hymns formed on that psalm; it paraphrases Psalm 98:4-9.",
+   "claim": "\"Joy to the world, the Lord is come\" is Isaac Watts's hymn on Psalm 98, published in The Psalms of David Imitated in the Language of the New Testament (London, 1719) as the second of the two hymns he formed on that psalm (\"Psalm 98, Part II\"), paraphrasing Psalm 98:4-9. Its closing stanza (\"He rules the World with Truth and Grace … And Wonders of his Love\") is now read in the 1719 print itself.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
-    "SRC-HYMH004-HA-JOY"
+    "SRC-HYMH004-HA-JOY",
+    "SRC-HYMH004-WATTS-1719-BIM"
    ],
    "notes": [
     "Watts's own note is quoted: \"In these two hymns which I have formed out of the 98th Psalm, I have fully exprest what I esteem to be the first and chief sense of the holy Scriptures, both in this and the 96th Psalm\".",
     "The tested description \"Psalm 98, part 2, verses 4-9\" matches: second of the two psalms-hymns, paraphrase covering vv. 4-9.",
     "By the numbering of the Septuagint and the Church Slavonic Psalter the same psalm is Psalm 97; the Russian reference in the thesis is a numbering difference, not a different text.",
-    "David W. Music's reading, quoted in the source, holds that Watts probably did not intend a Christmas hymn, since Calvinistic Independents did not keep Christmas."
+    "David W. Music's reading, quoted in the source, holds that Watts probably did not intend a Christmas hymn, since Calvinistic Independents did not keep Christmas.",
+    "Read at first hand (pass 51): the full-text index of the 1719 BIM scan returns the hymn's closing stanza on scan page 284, so the hymn's presence in the first edition no longer rests on the reference work",
+    "Self-correction recorded in the same pass: the claim used to say \"the first of two hymns formed on that psalm\" while its own note described \"Psalm 98, part 2\". The print settles it in favour of Part II, and the wording above is corrected rather than left standing",
+    "A negative worth keeping: the searches \"Joy to the world\" and \"sounding joy\" return nothing in either BIM copy, because this OCR renders long s as ſ and mangles Fraktur; the hymn was found through \"wonders\". Any future pass that concludes \"the hymn is absent\" from a phrase search here would be wrong"
    ],
    "holds": [
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "One B1 source with a reproduction of the 1719 page; the 1719 edition was not opened.",
-    "The tune (ANTIOCH/COMFORT, Mason 1836) is the MUS- lane and is deliberately not assessed here.",
-    "Watts's 1719 volume was not read: the archive.org copy (chrtwimi00watt) has noisy OCR and two search passes produced no clean hit, so the paraphrase description rests on the reference literature."
+    "Only the closing stanza was pinned, on scan page 284 of the digitized copy; the opening stanza's page was not isolated and the printed page number was not established (page_numbers.json not read).",
+    "The full hymn text was not collated against the print; what is verified is presence, the closing stanza's wording and the psalm attribution.",
+    "The tune (ANTIOCH/COMFORT, Mason 1836) is the MUS- lane and is deliberately not assessed here."
    ],
    "projectLevel": true
   },
@@ -7907,7 +7936,8 @@
     "Scope limits: the sampling covers one quoted line per stanza-level feature, not a line-by-line collation; two editions (1758, 1761) have gaps (see their source records) and nothing is claimed about the editions between the sampled years. The editions of 1790-1800 in the same family were not read.",
     "Extended 2026-12-28 (pass 42) with the editions of 1795 and 1800, which close the ladder: both keep the words, and 1800 supplies the only paratextual change found in the series - the heading \"XXXI. Names of the holy Child\" instead of \"The Same\". Scope limits unchanged: one quoted line per feature, OCR-level access, no page images; the 1790 edition and the two 1798 copies were not read.",
     "Extended 2026-12-28 (pass 43) with the 1790 edition and both 1798 copies, which closes the ladder for the eighteenth century: the words do not move anywhere, and the descriptive heading \"Names of the holy Child\" is a feature of the 1800 copy alone among the editions read. The expanded 1798 copy is recorded as partially read only - its hymn page is largely illegible and its identity (same book enlarged, or a different compilation under the same title) is not established.",
-    "Pass 44 added the 1754 edition to the wording ladder (its hymn page, leaf 35, was read directly for the first time) and recorded that it too heads the hymn \"HYMN XXXI. The Same\"."
+    "Pass 44 added the 1754 edition to the wording ladder (its hymn page, leaf 35, was read directly for the first time) and recorded that it too heads the hymn \"HYMN XXXI. The Same\".",
+    "The \"expanded copy of 1798\" is the same edition as the other 1798 scan: both items carry sim_pubid 24073, and \"Issue 3\" is only a microfilm-canister slot (its neighbours are unrelated books). It is therefore a second copy of one witness, not a separate recension — the fragmentary readings from it must not be counted as a twelfth witness."
    ]
   },
   {
@@ -7996,17 +8026,19 @@
    "projectLevel": false,
    "sourceIds": [
     "SRC-PHOS-VE-THURSTON-1905",
-    "SRC-PHOS-VE-CABROL-1905"
+    "SRC-PHOS-VE-CABROL-1905",
+    "SRC-PHOS-VE-COOK-1900"
    ],
    "notes": [
     "Турстон, с. 621–622: «it is plain that the Latin text of these “great O’s” must have been familiar to the Anglo-Saxon poet, who probably wrote before A.D. 800».",
     "Полемика: Каброль, Revue Bénédictine, октябрь 1905, с. 494 — «subsequent ages made only slight additions to the Advent liturgy as established between the seventh and ninth centuries, as for example the singing of the O antiphons»; Турстон: «Every indication seems to me to show that these antiphons are much older than the ninth century».",
     "Это довод о тексте, а не о напеве: Киневульф парафразирует слова антифонов, музыка не свидетельствуется.",
     "2026-12-28: Турстон опирается на открытие A. E. Cook (издание «Христа» 1900 г.): первая песнь поэмы «is seen to be founded almost exclusively upon the text of the “Great O's”, which are simply paraphrased one after another» (с. 620–621). Издание Кука не открывалось.",
-    "2026-12-28: сторона Каброля прочитана напрямую — «L'Avent liturgique», Revue Bénédictine 22 (1905), с. 494–495: «Les grandes lignes liturgiques pour l'Avent étaient fixées dès le VIIe siècle, ou au plus tard au IXe. Les âges suivants ne firent que de légères additions, comme par exemple le chant des antiennes O». Турстон отвечает именно на эту фразу; теперь спор идёт между двумя прочитанными текстами одного года."
+    "2026-12-28: сторона Каброля прочитана напрямую — «L'Avent liturgique», Revue Bénédictine 22 (1905), с. 494–495: «Les grandes lignes liturgiques pour l'Avent étaient fixées dès le VIIe siècle, ou au plus tard au IXe. Les âges suivants ne firent que de légères additions, comme par exemple le chant des antiennes O». Турстон отвечает именно на эту фразу; теперь спор идёт между двумя прочитанными текстами одного года.",
+    "2026-12-28: издание Кука открыто и прочитано (введение, с. lxxxi–xcvii, и таблица дат). Кук прямо пишет: «Part I, being based upon a series of Antiphons, is essentially lyrical»; и о поэте: «would, on the recurrence of each Advent season, join in the chanting of the Antiphons which he so aptly paraphrased». Датировка жизни у Кука — «750 (ca.)» рождение, «825 (ca.)» смерть."
    ],
    "holds": [],
-   "limits": "Поэма читалась только в переводах Голланца и Уитмана, приведённых Турстоном; датировка «до 800 г.» — его формулировка («probably wrote before A.D. 800»), а не наша. Спор с Кабролем не разрешён: обе датировки остаются в литературе. Атрибуция открытия — A. E. Cook (Yale, изд. 1900), по указанию Турстона; само издание Кука не читалось."
+   "limits": "Поэма читалась только в переводах Голланца и Уитмана, приведённых Турстоном; у Кука прочитано введение, а не текст и не примечания. Датировка «до 800 г.» — формулировка Турстона («probably wrote before A.D. 800»), а не наша; у Кука жизнь поэта дана как ок. 750 – ок. 825. Спор с Кабролем не разрешён."
   },
   {
    "id": "CLM-PHOS-VE-THURSTON-INTONING",
@@ -8063,6 +8095,91 @@
    ],
    "holds": [],
    "limits": "Примечание прочитано по OCR и только в начале; сами «два новейших миссала Галликанской церкви» Даниэль не называет, и мы их не отождествляли. Гипотеза «Даниэль взял текст из галликанского миссала» остаётся гипотезой и не должна смешиваться с историей напева (лиссабонский «French Missal» Гелмора — отдельный вопрос, связь не установлена)."
+  },
+  {
+   "id": "CLM-HYMH004-AF-07",
+   "topic": "Adeste fideles: the year of the Stonyhurst manuscript — 1750 against 1751",
+   "claim": "Two exact-locator descriptions of the same Stonyhurst manuscript disagree about its year. Stephan (1947) prints, \"the Stonyhurst copy, of 1750\", repeats the year in his argument (\"the Stonyhurst copy (of 1750) … has the name altered to JOSEPHUM … where King John V had died in that year\"), and lists the Henry Watson Music Library copy separately as 1751. Zon (1996) and the Hymnology Archive (2020) call the same Stonyhurst manuscript Cantus Diversi (1751). Both sides agree it is Wade's manuscript, at Stonyhurst, MS C vii 7, in triple metre, with the refrain revised to \"Venite adoremus\". No source read quotes the manuscript's own title-page date, and Stephan's reproduction of the page cannot be read in the available transcription, so the question stays open.",
+   "claimStatus": "RESEARCH_OPEN",
+   "sourceIds": [
+    "SRC-HYMH004-STEPHAN-1947",
+    "SRC-HYMH004-ZON-1996",
+    "SRC-HYMH004-HA-ADESTE"
+   ],
+   "notes": [
+    "Stephan's 1750 is not a slip for the Manchester volume: he lists that copy separately, as 1751, in the same sentence of the same list.",
+    "The two statements are not of the same kind. Stephan's is a date assertion about the copy, supported by an argument (the JOSEPHUM prayer explained by John V's death in 1750); the later descriptions give 1751 without quoting a title page, and the 1751 may descend from Lightwood's note that Wade was a \"pensioner\" in Nicholas King's house in 1751 rather than from the manuscript's own date.",
+    "Practical rule for cards: write \"Cantus Diversi, Stonyhurst MS C vii 7 (dated 1751 by Zon and Fenner, 1750 by Stephan)\" or name the source followed. A bare \"1751\" silently drops a published disagreement; a bare \"1750\" drops the modern consensus.",
+    "The same literature disagrees about whether the Glasgow Euing Wade manuscript exists at all (Stephan: \"no trace whatsoever\"; Zon and the Glasgow catalogue: GB 247 MS Euing R.d.90²), so the manuscript list of this hymn cannot be quoted as settled.",
+    "Nothing here changes the layers of the printed hymn: the first printed text remains the Evening Office of 1760, whatever the manuscript's year."
+   ],
+   "holds": [
+    "EVIDENCE_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "limits": [
+    "Neither the manuscript nor a readable reproduction was examined; the year rests on two descriptions that disagree.",
+    "Stephan's booklet was read as a web transcription without its plates, so the reproduced page (which would show the date) could not be checked.",
+    "The disagreement was not traced to a library: the Stonyhurst 2024 catalogue entry for C VII 7 remains unread (see AF-02)."
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-AF-08",
+   "topic": "Adeste fideles: the Glasgow Euing manuscript exists — Stephan's 1947 denial is wrong",
+   "claim": "The Wade manuscript in the Euing collection, whose existence Stephan's 1947 study denied on a Glasgow librarian's authority (\"no trace whatsoever that such a Ms. is now, or has ever been, in the Euing Collection\"), is held at the University of Glasgow Special Collections as GB 247 MS Euing R.d.90 (superscript 2), a bound volume dated 1750 and titled Modus intonandi Gloria Patri in fine Introitus per Octavos Tonos. The reference literature places Adeste fideles in it at pp. 48-50, in triple time with the refrain \"Venite adorate\".",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HYMH004-GLASGOW-EUING-RD90-2",
+    "SRC-HYMH004-ZON-1996",
+    "SRC-HYMH004-HA-ADESTE",
+    "SRC-HYMH004-STEPHAN-1947"
+   ],
+   "notes": [
+    "The denial and the finding aid are not two opinions of equal weight: one is a wartime inquiry reported second-hand in 1947, the other is the holding repository's own item record. The register therefore retires the \"conflict\" wording and records the 1947 statement as an error, with its source kept in place.",
+    "This is the second time a Wade copy has been mislaid in the secondary literature rather than in the archive: the same 1947 study also misreads Wade's obituary (Zon), and the Stonyhurst copy is dated differently by different descriptions (AF-07).",
+    "A consequence for the witness list: the copy Stephan thought missing cannot be used to argue that his six sources exhausted the tradition — the Euing volume is an additional dated witness of 1750.",
+    "The finding aid is catalogue evidence, not collation: it does not itself mention the hymn, so the pp. 48-50 locator rests on the reference literature."
+   ],
+   "holds": [
+    "ARCHIVE_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "limits": [
+    "The volume was not examined and was not requested; the finding aid's title is truncated in the listing.",
+    "The hymn's presence and its pages come from the reference literature (class B1), not from the repository's description.",
+    "No image of the Glasgow pages was read, although the reference literature reproduces them."
+   ],
+   "projectLevel": true
+  },
+  {
+   "id": "CLM-HYMH004-SN-09",
+   "topic": "Silent Night: the Friese print read at first hand — what its own pages say",
+   "claim": "The undated Friese songbook \"Vier ächte Tyroler-Lieder\" is now read from a digitized copy of a located exemplar (Bibliothek des Deutschen Alpenvereins, sig. 55 C 1801). Its title page names the Strasser siblings as the singers, gives \"No. 81\" and \"Dresden bei A. R. Friese\", and carries neither a year nor the poet's or composer's name. In this copy the Christmas song is the fifth numbered item, its heading \"Stille Nacht, heilige Nacht!\" repeated over three stanzas which are stanzas 1, 6 and 2 of the six-strophe original. A scholarly catalogue of a related manuscript dates the same print \"[1833c]\" with Verlagsnummer 81, while the holding library dates its copy only to the 1830s.",
+   "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
+   "sourceIds": [
+    "SRC-HYMH004-DAV-VIER-TYROLER-LIEDER",
+    "SRC-HYMH004-DAV-MUSEUM-STILLE-NACHT",
+    "SRC-HYMH004-RISM-650004799"
+   ],
+   "notes": [
+    "This is the first time the first print has been read rather than described: the layer that the whole Silent Night dossier turns on is now an A1 object with a named exemplar.",
+    "The three stanzas read as \"Alles schläft; einsam wacht … schlaf in himmlischer Ruh\" / \"Hirten erst kundgemacht … Jesus der Retter ist da\" / \"Gottes Sohn, o wie lacht … Jesus in deiner Geburt\" — 1, 6, 2 of the six-strophe autograph, as the literature said, now visible on the sheet.",
+    "Item numbering is a real discrepancy, not a reading error: the digitized copy numbers the song \"5.\" and the library describes the collection as four songs \"neben drei weiteren Volksliedern\", while RISM cites the print as \"[no.4]\" for plate 81. Either two issues exist, or one of the two counts is a cataloguer's slip.",
+    "The print's anonymity is verified rather than assumed: no author's or composer's name appears on the title page, and the only personal names are the performers'.",
+    "The year is not printed anywhere on the sheet; every year in the literature is an inference. The bracketed \"[1833c]\" of RISM is the most carefully qualified of them.",
+    "The wording of the stanzas was not collated: the digitization's OCR interleaves the four voice columns, so readings like \"heilige\" against \"hochheilige\" cannot be settled from it — SN-08 keeps its own basis."
+   ],
+   "holds": [
+    "ARCHIVE_HOLD",
+    "PUBLICATION_HOLD"
+   ],
+   "limits": [
+    "The exemplar was not examined: a digitized derivative was read, and its OCR garbles the column layout.",
+    "Only the title page and the stanza order were read with confidence; the musical text, the key signature and the imprint's exact lettering were not collated.",
+    "The second issue (Verlagsnummer 118, voice with piano or guitar) was not seen at all."
+   ],
+   "projectLevel": true
   }
  ]
 }
