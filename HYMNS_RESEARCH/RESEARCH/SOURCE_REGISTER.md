@@ -1052,7 +1052,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Publication state: REFERENCE
 - HOLDs: ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
 - Supports: «neither now nor (so far as we know) at any time have they been used for liturgical purposes» — о гимне Климента и двух других греческих гимнах того же периода; «It is thus the earliest Christian hymn that can be definitely dated»; Размер — анапестический диметр; тем самым гимн «lies off the main track on which Eastern hymnody was to proceed»
-- Limits / caveats: Сама книга не открывалась: цитата приведена внутри страницы SRC-PHOS-CLEM-HYMNARC, номер страницы не указан. URL — страница, на которой прочитана цитата, а не книга. Записано как NOT_ACQUIRED намеренно: это держит формулировку «древнейший датируемый» честной.
+- Limits / caveats: В SRC-PHOS-CLEM-HYMNARC цитата заканчивается ссылкой [14]. В этом примечании указана с. 25 нью-йоркского издания MacMillan 1937 года. Это указание посредника. Экземпляр книги и сама с. 25 не сверены. NOT_ACQUIRED и LOCATOR_HOLD сохраняются.
 
 ## SRC-PHOS-CLEM-EB1911 — Encyclopaedia Britannica (11-е изд.), т. 14, статья «Hymns», с. 182 — Климент, агапы Тертуллиана, вариант начала гимна
 

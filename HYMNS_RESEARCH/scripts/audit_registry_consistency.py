@@ -74,6 +74,15 @@ def load_foreign():
 HISTORICAL_RE = re.compile(r"\b(?:19|20)\d\d\b|\b[0-9a-f]{7,40}\b|на тот момент")
 
 
+def grouped_claim_sources(claims, aliases):
+    """Report multiple references to the same registered object within one claim."""
+    for claim in claims:
+        ids = set(claim.get("sourceIds", []))
+        groups = {aliases.get(sid, sid) for sid in ids}
+        if len(ids) != len(groups):
+            yield claim["id"], len(ids), len(groups)
+
+
 def main():
     problems = []
     notes = []
@@ -114,7 +123,7 @@ def main():
         if explained == len(ids) - 1:
             continue
         notes.append(
-            f"одна страница, {len(ids)} записи: {u[:70]} — {', '.join(ids[:4])}"
+            f"общий адрес, записей {len(ids)}: {u[:70]} — {', '.join(ids[:4])}"
             + (" …" if len(ids) > 4 else "")
             + (" (часть объяснена псевдонимами)" if explained else "")
         )
@@ -187,7 +196,10 @@ def main():
                     notes.append(f"{doc.relative_to(ROOT)}:{i}: смешанная запись «{core}»")
 
     print(f"источников: {n_src} (записей), псевдонимов: {len(aliases)}, "
-          f"различных свидетелей: {n_src - len(aliases)}   претензий: {n_clm}")
+          f"групп по реестру: {n_src - len(aliases)}   тезисов: {n_clm}")
+    if not problems:
+        for cid, refs, groups in grouped_claim_sources(claims, aliases):
+            print(f"  {cid} — ссылок по ID: {refs}, групп по реестру: {groups}")
     print(f"документов проверено: {len(docs) + len(scanned)}")
     print(f"внешних ID (объявленных в {FOREIGN_JSON.name}): {len(foreign)}, использовано: {len(used_foreign)}")
     print()

@@ -10,9 +10,11 @@ from unittest.mock import patch
 
 if __package__:
     from . import render_hold_ledger as ledger
+    from .audit_registry_consistency import grouped_claim_sources
     from .validate_project_registry import check_source_aliases
 else:
     import render_hold_ledger as ledger
+    from audit_registry_consistency import grouped_claim_sources
     from validate_project_registry import check_source_aliases
 
 
@@ -36,6 +38,16 @@ class AliasTests(unittest.TestCase):
                       ["PUBLICATION_HOLD"] * 2, [None], None):
             with self.subTest(holds=holds):
                 self.assertIn("holds_carried", self.check(dict(self.pair, holds_carried=holds))[1])
+
+    def test_one_object_per_claim(self):
+        claims = [
+            {"id": "both", "sourceIds": ["A", "B", "C"]},
+            {"id": "aliases", "sourceIds": ["A", "D"]},
+            {"id": "other", "sourceIds": ["A", "C"]},
+        ]
+        aliases = {"A": "B", "D": "B"}
+        self.assertEqual(list(grouped_claim_sources(claims, aliases)),
+                         [("both", 3, 2), ("aliases", 2, 1)])
 
     def test_identity(self):
         self.assertIn("duplicate alias", self.check(self.pair, self.pair)[1])

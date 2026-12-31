@@ -542,7 +542,7 @@ def main() -> int:
         "HYMNS_RESEARCH registry validation passed: "
         f"{len(source_ids)} sources, {len(author_ids)} authors, {len(track_ids)} tracks, "
         f"{len(claim_ids)} claims, {len(songbook_ids)} songbooks, "
-        f"{alias_count} source aliases ({len(source_ids) - alias_count} distinct witnesses). Read-only."
+        f"{alias_count} source aliases ({len(source_ids) - alias_count} registered source groups). Read-only."
     )
     return 0
 
