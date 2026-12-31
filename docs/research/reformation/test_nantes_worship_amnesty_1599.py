@@ -56,6 +56,17 @@ class NantesWorshipAndAmnestyTests(unittest.TestCase):
                 self.assertIn(key.lower(), self.dossier.lower())
         self.assertIn("L441–455", self.refs["REF-S99"]["verificationNote"])
 
+    def test_whole_article_does_not_start_on_the_exception_leaf(self):
+        # XI starts on recto. The break within the exceptions is at L448.
+        c301 = next(row for row in self.claims.splitlines() if row.startswith("| C301 |"))
+        for witness in (self.chapter, self.dossier, self.refs["REF-P27"]["verificationNote"], c301):
+            with self.subTest(witness=witness[:35]):
+                self.assertRegex(witness, r"L423–463.{0,23}011r–012r")
+                self.assertNotRegex(witness, r"L423–463.{0,23}011v–012r")
+        self.assertIn("011v–012r", self.chapter)
+        self.assertIn("L448", self.chapter)
+        self.assertIn("L232–265", self.dossier)
+
     def test_legal_amnesty_is_not_forgetting_history(self):
         for key in ("Статьи I–II", "L198–231", "006r–007r",
                     "юридического забвения", "исследовать прошлое",
