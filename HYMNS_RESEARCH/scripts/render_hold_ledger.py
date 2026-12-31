@@ -31,9 +31,21 @@ HOLD_GLOSS = [
     ("RIGHTS_HOLD",
      "права на воспроизведение не выяснены: цитировать минимально необходимым объёмом, "
      "целиком текст не перепечатывать"),
+    ("PUBLICATION_HOLD",
+     "публикация приостановлена до отдельного решения по записи"),
 ]
 
 ACTIONABLE = ("ARCHIVE_HOLD", "LOCATOR_HOLD", "EVIDENCE_HOLD")
+
+
+def append_ids(out, label, rows):
+    """Показать все ID компактно, чтобы можно было сверить их с реестром."""
+    ids = sorted(row["id"] for row in rows)
+    if ids:
+        out.extend([f"**{label} ({len(ids)})**", ""])
+        for start in range(0, len(ids), 5):
+            out.append("- " + ", ".join(f"`{value}`" for value in ids[start:start + 5]))
+        out.append("")
 
 
 def main():
@@ -43,15 +55,15 @@ def main():
 
     src_counts = {k: 0 for k, _ in HOLD_GLOSS}
     clm_counts = {k: 0 for k, _ in HOLD_GLOSS}
-    for s in sources:
-        for h in s.get("holds", []):
-            src_counts[h] = src_counts.get(h, 0) + 1
-    for c in claims:
-        for h in c.get("holds", []):
-            clm_counts[h] = clm_counts.get(h, 0) + 1
+    for rows, counts in ((sources, src_counts), (claims, clm_counts)):
+        for row in rows:
+            for hold in set(row.get("holds", [])):
+                if hold not in counts:
+                    raise ValueError(f"{row['id']} — неизвестное ограничение {hold!r}")
+                counts[hold] += 1
 
     out = []
-    out.append("# OPEN_HOLDS — открытые HOLD-ы реестров SUNO_HYMNS")
+    out.append("# OPEN_HOLDS — открытые HOLD-ы реестров HYMNS_RESEARCH")
     out.append("")
     out.append(f"Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` "
                f"и `data/claim-ledger-v1.json`; сборка от {today}. **Вручную не править** — при изменении "
@@ -72,8 +84,9 @@ def main():
     for name, _ in HOLD_GLOSS:
         out.append(f"| `{name}` | {src_counts.get(name, 0)} | {clm_counts.get(name, 0)} |")
     out.append("")
-    out.append("`RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. "
-               "Отдельного внимания требуют три остальных вида.")
+    out.append("В каждой строке учитываются ID с явной отметкой в `holds`. "
+               "Псевдонимы остаются отдельными записями. У одного ID может быть несколько ограничений. "
+               "Отсутствие отметки само по себе не даёт разрешения на публикацию.")
     out.append("")
 
     for name in ACTIONABLE:
@@ -97,23 +110,28 @@ def main():
                 out.append(f"  статус: `{c['claimStatus']}`")
             out.append("")
 
-    blocked = [s for s in sources
-               if "RIGHTS_HOLD" in s.get("holds", [])
-               and s.get("rightsState") in ("PERMISSION_REQUIRED", "RIGHTS_BLOCKED", "NOT_CLEARED")
+    out.extend(["## `PUBLICATION_HOLD`", ""])
+    append_ids(out, "Источники", [s for s in sources if "PUBLICATION_HOLD" in s.get("holds", [])])
+    append_ids(out, "Тезисы", [c for c in claims if "PUBLICATION_HOLD" in c.get("holds", [])])
+
+    rights = [s for s in sources if "RIGHTS_HOLD" in s.get("holds", [])]
+    blocked = [s for s in rights if s.get("rightsState") == "PERMISSION_REQUIRED"
                and s.get("accessState") != "FULL_OBJECT_VERIFIED"]
+    unknown = [s for s in rights if s.get("rightsState") == "RIGHTS_UNKNOWN"
+               and s.get("accessState") != "FULL_OBJECT_VERIFIED"]
+    shown = {s["id"] for s in blocked + unknown}
     out.append("## `RIGHTS_HOLD`: где права требуют отдельного решения")
     out.append("")
     if blocked:
-        out.append("Источники, у которых права помечены как требующие разрешения или не выясненные "
-                   "и при этом текст не прочитан полностью:")
+        out.append(f"**Требуется разрешение, нет полной проверки источника ({len(blocked)})**")
         out.append("")
         for s in sorted(blocked, key=lambda x: x["id"]):
             out.append(f"- `{s['id']}` — {s['title']}  ")
             out.append(f"  доступ: `{s['accessState']}`, права: `{s['rightsState']}`")
         out.append("")
-    else:
-        out.append("Таких источников сейчас нет.")
-        out.append("")
+    append_ids(out, "Права не выяснены, нет полной проверки источника", unknown)
+    append_ids(out, "Другие источники с ограничением прав", [s for s in rights if s["id"] not in shown])
+    append_ids(out, "Тезисы", [c for c in claims if "RIGHTS_HOLD" in c.get("holds", [])])
 
     out.append("## Порядок закрытия")
     out.append("")
@@ -129,7 +147,8 @@ def main():
           f"ARCHIVE={src_counts['ARCHIVE_HOLD']}/{clm_counts['ARCHIVE_HOLD']} "
           f"LOCATOR={src_counts['LOCATOR_HOLD']}/{clm_counts['LOCATOR_HOLD']} "
           f"EVIDENCE={src_counts['EVIDENCE_HOLD']}/{clm_counts['EVIDENCE_HOLD']} "
-          f"RIGHTS={src_counts['RIGHTS_HOLD']}/{clm_counts['RIGHTS_HOLD']}")
+          f"RIGHTS={src_counts['RIGHTS_HOLD']}/{clm_counts['RIGHTS_HOLD']} "
+          f"PUBLICATION={src_counts['PUBLICATION_HOLD']}/{clm_counts['PUBLICATION_HOLD']}")
 
 
 if __name__ == "__main__":

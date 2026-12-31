@@ -32,6 +32,13 @@ import pathlib
 import re
 import sys
 
+if __name__ == "__main__":
+    sys.dont_write_bytecode = True  # Keep the read-only CLI from writing __pycache__.
+if __package__:
+    from .validate_project_registry import check_source_aliases, load_json
+else:
+    from validate_project_registry import check_source_aliases, load_json
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DATA = ROOT / "HYMNS_RESEARCH" / "data"
 RESEARCH = ROOT / "HYMNS_RESEARCH" / "RESEARCH"
@@ -42,7 +49,6 @@ CLM_JSON = DATA / "claim-ledger-v1.json"
 SRC_MD = RESEARCH / "SOURCE_REGISTER.md"
 CLM_MD = RESEARCH / "CLAIM_LEDGER.md"
 FOREIGN_JSON = DATA / "foreign-ids-v1.json"
-ALIASES_JSON = DATA / "source-aliases-v1.json"
 
 ID_RE = re.compile(r"\b((?:SRC|CLM)-[A-Z0-9-]+)")
 COUNT_RE = re.compile(
@@ -66,19 +72,6 @@ def load_foreign():
 
 
 HISTORICAL_RE = re.compile(r"\b(?:19|20)\d\d\b|\b[0-9a-f]{7,40}\b|на тот момент")
-
-
-def load_aliases():
-    """Псевдонимы источников: alias -> canonical для одной и той же физической страницы.
-
-    Введено ветвью CRIT-004 (#705): две полосы могут независимо зарегистрировать один и тот же
-    разбор под своими ID. Запись-alias не удаляется (на неё уже ссылаются тезисы), но в счёте
-    свидетелей учитывается один раз.
-    """
-    if not ALIASES_JSON.exists():
-        return {}
-    doc = json.loads(ALIASES_JSON.read_text(encoding="utf-8"))
-    return {e["alias"]: e for e in doc.get("aliases", [])}
 
 
 def main():
@@ -106,24 +99,18 @@ def main():
                 problems.append(f"{c['id']} ссылается на несуществующий {sid}")
 
     # 2b. псевдонимы источников и группы «одна страница — несколько ID»
-    aliases = load_aliases()
-    for alias, entry in aliases.items():
-        canonical = entry.get("canonical")
-        if alias not in src_set:
-            problems.append(f"{ALIASES_JSON.name}: псевдоним {alias} отсутствует в реестре источников")
-        if canonical not in src_set:
-            problems.append(f"{ALIASES_JSON.name}: canonical {canonical} отсутствует в реестре источников")
-        if canonical in aliases:
-            problems.append(f"{ALIASES_JSON.name}: цепочка {alias} -> {canonical} -> {aliases[canonical]['canonical']}")
+    aliases_doc = load_json("data/source-aliases-v1.json", problems)
+    aliases = check_source_aliases(aliases_doc, sources, problems)
     by_url = {}
     for s in sources:
-        u = (s.get("url") or "").strip().rstrip("/").lower()
+        url = s.get("url")
+        u = url.strip().rstrip("/").lower() if isinstance(url, str) else ""
         if u:
             by_url.setdefault(u, []).append(s["id"])
     for u, ids in sorted(by_url.items()):
         if len(ids) < 2:
             continue
-        explained = sum(1 for i in ids if i in aliases)
+        explained = sum(1 for i in ids if aliases.get(i) in ids)
         if explained == len(ids) - 1:
             continue
         notes.append(

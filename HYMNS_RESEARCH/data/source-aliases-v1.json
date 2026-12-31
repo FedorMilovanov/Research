@@ -10,7 +10,7 @@
   "Holds не теряются: если у записи-alias есть hold, которого нет у canonical, он перечисляется в holds_carried и остаётся в силе до отдельной проверки.",
   "Когда alias-запись сводится с canonical вручную (или ветвь перестаёт существовать), запись снимается — аудит напомнит отдельной строкой."
  ],
- "_snapshot": "2026-12-28: четыре пары. Adeste — следствие слияния #703 (OTM-001) и #702 (HYMH-004); hark и две страницы stillenacht.at — следствие слияния #702. Все четыре пары проверены по URL и предмету; границы разной гранулярности (книга / приложение / скан) псевдонимами НЕ объявляются.",
+ "_snapshot": "На 28.12.2026 пять пар связаны с четырьмя основными записями. На Adeste ссылаются два псевдонима из #703 и #702, на Hark и две страницы stillenacht.at — по одному из #702. Для установления тождества сверяются URL и предмет. Книгу, приложение и отдельный скан учитываем раздельно.",
  "aliases": [
   {
    "alias": "SRC-OTM-001-HYMNARCH-ADESTE",
@@ -27,28 +27,36 @@
    "canonical": "SRC-CRIT-HA-ADESTE",
    "branch": "arena/e4e86950-research (PR #702, влито 2026-12-28)",
    "why": "Одна и та же страница Hymnology Archive 'Adeste fideles'; у HYMH004-записи разбор слоёв печати, у CRIT — рукописи, издания 1760/1780/1782 и переводы.",
-   "holds_carried": []
+   "holds_carried": [
+    "PUBLICATION_HOLD"
+   ]
   },
   {
    "alias": "SRC-HYMH004-HA-HARK",
    "canonical": "SRC-CRIT-HA-HARK",
    "branch": "arena/e4e86950-research (PR #702, влито 2026-12-28)",
    "why": "Страница Hymnology Archive 'Hark how all the welkin rings' (ed. B. J. Fenner), прочитана обеими полосами.",
-   "holds_carried": []
+   "holds_carried": [
+    "PUBLICATION_HOLD"
+   ]
   },
   {
    "alias": "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
    "canonical": "SRC-CRIT-STILLENACHT-ZEITTAFEL",
    "branch": "arena/e4e86950-research (PR #702, влито 2026-12-28)",
    "why": "Хронология Общества «Тихой ночи» (stillenacht.at/forschung/zeittafel).",
-   "holds_carried": []
+   "holds_carried": [
+    "PUBLICATION_HOLD"
+   ]
   },
   {
    "alias": "SRC-HYMH004-STILLENACHT-TEXTMUSIK",
    "canonical": "SRC-CRIT-STILLENACHT-TEXTMUSIK",
    "branch": "arena/e4e86950-research (PR #702, влито 2026-12-28)",
    "why": "Страница stillenacht.at/text-und-musik.",
-   "holds_carried": []
+   "holds_carried": [
+    "PUBLICATION_HOLD"
+   ]
   }
  ],
  "_policy": "Псевдоним объявляется только тогда, когда совпадение установлено по URL и предмету, а не по названию. Расхождение в holds — не повод не объявлять псевдоним, а повод перечислить holds_carried."

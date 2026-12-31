@@ -109,6 +109,10 @@ def unique_ids(items: Any, field: str, label: str, errors: list[str]) -> set[str
     return set(values)
 
 
+def valid_holds(values: Any) -> bool:
+    return isinstance(values, list) and all(isinstance(h, str) and h in HOLDS for h in values)
+
+
 def check_source_states(sources: list[dict[str, Any]], errors: list[str]) -> None:
     for source in sources:
         label = f"source {source.get('id', '<unknown>')}"
@@ -123,11 +127,11 @@ def check_source_states(sources: list[dict[str, Any]], errors: list[str]) -> Non
             if source.get(field) not in allowed:
                 errors.append(f"{label}: invalid {field}={source.get(field)!r}")
         holds = source.get("holds")
-        if not isinstance(holds, list) or any(hold not in HOLDS for hold in holds):
+        if not valid_holds(holds):
             errors.append(f"{label}: holds must use the canonical global HOLD values")
         elif source.get("rightsState") == "RIGHTS_UNKNOWN" and "RIGHTS_HOLD" not in holds:
             errors.append(f"{label}: RIGHTS_UNKNOWN must retain RIGHTS_HOLD")
-        if source.get("rightsState") == "PERMISSION_REQUIRED" and "RIGHTS_HOLD" not in holds:
+        elif source.get("rightsState") == "PERMISSION_REQUIRED" and "RIGHTS_HOLD" not in holds:
             errors.append(f"{label}: PERMISSION_REQUIRED must retain RIGHTS_HOLD")
         if source.get("accessState") == "NOT_ACQUIRED" and source.get("locatorState") == "EXACT_LOCATOR_VERIFIED":
             errors.append(f"{label}: NOT_ACQUIRED conflicts with EXACT_LOCATOR_VERIFIED")
@@ -351,21 +355,18 @@ def check_candidates(
         )
 
 
-def check_source_aliases(aliases_doc: dict[str, Any], source_ids: set[str], errors: list[str]) -> int:
-    """Псевдонимы источников: один свидетель — одна запись.
-
-    Соседние ветви регистрируют одну и ту же страницу под своими ID. После слияния в main
-    такие пары надо не удалять (на них уже написаны тезисы), а объявлять: alias → canonical.
-    Гейт проверяет, что связь вообще осмысленна: обе записи существуют, цепочек нет,
-    дубликатов нет, canonical сам не псевдоним.
-    """
+def check_source_aliases(
+    aliases_doc: dict[str, Any], sources: list[dict[str, Any]], errors: list[str]
+) -> dict[str, str]:
+    """Проверить пары и перенос всех HOLD, которых нет у основной записи."""
+    by_id = {s["id"]: s for s in sources if isinstance(s, dict) and isinstance(s.get("id"), str)}
     aliases = aliases_doc.get("aliases")
     if aliases is None:
         errors.append("source-aliases: поле aliases отсутствует")
-        return 0
+        return {}
     if not isinstance(aliases, list):
         errors.append("source-aliases: aliases must be an array")
-        return 0
+        return {}
     by_alias: dict[str, str] = {}
     for entry in aliases:
         if not isinstance(entry, dict):
@@ -383,16 +384,43 @@ def check_source_aliases(aliases_doc: dict[str, Any], source_ids: set[str], erro
             errors.append(f"source-aliases: duplicate alias entry {alias}")
             continue
         by_alias[alias] = canonical
-        if alias not in source_ids:
+        if alias not in by_id:
             errors.append(f"source-aliases: alias {alias} is not in the source registry")
-        if canonical not in source_ids:
+        if canonical not in by_id:
             errors.append(f"source-aliases: canonical {canonical} is not in the source registry")
+        if alias not in by_id or canonical not in by_id:
+            continue
+
+        # The registry requires both a matching URL and a manual subject check.
+        # Preserve path case, query and fragment to avoid conflating different objects.
+        alias_url = by_id[alias].get("url")
+        canonical_url = by_id[canonical].get("url")
+        if (not isinstance(alias_url, str) or not isinstance(canonical_url, str)
+                or not alias_url.strip() or alias_url.strip() != canonical_url.strip()):
+            errors.append(f"source-aliases: {alias} and {canonical} must share a non-empty URL")
+
+        carried = entry.get("holds_carried")
+        if not valid_holds(carried) or len(carried) != len(set(carried)):
+            errors.append(f"source-aliases: {alias} holds_carried must list unique canonical HOLD values")
+            continue
+        alias_holds = by_id[alias].get("holds")
+        canonical_holds = by_id[canonical].get("holds")
+        if not valid_holds(alias_holds) or not valid_holds(canonical_holds):
+            errors.append(f"source-aliases: invalid source holds for {alias} -> {canonical}")
+            continue
+        required = set(alias_holds) - set(canonical_holds)
+        actual = set(carried)
+        if actual != required:
+            errors.append(
+                f"source-aliases: {alias} holds_carried missing={sorted(required - actual)} "
+                f"unexpected={sorted(actual - required)}"
+            )
     for alias, canonical in by_alias.items():
         if canonical in by_alias:
             errors.append(
                 f"source-aliases: chain not allowed, {alias} -> {canonical} -> {by_alias[canonical]}"
             )
-    return len(by_alias)
+    return by_alias
 
 
 def main() -> int:
@@ -419,7 +447,7 @@ def main() -> int:
     if set(claims_doc.get("claimStatusVocabulary", [])) != CLAIM_STATES:
         errors.append("claim ledger: claimStatusVocabulary differs from its allowed state set")
 
-    alias_count = check_source_aliases(aliases_doc, source_ids, errors)
+    alias_count = len(check_source_aliases(aliases_doc, sources, errors))
 
     check_source_states(sources, errors)
     check_refs(authors, "sourceIds", source_ids, "author", errors)
