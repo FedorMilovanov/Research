@@ -348,7 +348,7 @@
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-HYMH004-BEATTIE-CAROLS` — Simon Beattie, catalogue "Christmas carols", item 01: Whitefield, Hymns for Social Worship (London: William Strahan, 1753)  
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
-- `SRC-HYMH004-STONYHURST-CATALOGUE-2024` — Joseph Reed (College Archives Manager), A Descriptive Catalogue of the Early Modern MSS (c.1550-1799), Stonyhurst College, 2024 — section C VII, p. 158  
+- `SRC-HYMH004-STONYHURST-CATALOGUE-2024` — Joseph Reed (College Archives Manager), A Descriptive Catalogue of the Early Modern MSS (c.1550-1799), Stonyhurst College, 2024 — C VII 7, p. 159 (cf. pp. 5, 115, 158)  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`

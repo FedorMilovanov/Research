@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "ledgerId": "SUNO-HYMNS-HISTORICAL-CLAIM-LEDGER-V1",
- "asOf": "2026-12-28",
+ "asOf": "2027-01-01",
  "claimStatusVocabulary": [
   "SUPPORTED_WITH_SCOPE_LIMITS",
   "SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION",
@@ -5085,21 +5085,21 @@
   {
    "id": "CLM-HYMH004-AF-02",
    "topic": "Adeste fideles: what \"Cantus Diversi 1751\" is",
-   "claim": "The \"Cantus Diversi\" of 1751 is a manuscript, not a printed book: Stonyhurst College Archives, MS C vii 7, pp. 181-183, made probably for Nicholas King, in triple metre, with the refrain already revised to \"Venite adoremus\". The shelfmark now rests on two independent exact-locator descriptions (Zon 1996 prints \"Ms. C VII. 7\"; the Hymnology Archive gives \"MS C vii 7, pp. 181-183\") and on a reproduction of one of its pages in Stephan's 1947 study. Its year is another matter: see AF-07.",
+   "claim": "Stonyhurst C VII 7 is a Wade manuscript. Reed (2024), p. 159, identifies the volume and dates it to 1751. The Hymnology Archive places Adeste fideles on pp. 181–183. The catalogue gives the volume's pagination but does not identify this item. See AF-07 for the disagreement on the year.",
    "claimStatus": "SUPPORTED_WITH_SCOPE_LIMITS",
    "sourceIds": [
     "SRC-HYMH004-HA-ADESTE",
     "SRC-HYMH004-ZON-1996",
-    "SRC-HYMH004-STONYHURST-CATALOGUE-2024"
+    "SRC-HYMH004-STONYHURST-CATALOGUE-2024",
+    "SRC-HYMH004-STEPHAN-1947"
    ],
    "notes": [
     "The manuscript/print confusion is the single most common error about this hymn: ESTC cannot settle it, because ESTC catalogues printed books.",
     "Zon's list places this manuscript third among the earliest dated witnesses, after the two 1750 volumes.",
     "Stephan's inference that the copy was made for the English College at Lisbon is doubted by the reference literature, which reads the embassy-chapel headings in the same volume as evidence of London use.",
-    "\"Downgraded, not cleared\": the locator moved from LOCATOR_HOLD to ARCHIVE_HOLD in pass 45 — the shelfmark and pages are now attested by two exact-locator descriptions, but the manuscript itself has still not been examined and the holding institution's 2024 catalogue entry remains unread",
-    "The remaining locator gap is measured, not guessed: the catalogue's own table of contents puts section C VII at p. 158, while the PDF reader returns only its first 32 pages",
-    "The 2024 catalogue warns in its introduction that some Stonyhurst manuscripts were moved to the Province Archives in London around 2000 and that items in italics are missing or removed; the entry for C VII 7 must still be read to rule that out, which is why the hold is renamed rather than dropped",
-    "Integration review for PR #705, 2027-01-01. The historical note above labels the change as pass 45. The HYMH-004 dossier at 4539db3, lines 490-491, assigns the date dispute to pass 45 and the shelfmark update to pass 46. The full shelfmark comes from a reprint of Zon, while pp. 181-183 are reported by the Hymnology Archive. The plate in Stephan was unavailable. The table of contents locates section C VII at p. 158 but does not locate entry C VII 7. Retain LOCATOR_HOLD, ARCHIVE_HOLD and PUBLICATION_HOLD until the entry, current custody and pagination can be checked. The year remains open under CLM-HYMH004-AF-07."
+    "Pass 45 identified the dating dispute. Pass 46 clarified the shelfmark through a reprint of Zon. The previous reader stopped at p. 32. The 2027-01-01 review reached the entry on p. 159. The mention of Nicolaus King is documented, while any commission for him remains an inference.",
+    "The entry is in upright type. Reed's convention on p. 5 provides evidence of the catalogue status only. Current custody, the exact hymn pages and the original remain to be checked. All three restrictions remain active.",
+    "Metre and refrain in earlier descriptions are reports from the reference literature. The entry does not describe the music."
    ],
    "holds": [
     "ARCHIVE_HOLD",
@@ -5108,7 +5108,7 @@
    ],
    "limits": [
     "The manuscript was not examined; pages 181-183 are the reference literature's, not a collation, and no facsimile of them was read (Stephan's plate is not visible in the transcription)",
-    "The year is disputed between the two descriptions that agree on everything else: 1750 in Stephan (1947), 1751 in Zon (1996) and the Hymnology Archive (2020) — see AF-07",
+    "Stephan (1947) gives 1750. Zon (1996), the Hymnology Archive (2020) and Reed (2024) give 1751. See AF-07.",
     "Stephan's \"made for the English College at Lisbon\" is doubted by the reference literature, which reads the embassy-chapel headings in the same volume as evidence of London use"
    ],
    "projectLevel": true
@@ -8099,17 +8099,18 @@
   {
    "id": "CLM-HYMH004-AF-07",
    "topic": "Adeste fideles: the year of the Stonyhurst manuscript — 1750 against 1751",
-   "claim": "Two exact-locator descriptions of the same Stonyhurst manuscript disagree about its year. Stephan (1947) prints, \"the Stonyhurst copy, of 1750\", repeats the year in his argument (\"the Stonyhurst copy (of 1750) … has the name altered to JOSEPHUM … where King John V had died in that year\"), and lists the Henry Watson Music Library copy separately as 1751. Zon (1996) and the Hymnology Archive (2020) call the same Stonyhurst manuscript Cantus Diversi (1751). Both sides agree it is Wade's manuscript, at Stonyhurst, MS C vii 7, in triple metre, with the refrain revised to \"Venite adoremus\". No source read quotes the manuscript's own title-page date, and Stephan's reproduction of the page cannot be read in the available transcription, so the question stays open.",
+   "claim": "Stephan (1947) assigns 1750 to the Stonyhurst volume and separately lists the Henry Watson copy under 1751. Zon (1996), the Hymnology Archive (2020) and Reed's institutional catalogue (2024), C VII 7, p. 159, give 1751 for Stonyhurst. None of the inspected descriptions establishes a date transcribed directly from the title page. Keep both readings attributed.",
    "claimStatus": "RESEARCH_OPEN",
    "sourceIds": [
     "SRC-HYMH004-STEPHAN-1947",
     "SRC-HYMH004-ZON-1996",
-    "SRC-HYMH004-HA-ADESTE"
+    "SRC-HYMH004-HA-ADESTE",
+    "SRC-HYMH004-STONYHURST-CATALOGUE-2024"
    ],
    "notes": [
     "Stephan's 1750 is not a slip for the Manchester volume: he lists that copy separately, as 1751, in the same sentence of the same list.",
     "The two statements are not of the same kind. Stephan's is a date assertion about the copy, supported by an argument (the JOSEPHUM prayer explained by John V's death in 1750); the later descriptions give 1751 without quoting a title page, and the 1751 may descend from Lightwood's note that Wade was a \"pensioner\" in Nicholas King's house in 1751 rather than from the manuscript's own date.",
-    "Practical rule for cards: write \"Cantus Diversi, Stonyhurst MS C vii 7 (dated 1751 by Zon and Fenner, 1750 by Stephan)\" or name the source followed. A bare \"1751\" silently drops a published disagreement; a bare \"1750\" drops the modern consensus.",
+    "Use both dates with attribution. Reed (2024), p. 159, supports the 1751 catalogue date. The entry mentions a name on the title page but gives no indication of how the date was determined.",
     "The same literature disagrees about whether the Glasgow Euing Wade manuscript exists at all (Stephan: \"no trace whatsoever\"; Zon and the Glasgow catalogue: GB 247 MS Euing R.d.90²), so the manuscript list of this hymn cannot be quoted as settled.",
     "Nothing here changes the layers of the printed hymn: the first printed text remains the Evening Office of 1760, whatever the manuscript's year."
    ],
@@ -8118,9 +8119,9 @@
     "PUBLICATION_HOLD"
    ],
    "limits": [
-    "Neither the manuscript nor a readable reproduction was examined; the year rests on two descriptions that disagree.",
-    "Stephan's booklet was read as a web transcription without its plates, so the reproduced page (which would show the date) could not be checked.",
-    "The disagreement was not traced to a library: the Stonyhurst 2024 catalogue entry for C VII 7 remains unread (see AF-02)."
+    "The manuscript and a readable reproduction of its title page remain unexamined.",
+    "Stephan's plates were unavailable in the transcription consulted.",
+    "Reed supplies the institution's catalogue date. The entry does not explain the one-year discrepancy or establish independence from earlier descriptions."
    ],
    "projectLevel": true
   },

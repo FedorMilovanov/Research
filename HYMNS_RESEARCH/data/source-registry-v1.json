@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "registryId": "SUNO-HYMNS-SOURCE-REGISTRY-V1",
- "asOf": "2026-12-28",
+ "asOf": "2027-01-01",
  "note": "Project-local source inventory. The repository root evidence policy remains controlling; source class and operational states are separate. For a historical source served through a modern digital presentation, evidenceClass describes the underlying source when stated, while accessState and rightsState describe what is actually accessed and can be reused.",
  "fields": [
   "evidenceClass",
@@ -5014,9 +5014,9 @@
   },
   {
    "id": "SRC-HYMH004-STONYHURST-CATALOGUE-2024",
-   "title": "Joseph Reed (College Archives Manager), A Descriptive Catalogue of the Early Modern MSS (c.1550-1799), Stonyhurst College, 2024 — section C VII, p. 158",
-   "url": "https://resources.finalsite.net/images/v1727290122/stonyhurstacuk/yqslnccom1sg2lzbtljt/EarlyModernMSSCatalogueStonyhurst.pdf",
-   "type": "The holding institution's own descriptive catalogue; read only as its front matter and table of contents, which fix where section C VII begins",
+   "title": "Joseph Reed (College Archives Manager), A Descriptive Catalogue of the Early Modern MSS (c.1550-1799), Stonyhurst College, 2024 — C VII 7, p. 159 (cf. pp. 5, 115, 158)",
+   "url": "https://resources.finalsite.net/images/v1727290122/stonyhurstacuk/yqslnccom1sg2lzbtljt/EarlyModernMSSCatalogueStonyhurst.pdf#page=159",
+   "type": "Institutional manuscript catalogue. Entry C VII 7 checked against the printed layout on p. 159 and against the cross-reference B VI 5 on p. 115.",
    "evidenceClass": "A3",
    "accessState": "CATALOG_ONLY",
    "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -5028,13 +5028,14 @@
    ],
    "supports": [
     "\"A Descriptive Catalogue of the Early Modern MSS (c1550-1799) by Joseph Reed, College Archives Manager, 2024\" — an institutional finding aid for exactly the class of manuscript in question",
-    "Its table of contents places the C VII section at p. 158, so the shelfmark has a named catalogue and a page",
-    "The catalogue's stated conventions: each entry gives shelfmark, title, notes (author, constituent items, provenance), binding, hands, extent, dimensions, date; entries record whether a manuscript was present at Stonyhurst by the mid-19th century via the 1850s catalogue B I 5"
+    "Section C VII begins at p. 158. The actual entry on p. 159 identifies C VII 7 as Cantus Diversi pro Dominicis et Festus by John Francis Wade. The date field reads 1751. The entry reports a title-page reference to Nicolaus King, scribal pagination 3–184 and a possibly missing ending.",
+    "The entry is set in upright type. Under the convention on p. 5 it is not flagged as missing or removed in this catalogue. The reference to an italic hand describes the writing of the manuscript.",
+    "The other Wade volume B VI 5 on p. 115 is a Graduale dated 1765. The two entries refer to each other."
    ],
    "limits": [
-    "The entry for C VII 7 itself was not read, and the reason is now measured rather than guessed: the PDF reader returns only the first 32 pages of the catalogue (the text stops at A II 32, p. 32), while section C VII begins at p. 158",
-    "So the shelfmark has a catalogue address, not yet a catalogue description; LOCATOR_HOLD is narrowed, not lifted",
-    "The reader's page window is the limit, not the catalogue's availability: the file itself is public and complete, and a reader that can open p. 158 would settle the entry in one pass"
+    "A catalogue date does not establish a date written on the title page. The discrepancy with Stephan (1947) remains open.",
+    "The entry gives neither the hymn title nor its location at pp. 181–183. No manuscript pages were examined.",
+    "The catalogue does not establish present custody or access on the date of this review. A name in a title-page note does not by itself identify a patron."
    ]
   },
   {
