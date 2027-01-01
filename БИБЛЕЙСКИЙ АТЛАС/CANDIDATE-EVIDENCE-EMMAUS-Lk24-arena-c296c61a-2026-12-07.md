@@ -4484,3 +4484,43 @@ SURVEYOR (`MERGE_CERTIFICATION_2026-12-23.md` §6) оставил открыты
 ## BG.4 Границы и место в корпусе
 
 `verified-source` по измерению на `432063d`, `owner-decision` по способу устранения; Research evidence ≠ Product approval; Product READ-ONLY; HOLD и научные оговорки (Part BE.4, BF.5) сохраняются. Дополняет Part BF (где зафиксирован пробел п. 8 §9.7), не повторяя чужих пакетов SURVEYOR и EMM-NOMOS. Следующее действие: адресный вопрос владельцу атласа по паре `hammam`/`plains-moab` вместе с вопросом о политике `geo`↔`placements` из BF.3.
+
+---
+
+# ЧАСТЬ BH. Независимая проверка первичных географических свидетельств: Itinerarium Burdigalense и Onomasticon Eusebii/Ieronymi
+
+## BH.1 Задача и границы доступных источников
+
+§9.9 основного досье построен на OCR архивной копии издания O. Cuntz, *Itineraria Romana* I (Leipzig: Teubner, 1929) и содержит два явных ограничения: `LOCATOR_HOLD` на комментарий Кунтца «fere XVII» (по изображению страницы не сверялся) и `EVIDENCE_HOLD` на поправку Абеля «XX». Задача этой части — проверить **основной текст и локаторы** по независимым критическим изданиям, доступным в этой сессии, не снимая HOLD там, где издательский аппарат или оригинальный скан не прочитаны.
+
+## BH.2 Itinerarium Burdigalense — текст издания Кунтца (DigilibLT)
+
+**Источник:** DigilibLT (Universit del Piemonte Orientale), цифровое издание `DLT000298` «Itinerarium Burdigalense», ссылка на текст `https://digiliblt.uniupo.it/teidocs/idno/DLT000298/build/plain`; референсное издание указано на странице работы: *Itineraria romana. Itineraria Antonini Augusti et Burdigalense edidit Otto Cuntz; conspectum librorum recentiorum adiecit Gerhard Wirth*, ed. stereotypa 1929, Stuttgart 1990 (Teubner). digilibLT: Elisa Rugnone, Nadia Rosso; CC BY-NC-SA 3.0.
+
+**Прочитанный текст (нумерация Wesseling, сохранена в издании Кунтца):**
+
+- `1.52. cap 600, par1–6`: `Item ab Hierusolyma, sic: / civitas Nicopoli mil. XXII / civitas Lidda mil. X / mutatio Antipatrida mil. X / mutatio Betthar mil. X / civitas Caesarea mil. XVI.`
+- `1.53. cap 601, par4–5`: `Item per Nicopoli Caesarea milia LXXIIIS, / mutationes V, mansiones III.`
+
+**Независимая арифметическая проверка:** сумма пяти этапов 600,2–600,6 = 22 + 10 + 10 + 10 + 16 = **68**, тогда как итог 601,4 = **LXXIIIS (73,5)**; расхождение **5,5 мили**. Это подтверждает вывод §9.9 о внутренней несогласованности переданных чисел не по OCR, а по отдельному цифровому изданию. Конверсия: 22 римские мили × 8 стадий = 176 стадий; 160 стадий = 20 миль; 60 стадий = 7,5 миль. XXII ближе к 160 (отклонение +10 %), чем к 60 (почти ×3), но **не равно 160**.
+
+**Что НЕ подтверждено (HOLD сохраняются):** в прочитанном тексте DigilibLT напечатано `mil. XXII`; издательского аппарата с эмендацией `fere XVII` в этой передаче нет, поэтому `LOCATOR_HOLD` на комментарий Кунтца (OCR-слой §9.9) **не снимается**. Поправка Абеля (XX) в originale *Emmaus, sa basilique et son histoire* (1932) не проверялась — `EVIDENCE_HOLD` **сохраняется**.
+
+## BH.3 Onomasticon Eusebii / Liber locorum Hieronymi — критическое издание Klostermann
+
+**Источник:** Perseids / Capitains Nemo, `tlg2018/tlg011/1st1K-lat1/pr-19`; заголовок: *Eusebius. Eusebius Werke, Volume 3, Part 1. Klostermann, Erich [ed.], Leipzig: Hinrichs, 1904* (греческий текст Евсевия и латинский перевод Иеронима в критическом издании). Прочитаны страницы 19, 47, 49, 89, 91.
+
+**Дословные локаторы:**
+
+1. **Emmaus (p. 91):** `Emmaus, de quo loco fuit Cleopas, cuius Lucas euangelista meminit. haec est nunc Nicopolis insignis ciuitas Palaestinae.` — отождествление евангельского Эммауса с Никополем **без какого-либо числа стадий**. Это прямое первичное подтверждение действующей MAX-поправки **«Onomasticon ≠ 160»** (Onomasticon не сообщает 160 стадий; его текст не может служить источником числа 160 в Лк 24:13) и наблюдения Метцгера, что Евсевий и Иероним расстояний не называют.
+2. **Bethoron (p. 47):** `sunt autem duo uici in duodecimo ferme ab Aelia lapide Nicopolim pergentibus` — «≈12-й камень от Элии по дороге в Никополь»; подтверждено дословно.
+3. **Aialon (p. 19):** `Hebraei affirmant Aialon vicum esse iuxta Nicopolim in secundo lapide pergentibus Aeliam` — «на 2-м камне от Никополя по дороге в Элию»; подтверждено дословно.
+4. **Esthaol (p. 89):** `in decimo Eleutheropoleos miliario contra aquilonem pergentibus Nicopolim` — ещё один независимый ориентир дороги на Никополь.
+
+**Арифметическая проверка по §9.9:** при переданных XXII милях Бет-Хорон на 12-м камне оставляет 10 миль до Никополя; Аялон на 2-м камне от Никополя оказывается на 20-м от Элии, то есть в **8 милях за Бет-Хороном**. При эмендации «fere XVII» Аялон был бы на 15-м камне, в **3 милях** за Бет-Хороном. Оба расчёта верны; независимый контроль длины участка Бет-Хорон—Аялон по первичному источнику отсутствует, поэтому выбор между XXII и XVII по этому критерию **не доказан** (как и в §9.9).
+
+## BH.4 Итог и статус
+
+- `verified-source`: переданное чтение `civitas Nicopoli mil. XXII`, внутреннее противоречие 68 против 73,5 мили, отождествление Emmaus = Nicopolis в Onomasticon **без числа стадий**, точные локаторы Бет-Хорон / Аялон / Эстаол — подтверждены по двум независимым критическим изданиям, не по прежнему OCR.
+- Опровергнутых старых утверждений нет; MAX-поправка «Onomasticon ≠ 160» усилена первичной цитатой; HOLD на эмендацию Кунтца и поправку Абеля **не сняты**; гипотеза Эммауса **не объявлена решённой**.
+- Product READ-ONLY, чужие файлы не изменены; это дополнение к §9.9, не новый реестр и не дублирование пакетов EMM-NOMOS/SURVEYOR.
