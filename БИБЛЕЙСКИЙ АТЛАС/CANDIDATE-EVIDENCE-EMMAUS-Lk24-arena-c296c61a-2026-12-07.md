@@ -4399,3 +4399,53 @@ SURVEYOR (`#677` 17:43:45Z, head `78b416cc2519…`, документ `ATLAS_PIN_
 
 PR на слияние этого корпуса в `Research main` открыт с этой ветки (`arena/cfc19795-research`) как единственный интеграционный PR; merge — штатный, с проверками. После merge досье перестаёт переезжать между ветками: рабочая копия — в `main`; дальнейшие части добавляются пакетами через ту же практику.
 
+
+---
+
+# ЧАСТЬ BF. Глобальная ревалидация 2027-01-01: открытые пункты §9.7, новый Level-0 guard и независимая проверка синхронизации placements (`f97812e`)
+
+## BF.1 Актуальное состояние (установлено по удалённым refs, не по старым отчётам)
+
+- `Research main` = **`4539db31d63ea703687e33b7e52d5eef6c464a34`**; с моего merge `67841a2d` (2026-12-23T13:52Z) прошло **200 коммитов**. По пути `БИБЛЕЙСКИЙ АТЛАС`, `docs/research/arena`, `scripts/atlas*` изменился **только `AGENTS.md`** (карта отделов, коммит `a2a05009`); ни один файл атласа/Эммауса, включая `GEO-DOSSIER-emmaus.md` (`ef8b3984…`), не изменился. Мои три файла в удалённом MAIN байт-в-байт: досье `5f8e04b1…` (57 частей, 4401 строка), AUDIT `ba282df9…`, CHECKPOINT `ba9c68cf…`.
+- Песочница снова откатила локальный HEAD к `78f2341` (shallow=true) и оставила 78 грязных путей. Построчное сравнение `git hash-object` против `origin/main`: **76 файлов идентичны, 2 «DIFF» — каталоги `patches/` и `probes/`** (не файлы); уникального незакоммиченного содержимого **0**. После `git fetch --unshallow origin` и `git reset --hard origin/main`: HEAD `4539db3`, статус чистый, `validate_research_root_authority.py` — **PASS**. PR от моей ветки: #685 `MERGED` (удалённая ветка после merge удалена).
+- **Product (READ-ONLY):** `main` сдвинулся с `c0200e456a50…` (база Part BB/BC/BD) на **`432063d607300a99597cfe74584b48e1426ab8ce`**. Разреженный checkout `/tmp/prod4` (`data`, `scripts`, `docs`, `karty`, `src/lib`), Product не изменялся.
+
+## BF.2 Перепроверка открытых пунктов §9.7 на Product `432063d`
+
+| П. | Состояние на `432063d` | Точное доказательство |
+|---|---|---|
+| **4** (карта `yeshua`) | **Открыт, без изменений** | `karty/yeshua/route.json` (63 096 B): 15 записей `places`, вхождений `emmaus`/`Эммаус` — **0** (по сырым строкам и по JSON). Стиль `hypothetical` Иерусалим→Эммаус не реализован. |
+| **6** (Иосиф) | **Частично закрыт другими, docs-хвост открыт** | `karty/maccabim/route.json` L313 `dispute`теперь читает «Иосиф Флавий, Древности XII.7 (по нумерации Уинстона)» — моя поправка §9.7.6 принята (мелкая опечатка транскрипции: «Уинстона» вместо «Уистона»); L312 `arch` ещё «одержил» (вместо «одержал»). В `docs/MACCABIM-ARCHAEOLOGY-RESEARCH-2026-06-18.md`: **L98** «Горгиия и Никанора» (две ошибки: орфография + Никанор разгромлен при Адасе, 1 Макк 7:39–50), **L107** «Josephus, Antiquities 12.8.5, War 2.21.3» — неверные локаторы сохранены. |
+| **7** (Product docs) | **Открыт, без изменений** | `docs/MACCABIM-ARCHAEOLOGY-RESEARCH-2026.md`: **L43** Emmaus «Roman/Byzantine remains at Nicopolis» / `High`; **L54** «most likely Emmaus Nicopolis, distinct from the smaller village in Luke 24» (предполагает чтение 60 и противоречит §2-бис / статусу `candidate` досье). |
+| **8** (валидатор geo↔placements) | **Открыт; механизм доказан эмпирически (см. BF.3)** | `scripts/atlas-data-check.js`: 67 вызовов `fail()`, **ни одного** сравнения `geo` с `placements`; проверяются только диапазоны `geo.lat/lng` (L96–97). `scripts/atlas-placement-consistency.js` (`--check`) не содержит ни одного упоминания `geo` — только реестр↔`route.json`. Оба валидатора проходят **PASS** на ``432063d``: `atlas-data-check.js` → «123 мест … валидны»; `atlas-placement-consistency.js --check` → «0 HARD + 0 SOFT (127 размещений)». |
+
+**Новый чужой guard, который надо учитывать (не присваивать):** в Product появился `scripts/lib/map-primary-source-facts.js` (подключён в `scripts/validate-map-routes.js` L14, L571–576; контракт `scripts/map-primary-source-facts-contract-test.js`), проверяющий для `karty/*/route.json` коды `josephus-name-typo`, `josephus-maccabean-wrong-locus`, `emmaus-nicanor-conflation`, `beth-horon-apollonius-conflation`, `non-synodal-seron-spelling` и др. Это **реализация части моих находок п. 6/7 на уровне route-данных**;uling ohana границы guard: он читает **только `karty/*/route.json`** (список `route:` в исходном файле), а не `docs/`, поэтому L98/L107 docs-файла остаются вне его действия. Решение владельца Product/ɯс-review не пересматриваю.
+
+## BF.3 Новое независимое измерение: коммит Product `f97812e` и регресс согласованности `geo`↔маркер
+
+Коммит Product **`f97812eb9b83ddbc233fbdc7b347b002173fe2a0`** (2026-12-29T01:47:17Z, «fix(atlas): reconcile 10 stale Levant placements to the route truth») механически перенёс `placements.levant` из `route.json` в 10 карточек, явно заявив: «Healing re-applies that documented invariant mechanically; it does not pick any cartographic opinion». Независимый пересчёт по формуле проекции EMM-NOMOS/SURVEYOR (`x = 623 + (lng−35.22)·100`, `y = 800 − (lat−31.78)·120`; подтверждена мной в Part BB/BC и здесь) до (`c0200e4`) и после (`432063d`), при **неизменном `geo`** у всех десяти:
+
+| Место | `geo` | старый → новый `placements.levant` | остаток до | остаток после | дельта |
+|---|---|---|---:|---:|---|
+| `carmel` | (32.6725, 35.023333) | (610,693) → (606,688) | 6.667 | 5.579 | улучшено |
+| `kishon` | (32.816667, 35.033333) | (612,697) → (600,687) | 22.732 | 12.196 | улучшено |
+| `lahairoi` | (30.6875, 34.333333) | (534,931) → (524,924) | **0.348** | **12.537** | **ухудшено ×36** |
+| `sodom` | (31.20849, 35.449223) | (653,874) → (658,866) | 8.914 | **12.350** | ухудшено |
+| `zoar` | (31.036904, 35.487657) | (650,889) → (652,893) | **0.290** | **4.433** | **ухудшено ×15** |
+| `benjamin`, `naphtali`, `ephraim`, `manasseh-n`, `reuben` | нет `geo` | coords обновлены | — | — | не измеримо |
+
+Сумма остатков пяти измеримых: **38.951 → 47.095 ед. (+8.144; +20,9 %)**; полосы по всем 88 местам с `geo`+`levant`: `≤2 / 2–10 / >10` = **56/17/15 → 54/17/17** (два места перешли из ≤2 в >10). Это **не обвинение в регрессе**: цель `f97812e` — инвариант реестр↔маршрут, и он достигнут (0 HARD/0 SOFT). Но это прямое, воспроизводимое доказательство **пробела п. 8**: `atlas-data-check.js` и `atlas-placement-consistency.js` оба зелёные, хотя `lahairoi` оказался в 12,54 ед. (~11 км) от собственного `geo`, а `zoar` — в 4,43 ед. от точного совпадения 0,29. Для точечных объектов («родник», «город») это расхождение не может быть объяснено «репрезентативной точкой линейного/регионального объекта» (аргумент SURVEYOR по `kishon`). Статус: **исследовательский кандидат, вопрос к владельцу атласа**; в Product ничего не изменяю.
+
+## BF.4 Контрольный readback Parts BB/BC/BD на `432063d` (без регрессий)
+
+- `data/atlas/places/emmaus.json`: `geo = (31.8393, 34.989458)` = Никополь, `placements.levant = (600,793)`, остаток проекции **0.128 ед.**; `needsReview: true`, `notes` = review-hold; `identifications[0]` = Emmaus Nicopolis `candidate` (240, Pleiades 687891, level A); Qalunya `alternative` (338); `bibleRefs` = `1Макк 3:40; 4:3; 9:50; Лк 24:13; 24:28; 24:35` (п. 3 §9.7 остаётся частично открытым: один id на два сюжета). П. 1, 2, 10, 11 по-прежнему закрыты/частично закрыты как в Part BB.
+- Part BC (наложения пинов): **5 точек / 12 карточек**, те же: `(623,800)` ×4 (`jerusalem-temple`, `jerusalem-upper-room`, `jerusalem`, `salem-moriah`), `(624,800)` ×2 (`solomons-porch`, `temple-beautiful-gate`), `(610,829)` ×2 (`hebron`, `mamre`), `(731,594)` ×2 (`damascus`, `syria-aram`), `(622,799)` ×2 (`golgotha`, `resurrection-tomb`); геодезическое расстояние последней пары **461,9 м** (= 462 м в Part BD, подтверждено SURVEYOR); 18 карточек без `geo`.
+- Part BD (`scripts/atlas-labels.js`): `CLUSTER_R = 26` (L43), `effectiveRank` (L49), блок метрокластера L204–223, `city-inset` отложен — **без изменений**, вывод SURVEYOR о дизайне укладки Иерусалима сохраняется.
+
+## BF.5 Диспозиция и границы
+
+- **Интегрировано в MAIN:** корпус A–BE (57 частей + AUDIT + CHECKPOINT), подтверждено readback'ом на `4539db3`.
+- **Исправлено/реализовано другими:** §9.7 п. 1, 10, 11 (COLLATOR C.1); п. 9 (EMM-NOMOS W13); п. 6 в части `route.json` (новый Level-0 guard + правка `dispute`); п. 5 (README L50); дефекты `kishon`/`carmel` частично сглажены `f97812e`; похожие метрики SURVEYOR (волны 25–31) и EMM-NOMOS (§§12–49) — ссылки вместо дублирования.
+- **Остаётся уникальной открытой работой:** §9.7 п. 4 (yeshua), п. 7 (docs L43/L54), п. 6 docs-хвост (`-06-18.md` L98/L107), п. 8 (geo↔placements gate) + новое измерение `f97812e`; п. 3 («Два разных места» при одном id) — вопрос владельца.
+- **Научные границы:** Research evidence ≠ Product approval; Product READ-ONLY; гипотеза Эммауса **не объявлена решённой**; MAX-поправки (Onomasticon ≠ 160; чтение авторитетных свидетелей непосредственно; происхождение 160 и Whiston 60 не доказаны) и HOLD (GA 037, NA28/UBS4 & Niese, Metzger image) сохраняются. Статус BF.3 — `verified-source` (по измерению на именованных HEAD), `candidate` по интерпретации; не `owner-decision`.
+- **Следующее проверяемое действие:** представить BF.3 владельцу атласа как адресный вопрос о политике `geo`↔`placements` для точечных объектов; затем приступить к первичной сверке итinerarium/Иосифа по доступным GitHub-источникам без повтора закрытых проверок.
