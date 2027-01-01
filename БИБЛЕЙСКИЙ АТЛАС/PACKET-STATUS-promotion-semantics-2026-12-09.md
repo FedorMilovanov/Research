@@ -664,3 +664,11 @@ Fresh extract vs current `places/*.json`: all six route occurrences already have
 ### 4u §42 — latest Product `main` `c0200e4`: review-key preflight only
 
 Since `e86fac10`, only two editorial-policy docs changed; no Atlas paths. Fresh disposable extract remains 144 → 124 (15 cross-map). Static current draft coverage: `mergeInto.hebron-shoftim → hebron` has absent source/present target; `kadesh → kadesh-barnea` has both; the `jericho` split and its `shvatim:jericho`/`yeshua:jericho` refs exist. Promote handles `mergeInto` before those later stages, explaining the known early guard; later review validation / loss guard / publish not tested. No fresh promote/e2e claim. Evidence §60.
+
+---
+
+### 4v §46 — current Product W13 consumer refresh (after 4u)
+
+§46.4’s “no reader” result was pinned to Product `b7f5ec7`. The W13 package was integrated later (`7de3dfaf`, #2570); current Product `main` `c0200e4` loads the W13 route and engine from `AvraamMap.astro`. The engine visibly renders `accuracyMeters` as “Погрешность до … км”, draws an ellipse, and uses the radii in comparison warnings; live deployment remains unverified (`production: verify-live-separately`).
+
+Five W13 readings across `ur`/`sodom`/`zoar` carry `25,000 m` and match their current canonical card entries. Their OpenBible source rows (`urartu`, `south-of-the-lisan`, `north-of-the-dead-sea`) are `type: region`, `description: point in region`, with no source `meters` or `precision_radius`; Product’s `precisionToMeters` maps `region → 25,000`. The displayed scalar is consistent with a Product type fallback, not a numeric radius asserted by those OpenBible rows. Region-geometry vertex distances are not error measurements. No Product/AuditRepo write, `enrich`, `promote`, catalog write, live check, or localization decision was made. Full pinned evidence + reproducer: `docs/research/arena/ATLAS_W13_OPENBIBLE_REGION_ACCURACY_RECHECK_2026-12-07.md` and `scripts/audit_atlas_w13_openbible_precision.py`.

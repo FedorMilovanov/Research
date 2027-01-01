@@ -4407,3 +4407,15 @@ For a narrower preflight after §55’s raw-draft guard, compared the actual fre
 | `splits[0].from = jericho` | source present; `keepFor shvatim:jericho` and `moveMaps yeshua:jericho` occurrences both present |
 
 `atlas-promote-places.js` processes `mergeInto` before splits, review-key validation, destructive-loss checks, and catalog publication. Thus the known first guard is explained by the missing `hebron-shoftim` draft key, while these other merge/split references are present. This is **input-key coverage only**: later review-key rules, `assertNoDestructiveLoss`, and publication were not run or declared clear. I did not run `promote` on `c0200e4`, remove a review decision in scratch, or claim an end-to-end run. Product/AuditRepo unchanged.
+
+---
+
+## 61. §46 current-state refresh: W13 consumes `accuracyMeters`; `region → 25 km` is not an OpenBible radius
+
+The §46.4 “no reader” scan was pinned to Product `b7f5ec7`. Product later integrated the owner-selected Avraam W13 package in `7de3dfafc06a7b47a8902dd52b565997db2fbcff` (#2570); the W13 engine was absent from `b7f5ec7` and is loaded by the current `src/components/karty/avraam/AvraamMap.astro` at Product `c0200e456a509fc445cf3243c86ef641698e2123`. This is a changed-input follow-up, not a rerun of §46’s 213-identification count.
+
+Read-only pinned audit: **5** current W13 readings across `ur`, `sodom`, and `zoar` carry `accuracyMeters: 25000`; all five exactly match their current canonical Product identifications. W13’s engine displays “Погрешность до … км”, draws an ellipse, and uses the radii in comparison/overlap warnings. The W13 route and engine both pass their committed `integrity.json` SHA-256 checks. Edition metadata says `selected: W13` but `production: verify-live-separately`; deployment is not claimed.
+
+Their three OpenBible source slugs (`urartu`, `south-of-the-lisan`, `north-of-the-dead-sea`) at `7eb18a5e` each have `precision: {description: "point in region", type: "region"}` and no `meters`, `radius_geometry_id`, or `geojson_roles.precision_radius`. Each has a representative point and region geometry. The farthest outer-ring vertex from that point is 29.99 km, 34.43 km, and 503.02 km respectively; those distances describe geometry extent, **not positional error**. Product `precisionToMeters` locally maps `region` to 25,000 m. Thus the W13 value is consistent with Product’s type fallback, not a numeric radius asserted by these OpenBible rows. No exporter causality is claimed.
+
+**Boundary:** current Product code path only; live deployment not checked; no Product/AuditRepo files, routes, cards, or mappings changed; no `enrich`/`promote`/catalog write; no localization verdict or HOLD changed. Safe next step is an owner decision on whether these should remain explicitly Product-authored estimates, use regional geometry, or omit a scalar radius. Full pinned checks and limitations: [`docs/research/arena/ATLAS_W13_OPENBIBLE_REGION_ACCURACY_RECHECK_2026-12-07.md`](../docs/research/arena/ATLAS_W13_OPENBIBLE_REGION_ACCURACY_RECHECK_2026-12-07.md) and `scripts/audit_atlas_w13_openbible_precision.py`.
