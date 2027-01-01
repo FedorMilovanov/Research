@@ -55,6 +55,18 @@ class BookContinuityTests(unittest.TestCase):
             name: (HERE / name).read_text(encoding="utf-8") for name in PARTS
         }
 
+    def test_wave470_rejected_readings_stay_in_the_apparatus(self):
+        ledger = (HERE / '03_claim_verification_register.md').read_text(encoding='utf-8')
+        for claim, chapter in enumerate([*range(8), 8, 8, 8, 8, 9, 10, 11, 12, 12, 13], 421):
+            with self.subTest(claim=claim):
+                rows = [r for r in ledger.splitlines() if r.startswith(f'| C{claim} |')]
+                self.assertEqual(len(rows), 1)
+                _, _, rejected, source, _, status, _ = map(str.strip, rows[0].split('|'))
+                self.assertEqual(status, 'REJECTED_FORMULATION')
+                prose, apparatus = (HERE / PARTS[chapter]).read_text(encoding='utf-8').split('\n---\n', 1)
+                self.assertNotIn(rejected, prose.replace('**', ''))
+                self.assertIn(f"- C{claim} · {source.split(',')[0]}", apparatus)
+
     def test_single_complete_ordered_fourteen_part_book(self):
         self.assertEqual(len(PARTS), 14)
         self.assertEqual(len(PARTS), len(set(PARTS)))

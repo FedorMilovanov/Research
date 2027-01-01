@@ -23,7 +23,7 @@ EXPECTED_ORIGINAL_GIT_BLOB = "4e34cfe0e21d6b1e3d62c7adc04a44e227679ba0"
 SOURCE_ID_RE = re.compile(r"^REF-[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*$")
 # One explicitly reviewed endpoint for both the validator and the individual
 # chapter suites. An ordered prefix alone would accept a truncated ledger.
-LAST_VERIFIED_CLAIM = 420
+LAST_VERIFIED_CLAIM = 438
 EXPECTED_CLAIM_IDS = range(1, LAST_VERIFIED_CLAIM + 1)
 CLAIM_RE = re.compile(r"^\|\s*(C\d{2,})\s*\|", re.MULTILINE)
 MD_LINK_RE = re.compile(r"\]\(([^)]+)\)")

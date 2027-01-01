@@ -44,7 +44,11 @@ class JustificationBookTests(unittest.TestCase):
         reader, apparatus = text.split(
             "## Источниковедческий аппарат — вне основного повествования", 1
         )
-        self.assertEqual(reader.count("## "), 10)
+        self.assertEqual(reader.count("## "), 12)
+        for passage in ("## Что было вменено Аврааму", "## Что произошло у жертвенника",
+                        "Рим. 4:1–5", "Иак. 2:21–24", "Евр. 11:17–19", "Еф. 2:8–10",
+                        "**Глава X**", "Иак. 2:24"):
+            self.assertIn(passage, reader)
         self.assertGreater(len(reader.split()), 2450)
         self.assertNotRegex(reader, r"https?://|\\bREF-[PS]\\d+|\\bVD16\\b")
         for token in (
