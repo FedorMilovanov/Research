@@ -55,6 +55,24 @@ class BookContinuityTests(unittest.TestCase):
             name: (HERE / name).read_text(encoding="utf-8") for name in PARTS
         }
 
+    def test_wave471_readings_in_all_parts(self):
+        refs = ("116", "113", "01", "43", "114", "74", "117", "115",
+                "116", "22-TRANSLATION", "93", "27", "80", "82")
+        for name, ref in zip(PARTS, refs, strict=True):
+            reader, notes = (HERE / name).read_text(encoding="utf-8").split("\n---\n", 1)
+            _, audit = notes.split("### Повторная сверка · волна 471", 1)
+            self.assertIn("REF-P" + ref + ".", audit)
+            if ref == "74":
+                self.assertIn("знаком", reader)
+                self.assertNotIn("Скуку свидетеля", reader)
+                self.assertNotIn("утомило Осиандера", reader)
+            if ref == "115":
+                self.assertIn("покинуть страну", reader)
+                self.assertIn("Landsteuer", audit)
+            if name.startswith("episode08"):
+                for phrase in ("Иак. 2:25", "Евр. 11:31", "Раав", "В стихе 19"):
+                    self.assertIn(phrase, reader)
+
     def test_wave470_rejected_readings_stay_in_the_apparatus(self):
         ledger = (HERE / '03_claim_verification_register.md').read_text(encoding='utf-8')
         for claim, chapter in enumerate([*range(8), 8, 8, 8, 8, 9, 10, 11, 12, 12, 13], 421):

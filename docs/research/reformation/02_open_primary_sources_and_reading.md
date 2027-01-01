@@ -265,3 +265,7 @@
 
 - REF-P116 · [2KI23](https://ebible.org/russyn/2KI23.htm), [MAT05](https://ebible.org/russyn/MAT05.htm), [MAT18](https://ebible.org/russyn/MAT18.htm), [GEN03](https://ebible.org/russyn/GEN03.htm), [GEN15](https://ebible.org/russyn/GEN15.htm), [GEN17](https://ebible.org/russyn/GEN17.htm), [GEN21](https://ebible.org/russyn/GEN21.htm), [GEN22](https://ebible.org/russyn/GEN22.htm), [JER07](https://ebible.org/russyn/JER07.htm), [EZK08](https://ebible.org/russyn/EZK08.htm), [ISA01](https://ebible.org/russyn/ISA01.htm), [AMO05](https://ebible.org/russyn/AMO05.htm), [ACT02](https://ebible.org/russyn/ACT02.htm), [ROM04](https://ebible.org/russyn/ROM04.htm), [GAL03](https://ebible.org/russyn/GAL03.htm), [EPH02](https://ebible.org/russyn/EPH02.htm), [JAS02](https://ebible.org/russyn/JAS02.htm), [HEB11](https://ebible.org/russyn/HEB11.htm), [1CO10](https://ebible.org/russyn/1CO10.htm), [1CO11](https://ebible.org/russyn/1CO11.htm)
 - REF-P82 · [REV19](https://ebible.org/russyn/REV19.htm), [1CO15](https://ebible.org/russyn/1CO15.htm), [REV21](https://ebible.org/russyn/REV21.htm), [REV22](https://ebible.org/russyn/REV22.htm)
+
+## Счета Бишопс-Стортфорда · 01.01.2027
+
+REF-P94 · [издание 1882 года, с. 64](https://archive.org/download/recordsofstmicha00bishuoft/page/64.jpg), лист цифровой копии 82. Проверена печать, включая обе колонки имён и нижние строки. Сопоставление с REF-P93 и границы вывода изложены в C283. Распознавание не используется для сумм. Сам снимок не распространяется.

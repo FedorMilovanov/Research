@@ -6,7 +6,7 @@
   "policy": "data/repository-evidence-policy-v2.json",
   "noExternalPublication": true,
   "fileBytesInGit": 0,
-  "sourceCount": 18,
+  "sourceCount": 19,
   "sourceRecords": [
     {
       "id": "REF-P09-PRINT",
@@ -578,6 +578,28 @@
       "retainedLocalCopy": null,
       "downloadedAt": "2026-11-11",
       "intendedNextStep": "Compare the exact four directly read Cologne canons against BnF Paris Michel de Vascosan 1547 B-6903 (2), which remains visually inaccessible due to Gallica HTTP403; check alternate original print readings and peer-review of theological interpretation. Do not conflate Cologne and Paris print witnesses or claim full corpus closure."
+    },
+    {
+      "id": "REF-P94",
+      "title": "St Michael’s parish accounts, Bishop’s Stortford, 1587, printed transcript, p. 64",
+      "date": "1587 / 1882",
+      "institution": "Internet Archive, University of Toronto copy",
+      "shelfmark": "recordsofstmicha00bishuoft · leaf 82",
+      "catalog": "https://archive.org/details/recordsofstmicha00bishuoft/page/64/mode/1up",
+      "downloadAccess": "https://archive.org/download/recordsofstmicha00bishuoft/page/64.jpg",
+      "iiifManifest": null,
+      "language": "en",
+      "rights": "No explicit licence in item metadata consulted. Study only. No image in Git or book.",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "publicationState": "REFERENCE",
+      "sha256": "c310242e00a6375e44786ad4e54c46f28642cbe929f76141a3d465a5c846fc86",
+      "actualBytes": 547103,
+      "acquisitionState": "DOWNLOADED_VERIFIED",
+      "downloadedAt": "2027-01-01T05:21:36Z",
+      "verifiedArtifact": "JPEG 1906 x 3226, single printed page. Hash refers to the downloaded JPEG, not the scaled viewing copy.",
+      "sizeNote": "Only p. 64. No manuscript file.",
+      "intendedNextStep": "Collate original manuscript if located. No inference about 1559 enforcement."
     }
   ],
   "requirements": {

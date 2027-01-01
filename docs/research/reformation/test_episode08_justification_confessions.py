@@ -424,8 +424,8 @@ class JustificationBookTests(unittest.TestCase):
         manifest = json.loads(
             (D / "acquisition-manifest-v1.json").read_text(encoding="utf-8")
         )
-        self.assertEqual(manifest["sourceCount"], 18)
-        self.assertEqual(len(manifest["sourceRecords"]), 18)
+        self.assertEqual(manifest["sourceCount"], 19)
+        self.assertEqual(len(manifest["sourceRecords"]), 19)
         self.assertNotIn("REF-P91", [x["id"] for x in manifest["sourceRecords"]])
         self.assertEqual(manifest["fileBytesInGit"], 0)
         matrix = (D / "HOLD_SOURCE_SWEEP_2026-11-11.md").read_text(
@@ -535,8 +535,8 @@ class JustificationBookTests(unittest.TestCase):
         manifest = json.loads(
             (D / "acquisition-manifest-v1.json").read_text(encoding="utf-8")
         )
-        self.assertEqual(manifest["sourceCount"], 18)
-        self.assertEqual(len(manifest["sourceRecords"]), 18)
+        self.assertEqual(manifest["sourceCount"], 19)
+        self.assertEqual(len(manifest["sourceRecords"]), 19)
         self.assertNotIn("REF-P92", [x["id"] for x in manifest["sourceRecords"]])
         self.assertEqual(manifest["fileBytesInGit"], 0)
 
@@ -687,7 +687,7 @@ class JustificationBookTests(unittest.TestCase):
         manifest = json.loads(
             (D / "acquisition-manifest-v1.json").read_text(encoding="utf-8")
         )
-        self.assertEqual(manifest["sourceCount"], 18)
+        self.assertEqual(manifest["sourceCount"], 19)
         self.assertEqual(manifest["fileBytesInGit"], 0)
 
     def test_registry_and_book_navigation(self):
