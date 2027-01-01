@@ -2581,13 +2581,13 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ### CLM-PHOS-VE-HN-DOUBLE-DATE — Hymnal Noted, ч. II: слова 1855, музыка 1856 — одна дата недопустима
 
-**Claim:** Hymnal Noted, ч. II: гимн № 65 (в совмещённой нумерации № 30) на с. 131 — «Veni, veni Emmanuel», «Advent. From a French Missal in the National Library, Lisbon», пять строф в ревизии Неэла: «And ransom captive Israel», припев «Shall be born for thee, O Israel!». Раздельные даты (слова 1855, издание с напевами 1856) в литературе устойчивы, но титульные листы в проверенном скане не читались: подтверждён сам гимн и подпись, не даты.
+**Claim:** Hymnal Noted, ч. II: гимн № 65 (в совмещённой нумерации № 30) на с. 131 — «Veni, veni Emmanuel», «Advent. From a French Missal in the National Library, Lisbon», пять строф в ревизии Неэла: «And ransom captive Israel», припев «Shall be born for thee, O Israel!». Даты отдельных выпусков (текст 1855, с напевами 1856) приводятся по описаниям. Позднее по OCR прочитан общий титул, по которому эти даты установить нельзя. См. CLM-PHOS-VE-HN-DATES.
 
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-HN-SCAN, SRC-PHOS-VE-HYMNAL-NOTED-P2, SRC-PHOS-VE-HYMNS-AND-CAROLS, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE · **Level:** series
 **Notes:** Скан: `bub_gb_2E3Dya5ON5oC`, с. 129–131; шапка «65 (or 30) Veni, veni Emmanuel», подзаголовок «Advent. From a French Missal in the National Library, Lisbon».
 **Notes:** Пять строф и их порядок: Emmanuel, Jesse's Rod, Orient, David's Key, Lord of Might; после каждой — припев полностью.
 **Notes:** Ревизия против 1851 г. подтверждена страницей: «loose» → «ransom», «Is born» → «Shall be born».
-**Notes:** В части II напечатаны два разных обработки антифонов: гимн № 65 (этот) и «The Greater Antiphons» — дословный перевод Бересфорда Хоупа с восьмым антифоном.
+**Notes:** В части II напечатаны две разные обработки антифонов: гимн № 65 (этот) и «The Greater Antiphons» — дословный перевод Бересфорда Хоупа с восьмым антифоном.
 **Limits:** Титульные листы 1855 и 1856 гг. не читались: раздельность дат держится на Феннере и каталогах, а не на странице.
 **Limits:** Читался OCR-слой; нотация не сверялась.
 **HOLDs:** LOCATOR_HOLD, ARCHIVE_HOLD
@@ -2633,7 +2633,7 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 **Review state:** SUPPORTED_WITH_SCOPE_LIMITS · **Sources:** SRC-PHOS-VE-COFFIN-1916-SCAN, SRC-PHOS-VE-HYMNOLOGY-ARCHIVE · **Level:** series
 **Notes:** Скан `kinghymns00coff`, гимн 37: три строфы, припев «Rejoice! Rejoice! Emmanuel / Shall come to Thee, O Israel!».
-**Notes:** Феннер говорит про «only has four stanzas» — это, судя по набору, другая редакция (1923 г., где Коффин переписал текст); первопечатный 1916 г. даёт три.
+**Notes:** В № 37 по OCR три строфы. Связь сообщения Феннера о четырёх строфах с изданием 1923 года остаётся гипотезой. Титул и очередность тиражей не проверены.
 **Notes:** Напев в этом гимннике подписан «Ancient Plain Song, 13th Century» — документированный пример той самой ошибки: сама книга 1916 г. называет мелодию XIII века.
 **Notes:** Строфы 2–3 по смыслу соответствуют русским строфам 2–3, но соответствие смысловое, а не переводное.
 **Limits:** Читался OCR-слой; издание 1923 г. не открывалось, поэтому вопрос «3 или 4» решён только для 1916 г.
@@ -3527,16 +3527,17 @@ Both were `projectLevel` facts while the text had no work. DUTCH-005 now links t
 
 ## PHOS-009: «Hymnal Noted» — текст прочитан, даты нет (2026-12-28)
 
-### CLM-PHOS-VE-HN-DATES — «Hymnal Noted»: текст прочитан, даты частей — нет; титул противоречит себе
+### CLM-PHOS-VE-HN-DATES — Hymnal Noted. Что можно датировать по названию издательства
 
-**Claim:** Текст гимна в *Hymnal Noted* прочитан полностью (с. 131, № 65, он же № 30): пять строф и припев «Rejoice! Rejoice! Emmanuel / Shall be born for thee, O Israel!», подзаголовок «Advent. From a French Missal in the National Library, Lisbon». Даты частей этим экземпляром **не устанавливаются**: титульный лист читается «HYMNAL NOTED, PARTS I. & II., … NOVELLO, EWER AND CO., … 1851», но фирменное имя «Novello, Ewer and Co.» появилось позже 1851 г., то есть титул — позднейший cancellans, сохранивший (или подменивший) старую дату. Поэтому раздельные «слова 1855 / напевы 1856» остаются каталожными и в работе не подтверждены.
+**Claim:** По OCR на с. 131 общего тома Parts I & II прочитаны пять строф гимна № 65 (30) и подзаголовок о лиссабонском источнике. В OCR титула и карточке одного и того же тома рядом с названием Novello, Ewer and Co. стоит 1851 год. В The Musical Times от 1 августа 1867 года, с. 116, Novello объявляет о покупке Ewer и совместном названии. Такое расхождение требует проверки изображения титула. Оно не доказывает, что в экземпляре заменили лист. Даты отдельных выпусков части II (текст 1855, с напевами 1856) остаются по вторичным описаниям.
 
-**Review state:** REPORTED_NOT_INDEPENDENTLY_VERIFIED · **Sources:** SRC-PHOS-VE-HN-SCAN, SRC-PHOS-VE-HYMNAL-NOTED-P2, SRC-PHOS-VE-NEALE-1851 · **Level:** series
+**Review state:** REPORTED_NOT_INDEPENDENTLY_VERIFIED · **Sources:** SRC-PHOS-VE-HN-SCAN, SRC-PHOS-VE-HYMNAL-NOTED-P2, SRC-PHOS-VE-NEALE-1851, SRC-PHOS-VE-NOVELLO-EWER-1867 · **Level:** series
 **Notes:** Проверено 2026-12-28 по OCR-слою интернет-архива (bub_gb_2E3Dya5ON5oC): титульный лист и с. 131 прочитаны отдельно.
-**Notes:** Практический вывод: припев «Shall be born» в английской традиции стоит раньше 1861 г. и, судя по тексту, идёт за Даниэлем 1844 (nascetur), а не за Неэлом 1851 (Is born). Значит уже внутри англиканской рецепции 1850-х годов произошла смена времени.
+**Notes:** Сопоставление с переводом Неэла 1851 года показывает разницу во времени глагола. По этому общему тому нельзя установить, когда изменили припев и с какого издания его перепечатали.
 **Notes:** Слов «God's own Israel» в прочитанных строках нет: припев — «for thee, O Israel».
+**Limits:** Каталожная запись и OCR описывают один том. Изображение общего титула и титулы отдельных выпусков части II не сверены.
 **Evidence gap:** Нет экземпляра *Hymnal Noted* Part II с собственным титульным листом 1855 (и издания с напевами 1856).
-**Next check:** Найти в каталогах библиотек (Bodleian, BL, Cambridge) описание Part II с датой и, если есть, оцифрованный титул; проверить дату основания фирменного имени «Novello, Ewer and Co.» по справочнику.
+**Next check:** Сопоставить изображение общего титула и выходные данные именно этого экземпляра с титулами отдельных выпусков части II в Bodleian, BL или Cambridge. Для гипотезы о замене листа нужны признаки вмешательства в конкретном экземпляре.
 **Limits:** Титул противоречив; изображения страниц не сверялись, читался OCR. Раздельные даты частей требуют экземпляра с собственным титулом части II.
 **HOLDs:** ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
 

@@ -10,11 +10,11 @@ from unittest.mock import patch
 
 if __package__:
     from . import render_hold_ledger as ledger
-    from .audit_registry_consistency import grouped_claim_sources
+    from .audit_registry_consistency import grouped_claim_sources, group_sources_by_url, missing_mirror_ids
     from .validate_project_registry import check_source_aliases
 else:
     import render_hold_ledger as ledger
-    from audit_registry_consistency import grouped_claim_sources
+    from audit_registry_consistency import grouped_claim_sources, group_sources_by_url, missing_mirror_ids
     from validate_project_registry import check_source_aliases
 
 
@@ -31,6 +31,25 @@ class AliasTests(unittest.TestCase):
         errors = []
         result = check_source_aliases({"aliases": list(pairs)}, self.sources, errors)
         return result, " ".join(errors)
+
+    def test_url_groups_preserve_identifiers(self):
+        rows = self.sources + [
+            {"id": "D", "url": " https://example.org/A "},
+            {"id": "E", "url": "https://example.org/A/"},
+            {"id": "F", "url": "https://example.org/A?id=XY"},
+            {"id": "G", "url": "https://example.org/A?id=xy"},
+            {"id": "H", "url": None},
+            {"id": "I", "url": " "},
+        ]
+        self.assertEqual(list(group_sources_by_url(rows).values()),
+                         [["A", "B", "D"], ["C"], ["E"], ["F"], ["G"]])
+
+    def test_mirror_prefix_is_not_a_reference(self):
+        for prefix in ("SRC", "CLM"):
+            short = prefix + "-PHOS-VE-COFFIN-1916"
+            long = short + "-SCAN"
+            self.assertEqual(missing_mirror_ids([short, long], f"## {long}"), [short])
+            self.assertEqual(missing_mirror_ids([short, long], f"`{short}`, {long}."), [])
 
     def test_exact_difference(self):
         self.assertEqual(self.check(self.pair), ({"A": "B"}, ""))

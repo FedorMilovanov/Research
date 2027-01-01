@@ -2036,15 +2036,15 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 ## SRC-PHOS-VE-HYMNAL-NOTED-P2 — The Hymnal Noted, Part II (слова 1855; издание с напевами 1856; London: J. A. Novello)
 
 - URL: https://archive.org/details/bub_gb_2E3Dya5ON5oC
-- Source role/type: Печатный первоисточник; экземпляр части II не открыт
+- Source role/type: Каталожная ссылка на с. 131 общего тома Parts I & II. Отдельный выпуск части II не проверен.
 - Evidence class: A1
 - Access state: CATALOG_ONLY
 - Locator state: COARSE_LOCATOR_ONLY
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: ARCHIVE_HOLD, LOCATOR_HOLD, RIGHTS_HOLD
-- Supports: Раздельные даты части II: текст 1855, издание с напевами 1856; Гимн № 65 (в совмещённом издании № 30), с. 131; подпись к напеву «From a French Missal in the National Library, Lisbon»; Помета Неэла: «Corrected from the first Edition for the Hymnal Noted; and thence copied, with alterations, in the Hymns Ancient and Modern, and elsewhere»; Ревизованный текст: «And ransom captive Israel», «Shall be born for thee»
-- Limits / caveats: Сам экземпляр не открыт; вторичные описания дают три разных года (1851, 1854, 1855–56), поэтому единая дата недопустима по состоянию источников, а не только по факту двух частей.
+- Supports: В карточке Internet Archive указаны Parts I & II, 1851, Novello, Ewer and Company, Google ID 2E3Dya5ON5oC и ark:/13960/t92834z5d.
+- Limits / caveats: Ссылка ведёт к тому же экземпляру, что SRC-PHOS-VE-HN-SCAN. Даты 1855 и 1856 взяты из описаний отдельных выпусков. Указанные ранее текст, подзаголовок и помету Неэла нельзя подтверждать карточкой каталога. Для пометы нужен отдельный локатор.
 
 ## SRC-PHOS-VE-AM1861 — Hymns Ancient and Modern (London: J. Alfred Novello, 1861), раздел Advent, гимн 36
 
@@ -2070,7 +2070,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Publication state: REFERENCE
 - HOLDs: ARCHIVE_HOLD, RIGHTS_HOLD
 - Supports: Гимн № 37; Коффину принадлежат две строфы: «O come, Thou Wisdom from on high» и «O come, Desire of nations»; Подпись источника: «Based on Ancient-Latin Antiphons: v. 1 translated by John M. Neale, 1851 … vv. 2 and 3 translated by Henry S. Coffin, 1916»; Следствие: Коффин — автор английских Sapientia и Rex gentium, а не перевода гимна
-- Limits / caveats: Число строф расходится: воспроизведение даёт три (Неэл + две Коффина), Феннер пишет «only has four stanzas». Год и адрес точны, счёт строф — теперь закрыт сканом (см. SRC-PHOS-VE-COFFIN-1916-SCAN): в 1916 г. три строфы.
+- Limits / caveats: Одна ссылка с SRC-PHOS-VE-COFFIN-1916-SCAN. По прежнему чтению OCR в № 37 три строфы. Помета revised взята из описания и требует проверки титула. Отдельный экземпляр по этой ссылке не установлен.
 
 ## SRC-PHOS-VE-COFFIN-1916-SCAN — Henry Sloane Coffin, Ambrose White Vernon (eds.), Hymns of the Kingdom of God (New York: A. S. Barnes, 1916), скан Internet Archive `kinghymns00coff`, гимн 37
 
@@ -2084,7 +2084,7 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 - Publication state: REFERENCE
 - HOLDs: RIGHTS_HOLD
 - Supports: Гимн 37 «VENI EMMANUEL, Six 8s, in Unison»: три строфы — Emmanuel (Неэл), Sapientia и Rex gentium (Коффин); Подпись: «Based on Ancient-Latin Antiphons: v. 1 tr. John M. Neale, 1851, vv. 2 and 3 tr. Henry S. Coffin, 1916»; Надпев подписан «Ancient Plain Song, 13th Century» — сам гимнник тиражирует датировку, которую досье снимает; Выходные данные: New York: A. S. Barnes, 1916 (Princeton Theological Seminary Library)
-- Limits / caveats: Читался OCR-слой одной страницы; нотация не сверялась. Экземпляр — первопечатный 1916 г.; издание 1923 г., о котором пишет Феннер, не открывалось, поэтому его «four stanzas» относятся к другому набору, а не к этому. Слово «revised» в метаданных скана не встречается, титульный лист не читался: «revised» остаётся из библиографических описаний.
+- Limits / caveats: По OCR одной страницы в № 37 три строфы. Изображение титула и нотация не сверены. Не установлены помета revised, первенство тиража и причина расхождения с описанием Феннера. Издание 1923 года не открывалось.
 
 ## SRC-PHOS-VE-WESTMINSTER-1939-BIB — The Westminster Hymnal (London: Burns & Oates, 1939), «New, revised ed.» — библиографические записи Open Library OL17200206M (с предисловием Дэвида Мэтью) и OL14967099M (music ed., ISBN 0223302945, OCLC 233140422)
 
@@ -2425,15 +2425,28 @@ The Greek lane is registered in the same file as the Dutch one because it is the
 
 - URL: https://archive.org/details/bub_gb_2E3Dya5ON5oC
 - Secondary URL: https://archive.org/download/bub_gb_2E3Dya5ON5oC/bub_gb_2E3Dya5ON5oC_djvu.txt
-- Source role/type: Печатное издание с напевами; текстовый слой OCR прочитан на одной странице (с. 131)
+- Source role/type: Печатное издание. Ранее по OCR прочитаны с. 131 и общий титул. 01.01.2027 сверены реквизиты карточки Internet Archive.
 - Evidence class: A1
 - Access state: PARTIAL_OBJECT
 - Locator state: EXACT_LOCATOR_VERIFIED
 - Rights state: RIGHTS_UNKNOWN
 - Publication state: REFERENCE
 - HOLDs: RIGHTS_HOLD, LOCATOR_HOLD
-- Supports: Гимн «65 (or 30) Veni, veni Emmanuel», с. 131: подзаголовок «Advent. From a French Missal in the National Library, Lisbon»; Английский текст — ревизия Неэла: «Draw nigh, draw nigh, Emmanuel, And ransom captive Israel…» и припев «Rejoice! Rejoice! Emmanuel / Shall be born for thee, O Israel!» — то есть «ransom» и «shall be born» стоят уже здесь; Пять строф: Emmanuel, Jesse's Rod, Orient, David's Key, Lord of Might; стих Писания в шапке — Matt. i. 23; Двойная нумерация гимнов («N (or M)») — совмещённое издание частей I и II
-- Limits / caveats: Читался OCR-слой одной страницы и соседних: нотация переведена в мусор, диакритика сбита. Год титульного листа в этом скане не читался (каталог IA датирует экземпляр 1851 г.), поэтому раздельные даты «слова 1855 / напевы 1856» этой страницей не подтверждаются — только сам гимн и подпись.
+- Supports: Гимн «65 (or 30) Veni, veni Emmanuel», с. 131: подзаголовок «Advent. From a French Missal in the National Library, Lisbon»; эпиграф Matt. i., 23; Пять строф: «Draw nigh, draw nigh, Emmanuel, And ransom captive Israel…», Jesse's Rod, Orient, David's Key, Lord of Might; Припев во всех строфах: «Rejoice! Rejoice! Emmanuel / Shall be born for thee, O Israel!» — будущее время, то есть английский текст идёт за «nascetur» Даниэля, а не за «est natus»; В прежнем чтении OCR общего титула сочетаются «Parts I. & II.», «Novello, Ewer and Co.» и 1851. В карточке Internet Archive указаны те же части, издатель и год.
+- Limits / caveats: Изображение титула и нотация не сверены. OCR и каталог одного скана не дают независимых подтверждений. Даты отдельных выпусков и физическая замена титульного листа не установлены. Историю названия фирмы см. в SRC-PHOS-VE-NOVELLO-EWER-1867.
+
+## SRC-PHOS-VE-NOVELLO-EWER-1867 — Novello and Co. Объявление «Novello, Ewer and Co.», The Musical Times, 1 августа 1867, с. 116, правая колонка
+
+- URL: https://upload.wikimedia.org/wikipedia/commons/2/2c/Front_Matter_%28IA_jstor-3354823%29.pdf#page=4
+- Source role/type: Объявление фирмы. На изображении с. 116 (PDF, л. 4) прочитан весь блок между рекламой Hymns Ancient and Modern и The Universal Circulating Musical Library.
+- Evidence class: A1
+- Access state: PARTIAL_OBJECT
+- Locator state: EXACT_LOCATOR_VERIFIED
+- Rights state: RIGHTS_UNKNOWN
+- Publication state: REFERENCE
+- HOLDs: RIGHTS_HOLD
+- Supports: В первом абзаце Novello and Co. сообщает о покупке предприятия Ewer and Co.; В конце объявления после перечня адресов указано совместное название Novello, Ewer and Co. Оно засвидетельствовано к 1 августа 1867 года.
+- Limits / caveats: Объявление не устанавливает точный день сделки и первого употребления названия. Оно не датирует выпуск Hymnal Noted и не свидетельствует о замене листа. Для воспроизведения изображения отдельно проверить условия цифровой копии.
 
 ## OTM-001: Псалмовая основа рождественских гимнов и термины Псалтири
 

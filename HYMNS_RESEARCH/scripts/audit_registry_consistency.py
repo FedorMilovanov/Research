@@ -74,6 +74,22 @@ def load_foreign():
 HISTORICAL_RE = re.compile(r"\b(?:19|20)\d\d\b|\b[0-9a-f]{7,40}\b|на тот момент")
 
 
+def group_sources_by_url(sources):
+    """Match the alias validator. Archive IDs, paths and query strings can be case-sensitive."""
+    by_url = {}
+    for source in sources:
+        url = source.get("url")
+        if isinstance(url, str) and url.strip():
+            by_url.setdefault(url.strip(), []).append(source["id"])
+    return by_url
+
+
+def missing_mirror_ids(ids, markdown):
+    """A reference to a longer ID such as X-SCAN does not establish a reference to X."""
+    mentioned = set(ID_RE.findall(markdown))
+    return [sid for sid in ids if sid not in mentioned]
+
+
 def grouped_claim_sources(claims, aliases):
     """Report multiple references to the same registered object within one claim."""
     for claim in claims:
@@ -110,12 +126,7 @@ def main():
     # 2b. псевдонимы источников и группы «одна страница — несколько ID»
     aliases_doc = load_json("data/source-aliases-v1.json", problems)
     aliases = check_source_aliases(aliases_doc, sources, problems)
-    by_url = {}
-    for s in sources:
-        url = s.get("url")
-        u = url.strip().rstrip("/").lower() if isinstance(url, str) else ""
-        if u:
-            by_url.setdefault(u, []).append(s["id"])
+    by_url = group_sources_by_url(sources)
     for u, ids in sorted(by_url.items()):
         if len(ids) < 2:
             continue
@@ -123,7 +134,7 @@ def main():
         if explained == len(ids) - 1:
             continue
         notes.append(
-            f"общий адрес, записей {len(ids)}: {u[:70]} — {', '.join(ids[:4])}"
+            f"общий адрес, записей {len(ids)}: {u} — {', '.join(ids[:4])}"
             + (" …" if len(ids) > 4 else "")
             + (" (часть объяснена псевдонимами)" if explained else "")
         )
@@ -131,8 +142,8 @@ def main():
     # 3. mirrors
     src_md = SRC_MD.read_text(encoding="utf-8") if SRC_MD.exists() else ""
     clm_md = CLM_MD.read_text(encoding="utf-8") if CLM_MD.exists() else ""
-    missing_src_md = [i for i in src_ids if i not in src_md]
-    missing_clm_md = [i for i in clm_ids if i not in clm_md]
+    missing_src_md = missing_mirror_ids(src_ids, src_md)
+    missing_clm_md = missing_mirror_ids(clm_ids, clm_md)
     if missing_src_md:
         problems.append(f"нет в {SRC_MD.name}: {len(missing_src_md)} — "
                         f"например {missing_src_md[:5]}")

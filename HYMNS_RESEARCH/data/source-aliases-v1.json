@@ -142,6 +142,24 @@
    "why": "Thesaurus hymnologicus, II, NYPL, 1844. Один экземпляр в Internet Archive (thesaurushymnol02danigoog) и Google Books (5CcPAAAAIAAJ). Статья III на с. 336 представляет часть того же скана. Одна ссылка на том и другая на статью в нём не дают двух подтверждений.",
    "holds_carried": [],
    "branch": "arena/b28ef950-research (сверка #705 на 6312cab0, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-PHOS-VE-HYMNAL-NOTED-P2",
+   "canonical": "SRC-PHOS-VE-HN-SCAN",
+   "why": "Обе записи ведут к одному тому Parts I & II, Internet Archive bub_gb_2E3Dya5ON5oC (ark:/13960/t92834z5d, Google ID 2E3Dya5ON5oC), с. 131, № 65 (30). Каталожная ссылка на часть II не даёт отдельного экземпляра. Даты раздельных выпусков требуют самостоятельной проверки.",
+   "holds_carried": [
+    "ARCHIVE_HOLD"
+   ],
+   "branch": "arena/b28ef950-research (сверка #705 на df27222f, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-PHOS-VE-COFFIN-1916",
+   "canonical": "SRC-PHOS-VE-COFFIN-1916-SCAN",
+   "why": "Обе ссылки указывают на один цифровой объект Internet Archive kinghymns00coff. В записях совпадают редакторы Coffin и Vernon, заглавие, New York, A. S. Barnes, 1916 и № 37. Основание сверки — реквизиты реестра и прежнее чтение OCR, без нового доступа к экземпляру. Помета revised и принадлежность к первому тиражу не подтверждены. К изданию 1923 года связь не относится.",
+   "holds_carried": [
+    "ARCHIVE_HOLD"
+   ],
+   "branch": "arena/b28ef950-research (сверка #705 на df27222f, 01.01.2027)"
   }
  ],
  "_policy": "Псевдоним объявляется только тогда, когда совпадение установлено по URL и предмету, а не по названию. Расхождение в holds — не повод не объявлять псевдоним, а повод перечислить holds_carried."
