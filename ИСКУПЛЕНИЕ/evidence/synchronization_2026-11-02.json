@@ -8691,7 +8691,7 @@
     },
     {
       "path": "ИСКУПЛЕНИЕ/synthesis/drafts/article08_particular_redemption_positive_case.md",
-      "sha256": "3c040f376d2aa13b25e5d73441e1e4f79caa9216e741e63356eebe3c8d11488f",
+      "sha256": "e162d7854515590d1ff798255d98dfb19a0513c2c0a1673d2c14a706b78a7dc6",
       "reviewedAt": "2026-11-07",
       "note": "Пост-базовый черновик статьи 08: новый файл после исторического контролируемого объёма 13 черновиков; цитаты и экзегеза не объявлены подтверждёнными этим включением",
       "publicationEligible": false,
@@ -8736,7 +8736,7 @@
     },
     {
       "path": "ИСКУПЛЕНИЕ/synthesis/drafts/article13_double_payment_unbelief_and_acquired_faith.md",
-      "sha256": "4e6955ef71d2c462a159254adab480ac0b61d731b4da32b2eab95f737029c571",
+      "sha256": "4c444bb4f65774aa6ed7970d9e756c3069378ce95ab99ba3e52c5b428ae2256d",
       "reviewedAt": "2026-11-07",
       "note": "Статья №13/18: усилен самостоятельный читательский разбор вечного декрета, исторического приобретения, оправдания и уверенности (P05 §§19–31; Фома, Турретин XVI.9, Гилл II.5, WCF XI.4, Крейг/Хелм отдельно). Исторический возражающий голос Гилла сохранён. W1-S0-03 печатные Дабни 1878 с. 520–523/648 и Девенант 1650 с. 1/32/69: только адресная сверка; дипломатическая колляция, современные полные книги и RIGHTS/EVIDENCE/PUBLICATION HOLD сохраняются. Никакой публикации",
       "publicationEligible": false,
@@ -8745,7 +8745,7 @@
     },
     {
       "path": "ИСКУПЛЕНИЕ/synthesis/drafts/article14_early_church_to_reformation_history.md",
-      "sha256": "409725d5ba79355f628651b81824b1469bf43177c2f9b27e6ed9c2893d8abcb5",
+      "sha256": "38819525ca57d4685df1f62111337acb0f27861bf83d4c9141ae5737e796dd3b",
       "reviewedAt": "2026-11-09",
       "note": "№14/18: самостоятельная историческая читательская редакция. Прямые целевые переводы Анзельма, Аквината, Лютера и существующий patristic-корпус; латинская/немецкая колляция, обобщающий исторический вердикт, RIGHTS/PUBLICATION_HOLD остаются. NOT PEER REVIEWED; publicationEligible=false.",
       "publicationEligible": false,
@@ -8754,7 +8754,7 @@
     },
     {
       "path": "ИСКУПЛЕНИЕ/synthesis/drafts/article18_living_atonement_holiness_church_mission_suffering.md",
-      "sha256": "0e42b2966374758e925eea7ef0c164707caffb0a13702db21da9107cb0b47c77",
+      "sha256": "6d399d94dc5507d1441f2150a0887c60481f325b43c776e45714c7c9644789e0",
       "reviewedAt": "2026-11-09",
       "note": "№18/18: самостоятельная читательская глава о святости, общине, проповеди, страдании и уверенности; семь F18-claims с NT07/NT08 и pastoral/03. Требуется независимая экзегетическая и пастырская редактура; RIGHTS/PUBLICATION_HOLD. NOT PEER REVIEWED; publicationEligible=false.",
       "publicationEligible": false,
@@ -8763,7 +8763,7 @@
     },
     {
       "path": "ИСКУПЛЕНИЕ/synthesis/drafts/article15_dort_westminster_saumur_english_hu.md",
-      "sha256": "547c7093421640867c88f57a11f5fab6eb1296105c426d22d7e140a057acb253",
+      "sha256": "df8dae5cf61c6be54ef7fe1bd5d0e1e42031ccd69ade8f190b7c9aa9ce113ca6",
       "reviewedAt": "2026-11-10",
       "note": "Статья №15/18: читательский исторический анализ Дорт II.3/5/8/Rejection, WCF/1689 VIII.5/8, английских делегатов и условного реформатского универсализма. Первичная сверка строго по архивным локаторам, не новый полный просмотр трактатов. HISTORICAL_SOURCE_HOLD/ATTRIBUTION_HOLD/RIGHTS_HOLD/PUBLICATION_HOLD. NOT PEER REVIEWED.",
       "publicationEligible": false,
@@ -8772,7 +8772,7 @@
     },
     {
       "path": "ИСКУПЛЕНИЕ/synthesis/drafts/article16_boundaries_calvinism_reformed_family.md",
-      "sha256": "ecae4873361123d70eb50149cc4495eafac8daba7374938413c068d52d984a64",
+      "sha256": "799ee7bd2eae997bcfe945ab50d145451139add73eba0141f628a1c692c46800",
       "reviewedAt": "2026-11-10",
       "note": "Статья №16/18: семь независимых осей границ кальвинизма, аргументы строгих, английских HU, Сомюра, multiple intentions, лютеран и арминиан; именованный диспенсациональный автор и полные современные монографии не прочитаны. CONFESSIONAL_REVIEW_HOLD/COMPARATIVE_EVIDENCE_HOLD/RIGHTS_HOLD/PUBLICATION_HOLD. NOT PEER REVIEWED.",
       "publicationEligible": false,
@@ -8781,7 +8781,7 @@
     },
     {
       "path": "ИСКУПЛЕНИЕ/synthesis/drafts/article01_what_is_atonement_biblical_language_and_work.md",
-      "sha256": "71102fbc95d57b09bcbe9e914c87235f849dc3e431bbad7523627124483e6094",
+      "sha256": "6876085fcf0e08f2fbea467d443b9f0159da2f95331664ed9511986629af7426",
       "reviewedAt": "2026-11-10",
       "note": "Reader-W1: самостоятельная читательская редакция №1 на основе исторического 01. Двенадцать F01-тезисов с первичными библейскими локаторами без новой полной критической колляции. EVIDENCE_HOLD, GOTTINGEN_APPARATUS_HOLD, RIGHTS_HOLD, PUBLICATION_HOLD. NOT PEER REVIEWED.",
       "publicationEligible": false,
@@ -8826,7 +8826,7 @@
     },
     {
       "path": "ИСКУПЛЕНИЕ/synthesis/drafts/article07_extent_questions_models_and_primary_texts.md",
-      "sha256": "8841cd02fe2f3df0e327d696532b5df69925fbc398fff4d093ccf28e45999a23",
+      "sha256": "99465b6bdd760a28f851258a317282f941d8e8a92bfc1838d60dd17b46d58b96",
       "reviewedAt": "2026-11-10",
       "note": "Reader-W4: independent narrative chapter 07 with twelve scoped F07 claims and strongest contrary readings; earlier historic drafts preserved. Not an independent full recollation, not publication rights or final extent verdict. EVIDENCE_HOLD / ATTRIBUTION_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD; NOT PEER REVIEWED.",
       "publicationEligible": false,
@@ -8835,7 +8835,7 @@
     },
     {
       "path": "ИСКУПЛЕНИЕ/synthesis/drafts/article17_free_offer_gospel_assurance_all_hearers.md",
-      "sha256": "3817e97fff9b4d7eb2e142966db35e919af10f69df81c34a89f7fab26e980138",
+      "sha256": "1770bb6a4d98058db4de14c4af9e93fda5c695dfb43dc25e1288ee3e9f675c3a",
       "reviewedAt": "2026-11-10",
       "note": "Reader-W4: independent narrative chapter 17 with twelve scoped F17 claims and strongest contrary readings; earlier historic drafts preserved. Not an independent full recollation, not publication rights or final extent verdict. EVIDENCE_HOLD / ATTRIBUTION_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD; NOT PEER REVIEWED.",
       "publicationEligible": false,
