@@ -9214,7 +9214,7 @@
   "modernComparison20270101": {
     "reviewedAt": "2027-01-01",
     "publicationEligible": false,
-    "scope": "Проверены указанные фрагменты веб-текстов. Без новых архивных копий, сверки печатного оригинала или заявления о просмотре лекций.",
+    "scope": "Адресная сверка авторских текстов, выборочных снимков PDF и транскрипций EEBO-TCP. Отдельно указано, где использованы ранее сверенные субтитры. Без допуска публикации, проверки звука и архивного воспроизведения новых PDF.",
     "sources": [
       {
         "id": "prok-article",
@@ -9309,8 +9309,8 @@
         "id": "shultz-sbts",
         "url": "https://repository.sbts.edu/bitstream/handle/10392/461/3356774.pdf?isAllowed=y&sequence=1",
         "edition": "Gary Lee Shultz Jr., SBTS, диссертация 2008, текстовый слой PDF",
-        "locator": "Печатные с. 95–96, 116–117, прим. 59, 154–156, прим. 195, 172–177 и 181",
-        "readScope": "Различие общих и особых целей. См. P31 §9.1. Факсимиле с. 155 не сверено. Не переносить на издание 2014.",
+        "locator": "Старый текстовый слой PDF. Печатные с. 95–96, 116–117, 154–156, 172–177 и 181",
+        "readScope": "Общие и особые цели. См. P31 §9.1. Снимки по новой выдаче SBTS вынесены в запись shultz-sbts-images. Локаторное ограничение сохраняется только вне сверенных мест. Не переносить на издание 2014.",
         "chapters": [
           9,
           16
@@ -9560,6 +9560,348 @@
           "RIGHTS_HOLD",
           "PUBLICATION_HOLD"
         ]
+      },
+      {
+        "id": "shultz-sbts-images",
+        "url": "https://repository.sbts.edu/server/api/core/bitstreams/33d465cd-3063-474b-8f7e-cb35291bd72d/content",
+        "edition": "Gary Lee Shultz Jr., SBTS, диссертация 2008, ProQuest 3356774, официальная выдача с обложкой",
+        "locator": "С. 116–117, 154–155, 206–212, 258–261. Листы PDF 130–131, 168–169, 220–226, 272–275",
+        "readScope": "Сверка 15 изображений. Прим. 59, 139, 195 и 106. На с. 259 слова Уэра заканчиваются перед прим. 105. Отсылка с. 155 проверена по гл. 5. P31 §9.2. Полный PDF не архивировался.",
+        "chapters": [
+          9,
+          12,
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "imageVerification": {
+          "method": "pdftoppm -png -f N -l N -singlefile -r 150. Динамическая обложка, хеш каждого PNG привязан к этой выдаче и растеризатору. Изображения не распространяются. Лист 169 совпал в двух выдачах.",
+          "pages": [
+            {
+              "printed": 116,
+              "pdf": 130,
+              "sha256Png": "2d98e1782b527c905382870d488d803172b3ebec8c7bd584a60ce38cf24f997a"
+            },
+            {
+              "printed": 117,
+              "pdf": 131,
+              "sha256Png": "e36808f3ee32eb5bd913d3eaf0433aefb7b6d9ae041f5e2689824ad22b9560ba"
+            },
+            {
+              "printed": 154,
+              "pdf": 168,
+              "sha256Png": "93c4c8c97332fdd1eac5254d9d7c6d78c91e51f0f11a71b9ab1aa81b1a15c5d0"
+            },
+            {
+              "printed": 155,
+              "pdf": 169,
+              "sha256Png": "051718e92ebfb8e15a14715c5c8213cda9f165c757b5cacaa985a1eb5e8a8525"
+            },
+            {
+              "printed": 206,
+              "pdf": 220,
+              "sha256Png": "a75a4b2a63f326620102b53cd696a917a0fecfc376b959d9d5fec5e36d483c53"
+            },
+            {
+              "printed": 207,
+              "pdf": 221,
+              "sha256Png": "8638ba7ab9446de094dd10c30f1765d97d7881d5140eb246b01ab2431eecd513"
+            },
+            {
+              "printed": 208,
+              "pdf": 222,
+              "sha256Png": "51b45ad0b25ac3ea72112bb9c8c4f9d88cbeee48a48280d3f49a46fee9b5e157"
+            },
+            {
+              "printed": 209,
+              "pdf": 223,
+              "sha256Png": "a81242068737130fdc4a4e6ea73f4c5b85065eb4e43e9a5aad48110d423bdf39"
+            },
+            {
+              "printed": 210,
+              "pdf": 224,
+              "sha256Png": "babc462ae4395cd58edfbab2e5f033aea2b51a90e350574db635f41dfacb6f74"
+            },
+            {
+              "printed": 211,
+              "pdf": 225,
+              "sha256Png": "908c1339ec5bf3260edb1f8e4d9f92b0e91df9dec4a58a6a5557f2af48a96928"
+            },
+            {
+              "printed": 212,
+              "pdf": 226,
+              "sha256Png": "5d6a06e9f5f5f43a4db30c89cb5aa0b88d9174ab2cd2d46100e5fa4860083cf2"
+            },
+            {
+              "printed": 258,
+              "pdf": 272,
+              "sha256Png": "0ab9001f37f4398588c492269a826e98c55df4f292d9988f02fc3a99fbd46a8b"
+            },
+            {
+              "printed": 259,
+              "pdf": 273,
+              "sha256Png": "8db6638da1e4fdffe3b4e32560d9abc90c19edbb4abc37c8074eb396fc464ecd"
+            },
+            {
+              "printed": 260,
+              "pdf": 274,
+              "sha256Png": "13316d519495dd23cc6b20521b62587b03966599a56775a02184b912311c19f8"
+            },
+            {
+              "printed": 261,
+              "pdf": 275,
+              "sha256Png": "10f85147abc6c8c25b9746b1aa9481abb2986eb3e17e45e11169d5304d8885a5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ware-five-purposes",
+        "url": "https://www.epm.org/static/uploads/downloads/Extent_of_the_Atonement_by_Bruce_Ware.pdf",
+        "edition": "Bruce A. Ware, Extent of the Atonement",
+        "locator": "II.C.2–3, с. 4–6, проверены изображения страниц",
+        "readScope": "Всеобщая уплата, пять целей, справедливость осуждения, космическая победа и необходимость веры. Конспект не тождествен устной лекции.",
+        "chapters": [
+          12,
+          13,
+          16,
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "alcorn-answer",
+        "url": "https://www.epm.org/resources/2016/Jul/20/what-your-position-covenantreformed-theology/",
+        "edition": "Randy Alcorn, What’s Your Position on Reformed Theology and Calvinism?",
+        "locator": "Основной ответ про Ин. 10:28 и ответ читателю после цитаты Оуэна",
+        "readScope": "Самоопределение, вес Ин. 10 против 1 Ин. 2:2 и 2 Пет. 2:1. Упомянутых им других авторов не классифицируем на основании его списка.",
+        "chapters": [
+          8
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "akin-evangelization",
+        "url": "https://www.danielakin.com/wp-content/uploads/2013/02/1-John-1.1-5-2.2Let-God-Be-True-and-Every-Man-a-Liar.-A-Mandate-for-Global-Evangelization-Manuscript-mjh1.pdf",
+        "edition": "Daniel Akin, Let God Be True and Every Man a Liar",
+        "locator": "Последний довод перед Conclusion, 1 Ин. 2:2 и Откр. 5:9",
+        "readScope": "Различены всеобщее основание и фактический состав искупленных. Только проповедь, без приписывания конфессионального ярлыка.",
+        "chapters": [
+          9
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "akin-god-is-love",
+        "url": "https://www.danielakin.com/wp-content/uploads/2013/09/1-John-4.7-12-God-is-Love-Manuscript-mjh.pdf",
+        "edition": "Daniel Akin, God Is Love, 1 John 4:7–12",
+        "locator": "Раздел о 4:10 от пояснения propitiation до цитаты Стотта",
+        "readScope": "Святость, любовь, замещение. Выводы об объёме из иной проповеди.",
+        "chapters": [
+          9
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "prok-father",
+        "url": "https://prokopenkobooks.ru/2023/05/05/отцовство-бога/",
+        "edition": "А. Прокопенко, Отцовство Бога",
+        "locator": "Благословения Отца, Мф. 5 и Деян. 14",
+        "readScope": "Общая благость. Сопоставление названия города с Деян. 14:8–18.",
+        "chapters": [
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "prok-holiness",
+        "url": "https://prokopenkobooks.ru/2023/07/26/святость-не-заразна/",
+        "edition": "А. Прокопенко, Святость не заразна",
+        "locator": "Абзац перед Евр. 10:14–17",
+        "readScope": "Вменение верующим. Объём заместительства здесь не определяется.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "prok-main",
+        "url": "https://prokopenkobooks.ru/2023/06/26/что-в-жизни-главное/",
+        "edition": "А. Прокопенко, Что в жизни главное?",
+        "locator": "Финальное обращение о кающемся человеке",
+        "readScope": "Обещание каждому приходящему. Само по себе не устанавливает тезис о личной уплате.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "prok-nt7-p17",
+        "url": "https://www.youtube.com/watch?v=bhSRAOZEhm8&t=657s",
+        "edition": "А. Прокопенко, Искупление в Новом Завете, часть 7, 02.04.2026",
+        "locator": "P17 §15.1, 10:57–12:40",
+        "readScope": "Пересказ по ранее проверенным субтитрам в P17. Новое аудиосвидетельство не заявляется. Иуда по имени не атрибутирован.",
+        "chapters": [
+          11
+        ],
+        "evidenceClass": "C",
+        "accessState": "METADATA_ONLY",
+        "locatorState": "LOCATOR_HOLD",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "2026_ORAL_RESPONSE_HOLD",
+          "LOCATOR_HOLD",
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "packer-intro",
+        "url": "https://www.monergism.com/thethreshold/articles/onsite/packer_intro.html",
+        "edition": "J. I. Packer, введение к The Death of Death, 1958, HTML",
+        "locator": "Заключительные рассуждения о призыве к вере, раздел после примечания 17",
+        "readScope": "Достаточность Христа и обещание Бога. Не отождествлять с записью конференции у Уэра.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "moore-1646-tcp",
+        "url": "https://github.com/textcreationpartnership/A89272/blob/master/A89272.xml",
+        "edition": "Thomas Moore, 1646, EEBO-TCP A89272, VID 113535",
+        "locator": "XX–XXII, с. 129–153. Особо строки 1861–1864 и 1999–2011",
+        "readScope": "Граница гл. XX, разные смыслы дать Сыну. Транскрипция, не фотокопия.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "transcriptionGitBlob": "3242ef104a057127bafaa622916c89ca7939e501"
+      },
+      {
+        "id": "owen-1650-tcp",
+        "url": "https://github.com/textcreationpartnership/A90278/blob/master/A90278.xml",
+        "edition": "John Owen, 1650, EEBO-TCP A90278, VID 117916",
+        "locator": "С. 32–35, 50–52, 92–96 и Errata, строки 4249–4264",
+        "readScope": "Ответ Бакстеру. Проверены границы реплик и поправка к с. 34. Только транскрипция.",
+        "chapters": [
+          13,
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "transcriptionGitBlob": "5f18e1e1a889636825f5c3cfb3583bf3597cf063"
       }
     ]
   }
