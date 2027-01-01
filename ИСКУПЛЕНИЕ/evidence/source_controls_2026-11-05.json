@@ -10852,7 +10852,251 @@
             ]
           }
         ]
+      },
+      {
+        "id": "moore-18-pairs",
+        "url": "https://github.com/textcreationpartnership/A89272/blob/master/A89272.xml#L1769-L1860",
+        "edition": "Thomas Moore, 1646, EEBO-TCP A89272",
+        "locator": "XX, Proof I–XVIII, дополнительно строки 918–919",
+        "readScope": "Сверка с цитатами у Оуэна. В VII стоит 17.9, 20. В XVIII различены дело для людей и действие в них. Проверить по изображениям с. 133–134 и 137.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "owen-18-pairs",
+        "url": "https://ccel.org/ccel/owen/deathofdeath/deathofdeath.i.x.vi.html",
+        "edition": "John Owen, CCEL",
+        "locator": "IV.VI, Proof 1–18",
+        "readScope": "Сопоставлены 18 цитат с главой Мура. Контроль по печати 1648 года ограничен отдельными страницами.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "owen-1648-proof7",
+        "url": "https://commons.wikimedia.org/w/index.php?page=309&title=File%3ASalus_electorum%2C_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf",
+        "edition": "John Owen, Salus Electorum, Sanguis Jesu, London 1648",
+        "locator": "IV, Proof 7, с. 283 и ответ на с. 284",
+        "readScope": "В цитате Ин. 17:19, 20. В ответе отдельно указано посвящение Себя в ст. 19. Новое сличение по двум JPEG раннего издания.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "imageVerification": {
+          "method": "Визуальная проверка двух JPEG из издания 1648 года. Отпечатки относятся только к этим изображениям.",
+          "pages": [
+            {
+              "printed": "283",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page309-960px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "efcaa4475bf1b27a428090b520dffa2781ff93d45f84a01770c99b4fbb714c71"
+            },
+            {
+              "printed": "284",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page310-960px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "49d2e14ccff574749b10f76d5fc2a27d03c896252262388d0ce989bb14462f5b"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sp-566",
+        "url": "https://www.spurgeon.org/sermons/general-and-yet-particular",
+        "edition": "C. H. Spurgeon, General and Yet Particular",
+        "locator": "№566, Ин. 17:2",
+        "readScope": "Различены власть Посредника и общее благое влияние жертвы. Сопоставлено с Прокопенко, с. 11, прим. 45. Промежуточный текст не сверен.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "sp-181",
+        "url": "https://www.spurgeon.org/sermons/particular-redemption",
+        "edition": "C. H. Spurgeon, Particular Redemption",
+        "locator": "№181, довод против повторного наказания",
+        "readScope": "Проверка по контрпримеру к расширительному чтению №566.",
+        "chapters": [
+          13,
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "hodge-extent",
+        "url": "https://ccel.org/ccel/hodge/theology2/theology2.iv.viii.i.html",
+        "edition": "Charles Hodge, Systematic Theology, II",
+        "locator": "VIII, §1, с. 546, далее §2",
+        "readScope": "Августинцы и Августин. Намерение даровать общие блага и особая цель. См. §17.3 реестра.",
+        "chapters": [
+          14,
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "aug-conf-v9",
+        "url": "https://www.newadvent.org/fathers/110105.htm",
+        "edition": "Augustine, Confessions, английский перевод",
+        "locator": "V.9.16",
+        "readScope": "Состояние до прощения. Проверены пределы аргумента, не латинская критическая редакция.",
+        "chapters": [
+          13,
+          14
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "berkhof-b5",
+        "url": "https://www.ccel.org/ccel/berkhof/systematictheology.v.iii.vi.html",
+        "edition": "Louis Berkhof, Systematic Theology",
+        "locator": "B.4–5",
+        "readScope": "Приглашение и общие плоды. Слова о некоторых авторах переданы в статье с оговоркой.",
+        "chapters": [
+          16,
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "sproul-design",
+        "url": "https://learn.ligonier.org/articles/tulip-and-reformed-theology-limited-atonement",
+        "edition": "R. C. Sproul, Ligonier",
+        "locator": "TULIP and Reformed Theology, Limited Atonement",
+        "readScope": "Авторское объяснение определённости. Не отождествлять с дословной формой прим. 91 у Прокопенко.",
+        "chapters": [
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "jn17-moor",
+        "url": "https://biblehub.com/sbl/john/17.htm",
+        "edition": "John 17, SBLGNT",
+        "locator": "9, 17–20",
+        "readScope": "Круг молитвы и цель посвящения Себя.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
       }
-    ]
+    ],
+    "prokopenkoCollation": {
+      "archivedSha256": "d7c7519ddbe845110c50793450dccf980f38783ef757c337c83ea1c71f99bea8",
+      "publicSha256": "9c42c595dfb080a6f46c768e3a16c7df08d2778cc75273f44d5331fc76d99cc8",
+      "method": "PyMuPDF 1.26.6 get_text().split() by PDF page, archive to public",
+      "pagePairs": 40,
+      "equalTextPairs": 36,
+      "differentTextPages": {
+        "17": "должно → должны",
+        "22": "добавлено тире",
+        "31": "опосредованно → опосредовано",
+        "38": "перестановка, инициалы Пипы и Клаубера"
+      },
+      "binaryEqual": false,
+      "publicationEligible": false
+    }
   }
 }
