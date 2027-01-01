@@ -3,7 +3,7 @@
   "scope": "research-only",
   "provenance": "User-supplied source ledger plus independent selective public verification on 2026-11-04; 2026-11-04 second collation: Oxford/GHDI/DDE/THULB/Trent/e-rara",
   "noAutoPublication": true,
-  "sourceCount": 241,
+  "sourceCount": 245,
   "sources": [
     {
       "id": "REF-C01",
@@ -37,8 +37,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://editions.mml.ox.ac.uk/editions/luther-95-theses/",
-      "verificationNote": "2026-11-04: Latin theses 21,27-28,36,43,45,49,62,71-72,76,82,86,89 and preamble checked in Oxford transcription; not collated against 1517 print",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "2027-01-01: Oxford, Latin theses 43–45, 65–68 and 71–72. Comparative adjectives in 44 distinguish moral improvement and relief from punishment. Compare the reversal of objects in 65–66. | 2026-11-04: Latin theses 21,27-28,36,43,45,49,62,71-72,76,82,86,89 and preamble checked in Oxford transcription; not collated against 1517 print",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P01-PRINT",
@@ -342,8 +342,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/an-anabaptist-confession-of-faith-the-schleitheim-articles-1527",
-      "verificationNote": "translation of 1527 articles; original German critical edition not collated",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "2027-01-01: The transition from article II to III ties the timing of admonition to breaking bread. The comparison with Matthew 5:23–24 at REF-P116 is editorial. GHDI prints Matthew 5 without a verse number. | translation of 1527 articles; original German critical edition not collated",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P11",
@@ -394,8 +394,11 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-4311",
-      "verificationNote": "GHDI translated Articles 5-7,10,14,15 inspected; WA 30/3:160-171 and translator Ellen Yutzy Glebe identified; signed manuscript not collated CHECKPOINT 2026-11-07: entire GHDI English presentation of all 15 Marburg Articles and all 10 signatories read; Articles 5-8,10-15 checked. Article 9's bracketed Matthew 28:15 verse pointer is editorially erroneous for Great Commission 'go baptize' (Matthew 28:19); do not repeat. Translation according to WA 30/3 pp160-171; does not elevate full historical 1529 German manuscript access; status PARTIAL_OBJECT remains. 2026-11-08 TARGETED: independently read the 15-article modern German online transcription at HAPuls https://www.hapuls.de/node/1473, declaring edition lineage: Heiko A. Oberman (ed.), Kirchen- und Theologiegeschichte in Quellen III (1994), pp.159-161; G. May (ed.) 1970 pp.67-70 and Stupperich translation. Article 9 explicitly cites Matt 28:19 (contra erroneous GHDI 28:15); article 14 approves infant baptism; article 15 documents unresolved corporeal-presence question. This is a separate modern editorial text REF-P85, NOT 1529 handwriting.",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "2027-01-01: GHDI 4311 German edition after WA 30/3 (1910), pp. 160–171. Article XV, two paragraphs. Spiritual eating and disagreement over corporeal presence in bread and wine have distinct grammatical objects. No autograph inspection. | GHDI translated Articles 5-7,10,14,15 inspected; WA 30/3:160-171 and translator Ellen Yutzy Glebe identified; signed manuscript not collated CHECKPOINT 2026-11-07: entire GHDI English presentation of all 15 Marburg Articles and all 10 signatories read; Articles 5-8,10-15 checked. Article 9's bracketed Matthew 28:15 verse pointer is editorially erroneous for Great Commission 'go baptize' (Matthew 28:19); do not repeat. Translation according to WA 30/3 pp160-171; does not elevate full historical 1529 German manuscript access; status PARTIAL_OBJECT remains. 2026-11-08 TARGETED: independently read the 15-article modern German online transcription at HAPuls https://www.hapuls.de/node/1473, declaring edition lineage: Heiko A. Oberman (ed.), Kirchen- und Theologiegeschichte in Quellen III (1994), pp.159-161; G. May (ed.) 1970 pp.67-70 and Stupperich translation. Article 9 explicitly cites Matt 28:19 (contra erroneous GHDI 28:15); article 14 approves infant baptism; article 15 documents unresolved corporeal-presence question. This is a separate modern editorial text REF-P85, NOT 1529 handwriting.",
+      "checkedAt": "2027-01-01",
+      "readingUrls": {
+        "de": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4311"
+      }
     },
     {
       "id": "REF-P13-ARCHIVE",
@@ -630,8 +633,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://pages.uoregon.edu/sshoemak/323/texts/Calvin%20-%20Ecclesiastical%20Ordinances.htm",
-      "verificationNote": "Historical text via modern English translation University of Oregon. Text opened with section locators four orders, pastors' selection, school (notes pre-existing separate girls' school), elders elected partly by government, deacons/hospital, four annual communion seasons. Square-bracketed additions described as Genevan council amendments by translator. Exact French manuscript and edition provenance of English compilation NOT collated.",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "2027-01-01: Oregon translation, fourth order (deacons) and hospital section. The prescriptions distinguish hospital patients from other city poor and name both physician and surgeon. No household payments verified. | Historical text via modern English translation University of Oregon. Text opened with section locators four orders, pastors' selection, school (notes pre-existing separate girls' school), elders elected partly by government, deacons/hospital, four annual communion seasons. Square-bracketed additions described as Genevan council amendments by translator. Exact French manuscript and edition provenance of English compilation NOT collated.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P23",
@@ -755,8 +758,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://www.rps.ac.uk/search.php?action=print&filename=jamesvi_trans&id=9539&type=trans",
-      "verificationNote": "RPS English historical translation text read chapters 3,8,9,12,14-17,19-20; RPS editor identifies source Lekpreuik 1568 ff5v–10v; original Scottish manuscript of 1560 is missing and no print image collated. WAVE377 2026-11-07: RPS edition directly inspected for all chapter headings. After 'Faith in the Holy Ghost, chapter 12', jumps to 'The cause of good works, chapter 14', and ends 'The gifts freely given to the kirk, chapter 26'. This is a skipped numeral 13, not a 26th independently numbered chapter; 25 distinct headings. Compare conventional modern 1–25 scheme. Original 1568 impression NOT collated, origin of numeral skip unknown. AUDIT WAVE380 2026-11-08: RPS directly visible editorial footnote 12 'Sic.' at 'The cause of good works, chapter 14' documents acknowledged anomalous numbering. This does not prove which historical 1568 printed sheet/edition introduced the skipped number; original Lekpreuik 1568 remains uncollated.",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "2027-01-01: RPS A1567/12/3 English edition, headings 12 and 14, heading 19 on the marks of the kirk. The Cain example and local congregations are part of the argument. Numbered headings and note markers are distinct. | RPS English historical translation text read chapters 3,8,9,12,14-17,19-20; RPS editor identifies source Lekpreuik 1568 ff5v–10v; original Scottish manuscript of 1560 is missing and no print image collated. WAVE377 2026-11-07: RPS edition directly inspected for all chapter headings. After 'Faith in the Holy Ghost, chapter 12', jumps to 'The cause of good works, chapter 14', and ends 'The gifts freely given to the kirk, chapter 26'. This is a skipped numeral 13, not a 26th independently numbered chapter; 25 distinct headings. Compare conventional modern 1–25 scheme. Original 1568 impression NOT collated, origin of numeral skip unknown. AUDIT WAVE380 2026-11-08: RPS directly visible editorial footnote 12 'Sic.' at 'The cause of good works, chapter 14' documents acknowledged anomalous numbering. This does not prove which historical 1568 printed sheet/edition introduced the skipped number; original Lekpreuik 1568 remains uncollated.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P25-1581",
@@ -1049,8 +1052,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://tueditions.ulb.tu-darmstadt.de/v/pa000008-0108",
-      "verificationNote": "Actual 1521 printed legal text in TU Darmstadt diplomatic digital edition with Blatt + line locators A1r 1-12 (includes Gesetz der Druckerey); B4r/B4v approximately lines 394-473 ban on sheltering, arrest, supporters/property, sale/printing/reading/storage of books and destruction; modern text editorial apparatus NOT manuscript original or image scan visually collated. Bibliographic attribution [Worms Hans von Erfurt] and BSB copy Res/4 H. ref. 287; original German Vatican parchment lost according to editorial intro, do not confuse with extant printed edition. EuReD scholarly online edition declared CC BY 4.0; this license pertains to edition text with attribution and does not remove PUBLICATION_HOLD or photo-source collation restrictions.",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "2027-01-01: DDE VD16 D 924 lines 435–455. Prohibitions on reading, keeping and copying in 443–445 and the image of food mixed with poison in 448–455. Text of mandate, not proof of enforcement. | Actual 1521 printed legal text in TU Darmstadt diplomatic digital edition with Blatt + line locators A1r 1-12 (includes Gesetz der Druckerey); B4r/B4v approximately lines 394-473 ban on sheltering, arrest, supporters/property, sale/printing/reading/storage of books and destruction; modern text editorial apparatus NOT manuscript original or image scan visually collated. Bibliographic attribution [Worms Hans von Erfurt] and BSB copy Res/4 H. ref. 287; original German Vatican parchment lost according to editorial intro, do not confuse with extant printed edition. EuReD scholarly online edition declared CC BY 4.0; this license pertains to edition text with attribution and does not remove PUBLICATION_HOLD or photo-source collation restrictions.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P41",
@@ -1821,8 +1824,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/definition-and-demarcation-conrad-grebel-and-others-to-thomas-muentzer-september-5-1524",
-      "checkedAt": "2026-11-07",
-      "verificationNote": "GHDI historical participant letter (translated text) directly checked in English webpage: church community and rule (sections near Matt 18); rejection of defense by worldly sword; adult baptism tied to faith; objection to infant baptism. Original German printed QGTS I pp13-19 NOT directly collated; exact English phrases are NOT verified literal sixteenth-century German quotations. Whether letter reached Muentzer is uncertain. Modern English translation carries separate rights; no extensive reproduction."
+      "checkedAt": "2027-01-01",
+      "verificationNote": "2027-01-01: For the German section on baptism see REF-P114. The separate English witness retains its existing holds. | GHDI historical participant letter (translated text) directly checked in English webpage: church community and rule (sections near Matt 18); rejection of defense by worldly sword; adult baptism tied to faith; objection to infant baptism. Original German printed QGTS I pp13-19 NOT directly collated; exact English phrases are NOT verified literal sixteenth-century German quotations. Whether letter reached Muentzer is uncertain. Modern English translation carries separate rights; no extensive reproduction."
     },
     {
       "id": "REF-P72",
@@ -1899,7 +1902,7 @@
     {
       "id": "REF-P76",
       "documentYear": 1525,
-      "title": "Sebastian Lotzer, Twelve Articles of the Swabian Peasants, Memmingen 1525, complete English historical translation GHDI from Guenther Franz 1963 original German edition",
+      "title": "Twelve Articles of the Swabian Peasants, Memmingen 1525, English translation by James Harvey Robinson in GHDI",
       "evidenceClass": "A1",
       "accessState": "PARTIAL_OBJECT",
       "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -1911,8 +1914,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/grievances-and-demands-the-twelve-articles-of-the-swabian-peasants-february-27-march-1-1525",
-      "checkedAt": "2026-11-07",
-      "verificationNote": "DIRECT full HTML read in the GHDI official historical-document presentation including preamble and articles 1-12, English translation James Harvey Robinson 1904-06 vol II pp94-99 on German edited text Guenther Franz (1963) pp174-179. GHDI dates drafts Feb27-Mar1 1525 and identifies Lotzer and preface collaborator Schappeler; city archive REF-S78 says 28 Feb-3 Mar, a harmless interval uncertainty not evidence of three distinct Twelve-Article documents. Article1 pastor election; 2 tithe distinctions; 3 rejects serfdom BUT explicitly says not absolutely free of authority; 4-5 hunting/fishing/woods; 6-8 labor/rents; 9-11 laws/common pasture/heriot; article12 scripture-based right of correction and further demands. Text is participant-created 1525 pamphlet, but direct historical German printing and edition-level variants have NOT been collated; English site is not a 1525 facsimile. No lengthy copyrighted reproduced translation and no automatic publication rights. FOLLOWUP 2026-11-07 wave374: original-language edited GHDI German publication directly read in relevant preamble and Art 1,2,3,12; confirms elected pastor, tithe, serfdom with obedience to legitimate authorities, Scripture-grounded article revision. This is a modern edited German transcription, NOT 1525 physical impression line collation; accessState remains PARTIAL_OBJECT and ARCHIVE_HOLD remains."
+      "checkedAt": "2027-01-01",
+      "verificationNote": "2027-01-01: Robinson, Readings in European History II (1904–06), pp. 94–99, art. III. Contrast the social generalization with the occupational image at REF-P115. The translation predates Franz 1963. | DIRECT full HTML read in the GHDI official historical-document presentation including preamble and articles 1-12, English translation James Harvey Robinson 1904-06 vol II pp94-99 (a different editorial witness from the later German text edited by Günther Franz in 1963, pp. 174–179). GHDI dates drafts Feb27-Mar1 1525 and identifies Lotzer and preface collaborator Schappeler; city archive REF-S78 says 28 Feb-3 Mar, a harmless interval uncertainty not evidence of three distinct Twelve-Article documents. Article1 pastor election; 2 tithe distinctions; 3 rejects serfdom BUT explicitly says not absolutely free of authority; 4-5 hunting/fishing/woods; 6-8 labor/rents; 9-11 laws/common pasture/heriot; article12 scripture-based right of correction and further demands. Text is participant-created 1525 pamphlet, but direct historical German printing and edition-level variants have NOT been collated; English site is not a 1525 facsimile. No lengthy copyrighted reproduced translation and no automatic publication rights. FOLLOWUP 2026-11-07 wave374: original-language edited GHDI German publication directly read in relevant preamble and Art 1,2,3,12; confirms elected pastor, tithe, serfdom with obedience to legitimate authorities, Scripture-grounded article revision. This is a modern edited German transcription, NOT 1525 physical impression line collation; accessState remains PARTIAL_OBJECT and ARCHIVE_HOLD remains."
     },
     {
       "id": "REF-P77",
@@ -2001,8 +2004,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/defending-womens-communal-life-dominican-nuns-at-strasbourg-1526",
-      "verificationNote": "2026-11-07 direct GHDI historical translation excerpt [2r] and framing read: Dominican nuns St Margaret Strasbourg under municipal pressure to hear Martin Bucer in 1520s refused conversion. Source is nuns' confessional account not an impartial city hearing record. Original German ms/print folios not directly viewed; no inference that every nun held identical views.",
-      "checkedAt": "2026-11-07"
+      "verificationNote": "2027-01-01: GHDI 4331 credits BNU Strasbourg MS.1.392, trans. Amy E. Leonard, rev. Thomas A. Brady Jr. Read the exchange on vows, hospitality and the prioress at [4v]–[5r]. These are the narrative’s representations of dialogue. The manuscript itself was not inspected. | 2026-11-07 direct GHDI historical translation excerpt [2r] and framing read: Dominican nuns St Margaret Strasbourg under municipal pressure to hear Martin Bucer in 1520s refused conversion. Source is nuns' confessional account not an impartial city hearing record. Original German ms/print folios not directly viewed; no inference that every nun held identical views.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P82",
@@ -2020,7 +2023,10 @@
       ],
       "url": "https://ebible.org/russyn/REV20.htm",
       "verificationNote": "2027-01-01: RUSSYN Rev 19:15 distinguishes the nations from the specific list of combatants at 19:19–21. In 20:3 deception is prevented, in 20:7–9 resumed. Identity of the battles is an interpretation. | 2026-11-08: specific Russian Synodal eBible RUSSYN chapters Revelation 19, 20, 21, 22 and 1 Corinthians 15 read directly; exact verse locators verified. Online distributor identifies translation as Public Domain, but the precise selected Russian print edition, biblical textual variants and final quote/publication rights are not comprehensively settled. This records modern translated biblical text, not direct inspection of the oldest Greek witnesses or a historical original autograph. Interpretative chronology Rev19->20 belongs to a marked reading, not a fact guaranteed by this source.",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "readingUrls": {
+        "rider": "https://ebible.org/russyn/REV19.htm"
+      }
     },
     {
       "id": "REF-P83",
@@ -2129,7 +2135,10 @@
       ],
       "url": "https://www.sbl-site.org/resources/digital-texts/sbl-greek-new-testament/",
       "verificationNote": "2027-01-01: 1 Cor 15:23–24 in the Faithlife SBLGNT text, ἔπειτα and εἶτα mark order without specifying elapsed time. Modern edited text only. | WAVE443 T-08 2026-11-11: DIRECTLY READ MODERN EDITED GREEK TEXT, NOT ANCIENT MANUSCRIPT: official Society of Biblical Literature catalog https://www.sbl-site.org/resources/digital-texts/sbl-greek-new-testament/ identifies Michael W Holmes ed SBL Greek New Testament (2010) and Faithlife/Logos cooperation; Greek text specifically Revelation 20:4–6 at https://www.biblegateway.com/passage/?search=Revelation+20%3A4-6&version=SBLGNT and 1 Corinthians 15:20–28 SBLGNT source at https://github.com/Faithlife/SBLGNT/blob/master/data/sblgnt/text/1Cor.txt . VERIFIED LEMMATA: Rev20:4 positive 'καὶ ἔζησαν καὶ ἐβασίλευσαν', Rev20:5 'οἱ λοιποὶ τῶν νεκρῶν οὐκ ἔζησαν'; verse4 also says 'τὰς ψυχὰς τῶν πεπελεκισμένων' [souls of beheaded]. 1Cor15:23 'ἔπειτα οἱ τοῦ Χριστοῦ ἐν τῇ παρουσίᾳ αὐτοῦ', v24 'εἶτα τὸ τέλος'. Grammatical sequencing does not itself quantify an interval or adjudicate Rev19-to-20 recapitulation or resurrection ontology. BibleGateway SBLGNT note apparatus gives microvariants about articles before χίλια at v4 and beginning of v5; these are PRESENTATION-LEVEL NOTES, not standalone inspection of NA28/UBS apparatus or Greek papyri, codices. No manuscript photographs, full textual-variant apparatus or editorial copying license independently verified; NO FULL_OBJECT status, no rights/publication clearance, no verdict on timeline from isolated words.",
-      "checkedAt": "2027-01-01"
+      "checkedAt": "2027-01-01",
+      "readingUrls": {
+        "order": "https://github.com/Faithlife/SBLGNT/blob/master/data/sblgnt/text/1Cor.txt#L379-L380"
+      }
     },
     {
       "id": "REF-P89",
@@ -4618,6 +4627,82 @@
       "url": "https://archive.org/details/werkekritischege11luthuoft",
       "verificationNote": "2026-12-22: S. XLIII — «Handschrift Bos. o. 17A … 116 Blätter in Oktav … von alter Hand beziffert 17–26; 28–51; 76–147», запись от 2 ноября 1522 г. указана на «Bl. 138b–139a» под заголовком «Anno 23 de np … Ptinent ista ad Euä: sup de coena»; S. XLIV — «Die jetzt mit 57–68 bezeichneten Blätter haben auch eine alte Zählung von 64–75» (это листы, перенесённые в 17a, в 1963 г. возвращены). Читано по машинному распознаванию; фрактура распознана неровно",
       "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "REF-P113",
+      "documentYear": 1508,
+      "title": "Johann Geiler von Kaysersberg, Die Emeis, 20 March 1508, German text in GHDI",
+      "evidenceClass": "A1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "holds": [
+        "ARCHIVE_HOLD",
+        "RIGHTS_HOLD",
+        "PUBLICATION_HOLD"
+      ],
+      "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4205",
+      "checkedAt": "2027-01-01",
+      "verificationNote": "GHDI 4205 after Ruth Kastner (ed.), Quellen zur Reformation 1517–1555, Darmstadt, 1994, pp. 31–36. Building the anthill and arguments III–V, especially the four spheres in IV. No identification of this programme with Luther. Edited text, not an early print inspection."
+    },
+    {
+      "id": "REF-P114",
+      "documentYear": 1524,
+      "title": "Konrad Grebel and fellow signers to Thomas Müntzer, 5 September 1524, German text in GHDI",
+      "evidenceClass": "A1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "holds": [
+        "ARCHIVE_HOLD",
+        "RIGHTS_HOLD",
+        "PUBLICATION_HOLD"
+      ],
+      "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4313",
+      "checkedAt": "2027-01-01",
+      "verificationNote": "GHDI 4313 after L. von Muralt and W. Schmid (eds.), Quellen zur Geschichte der Täufer in der Schweiz I, Zürich, 1952, pp. 13–19. Section on baptism and the preceding treatment of the sword. Binding and loosing, faith and the status of children. Companion translation REF-P71 is not an independent letter. No autograph inspection or proof of delivery."
+    },
+    {
+      "id": "REF-P115",
+      "documentYear": 1525,
+      "title": "Zwölf Artikel, Memmingen 1525, German text in GHDI",
+      "evidenceClass": "A1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "holds": [
+        "ARCHIVE_HOLD",
+        "RIGHTS_HOLD",
+        "PUBLICATION_HOLD"
+      ],
+      "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4323",
+      "checkedAt": "2027-01-01",
+      "verificationNote": "GHDI 4323 after Günther Franz (ed.), Quellen zur Geschichte des Bauernkrieges, Darmstadt, 1963, pp. 174–179. Articles III and XII. The shepherd and the highest are paired in III. Compare Robinson at REF-P76, a distinct earlier English edition. Neither presentation is a collation of individual 1525 impressions."
+    },
+    {
+      "id": "REF-P116",
+      "documentYear": 1876,
+      "title": "Russian Synodal Bible, eBible RUSSYN, 4 Kings 22–23 and Matthew 5",
+      "evidenceClass": "A1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "holds": [
+        "ARCHIVE_HOLD",
+        "RIGHTS_HOLD",
+        "PUBLICATION_HOLD"
+      ],
+      "url": "https://ebible.org/russyn/2KI22.htm",
+      "checkedAt": "2027-01-01",
+      "verificationNote": "Direct reading of RUSSYN 4 Kings 22:3–13 and 23:1–3, report on the silver, reading of the book before the king and then before the people. Matthew 5:23–24 on reconciliation compared with the reference to Matthew 5 in article II of REF-P10. Publication year identifies the Synodal translation, not a printed witness inspected here.",
+      "readingUrls": {
+        "josiah": "https://ebible.org/russyn/2KI23.htm",
+        "gift": "https://ebible.org/russyn/MAT05.htm"
+      }
     }
   ]
 }

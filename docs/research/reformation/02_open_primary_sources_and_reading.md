@@ -246,3 +246,14 @@
 | REF-P112 | 2021, **Wartburg-Stiftung**: «Lutherstube» и «Der Luthergang im ersten Obergeschoss der Vogtei» | [страница фонда](https://www.wartburg.de/objekt-des-monats-archiv/der-luthergang-im-ersten-obergeschoss-der-vogtei-der-wartburg) | DE; жильё Лютера — «eins von drei Gemächern im ersten Stockwerk der Vogtei», комната и спальная камера, доступ через Luthergang и лестницу; «башня» в описании не упоминается. Веб-копия в архив не сдавалась (`ARCHIVE_HOLD`); источник вторичный, XIX в. — название «Luthergang» |
 
 **Что это меняет.** Печать 1523 года перестаёт быть «недоступной»: она подтверждает пиво, свинью, Ирода и Пилата, тройное «noch nicht», уголь и мел, обрезание пальцев и отсутствие дьявола в зачине первой проповеди. Сверка с каталожными записями уточнила и адрес рукописи: том 1522/23 — Ms. Bos. o. 17A («1 (1522/23)»), а не «Tomus 4» и не `HisBest_cbu_00005354`; последний номер принадлежит тому 17d (1525/26). При этом визуальной колляции страниц не было, поэтому все чтения остаются `TEXT_CHECKED (OCR)` и `PUBLICATION_HOLD`. Буква печати установлена в пятом раунде по титулу — **E** (Steiner, Аугсбург): четыре признака титула отличают её от B/C/D/F, а WA 11 добавил к адресу рукописи печатное описание самого тома.
+
+## Откуда читаем немецкие тексты и библейские места · 01.01.2027
+
+| Источник | Электронная публикация | Где читать и с чем сопоставлять |
+| --- | --- | --- |
+| REF-P113 | [Гейлер, 20 марта 1508](https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4205) | Издание Рут Кастнер (1994), с. 31–36. Четвёртый довод. Сопоставьте дом горожанина и город совета. |
+| REF-P114 | [Гребель и другие, 5 сентября 1524](https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4313) | Цюрихское издание 1952 года, т. I, с. 13–19. Начало рассуждения о крещении. Перевод в REF-P71. |
+| REF-P115 | [Двенадцать статей, 1525](https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4323) | Издание Гюнтера Франца (1963), с. 174–179. Статьи III и XII. Перевод Робинсона в REF-P76 старше этой публикации. |
+| REF-P116 | [Синодальный перевод, 4 Цар. 22](https://ebible.org/russyn/2KI22.htm) | Сопоставьте 22:3–13 и [23:1–3](https://ebible.org/russyn/2KI23.htm). Отдельно [Мф. 5:23–24](https://ebible.org/russyn/MAT05.htm) к статье II в REF-P10. |
+
+Немецкое чтение [Марбургских статей, XV](https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4311) связано с REF-P13. В реестре поле readingUrls указывает дополнительные адреса того же издания или параллельной языковой версии. Сравнение переводов не увеличивает число независимых сообщений о событии.

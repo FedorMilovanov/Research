@@ -21,6 +21,10 @@ ROOT = HERE.parents[2]
 POLICY_PATH = ROOT / "data" / "repository-evidence-policy-v2.json"
 EXPECTED_ORIGINAL_GIT_BLOB = "4e34cfe0e21d6b1e3d62c7adc04a44e227679ba0"
 SOURCE_ID_RE = re.compile(r"^REF-[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*$")
+# One explicitly reviewed endpoint for both the validator and the individual
+# chapter suites. An ordered prefix alone would accept a truncated ledger.
+LAST_VERIFIED_CLAIM = 418
+EXPECTED_CLAIM_IDS = range(1, LAST_VERIFIED_CLAIM + 1)
 CLAIM_RE = re.compile(r"^\|\s*(C\d{2,})\s*\|", re.MULTILINE)
 MD_LINK_RE = re.compile(r"\]\(([^)]+)\)")
 EXACT_REF_RE = re.compile(r"\bREF-(?:P|S|C)\d\d(?:-[A-Z0-9]+)*\b")
@@ -251,7 +255,7 @@ def validate() -> tuple[list[str], dict[str, int]]:
         problems.append("BSB 1527 verified byte total drifted without re-acquisition")
     claims = (HERE / "03_claim_verification_register.md").read_text(encoding="utf-8")
     ids = [int(m.group(1)[1:]) for m in CLAIM_RE.finditer(claims)]
-    if ids != list(range(1, len(ids) + 1)):
+    if ids != list(EXPECTED_CLAIM_IDS):
         problems.append("claim IDs are not unique, continuous and in numeric order")
     for line in claims.splitlines():
         if not CLAIM_RE.match(line):
