@@ -4,6 +4,11 @@ from pathlib import Path
 import json
 import unittest
 
+if __package__:
+    from .validate_corpus import EXPECTED_CLAIM_IDS
+else:
+    from validate_corpus import EXPECTED_CLAIM_IDS
+
 D = Path(__file__).resolve().parent
 CH02 = D / "episode02_indulgences_1517_manuscript.md"
 CH03 = D / "episode03_luther_worms_1520_1521_manuscript.md"
@@ -176,7 +181,7 @@ class Luther1517WormsEditorialTests(unittest.TestCase):
         claim = (D / "03_claim_verification_register.md").read_text(encoding="utf-8")
         import re
         ids = [int(x) for x in re.findall(r"^\|\s*C(\d+)\s*\|", claim, re.M)]
-        self.assertEqual(ids, list(range(1, 413)))
+        self.assertEqual(ids, list(EXPECTED_CLAIM_IDS))
 
 if __name__ == "__main__":
     unittest.main()

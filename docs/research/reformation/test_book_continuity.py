@@ -11,6 +11,11 @@ import json
 import re
 import unittest
 
+if __package__:
+    from .validate_corpus import EXPECTED_CLAIM_IDS
+else:
+    from validate_corpus import EXPECTED_CLAIM_IDS
+
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2].resolve()
 PARTS = (
@@ -49,6 +54,36 @@ class BookContinuityTests(unittest.TestCase):
         cls.texts = {
             name: (HERE / name).read_text(encoding="utf-8") for name in PARTS
         }
+
+    def test_wave471_readings_in_all_parts(self):
+        refs = ("116", "113", "01", "43", "114", "74", "117", "115",
+                "116", "22-TRANSLATION", "93", "27", "80", "82")
+        for name, ref in zip(PARTS, refs, strict=True):
+            reader, notes = (HERE / name).read_text(encoding="utf-8").split("\n---\n", 1)
+            _, audit = notes.split("### Повторная сверка · волна 471", 1)
+            self.assertIn("REF-P" + ref + ".", audit)
+            if ref == "74":
+                self.assertIn("знаком", reader)
+                self.assertNotIn("Скуку свидетеля", reader)
+                self.assertNotIn("утомило Осиандера", reader)
+            if ref == "115":
+                self.assertIn("покинуть страну", reader)
+                self.assertIn("Landsteuer", audit)
+            if name.startswith("episode08"):
+                for phrase in ("Иак. 2:25", "Евр. 11:31", "Раав", "В стихе 19"):
+                    self.assertIn(phrase, reader)
+
+    def test_wave470_rejected_readings_stay_in_the_apparatus(self):
+        ledger = (HERE / '03_claim_verification_register.md').read_text(encoding='utf-8')
+        for claim, chapter in enumerate([*range(8), 8, 8, 8, 8, 9, 10, 11, 12, 12, 13], 421):
+            with self.subTest(claim=claim):
+                rows = [r for r in ledger.splitlines() if r.startswith(f'| C{claim} |')]
+                self.assertEqual(len(rows), 1)
+                _, _, rejected, source, _, status, _ = map(str.strip, rows[0].split('|'))
+                self.assertEqual(status, 'REJECTED_FORMULATION')
+                prose, apparatus = (HERE / PARTS[chapter]).read_text(encoding='utf-8').split('\n---\n', 1)
+                self.assertNotIn(rejected, prose.replace('**', ''))
+                self.assertIn(f"- C{claim} · {source.split(',')[0]}", apparatus)
 
     def test_single_complete_ordered_fourteen_part_book(self):
         self.assertEqual(len(PARTS), 14)
@@ -310,7 +345,7 @@ class BookContinuityTests(unittest.TestCase):
                     self.assertIn(sid, known, "do not cite invented source IDs")
         claims = (HERE / "03_claim_verification_register.md").read_text(encoding="utf-8")
         numbered = [int(x) for x in CLAIM_RE.findall(claims)]
-        self.assertEqual(numbered, list(range(1, 413)))
+        self.assertEqual(numbered, list(EXPECTED_CLAIM_IDS))
         self.assertIn("| C302 |", claims)
         # C315 must follow the actual 14-part book without promoting publication.
         c315 = next((line for line in claims.splitlines() if line.startswith("| C315 |")), None)
@@ -322,6 +357,61 @@ class BookContinuityTests(unittest.TestCase):
         self.assertNotIn("ещё не написанный богословский эпилог", c315)
         self.assertIn("95 общих статей", claims)
         self.assertIn("92", claims)
+
+    def test_source_reference_width_does_not_hide_unregistered_ids(self):
+        if __package__:
+            from .validate_corpus import EXACT_REF_RE
+        else:
+            from validate_corpus import EXACT_REF_RE
+        ids = ["REF-C01", "REF-P24-BSB1", "REF-P117", "REF-S114", "REF-P999-TEST"]
+        self.assertEqual(EXACT_REF_RE.findall(" / ".join(ids)), ids)
+
+    def test_schleitheim_english_witness_has_precise_locations_only(self):
+        rows = json.loads((HERE / "source-registry-v1.json").read_text(encoding="utf-8"))["sources"]
+        item = next(row for row in rows if row["id"] == "REF-P10")
+        self.assertIn("germanhistorydocs.org/en/", item["url"])
+        self.assertEqual(item["accessState"], "PARTIAL_OBJECT")
+        self.assertEqual(item["locatorState"], "EXACT_LOCATOR_VERIFIED")
+        for hold in ("ARCHIVE_HOLD", "RIGHTS_HOLD", "PUBLICATION_HOLD"):
+            self.assertIn(hold, item["holds"])
+        for detail in ("article I ", "II final paragraph", "III opening", "VI opening", "VD16 S 1882 not collated"):
+            self.assertIn(detail, item["verificationNote"])
+
+    def test_german_witnesses_are_distinct_from_translations(self):
+        rows = json.loads((HERE / "source-registry-v1.json").read_text(encoding="utf-8"))["sources"]
+        registry = {row["id"]: row for row in rows}
+        for key, document in (("REF-P113", "4205"), ("REF-P114", "4313"), ("REF-P115", "4323")):
+            item = registry[key]
+            self.assertIn("/de/", item["url"])
+            self.assertTrue(item["url"].endswith("document-" + document))
+            self.assertEqual(item["accessState"], "PARTIAL_OBJECT")
+            for hold in ("ARCHIVE_HOLD", "RIGHTS_HOLD", "PUBLICATION_HOLD"):
+                self.assertIn(hold, item["holds"])
+        for translated in ("REF-P71", "REF-P76"):
+            self.assertIn("/en/", registry[translated]["url"])
+        self.assertNotIn("1963", registry["REF-P76"]["title"])
+        self.assertIn("1904", registry["REF-P76"]["verificationNote"])
+        self.assertIn("1963", registry["REF-P115"]["verificationNote"])
+        self.assertIn("MS.1.392", registry["REF-P81"]["verificationNote"])
+
+    def test_reader_locations_and_edition_boundaries(self):
+        rows = json.loads((HERE / "source-registry-v1.json").read_text(encoding="utf-8"))["sources"]
+        registry = {row["id"]: row for row in rows}
+        for source, name, suffix in (("REF-P116", "josiah", "2KI23.htm"),
+                                     ("REF-P116", "gift", "MAT05.htm"),
+                                     ("REF-P82", "rider", "REV19.htm"),
+                                     ("REF-P88", "order", "1Cor.txt#L379-L380"),
+                                     ("REF-P13", "de", "document-4311")):
+            row = registry[source]
+            self.assertTrue(row["readingUrls"][name].endswith(suffix))
+            self.assertIn("PUBLICATION_HOLD", row["holds"])
+        ledger = (HERE / "03_claim_verification_register.md").read_text(encoding="utf-8")
+        for n, edition in ((413, "P113"), (414, "P114"), (415, "P115"),
+                           (416, "P13"), (417, "P22-TRANSLATION"), (418, "P81"),
+                           (419, "P117"), (420, "P116")):
+            line, = [l for l in ledger.splitlines() if l.startswith(f"| C{n} |")]
+            self.assertIn("REF-" + edition, line)
+            self.assertIn("REJECTED_FORMULATION", line)
 
     def test_wave402_independent_review_packets_are_complete_not_approved(self):
         """Cross-book review coverage is testable; expert endorsement is not."""

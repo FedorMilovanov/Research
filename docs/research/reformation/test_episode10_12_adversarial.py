@@ -9,6 +9,11 @@ import json
 import re
 import unittest
 
+if __package__:
+    from .validate_corpus import EXPECTED_CLAIM_IDS
+else:
+    from validate_corpus import EXPECTED_CLAIM_IDS
+
 READER_TECHNICAL_LOCATOR_RE = re.compile(r"\bREF-[SP]\d+|CATALOG_ONLY|DDE\s+L\d{3}")
 
 HERE = Path(__file__).resolve().parent
@@ -183,7 +188,7 @@ class ReformationAdversarialTenTwelve(unittest.TestCase):
         ledger = (HERE / "03_claim_verification_register.md").read_text(encoding="utf-8")
         ids = [int(line.split(" |", 1)[0][3:]) for line in ledger.splitlines()
                if line.startswith("| C") and len(line) > 3 and line[3].isdigit()]
-        self.assertEqual(ids, list(range(1, 413)))
+        self.assertEqual(ids, list(EXPECTED_CLAIM_IDS))
         plan = (HERE / "SELF_PLAN.md").read_text(encoding="utf-8")
         self.assertIn("RF-EDIT-10-12", plan)
         self.assertIn("RF-BOOK-FINAL-REVIEW", plan)

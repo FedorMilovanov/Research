@@ -9,6 +9,11 @@ import json
 import re
 import unittest
 
+if __package__:
+    from .validate_corpus import EXPECTED_CLAIM_IDS
+else:
+    from validate_corpus import EXPECTED_CLAIM_IDS
+
 HERE = Path(__file__).resolve().parent
 
 
@@ -58,7 +63,7 @@ class NantesVariantCrosswalkTests(unittest.TestCase):
 
     def test_specific_evidence_in_claim_ledger_and_dossier(self):
         claims = re.findall(r"^\| C(\d+) \|", self.ledger, re.MULTILINE)
-        self.assertEqual([int(c) for c in claims], list(range(1, 413)))
+        self.assertEqual([int(c) for c in claims], list(EXPECTED_CLAIM_IDS))
         claim = next(l for l in self.ledger.splitlines() if l.startswith("| C302 |"))
         for marker in ("REF-P86", "REF-S97", "REF-S98", "REF-P27",
                        "95", "92", "XXXVII", "Бордо", "L926–935"):
@@ -146,7 +151,7 @@ class NantesVariantCrosswalkTests(unittest.TestCase):
         # The original claim IDs and registry IDs are unchanged.
         self.assertEqual(
             [int(c) for c in re.findall(r"^\| C(\d+) \|", self.ledger, re.MULTILINE)],
-            list(range(1, 413))
+            list(EXPECTED_CLAIM_IDS)
         )
         self.assertGreaterEqual(len(self.sources), 205)
         self.assertEqual(self.sources["REF-P86"]["accessState"], "PARTIAL_OBJECT")

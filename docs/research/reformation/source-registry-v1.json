@@ -3,7 +3,7 @@
   "scope": "research-only",
   "provenance": "User-supplied source ledger plus independent selective public verification on 2026-11-04; 2026-11-04 second collation: Oxford/GHDI/DDE/THULB/Trent/e-rara",
   "noAutoPublication": true,
-  "sourceCount": 241,
+  "sourceCount": 246,
   "sources": [
     {
       "id": "REF-C01",
@@ -37,8 +37,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://editions.mml.ox.ac.uk/editions/luther-95-theses/",
-      "verificationNote": "2026-11-04: Latin theses 21,27-28,36,43,45,49,62,71-72,76,82,86,89 and preamble checked in Oxford transcription; not collated against 1517 print",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "2027-01-01: Oxford, Latin theses 43–45, 65–68 and 71–72. Comparative adjectives in 44 distinguish moral improvement and relief from punishment. Compare the reversal of objects in 65–66. | 2026-11-04: Latin theses 21,27-28,36,43,45,49,62,71-72,76,82,86,89 and preamble checked in Oxford transcription; not collated against 1517 print | 2027-01-01. Latin theses 43–48. Thesis 48 attributes a preference to the pope. It does not record a statement by Leo X. | 2027-01-01, 471. Оксфордская транскрипция, тезисы 49–52. Условное рассуждение Лютера о базилике не устанавливает намерений Льва X.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P01-PRINT",
@@ -333,17 +333,17 @@
       "title": "Schleitheim Confession (GHDI English)",
       "evidenceClass": "A1",
       "accessState": "PARTIAL_OBJECT",
-      "locatorState": "COARSE_LOCATOR_ONLY",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
       "rightsState": "RIGHTS_UNKNOWN",
       "publicationState": "REFERENCE",
       "holds": [
-        "LOCATOR_HOLD",
+        "ARCHIVE_HOLD",
         "RIGHTS_HOLD",
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/an-anabaptist-confession-of-faith-the-schleitheim-articles-1527",
-      "verificationNote": "translation of 1527 articles; original German critical edition not collated",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "GHDI English transcription from William R. Estep Jr., ed., Anabaptist Beginnings (1976), pp. 100–05. Checked article I (request for baptism), II final paragraph and III opening (before breaking bread), VI opening two paragraphs (sword and ban). These locations apply only to the English text on GHDI. VD16 S 1882 not collated. 2027-01-01: The transition from article II to III ties the timing of admonition to breaking bread. The comparison with Matthew 5:23–24 at REF-P116 is editorial. The GHDI English text prints Matthew 5 without a verse number. Article I has Matthew 28. Compare REF-P117 without assuming a common printed exemplar. | translation of 1527 articles; original German critical edition not collated | 2027-01-01, 471. Article V. The English wording on support in need and witnesses agrees with REF-P117.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P11",
@@ -394,8 +394,11 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-4311",
-      "verificationNote": "GHDI translated Articles 5-7,10,14,15 inspected; WA 30/3:160-171 and translator Ellen Yutzy Glebe identified; signed manuscript not collated CHECKPOINT 2026-11-07: entire GHDI English presentation of all 15 Marburg Articles and all 10 signatories read; Articles 5-8,10-15 checked. Article 9's bracketed Matthew 28:15 verse pointer is editorially erroneous for Great Commission 'go baptize' (Matthew 28:19); do not repeat. Translation according to WA 30/3 pp160-171; does not elevate full historical 1529 German manuscript access; status PARTIAL_OBJECT remains. 2026-11-08 TARGETED: independently read the 15-article modern German online transcription at HAPuls https://www.hapuls.de/node/1473, declaring edition lineage: Heiko A. Oberman (ed.), Kirchen- und Theologiegeschichte in Quellen III (1994), pp.159-161; G. May (ed.) 1970 pp.67-70 and Stupperich translation. Article 9 explicitly cites Matt 28:19 (contra erroneous GHDI 28:15); article 14 approves infant baptism; article 15 documents unresolved corporeal-presence question. This is a separate modern editorial text REF-P85, NOT 1529 handwriting.",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "2027-01-01: GHDI 4311 German edition after WA 30/3 (1910), pp. 160–171. Article XV, two paragraphs. Spiritual eating and disagreement over corporeal presence in bread and wine have distinct grammatical objects. No autograph inspection. | GHDI translated Articles 5-7,10,14,15 inspected; WA 30/3:160-171 and translator Ellen Yutzy Glebe identified; signed manuscript not collated CHECKPOINT 2026-11-07: entire GHDI English presentation of all 15 Marburg Articles and all 10 signatories read; Articles 5-8,10-15 checked. Article 9's bracketed Matthew 28:15 verse pointer is editorially erroneous for Great Commission 'go baptize' (Matthew 28:19); do not repeat. Translation according to WA 30/3 pp160-171; does not elevate full historical 1529 German manuscript access; status PARTIAL_OBJECT remains. 2026-11-08 TARGETED: independently read the 15-article modern German online transcription at HAPuls https://www.hapuls.de/node/1473, declaring edition lineage: Heiko A. Oberman (ed.), Kirchen- und Theologiegeschichte in Quellen III (1994), pp.159-161; G. May (ed.) 1970 pp.67-70 and Stupperich translation. Article 9 explicitly cites Matt 28:19 (contra erroneous GHDI 28:15); article 14 approves infant baptism; article 15 documents unresolved corporeal-presence question. This is a separate modern editorial text REF-P85, NOT 1529 handwriting.",
+      "checkedAt": "2027-01-01",
+      "readingUrls": {
+        "de": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4311"
+      }
     },
     {
       "id": "REF-P13-ARCHIVE",
@@ -429,8 +432,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://els.org/beliefs/augsburgconfession/",
-      "verificationNote": "2026-11-11 WAVE426: English institutional edition ELS independently checked Articles V and IX (https://els.org/beliefs/augsburgconfession/) and compared with Book of Concord English publication: V condemns the particular view attributed to 'Anabaptists and others' of receiving the Spirit apart from external Word through own preparations/works; IX explicitly teaches infant baptism and rejects its refusal. These are DIFFERENT confessional charges, not independent proof that all Anabaptist communities held one doctrine. Articles IV, VI and XX also have chapter-08 reader/apparatus locators. German/Latin 1530 editions NOT independently collated. ORIGINAL_LANGUAGE_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD remain. Historical note: ELS English text Arts IV/VI checked; original German/Latin 1530 yet to collate\nWAVE443-T03-LATIN 2026-11-11: Official comparative historic Latin text printed by Schaff Creeds of Christendom vol III at https://ccel.org/ccel/schaff/creeds3/creeds3.iii.ii.html attributes its LATIN base to 1531 editio princeps, not physically inspected 1530 original diplomatic manuscript, and marks 1540 edition variants. Latin IV includes 'sed gratis iustificentur propter Christum per fidem' and 'Hanc fidem imputat Deus pro iustitia'; Latin VI requires bona opera as fruits of faith. The user handover's shorthand 'original Latin 1530' must not treat modern transcription of 1531 first publication as direct 1530 visual collation. Status/historical-source rights/publication holds unchanged.\nWAVE445-AUGSBURG-1530-1531-EDITION-HISTORY 2026-11-12: The confession was presented to Charles V on 25 June 1530 as manuscript witnesses, and contemporary unofficial printed editions already circulated during the Diet. The authorised editio princeps issued under Melanchthon's supervision was Wittenberg Georg Rhau 1531, NOT an exact automatic facsimile of the 1530 read/presented manuscript. Specific institutional holding Bridwell Library Special Collections BRA2651/A-B (catalogue exhibition) https://bridwell.omeka.net/exhibits/show/luther/controversies/augsburgconfession identifies combined German+Latin copies with Apology; historical study on differences https://thebookofconcord.org/introductory-materials/historical-introductions/melanchthons-alterations-to-the-augsburg-confession/ . These webpages provide CATALOG/HISTORIOGRAPHY evidence, NOT inspected 1531 leaf images or 1530 manuscript, not provenance of Augsburg IV/V/VI/IX/XX textual variants. Ref documentary year remains 1530 for the work; REF-P14 still maps the published English version and no separate physical-source acquisition is claimed. access/locator/evidence and all existing publication/rights HOLDs remain unchanged.\nWAVE447-2026-11-12: Separate direct original-Latin edition witness REF-P92 (BSB 4 H.ref.205 b, VD16 C4737, bsb00103368, Wittenberg Rhau 1531) has now been visually inspected on printed article images IV/V/VI/IX/XX. This supports historical Latin 1531 reading beyond institutional English REF-P14 and 1531 Apologia REF-P91. Does not mean original 1530 imperial manuscript, German 1530/1531 editions, all possible printed states or rights/publication review were independently collated; no access/rights/hold axes of REF-P14 promoted.",
-      "checkedAt": "2026-11-12"
+      "verificationNote": "2026-11-11 WAVE426: English institutional edition ELS independently checked Articles V and IX (https://els.org/beliefs/augsburgconfession/) and compared with Book of Concord English publication: V condemns the particular view attributed to 'Anabaptists and others' of receiving the Spirit apart from external Word through own preparations/works; IX explicitly teaches infant baptism and rejects its refusal. These are DIFFERENT confessional charges, not independent proof that all Anabaptist communities held one doctrine. Articles IV, VI and XX also have chapter-08 reader/apparatus locators. German/Latin 1530 editions NOT independently collated. ORIGINAL_LANGUAGE_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD remain. Historical note: ELS English text Arts IV/VI checked; original German/Latin 1530 yet to collate\nWAVE443-T03-LATIN 2026-11-11: Official comparative historic Latin text printed by Schaff Creeds of Christendom vol III at https://ccel.org/ccel/schaff/creeds3/creeds3.iii.ii.html attributes its LATIN base to 1531 editio princeps, not physically inspected 1530 original diplomatic manuscript, and marks 1540 edition variants. Latin IV includes 'sed gratis iustificentur propter Christum per fidem' and 'Hanc fidem imputat Deus pro iustitia'; Latin VI requires bona opera as fruits of faith. The user handover's shorthand 'original Latin 1530' must not treat modern transcription of 1531 first publication as direct 1530 visual collation. Status/historical-source rights/publication holds unchanged.\nWAVE445-AUGSBURG-1530-1531-EDITION-HISTORY 2026-11-12: The confession was presented to Charles V on 25 June 1530 as manuscript witnesses, and contemporary unofficial printed editions already circulated during the Diet. The authorised editio princeps issued under Melanchthon's supervision was Wittenberg Georg Rhau 1531, NOT an exact automatic facsimile of the 1530 read/presented manuscript. Specific institutional holding Bridwell Library Special Collections BRA2651/A-B (catalogue exhibition) https://bridwell.omeka.net/exhibits/show/luther/controversies/augsburgconfession identifies combined German+Latin copies with Apology; historical study on differences https://thebookofconcord.org/introductory-materials/historical-introductions/melanchthons-alterations-to-the-augsburg-confession/ . These webpages provide CATALOG/HISTORIOGRAPHY evidence, NOT inspected 1531 leaf images or 1530 manuscript, not provenance of Augsburg IV/V/VI/IX/XX textual variants. Ref documentary year remains 1530 for the work; REF-P14 still maps the published English version and no separate physical-source acquisition is claimed. access/locator/evidence and all existing publication/rights HOLDs remain unchanged.\nWAVE447-2026-11-12: Separate direct original-Latin edition witness REF-P92 (BSB 4 H.ref.205 b, VD16 C4737, bsb00103368, Wittenberg Rhau 1531) has now been visually inspected on printed article images IV/V/VI/IX/XX. This supports historical Latin 1531 reading beyond institutional English REF-P14 and 1531 Apologia REF-P91. Does not mean original 1530 imperial manuscript, German 1530/1531 editions, all possible printed states or rights/publication review were independently collated; no access/rights/hold axes of REF-P14 promoted. | 2027-01-01. Articles IV and VI in the English ELS edition. IV references Romans 3–4. The James comparison is editorial.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P15",
@@ -557,8 +560,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://adfonteslibrary.org/work-council-trent-session-06",
-      "verificationNote": "2026-11-11 WAVE426: matched chapter-08 apparatus against English decree session VI, specifically Chapter VII (causes), VIII (faith/gratuitous grace), XVI (merit), Canons IX, XI and XXIV; English published text can support the bounded contrast but the Latin original and first printing remain UNCOLLATED. Older note mentioning Canon XII is retained as historical scope, not a substitute for the explicit Chapter-08 Canon XXIV locator. ORIGINAL_LANGUAGE_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD persist. Historical note: Historical English translation examined, chapters V-IX and Canons IX XI XII; Latin official text not independently collated; Trent does not claim prior good works merit first grace.\nWAVE443-T03-LATIN 2026-11-11: Directly read Latin electronic transcription of Concilium Tridentinum, Session VI, Latin canons IX, XI, XIII, XXIV: https://la.wikisource.org/wiki/Concilium_Tridentinum (canons 9–13, 24) and cross-checked with published English translation https://adfonteslibrary.org/work-council-trent-session-06. This establishes exact textual wording only IN THIS MODERN LATIN E-TEXT. NEW independently verified early printed original 1547 Paris Michel de Vascosan, 20 leaves A–E4, BnF BP16_112717, shelfmark B-6903 (2), Gallica ark:/12148/bpt6k87158583, BP16 https://bp16.bnf.fr/ark:/12148/cb43985893b/ . Original 1547 Gallica PAGE IMAGES NOT VISUALLY COLLATED with Latin E-text; do not claim autograph or first official Roman edition. Canon XIII prohibits the assertion that without hesitation certainty of personal forgiveness is NECESSARY for EVERY person to obtain remission; it does not ban every assurance. Canon IX qualifies sola fide by exclusion of cooperation/disposition; XI excludes sole imputation/remission WITH exclusion of infused grace and charity; XXIV denies good works are ONLY signs/fruits with no causal role in increase of received righteousness. accessState stays PARTIAL_OBJECT, locatorState EXACT_LOCATOR_VERIFIED; LOCATOR_HOLD remains specifically historical-print folio/page collation, plus RIGHTS_HOLD and PUBLICATION_HOLD.\nWAVE444-T03-PARIS-BIBLIOGRAPHIC-DISAMBIGUATION 2026-11-12: Official BnF BP16_112717 https://bp16.bnf.fr/ark:/12148/cb43985893b/ confirms Paris Michel de Vascosan 1547 ROMAN-TYPE separately issued Decretum de Justificatione, 20 leaves A-E4, B-6903 (2), and Gallica exact digital object ark:/12148/bpt6k87158583 (already recorded; no direct image collation). DIFFERENT Paris edition BP16_112718 https://bp16.bnf.fr/ark:/12148/cb43985894p/ is an ITALIC-TYPE combined Decretum de Justificatione + De Sacramentis, 22 leaves A-E4 F2, BnF B-5444 (3); catalogue-only lead, not inspected or established as a textual variant of canons IX/XI/XIII/XXIV. A direct attempt against BnF Gallica IIIF on an authorized connected computer returned HTTP 403 Cloudflare challenge; pages of both Paris editions remain UNREAD. This is edition disambiguation, NOT Latin manuscript collation, a new acquired source, a license or independent theological review. LOCATOR_HOLD/RIGHTS_HOLD/PUBLICATION_HOLD preserved.",
-      "checkedAt": "2026-11-12"
+      "verificationNote": "2027-01-01: Session VI in the linked English translation, chapters V, VIII, XVI and canon XXXII. Faith begins human salvation and is the foundation and root of justification. Neither preceding faith nor preceding works merit justification. Canon XXXII addresses works of the already justified. No new Latin print collation. | 2026-11-11 WAVE426: matched chapter-08 apparatus against English decree session VI, specifically Chapter VII (causes), VIII (faith/gratuitous grace), XVI (merit), Canons IX, XI and XXIV; English published text can support the bounded contrast but the Latin original and first printing remain UNCOLLATED. Older note mentioning Canon XII is retained as historical scope, not a substitute for the explicit Chapter-08 Canon XXIV locator. ORIGINAL_LANGUAGE_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD persist. Historical note: Historical English translation examined, chapters V-IX and Canons IX XI XII; Latin official text not independently collated; Trent does not claim prior good works merit first grace.\nWAVE443-T03-LATIN 2026-11-11: Directly read Latin electronic transcription of Concilium Tridentinum, Session VI, Latin canons IX, XI, XIII, XXIV: https://la.wikisource.org/wiki/Concilium_Tridentinum (canons 9–13, 24) and cross-checked with published English translation https://adfonteslibrary.org/work-council-trent-session-06. This establishes exact textual wording only IN THIS MODERN LATIN E-TEXT. NEW independently verified early printed original 1547 Paris Michel de Vascosan, 20 leaves A–E4, BnF BP16_112717, shelfmark B-6903 (2), Gallica ark:/12148/bpt6k87158583, BP16 https://bp16.bnf.fr/ark:/12148/cb43985893b/ . Original 1547 Gallica PAGE IMAGES NOT VISUALLY COLLATED with Latin E-text; do not claim autograph or first official Roman edition. Canon XIII prohibits the assertion that without hesitation certainty of personal forgiveness is NECESSARY for EVERY person to obtain remission; it does not ban every assurance. Canon IX qualifies sola fide by exclusion of cooperation/disposition; XI excludes sole imputation/remission WITH exclusion of infused grace and charity; XXIV denies good works are ONLY signs/fruits with no causal role in increase of received righteousness. accessState stays PARTIAL_OBJECT, locatorState EXACT_LOCATOR_VERIFIED; LOCATOR_HOLD remains specifically historical-print folio/page collation, plus RIGHTS_HOLD and PUBLICATION_HOLD.\nWAVE444-T03-PARIS-BIBLIOGRAPHIC-DISAMBIGUATION 2026-11-12: Official BnF BP16_112717 https://bp16.bnf.fr/ark:/12148/cb43985893b/ confirms Paris Michel de Vascosan 1547 ROMAN-TYPE separately issued Decretum de Justificatione, 20 leaves A-E4, B-6903 (2), and Gallica exact digital object ark:/12148/bpt6k87158583 (already recorded; no direct image collation). DIFFERENT Paris edition BP16_112718 https://bp16.bnf.fr/ark:/12148/cb43985894p/ is an ITALIC-TYPE combined Decretum de Justificatione + De Sacramentis, 22 leaves A-E4 F2, BnF B-5444 (3); catalogue-only lead, not inspected or established as a textual variant of canons IX/XI/XIII/XXIV. A direct attempt against BnF Gallica IIIF on an authorized connected computer returned HTTP 403 Cloudflare challenge; pages of both Paris editions remain UNREAD. This is edition disambiguation, NOT Latin manuscript collation, a new acquired source, a license or independent theological review. LOCATOR_HOLD/RIGHTS_HOLD/PUBLICATION_HOLD preserved. | 2027-01-01. Chapter X, last scriptural citation before the prayer. The language of James 2:24 occurs in the argument on increase of received justice. English edition only.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P21",
@@ -630,8 +633,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://pages.uoregon.edu/sshoemak/323/texts/Calvin%20-%20Ecclesiastical%20Ordinances.htm",
-      "verificationNote": "Historical text via modern English translation University of Oregon. Text opened with section locators four orders, pastors' selection, school (notes pre-existing separate girls' school), elders elected partly by government, deacons/hospital, four annual communion seasons. Square-bracketed additions described as Genevan council amendments by translator. Exact French manuscript and edition provenance of English compilation NOT collated.",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "2027-01-01: Oregon translation, fourth order (deacons) and hospital section. The prescriptions distinguish hospital patients from other city poor and name both physician and surgeon. No household payments verified. | Historical text via modern English translation University of Oregon. Text opened with section locators four orders, pastors' selection, school (notes pre-existing separate girls' school), elders elected partly by government, deacons/hospital, four annual communion seasons. Square-bracketed additions described as Genevan council amendments by translator. Exact French manuscript and edition provenance of English compilation NOT collated. | 2027-01-01. Sections on deacons and the hospital, two classes of recipients of medical care. Comparison with James is editorial. | 2027-01-01, 471. Ордонансы, английская публикация, разделы о госпитале и нищенстве, затем положения о крещении, расписании Вечери и столах у кафедры. Норма не позволяет установить судьбу конкретного просителя.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P23",
@@ -755,8 +758,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://www.rps.ac.uk/search.php?action=print&filename=jamesvi_trans&id=9539&type=trans",
-      "verificationNote": "RPS English historical translation text read chapters 3,8,9,12,14-17,19-20; RPS editor identifies source Lekpreuik 1568 ff5v–10v; original Scottish manuscript of 1560 is missing and no print image collated. WAVE377 2026-11-07: RPS edition directly inspected for all chapter headings. After 'Faith in the Holy Ghost, chapter 12', jumps to 'The cause of good works, chapter 14', and ends 'The gifts freely given to the kirk, chapter 26'. This is a skipped numeral 13, not a 26th independently numbered chapter; 25 distinct headings. Compare conventional modern 1–25 scheme. Original 1568 impression NOT collated, origin of numeral skip unknown. AUDIT WAVE380 2026-11-08: RPS directly visible editorial footnote 12 'Sic.' at 'The cause of good works, chapter 14' documents acknowledged anomalous numbering. This does not prove which historical 1568 printed sheet/edition introduced the skipped number; original Lekpreuik 1568 remains uncollated.",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "2027-01-01: RPS A1567/12/3 English edition, headings 12 and 14, heading 19 on the marks of the kirk. The Cain example and local congregations are part of the argument. Numbered headings and note markers are distinct. | RPS English historical translation text read chapters 3,8,9,12,14-17,19-20; RPS editor identifies source Lekpreuik 1568 ff5v–10v; original Scottish manuscript of 1560 is missing and no print image collated. WAVE377 2026-11-07: RPS edition directly inspected for all chapter headings. After 'Faith in the Holy Ghost, chapter 12', jumps to 'The cause of good works, chapter 14', and ends 'The gifts freely given to the kirk, chapter 26'. This is a skipped numeral 13, not a 26th independently numbered chapter; 25 distinct headings. Compare conventional modern 1–25 scheme. Original 1568 impression NOT collated, origin of numeral skip unknown. AUDIT WAVE380 2026-11-08: RPS directly visible editorial footnote 12 'Sic.' at 'The cause of good works, chapter 14' documents acknowledged anomalous numbering. This does not prove which historical 1568 printed sheet/edition introduced the skipped number; original Lekpreuik 1568 remains uncollated. | 2027-01-01. RPS A1567/12/3, headings 19 and 26 in this English edition. Visible marks of a particular church do not identify each member as elect.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P25-1581",
@@ -810,8 +813,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://tueditions.ulb.tu-darmstadt.de/v/pa000001-0063",
-      "verificationNote": "DDE bilingual diplomatic/normalized French TEI source 1599 2332 lines with BnF Gallica leaf links; articles III ~L230-265, VI L309-324, VII starts L325, XIII L477-487, XIV L488-504, XVI L512-532, LXXIII-LXXIV L1681-1713 read. XML edition CC BY 4.0; early print photos not collated; distinct date of Edict (1598) and print registration (25 Feb 1599). 2026-11-08 WAVE391: directly verified Paris 1599 printed edited text Art. I-II (L198–231, leaves 006r–007r) provides legal amnesty/forbids pursuing past war grievances or provoking new conflicts, NOT literal erasure of private memory. Art. XI (L423–463, leaves 011v–012r) permits one additional bailiwick worship site BUT excludes archiepiscopal/episcopal towns and ecclesiastical lordships while allowing request for nearby villages. Those registered exceptions are directly read; their absence from initial April 1598 text remains sourced to secondary legal-historical commentary REF-S99, not to visually collated BGE manuscript. Registered printed text rather than autograph; PARTIAL_OBJECT and rights/archival holds remain.",
-      "checkedAt": "2026-11-08"
+      "verificationNote": "2027-01-01: DDE Paris 1599. III L232–265, XI L423–463 on 011r–012r (011v starts at L426, 012r at L448). Exception clause from end of L440 to L455. The request for neighbouring villages concerns episcopal towns. For the limited earlier junction comparison see REF-P86, not a full collation or a fresh image inspection. The older evidence state below is historical. | DDE bilingual diplomatic/normalized French TEI source 1599 2332 lines with BnF Gallica leaf links; articles III L232-265, VI L309-324, VII starts L325, XIII L477-487, XIV L488-504, XVI L512-532, LXXIII-LXXIV L1681-1713 read. XML edition CC BY 4.0; early print photos not collated; distinct date of Edict (1598) and print registration (25 Feb 1599). 2026-11-08 WAVE391: directly verified Paris 1599 printed edited text Art. I-II (L198–231, leaves 006r–007r) provides legal amnesty/forbids pursuing past war grievances or provoking new conflicts, NOT literal erasure of private memory. Art. XI (L423–463, leaves 011r–012r) permits one additional bailiwick worship site BUT excludes archiepiscopal/episcopal towns and ecclesiastical lordships while allowing request for nearby villages. Those registered exceptions are directly read; their absence from initial April 1598 text remains sourced to secondary legal-historical commentary REF-S99, not to visually collated BGE manuscript. Registered printed text rather than autograph; PARTIAL_OBJECT and rights/archival holds remain. | 2027-01-01. Paris 1599, article VIII printed lines 360–383 (guests, baptism, territorial condition) and article XXII lines 610–617 (admissions). No conclusion on enforcement. | 2027-01-01, 471. Парижская печать 1599 года, статьи VIII (строки 360–383), XIII–XIV (строки 480–504), XXII (строки 610–617). В XIV после запрета следует оговорка о домах и совести. Женевский лист 28r по этому изданию не восстанавливается.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P28",
@@ -1049,8 +1052,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://tueditions.ulb.tu-darmstadt.de/v/pa000008-0108",
-      "verificationNote": "Actual 1521 printed legal text in TU Darmstadt diplomatic digital edition with Blatt + line locators A1r 1-12 (includes Gesetz der Druckerey); B4r/B4v approximately lines 394-473 ban on sheltering, arrest, supporters/property, sale/printing/reading/storage of books and destruction; modern text editorial apparatus NOT manuscript original or image scan visually collated. Bibliographic attribution [Worms Hans von Erfurt] and BSB copy Res/4 H. ref. 287; original German Vatican parchment lost according to editorial intro, do not confuse with extant printed edition. EuReD scholarly online edition declared CC BY 4.0; this license pertains to edition text with attribution and does not remove PUBLICATION_HOLD or photo-source collation restrictions.",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "2027-01-01: DDE VD16 D 924 lines 435–455. Prohibitions on reading, keeping and copying in 443–445 and the image of food mixed with poison in 448–455. Text of mandate, not proof of enforcement. | Actual 1521 printed legal text in TU Darmstadt diplomatic digital edition with Blatt + line locators A1r 1-12 (includes Gesetz der Druckerey); B4r/B4v approximately lines 394-473 ban on sheltering, arrest, supporters/property, sale/printing/reading/storage of books and destruction; modern text editorial apparatus NOT manuscript original or image scan visually collated. Bibliographic attribution [Worms Hans von Erfurt] and BSB copy Res/4 H. ref. 287; original German Vatican parchment lost according to editorial intro, do not confuse with extant printed edition. EuReD scholarly online edition declared CC BY 4.0; this license pertains to edition text with attribution and does not remove PUBLICATION_HOLD or photo-source collation restrictions. | 2027-01-01. Diplomatic text, printed lines 550–567. Prior approval addresses other authors as well. Lines 556–562 concern first printing on faith; 562–567 other books.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P41",
@@ -1102,8 +1105,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-4371",
-      "verificationNote": "Part B (Emperor Charles's response) in German Historical Institute GHDI, English translation from Hans J. Hillerbrand 1964 pp89-91,94,99-100. Charles invokes dynasty, Catholic rites, Constance, faith and imperial duty; exact original first-print document NOT photographed, English translation/republication may have separate rights. Distinguish source's historical primary authorship from translation access quality.",
-      "checkedAt": "2026-11-04"
+      "verificationNote": "Part B (Emperor Charles's response) in German Historical Institute GHDI, English translation from Hans J. Hillerbrand 1964 pp89-91,94,99-100. Charles invokes dynasty, Catholic rites, Constance, faith and imperial duty; exact original first-print document NOT photographed, English translation/republication may have separate rights. Distinguish source's historical primary authorship from translation access quality. | 2027-01-01, 471. GHDI, часть B, заявление Карла V от 19 апреля, от упоминания Констанца до условий обратного пути. Охранная грамота и запрет проповеди совместимы. Майский эдикт рассматривается отдельно.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P44",
@@ -1821,8 +1824,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/definition-and-demarcation-conrad-grebel-and-others-to-thomas-muentzer-september-5-1524",
-      "checkedAt": "2026-11-07",
-      "verificationNote": "GHDI historical participant letter (translated text) directly checked in English webpage: church community and rule (sections near Matt 18); rejection of defense by worldly sword; adult baptism tied to faith; objection to infant baptism. Original German printed QGTS I pp13-19 NOT directly collated; exact English phrases are NOT verified literal sixteenth-century German quotations. Whether letter reached Muentzer is uncertain. Modern English translation carries separate rights; no extensive reproduction."
+      "checkedAt": "2027-01-01",
+      "verificationNote": "2027-01-01: For the German section on baptism see REF-P114. The separate English witness retains its existing holds. | GHDI historical participant letter (translated text) directly checked in English webpage: church community and rule (sections near Matt 18); rejection of defense by worldly sword; adult baptism tied to faith; objection to infant baptism. Original German printed QGTS I pp13-19 NOT directly collated; exact English phrases are NOT verified literal sixteenth-century German quotations. Whether letter reached Muentzer is uncertain. Modern English translation carries separate rights; no extensive reproduction."
     },
     {
       "id": "REF-P72",
@@ -1857,8 +1860,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-4284",
-      "checkedAt": "2026-11-07",
-      "verificationNote": "Complete GHDI English translation read; original report is 1529 participant-created primary testimony, translation Ellen Yutzy Glebe after WA 30/3 (1910) pp144-151, not direct collation of German original. Osiander sided with Luther, wrote to Nuremberg council, arrived after some opening conversations (reports earliest parts secondhand); chalk scene, John 6:63 and corporeal presence argument, limited brotherhood and signature process are his PARTICIPANT NARRATIVE, not neutral court transcript. Do not treat his claimed victory, opponents' motives, or alleged renunciations as independent proven facts. Rights/archives/publication HOLD remain."
+      "checkedAt": "2027-01-01",
+      "verificationNote": "Complete GHDI English translation read; original report is 1529 participant-created primary testimony, translation Ellen Yutzy Glebe after WA 30/3 (1910) pp144-151, not direct collation of German original. Osiander sided with Luther, wrote to Nuremberg council, arrived after some opening conversations (reports earliest parts secondhand); chalk scene, John 6:63 and corporeal presence argument, limited brotherhood and signature process are his PARTICIPANT NARRATIVE, not neutral court transcript. Do not treat his claimed victory, opponents' motives, or alleged renunciations as independent proven facts. Rights/archives/publication HOLD remain. | 2027-01-01. Osiander on Sunday readings from Fulgentius and Augustine, paragraph beginning Sunday morning and afternoon and the next paragraph on the sign. Reported answer, not a transcript or independent verification of Augustine. | 2027-01-01, 471. Sunday report on Augustine and sign. Compare Zwingli to Vadian at REF-P74. No personal feeling is attributed to Osiander from his statement about listeners."
     },
     {
       "id": "REF-P74",
@@ -1875,8 +1878,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-4300",
-      "checkedAt": "2026-11-07",
-      "verificationNote": "Complete GHDI English text directly read; Zwingli personal letter of 20 Oct 1529 to Joachim Vadian, translated from Latin in Jackson ed. 1901 pp319-322 and edited by GHI. Participant asserts own success and Philip of Hesse privately agreeing, but this is SELF-PRESENTATION, not independently established outcome. Private Melanchthon/Zwingli and Luther/Oecolampadius meetings and later joint colloquies described from this partisan perspective. Original 1529 Latin autograph not read/compared; English text not literal original quotation. Archive/rights/publication HOLD remain."
+      "checkedAt": "2027-01-01",
+      "verificationNote": "Complete GHDI English text directly read; Zwingli personal letter of 20 Oct 1529 to Joachim Vadian, translated from Latin in Jackson ed. 1901 pp319-322 and edited by GHI. Participant asserts own success and Philip of Hesse privately agreeing, but this is SELF-PRESENTATION, not independently established outcome. Private Melanchthon/Zwingli and Luther/Oecolampadius meetings and later joint colloquies described from this partisan perspective. Original 1529 Latin autograph not read/compared; English text not literal original quotation. Archive/rights/publication HOLD remain. | 2027-01-01, 471. Письмо Цвингли Вадиану, 20 октября 1529, фраза о знаке перед оценкой гессенского двора. Сопоставлено с REF-P73, воскресенье, ответ Лютера на цитату из Августина. Два участника придают разный вес общему слову."
     },
     {
       "id": "REF-P75",
@@ -1899,7 +1902,7 @@
     {
       "id": "REF-P76",
       "documentYear": 1525,
-      "title": "Sebastian Lotzer, Twelve Articles of the Swabian Peasants, Memmingen 1525, complete English historical translation GHDI from Guenther Franz 1963 original German edition",
+      "title": "Twelve Articles of the Swabian Peasants, Memmingen 1525, English translation by James Harvey Robinson in GHDI",
       "evidenceClass": "A1",
       "accessState": "PARTIAL_OBJECT",
       "locatorState": "EXACT_LOCATOR_VERIFIED",
@@ -1911,8 +1914,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/grievances-and-demands-the-twelve-articles-of-the-swabian-peasants-february-27-march-1-1525",
-      "checkedAt": "2026-11-07",
-      "verificationNote": "DIRECT full HTML read in the GHDI official historical-document presentation including preamble and articles 1-12, English translation James Harvey Robinson 1904-06 vol II pp94-99 on German edited text Guenther Franz (1963) pp174-179. GHDI dates drafts Feb27-Mar1 1525 and identifies Lotzer and preface collaborator Schappeler; city archive REF-S78 says 28 Feb-3 Mar, a harmless interval uncertainty not evidence of three distinct Twelve-Article documents. Article1 pastor election; 2 tithe distinctions; 3 rejects serfdom BUT explicitly says not absolutely free of authority; 4-5 hunting/fishing/woods; 6-8 labor/rents; 9-11 laws/common pasture/heriot; article12 scripture-based right of correction and further demands. Text is participant-created 1525 pamphlet, but direct historical German printing and edition-level variants have NOT been collated; English site is not a 1525 facsimile. No lengthy copyrighted reproduced translation and no automatic publication rights. FOLLOWUP 2026-11-07 wave374: original-language edited GHDI German publication directly read in relevant preamble and Art 1,2,3,12; confirms elected pastor, tithe, serfdom with obedience to legitimate authorities, Scripture-grounded article revision. This is a modern edited German transcription, NOT 1525 physical impression line collation; accessState remains PARTIAL_OBJECT and ARCHIVE_HOLD remains."
+      "checkedAt": "2027-01-01",
+      "verificationNote": "2027-01-01: Robinson, Readings in European History II (1904–06), pp. 94–99, art. III. Contrast the social generalization with the occupational image at REF-P115. The translation predates Franz 1963. | DIRECT full HTML read in the GHDI official historical-document presentation including preamble and articles 1-12, English translation James Harvey Robinson 1904-06 vol II pp94-99 (a different editorial witness from the later German text edited by Günther Franz in 1963, pp. 174–179). GHDI dates drafts Feb27-Mar1 1525 and identifies Lotzer and preface collaborator Schappeler; city archive REF-S78 says 28 Feb-3 Mar, a harmless interval uncertainty not evidence of three distinct Twelve-Article documents. Article1 pastor election; 2 tithe distinctions; 3 rejects serfdom BUT explicitly says not absolutely free of authority; 4-5 hunting/fishing/woods; 6-8 labor/rents; 9-11 laws/common pasture/heriot; article12 scripture-based right of correction and further demands. Text is participant-created 1525 pamphlet, but direct historical German printing and edition-level variants have NOT been collated; English site is not a 1525 facsimile. No lengthy copyrighted reproduced translation and no automatic publication rights. FOLLOWUP 2026-11-07 wave374: original-language edited GHDI German publication directly read in relevant preamble and Art 1,2,3,12; confirms elected pastor, tithe, serfdom with obedience to legitimate authorities, Scripture-grounded article revision. This is a modern edited German transcription, NOT 1525 physical impression line collation; accessState remains PARTIAL_OBJECT and ARCHIVE_HOLD remains. | 2027-01-01, 471. II. Robinson refers to leaving the country through poverty. The Landsteuer clause in the Franz text, REF-P115, has no matching phrase here. No claim about the origin of the difference."
     },
     {
       "id": "REF-P77",
@@ -1929,8 +1932,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://www.rca.org/about/theology/creeds-and-confessions/the-heidelberg-catechism/",
-      "verificationNote": "2026-11-07: RCA online modern English text read specifically Lord's Days 23-24, Q&A 60-64; justification by the credited righteousness of Christ received by faith, good works as grateful fruits. Dating 1563 from institutional page. Distinct REF-P17 holds catalogue for historic 1563 edition; original German 1563 printing NOT collated, no whole-book or scanned-print claim.",
-      "checkedAt": "2026-11-07"
+      "verificationNote": "2026-11-07: RCA online modern English text read specifically Lord's Days 23-24, Q&A 60-64; justification by the credited righteousness of Christ received by faith, good works as grateful fruits. Dating 1563 from institutional page. Distinct REF-P17 holds catalogue for historic 1563 edition; original German 1563 printing NOT collated, no whole-book or scanned-print claim. | 2027-01-01. Questions 63 and 64 in the RCA English edition on reward and fruits of gratitude.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P78",
@@ -1983,8 +1986,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ursula-weydas-attack-on-the-abbott-of-pegau-1524",
-      "verificationNote": "2026-11-07 GHDI institutional excerpt and historical introduction read in English: named author Ursula Weyda, polemic 1524 against Simon Abbot of Pegau on Scripture/papal authority/clerical marriage. Modern translation and selection, original German historical printed witness NOT independently collated. Not evidence of universal female equality.",
-      "checkedAt": "2026-11-07"
+      "verificationNote": "2026-11-07 GHDI institutional excerpt and historical introduction read in English: named author Ursula Weyda, polemic 1524 against Simon Abbot of Pegau on Scripture/papal authority/clerical marriage. Modern translation and selection, original German historical printed witness NOT independently collated. Not evidence of universal female equality. | 2027-01-01, 471. Вейда, 1524, английский фрагмент, первое возражение, от вопроса о Церкви до Ин. 10. Независимо сверено свидетельство REF-P81, рассказ о письмах настоятельницы перед 4r. Позиции авторов различны.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P81",
@@ -2001,8 +2004,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/defending-womens-communal-life-dominican-nuns-at-strasbourg-1526",
-      "verificationNote": "2026-11-07 direct GHDI historical translation excerpt [2r] and framing read: Dominican nuns St Margaret Strasbourg under municipal pressure to hear Martin Bucer in 1520s refused conversion. Source is nuns' confessional account not an impartial city hearing record. Original German ms/print folios not directly viewed; no inference that every nun held identical views.",
-      "checkedAt": "2026-11-07"
+      "verificationNote": "2027-01-01: GHDI 4331 credits BNU Strasbourg MS.1.392, trans. Amy E. Leonard, rev. Thomas A. Brady Jr. Read the exchange on vows, hospitality and the prioress at [4v]–[5r]. These are the narrative’s representations of dialogue. The manuscript itself was not inspected. | 2026-11-07 direct GHDI historical translation excerpt [2r] and framing read: Dominican nuns St Margaret Strasbourg under municipal pressure to hear Martin Bucer in 1520s refused conversion. Source is nuns' confessional account not an impartial city hearing record. Original German ms/print folios not directly viewed; no inference that every nun held identical views. | 2027-01-01. English GHDI narrative before the proverb on learning, between markers 3v and 4r. The prioress seeks support by letter. Does not verify delivery or a response.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P82",
@@ -2019,8 +2022,14 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://ebible.org/russyn/REV20.htm",
-      "verificationNote": "2026-11-08: specific Russian Synodal eBible RUSSYN chapters Revelation 19, 20, 21, 22 and 1 Corinthians 15 read directly; exact verse locators verified. Online distributor identifies translation as Public Domain, but the precise selected Russian print edition, biblical textual variants and final quote/publication rights are not comprehensively settled. This records modern translated biblical text, not direct inspection of the oldest Greek witnesses or a historical original autograph. Interpretative chronology Rev19->20 belongs to a marked reading, not a fact guaranteed by this source.",
-      "checkedAt": "2026-11-08"
+      "verificationNote": "2027-01-01: RUSSYN Rev 19:15 distinguishes the nations from the specific list of combatants at 19:19–21. In 20:3 deception is prevented, in 20:7–9 resumed. Identity of the battles is an interpretation. | 2026-11-08: specific Russian Synodal eBible RUSSYN chapters Revelation 19, 20, 21, 22 and 1 Corinthians 15 read directly; exact verse locators verified. Online distributor identifies translation as Public Domain, but the precise selected Russian print edition, biblical textual variants and final quote/publication rights are not comprehensively settled. This records modern translated biblical text, not direct inspection of the oldest Greek witnesses or a historical original autograph. Interpretative chronology Rev19->20 belongs to a marked reading, not a fact guaranteed by this source. | 2027-01-01. 1 Cor 15:10,14–20,57–58, Rev 21:1–5 and 22:1–5. The connection to the gate and the work of mercy is editorial. | 2027-01-01, 471. Откр. 20:11–15, два упоминания суда по делам и книга жизни. Сопоставление с главой 08 обозначено как богословское применение. В REF-P88, 1 Кор. 15:23–24, строки 379–380, ἔπειτα и εἶτα задают порядок, длительность промежутка словами не задана.",
+      "checkedAt": "2027-01-01",
+      "readingUrls": {
+        "rider": "https://ebible.org/russyn/REV19.htm",
+        "labour": "https://ebible.org/russyn/1CO15.htm",
+        "city": "https://ebible.org/russyn/REV21.htm",
+        "tree": "https://ebible.org/russyn/REV22.htm"
+      }
     },
     {
       "id": "REF-P83",
@@ -2128,8 +2137,11 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://www.sbl-site.org/resources/digital-texts/sbl-greek-new-testament/",
-      "verificationNote": "WAVE443 T-08 2026-11-11: DIRECTLY READ MODERN EDITED GREEK TEXT, NOT ANCIENT MANUSCRIPT: official Society of Biblical Literature catalog https://www.sbl-site.org/resources/digital-texts/sbl-greek-new-testament/ identifies Michael W Holmes ed SBL Greek New Testament (2010) and Faithlife/Logos cooperation; Greek text specifically Revelation 20:4–6 at https://www.biblegateway.com/passage/?search=Revelation+20%3A4-6&version=SBLGNT and 1 Corinthians 15:20–28 SBLGNT source at https://github.com/Faithlife/SBLGNT/blob/master/data/sblgnt/text/1Cor.txt . VERIFIED LEMMATA: Rev20:4 positive 'καὶ ἔζησαν καὶ ἐβασίλευσαν', Rev20:5 'οἱ λοιποὶ τῶν νεκρῶν οὐκ ἔζησαν'; verse4 also says 'τὰς ψυχὰς τῶν πεπελεκισμένων' [souls of beheaded]. 1Cor15:23 'ἔπειτα οἱ τοῦ Χριστοῦ ἐν τῇ παρουσίᾳ αὐτοῦ', v24 'εἶτα τὸ τέλος'. Grammatical sequencing does not itself quantify an interval or adjudicate Rev19-to-20 recapitulation or resurrection ontology. BibleGateway SBLGNT note apparatus gives microvariants about articles before χίλια at v4 and beginning of v5; these are PRESENTATION-LEVEL NOTES, not standalone inspection of NA28/UBS apparatus or Greek papyri, codices. No manuscript photographs, full textual-variant apparatus or editorial copying license independently verified; NO FULL_OBJECT status, no rights/publication clearance, no verdict on timeline from isolated words.",
-      "checkedAt": "2026-11-11"
+      "verificationNote": "2027-01-01: 1 Cor 15:23–24 in the Faithlife SBLGNT text, ἔπειτα and εἶτα mark order without specifying elapsed time. Modern edited text only. | WAVE443 T-08 2026-11-11: DIRECTLY READ MODERN EDITED GREEK TEXT, NOT ANCIENT MANUSCRIPT: official Society of Biblical Literature catalog https://www.sbl-site.org/resources/digital-texts/sbl-greek-new-testament/ identifies Michael W Holmes ed SBL Greek New Testament (2010) and Faithlife/Logos cooperation; Greek text specifically Revelation 20:4–6 at https://www.biblegateway.com/passage/?search=Revelation+20%3A4-6&version=SBLGNT and 1 Corinthians 15:20–28 SBLGNT source at https://github.com/Faithlife/SBLGNT/blob/master/data/sblgnt/text/1Cor.txt . VERIFIED LEMMATA: Rev20:4 positive 'καὶ ἔζησαν καὶ ἐβασίλευσαν', Rev20:5 'οἱ λοιποὶ τῶν νεκρῶν οὐκ ἔζησαν'; verse4 also says 'τὰς ψυχὰς τῶν πεπελεκισμένων' [souls of beheaded]. 1Cor15:23 'ἔπειτα οἱ τοῦ Χριστοῦ ἐν τῇ παρουσίᾳ αὐτοῦ', v24 'εἶτα τὸ τέλος'. Grammatical sequencing does not itself quantify an interval or adjudicate Rev19-to-20 recapitulation or resurrection ontology. BibleGateway SBLGNT note apparatus gives microvariants about articles before χίλια at v4 and beginning of v5; these are PRESENTATION-LEVEL NOTES, not standalone inspection of NA28/UBS apparatus or Greek papyri, codices. No manuscript photographs, full textual-variant apparatus or editorial copying license independently verified; NO FULL_OBJECT status, no rights/publication clearance, no verdict on timeline from isolated words.",
+      "checkedAt": "2027-01-01",
+      "readingUrls": {
+        "order": "https://github.com/Faithlife/SBLGNT/blob/master/data/sblgnt/text/1Cor.txt#L379-L380"
+      }
     },
     {
       "id": "REF-P89",
@@ -2219,8 +2231,8 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://history.hanover.edu/texts/engref/er80.html",
-      "verificationNote": "WAVE454 2026-11-13: FULL ONLINE HISTORICAL EDITORIAL TRANSCRIPTION directly read from Hanover Historical Texts, edited Gee & Hardy (1896), printed pp458–467, underlying Statutes of the Realm IV pt I p355 per editors; digitized transcription Heather Haralson 1998, Raluca Preotu 1999, Jonathan Perry 2001. Relevant original-law text in modern digital transcript at [Page 463] directly checked: from feast of the Nativity of St John Baptist next coming, inhabitants without lawful or reasonable excuse directed to attend their usual parish church or chapel on EVERY SUNDAY and other HOLY DAYS; statutory forfeiture TWELVE PENCE PER OFFENCE, to be levied by PARISH CHURCHWARDENS for benefit of POOR OF SAME PARISH. This is a statutory LIABILITY/collection rule, NOT an individual fine receipt, court conviction, parish-account audit, measured attendance rate, or proof of universal collection. Full transcribed law distinguishes public minister penalties and nonattendance sanction, includes 1552 prayerbook alterations; distinct from parliamentary original archival object HL/PO/PU/1/1558/1Eliz1n2 confirmed by UK Parliament REF-S84. Official National Archives research guide for Catholics discusses later recusancy records and parish churchwarden collections; this separate modern description cannot substitute for physical 1559 folio or local collection books. Digital editor and original statutes must not be conflated; no physical 1559 original images, page-by-page variants or parish ledgers inspected. HISTORICAL_EDITED_ACT_TEXT_DIRECT / ORIGINAL_ACT_PHYSICAL_UNREAD / READER_1559_TWELVE_PENCE_STATUTORY / LOCAL_PARISH_ENFORCEMENT_UNVERIFIED / EVIDENCE_HOLD / ARCHIVE_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD.",
-      "checkedAt": "2026-11-13"
+      "verificationNote": "WAVE454 2026-11-13: FULL ONLINE HISTORICAL EDITORIAL TRANSCRIPTION directly read from Hanover Historical Texts, edited Gee & Hardy (1896), printed pp458–467, underlying Statutes of the Realm IV pt I p355 per editors; digitized transcription Heather Haralson 1998, Raluca Preotu 1999, Jonathan Perry 2001. Relevant original-law text in modern digital transcript at [Page 463] directly checked: from feast of the Nativity of St John Baptist next coming, inhabitants without lawful or reasonable excuse directed to attend their usual parish church or chapel on EVERY SUNDAY and other HOLY DAYS; statutory forfeiture TWELVE PENCE PER OFFENCE, to be levied by PARISH CHURCHWARDENS for benefit of POOR OF SAME PARISH. This is a statutory LIABILITY/collection rule, NOT an individual fine receipt, court conviction, parish-account audit, measured attendance rate, or proof of universal collection. Full transcribed law distinguishes public minister penalties and nonattendance sanction, includes 1552 prayerbook alterations; distinct from parliamentary original archival object HL/PO/PU/1/1558/1Eliz1n2 confirmed by UK Parliament REF-S84. Official National Archives research guide for Catholics discusses later recusancy records and parish churchwarden collections; this separate modern description cannot substitute for physical 1559 folio or local collection books. Digital editor and original statutes must not be conflated; no physical 1559 original images, page-by-page variants or parish ledgers inspected. HISTORICAL_EDITED_ACT_TEXT_DIRECT / ORIGINAL_ACT_PHYSICAL_UNREAD / READER_1559_TWELVE_PENCE_STATUTORY / LOCAL_PARISH_ENFORCEMENT_UNVERIFIED / EVIDENCE_HOLD / ARCHIVE_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD. | 2027-01-01, 471. Акт 1559 года, издание Gee–Hardy, с. 463, от условия reasonable let до назначения средств бедным. Для более позднего счёта см. REF-P94 и C283. Сверены также REF-P25-1567, главы 19 и 26 по делению парламентской публикации.",
+      "checkedAt": "2027-01-01"
     },
     {
       "id": "REF-P94",
@@ -2238,8 +2250,11 @@
         "PUBLICATION_HOLD"
       ],
       "url": "https://archive.org/stream/recordsofstmicha00bishuoft/recordsofstmicha00bishuoft_djvu.txt",
-      "verificationNote": "WAVE455 2026-11-13: examined directly the Internet Archive plain text/OCR of Glasscock-edited 1882 printed transcription of parish accounts, PRINTED p64 (archive OCR lines 5351-5402). Within 1587 entry at foot of that account, separate 'Rec. of defaultes for absence.' followed by nine personal names (OCR lines 5383-5394) and explicit 'wherof delyvered to mr parsons to the use of the poore ixs.' (OCR line 5395); subsequent small distributions to named poor at lines 5397-5401. Thus a late-Elizabethan named PARISH COLLECTION/POOR RELIEF ACCOUNT entry can be distinguished from statutory forfeiture alone. Underlying 1587 parish accounting manuscript and printed p64 page IMAGE have NOT been directly visually inspected; PDF via web viewer fetch unavailable. OCR in printed sums especially on lines 5386-5392 is garbled and cannot prove exact per-person totals, or whether every named debt was actually remitted. Secondary scholarly note in Sedley Lynch Ware, The Elizabethan Parish in its Ecclesiastical and Financial Aspects (1908), n295, identifies Glasscock p64 as 9 named defaulters, mostly 12d except one 3s, but this is a SECONDARY paraphrase and cannot resolve distorted OCR or replace manuscript/printed-page visual check. Book metadata independently verified: Open Library OL7125275M, print London Elliot Stock 1882, xii+235 pp, cataloged under churchwardens' accounts; online IA digitized identifier recordsofstmicha00bishuoft. This is evidence of a 1587 PARISH ACCOUNT under Elizabeth I, NOT a 1559-or-1560 collection record, not proof of universal enforcement, not proof of all penalties paid, and not a visual facsimile collation. Original storage/custody requires Hertfordshire archives confirmation; present online access is TRANSCRIPTION/OCR_ONLY. HISTORICAL_1882_TRANSCRIPTION_OCR_READ / STORTFORD_1587_RECEIPT_RUBRIC / NINE_NAMED_ENTRIES / NINE_SHILLINGS_REPORTED_TRANSFER_TO_POOR / ORIGINAL_MANUSCRIPT_AND_PRINT_PAGE_VISUAL_HOLD / PARTICULAR_PAYMENTS_AND_TOTALS_UNRESOLVED / 1559_FIRST_YEAR_ENFORCEMENT_UNVERIFIED / EVIDENCE_HOLD / ARCHIVE_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD. WAVE456_ARCHIVE_CUSTODY_CHECK, 2026-11-13: secondary local-history account https://www.stortfordhistory.co.uk/guide4/church_wardens.html reports that St Michael's parish records stayed with parish authorities until 1963 and were transferred to Hertfordshire Record Office (now HALS). This is a SECONDARY CUSTODY LEAD for the parish corpus, not an independently verified exact repository shelfmark or location of the specific 1587 manuscript folio. It also discusses a different PARISH REGISTER (starting 1561), which must NOT be conflated with churchwardens' financial accounts. The Hertfordshire Record Society edition Stephen S. Doree, Early Churchwardens' Accounts of Bishop's Stortford 1431-1558 (vol. 10, 1994-1995), ends BEFORE the Uniformity Act 1559 and does not answer first-year enforcement. The guide says Glasscock's publication 1881, but the Library of Congress catalog 1904, Open Library OL7125275M and IA item metadata agree on printed edition 1882; retain 1882. IA lists a page-image PDF of scan item recordsofstmicha00bishuoft and UPenn Online Books Page indexes HathiTrust page images, but direct page-64 visual retrieval did not succeed using currently accessible viewers; no screenshot, manuscript photograph, exact 1587 folio signature or individual receipt amount verified. After two scoped searches STOP_DISCOVERY; pursue exact HALS archival locator/page image or independent P0 T-03/T-08/H-08, do not add duplicate REF or remove HOLD. CUSTODY_CANDIDATE_HERTFORDSHIRE_RECORD_OFFICE_NOT_ITEM_CONFIRMED / PARISH_REGISTER_NOT_ACCOUNTS / DOREE_1431_1558_NOT_1559 / PRINT_1882_BIBLIOGRAPHY_VERIFIED / PRINT_PAGE64_IMAGE_UNREAD / STOP_DISCOVERY / ORIGINAL_MANUSCRIPT_AND_PRINT_PAGE_VISUAL_HOLD / ARCHIVE_HOLD / EVIDENCE_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD.",
-      "checkedAt": "2026-11-13"
+      "verificationNote": "2027-01-01 WAVE471. PRINT_PAGE64_VISUALLY_CHECKED. Glasscock 1882, p. 64 (IA leaf 82), 1587, absence rubric. First name Timothie Archer, 3s. Eight other entries at 12d each. Stated transfer for poor 9s, followed by 6d, 8d, 10d. Both sums are 132d. This reconciles the printed lines, not each underlying offence or receipt. ORIGINAL_MANUSCRIPT_HOLD / 1559_FIRST_YEAR_ENFORCEMENT_UNVERIFIED / RIGHTS_HOLD / PUBLICATION_HOLD. Prior OCR-only status superseded for the printed page alone. Historical notes follow. WAVE455 2026-11-13: examined directly the Internet Archive plain text/OCR of Glasscock-edited 1882 printed transcription of parish accounts, PRINTED p64 (archive OCR lines 5351-5402). Within 1587 entry at foot of that account, separate 'Rec. of defaultes for absence.' followed by nine personal names (OCR lines 5383-5394) and explicit 'wherof delyvered to mr parsons to the use of the poore ixs.' (OCR line 5395); subsequent small distributions to named poor at lines 5397-5401. Thus a late-Elizabethan named PARISH COLLECTION/POOR RELIEF ACCOUNT entry can be distinguished from statutory forfeiture alone. Underlying 1587 parish accounting manuscript and printed p64 page IMAGE have NOT been directly visually inspected; PDF via web viewer fetch unavailable. OCR in printed sums especially on lines 5386-5392 is garbled and cannot prove exact per-person totals, or whether every named debt was actually remitted. Secondary scholarly note in Sedley Lynch Ware, The Elizabethan Parish in its Ecclesiastical and Financial Aspects (1908), n295, identifies Glasscock p64 as 9 named defaulters, mostly 12d except one 3s, but this is a SECONDARY paraphrase and cannot resolve distorted OCR or replace manuscript/printed-page visual check. Book metadata independently verified: Open Library OL7125275M, print London Elliot Stock 1882, xii+235 pp, cataloged under churchwardens' accounts; online IA digitized identifier recordsofstmicha00bishuoft. This is evidence of a 1587 PARISH ACCOUNT under Elizabeth I, NOT a 1559-or-1560 collection record, not proof of universal enforcement, not proof of all penalties paid, and not a visual facsimile collation. Original storage/custody requires Hertfordshire archives confirmation; present online access is TRANSCRIPTION/OCR_ONLY. HISTORICAL_1882_TRANSCRIPTION_OCR_READ / STORTFORD_1587_RECEIPT_RUBRIC / NINE_NAMED_ENTRIES / NINE_SHILLINGS_REPORTED_TRANSFER_TO_POOR / ORIGINAL_MANUSCRIPT_AND_PRINT_PAGE_VISUAL_HOLD / PARTICULAR_PAYMENTS_AND_TOTALS_UNRESOLVED / 1559_FIRST_YEAR_ENFORCEMENT_UNVERIFIED / EVIDENCE_HOLD / ARCHIVE_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD. WAVE456_ARCHIVE_CUSTODY_CHECK, 2026-11-13: secondary local-history account https://www.stortfordhistory.co.uk/guide4/church_wardens.html reports that St Michael's parish records stayed with parish authorities until 1963 and were transferred to Hertfordshire Record Office (now HALS). This is a SECONDARY CUSTODY LEAD for the parish corpus, not an independently verified exact repository shelfmark or location of the specific 1587 manuscript folio. It also discusses a different PARISH REGISTER (starting 1561), which must NOT be conflated with churchwardens' financial accounts. The Hertfordshire Record Society edition Stephen S. Doree, Early Churchwardens' Accounts of Bishop's Stortford 1431-1558 (vol. 10, 1994-1995), ends BEFORE the Uniformity Act 1559 and does not answer first-year enforcement. The guide says Glasscock's publication 1881, but the Library of Congress catalog 1904, Open Library OL7125275M and IA item metadata agree on printed edition 1882; retain 1882. IA lists a page-image PDF of scan item recordsofstmicha00bishuoft and UPenn Online Books Page indexes HathiTrust page images, but direct page-64 visual retrieval did not succeed using currently accessible viewers; no screenshot, manuscript photograph, exact 1587 folio signature or individual receipt amount verified. After two scoped searches STOP_DISCOVERY; pursue exact HALS archival locator/page image or independent P0 T-03/T-08/H-08, do not add duplicate REF or remove HOLD. CUSTODY_CANDIDATE_HERTFORDSHIRE_RECORD_OFFICE_NOT_ITEM_CONFIRMED / PARISH_REGISTER_NOT_ACCOUNTS / DOREE_1431_1558_NOT_1559 / PRINT_1882_BIBLIOGRAPHY_VERIFIED / PRINT_PAGE64_IMAGE_UNREAD / STOP_DISCOVERY / ORIGINAL_MANUSCRIPT_AND_PRINT_PAGE_VISUAL_HOLD / ARCHIVE_HOLD / EVIDENCE_HOLD / RIGHTS_HOLD / PUBLICATION_HOLD.",
+      "checkedAt": "2027-01-01",
+      "readingUrls": {
+        "print64": "https://archive.org/download/recordsofstmicha00bishuoft/page/64.jpg"
+      }
     },
     {
       "id": "REF-P95",
@@ -4618,6 +4633,118 @@
       "url": "https://archive.org/details/werkekritischege11luthuoft",
       "verificationNote": "2026-12-22: S. XLIII — «Handschrift Bos. o. 17A … 116 Blätter in Oktav … von alter Hand beziffert 17–26; 28–51; 76–147», запись от 2 ноября 1522 г. указана на «Bl. 138b–139a» под заголовком «Anno 23 de np … Ptinent ista ad Euä: sup de coena»; S. XLIV — «Die jetzt mit 57–68 bezeichneten Blätter haben auch eine alte Zählung von 64–75» (это листы, перенесённые в 17a, в 1963 г. возвращены). Читано по машинному распознаванию; фрактура распознана неровно",
       "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "REF-P113",
+      "documentYear": 1508,
+      "title": "Johann Geiler von Kaysersberg, Die Emeis, 20 March 1508, German text in GHDI",
+      "evidenceClass": "A1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "holds": [
+        "ARCHIVE_HOLD",
+        "RIGHTS_HOLD",
+        "PUBLICATION_HOLD"
+      ],
+      "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4205",
+      "checkedAt": "2027-01-01",
+      "verificationNote": "GHDI 4205 after Ruth Kastner (ed.), Quellen zur Reformation 1517–1555, Darmstadt, 1994, pp. 31–36. Building the anthill and arguments III–V, especially the four spheres in IV. No identification of this programme with Luther. Edited text, not an early print inspection. | 2027-01-01. GHDI German sermon, seventh property of ants, poor under the roof, qualifications of delegates and the fourth argument on local action. | 2027-01-01, 471. Гейлер, Die Emeis, пятый довод, от Zů dem fünfften до возражения о подражании начальникам. Рассказ о пастухе передан по проповеди, его атрибуция Григорию отдельно не устанавливалась."
+    },
+    {
+      "id": "REF-P114",
+      "documentYear": 1524,
+      "title": "Konrad Grebel and fellow signers to Thomas Müntzer, 5 September 1524, German text in GHDI",
+      "evidenceClass": "A1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "holds": [
+        "ARCHIVE_HOLD",
+        "RIGHTS_HOLD",
+        "PUBLICATION_HOLD"
+      ],
+      "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4313",
+      "checkedAt": "2027-01-01",
+      "verificationNote": "GHDI 4313 after L. von Muralt and W. Schmid (eds.), Quellen zur Geschichte der Täufer in der Schweiz I, Zürich, 1952, pp. 13–19. Section on baptism and the preceding treatment of the sword. Binding and loosing, faith and the status of children. Companion translation REF-P71 is not an independent letter. No autograph inspection or proof of delivery. | 2027-01-01, 471. Немецкий текст письма к Мюнцеру от 5 сентября, просьба об ответе и последние строки о гонце до подписи. Ожидание ответа не доказывает доставки."
+    },
+    {
+      "id": "REF-P115",
+      "documentYear": 1525,
+      "title": "Zwölf Artikel, Memmingen 1525, German text in GHDI",
+      "evidenceClass": "A1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "holds": [
+        "ARCHIVE_HOLD",
+        "RIGHTS_HOLD",
+        "PUBLICATION_HOLD"
+      ],
+      "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4323",
+      "checkedAt": "2027-01-01",
+      "verificationNote": "GHDI 4323 after Günther Franz (ed.), Quellen zur Geschichte des Bauernkrieges, Darmstadt, 1963, pp. 174–179. Articles III and XII. The shepherd and the highest are paired in III. Compare Robinson at REF-P76, a distinct earlier English edition. Neither presentation is a collation of individual 1525 impressions. | 2027-01-01. Article II, paragraphs beginning Seien wir des Willen and Was überbleibt. Two successive allocations after maintenance of the pastor and his household. | 2027-01-01, 471. Статья II, абзацы Was überbleibt и Auch ob Sach were. Сопоставлено с REF-P76, II, последняя фраза перед малой десятиной. В тексте Франца есть Landsteuer, Робинсон говорит о вынужденном отъезде. Поход — контекстуальное прочтение raisen, происхождение расхождения и чтение каждого оттиска 1525 года не установлены."
+    },
+    {
+      "id": "REF-P116",
+      "documentYear": 1876,
+      "title": "Russian Synodal Bible, eBible RUSSYN, selected OT and NT passages for the book on the Reformation",
+      "evidenceClass": "A1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "holds": [
+        "ARCHIVE_HOLD",
+        "RIGHTS_HOLD",
+        "PUBLICATION_HOLD"
+      ],
+      "url": "https://ebible.org/russyn/2KI22.htm",
+      "checkedAt": "2027-01-01",
+      "verificationNote": "Direct reading of RUSSYN 4 Kings 22:3–13 and 23:1–3, report on the silver, reading of the book before the king and then before the people. Matthew 5:23–24 on reconciliation compared with the reference to Matthew 5 in article II of REF-P10. Publication year identifies the Synodal translation, not a printed witness inspected here. Matthew 18:15–17 distinguishes the private meeting, the one or two companions and the church. Compare Matthew 5:23–24. The exact verses are an editorial selection. | 2027-01-01. Gen 3:8,22–24; 15:1–6; 17:15–21; 21:1–3,12; 22:1–13. Isaiah 1:10–20, Jer 7:1–15, Ezek 8:7–12 and Amos 5:21–24. Acts 2:37–42. 1 Cor 10:16–22; 11:20–26,33–34. Rom 4:1–12,17–25; Gal 3:6–14; Eph 2:8–10; James 2:14–26; Heb 11:17–19. Russian e-text, not a reconstruction of sixteenth-century proof texts. | 2027-01-01, 471. 4 Цар. 22:14–20 и 23:25–27. Олдама различает судьбу Иосии и бедствие города. Соседство похвалы царю и суда над Иудеей сохраняет оба вывода. | 2027-01-01, 471. Иак. 2:14–26 и Евр. 11:17–19, 30–31. Указаны оба действия Раав в Иак. 2:25. Сопоставление веры и дел в двух посланиях дано как богословский довод автора. Ранее рассмотренные REF-P14, IV и VI, REF-P20, X, REF-P77, вопрос 63, перепроверены по опубликованным переводам.",
+      "readingUrls": {
+        "josiah": "https://ebible.org/russyn/2KI23.htm",
+        "gift": "https://ebible.org/russyn/MAT05.htm",
+        "brother": "https://ebible.org/russyn/MAT18.htm",
+        "eden": "https://ebible.org/russyn/GEN03.htm",
+        "stars": "https://ebible.org/russyn/GEN15.htm",
+        "promise": "https://ebible.org/russyn/GEN17.htm",
+        "birth": "https://ebible.org/russyn/GEN21.htm",
+        "isaac": "https://ebible.org/russyn/GEN22.htm",
+        "gate": "https://ebible.org/russyn/JER07.htm",
+        "temple": "https://ebible.org/russyn/EZK08.htm",
+        "hands": "https://ebible.org/russyn/ISA01.htm",
+        "justice": "https://ebible.org/russyn/AMO05.htm",
+        "pentecost": "https://ebible.org/russyn/ACT02.htm",
+        "abraham": "https://ebible.org/russyn/ROM04.htm",
+        "galatia": "https://ebible.org/russyn/GAL03.htm",
+        "grace": "https://ebible.org/russyn/EPH02.htm",
+        "living": "https://ebible.org/russyn/JAS02.htm",
+        "trial": "https://ebible.org/russyn/HEB11.htm",
+        "bread": "https://ebible.org/russyn/1CO10.htm",
+        "wait": "https://ebible.org/russyn/1CO11.htm"
+      }
+    },
+    {
+      "id": "REF-P117",
+      "documentYear": 1527,
+      "title": "Die Schleitheimer Artikel, GHDI German transcription after Museum Schleitheim",
+      "evidenceClass": "A1",
+      "accessState": "PARTIAL_OBJECT",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
+      "rightsState": "RIGHTS_UNKNOWN",
+      "publicationState": "REFERENCE",
+      "holds": [
+        "ARCHIVE_HOLD",
+        "RIGHTS_HOLD",
+        "PUBLICATION_HOLD"
+      ],
+      "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4315",
+      "checkedAt": "2027-01-01",
+      "verificationNote": "GHDI document 4315 DE, article I last sentence with references (Matt. 27), II final two sentences (Matth. 18 followed by the requirement before breaking bread, no explicit Mt. 5), III opening, VI opening two paragraphs. The source credit points to Museum Schleitheim (REF-P24). Checked museum online text, article I closing references and end of II, both agree here. Dependent texts, not independent impressions. REF-P10 EN reads Mt. 28 in I and Mt. 5 in II. No inference about the lost exemplar, the translator, or the point of origin of these differences. No new image collation. | 2027-01-01. Article III expressly invokes two tables. Compare 1 Cor 10:16–22. The juxtaposition with 1 Cor 11:20–34 is editorial. | 2027-01-01, 471. Статья V, абзац Dieser aber sol erhalten werden. Условие нужды, требование свидетелей и гласное обличение сопоставлены с REF-P10, V, английская публикация. Сверка раннего печатного экземпляра остаётся отдельной задачей."
     }
   ]
 }

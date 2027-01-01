@@ -8,6 +8,26 @@ D=Path(__file__).resolve().parent
 CH=D/"episode10_england_scotland_1534_1581_manuscript.md"
 
 class EnglandScotlandTests(unittest.TestCase):
+    def test_wave471_printed_page_64_receipt_and_sums(self):
+        manifest = json.loads((D / "acquisition-manifest-v1.json").read_text(encoding="utf-8"))
+        record, = (r for r in manifest["sourceRecords"] if r["id"] == "REF-P94")
+        self.assertEqual(record["actualBytes"], 547103)
+        self.assertEqual(record["sha256"], "c310242e00a6375e44786ad4e54c46f28642cbe929f76141a3d465a5c846fc86")
+        self.assertEqual(record["accessState"], "PARTIAL_OBJECT")
+        registry = json.loads((D / "source-registry-v1.json").read_text(encoding="utf-8"))
+        source, = (r for r in registry["sources"] if r["id"] == record["id"])
+        self.assertEqual(record["downloadAccess"], source["readingUrls"]["print64"])
+        self.assertTrue(record["downloadAccess"].endswith("/recordsofstmicha00bishuoft/page/64.jpg"))
+        text = CH.read_text(encoding="utf-8")
+        reader, apparatus = text.split("\n---\n", 1)
+        for marker in ("три шиллинга", "восьми имён", "одиннадцать шиллингов",
+                       "шесть пенсов, восемь пенсов и десять пенсов", "ровно три службы"):
+            self.assertIn(marker, reader.lower())
+        for marker in ("iijs.", "xijd.", "ixs.", "vjd.", "viijd.", "xd.", "132 пенса"):
+            self.assertIn(marker, apparatus)
+        self.assertNotIn("изображение печатной страницы ещё не сверены", reader)
+        self.assertIn("ORIGINAL_MANUSCRIPT_HOLD", apparatus)
+
     def test_historical_chapter_and_publication_hold(self):
         chapter=CH.read_text(encoding="utf-8")
         self.assertTrue(chapter.startswith("# Эпизод 10."))
@@ -132,13 +152,13 @@ class EnglandScotlandTests(unittest.TestCase):
         for marker in (
             "5351-5402",
             "STORTFORD_1587_RECEIPT_RUBRIC",
-            "ORIGINAL_MANUSCRIPT_AND_PRINT_PAGE_VISUAL_HOLD",
+            "ORIGINAL_MANUSCRIPT_HOLD",
             "1559_FIRST_YEAR_ENFORCEMENT_UNVERIFIED",
         ):
             with self.subTest(marker=marker):
                 self.assertIn(marker, entry["verificationNote"])
         for marker in ("REF-P94", "1882", "с.64",
-                       "не просмотрены", "1587", "1559"):
+                       "рукописный лист не просмотрен", "1587", "1559"):
             self.assertIn(marker, apparatus)
         for hold in ("EVIDENCE_HOLD", "ARCHIVE_HOLD",
                      "RIGHTS_HOLD", "PUBLICATION_HOLD"):
@@ -178,9 +198,9 @@ class EnglandScotlandTests(unittest.TestCase):
             "PARISH_REGISTER_NOT_ACCOUNTS",
             "DOREE_1431_1558_NOT_1559",
             "PRINT_1882_BIBLIOGRAPHY_VERIFIED",
-            "PRINT_PAGE64_IMAGE_UNREAD",
+            "PRINT_PAGE64_VISUALLY_CHECKED",
             "STOP_DISCOVERY",
-            "ORIGINAL_MANUSCRIPT_AND_PRINT_PAGE_VISUAL_HOLD",
+            "ORIGINAL_MANUSCRIPT_HOLD",
         ):
             with self.subTest(required=required):
                 self.assertIn(required, target["verificationNote"])
@@ -198,8 +218,8 @@ class EnglandScotlandTests(unittest.TestCase):
             with self.subTest(marker=marker):
                 self.assertIn(marker, section)
         ch = CH.read_text(encoding="utf-8")
-        self.assertIn("сведения доступны нам по опубликованной", ch)
-        self.assertIn("оригинальный рукописный лист и изображение", ch)
+        self.assertIn("снимок печатной с. 64", ch)
+        self.assertIn("Чтобы проверить чтение издателя, нужен оригинальный рукописный лист", ch)
         self.assertEqual(
             sum("PUBLICATION_HOLD" in x["holds"] for x in registry["sources"]),
             registry["sourceCount"],

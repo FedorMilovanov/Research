@@ -8,6 +8,11 @@ from pathlib import Path
 import json
 import unittest
 
+if __package__:
+    from .validate_corpus import EXPECTED_CLAIM_IDS
+else:
+    from validate_corpus import EXPECTED_CLAIM_IDS
+
 HERE = Path(__file__).resolve().parent
 BOOKS = {
     7: HERE / "episode07_luther_peasants_war_1524_1525_manuscript.md",
@@ -222,7 +227,7 @@ class ReformationAdversarialSevenNineTests(unittest.TestCase):
         ids = [int(line.split(" |", 1)[0][3:])
                for line in lines if line.startswith("| C")
                and len(line) > 3 and line[3].isdigit()]
-        self.assertEqual(ids, list(range(1, 413)))
+        self.assertEqual(ids, list(EXPECTED_CLAIM_IDS))
         plan = (HERE / "SELF_PLAN.md").read_text(encoding="utf-8")
         self.assertIn("ИСТОРИЧЕСКИЙ СРЕЗ ВОЛНЫ 385", plan)
         self.assertIn("RF-EDIT-10-12", plan)
