@@ -328,6 +328,17 @@ class BookContinuityTests(unittest.TestCase):
         self.assertIn("95 общих статей", claims)
         self.assertIn("92", claims)
 
+    def test_schleitheim_english_witness_has_precise_locations_only(self):
+        rows = json.loads((HERE / "source-registry-v1.json").read_text(encoding="utf-8"))["sources"]
+        item = next(row for row in rows if row["id"] == "REF-P10")
+        self.assertIn("germanhistorydocs.org/en/", item["url"])
+        self.assertEqual(item["accessState"], "PARTIAL_OBJECT")
+        self.assertEqual(item["locatorState"], "EXACT_LOCATOR_VERIFIED")
+        for hold in ("ARCHIVE_HOLD", "RIGHTS_HOLD", "PUBLICATION_HOLD"):
+            self.assertIn(hold, item["holds"])
+        for detail in ("article I ", "II final paragraph", "III opening", "VI opening", "VD16 S 1882 not collated"):
+            self.assertIn(detail, item["verificationNote"])
+
     def test_german_witnesses_are_distinct_from_translations(self):
         rows = json.loads((HERE / "source-registry-v1.json").read_text(encoding="utf-8"))["sources"]
         registry = {row["id"]: row for row in rows}

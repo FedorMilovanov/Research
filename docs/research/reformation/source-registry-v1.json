@@ -333,16 +333,16 @@
       "title": "Schleitheim Confession (GHDI English)",
       "evidenceClass": "A1",
       "accessState": "PARTIAL_OBJECT",
-      "locatorState": "COARSE_LOCATOR_ONLY",
+      "locatorState": "EXACT_LOCATOR_VERIFIED",
       "rightsState": "RIGHTS_UNKNOWN",
       "publicationState": "REFERENCE",
       "holds": [
-        "LOCATOR_HOLD",
+        "ARCHIVE_HOLD",
         "RIGHTS_HOLD",
         "PUBLICATION_HOLD"
       ],
       "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/an-anabaptist-confession-of-faith-the-schleitheim-articles-1527",
-      "verificationNote": "2027-01-01: The transition from article II to III ties the timing of admonition to breaking bread. The comparison with Matthew 5:23–24 at REF-P116 is editorial. GHDI prints Matthew 5 without a verse number. | translation of 1527 articles; original German critical edition not collated",
+      "verificationNote": "GHDI English transcription from William R. Estep Jr., ed., Anabaptist Beginnings (1976), pp. 100–05. Checked article I (request for baptism), II final paragraph and III opening (before breaking bread), VI opening two paragraphs (sword and ban). These locations apply only to the English text on GHDI. VD16 S 1882 not collated. 2027-01-01: The transition from article II to III ties the timing of admonition to breaking bread. The comparison with Matthew 5:23–24 at REF-P116 is editorial. GHDI prints Matthew 5 without a verse number. | translation of 1527 articles; original German critical edition not collated",
       "checkedAt": "2027-01-01"
     },
     {
