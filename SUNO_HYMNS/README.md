@@ -30,6 +30,8 @@ The root Research authority and evidence policy remain controlling. Nothing in t
 
 ## Directory map
 
+- **../HYMNS_RESEARCH/handoff/main-integration/** — как свести в `main` параллельные полосы по рождественскому циклу: порядок слияния, ожидаемые числа реестров, карта «кто что проверяет», журнал расхождений. Исследование и реестры — в `HYMNS_RESEARCH/` (переезд 2026-12-28).
+
 - **SUNO/README.md** — production workflow and state model.
 - **SUNO/STATUS_LEDGER.md** — known prepared works, incomplete checks and publication boundaries.
 - **SUNO/PUBLICATION_LANE.md** — the bridge to the channel standards: which repository is normative for markup and comment layout, the three copy files, the five gates, and the eight traps that already cost a release. Read this before editing any copy.

@@ -1,0 +1,327 @@
+From 534d9bad5122c4165ffb1db5667ca1e862ba53fb Mon Sep 17 00:00:00 2001
+From: arena <arena@example.invalid>
+Date: Tue, 29 Dec 2026 02:11:03 +0000
+Subject: [PATCH] content(hymnsforgod): cycle-2027 corrections on 776cdd6, Knox
+ scoped
+
+Third revision of the same correction series, re-based on the current tree
+(776cdd6). The hark correction of series 0002 stays withdrawn: the hark post
+was rewritten upstream and the sentence it targeted no longer exists.
+
+Included:
+
+* silent-night: the lost 1818 Urschrift is no longer used as a locator for the
+  scoring; the composition is described by the Silent Night Society from the
+  lost first manuscript.
+* article, refrain tense: "Is born for thee" is present tense, i.e. Latin
+  *est natus* (printed 1693), not Daniel's *nascetur*.
+* article, fifth stanza: A&M 1861 rewrote Neale's Adonai stanza ("Ruler and
+  Lord ... in Sinai ... Thy Law") as "O come, O come, Thou Lord of Might ...
+  on Sinai's height".
+* article, derivation: the absence of Sapientia / Rex gentium is not caused by
+  the Russian text following a later English edition; the five-stanza base
+  never had them and Coffin supplied them in English in 1916. The article also
+  contradicted itself here (line 76 said "not a consequence of translation",
+  line 90 still said "therefore").
+* article, Knox 1939: scoped to "the first complete translation of all the
+  antiphons printed as one seven-stanza hymn by one author", with two
+  predecessors named - the anonymous metrical English of the eight Sarum
+  "O"s in Harley MS 45 (printed by Green, 1885), which is eight separate
+  antiphons rather than one hymn, and Hope 1846, whose antiphons are separate
+  hymns for 17-23 December.
+
+Cross-review note: the scope of the Knox sentence follows the neighbour lane's
+reading of Green 1885 (Harley MS 45); the claim that it does not touch Knox was
+checked here against the search index of the same scan and holds.
+---
+ .../hymnsforgod-scheduled-poster.yml          |  6 ++---
+ .../hymnsforgod-veni-emmanuel-big-article.md  |  8 +++----
+ .../cycle-2027-01-christmas/manifest.json     |  6 ++---
+ .../posts/hymnsforgod-silent-night-1818.json  |  4 ++--
+ .../cycle-2027-01-christmas/release-2027.json | 24 +++++++++----------
+ .../cycle-2027-01-redated/manifest.json       |  6 ++---
+ .../cycle-2027-01-redated/release-2027.json   | 24 +++++++++----------
+ 7 files changed, 39 insertions(+), 39 deletions(-)
+
+diff --git a/.github/workflows/hymnsforgod-scheduled-poster.yml b/.github/workflows/hymnsforgod-scheduled-poster.yml
+index 8501b72..e148b69 100644
+--- a/.github/workflows/hymnsforgod-scheduled-poster.yml
++++ b/.github/workflows/hymnsforgod-scheduled-poster.yml
+@@ -58,7 +58,7 @@ jobs:
+       PROFILE_PATH: content/telegram/channels/hymnsforgod.json
+       BINDING_PATH: content/telegram/channels/hymnsforgod-target-binding.json
+       RELEASE_PATH: content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+-      RELEASE_DIGEST: sha256:b9fc78b6c91f524722f7d73e2d673b51be265a4ad652116b5903d225dea4f981
++      RELEASE_DIGEST: sha256:c4442f1530cf96a40fae0006655bbddbbf6e1978adaa6d44df71758e830c7552
+       STATE_DIR: .state/lordchrist
+       RELEASE_RELATIVE_DIR: content/telegram/hymnsforgod/cycle-2027-01-redated-v3
+       LEDGER_RELATIVE_PATH: content/telegram/hymnsforgod/cycle-2027-01-redated-v3/ledger.json
+@@ -169,7 +169,7 @@ jobs:
+       PROFILE_PATH: content/telegram/channels/hymnsforgod.json
+       BINDING_PATH: content/telegram/channels/hymnsforgod-target-binding.json
+       RELEASE_PATH: content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+-      RELEASE_DIGEST: sha256:b9fc78b6c91f524722f7d73e2d673b51be265a4ad652116b5903d225dea4f981
++      RELEASE_DIGEST: sha256:c4442f1530cf96a40fae0006655bbddbbf6e1978adaa6d44df71758e830c7552
+       STATE_BRANCH: state/lordchrist-telegram
+       RELEASE_RELATIVE_DIR: content/telegram/hymnsforgod/cycle-2027-01-redated-v3
+       ENVELOPE_PATH: .runtime/hymns-dispatch.json
+@@ -514,7 +514,7 @@ jobs:
+       PROFILE_PATH: content/telegram/channels/hymnsforgod.json
+       BINDING_PATH: content/telegram/channels/hymnsforgod-target-binding.json
+       RELEASE_PATH: content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+-      RELEASE_DIGEST: sha256:b9fc78b6c91f524722f7d73e2d673b51be265a4ad652116b5903d225dea4f981
++      RELEASE_DIGEST: sha256:c4442f1530cf96a40fae0006655bbddbbf6e1978adaa6d44df71758e830c7552
+       STATE_BRANCH: state/lordchrist-telegram
+       RELEASE_RELATIVE_DIR: content/telegram/hymnsforgod/cycle-2027-01-redated-v3
+       ENVELOPE_PATH: .runtime/hymns-dispatch.json
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md b/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md
+index f02f176..651117e 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md
+@@ -65,11 +65,11 @@
+ 
+ ## Английский поворот: от «родится для тебя» к «придёт к тебе»
+ 
+-Перелом случился в Англии викторианской эпохи. Джон Мейсон Нил, опираясь на латинский текст в издании Германа Даниэля *Thesaurus Hymnologicus* (1844), в 1851 году выполнил поэтический английский перевод, получивший широкое хождение — он начинался словами «Draw nigh, draw nigh, Emmanuel» («Приблизься, приблизься, Эммануил»). В этой первой редакции припев звучал точно по латыни: «Эммануил родится для тебя, о Израиль» (*Is born for thee, O Israel*); в следующей редакции для *Hymnal Noted* (1855) Нил писал уже *shall be born*.
++Перелом случился в Англии викторианской эпохи. Джон Мейсон Нил, опираясь на латинский текст в издании Германа Даниэля *Thesaurus Hymnologicus* (1844), в 1851 году выполнил поэтический английский перевод, получивший широкое хождение — он начинался словами «Draw nigh, draw nigh, Emmanuel» («Приблизься, приблизься, Эммануил»). В этой первой редакции припев стоял в настоящем времени: «Эммануил рождается для тебя, о Израиль» (*Is born for thee, O Israel*) — это точная передача латинской формы *est natus*, засвидетельствованной печатно ещё в 1693 году; в тексте Даниэля, который Нил держал в руках, стоит будущее *nascetur* («родится»), так что Нил следовал одной из двух латинских ветвей. В следующей редакции для *Hymnal Noted* (1855) он писал уже *shall be born*.
+ 
+-Но в *Hymns Ancient & Modern* (1861) — сборнике, который стал стандартом для англиканских церквей империи, — текст был пересмотрен (правки часто приписывают Генри Уильяму Бейкеру), и знакомая нам сегодня версия начинается уже с «O come, O come, Emmanuel» («Приди, приди, Эммануил») — а в припеве вместо «родится для тебя» стоит «придёт к тебе» (*shall come to thee, O Israel*). Обращение к Израилю сохранено, но обещание смягчено: рождение «для тебя» заменено пришествием «к тебе».
++Но в *Hymns Ancient & Modern* (1861) — сборнике, который стал стандартом для англиканских церквей империи, — текст был пересмотрен (правки часто приписывают Генри Уильяму Бейкеру), и знакомая нам сегодня версия начинается уже с «O come, O come, Emmanuel» («Приди, приди, Эммануил») — а в припеве вместо «родится для тебя» стоит «придёт к тебе» (*shall come to thee, O Israel*). Обращение к Израилю сохранено, но обещание смягчено: рождение «для тебя» заменено пришествием «к тебе». Пересмотр не сводился к припеву: пятая строфа Нила («Ruler and Lord, draw nigh, draw nigh! / Who to Thy flock in Sinai / Didst give, of ancient times, Thy Law, / In cloud and majesty and awe») в сборнике переписана как «O come, O come, Thou Lord of Might… on Sinai's height» — тот же антифон Adonai, но иными словами.
+ 
+-Две недостающие строфы получили широкие английские переводы только в XX веке. Генри Слоун Коффин в 1916 году перевёл Sapientia («Премудрость с высоты») и Rex gentium — в виде строфы о «Желанном народов» (*Desire of nations*). Известный полный английский семистрофный перевод всех антифонов, выполненный одним автором, — работа Рональда Нокса в *Westminster Hymnal* (1939).
++Две недостающие строфы получили широкие английские переводы только в XX веке. Генри Слоун Коффин в 1916 году перевёл Sapientia («Премудрость с высоты») и Rex gentium — в виде строфы о «Желанном народов» (*Desire of nations*). Первый полный перевод всех антифонов, **напечатанный как один семистрофный гимн одного автора**, — работа Рональда Нокса в *Westminster Hymnal* (1939). Английский стихотворный ряд антифонов старше Реформации: в Harley MS 45 латинский текст восьми сарумских «O» сопровождается анонимным метрическим переводом каждого (напечатан Грином в 1885 году) — но это восемь отдельных антифонов, а не один гимн. Ближайший печатный предшественник, А. Дж. Бересфорд Хоуп (*Sacred Hymns and Anthems*, 1846), перевёл все антифоны, но тоже как отдельные гимны на дни 17–23 декабря.
+ 
+ ## Русский текст: перевод с перевода
+ 
+@@ -87,7 +87,7 @@
+ 
+ Здесь видны следы долгой дороги: образ «власти тёмных сил» в латыни отсутствует — там народ «стонет в изгнании» и «лишён Сына Божия», а также строф Sapientia и Rex gentium в русском варианте нет. При этом припев по-прежнему прямо обращён к Израилю. Существуют и другие русские переводы (в каталогах текстов песен значатся, в частности, Роман Касевич, «Новая Земля» из Минска, Ксения Бондар-Павловская, Moscow Worship Band); их точность здесь не оценивается — это свидетельства бытования текста, а не практики конкретной церкви.
+ 
+-Почему так вышло? Русская песня переводилась не с латыни, а с английского, который был в ходу в протестантской среде, — и уже в его поздней редакции: в припеве «придёт» вместо «родится». Поэтому строф Sapientia и Rex gentium в русском варианте нет. Русскому слушателю знакома мелодия и настроение гимна, но не полный текст его семи «O».
++Почему так вышло? Русская песня переводилась не с латыни, а с английского, который был в ходу в протестантской среде, — и уже в его поздней редакции: в припеве «придёт» вместо «родится». Строф Sapientia и Rex gentium в русском варианте нет не поэтому: их не было и в пятистрофной английской основе, а по-английски их дописал только Генри Слоун Коффин в 1916 году. Русский текст состоит из трёх строф, и ни одна из них этим двум не соответствует. Русскому слушателю знакома мелодия и настроение гимна, но не полный текст его семи «O».
+ 
+ ## Богословский разбор
+ 
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/manifest.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/manifest.json
+index 544df5e..a745fce 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/manifest.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/manifest.json
+@@ -12,7 +12,7 @@
+     {
+       "publication_id": "hymnsforgod-silent-night-1818",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json",
+-      "sha256": "sha256:cf7fc91e0229c4ad8b332dc5931a522625fb847bf818c2e3e9a8223873811d8f"
++      "sha256": "sha256:4792bfe9ad6eece801200b7cdd0cb0e4bf13bf8ea9e05102f46f72169a63c621"
+     },
+     {
+       "publication_id": "hymnsforgod-adeste-fideles",
+@@ -53,8 +53,8 @@
+   ],
+   "release": {
+     "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json",
+-    "digest": "sha256:b9fc78b6c91f524722f7d73e2d673b51be265a4ad652116b5903d225dea4f981",
+-    "candidate_digest": "sha256:71d643db804a3aff0823950db123257b6c80324de3149bba896b425a384779ab",
++    "digest": "sha256:c4442f1530cf96a40fae0006655bbddbbf6e1978adaa6d44df71758e830c7552",
++    "candidate_digest": "sha256:27dc39a26987aa80d9eb957b6d330ac2b30e8a10b98cb98c0338a7288121707e",
+     "poster_workflow": ".github/workflows/hymnsforgod-scheduled-poster.yml",
+     "first_publication_id": "hymnsforgod-silent-night-1818",
+     "first_slot_msk": "2026-12-28T19:30:00+03:00",
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json
+index 6602898..a2695c0 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json
+@@ -9,7 +9,7 @@
+     "Лк 2:8–14"
+   ],
+   "history": [
+-    "Слова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так она описана и в утраченной Urschrift 1818 года.",
++    "Слова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так её состав описывает Общество «Тихой ночи» по первой рукописи 1818 года (она утрачена).",
+     "Первое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия."
+   ],
+   "literal_translation": {
+@@ -44,7 +44,7 @@
+   "sources": [
+     "https://en.wikipedia.org/wiki/Silent_Night"
+   ],
+-  "telegram_html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так она описана и в утраченной Urschrift 1818 года.\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!<br>Alles schläft, einsam wacht<br>Nur das traute, hochheilige Paar.<br>Holder Knabe im lockigen Haar,<br>Schlafe in himmlischer Ruh,<br>Schlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!<br>Всё спит; в одиночестве бодрствует<br>Лишь милая, пресвятая пара.<br>Милое дитя с кудрявыми волосами —<br>Спи в небесном покое,<br>Спи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
++  "telegram_html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так её состав описывает Общество «Тихой ночи» по первой рукописи 1818 года (она утрачена).\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!<br>Alles schläft, einsam wacht<br>Nur das traute, hochheilige Paar.<br>Holder Knabe im lockigen Haar,<br>Schlafe in himmlischer Ruh,<br>Schlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!<br>Всё спит; в одиночестве бодрствует<br>Лишь милая, пресвятая пара.<br>Милое дитя с кудрявыми волосами —<br>Спи в небесном покое,<br>Спи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+   "schema_name": "video-channel-manager.hymns-post",
+   "schema_version": 1
+ }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json
+index 83d1f98..49aac69 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json
+@@ -12,16 +12,16 @@
+   "bot_id": 8716602202,
+   "bot_username": "preaching_mp3_bot",
+   "release_authorized": true,
+-  "reviewed_candidate_sha256": "sha256:71d643db804a3aff0823950db123257b6c80324de3149bba896b425a384779ab",
++  "reviewed_candidate_sha256": "sha256:27dc39a26987aa80d9eb957b6d330ac2b30e8a10b98cb98c0338a7288121707e",
+   "reviewed_publication_id": null,
+-  "reviewed_by": "arena-hymns-rich-media-photos-20261228",
+-  "reviewed_at": "2026-12-28T22:23:06.723218Z",
++  "reviewed_by": "owner-authorized-arena-session",
++  "reviewed_at": "2026-12-29T01:52:27.074772Z",
+   "items": [
+     {
+       "sequence": 1,
+       "publication_id": "hymnsforgod-silent-night-1818",
+       "scheduled_at": "2026-12-28T19:30:00+03:00",
+-      "source_sha256": "sha256:cf7fc91e0229c4ad8b332dc5931a522625fb847bf818c2e3e9a8223873811d8f",
++      "source_sha256": "sha256:4792bfe9ad6eece801200b7cdd0cb0e4bf13bf8ea9e05102f46f72169a63c621",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -29,9 +29,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-silent-night-1818",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:14fe2defac75c6eae758bd1007159c84fddfc19b1ea4a7394ae18112132ad45f",
+-        "html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так она описана и в утраченной Urschrift 1818 года.\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+-        "expected_plain_text": "🎵 Тихая ночь\nStille Nacht, heilige Nacht · мелодия: Ф. Грубер, 1818\n\nИстория гимна\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так она описана и в утраченной Urschrift 1818 года.\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\nБуквальный перевод (не песнопевческий)\nStille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\nРазбор слов\n• Stille Nacht — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• himmlischer Ruh — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
++        "provider_payload_sha256": "sha256:2cdc7b0bc20c0ceeb01bbbac9013d4bc0c751a0d766b623cc8ae18dac6d85592",
++        "html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так её состав описывает Общество «Тихой ночи» по первой рукописи 1818 года (она утрачена).\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
++        "expected_plain_text": "🎵 Тихая ночь\nStille Nacht, heilige Nacht · мелодия: Ф. Грубер, 1818\n\nИстория гимна\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так её состав описывает Общество «Тихой ночи» по первой рукописи 1818 года (она утрачена).\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\nБуквальный перевод (не песнопевческий)\nStille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\nРазбор слов\n• Stille Nacht — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• himmlischer Ruh — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -53,31 +53,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 1095,
++            "offset": 1134,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 1134,
++            "offset": 1173,
+             "length": 177,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1812,
++            "offset": 1851,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1826,
++            "offset": 1865,
+             "length": 12,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1962,
++            "offset": 2001,
+             "length": 15,
+             "url": null
+           }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-redated/manifest.json b/content/telegram/hymnsforgod/cycle-2027-01-redated/manifest.json
+index 64d3835..afc5f68 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-redated/manifest.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-redated/manifest.json
+@@ -12,7 +12,7 @@
+     {
+       "publication_id": "hymnsforgod-silent-night-1818",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json",
+-      "sha256": "sha256:cf7fc91e0229c4ad8b332dc5931a522625fb847bf818c2e3e9a8223873811d8f"
++      "sha256": "sha256:4792bfe9ad6eece801200b7cdd0cb0e4bf13bf8ea9e05102f46f72169a63c621"
+     },
+     {
+       "publication_id": "hymnsforgod-adeste-fideles",
+@@ -53,8 +53,8 @@
+   ],
+   "release": {
+     "path": "content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json",
+-    "digest": "sha256:b9fc78b6c91f524722f7d73e2d673b51be265a4ad652116b5903d225dea4f981",
+-    "candidate_digest": "sha256:71d643db804a3aff0823950db123257b6c80324de3149bba896b425a384779ab",
++    "digest": "sha256:c4442f1530cf96a40fae0006655bbddbbf6e1978adaa6d44df71758e830c7552",
++    "candidate_digest": "sha256:27dc39a26987aa80d9eb957b6d330ac2b30e8a10b98cb98c0338a7288121707e",
+     "poster_workflow": ".github/workflows/hymnsforgod-scheduled-poster.yml",
+     "first_publication_id": "hymnsforgod-silent-night-1818",
+     "first_slot_msk": "2026-12-28T19:30:00+03:00",
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json b/content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+index 83d1f98..49aac69 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+@@ -12,16 +12,16 @@
+   "bot_id": 8716602202,
+   "bot_username": "preaching_mp3_bot",
+   "release_authorized": true,
+-  "reviewed_candidate_sha256": "sha256:71d643db804a3aff0823950db123257b6c80324de3149bba896b425a384779ab",
++  "reviewed_candidate_sha256": "sha256:27dc39a26987aa80d9eb957b6d330ac2b30e8a10b98cb98c0338a7288121707e",
+   "reviewed_publication_id": null,
+-  "reviewed_by": "arena-hymns-rich-media-photos-20261228",
+-  "reviewed_at": "2026-12-28T22:23:06.723218Z",
++  "reviewed_by": "owner-authorized-arena-session",
++  "reviewed_at": "2026-12-29T01:52:27.074772Z",
+   "items": [
+     {
+       "sequence": 1,
+       "publication_id": "hymnsforgod-silent-night-1818",
+       "scheduled_at": "2026-12-28T19:30:00+03:00",
+-      "source_sha256": "sha256:cf7fc91e0229c4ad8b332dc5931a522625fb847bf818c2e3e9a8223873811d8f",
++      "source_sha256": "sha256:4792bfe9ad6eece801200b7cdd0cb0e4bf13bf8ea9e05102f46f72169a63c621",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -29,9 +29,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-silent-night-1818",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:14fe2defac75c6eae758bd1007159c84fddfc19b1ea4a7394ae18112132ad45f",
+-        "html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так она описана и в утраченной Urschrift 1818 года.\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+-        "expected_plain_text": "🎵 Тихая ночь\nStille Nacht, heilige Nacht · мелодия: Ф. Грубер, 1818\n\nИстория гимна\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так она описана и в утраченной Urschrift 1818 года.\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\nБуквальный перевод (не песнопевческий)\nStille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\nРазбор слов\n• Stille Nacht — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• himmlischer Ruh — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
++        "provider_payload_sha256": "sha256:2cdc7b0bc20c0ceeb01bbbac9013d4bc0c751a0d766b623cc8ae18dac6d85592",
++        "html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так её состав описывает Общество «Тихой ночи» по первой рукописи 1818 года (она утрачена).\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
++        "expected_plain_text": "🎵 Тихая ночь\nStille Nacht, heilige Nacht · мелодия: Ф. Грубер, 1818\n\nИстория гимна\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так её состав описывает Общество «Тихой ночи» по первой рукописи 1818 года (она утрачена).\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\nБуквальный перевод (не песнопевческий)\nStille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\nРазбор слов\n• Stille Nacht — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• himmlischer Ruh — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -53,31 +53,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 1095,
++            "offset": 1134,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 1134,
++            "offset": 1173,
+             "length": 177,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1812,
++            "offset": 1851,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1826,
++            "offset": 1865,
+             "length": 12,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1962,
++            "offset": 2001,
+             "length": 15,
+             "url": null
+           }
+-- 
+2.39.5
+

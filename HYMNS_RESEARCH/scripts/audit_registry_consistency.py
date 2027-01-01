@@ -32,6 +32,13 @@ import pathlib
 import re
 import sys
 
+if __name__ == "__main__":
+    sys.dont_write_bytecode = True  # Keep the read-only CLI from writing __pycache__.
+if __package__:
+    from .validate_project_registry import check_source_aliases, load_json
+else:
+    from validate_project_registry import check_source_aliases, load_json
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DATA = ROOT / "HYMNS_RESEARCH" / "data"
 RESEARCH = ROOT / "HYMNS_RESEARCH" / "RESEARCH"
@@ -67,6 +74,31 @@ def load_foreign():
 HISTORICAL_RE = re.compile(r"\b(?:19|20)\d\d\b|\b[0-9a-f]{7,40}\b|на тот момент")
 
 
+def group_sources_by_url(sources):
+    """Match the alias validator. Archive IDs, paths and query strings can be case-sensitive."""
+    by_url = {}
+    for source in sources:
+        url = source.get("url")
+        if isinstance(url, str) and url.strip():
+            by_url.setdefault(url.strip(), []).append(source["id"])
+    return by_url
+
+
+def missing_mirror_ids(ids, markdown):
+    """A reference to a longer ID such as X-SCAN does not establish a reference to X."""
+    mentioned = set(ID_RE.findall(markdown))
+    return [sid for sid in ids if sid not in mentioned]
+
+
+def grouped_claim_sources(claims, aliases):
+    """Report multiple references to the same registered object within one claim."""
+    for claim in claims:
+        ids = set(claim.get("sourceIds", []))
+        groups = {aliases.get(sid, sid) for sid in ids}
+        if len(ids) != len(groups):
+            yield claim["id"], len(ids), len(groups)
+
+
 def main():
     problems = []
     notes = []
@@ -91,11 +123,27 @@ def main():
             if sid not in src_set:
                 problems.append(f"{c['id']} ссылается на несуществующий {sid}")
 
+    # 2b. псевдонимы источников и группы «одна страница — несколько ID»
+    aliases_doc = load_json("data/source-aliases-v1.json", problems)
+    aliases = check_source_aliases(aliases_doc, sources, problems)
+    by_url = group_sources_by_url(sources)
+    for u, ids in sorted(by_url.items()):
+        if len(ids) < 2:
+            continue
+        explained = sum(1 for i in ids if aliases.get(i) in ids)
+        if explained == len(ids) - 1:
+            continue
+        notes.append(
+            f"общий адрес, записей {len(ids)}: {u} — {', '.join(ids[:4])}"
+            + (" …" if len(ids) > 4 else "")
+            + (" (часть объяснена псевдонимами)" if explained else "")
+        )
+
     # 3. mirrors
     src_md = SRC_MD.read_text(encoding="utf-8") if SRC_MD.exists() else ""
     clm_md = CLM_MD.read_text(encoding="utf-8") if CLM_MD.exists() else ""
-    missing_src_md = [i for i in src_ids if i not in src_md]
-    missing_clm_md = [i for i in clm_ids if i not in clm_md]
+    missing_src_md = missing_mirror_ids(src_ids, src_md)
+    missing_clm_md = missing_mirror_ids(clm_ids, clm_md)
     if missing_src_md:
         problems.append(f"нет в {SRC_MD.name}: {len(missing_src_md)} — "
                         f"например {missing_src_md[:5]}")
@@ -158,7 +206,11 @@ def main():
                 if adj and len(core) > 2:
                     notes.append(f"{doc.relative_to(ROOT)}:{i}: смешанная запись «{core}»")
 
-    print(f"источников: {n_src}   претензий: {n_clm}")
+    print(f"источников: {n_src} (записей), псевдонимов: {len(aliases)}, "
+          f"групп по реестру: {n_src - len(aliases)}   тезисов: {n_clm}")
+    if not problems:
+        for cid, refs, groups in grouped_claim_sources(claims, aliases):
+            print(f"  {cid} — ссылок по ID: {refs}, групп по реестру: {groups}")
     print(f"документов проверено: {len(docs) + len(scanned)}")
     print(f"внешних ID (объявленных в {FOREIGN_JSON.name}): {len(foreign)}, использовано: {len(used_foreign)}")
     print()

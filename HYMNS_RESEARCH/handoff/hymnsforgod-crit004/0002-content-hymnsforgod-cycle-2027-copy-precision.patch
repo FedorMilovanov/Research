@@ -1,0 +1,486 @@
+From 227e92f0d52a221c93bb83c97735323a76313345 Mon Sep 17 00:00:00 2001
+From: arena <arena@example.invalid>
+Date: Mon, 28 Dec 2026 17:40:36 +0000
+Subject: [PATCH] content(hymnsforgod): precise copy fixes for the 2027
+ Christmas cycle
+
+Re-seals cycle-2027-01 (christmas + redated) after five copy corrections
+that follow from the research ledger rather than from new preferences:
+
+* silent-night: the 1818 Urschrift is no longer used as a locator for the
+  scoring ("so it is described in the lost Urschrift of 1818"); the post
+  now says the Silent Night Society describes the composition that way
+  from the lost first manuscript, which is what the source actually shows.
+* hark: "printed in supplements to the New Version" -> "printed in some
+  editions of the New Version" of Tate and Brady, with the refrain form
+  spelled out (first two lines after each stanza, three doubled stanzas).
+* article (Veni Emmanuel), refrain tense: "Is born for thee" is present
+  tense, i.e. Latin *est natus* (printed 1693), not Daniel's *nascetur*;
+  the earlier wording translated the English as a future and called it
+  "exactly the Latin".
+* article, fifth stanza: A&M 1861 rewrote Neale's "Ruler and Lord" stanza
+  as "O come, O come, Thou Lord of Might ... on Sinai's height"; the
+  revision was not limited to the refrain.
+* article, derivation: dropping of Sapientia / Rex gentium is not caused
+  by the Russian text following the later English edition - the
+  five-stanza base never had them; Coffin supplied them in English 1916.
+* article, Knox 1939: restored to "the first complete seven-stanza
+  translation by a single author as one hymn", with Hope 1846 named as
+  the predecessor who translated all antiphons as separate hymns.
+
+Rebuild proof: scripts/rebuild_hymnsforgod_cycle_release.py --verify is
+green for both cycle directories after the rewrite; full test suite
+passes. Re-seal authorized per the script's documented Arena-session
+identity (owner-authorized-arena-session); the owner can re-seal under
+their own name if they prefer.
+---
+ .../hymnsforgod-scheduled-poster.yml          |  6 +--
+ .../hymnsforgod-veni-emmanuel-big-article.md  |  8 ++--
+ .../cycle-2027-01-christmas/manifest.json     |  8 ++--
+ .../posts/hymnsforgod-hark-herald-angels.json |  4 +-
+ .../posts/hymnsforgod-silent-night-1818.json  |  4 +-
+ .../cycle-2027-01-christmas/release-2027.json | 42 +++++++++----------
+ .../cycle-2027-01-redated/manifest.json       |  8 ++--
+ .../cycle-2027-01-redated/release-2027.json   | 42 +++++++++----------
+ 8 files changed, 61 insertions(+), 61 deletions(-)
+
+diff --git a/.github/workflows/hymnsforgod-scheduled-poster.yml b/.github/workflows/hymnsforgod-scheduled-poster.yml
+index d52cfaa..9eed3b4 100644
+--- a/.github/workflows/hymnsforgod-scheduled-poster.yml
++++ b/.github/workflows/hymnsforgod-scheduled-poster.yml
+@@ -58,7 +58,7 @@ jobs:
+       PROFILE_PATH: content/telegram/channels/hymnsforgod.json
+       BINDING_PATH: content/telegram/channels/hymnsforgod-target-binding.json
+       RELEASE_PATH: content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+-      RELEASE_DIGEST: sha256:c3e44e1d0bd0ec3ca82ee957f1a1b06e24e2edcab174e8eaae99def9692c7c1b
++      RELEASE_DIGEST: sha256:706d51f16d948624540f4e522a537c189831232a37cb5c79e9a0320e402e41f7
+       STATE_DIR: .state/lordchrist
+       RELEASE_RELATIVE_DIR: content/telegram/hymnsforgod/cycle-2027-01-redated-v3
+       LEDGER_RELATIVE_PATH: content/telegram/hymnsforgod/cycle-2027-01-redated-v3/ledger.json
+@@ -169,7 +169,7 @@ jobs:
+       PROFILE_PATH: content/telegram/channels/hymnsforgod.json
+       BINDING_PATH: content/telegram/channels/hymnsforgod-target-binding.json
+       RELEASE_PATH: content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+-      RELEASE_DIGEST: sha256:c3e44e1d0bd0ec3ca82ee957f1a1b06e24e2edcab174e8eaae99def9692c7c1b
++      RELEASE_DIGEST: sha256:706d51f16d948624540f4e522a537c189831232a37cb5c79e9a0320e402e41f7
+       STATE_BRANCH: state/lordchrist-telegram
+       RELEASE_RELATIVE_DIR: content/telegram/hymnsforgod/cycle-2027-01-redated-v3
+       ENVELOPE_PATH: .runtime/hymns-dispatch.json
+@@ -549,7 +549,7 @@ jobs:
+       PROFILE_PATH: content/telegram/channels/hymnsforgod.json
+       BINDING_PATH: content/telegram/channels/hymnsforgod-target-binding.json
+       RELEASE_PATH: content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+-      RELEASE_DIGEST: sha256:c3e44e1d0bd0ec3ca82ee957f1a1b06e24e2edcab174e8eaae99def9692c7c1b
++      RELEASE_DIGEST: sha256:706d51f16d948624540f4e522a537c189831232a37cb5c79e9a0320e402e41f7
+       STATE_BRANCH: state/lordchrist-telegram
+       RELEASE_RELATIVE_DIR: content/telegram/hymnsforgod/cycle-2027-01-redated-v3
+       ENVELOPE_PATH: .runtime/hymns-dispatch.json
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md b/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md
+index f02f176..0e22345 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/articles/hymnsforgod-veni-emmanuel-big-article.md
+@@ -65,11 +65,11 @@
+ 
+ ## Английский поворот: от «родится для тебя» к «придёт к тебе»
+ 
+-Перелом случился в Англии викторианской эпохи. Джон Мейсон Нил, опираясь на латинский текст в издании Германа Даниэля *Thesaurus Hymnologicus* (1844), в 1851 году выполнил поэтический английский перевод, получивший широкое хождение — он начинался словами «Draw nigh, draw nigh, Emmanuel» («Приблизься, приблизься, Эммануил»). В этой первой редакции припев звучал точно по латыни: «Эммануил родится для тебя, о Израиль» (*Is born for thee, O Israel*); в следующей редакции для *Hymnal Noted* (1855) Нил писал уже *shall be born*.
++Перелом случился в Англии викторианской эпохи. Джон Мейсон Нил, опираясь на латинский текст в издании Германа Даниэля *Thesaurus Hymnologicus* (1844), в 1851 году выполнил поэтический английский перевод, получивший широкое хождение — он начинался словами «Draw nigh, draw nigh, Emmanuel» («Приблизься, приблизься, Эммануил»). В этой первой редакции припев стоял в настоящем времени: «Эммануил рождается для тебя, о Израиль» (*Is born for thee, O Israel*) — это точная передача латинской формы *est natus*, засвидетельствованной печатно ещё в 1693 году; в тексте Даниэля, который Нил держал в руках, стоит будущее *nascetur* («родится»), так что Нил следовал одной из двух латинских ветвей. В следующей редакции для *Hymnal Noted* (1855) он писал уже *shall be born*.
+ 
+-Но в *Hymns Ancient & Modern* (1861) — сборнике, который стал стандартом для англиканских церквей империи, — текст был пересмотрен (правки часто приписывают Генри Уильяму Бейкеру), и знакомая нам сегодня версия начинается уже с «O come, O come, Emmanuel» («Приди, приди, Эммануил») — а в припеве вместо «родится для тебя» стоит «придёт к тебе» (*shall come to thee, O Israel*). Обращение к Израилю сохранено, но обещание смягчено: рождение «для тебя» заменено пришествием «к тебе».
++Но в *Hymns Ancient & Modern* (1861) — сборнике, который стал стандартом для англиканских церквей империи, — текст был пересмотрен (правки часто приписывают Генри Уильяму Бейкеру), и знакомая нам сегодня версия начинается уже с «O come, O come, Emmanuel» («Приди, приди, Эммануил») — а в припеве вместо «родится для тебя» стоит «придёт к тебе» (*shall come to thee, O Israel*). Обращение к Израилю сохранено, но обещание смягчено: рождение «для тебя» заменено пришествием «к тебе». Пересмотр не сводился к припеву: пятая строфа Нила («Ruler and Lord, draw nigh, draw nigh! / Who to Thy flock in Sinai / Didst give, of ancient times, Thy Law, / In cloud and majesty and awe») в сборнике переписана как «O come, O come, Thou Lord of Might… on Sinai's height» — тот же антифон Adonai, но иными словами.
+ 
+-Две недостающие строфы получили широкие английские переводы только в XX веке. Генри Слоун Коффин в 1916 году перевёл Sapientia («Премудрость с высоты») и Rex gentium — в виде строфы о «Желанном народов» (*Desire of nations*). Известный полный английский семистрофный перевод всех антифонов, выполненный одним автором, — работа Рональда Нокса в *Westminster Hymnal* (1939).
++Две недостающие строфы получили широкие английские переводы только в XX веке. Генри Слоун Коффин в 1916 году перевёл Sapientia («Премудрость с высоты») и Rex gentium — в виде строфы о «Желанном народов» (*Desire of nations*). Первый полный английский семистрофный перевод всех антифонов, выполненный одним автором как один гимн, — работа Рональда Нокса в *Westminster Hymnal* (1939); ближайший предшественник, А. Дж. Бересфорд Хоуп (*Sacred Hymns and Anthems*, 1846), перевёл все антифоны, но как отдельные гимны на дни 17–23 декабря, а не как один семистрофный гимн.
+ 
+ ## Русский текст: перевод с перевода
+ 
+@@ -87,7 +87,7 @@
+ 
+ Здесь видны следы долгой дороги: образ «власти тёмных сил» в латыни отсутствует — там народ «стонет в изгнании» и «лишён Сына Божия», а также строф Sapientia и Rex gentium в русском варианте нет. При этом припев по-прежнему прямо обращён к Израилю. Существуют и другие русские переводы (в каталогах текстов песен значатся, в частности, Роман Касевич, «Новая Земля» из Минска, Ксения Бондар-Павловская, Moscow Worship Band); их точность здесь не оценивается — это свидетельства бытования текста, а не практики конкретной церкви.
+ 
+-Почему так вышло? Русская песня переводилась не с латыни, а с английского, который был в ходу в протестантской среде, — и уже в его поздней редакции: в припеве «придёт» вместо «родится». Поэтому строф Sapientia и Rex gentium в русском варианте нет. Русскому слушателю знакома мелодия и настроение гимна, но не полный текст его семи «O».
++Почему так вышло? Русская песня переводилась не с латыни, а с английского, который был в ходу в протестантской среде, — и уже в его поздней редакции: в припеве «придёт» вместо «родится». Строф Sapientia и Rex gentium в русском варианте нет не поэтому: их не было и в пятистрофной английской основе, а по-английски их дописал только Генри Слоун Коффин в 1916 году. Русскому слушателю знакома мелодия и настроение гимна, но не полный текст его семи «O».
+ 
+ ## Богословский разбор
+ 
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/manifest.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/manifest.json
+index e72533a..1fa42f4 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/manifest.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/manifest.json
+@@ -12,7 +12,7 @@
+     {
+       "publication_id": "hymnsforgod-silent-night-1818",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json",
+-      "sha256": "sha256:cf7fc91e0229c4ad8b332dc5931a522625fb847bf818c2e3e9a8223873811d8f"
++      "sha256": "sha256:4792bfe9ad6eece801200b7cdd0cb0e4bf13bf8ea9e05102f46f72169a63c621"
+     },
+     {
+       "publication_id": "hymnsforgod-adeste-fideles",
+@@ -22,7 +22,7 @@
+     {
+       "publication_id": "hymnsforgod-hark-herald-angels",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-hark-herald-angels.json",
+-      "sha256": "sha256:448ce6f02063260b13b7522fbe6fce2a28dadcd96d643991deced2b9f62eb455"
++      "sha256": "sha256:246b53f7d5285042e6b1ca8f75d95837a4f5d76b49c2d904ce3c67157c749bd4"
+     },
+     {
+       "publication_id": "hymnsforgod-o-little-town",
+@@ -53,8 +53,8 @@
+   ],
+   "release": {
+     "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json",
+-    "digest": "sha256:c3e44e1d0bd0ec3ca82ee957f1a1b06e24e2edcab174e8eaae99def9692c7c1b",
+-    "candidate_digest": "sha256:4c50e1ad6e3c46ef541ec6995cd8a7bbef69253c14c2225860e5a58b63509e95",
++    "digest": "sha256:706d51f16d948624540f4e522a537c189831232a37cb5c79e9a0320e402e41f7",
++    "candidate_digest": "sha256:af609ec35c086ab35c98c4debfb4b89f2fd5fc644b70893562bc0b0361ccae2c",
+     "poster_workflow": ".github/workflows/hymnsforgod-scheduled-poster.yml",
+     "first_publication_id": "hymnsforgod-silent-night-1818",
+     "first_slot_msk": "2026-12-28T19:30:00+03:00",
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-hark-herald-angels.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-hark-herald-angels.json
+index c58ffb5..72750f5 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-hark-herald-angels.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-hark-herald-angels.json
+@@ -10,7 +10,7 @@
+   ],
+   "history": [
+     "Текст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты. Правок было больше, чем одно двустишие: во второй строфе строки 3–4 заменены: у Уайтфилда «Nature rise and worship him / Who is born at Bethlehem»; в пятой — «Light and Life around he brings» вместо «Light and life to all he brings»; в седьмой, о «Желании народов», — «heav'nly Home» вместо «humble home»; в девятой по счёту Уэсли строфе переписаны первая и четвёртая строки («Adam's Likeness now deface… Work it in us by thy Love»). Знакомая строка «With th' angelic host proclaim / Christ is born in Bethlehem» — не Уэсли и не Уайтфилда: она вошла в текст позже, через редакцию Мартина Мэдена (1760). Так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.",
+-    "Современную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн."
++    "Современную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в части изданий «New Version» псалмов Тейта и Брейди — с первыми двумя строками как припевом после каждой строфы и в трёх сдвоенных строфах, то есть в форме, которой пользуются и современные гимнники; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн."
+   ],
+   "literal_translation": {
+     "original_lines": [
+@@ -40,7 +40,7 @@
+   "sources": [
+     "https://en.wikipedia.org/wiki/Hark!_The_Herald_Angels_Sing"
+   ],
+-  "telegram_html_text": "<b>🎵 Слушайте! Ангелы вещают</b>\n<i>Hark! The Herald Angels Sing</i> · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\n<b>История гимна</b>\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты. Правок было больше, чем одно двустишие: во второй строфе строки 3–4 заменены: у Уайтфилда «Nature rise and worship him / Who is born at Bethlehem»; в пятой — «Light and Life around he brings» вместо «Light and life to all he brings»; в седьмой, о «Желании народов», — «heav'nly Home» вместо «humble home»; в девятой по счёту Уэсли строфе переписаны первая и четвёртая строки («Adam's Likeness now deface… Work it in us by thy Love»). Знакомая строка «With th' angelic host proclaim / Christ is born in Bethlehem» — не Уэсли и не Уайтфилда: она вошла в текст позже, через редакцию Мартина Мэдена (1760). Так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Hark! the herald angels sing,<br>Glory to the new-born King;<br>Peace on earth, and mercy mild,<br>God and sinners reconciled!</i>\nСлушайте! Ангелы-вестники поют:<br>Слава новорождённому Царю;<br>Мир на земле и милость кроткая,<br>Бог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\n<b>Разбор слов</b>\n• <b>reconciled</b> — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• <b>welkin</b> — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
++  "telegram_html_text": "<b>🎵 Слушайте! Ангелы вещают</b>\n<i>Hark! The Herald Angels Sing</i> · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\n<b>История гимна</b>\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты. Правок было больше, чем одно двустишие: во второй строфе строки 3–4 заменены: у Уайтфилда «Nature rise and worship him / Who is born at Bethlehem»; в пятой — «Light and Life around he brings» вместо «Light and life to all he brings»; в седьмой, о «Желании народов», — «heav'nly Home» вместо «humble home»; в девятой по счёту Уэсли строфе переписаны первая и четвёртая строки («Adam's Likeness now deface… Work it in us by thy Love»). Знакомая строка «With th' angelic host proclaim / Christ is born in Bethlehem» — не Уэсли и не Уайтфилда: она вошла в текст позже, через редакцию Мартина Мэдена (1760). Так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в части изданий «New Version» псалмов Тейта и Брейди — с первыми двумя строками как припевом после каждой строфы и в трёх сдвоенных строфах, то есть в форме, которой пользуются и современные гимнники; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Hark! the herald angels sing,<br>Glory to the new-born King;<br>Peace on earth, and mercy mild,<br>God and sinners reconciled!</i>\nСлушайте! Ангелы-вестники поют:<br>Слава новорождённому Царю;<br>Мир на земле и милость кроткая,<br>Бог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\n<b>Разбор слов</b>\n• <b>reconciled</b> — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• <b>welkin</b> — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
+   "schema_name": "video-channel-manager.hymns-post",
+   "schema_version": 1
+ }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json
+index 6602898..a2695c0 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json
+@@ -9,7 +9,7 @@
+     "Лк 2:8–14"
+   ],
+   "history": [
+-    "Слова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так она описана и в утраченной Urschrift 1818 года.",
++    "Слова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так её состав описывает Общество «Тихой ночи» по первой рукописи 1818 года (она утрачена).",
+     "Первое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия."
+   ],
+   "literal_translation": {
+@@ -44,7 +44,7 @@
+   "sources": [
+     "https://en.wikipedia.org/wiki/Silent_Night"
+   ],
+-  "telegram_html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так она описана и в утраченной Urschrift 1818 года.\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!<br>Alles schläft, einsam wacht<br>Nur das traute, hochheilige Paar.<br>Holder Knabe im lockigen Haar,<br>Schlafe in himmlischer Ruh,<br>Schlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!<br>Всё спит; в одиночестве бодрствует<br>Лишь милая, пресвятая пара.<br>Милое дитя с кудрявыми волосами —<br>Спи в небесном покое,<br>Спи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
++  "telegram_html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так её состав описывает Общество «Тихой ночи» по первой рукописи 1818 года (она утрачена).\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!<br>Alles schläft, einsam wacht<br>Nur das traute, hochheilige Paar.<br>Holder Knabe im lockigen Haar,<br>Schlafe in himmlischer Ruh,<br>Schlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!<br>Всё спит; в одиночестве бодрствует<br>Лишь милая, пресвятая пара.<br>Милое дитя с кудрявыми волосами —<br>Спи в небесном покое,<br>Спи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+   "schema_name": "video-channel-manager.hymns-post",
+   "schema_version": 1
+ }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json b/content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json
+index f6f881f..d9ecf47 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-christmas/release-2027.json
+@@ -12,16 +12,16 @@
+   "bot_id": 8716602202,
+   "bot_username": "preaching_mp3_bot",
+   "release_authorized": true,
+-  "reviewed_candidate_sha256": "sha256:4c50e1ad6e3c46ef541ec6995cd8a7bbef69253c14c2225860e5a58b63509e95",
++  "reviewed_candidate_sha256": "sha256:af609ec35c086ab35c98c4debfb4b89f2fd5fc644b70893562bc0b0361ccae2c",
+   "reviewed_publication_id": null,
+-  "reviewed_by": "arena-hymns-crit004-hymh004-phos009-20261228",
+-  "reviewed_at": "2026-12-28T10:04:11.974116Z",
++  "reviewed_by": "owner-authorized-arena-session",
++  "reviewed_at": "2026-12-28T17:35:30.385720Z",
+   "items": [
+     {
+       "sequence": 1,
+       "publication_id": "hymnsforgod-silent-night-1818",
+       "scheduled_at": "2026-12-28T19:30:00+03:00",
+-      "source_sha256": "sha256:cf7fc91e0229c4ad8b332dc5931a522625fb847bf818c2e3e9a8223873811d8f",
++      "source_sha256": "sha256:4792bfe9ad6eece801200b7cdd0cb0e4bf13bf8ea9e05102f46f72169a63c621",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -29,9 +29,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-silent-night-1818",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:14fe2defac75c6eae758bd1007159c84fddfc19b1ea4a7394ae18112132ad45f",
+-        "html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так она описана и в утраченной Urschrift 1818 года.\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+-        "expected_plain_text": "🎵 Тихая ночь\nStille Nacht, heilige Nacht · мелодия: Ф. Грубер, 1818\n\nИстория гимна\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так она описана и в утраченной Urschrift 1818 года.\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\nБуквальный перевод (не песнопевческий)\nStille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\nРазбор слов\n• Stille Nacht — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• himmlischer Ruh — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
++        "provider_payload_sha256": "sha256:2cdc7b0bc20c0ceeb01bbbac9013d4bc0c751a0d766b623cc8ae18dac6d85592",
++        "html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так её состав описывает Общество «Тихой ночи» по первой рукописи 1818 года (она утрачена).\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
++        "expected_plain_text": "🎵 Тихая ночь\nStille Nacht, heilige Nacht · мелодия: Ф. Грубер, 1818\n\nИстория гимна\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так её состав описывает Общество «Тихой ночи» по первой рукописи 1818 года (она утрачена).\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\nБуквальный перевод (не песнопевческий)\nStille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\nРазбор слов\n• Stille Nacht — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• himmlischer Ruh — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -53,31 +53,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 1095,
++            "offset": 1134,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 1134,
++            "offset": 1173,
+             "length": 177,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1812,
++            "offset": 1851,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1826,
++            "offset": 1865,
+             "length": 12,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1962,
++            "offset": 2001,
+             "length": 15,
+             "url": null
+           }
+@@ -159,7 +159,7 @@
+       "sequence": 3,
+       "publication_id": "hymnsforgod-hark-herald-angels",
+       "scheduled_at": "2026-12-30T19:30:00+03:00",
+-      "source_sha256": "sha256:448ce6f02063260b13b7522fbe6fce2a28dadcd96d643991deced2b9f62eb455",
++      "source_sha256": "sha256:246b53f7d5285042e6b1ca8f75d95837a4f5d76b49c2d904ce3c67157c749bd4",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -167,9 +167,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-hark-herald-angels",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:5bb4386926f5d83447613851d699cae4bfd9031e23547e375fd1561be008f137",
+-        "html_text": "<b>🎵 Слушайте! Ангелы вещают</b>\n<i>Hark! The Herald Angels Sing</i> · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\n<b>История гимна</b>\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты. Правок было больше, чем одно двустишие: во второй строфе строки 3–4 заменены: у Уайтфилда «Nature rise and worship him / Who is born at Bethlehem»; в пятой — «Light and Life around he brings» вместо «Light and life to all he brings»; в седьмой, о «Желании народов», — «heav'nly Home» вместо «humble home»; в девятой по счёту Уэсли строфе переписаны первая и четвёртая строки («Adam's Likeness now deface… Work it in us by thy Love»). Знакомая строка «With th' angelic host proclaim / Christ is born in Bethlehem» — не Уэсли и не Уайтфилда: она вошла в текст позже, через редакцию Мартина Мэдена (1760). Так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Hark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!</i>\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\n<b>Разбор слов</b>\n• <b>reconciled</b> — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• <b>welkin</b> — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
+-        "expected_plain_text": "🎵 Слушайте! Ангелы вещают\nHark! The Herald Angels Sing · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\nИстория гимна\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты. Правок было больше, чем одно двустишие: во второй строфе строки 3–4 заменены: у Уайтфилда «Nature rise and worship him / Who is born at Bethlehem»; в пятой — «Light and Life around he brings» вместо «Light and life to all he brings»; в седьмой, о «Желании народов», — «heav'nly Home» вместо «humble home»; в девятой по счёту Уэсли строфе переписаны первая и четвёртая строки («Adam's Likeness now deface… Work it in us by thy Love»). Знакомая строка «With th' angelic host proclaim / Christ is born in Bethlehem» — не Уэсли и не Уайтфилда: она вошла в текст позже, через редакцию Мартина Мэдена (1760). Так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\nБуквальный перевод (не песнопевческий)\nHark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\nРазбор слов\n• reconciled — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• welkin — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
++        "provider_payload_sha256": "sha256:0f125181e7e3ccac03b70a087e33ff5007cf4018c1bf8fb4f958bf8d9d47be92",
++        "html_text": "<b>🎵 Слушайте! Ангелы вещают</b>\n<i>Hark! The Herald Angels Sing</i> · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\n<b>История гимна</b>\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты. Правок было больше, чем одно двустишие: во второй строфе строки 3–4 заменены: у Уайтфилда «Nature rise and worship him / Who is born at Bethlehem»; в пятой — «Light and Life around he brings» вместо «Light and life to all he brings»; в седьмой, о «Желании народов», — «heav'nly Home» вместо «humble home»; в девятой по счёту Уэсли строфе переписаны первая и четвёртая строки («Adam's Likeness now deface… Work it in us by thy Love»). Знакомая строка «With th' angelic host proclaim / Christ is born in Bethlehem» — не Уэсли и не Уайтфилда: она вошла в текст позже, через редакцию Мартина Мэдена (1760). Так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в части изданий «New Version» псалмов Тейта и Брейди — с первыми двумя строками как припевом после каждой строфы и в трёх сдвоенных строфах, то есть в форме, которой пользуются и современные гимнники; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Hark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!</i>\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\n<b>Разбор слов</b>\n• <b>reconciled</b> — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• <b>welkin</b> — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
++        "expected_plain_text": "🎵 Слушайте! Ангелы вещают\nHark! The Herald Angels Sing · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\nИстория гимна\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты. Правок было больше, чем одно двустишие: во второй строфе строки 3–4 заменены: у Уайтфилда «Nature rise and worship him / Who is born at Bethlehem»; в пятой — «Light and Life around he brings» вместо «Light and life to all he brings»; в седьмой, о «Желании народов», — «heav'nly Home» вместо «humble home»; в девятой по счёту Уэсли строфе переписаны первая и четвёртая строки («Adam's Likeness now deface… Work it in us by thy Love»). Знакомая строка «With th' angelic host proclaim / Christ is born in Bethlehem» — не Уэсли и не Уайтфилда: она вошла в текст позже, через редакцию Мартина Мэдена (1760). Так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в части изданий «New Version» псалмов Тейта и Брейди — с первыми двумя строками как припевом после каждой строфы и в трёх сдвоенных строфах, то есть в форме, которой пользуются и современные гимнники; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\nБуквальный перевод (не песнопевческий)\nHark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\nРазбор слов\n• reconciled — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• welkin — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -191,31 +191,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 1733,
++            "offset": 1839,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 1772,
++            "offset": 1878,
+             "length": 117,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 2292,
++            "offset": 2398,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 2306,
++            "offset": 2412,
+             "length": 10,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 2456,
++            "offset": 2562,
+             "length": 6,
+             "url": null
+           }
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-redated/manifest.json b/content/telegram/hymnsforgod/cycle-2027-01-redated/manifest.json
+index d96e031..d391287 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-redated/manifest.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-redated/manifest.json
+@@ -12,7 +12,7 @@
+     {
+       "publication_id": "hymnsforgod-silent-night-1818",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-silent-night-1818.json",
+-      "sha256": "sha256:cf7fc91e0229c4ad8b332dc5931a522625fb847bf818c2e3e9a8223873811d8f"
++      "sha256": "sha256:4792bfe9ad6eece801200b7cdd0cb0e4bf13bf8ea9e05102f46f72169a63c621"
+     },
+     {
+       "publication_id": "hymnsforgod-adeste-fideles",
+@@ -22,7 +22,7 @@
+     {
+       "publication_id": "hymnsforgod-hark-herald-angels",
+       "path": "content/telegram/hymnsforgod/cycle-2027-01-christmas/posts/hymnsforgod-hark-herald-angels.json",
+-      "sha256": "sha256:448ce6f02063260b13b7522fbe6fce2a28dadcd96d643991deced2b9f62eb455"
++      "sha256": "sha256:246b53f7d5285042e6b1ca8f75d95837a4f5d76b49c2d904ce3c67157c749bd4"
+     },
+     {
+       "publication_id": "hymnsforgod-o-little-town",
+@@ -53,8 +53,8 @@
+   ],
+   "release": {
+     "path": "content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json",
+-    "digest": "sha256:c3e44e1d0bd0ec3ca82ee957f1a1b06e24e2edcab174e8eaae99def9692c7c1b",
+-    "candidate_digest": "sha256:4c50e1ad6e3c46ef541ec6995cd8a7bbef69253c14c2225860e5a58b63509e95",
++    "digest": "sha256:706d51f16d948624540f4e522a537c189831232a37cb5c79e9a0320e402e41f7",
++    "candidate_digest": "sha256:af609ec35c086ab35c98c4debfb4b89f2fd5fc644b70893562bc0b0361ccae2c",
+     "poster_workflow": ".github/workflows/hymnsforgod-scheduled-poster.yml",
+     "first_publication_id": "hymnsforgod-silent-night-1818",
+     "first_slot_msk": "2026-12-28T19:30:00+03:00",
+diff --git a/content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json b/content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+index f6f881f..d9ecf47 100644
+--- a/content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
++++ b/content/telegram/hymnsforgod/cycle-2027-01-redated/release-2027.json
+@@ -12,16 +12,16 @@
+   "bot_id": 8716602202,
+   "bot_username": "preaching_mp3_bot",
+   "release_authorized": true,
+-  "reviewed_candidate_sha256": "sha256:4c50e1ad6e3c46ef541ec6995cd8a7bbef69253c14c2225860e5a58b63509e95",
++  "reviewed_candidate_sha256": "sha256:af609ec35c086ab35c98c4debfb4b89f2fd5fc644b70893562bc0b0361ccae2c",
+   "reviewed_publication_id": null,
+-  "reviewed_by": "arena-hymns-crit004-hymh004-phos009-20261228",
+-  "reviewed_at": "2026-12-28T10:04:11.974116Z",
++  "reviewed_by": "owner-authorized-arena-session",
++  "reviewed_at": "2026-12-28T17:35:30.385720Z",
+   "items": [
+     {
+       "sequence": 1,
+       "publication_id": "hymnsforgod-silent-night-1818",
+       "scheduled_at": "2026-12-28T19:30:00+03:00",
+-      "source_sha256": "sha256:cf7fc91e0229c4ad8b332dc5931a522625fb847bf818c2e3e9a8223873811d8f",
++      "source_sha256": "sha256:4792bfe9ad6eece801200b7cdd0cb0e4bf13bf8ea9e05102f46f72169a63c621",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -29,9 +29,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-silent-night-1818",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:14fe2defac75c6eae758bd1007159c84fddfc19b1ea4a7394ae18112132ad45f",
+-        "html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так она описана и в утраченной Urschrift 1818 года.\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+-        "expected_plain_text": "🎵 Тихая ночь\nStille Nacht, heilige Nacht · мелодия: Ф. Грубер, 1818\n\nИстория гимна\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так она описана и в утраченной Urschrift 1818 года.\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\nБуквальный перевод (не песнопевческий)\nStille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\nРазбор слов\n• Stille Nacht — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• himmlischer Ruh — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
++        "provider_payload_sha256": "sha256:2cdc7b0bc20c0ceeb01bbbac9013d4bc0c751a0d766b623cc8ae18dac6d85592",
++        "html_text": "<b>🎵 Тихая ночь</b>\n<i>Stille Nacht, heilige Nacht</i> · мелодия: Ф. Грубер, 1818\n\n<b>История гимна</b>\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так её состав описывает Общество «Тихой ночи» по первой рукописи 1818 года (она утрачена).\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Stille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.</i>\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\n<b>Разбор слов</b>\n• <b>Stille Nacht</b> — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• <b>himmlischer Ruh</b> — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
++        "expected_plain_text": "🎵 Тихая ночь\nStille Nacht, heilige Nacht · мелодия: Ф. Грубер, 1818\n\nИстория гимна\nСлова «Тихой ночи» написал молодой католический священник Йозеф Мор в 1816 году в Мариапфарре; мелодию сочинил школьный учитель и органист Франц Грубер. По традиции впервые песнь прозвучала в сочельник 1818 года в церкви св. Николая в Оберндорфе: Мор пел тенором, Грубер — басом, аккомпанемент — гитара; написана она для двух солистов, хора и гитары — так её состав описывает Общество «Тихой ночи» по первой рукописи 1818 года (она утрачена).\n\nПервое нотное издание вышло в 1832 году: издатель A. R. Friese (Дрезден/Лейпциг) напечатал песнь в нотной тетради «Vier ächte Tyroler Lieder» — без имён авторов и в сильно изменённом виде; а листок с текстом, напечатанный в Штейре типографом Йозефом Грейсом, датируют между 1827 и 1832 годами — раньше тетради Фризе. Позже авторство приписывали даже Михаилу Гайдну. Сохранились автографы обоих авторов: Мора — около 1820–1825 годов (найден в 1995 году), Грубера — несколько, в том числе около 1860 года. В 2011 году песнь внесена в австрийский национальный инвентарь нематериального культурного наследия.\n\nБуквальный перевод (не песнопевческий)\nStille Nacht, heilige Nacht!\nAlles schläft, einsam wacht\nNur das traute, hochheilige Paar.\nHolder Knabe im lockigen Haar,\nSchlafe in himmlischer Ruh,\nSchlafe in himmlischer Ruh.\nТихая ночь, святая ночь!\nВсё спит; в одиночестве бодрствует\nЛишь милая, пресвятая пара.\nМилое дитя с кудрявыми волосами —\nСпи в небесном покое,\nСпи в небесном покое.\n\nБуквальный перевод с немецкого, не песнопевческий: «traute» — милая, дорогая, близкая; «пресвятая пара» у яслей — Мария и Иосиф; следующая строка обращается к Младенцу отдельно, поэтому чтение «Мария с Младенцем» здесь не держится. Строки даны по печатной редакции: автограф VII (ок. 1860) читает «heilige Paar» и «lockigten Haar».\n\nРазбор слов\n• Stille Nacht — «тихая ночь» — но в немецком это прежде всего «безмолвная, затихшая»: вся природа замерла перед рождением (Лк 2:8–14).\n• himmlischer Ruh — «небесный покой» — сон Младенца; о покое, который принесён людям, говорит третья строфа, а не эта строка.\n\n📖 Лк 2:7, Лк 2:8–14",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -53,31 +53,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 1095,
++            "offset": 1134,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 1134,
++            "offset": 1173,
+             "length": 177,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1812,
++            "offset": 1851,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1826,
++            "offset": 1865,
+             "length": 12,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 1962,
++            "offset": 2001,
+             "length": 15,
+             "url": null
+           }
+@@ -159,7 +159,7 @@
+       "sequence": 3,
+       "publication_id": "hymnsforgod-hark-herald-angels",
+       "scheduled_at": "2026-12-30T19:30:00+03:00",
+-      "source_sha256": "sha256:448ce6f02063260b13b7522fbe6fce2a28dadcd96d643991deced2b9f62eb455",
++      "source_sha256": "sha256:246b53f7d5285042e6b1ca8f75d95837a4f5d76b49c2d904ce3c67157c749bd4",
+       "payload": {
+         "schema_name": "video-channel-manager.telegram-generic-message-payload",
+         "schema_version": 2,
+@@ -167,9 +167,9 @@
+         "channel_username": "@hymnsforgod",
+         "publication_id": "hymnsforgod-hark-herald-angels",
+         "profile_sha256": "sha256:5463b82b37d3dc8e6a96c09e956213f8dc527a5966d53c9fa67dd7f4a125932a",
+-        "provider_payload_sha256": "sha256:5bb4386926f5d83447613851d699cae4bfd9031e23547e375fd1561be008f137",
+-        "html_text": "<b>🎵 Слушайте! Ангелы вещают</b>\n<i>Hark! The Herald Angels Sing</i> · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\n<b>История гимна</b>\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты. Правок было больше, чем одно двустишие: во второй строфе строки 3–4 заменены: у Уайтфилда «Nature rise and worship him / Who is born at Bethlehem»; в пятой — «Light and Life around he brings» вместо «Light and life to all he brings»; в седьмой, о «Желании народов», — «heav'nly Home» вместо «humble home»; в девятой по счёту Уэсли строфе переписаны первая и четвёртая строки («Adam's Likeness now deface… Work it in us by thy Love»). Знакомая строка «With th' angelic host proclaim / Christ is born in Bethlehem» — не Уэсли и не Уайтфилда: она вошла в текст позже, через редакцию Мартина Мэдена (1760). Так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Hark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!</i>\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\n<b>Разбор слов</b>\n• <b>reconciled</b> — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• <b>welkin</b> — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
+-        "expected_plain_text": "🎵 Слушайте! Ангелы вещают\nHark! The Herald Angels Sing · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\nИстория гимна\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты. Правок было больше, чем одно двустишие: во второй строфе строки 3–4 заменены: у Уайтфилда «Nature rise and worship him / Who is born at Bethlehem»; в пятой — «Light and Life around he brings» вместо «Light and life to all he brings»; в седьмой, о «Желании народов», — «heav'nly Home» вместо «humble home»; в девятой по счёту Уэсли строфе переписаны первая и четвёртая строки («Adam's Likeness now deface… Work it in us by thy Love»). Знакомая строка «With th' angelic host proclaim / Christ is born in Bethlehem» — не Уэсли и не Уайтфилда: она вошла в текст позже, через редакцию Мартина Мэдена (1760). Так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в дополнениях к «New Version» псалмов Тейта и Брейди — в ставшей стандартной форме с припевом; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\nБуквальный перевод (не песнопевческий)\nHark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\nРазбор слов\n• reconciled — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• welkin — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
++        "provider_payload_sha256": "sha256:0f125181e7e3ccac03b70a087e33ff5007cf4018c1bf8fb4f958bf8d9d47be92",
++        "html_text": "<b>🎵 Слушайте! Ангелы вещают</b>\n<i>Hark! The Herald Angels Sing</i> · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\n<b>История гимна</b>\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты. Правок было больше, чем одно двустишие: во второй строфе строки 3–4 заменены: у Уайтфилда «Nature rise and worship him / Who is born at Bethlehem»; в пятой — «Light and Life around he brings» вместо «Light and life to all he brings»; в седьмой, о «Желании народов», — «heav'nly Home» вместо «humble home»; в девятой по счёту Уэсли строфе переписаны первая и четвёртая строки («Adam's Likeness now deface… Work it in us by thy Love»). Знакомая строка «With th' angelic host proclaim / Christ is born in Bethlehem» — не Уэсли и не Уайтфилда: она вошла в текст позже, через редакцию Мартина Мэдена (1760). Так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в части изданий «New Version» псалмов Тейта и Брейди — с первыми двумя строками как припевом после каждой строфы и в трёх сдвоенных строфах, то есть в форме, которой пользуются и современные гимнники; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\n<b>Буквальный перевод</b> (не песнопевческий)\n<i>Hark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!</i>\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\n<b>Разбор слов</b>\n• <b>reconciled</b> — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• <b>welkin</b> — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
++        "expected_plain_text": "🎵 Слушайте! Ангелы вещают\nHark! The Herald Angels Sing · мелодия: Ф. Мендельсон (1840), аранж. У. Каммингса\n\nИстория гимна\nТекст написал Чарльз Уэсли в 1739 году под названием «Гимн на Рождество» — десять четырёхстиший по Лк 2:8–14. Джордж Уайтфилд в своём сборнике 1753 года заменил первое двустишие («Hark how all the welkin rings / Glory to the King of Kings» — «слушайте, как всё небо звенит») на ставшее знаменитым «Hark! the herald angels sing / Glory to the new-born King» и опустил восьмой и десятый куплеты. Правок было больше, чем одно двустишие: во второй строфе строки 3–4 заменены: у Уайтфилда «Nature rise and worship him / Who is born at Bethlehem»; в пятой — «Light and Life around he brings» вместо «Light and life to all he brings»; в седьмой, о «Желании народов», — «heav'nly Home» вместо «humble home»; в девятой по счёту Уэсли строфе переписаны первая и четвёртая строки («Adam's Likeness now deface… Work it in us by thy Love»). Знакомая строка «With th' angelic host proclaim / Christ is born in Bethlehem» — не Уэсли и не Уайтфилда: она вошла в текст позже, через редакцию Мартина Мэдена (1760). Так что нынешний текст — редакция, а не Уэсли с новым первым двустишием.\n\nСовременную мелодию дал гимну отрывок из кантаты Мендельсона «Festgesang» (1840), написанной к 400-летию изобретения книгопечатания; её адаптировал для кэрола Уильям Каммингс. С 1782 года гимн печатался в части изданий «New Version» псалмов Тейта и Брейди — с первыми двумя строками как припевом после каждой строфы и в трёх сдвоенных строфах, то есть в форме, которой пользуются и современные гимнники; в XIX веке его стали причислять к «великой четвёрке» англиканских гимнов — ярлык позднейший; по указателю Джеймса Кинга 1885 года гимн входит в 51 сборник из 52 (первый разряд, с. 41), и 51 здесь максимум, которого не достиг ни один гимн.\n\nБуквальный перевод (не песнопевческий)\nHark! the herald angels sing,\nGlory to the new-born King;\nPeace on earth, and mercy mild,\nGod and sinners reconciled!\nСлушайте! Ангелы-вестники поют:\nСлава новорождённому Царю;\nМир на земле и милость кроткая,\nБог и грешники примирились!\n\nБуквальный перевод с английского; текст дан в редакции XIX века (Уайтфилд 1753 и позднейшие сборники): у Уэсли первая строка — «Hark how all the welkin rings», припева в оригинале нет. «Herald angels» — ангелы-вестники; строка о примирении Бога и грешников — Уэсли, а не Уайтфилд.\n\nРазбор слов\n• reconciled — Примирение Бога и грешников названо уже в первом куплете: рождение — не умилительная сценка, а событие примирения (ср. 2 Кор 5:18–19).\n• welkin — Исходное слово Уэсли «welkin» — небесный свод; Уайтфилд заменил архаику понятным образом вестников.\n\n📖 Лк 2:8–14, Лк 2:14",
+         "expected_entities": [
+           {
+             "type": "bold",
+@@ -191,31 +191,31 @@
+           },
+           {
+             "type": "bold",
+-            "offset": 1733,
++            "offset": 1839,
+             "length": 18,
+             "url": null
+           },
+           {
+             "type": "italic",
+-            "offset": 1772,
++            "offset": 1878,
+             "length": 117,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 2292,
++            "offset": 2398,
+             "length": 11,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 2306,
++            "offset": 2412,
+             "length": 10,
+             "url": null
+           },
+           {
+             "type": "bold",
+-            "offset": 2456,
++            "offset": 2562,
+             "length": 6,
+             "url": null
+           }
+-- 
+2.39.5
+

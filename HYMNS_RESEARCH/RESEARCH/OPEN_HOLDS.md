@@ -1,6 +1,6 @@
-# OPEN_HOLDS — открытые HOLD-ы реестров SUNO_HYMNS
+# OPEN_HOLDS — открытые HOLD-ы реестров HYMNS_RESEARCH
 
-Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2026-12-29. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
+Файл собран скриптом `scripts/render_hold_ledger.py` из `data/source-registry-v1.json` и `data/claim-ledger-v1.json`; сборка от 2027-01-01. **Вручную не править** — при изменении реестров пересобрать: `python3 scripts/render_hold_ledger.py`.
 
 Смысл сводки: HOLD — это обещание, которое ещё не исполнено. Список ниже — перечень того, что в текстах рубрики **нельзя** выдавать за проверенное.
 
@@ -10,22 +10,38 @@
 - `LOCATOR_HOLD` — цитата есть, а точного локатора нет или он не сверен с печатным изданием: нет страницы, столбца, номера строки.
 - `EVIDENCE_HOLD` — свидетельству не хватает силы: источник не приобретён, содержание известно по вторичному пересказу, утверждение держится на одном косвенном свидетельстве.
 - `RIGHTS_HOLD` — права на воспроизведение не выяснены: цитировать минимально необходимым объёмом, целиком текст не перепечатывать.
+- `PUBLICATION_HOLD` — публикация приостановлена до отдельного решения по записи.
 
 ## Сводка
 
 | Вид | У источников | У тезисов |
 |---|---|---|
-| `ARCHIVE_HOLD` | 58 | 68 |
-| `LOCATOR_HOLD` | 74 | 54 |
-| `EVIDENCE_HOLD` | 25 | 42 |
-| `RIGHTS_HOLD` | 238 | 76 |
+| `ARCHIVE_HOLD` | 65 | 86 |
+| `LOCATOR_HOLD` | 77 | 64 |
+| `EVIDENCE_HOLD` | 27 | 50 |
+| `RIGHTS_HOLD` | 247 | 86 |
+| `PUBLICATION_HOLD` | 49 | 38 |
 
-`RIGHTS_HOLD` стоит почти на всём: это общая оговорка о правах, а не конкретная дыра. Отдельного внимания требуют три остальных вида.
+В каждой строке учитываются ID с явной отметкой в `holds`. Псевдонимы остаются отдельными записями. У одного ID может быть несколько ограничений. Отсутствие отметки само по себе не даёт разрешения на публикацию.
 
 ## `ARCHIVE_HOLD`
 
 **Источники**
 
+- `SRC-CRIT-AM-1861` — Hymns Ancient and Modern for use in the services of the Church, with accompanying tunes (London: Novello, 1861; musical editor W. H. Monk) — copy of the University of Toronto, Faculty of Music Library  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-BROOKS-1903` — Phillips Brooks, *Christmas Songs and Easter Carols* (New York: E. P. Dutton, 1904; copyright 1903)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-NEALE-1851` — J. M. Neale, Mediaeval Hymns and Sequences (1851)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-NEWVERSION-1782` — A New Version of the Psalms of David, by N. Brady and N. Tate (1782)  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-WATTS-1719` — Isaac Watts, The Psalms of David, imitated in the language of the New Testament (1719)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-WESLEY-1739` — John Wesley and Charles Wesley, Hymns and Sacred Poems (London, 1739; the scan collated is the second edition), 'Hymn for Christmas-Day'  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-WHITEFIELD-1753` — George Whitefield, A Collection of Hymns for Social Worship (London: William Strahan, 1753)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-ENSIE-VANDALE-1898` — Groot woordenboek der Nederlandsche taal (Van Dale, 1898) on Ensie  
   доступ: `LINK_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PERMISSION_REQUIRED`
 - `SRC-GTB-WNT-INTERFACE` — Geïntegreerde Taalbank — WNT/MNW/VMNW search interface  
@@ -107,7 +123,7 @@
 - `SRC-PHOS-VE-COFFIN-1916` — Henry Sloane Coffin, Ambrose White Vernon (eds.), Hymns of the Kingdom of God, revised (New York: A. S. Barnes Company, 1916), № 37  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-DANIEL-1844` — Hermann Adalbert Daniel, Thesaurus Hymnologicus, t. II (Leipzig, 1844), с. 336  
-  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-DANIEL-1844-SCAN` — Hermann Adalbert Daniel, Thesaurus hymnologicus, t. II (Leipzig: J. T. Loeschke, 1844) — скан Internet Archive `thesaurushymnol02danigoog` (New York Public Library, Google)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-DRIVE-ARCHIVE-2026-12` — Google Drive, архив «РУССКИЕ БАПТИСТЫ»: лист управления каталога (первая вкладка) и сквозной поиск Drive по именам файлов и по полному тексту  
@@ -124,8 +140,8 @@
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-MUSIC-CHURCH-HYMNARY-1901` — The Music of the Church Hymnary, ed. J. Cowen, J. Love (London, 1901), с. 156 — о проверке лиссабонских миссалов  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
-- `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum (Кёльн: 1-е изд. 1633 — утрачено; 7-е изд. 1710, с. 269; переиздания до 1868)  
-  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum, Sirenes Adventuales, Siren II, с. 269–270. Атрибуция Кёльну 1710 года по подписи к Fig. 4b  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-PSALTERIOLUM-1715-GB` — Запись Google Books об издании Psalteriolum Cantionum Catholicarum (Fromart, 1715), 324 с. — без просмотра текста  
   доступ: `CATALOG_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-RAINBOW-1959` — Bernarr Rainbow, «Thomas Helmore—II. The mystery of Veni Emmanuel», The Musical Times 100/1401 (ноябрь 1959), 621–622  
@@ -133,9 +149,9 @@
 - `SRC-PHOS-VE-SIRENES-1715-VD18` — Sirenes, sive Hymnodia Sacra (Mainz: Mayerus, 1715), 142 с. — VD18 digital, Staatsbibliothek zu Berlin, Public Domain; приложение к Triplex Horologium  
   доступ: `CATALOG_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
-  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693-SCAN` — Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009  
-  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-WESTMINSTER-1939-BIB` — The Westminster Hymnal (London: Burns & Oates, 1939), «New, revised ed.» — библиографические записи Open Library OL17200206M (с предисловием Дэвида Мэтью) и OL14967099M (music ed., ISBN 0223302945, OCLC 233140422)  
   доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-FONTAINE` — Жак Фонтен, «Ambroise de Milan: Hymnes» (Paris: Les Éditions du Cerf, 1992), с. 266–275  
@@ -145,7 +161,43 @@
 
 **Тезисы**
 
-- `CLM-HF-CHURCH-I-CENT` — «Церковь пела с I века» — не подтверждено  
+- `CLM-CRIT-004-ADESTE-1760-ENGLISH-TRINITARIAN` — Adeste: первый английский перевод усилил «Dominum» до «Three in One»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-ADESTE-1846-VS-1852` — Adeste: «первая известная публикация 1846» против «Мюррей ввёл начало в 1852»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-ADESTE-AM-1861-TEXT` — Adeste: точный печатный текст 1861 года  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-ADESTE-REFRAIN-VARIANT` — Adeste: «venite adorate» в рукописях против «venite adoremus» в печати  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-ADESTE-WEBBE-FIRST` — Adeste: «ноты с латинским текстом впервые опубликовал Веббе (1782)»  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-AM-1861-SHALL-COME` — Veni Emmanuel: A&M 1861 и припев «shall come to thee»  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-HARK-1782-EDITION-NEGATIVE` — Hark: в «New Version» 1782 года гимна нет  
+  статус: `VERIFIED_NEGATIVE`
+- `CLM-CRIT-004-HARK-AM-1861-DROP-7-9` — Hark: кто усек текст дальше — сборник, а не Уайтфилд  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-HARK-KING-SURVEY` — Hark: «51 из 52 сборников» и «великая четвёрка»  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-HARK-WHITEFIELD-FULL-SCOPE` — Hark: объём правки Уайтфилда (перечень целиком)  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-HARK-WHITEFIELD-OMISSIONS` — Hark: «Уайтфилд опустил восьмой и десятый куплеты»  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-NEALE-1851` — Veni Emmanuel: текст Нила 1851 года  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-NEALE-ANTIPHON-VERSIFICATION` — Veni Emmanuel: «перевод» или версификация антифонов — говорит сам переводчик  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-OLT-BROOKS-1903-TEXT` — O Little Town: что печатает сборник самого Брукса (1903/1904)  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-OLT-LITERAL-DEFECTS-CONFIRMED` — O Little Town: две правки подстрочника подтверждены печатью  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-SILENT-1833-EDITION` — Silent Night: первое издание — 1832, а не 1833  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-SILENT-HOCHHEILIG` — Silent Night: «пресвятая пара» как перевод «hochheilige Paar»  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-WESLEY-1739-EDITIONS` — Wesley 1739: какой экземпляр я читал и на какой странице  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-HF-CHURCH-I-CENT` — «Церковь пела с I века» — подтверждено для I в.; III–IV вв. — дата древнейших сохранившихся гимнических текстов  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-AF-02` — Adeste fideles: what "Cantus Diversi 1751" is  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
@@ -263,7 +315,7 @@
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-SIX-BOOKS-BETHLEHEM-DATING` — «Шестикнижное сказание» — вифлеемская традиция: не менее пяти сирийских рукописей V–VI вв., датировка IV веком  
   статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
-- `CLM-PHOS-VE-1710-FIVE-STANZAS` — Форма 1710 г.: пять строф, без Sapientia и Rex gentium  
+- `CLM-PHOS-VE-1710-FIVE-STANZAS` — Пять строф Siren II на с. 269–270 воспроизведения у Феннера  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-VE-BERRY-1966-FIND` — Берри 1966: BnF Latin 10581, «Bone Iesu dulcis cunctis»  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
@@ -286,11 +338,17 @@
 
 **Источники**
 
+- `SRC-CRIT-NEALE-1851` — J. M. Neale, Mediaeval Hymns and Sequences (1851)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-NEWVERSION-1782` — A New Version of the Psalms of David, by N. Brady and N. Tate (1782)  
+  доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-STILLENACHT-GESELLSCHAFT` — Stille-Nacht-Gesellschaft, 'Die Entstehung' (stillenacht.at/geschichtliches)  
+  доступ: `FULL_OBJECT_VERIFIED`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PERMISSION_REQUIRED`
 - `SRC-HB-1938-PRINT` — Psalmen en Gezangen voor den Eeredienst (Hervormde Bundel, 1938) — printed object  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-HYMH004-BEATTIE-CAROLS` — Simon Beattie, catalogue "Christmas carols", item 01: Whitefield, Hymns for Social Worship (London: William Strahan, 1753)  
   доступ: `PARTIAL_OBJECT`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
-- `SRC-HYMH004-STONYHURST-CATALOGUE-2024` — Joseph Reed (College Archives Manager), A Descriptive Catalogue of the Early Modern MSS (c.1550-1799), Stonyhurst College, 2024 — section C VII, p. 158  
+- `SRC-HYMH004-STONYHURST-CATALOGUE-2024` — Joseph Reed (College Archives Manager), A Descriptive Catalogue of the Early Modern MSS (c.1550-1799), Stonyhurst College, 2024 — C VII 7, p. 159 (cf. pp. 5, 115, 158)  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-MEDITATIEN-1674` — Meditatien over eenige van 's Heeren Gods Eygenschappen (1674)  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
@@ -419,9 +477,9 @@
 - `SRC-PHOS-VE-MOHR-1878-SCAN` — Joseph Mohr, Cantiones Sacrae (Ratisbon – New York – Cincinnati: Frederick Pustet, 1878) — оцифрованный экземпляр University of Virginia (Internet Archive, CantionesSacrae)  
   доступ: `FULL_OBJECT_VERIFIED`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
-  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693-SCAN` — Triplex Horologium Iuventutis studiosae (Westphalia: Deierlein, 1693) — скан Google Books `bJI8AAAAcAAJ`, экземпляр Баварской государственной библиотеки, 409 с., оцифровано 9 июля 2009  
-  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-B3` — Universitätsbibliothek Düsseldorf, MS B-3, л. 269r, ок. 810–829 — древнейший список семистрофной формы  
   доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-BNF12044` — BnF, Paris, Latin 12044, л. 7v, XII в. — мелодический инципит  
@@ -437,6 +495,24 @@
 
 **Тезисы**
 
+- `CLM-CRIT-004-ANGES-CE-CHANT` — Les Anges: «Redit leur chant» вместо «Redit ce chant»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-ANGES-MELISMA-IRIS` — Les Anges: «шестнадцать нот» в мелизме и имя «Iris»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-ANGES-ROCHE-1805` — Les Anges: «традиционная песнь с неизвестным автором»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-HARK-WESLEY-TEXT` — Hark: текст 1739 года и подстрочник поста  
+  статус: `VERIFIED_NEGATIVE`
+- `CLM-CRIT-004-NEALE-FIRST` — Veni Emmanuel: «первый опубликованный поэтический английский перевод»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-SILENT-AUTHENTISCHE-VERANLASSUNG` — Silent Night: что говорит документ 1854 года (по изложению Общества)  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-SILENT-BASS-VS-BARITONE` — Silent Night: «Грубер — басом» против «баритон»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-SILENT-FIRST-PERFORMANCE` — Silent Night: обстоятельства первого исполнения и объём текста  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-SILENT-HAYDN-ATTRIBUTION` — Silent Night: приписывание авторства Михаилу Гайдну  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-DUTCH-001-DATE` — Date attributed to Schepselen niet en Jesus al  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-DUTCH-001-TITLE-TUNE` — Schepselen niet en Jesus al title and tune  
@@ -446,6 +522,8 @@
 - `CLM-DUTCH-004-TEXT` — DUTCH-004 source text and title  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HF-GLORIA-EUDOKIA` — Лк 2:14: εὐδοκίας (крит.) vs εὐδοκία (богосл.)  
+  статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-HYMH004-AF-02` — Adeste fideles: what "Cantus Diversi 1751" is  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-HYMH004-SN-02` — Silent Night: Gruber-Autograph VII  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
@@ -550,6 +628,10 @@
 
 **Источники**
 
+- `SRC-CRIT-LES-ANGES-FRWIKI` — fr.wikipedia, 'Les Anges dans nos campagnes' (Histoire, Un noël languedocien)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
+- `SRC-CRIT-STILLE-NACHT-DEWIKI` — de.wikipedia, 'Stille Nacht, heilige Nacht' (sections Entstehung, Verbreitung, Frühe Drucke, Authentische Veranlassung)  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `PUBLICATION_ELIGIBLE`
 - `SRC-HB-1938-PRINT` — Psalmen en Gezangen voor den Eeredienst (Hervormde Bundel, 1938) — printed object  
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-HYMH004-SALZBURGERLAND-VERBREITUNG` — SalzburgerLand (SalzburgerLand Tourismus), "Verbreitung" — page on the spread of "Stille Nacht"  
@@ -590,12 +672,12 @@
   доступ: `NOT_ACQUIRED`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-OTM-001-COOK-TITLES` — Stephen Cook — Titles of Psalms (6), Mikra: Biblical studies (2015)  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
-- `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum (Кёльн: 1-е изд. 1633 — утрачено; 7-е изд. 1710, с. 269; переиздания до 1868)  
-  доступ: `CATALOG_ONLY`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
+- `SRC-PHOS-VE-PSALTERIOLUM` — Psalteriolum Cantionum Catholicarum, Sirenes Adventuales, Siren II, с. 269–270. Атрибуция Кёльну 1710 года по подписи к Fig. 4b  
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-PSALTERIOLUM-1715-GB` — Запись Google Books об издании Psalteriolum Cantionum Catholicarum (Fromart, 1715), 324 с. — без просмотра текста  
   доступ: `CATALOG_ONLY`, локатор: `LOCATOR_MISSING`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VE-TRIPLEX-1693` — Triplex Horologium Juventutis Studiosae (Вестфалия, 1693) — сборник, где метрический текст стоит раньше 1710 г.  
-  доступ: `CATALOG_ONLY`, локатор: `COARSE_LOCATOR_ONLY`, права: `RIGHTS_UNKNOWN`
+  доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-PHOS-VRG-AUG372` — Проповедь 372 «На Рождество Господне», приписываемая Августину, — цитата шестой строфы с именем Амвросия  
   доступ: `PARTIAL_OBJECT`, локатор: `EXACT_LOCATOR_VERIFIED`, права: `RIGHTS_UNKNOWN`
 - `SRC-R-OVER-YSSEL-1630-WORK` — Over-Ysselsche sangen en dichten — 1630 edition as underlying work  
@@ -605,6 +687,22 @@
 
 - `CLM-CAND-006-CRUYCE` — Candidate DUTCH-CAND-006: 't Cruyce van een christen, item 57  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
+- `CLM-CRIT-004-ANGES-MELISMA-IRIS` — Les Anges: «шестнадцать нот» в мелизме и имя «Iris»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-ANGES-ROCHE-1805` — Les Anges: «традиционная песнь с неизвестным автором»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-HARK-1787-POCKET` — Hark: 1787 год — «официальная уэслианская редакция» по B1  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-JOY-PREPARE-ROOM` — Joy: «prepare Him room — отсылка к Лк 2:7»  
+  статус: `VERIFIED_NEGATIVE`
+- `CLM-CRIT-004-NEALE-FIRST` — Veni Emmanuel: «первый опубликованный поэтический английский перевод»  
+  статус: `EVIDENCE_HOLD`
+- `CLM-CRIT-004-OLT-FOREST-GREEN` — O Little Town: «Forest Green, собранную Ральфом Воэном Уильямсом»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
+- `CLM-CRIT-004-RU-TEXT-ATTRIBUTION` — Русский песенный текст: атрибуция и права  
+  статус: `REPORTED_NOT_INDEPENDENTLY_VERIFIED`
+- `CLM-CRIT-004-SILENT-BASS-VS-BARITONE` — Silent Night: «Грубер — басом» против «баритон»  
+  статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 - `CLM-DUTCH-002-STANZAS-14-7-5` — DUTCH-002: stanza counts across the three forms  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-DUTCH-003-SONNET-DRAMATURGY` — DUTCH-003: the sonnet's structure, turn and closing line  
@@ -675,7 +773,7 @@
   статус: `EVIDENCE_HOLD`
 - `CLM-OTM-002-LEVITES-288` — OTM-002: Организация левитского хора (1 Пар 25:1–7)  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
-- `CLM-PHOS-VE-1710-FIVE-STANZAS` — Форма 1710 г.: пять строф, без Sapientia и Rex gentium  
+- `CLM-PHOS-VE-1710-FIVE-STANZAS` — Пять строф Siren II на с. 269–270 воспроизведения у Феннера  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
 - `CLM-PHOS-VE-MELODY-NOT-ADVENT` — Напев не адвентский: функция и датировка по письменным источникам  
   статус: `SUPPORTED_WITH_SCOPE_LIMITS`
@@ -688,13 +786,55 @@
 - `CLM-REVIUS-1630` — Hy droech onse smerten: first publication and genre  
   статус: `SUPPORTED_BY_SECONDARY_SOURCE_NEEDS_COLLATION`
 
+## `PUBLICATION_HOLD`
+
+**Источники (49)**
+
+- `SRC-CRIT-HYMNSFORGOD-CYCLE-V1`, `SRC-HYMH004-AM-1861`, `SRC-HYMH004-BEATTIE-CAROLS`, `SRC-HYMH004-BREED-1903`, `SRC-HYMH004-DAV-MUSEUM-STILLE-NACHT`
+- `SRC-HYMH004-DAV-VIER-TYROLER-LIEDER`, `SRC-HYMH004-ENGLISH-HYMNAL-1906`, `SRC-HYMH004-ESSAY-1782`, `SRC-HYMH004-GLASGOW-EUING-RD90-2`, `SRC-HYMH004-HA-ADESTE`
+- `SRC-HYMH004-HA-ANGELS`, `SRC-HYMH004-HA-HARK`, `SRC-HYMH004-HA-JOY`, `SRC-HYMH004-HA-OLT`, `SRC-HYMH004-HA-SILENTNIGHT`
+- `SRC-HYMH004-HOCHRADNER-EXPERTISE`, `SRC-HYMH004-KING-1885`, `SRC-HYMH004-LK214-EUDOKIAS`, `SRC-HYMH004-MADAN-1760`, `SRC-HYMH004-MADAN-1774`
+- `SRC-HYMH004-MAIER-BIBLIOGRAFIE`, `SRC-HYMH004-MUSIKLAND-TIROL`, `SRC-HYMH004-RISM-650004799`, `SRC-HYMH004-SALZBURGERLAND-VERBREITUNG`, `SRC-HYMH004-STEPHAN-1947`
+- `SRC-HYMH004-STILLENACHT-GREIS-2017`, `SRC-HYMH004-STILLENACHT-TEXTMUSIK`, `SRC-HYMH004-STILLENACHT-ZEITTAFEL`, `SRC-HYMH004-STONYHURST-CATALOGUE-2024`, `SRC-HYMH004-UNESCO-AT-275`
+- `SRC-HYMH004-UNESCO-BEWERBUNG`, `SRC-HYMH004-WATTS-1719-BIM`, `SRC-HYMH004-WESLEY-1739`, `SRC-HYMH004-WHITEFIELD-1753`, `SRC-HYMH004-WHITEFIELD-1753B`
+- `SRC-HYMH004-WHITEFIELD-1754`, `SRC-HYMH004-WHITEFIELD-1758`, `SRC-HYMH004-WHITEFIELD-1761`, `SRC-HYMH004-WHITEFIELD-1764`, `SRC-HYMH004-WHITEFIELD-1775`
+- `SRC-HYMH004-WHITEFIELD-1785`, `SRC-HYMH004-WHITEFIELD-1790`, `SRC-HYMH004-WHITEFIELD-1795`, `SRC-HYMH004-WHITEFIELD-1798`, `SRC-HYMH004-WHITEFIELD-1798B`
+- `SRC-HYMH004-WHITEFIELD-1800`, `SRC-HYMH004-ZON-1996`, `SRC-PHOS-VE-DRIVE-ARCHIVE-2026-12`, `SRC-PHOS-VE-HYMNSFORGOD-ARTICLE`
+
+**Тезисы (38)**
+
+- `CLM-CRIT-004-HARK-1782-STANDARD-FORM`, `CLM-HYMH004-AF-01`, `CLM-HYMH004-AF-02`, `CLM-HYMH004-AF-03`, `CLM-HYMH004-AF-04`
+- `CLM-HYMH004-AF-05`, `CLM-HYMH004-AF-06`, `CLM-HYMH004-AF-07`, `CLM-HYMH004-AF-08`, `CLM-HYMH004-ANG-01`
+- `CLM-HYMH004-ANG-02`, `CLM-HYMH004-ANG-03`, `CLM-HYMH004-ANG-04`, `CLM-HYMH004-HK-01`, `CLM-HYMH004-HK-02`
+- `CLM-HYMH004-HK-03`, `CLM-HYMH004-HK-04`, `CLM-HYMH004-HK-05`, `CLM-HYMH004-HK-06`, `CLM-HYMH004-HK-07`
+- `CLM-HYMH004-HK-08`, `CLM-HYMH004-HK-09`, `CLM-HYMH004-HK-10`, `CLM-HYMH004-HK-11`, `CLM-HYMH004-JTW-01`
+- `CLM-HYMH004-OLT-01`, `CLM-HYMH004-OLT-02`, `CLM-HYMH004-OLT-03`, `CLM-HYMH004-OLT-04`, `CLM-HYMH004-SN-01`
+- `CLM-HYMH004-SN-02`, `CLM-HYMH004-SN-03`, `CLM-HYMH004-SN-04`, `CLM-HYMH004-SN-05`, `CLM-HYMH004-SN-06`
+- `CLM-HYMH004-SN-07`, `CLM-HYMH004-SN-08`, `CLM-HYMH004-SN-09`
+
+## Статус публикации источников
+
+Число записей со статусом `BLOCKED` составляет 11. Из них также имеют `PUBLICATION_HOLD` — 0. Всего записей с одним или обоими ограничениями — 60. Сводка выше считает только явные отметки в `holds`. Здесь перечислены ID со статусом `BLOCKED` независимо от этих отметок.
+
+**Источники со статусом `BLOCKED` (11)**
+
+- `SRC-MUS-CHOIX-1842-IMAGE`, `SRC-MUS-CHURCH-PORCH-1874-IMAGE`, `SRC-MUS-CUMMINGS-1856-IMAGE`, `SRC-MUS-DNAH-6445`, `SRC-MUS-ENGLISH-HYMNAL-1906-IMAGE`
+- `SRC-MUS-MASON-1836-IMAGE`, `SRC-MUS-MASON-1848-IMAGE`, `SRC-MUS-STILLE-GRUBER7-IMAGE`, `SRC-MUS-STILLE-MOHR-IMAGE`, `SRC-MUS-WEBBE-1782-IMAGE`
+- `SRC-MUS-WEBBE-1792-IMAGE`
+
 ## `RIGHTS_HOLD`: где права требуют отдельного решения
 
-Источники, у которых права помечены как требующие разрешения или не выясненные и при этом текст не прочитан полностью:
+**Требуется разрешение, нет полной проверки источника (24)**
 
 - `SRC-AFR-L271` — Afrikaans Lied 271 — modern source-chain page  
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-AFR-L276` — Afrikaans Lied 276 — modern source-chain page  
+  доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
+- `SRC-CRIT-HA-ADESTE` — Hymnology Archive, 'Adeste fideles' (ed. Bruce J. Fenner)  
+  доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
+- `SRC-CRIT-HA-HARK` — Hymnology Archive, 'Hark how all the welkin rings' (ed. Bruce J. Fenner)  
+  доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
+- `SRC-CRIT-STILLENACHT-ZEITTAFEL` — Stille-Nacht-Gesellschaft, 'Zeittafel' (stillenacht.at/forschung/zeittafel)  
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-ENSIE-VANDALE-1898` — Groot woordenboek der Nederlandsche taal (Van Dale, 1898) on Ensie  
   доступ: `LINK_ONLY`, права: `PERMISSION_REQUIRED`
@@ -734,6 +874,78 @@
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
 - `SRC-UTRECHT-HYMNI-1615-WORK` — Hymni ofte Loff-sangen — underlying 1615 original work  
   доступ: `PARTIAL_OBJECT`, права: `PERMISSION_REQUIRED`
+
+**Права не выяснены, нет полной проверки источника (205)**
+
+- `SRC-CONF-BFM-2000`, `SRC-CONF-DISP-VLACH-2024`, `SRC-DORDRECHT-1578`, `SRC-DORDRECHT-69`, `SRC-ETYMOLOGIEBANK-STIKKEN`
+- `SRC-EVANGELISCHE-GEZANGEN-1806`, `SRC-EVANGGEZ-1806-43`, `SRC-GENEVE-PSAUTIER-42`, `SRC-GEZANGBOEK-PS42`, `SRC-GTB-WNT-INTERFACE`
+- `SRC-HB-1938-205-WEB`, `SRC-HB-1938-75-WEB`, `SRC-HB-1938-PRINT`, `SRC-HF-BIBLEHUB-GNT`, `SRC-HF-PHOS-003`
+- `SRC-HF-POSTS-VCM`, `SRC-HF-RULES-17`, `SRC-HF-SBLGNT`, `SRC-HF-SING-001`, `SRC-HF-SING-002`
+- `SRC-HF-SING-003`, `SRC-HF-SING-007`, `SRC-HF-SING-008`, `SRC-HF-VULGATE-IS11-REV3`, `SRC-HYMH004-BEATTIE-CAROLS`
+- `SRC-HYMH004-SALZBURGERLAND-VERBREITUNG`, `SRC-L-1676`, `SRC-L-1676-ALGENOEGSAAMHEYD`, `SRC-L-1676-COLOPHON`, `SRC-L-1676-DEN-NEDRIGEN`
+- `SRC-L-1676-HEERLIJCKHEYD-155-158`, `SRC-L-1676-HERT-I-78-81`, `SRC-L-1676-HERT-II-82-84`, `SRC-L-1676-JESUS-LIJDENDE`, `SRC-L-1676-NIET-EN-AL`
+- `SRC-L-1676-NIEUWJAAR`, `SRC-L-1676-SCHEPSELEN-131-134`, `SRC-L-1676-SIMEONS-29`, `SRC-L-1676-TOESANG`, `SRC-L-1676-VERHEVEN-85-87`
+- `SRC-L-BUIJNSTERS-1971`, `SRC-L-CRIT-2005-PSALM1-27`, `SRC-L-HERT-II-1674-1971`, `SRC-L-REES-CONTEXT`, `SRC-L-UYT-1727`
+- `SRC-L-UYT-1727-HEERLIJCKHEYD`, `SRC-MEDITATIEN-1674`, `SRC-MUS-ADESTE-HYMNA`, `SRC-MUS-ANGELS-HEARD-HYMNA`, `SRC-MUS-ANGELS-REALMS-HYMNA`
+- `SRC-MUS-CHOIX-1842-IMAGE`, `SRC-MUS-CHURCH-PORCH-1874-IMAGE`, `SRC-MUS-CHURCH-PORCH-1874-OCR`, `SRC-MUS-CUMMINGS-1856-IMAGE`, `SRC-MUS-CUMMINGS-IMSLP`
+- `SRC-MUS-DNAH-6445`, `SRC-MUS-ENGLISH-HYMNAL-1906-IMAGE`, `SRC-MUS-HARK-HYMNA`, `SRC-MUS-HYMNARY-ANTIOCH`, `SRC-MUS-HYMNARY-FOREST-GREEN`
+- `SRC-MUS-HYMNARY-GLORIA`, `SRC-MUS-HYMNARY-ST-LOUIS`, `SRC-MUS-JOY-HYMNA`, `SRC-MUS-MASON-1836-IMAGE`, `SRC-MUS-MASON-1836-OCR`
+- `SRC-MUS-MASON-1848-IMAGE`, `SRC-MUS-MODERN-PSALMIST-1839-CATALOG`, `SRC-MUS-OLITTLE-HYMNA`, `SRC-MUS-STILLE-GRUBER7-IMAGE`, `SRC-MUS-STILLE-HISTORY`
+- `SRC-MUS-STILLE-MOHR-IMAGE`, `SRC-MUS-STILLE-NOTATION`, `SRC-MUS-WATTS-1719-OCR`, `SRC-MUS-WEBBE-1782-IMAGE`, `SRC-MUS-WEBBE-1792-IMAGE`
+- `SRC-MUSIC-ROSEMONT`, `SRC-NL-LIEDERENBANK`, `SRC-NL-LIEDERENBANK-9086`, `SRC-NL-LIEDERENBANK-INDEX`, `SRC-OTM-001-CAROLS-ADESTE`
+- `SRC-OTM-001-CHABAD-PS96`, `SRC-OTM-001-CHR-ADESTE`, `SRC-OTM-001-COOK-TITLES`, `SRC-OTM-001-HACC-JOY`, `SRC-OTM-001-HYMNARCH-ADESTE`
+- `SRC-OTM-001-HYMNARY-JOY`, `SRC-OTM-001-NEON-ANGELS`, `SRC-OTM-001-TGC-SUPERSCRIPTIONS`, `SRC-OTM-001-UMC-CAROLS`, `SRC-OTM-001-VANROOY-2022`
+- `SRC-OTM-002-BST-1CHR25`, `SRC-OTM-002-MJL-DAILY-PSALMS`, `SRC-OTM-002-SEFARIA-TAMID74`, `SRC-PHOS-AZBYKA`, `SRC-PHOS-BASIL-DATE`
+- `SRC-PHOS-BL-ALEX`, `SRC-PHOS-CLEM-APOSTOLIKI`, `SRC-PHOS-CLEM-BRILL-BIBL`, `SRC-PHOS-CLEM-COSGROVE`, `SRC-PHOS-CLEM-DIOG-LAERT-VI85`
+- `SRC-PHOS-CLEM-ECW-BAPTIZED`, `SRC-PHOS-CLEM-GORDLEY`, `SRC-PHOS-CLEM-HARNACK-1904`, `SRC-PHOS-CLEM-HYMNARC`, `SRC-PHOS-CLEM-MESSENGER-VI`
+- `SRC-PHOS-CLEM-OXY-PAPYRI`, `SRC-PHOS-CLEM-PHILLIPS`, `SRC-PHOS-CLEM-STAEHLIN-1905`, `SRC-PHOS-CLEM-WEBSTER`, `SRC-PHOS-COOGAN-2019-ODES`
+- `SRC-PHOS-DOXOLOGIA`, `SRC-PHOS-EPIPHANIUS-PANARION-78`, `SRC-PHOS-EPIPHANIUS-PANARION-79`, `SRC-PHOS-FIRST-HYMN-2025`, `SRC-PHOS-FULTON-BROWN-2017`
+- `SRC-PHOS-GLORIA-LATIN`, `SRC-PHOS-GLORIA-LATIN-DATING`, `SRC-PHOS-KATEUSZ-2017`, `SRC-PHOS-LATIN-RENDERINGS`, `SRC-PHOS-LXX-ODES-14`
+- `SRC-PHOS-LXX-ODES-GREEK-WIKISOURCE`, `SRC-PHOS-MESSENGER-ACHYMNS`, `SRC-PHOS-ODES`, `SRC-PHOS-ODES-BOOK`, `SRC-PHOS-OXY-COSGROVE-2011`
+- `SRC-PHOS-OXY-EDITIO-PRINCEPS-1922`, `SRC-PHOS-OXY-EUCHOLOGION-PARALLEL`, `SRC-PHOS-OXY-MIHALYKO-2019`, `SRC-PHOS-OXY-POHLMANN-WEST-2001`, `SRC-PHOS-OXY-TEXT`
+- `SRC-PHOS-OXY-TRANSCRIPTION-BRANNAN`, `SRC-PHOS-OXY-WIKIVERSITY-1000-SONGS`, `SRC-PHOS-POXY`, `SRC-PHOS-RUSKLINE-BALMONT`, `SRC-PHOS-SDAMP`
+- `SRC-PHOS-SERIES-JUSTIN-DATE-ECW`, `SRC-PHOS-SERIES-PLINY-DATE-WHE`, `SRC-PHOS-SERIES-TERTULLIAN-APOL-II6`, `SRC-PHOS-SHOEMAKER-DORMITION-APOCRYPHA`, `SRC-PHOS-SHOEMAKER-LECTURE-PDF`
+- `SRC-PHOS-SUBTUUM`, `SRC-PHOS-SUBTUUM-RYL-PLATE`, `SRC-PHOS-SUBTUUM-SHOEMAKER-2018`, `SRC-PHOS-SUBTUUM-TEXT`, `SRC-PHOS-SUBTUUM-TOWAREK-2021`
+- `SRC-PHOS-TEDEUM`, `SRC-PHOS-TEDEUM-NCE`, `SRC-PHOS-TEDEUM-TEXT`, `SRC-PHOS-VE-AM1861`, `SRC-PHOS-VE-ANTIPHONS-BNF17436`
+- `SRC-PHOS-VE-BAPTIST-VOLGA-ZEN`, `SRC-PHOS-VE-BERRY-1966`, `SRC-PHOS-VE-BNF10581`, `SRC-PHOS-VE-BURGERT-1921`, `SRC-PHOS-VE-CAECILIA-1874-MDZ`
+- `SRC-PHOS-VE-CHRISTIAN-PURE-2026`, `SRC-PHOS-VE-CHRISTOFFERSEN-2015`, `SRC-PHOS-VE-COFFIN-1916`, `SRC-PHOS-VE-COFFIN-1916-SCAN`, `SRC-PHOS-VE-DANIEL-1841-PROLEGOMENA`
+- `SRC-PHOS-VE-DANIEL-1844`, `SRC-PHOS-VE-DANIEL-1844-APPENDIX`, `SRC-PHOS-VE-DANIEL-1844-SCAN`, `SRC-PHOS-VE-DANIEL-1856-INDEX`, `SRC-PHOS-VE-DEUTSCHE-BIOGRAPHIE`
+- `SRC-PHOS-VE-DEWIKI-HERINGSDORF`, `SRC-PHOS-VE-DIAMM-10581`, `SRC-PHOS-VE-FENNER-2014`, `SRC-PHOS-VE-HAMACHER-1960`, `SRC-PHOS-VE-HN-SCAN`
+- `SRC-PHOS-VE-HYMNAL-NOTED-P2`, `SRC-PHOS-VE-HYMNEN-1868`, `SRC-PHOS-VE-HYMNS-AND-CAROLS`, `SRC-PHOS-VE-HYMNSOCIETY-T34`, `SRC-PHOS-VE-HYMNSTUDIES-2021`
+- `SRC-PHOS-VE-KNOX-1939`, `SRC-PHOS-VE-MDZ-1693-OCR`, `SRC-PHOS-VE-MOHR`, `SRC-PHOS-VE-MOHR-1878-MDZ`, `SRC-PHOS-VE-MUSIC-CHURCH-HYMNARY-1901`
+- `SRC-PHOS-VE-NEALE-1851`, `SRC-PHOS-VE-NOVELLO-EWER-1867`, `SRC-PHOS-VE-OLDROMAN-2026`, `SRC-PHOS-VE-PSALTERIOLUM`, `SRC-PHOS-VE-PSALTERIOLUM-1715-GB`
+- `SRC-PHOS-VE-RAINBOW-1959`, `SRC-PHOS-VE-SIRENES-1715-VD18`, `SRC-PHOS-VE-TRIPLEX-1693`, `SRC-PHOS-VE-TRIPLEX-1693-SCAN`, `SRC-PHOS-VE-WESTMINSTER-1939-BIB`
+- `SRC-PHOS-VE-WIKIPEDIA-OCE`, `SRC-PHOS-VRG-AUG372`, `SRC-PHOS-VRG-B3`, `SRC-PHOS-VRG-BNF12044`, `SRC-PHOS-VRG-BNF15181`
+- `SRC-PHOS-VRG-CELEST430`, `SRC-PHOS-VRG-EINS121`, `SRC-PHOS-VRG-VATREG11`, `SRC-PSALMENGEZ-1938-75`, `SRC-R-GEERDS-1976`
+- `SRC-R-OVER-YSSEL-1630-WORK`, `SRC-R-REVIUS-AUTHOR`, `SRC-RUTGERS-1806-68`, `SRC-RUTGERS-BIO`, `SRC-STAPEL-1681-LUSTHOF`
+
+**Другие источники с ограничением прав (18)**
+
+- `SRC-CONF-1689-LBCF`, `SRC-CRIT-RPO-WESLEY-1739`, `SRC-CRIT-STILLENACHT-GESELLSCHAFT`, `SRC-CRIT-STILLENACHT-TEXTMUSIK`, `SRC-HYMH004-STILLENACHT-TEXTMUSIK`
+- `SRC-PHOS-CLEM-EB1911`, `SRC-PHOS-CLEM-MCCLINTOCK`, `SRC-PHOS-CLEM-TEXT`, `SRC-PHOS-EPIPHANIUS-COLLYRIDIANS-LOCATORS`, `SRC-PHOS-PRAVENC`
+- `SRC-PHOS-SHOEMAKER-LECTURE-2017`, `SRC-PHOS-VE-BAPTIST-VOLGA-2018`, `SRC-PHOS-VE-BNF10581-NOTICE`, `SRC-PHOS-VE-GREEN-1885`, `SRC-PHOS-VE-HOLYCHORDS-25380`
+- `SRC-PHOS-VE-HOLYCHORDS-31471`, `SRC-PHOS-VE-HYMNOLOGY-ARCHIVE`, `SRC-PHOS-VE-MOHR-1878-SCAN`
+
+**Тезисы (86)**
+
+- `CLM-AFR-L276-CHAIN`, `CLM-BACKLOG-SOURCE-INVENTORY`, `CLM-CAND-006-CRUYCE`, `CLM-CRIT-004-ADESTE-LATIN-STRATA`, `CLM-CRIT-004-REFRAIN-TENSE-CHAIN`
+- `CLM-CRIT-004-RU-TEXT-ATTRIBUTION`, `CLM-CRIT-004-SILENT-1854-DOCUMENT-LOST`, `CLM-CRIT-004-SILENT-1854-NOT-COMMISSION`, `CLM-CRIT-004-SILENT-AUTHENTISCHE-VERANLASSUNG`, `CLM-CRIT-004-SILENT-AUTOGRAPH-DATES`
+- `CLM-CRIT-004-SILENT-AUTOGRAPH-VII-DATING`, `CLM-CRIT-004-SILENT-HOCHHEILIG`, `CLM-CRIT-004-SILENT-URSCHRIFT-CHOIR`, `CLM-DELPHER-PAGE-OCR`, `CLM-DORDRECHT-ARTICLE-69`
+- `CLM-DUTCH-001-ADDRESSES`, `CLM-DUTCH-001-ARCHAIC-LEXIS`, `CLM-DUTCH-001-DATE`, `CLM-DUTCH-001-TITLE-TUNE`, `CLM-DUTCH-001-TRANSLATION-DECISIONS`
+- `CLM-DUTCH-002-EXPRESSIONS`, `CLM-DUTCH-002-RUTGERS`, `CLM-DUTCH-002-STANZAS-14-7-5`, `CLM-DUTCH-003-SONNET-DRAMATURGY`, `CLM-DUTCH-004-DATE`
+- `CLM-DUTCH-004-PRENDETE-TWO-KEYS`, `CLM-DUTCH-004-PS131`, `CLM-DUTCH-004-RIGHTS`, `CLM-DUTCH-004-TEXT`, `CLM-DUTCH-004-TUNE`
+- `CLM-DUTCH-005-ADAPTATION`, `CLM-DUTCH-005-MELODY-REGISTER`, `CLM-DUTCH-005-STRUCTURE-SPINE`, `CLM-DUTCH-005-TEXT`, `CLM-DUTCH-005-TUNE`
+- `CLM-DUTCH-005-TUNE-EXCLUDED`, `CLM-DUTCH-005-VARIANTS`, `CLM-HB-1938-205-CREDITS`, `CLM-HEERLIJCKHEYD-IDENTITY`, `CLM-HEERLIJCKHEYD-RECEPTION`
+- `CLM-HERT-EMENDATION-SCOPE`, `CLM-HERT-I-DATE-1673`, `CLM-HERT-I-VS-II`, `CLM-HERT-II-DATE-1674`, `CLM-HERT-II-DATE-1727-WITNESS`
+- `CLM-HERT-II-SEQUEL`, `CLM-L-1676-IMPRINT`, `CLM-L-UTRECHT-1653`, `CLM-MUS-ADESTE-AUTHORSHIP`, `CLM-MUS-ADESTE-LATER`
+- `CLM-MUS-ADESTE-PUBLICATION`, `CLM-MUS-ANGELS-HEARD`, `CLM-MUS-ANGELS-HEARD-AUTHORSHIP`, `CLM-MUS-ANGELS-REALMS`, `CLM-MUS-ANGELS-REALMS-TEXT`
+- `CLM-MUS-DNAH-1387`, `CLM-MUS-GLORIA-16-NOTES`, `CLM-MUS-GLORIA-ARRANGEMENTS`, `CLM-MUS-HARK-CUMMINGS-DATE`, `CLM-MUS-HARK-LATER`
+- `CLM-MUS-HARK-SEQUENCE`, `CLM-MUS-HARK-TEXT`, `CLM-MUS-JOY-HANDEL`, `CLM-MUS-JOY-MASON`, `CLM-MUS-JOY-MASON-ARCHIVE`
+- `CLM-MUS-JOY-TEXT`, `CLM-MUS-JOY-TRANSMISSION`, `CLM-MUS-JOY-WATTS-OCR`, `CLM-MUS-OLITTLE-CHURCH-PORCH-OCR`, `CLM-MUS-OLITTLE-FACSIMILES`
+- `CLM-MUS-OLITTLE-LATER`, `CLM-MUS-OLITTLE-TEXT`, `CLM-MUS-OLITTLE-TUNES`, `CLM-MUS-STILLE-AUTOGRAPHS`, `CLM-MUS-STILLE-COLLATION`
+- `CLM-MUS-STILLE-DATES`, `CLM-NL-LIEDERENBANK-OFFLINE`, `CLM-PHOS-RU-TRADITION`, `CLM-PHOS-VE-COFFIN-SCOPE`, `CLM-PHOS-VE-DANIEL-INDEX-336`
+- `CLM-PHOS-VE-DANIEL-LOCATOR-CONTESTED`, `CLM-PHOS-VE-MOHR-ADDITIONS`, `CLM-PHOS-VE-MOHR-REFRAIN-CONFLICT`, `CLM-REES-MEDITATIEN-1674`, `CLM-REVIUS-1630`
+- `CLM-UTRECHT-1615-FACSIMILE`
 
 ## Порядок закрытия
 

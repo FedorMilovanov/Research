@@ -1,0 +1,166 @@
+{
+ "_schema": "source-aliases-v1",
+ "schemaVersion": 1,
+ "asOf": "2027-01-01",
+ "_purpose": "Один физический свидетель — одна запись. Когда две (или три) ветви независимо зарегистрировали одну и ту же страницу/скан под разными ID, здесь фиксируется, что это один свидетель: alias → canonical. Нужно, чтобы после слияния main не удваивал ни источники, ни тезисы, и чтобы аудит отличал осознанный псевдоним от случайного дубликата.",
+ "_rules": [
+  "alias и canonical обязаны существовать в source-registry-v1.json: псевдоним — это связь между двумя уже зарегистрированными записями, а не способ протащить незарегистрированный ID (для внешних ID есть foreign-ids-v1.json).",
+  "Цепочки запрещены: canonical сам не может быть alias. Один псевдоним — одна запись.",
+  "Псевдоним ничего не удаляет: запись alias остаётся в реестре ради уже написанных на неё тезисов, но в счёте свидетелей учитывается один раз.",
+  "Holds не теряются: если у записи-alias есть hold, которого нет у canonical, он перечисляется в holds_carried и остаётся в силе до отдельной проверки.",
+  "Когда alias-запись сводится с canonical вручную (или ветвь перестаёт существовать), запись снимается — аудит напомнит отдельной строкой."
+ ],
+ "_snapshot": "Сверка 01.01.2027 на 3296b60a. К пяти парам добавлены девять. Записи по одной статье учтены вместе. Издание, описание, отдельная рукопись и её изображение могут требовать собственных записей даже при общей ссылке. Группировка не меняет объём проверенного для каждого ID.",
+ "aliases": [
+  {
+   "alias": "SRC-OTM-001-HYMNARCH-ADESTE",
+   "canonical": "SRC-CRIT-HA-ADESTE",
+   "branch": "arena/21254e3a-research (PR #703, влито в main)",
+   "why": "Обе записи — страница Hymnology Archive 'Adeste fideles' (ed. Bruce J. Fenner), один и тот же объект: у OTM-001 запись узкая (рукопись Stonyhurst MS C vii 7), у CRIT-004 — полная (рукописи, издания 1760/1780/1782, переводы).",
+   "holds_carried": [
+    "LOCATOR_HOLD"
+   ],
+   "note": "У записи OTM-001 стоит LOCATOR_HOLD по самой рукописи Stonyhurst (не открыта, опора на Dom John Stephan, 1947); в CRIT-004-записи этого hold нет, потому что там проверялся разбор, а не рукопись. При ручном сведении hold переносить на canonical, а не терять."
+  },
+  {
+   "alias": "SRC-HYMH004-HA-ADESTE",
+   "canonical": "SRC-CRIT-HA-ADESTE",
+   "branch": "arena/e4e86950-research (PR #702, влито 2026-12-28)",
+   "why": "Одна и та же страница Hymnology Archive 'Adeste fideles'; у HYMH004-записи разбор слоёв печати, у CRIT — рукописи, издания 1760/1780/1782 и переводы.",
+   "holds_carried": [
+    "PUBLICATION_HOLD"
+   ]
+  },
+  {
+   "alias": "SRC-HYMH004-HA-HARK",
+   "canonical": "SRC-CRIT-HA-HARK",
+   "branch": "arena/e4e86950-research (PR #702, влито 2026-12-28)",
+   "why": "Страница Hymnology Archive 'Hark how all the welkin rings' (ed. B. J. Fenner), прочитана обеими полосами.",
+   "holds_carried": [
+    "PUBLICATION_HOLD"
+   ]
+  },
+  {
+   "alias": "SRC-HYMH004-STILLENACHT-ZEITTAFEL",
+   "canonical": "SRC-CRIT-STILLENACHT-ZEITTAFEL",
+   "branch": "arena/e4e86950-research (PR #702, влито 2026-12-28)",
+   "why": "Хронология Общества «Тихой ночи» (stillenacht.at/forschung/zeittafel).",
+   "holds_carried": [
+    "PUBLICATION_HOLD"
+   ]
+  },
+  {
+   "alias": "SRC-HYMH004-STILLENACHT-TEXTMUSIK",
+   "canonical": "SRC-CRIT-STILLENACHT-TEXTMUSIK",
+   "branch": "arena/e4e86950-research (PR #702, влито 2026-12-28)",
+   "why": "Страница stillenacht.at/text-und-musik.",
+   "holds_carried": [
+    "PUBLICATION_HOLD"
+   ]
+  },
+  {
+   "alias": "SRC-HYMH004-WHITEFIELD-1753B",
+   "canonical": "SRC-CRIT-WHITEFIELD-1753",
+   "why": "Экземпляр 1753B и CRIT описывают один объект Internet Archive. Проверки OCR и индекса относятся к одному скану. У SRC-HYMH004-WHITEFIELD-1753 без B другой адрес. Копию без B сохраняем отдельно.",
+   "holds_carried": [
+    "PUBLICATION_HOLD"
+   ],
+   "branch": "arena/b28ef950-research (сверка #705 на 3296b60a, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-PHOS-SUBTUUM-TEXT",
+   "canonical": "SRC-PHOS-SUBTUUM",
+   "why": "Одна энциклопедическая статья о P.Ryl. III 470. Расширенная запись добавляет греческий текст. В CLM-PHOS-SUBTUUM-DATING-STATE две ссылки дают один обзор.",
+   "holds_carried": [],
+   "branch": "arena/b28ef950-research (сверка #705 на 3296b60a, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-L-REES-CONTEXT",
+   "canonical": "SRC-L-BUIJNSTERS-1971",
+   "why": "Одна и та же страница DBNL. Краткая карточка даёт контекст утешительных песен в плену в Ресе. Развёрнутая называет редактора Buijnsters, 1971 год и тот же редакционный комментарий о четырёх песнях 1673 года. Раздельные рукописи и печатные оригиналы здесь не заявлены. На краткую запись нет ссылок из тезисов.",
+   "holds_carried": [],
+   "branch": "arena/b28ef950-research (сверка #705 на 3296b60a, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-MUS-ADESTE-HYMNA",
+   "canonical": "SRC-CRIT-HA-ADESTE",
+   "why": "Речь об одной странице Hymnology Archive. Разделы об Adeste, выпуске 1760 года, проспекте 1780 года и изданиях Уэбба входят в одну статью. MUS прямо отмечает зависимость от этого адреса. Направление выбрано по двум уже существующим связям с CRIT. Никаких новых утверждений о рукописях.",
+   "holds_carried": [],
+   "branch": "arena/b28ef950-research (сверка #705 на 3296b60a, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-HYMH004-HA-ANGELS",
+   "canonical": "SRC-MUS-ANGELS-HEARD-HYMNA",
+   "why": "Описание Roche 1805 года и обработка 1842 года находятся в одной статье Hymnology Archive о Les anges dans nos campagnes. Текст и музыкальная история разобраны в разных частях одной страницы. MUS явно отмечает пересечение. Скан 1842 года отдельно не подтверждён.",
+   "holds_carried": [
+    "PUBLICATION_HOLD"
+   ],
+   "branch": "arena/b28ef950-research (сверка #705 на 3296b60a, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-MUS-HARK-HYMNA",
+   "canonical": "SRC-CRIT-HA-HARK",
+   "why": "Одна статья Hymnology Archive о тексте Уэсли и истории напевов. MUS прямо отмечает пересечение с HYMH004. Связь должна вести к существующему CRIT без цепочки. Самостоятельной проверки всех партитур не было.",
+   "holds_carried": [],
+   "branch": "arena/b28ef950-research (сверка #705 на 3296b60a, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-HYMH004-HA-JOY",
+   "canonical": "SRC-MUS-JOY-HYMNA",
+   "why": "Единый обзор Hymnology Archive включает сведения о тексте Уоттса 1719 года и истории напевов. MUS прямо указывает на тот же источник. Две области чтения одной статьи не образуют двух подтверждений авторства.",
+   "holds_carried": [
+    "PUBLICATION_HOLD"
+   ],
+   "branch": "arena/b28ef950-research (сверка #705 на 3296b60a, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-HYMH004-HA-OLT",
+   "canonical": "SRC-MUS-OLITTLE-HYMNA",
+   "why": "Единая страница Hymnology Archive о тексте Брукса и двух напевах. MUS отмечает пересечение. Более широкий объём прочитанного в HYMH004 не даёт оснований автоматически распространять его на другую запись.",
+   "holds_carried": [
+    "PUBLICATION_HOLD"
+   ],
+   "branch": "arena/b28ef950-research (сверка #705 на 3296b60a, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-MUS-STILLE-NOTATION",
+   "canonical": "SRC-CRIT-STILLENACHT-TEXTMUSIK",
+   "why": "Обе записи описывают страницу общества Stille Nacht с описаниями автографов. Изображения рукописей Мора и Грубера не отождествляем со страницей или друг с другом.",
+   "holds_carried": [],
+   "branch": "arena/b28ef950-research (сверка #705 на 3296b60a, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-PHOS-VE-DANIEL-1844-SCAN",
+   "canonical": "SRC-PHOS-VE-DANIEL-1844",
+   "why": "Thesaurus hymnologicus, II, NYPL, 1844. Один экземпляр в Internet Archive (thesaurushymnol02danigoog) и Google Books (5CcPAAAAIAAJ). Первое чтение OCR, позднейшая поправка и изображение относятся к одному тому. Ошибка в пагинации не образует второго экземпляра.",
+   "holds_carried": [],
+   "branch": "arena/b28ef950-research (сверка #705 на 6312cab0, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-PHOS-VE-DANIEL-1844-APPENDIX",
+   "canonical": "SRC-PHOS-VE-DANIEL-1844",
+   "why": "Thesaurus hymnologicus, II, NYPL, 1844. Один экземпляр в Internet Archive (thesaurushymnol02danigoog) и Google Books (5CcPAAAAIAAJ). Статья III на с. 336 представляет часть того же скана. Одна ссылка на том и другая на статью в нём не дают двух подтверждений.",
+   "holds_carried": [],
+   "branch": "arena/b28ef950-research (сверка #705 на 6312cab0, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-PHOS-VE-HYMNAL-NOTED-P2",
+   "canonical": "SRC-PHOS-VE-HN-SCAN",
+   "why": "Обе записи ведут к одному тому Parts I & II, Internet Archive bub_gb_2E3Dya5ON5oC (ark:/13960/t92834z5d, Google ID 2E3Dya5ON5oC), с. 131, № 65 (30). Каталожная ссылка на часть II не даёт отдельного экземпляра. Даты раздельных выпусков требуют самостоятельной проверки.",
+   "holds_carried": [
+    "ARCHIVE_HOLD"
+   ],
+   "branch": "arena/b28ef950-research (сверка #705 на df27222f, 01.01.2027)"
+  },
+  {
+   "alias": "SRC-PHOS-VE-COFFIN-1916",
+   "canonical": "SRC-PHOS-VE-COFFIN-1916-SCAN",
+   "why": "Обе ссылки указывают на один цифровой объект Internet Archive kinghymns00coff. В записях совпадают редакторы Coffin и Vernon, заглавие, New York, A. S. Barnes, 1916 и № 37. Основание сверки — реквизиты реестра и прежнее чтение OCR, без нового доступа к экземпляру. Помета revised и принадлежность к первому тиражу не подтверждены. К изданию 1923 года связь не относится.",
+   "holds_carried": [
+    "ARCHIVE_HOLD"
+   ],
+   "branch": "arena/b28ef950-research (сверка #705 на df27222f, 01.01.2027)"
+  }
+ ],
+ "_policy": "Псевдоним объявляется только тогда, когда совпадение установлено по URL и предмету, а не по названию. Расхождение в holds — не повод не объявлять псевдоним, а повод перечислить holds_carried."
+}

@@ -150,9 +150,27 @@ jobs:
 
           # The hymn registries moved to HYMNS_RESEARCH/data on 2026-12-27. Pointing this
           # at the old directory would glob zero files and pass vacuously — the exact
-          # failure mode this step exists to catch, so the count is asserted.
+          # failure mode this step exists to catch, so the required set is asserted.
+          #
+          # 2026-12-28: the set is asserted BY NAME, not by a file count. The count
+          # (it used to be 5) broke the moment a sixth registry appeared on purpose —
+          # data/source-aliases-v1.json, where two lanes' IDs for one physical source
+          # are declared as one witness (CRIT-004). A counting gate turns a legitimate
+          # addition into a red build and tempts the author to delete the addition;
+          # a named set keeps the anti-vacuous check and greets the new file instead.
+          required = {
+              "source-registry-v1.json",  # sources
+              "claim-ledger-v1.json",    # claims
+              "author-registry-v1.json",
+              "songbook-registry-v1.json",
+              "track-catalog-v1.json",
+              "source-aliases-v1.json",  # alias -> canonical for one physical source
+              "foreign-ids-v1.json",     # IDs that belong to lanes not merged yet (may be empty)
+          }
           paths = sorted(Path("HYMNS_RESEARCH/data").glob("*.json"))
-          assert len(paths) == 5, f"expected 5 hymn registries, found {len(paths)}"
+          names = {p.name for p in paths}
+          missing = sorted(required - names)
+          assert not missing, f"missing hymn registries: {missing}"
           for path in paths:
               try:
                   json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=no_duplicates)
