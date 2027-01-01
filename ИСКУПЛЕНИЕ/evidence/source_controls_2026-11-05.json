@@ -9210,5 +9210,357 @@
     },
     "universalPriceNotAutomaticallyIdenticalToFinalPenalty": true,
     "prokopenkoPages31And36Distinction": "Page31 assigns actual penal substitution to elect; page36 universalprice requires further juridical explanation. Named Judas and identicalfinalpenalty are not attributed as direct PDF statements."
+  },
+  "modernComparison20270101": {
+    "reviewedAt": "2027-01-01",
+    "publicationEligible": false,
+    "scope": "Проверены указанные фрагменты веб-текстов. Без новых архивных копий, сверки печатного оригинала или заявления о просмотре лекций.",
+    "sources": [
+      {
+        "id": "prok-article",
+        "url": "https://prokopenkobooks.ru/2023/04/08/за-кого-умер-христос/",
+        "edition": "А. Прокопенко, За кого умер Христос?, авторский HTML, 08.04.2023",
+        "locator": "Экзегетическая проблема, после Грина. Неверный аргумент. Цели жертвы Христовой, первые две цели. Заключение, абз. 3–6.",
+        "readScope": "Различает замещение и общее умилостивительное действие. Уплата за не обратившегося утверждается прямо, равенство замещения всех отсюда не следует.",
+        "chapters": [
+          9,
+          11,
+          13,
+          16,
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "prok-rom5",
+        "url": "https://prokopenkobooks.ru/2023/06/26/дар-адама-и-дар-христа/",
+        "edition": "А. Прокопенко, «Дар» Адама и дар Христа, авторский HTML, 26.06.2023",
+        "locator": "§4, последний абзац. §5, два последних прозаических абзаца.",
+        "readScope": "Личное обращение к читателю. Прощение обещано верующему. Вопрос о референте обращения не решает судьбу каждого читателя.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "ware-th503",
+        "url": "https://www.biblicaltraining.org/learn/institute/th503-systematic-theology-i/th503-04-calvinism-and-arminianism",
+        "edition": "Bruce Ware, BiblicalTraining, TH503, lesson 4, transcript",
+        "locator": "Limited Atonement, заключительный абзац перед Unlimited Atonement",
+        "readScope": "Самоописание четырёхпунктного кальвиниста. Стенограмма, без прослушивания.",
+        "chapters": [
+          16
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "ware-th504",
+        "url": "https://www.biblicaltraining.org/learn/institute/th504-systematic-theology-ii/th504-08-the-work-of-jesus-christ-summary",
+        "edition": "Bruce Ware, BiblicalTraining, TH504, lesson 8, transcript",
+        "locator": "Un/Limited Atonement, цели 1–5, особенно 3, итог перед B",
+        "readScope": "Личная уплата и искренность предложения. Стенограмма, без прослушивания.",
+        "chapters": [
+          9,
+          16
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "shultz-sbts",
+        "url": "https://repository.sbts.edu/bitstream/handle/10392/461/3356774.pdf?isAllowed=y&sequence=1",
+        "edition": "Gary Lee Shultz Jr., SBTS, диссертация 2008, текстовый слой PDF",
+        "locator": "Печатные с. 95–96, 116–117, прим. 59, 154–156, прим. 195, 172–177 и 181",
+        "readScope": "Различие общих и особых целей. См. P31 §9.1. Факсимиле с. 155 не сверено. Не переносить на издание 2014.",
+        "chapters": [
+          9,
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD",
+          "LOCATOR_HOLD"
+        ]
+      },
+      {
+        "id": "lxx-2reg7",
+        "url": "https://www.septuagint.bible/-/basileion-b-kephalaio-7",
+        "edition": "Septuagint.bible, Βασιλειῶν Βʹ, греческая веб-редакция",
+        "locator": "7:23, λυτρώσασθαι, ἐλυτρώσω",
+        "readScope": "Образ исхода, без утверждения о совпадении глагола с 2 Пет. 2:1 или о всех изданиях LXX.",
+        "chapters": [
+          11
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "nt-2pet2",
+        "url": "https://biblehub.com/text/2_peter/2-1.htm",
+        "edition": "Westcott and Hort 1881, электронный текст BibleHub",
+        "locator": "2 Пет. 2:1, ἀγοράσαντα",
+        "readScope": "Покупка лжеучителей, цена в стихе не названа.",
+        "chapters": [
+          11
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "lbc8",
+        "url": "https://www.the1689confession.com/1689/chapter-8",
+        "edition": "Второе Лондонское исповедание, веб-редакция 1689",
+        "locator": "VIII.5, 8",
+        "readScope": "Гарантия сообщения приобретённого искупления.",
+        "chapters": [
+          13,
+          16
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "lbc11",
+        "url": "https://www.the1689confession.com/1689/chapter-11",
+        "edition": "Второе Лондонское исповедание, веб-редакция 1689",
+        "locator": "XI.1, 4",
+        "readScope": "Личное оправдание при применении Духом.",
+        "chapters": [
+          6,
+          13
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "wcf8",
+        "url": "https://www.opc.org/WCF-WIP.html",
+        "edition": "Westminster Confession of Faith, OPC, веб-редакция",
+        "locator": "VIII.8",
+        "readScope": "Связь приобретения, ходатайства и применения.",
+        "chapters": [
+          16
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "akin-1john",
+        "url": "https://www.danielakin.com/wp-content/uploads/old/Resource_48/1%20John%201.5-22%20When%20Men%20Call%20God%20A%20Liar.pdf",
+        "edition": "Daniel Akin, When Men Call God a Liar",
+        "locator": "VII.2, с. 7–8",
+        "readScope": "Обеспечение и применение. Это не самообозначение.",
+        "chapters": [
+          9
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "zwingli-67",
+        "url": "https://christianhistoryinstitute.org/study/module/zwinglis-sixty-seven-articles",
+        "edition": "Цвингли, 67 тезисов, английский перевод под ред. Джексона, 1901",
+        "locator": "II, XVIII",
+        "readScope": "Примирение и единственность жертвы, не проверка оригинала 1523 года.",
+        "chapters": [
+          14
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "rev-sbl",
+        "url": "https://biblehub.com/sbl/revelation/5.htm",
+        "edition": "Откровение, SBLGNT, веб-представление",
+        "locator": "5:8–10",
+        "readScope": "Референт песни и местоимение в 5:10, не критический аппарат.",
+        "chapters": [
+          18
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "sp-warrant",
+        "url": "https://www.spurgeon.org/resource-library/sermons/the-warrant-of-faith/",
+        "edition": "Сперджен, The Warrant of Faith",
+        "locator": "Положительная часть аргумента, п. 2 и заключительный призыв",
+        "readScope": "Основание для веры в заповеди Евангелия.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "sp-351",
+        "url": "https://www.spurgeon.org/resource-library/sermons/plenteous-redemption/",
+        "edition": "Сперджен, Plenteous Redemption",
+        "locator": "№351, абзац об Иуде и взыскании",
+        "readScope": "Отрицание искупления Иуды. Дата произнесения не уточняется.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "sp-3012",
+        "url": "https://www.spurgeon.org/resource-library/sermons/god-comforting-his-people/",
+        "edition": "Сперджен, God Comforting His People",
+        "locator": "№3012, сопоставление Иуды и Петра, Димаса и Павла",
+        "readScope": "Различает, в каком смысле смерть Христова относится к каждому.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      }
+    ]
   }
 }
