@@ -328,6 +328,14 @@ class BookContinuityTests(unittest.TestCase):
         self.assertIn("95 общих статей", claims)
         self.assertIn("92", claims)
 
+    def test_source_reference_width_does_not_hide_unregistered_ids(self):
+        if __package__:
+            from .validate_corpus import EXACT_REF_RE
+        else:
+            from validate_corpus import EXACT_REF_RE
+        ids = ["REF-C01", "REF-P24-BSB1", "REF-P117", "REF-S114", "REF-P999-TEST"]
+        self.assertEqual(EXACT_REF_RE.findall(" / ".join(ids)), ids)
+
     def test_schleitheim_english_witness_has_precise_locations_only(self):
         rows = json.loads((HERE / "source-registry-v1.json").read_text(encoding="utf-8"))["sources"]
         item = next(row for row in rows if row["id"] == "REF-P10")
@@ -369,7 +377,8 @@ class BookContinuityTests(unittest.TestCase):
             self.assertIn("PUBLICATION_HOLD", row["holds"])
         ledger = (HERE / "03_claim_verification_register.md").read_text(encoding="utf-8")
         for n, edition in ((413, "P113"), (414, "P114"), (415, "P115"),
-                           (416, "P13"), (417, "P22-TRANSLATION"), (418, "P81")):
+                           (416, "P13"), (417, "P22-TRANSLATION"), (418, "P81"),
+                           (419, "P117"), (420, "P116")):
             line, = [l for l in ledger.splitlines() if l.startswith(f"| C{n} |")]
             self.assertIn("REF-" + edition, line)
             self.assertIn("REJECTED_FORMULATION", line)

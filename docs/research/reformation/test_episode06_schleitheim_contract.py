@@ -53,6 +53,20 @@ class SchleitheimEpisodeTests(unittest.TestCase):
         self.assertIn("Bv 583–587", packet)
         self.assertIn("f.28r/f.28v", packet)
 
+    def test_matthew_references_remain_edition_specific(self):
+        reader, apparatus = CH.read_text(encoding="utf-8").split("\n---\n", 1)
+        for word in ("в английском переводе", "Пятая глава там не названа",
+                     "берут ещё одного или двух человек"):
+            self.assertIn(word, reader)
+        for word in ("REF-P117", "REF-P10", "Мф. 18:15–17", "5:23–24"):
+            self.assertIn(word, apparatus)
+        rows = json.loads((D / "source-registry-v1.json").read_text(encoding="utf-8"))
+        sources = {r["id"]: r for r in rows["sources"]}
+        self.assertTrue(sources["REF-P117"]["url"].endswith("document-4315"))
+        self.assertIn("REF-P24", sources["REF-P117"]["verificationNote"])
+        self.assertIn("PUBLICATION_HOLD", sources["REF-P117"]["holds"])
+        self.assertTrue(sources["REF-P116"]["readingUrls"]["brother"].endswith("MAT18.htm"))
+
     def test_navigation_and_five_overclaims(self):
         for name in ("README.md","04_series_blueprint.md","SELF_PLAN.md",
                      "episode05_marburg_colloquy_1529_manuscript.md"):
