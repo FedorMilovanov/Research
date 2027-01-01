@@ -7433,7 +7433,7 @@
         ],
         "studySection": 3,
         "claim": "Вероучение Grace не выносило объём в отдельный принцип",
-        "assessment": "Нужны версия и дата; личная позиция Мак-Артура самим автором признана",
+        "assessment": "Нужны версия и дата; личная позиция МакАртура самим автором признана",
         "scope": "Argument or supporting assertion evaluated; edition collation is a separate axis"
       },
       {
@@ -7719,7 +7719,7 @@
           14
         ],
         "studySection": 23,
-        "claim": "Мак-Артур: покупка рабов и Втор.32",
+        "claim": "МакАртур: покупка рабов и Втор.32",
         "assessment": "Серьёзная заветная альтернатива; не простое словарное тождество с созданием",
         "scope": "Argument or supporting assertion evaluated; edition collation is a separate axis"
       },
@@ -7915,7 +7915,7 @@
           19
         ],
         "studySection": 46,
-        "claim": "Мак-Артур допускает временное умилостивительное значение",
+        "claim": "МакАртур допускает временное умилостивительное значение",
         "assessment": "Общие блага подтверждены прямым Q&A; Study Bible1997 с. 1965 ещё требует своей колляции",
         "scope": "Argument or supporting assertion evaluated; edition collation is a separate axis"
       },
@@ -9210,5 +9210,1893 @@
     },
     "universalPriceNotAutomaticallyIdenticalToFinalPenalty": true,
     "prokopenkoPages31And36Distinction": "Page31 assigns actual penal substitution to elect; page36 universalprice requires further juridical explanation. Named Judas and identicalfinalpenalty are not attributed as direct PDF statements."
+  },
+  "modernComparison20270101": {
+    "reviewedAt": "2027-01-01",
+    "publicationEligible": false,
+    "scope": "Адресная сверка авторских текстов, выборочных снимков PDF, ранних печатных страниц и транскрипций EEBO-TCP. Источник визуальной сверки указан отдельно. Права не установлены, полное прочтение источников не заявлено.",
+    "sources": [
+      {
+        "id": "prok-article",
+        "url": "https://prokopenkobooks.ru/2023/04/08/за-кого-умер-христос/",
+        "edition": "А. Прокопенко, За кого умер Христос?, авторский HTML, 08.04.2023",
+        "locator": "Экзегетическая проблема, после Грина. Неверный аргумент. Цели жертвы Христовой, первые две цели. Заключение, абз. 3–6. Рим. 4 и Авраам. Вестминстер и Второе лондонское исповедание, последние абзацы перед TULIP.",
+        "readScope": "Различает замещение и общее умилостивительное действие. Уплата за не обратившегося утверждается прямо, равенство замещения всех отсюда не следует. Два возражения против ограничения мира другими верующими. Различены суждение на с. 16 и вывод на с. 17.",
+        "chapters": [
+          8,
+          9,
+          11,
+          13,
+          15,
+          16,
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "prok-rom5",
+        "url": "https://prokopenkobooks.ru/2023/06/26/дар-адама-и-дар-христа/",
+        "edition": "А. Прокопенко, «Дар» Адама и дар Христа, авторский HTML, 26.06.2023",
+        "locator": "§4, последний абзац. §5, два последних прозаических абзаца.",
+        "readScope": "Личное обращение к читателю. Прощение обещано верующему. Вопрос о референте обращения не решает судьбу каждого читателя.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "ware-th503",
+        "url": "https://www.biblicaltraining.org/learn/institute/th503-systematic-theology-i/th503-04-calvinism-and-arminianism",
+        "edition": "Bruce Ware, BiblicalTraining, TH503, lesson 4, transcript",
+        "locator": "Limited Atonement, заключительный абзац перед Unlimited Atonement",
+        "readScope": "Самоописание четырёхпунктного кальвиниста. Стенограмма, без прослушивания.",
+        "chapters": [
+          16
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "ware-th504",
+        "url": "https://www.biblicaltraining.org/learn/institute/th504-systematic-theology-ii/th504-08-the-work-of-jesus-christ-summary",
+        "edition": "Bruce Ware, BiblicalTraining, TH504, lesson 8, transcript",
+        "locator": "Un/Limited Atonement, цели 1–5, особенно 3, итог перед B",
+        "readScope": "Личная уплата и искренность предложения. Стенограмма, без прослушивания.",
+        "chapters": [
+          9,
+          16
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "shultz-sbts",
+        "url": "https://repository.sbts.edu/bitstream/handle/10392/461/3356774.pdf?isAllowed=y&sequence=1",
+        "edition": "Gary Lee Shultz Jr., SBTS, диссертация 2008, текстовый слой PDF",
+        "locator": "Старый текстовый слой PDF. Печатные с. 95–96, 116–117, 154–156, 172–177 и 181",
+        "readScope": "Общие и особые цели. См. P31 §9.1. Снимки по новой выдаче SBTS вынесены в запись shultz-sbts-images. Локаторное ограничение сохраняется только вне сверенных мест. Не переносить на издание 2014.",
+        "chapters": [
+          9,
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD",
+          "LOCATOR_HOLD"
+        ]
+      },
+      {
+        "id": "lxx-2reg7",
+        "url": "https://www.septuagint.bible/-/basileion-b-kephalaio-7",
+        "edition": "Septuagint.bible, Βασιλειῶν Βʹ, греческая веб-редакция",
+        "locator": "7:23, λυτρώσασθαι, ἐλυτρώσω",
+        "readScope": "Образ исхода, без утверждения о совпадении глагола с 2 Пет. 2:1 или о всех изданиях LXX.",
+        "chapters": [
+          11
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "nt-2pet2",
+        "url": "https://biblehub.com/text/2_peter/2-1.htm",
+        "edition": "Westcott and Hort 1881, электронный текст BibleHub",
+        "locator": "2 Пет. 2:1, ἀγοράσαντα",
+        "readScope": "Покупка лжеучителей, цена в стихе не названа.",
+        "chapters": [
+          11
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "lbc8",
+        "url": "https://www.the1689confession.com/1689/chapter-8",
+        "edition": "Второе Лондонское исповедание, веб-редакция 1689",
+        "locator": "VIII.5, 6, 8",
+        "readScope": "Гарантия сообщения приобретённого искупления. Сверены также формулировки VIII.6 и их связь с VIII.8.",
+        "chapters": [
+          13,
+          15,
+          16
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "lbc11",
+        "url": "https://www.the1689confession.com/1689/chapter-11",
+        "edition": "Второе Лондонское исповедание, веб-редакция 1689",
+        "locator": "XI.1, 4",
+        "readScope": "Личное оправдание при применении Духом.",
+        "chapters": [
+          6,
+          13
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "wcf8",
+        "url": "https://www.opc.org/WCF-WIP.html",
+        "edition": "Westminster Confession of Faith, OPC, веб-редакция",
+        "locator": "VIII.5, 6, 8",
+        "readScope": "Связь приобретения, ходатайства и применения. Сверены также формулировки VIII.6 и их связь с VIII.8.",
+        "chapters": [
+          13,
+          15,
+          16
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "akin-1john",
+        "url": "https://www.danielakin.com/wp-content/uploads/old/Resource_48/1%20John%201.5-22%20When%20Men%20Call%20God%20A%20Liar.pdf",
+        "edition": "Daniel Akin, When Men Call God a Liar",
+        "locator": "VII.2, с. 7–8",
+        "readScope": "Обеспечение и применение. Это не самообозначение.",
+        "chapters": [
+          9
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "zwingli-67",
+        "url": "https://christianhistoryinstitute.org/study/module/zwinglis-sixty-seven-articles",
+        "edition": "Цвингли, 67 тезисов, английский перевод под ред. Джексона, 1901",
+        "locator": "II, XVIII",
+        "readScope": "Примирение и единственность жертвы, не проверка оригинала 1523 года.",
+        "chapters": [
+          14
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "rev-sbl",
+        "url": "https://biblehub.com/sbl/revelation/5.htm",
+        "edition": "Откровение, SBLGNT, веб-представление",
+        "locator": "5:8–10",
+        "readScope": "Референт песни и местоимение в 5:10, не критический аппарат.",
+        "chapters": [
+          18
+        ],
+        "evidenceClass": "A2",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "sp-warrant",
+        "url": "https://www.spurgeon.org/resource-library/sermons/the-warrant-of-faith/",
+        "edition": "Сперджен, The Warrant of Faith",
+        "locator": "Положительная часть аргумента, п. 2 и заключительный призыв",
+        "readScope": "Основание для веры в заповеди Евангелия.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "sp-351",
+        "url": "https://www.spurgeon.org/resource-library/sermons/plenteous-redemption/",
+        "edition": "Сперджен, Plenteous Redemption",
+        "locator": "№351, абзац об Иуде и взыскании",
+        "readScope": "Отрицание искупления Иуды. Дата произнесения не уточняется.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "sp-3012",
+        "url": "https://www.spurgeon.org/resource-library/sermons/god-comforting-his-people/",
+        "edition": "Сперджен, God Comforting His People",
+        "locator": "№3012, сопоставление Иуды и Петра, Димаса и Павла",
+        "readScope": "Различает, в каком смысле смерть Христова относится к каждому.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "shultz-sbts-images",
+        "url": "https://repository.sbts.edu/server/api/core/bitstreams/33d465cd-3063-474b-8f7e-cb35291bd72d/content",
+        "edition": "Gary Lee Shultz Jr., SBTS, диссертация 2008, ProQuest 3356774, официальная выдача с обложкой",
+        "locator": "Печатные с. 95–96, 107–110, 116–117, 145–151, 154–155, 172–183, 206–212, 258–261. Листы PDF = печатная страница + 14 в данной выдаче.",
+        "readScope": "Сверены 40 страниц. Отличия от четырёхпунктного кальвинизма, Ин. 12 и 16, 1 Ин. 2, 2 Пет. 2, уплата за неверие, обличение, вера, ходатайство, победа. Свои слова на с. 150–151 и 182 об исповедании требуют отдельного сопоставления. P31 §§9.2–9.3.",
+        "chapters": [
+          9,
+          11,
+          12,
+          13,
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "imageVerification": {
+          "method": "pdftoppm -png -f N -l N -singlefile -r 150. Динамическая обложка, хеш каждого PNG привязан к этой выдаче и растеризатору. Изображения не распространяются. Лист 169 совпал в двух выдачах.",
+          "pages": [
+            {
+              "printed": 95,
+              "pdf": 109,
+              "sha256Png": "58922ce6cf2a72f8fb6703a28c2743669bc414cd626c20df641e2ef869276d84"
+            },
+            {
+              "printed": 96,
+              "pdf": 110,
+              "sha256Png": "c0587ece06c717e9af27ac8856ba70f9c2a7315cc54d312e5e4cbe9571e21531"
+            },
+            {
+              "printed": 107,
+              "pdf": 121,
+              "sha256Png": "6a808eb20d010b3fe19031851d41859b1ab3a84b0eb01fb3901032547edb054e"
+            },
+            {
+              "printed": 108,
+              "pdf": 122,
+              "sha256Png": "e4fca58f41981b8adf31f6c66e9b8d2c373866fe0334c5f914c618fff90fd3ea"
+            },
+            {
+              "printed": 109,
+              "pdf": 123,
+              "sha256Png": "8fdf3d1a22be7de8400738ac31ebbedd94be3aad3a46c5da5755375f2ee72890"
+            },
+            {
+              "printed": 110,
+              "pdf": 124,
+              "sha256Png": "8a0c30dea47822987c4fba9de936c8c881702893604707f067efe81f38a9b74b"
+            },
+            {
+              "printed": 116,
+              "pdf": 130,
+              "sha256Png": "2d98e1782b527c905382870d488d803172b3ebec8c7bd584a60ce38cf24f997a"
+            },
+            {
+              "printed": 117,
+              "pdf": 131,
+              "sha256Png": "e36808f3ee32eb5bd913d3eaf0433aefb7b6d9ae041f5e2689824ad22b9560ba"
+            },
+            {
+              "printed": 145,
+              "pdf": 159,
+              "sha256Png": "f550707e3641fba8cc42af7b8a834200c7b4aaa589fdcabff0db2ecb3266601d"
+            },
+            {
+              "printed": 146,
+              "pdf": 160,
+              "sha256Png": "8084bb585839bce59fc6661cedf33783a595a93a768c9679ba06fdd6848fe285"
+            },
+            {
+              "printed": 147,
+              "pdf": 161,
+              "sha256Png": "10ce325e0f1b72575f0b33dc05a4f31397185bfa05acae09c882a2ae6bfab47c"
+            },
+            {
+              "printed": 148,
+              "pdf": 162,
+              "sha256Png": "366e088780f478b83415f0c0f5b39c956b79f6149dcef07532ede3241c73e470"
+            },
+            {
+              "printed": 149,
+              "pdf": 163,
+              "sha256Png": "08def968dc9801eb913a613308101814de6b2789ef71af96957982b1fc145645"
+            },
+            {
+              "printed": 150,
+              "pdf": 164,
+              "sha256Png": "4e47befbd21e8e115a554ed028d6283820cd95dab7f941c4949d777b170ad243"
+            },
+            {
+              "printed": 151,
+              "pdf": 165,
+              "sha256Png": "35bef38819c0a6230e9391381d1d7d81bc6f0725dd812371e78266795f502df1"
+            },
+            {
+              "printed": 154,
+              "pdf": 168,
+              "sha256Png": "93c4c8c97332fdd1eac5254d9d7c6d78c91e51f0f11a71b9ab1aa81b1a15c5d0"
+            },
+            {
+              "printed": 155,
+              "pdf": 169,
+              "sha256Png": "051718e92ebfb8e15a14715c5c8213cda9f165c757b5cacaa985a1eb5e8a8525"
+            },
+            {
+              "printed": 172,
+              "pdf": 186,
+              "sha256Png": "35d8a03f0544554defbddf19b779c33b1325f740e4d429d5871307477d336e42"
+            },
+            {
+              "printed": 173,
+              "pdf": 187,
+              "sha256Png": "576ae78dfed5d1e2ddb2cd3ac2653c7fb67b5b3f81fced25032638f89244aa17"
+            },
+            {
+              "printed": 174,
+              "pdf": 188,
+              "sha256Png": "cd5a5c81af723398672ad20030972250efa56627f942024ac21c6e182f21d434"
+            },
+            {
+              "printed": 175,
+              "pdf": 189,
+              "sha256Png": "f5d6b131ce0cc8140e779da7e9e185b5357428c88c13ef0b8cf686797f72d50d"
+            },
+            {
+              "printed": 176,
+              "pdf": 190,
+              "sha256Png": "5b364bd7ae88990152a5fd453834309a02b7abc9cd2125cd80f39732acbbb484"
+            },
+            {
+              "printed": 177,
+              "pdf": 191,
+              "sha256Png": "8779789285f54cd99231e39ee4cae775dc1091b4bd85138462036ca8e1d8be3e"
+            },
+            {
+              "printed": 178,
+              "pdf": 192,
+              "sha256Png": "c8b62a105f25f49c6b841342df97566380a3f26295d22f38c3721b70032afafc"
+            },
+            {
+              "printed": 179,
+              "pdf": 193,
+              "sha256Png": "cb91570bf5af97e848a59a682596f5a24f5770737f0d1b0a35bd63afdc1d095b"
+            },
+            {
+              "printed": 180,
+              "pdf": 194,
+              "sha256Png": "af5ff11ec0516a742a01ab1cbde65fd2607923cd30898f0f6f75029d489a7060"
+            },
+            {
+              "printed": 181,
+              "pdf": 195,
+              "sha256Png": "10e2df9ed86704579b13ba0e8da71c4d9fd139467772c156c24daea84c534633"
+            },
+            {
+              "printed": 182,
+              "pdf": 196,
+              "sha256Png": "1df26c4d1e1fffaac7eb84395bcbfbb199dd4c17d862af2c986d3a6dd346c211"
+            },
+            {
+              "printed": 183,
+              "pdf": 197,
+              "sha256Png": "b9f33817a1e084c8fbc1a53425efc7094a3170a724e0a0eb798763f61fbfd48e"
+            },
+            {
+              "printed": 206,
+              "pdf": 220,
+              "sha256Png": "a75a4b2a63f326620102b53cd696a917a0fecfc376b959d9d5fec5e36d483c53"
+            },
+            {
+              "printed": 207,
+              "pdf": 221,
+              "sha256Png": "8638ba7ab9446de094dd10c30f1765d97d7881d5140eb246b01ab2431eecd513"
+            },
+            {
+              "printed": 208,
+              "pdf": 222,
+              "sha256Png": "51b45ad0b25ac3ea72112bb9c8c4f9d88cbeee48a48280d3f49a46fee9b5e157"
+            },
+            {
+              "printed": 209,
+              "pdf": 223,
+              "sha256Png": "a81242068737130fdc4a4e6ea73f4c5b85065eb4e43e9a5aad48110d423bdf39"
+            },
+            {
+              "printed": 210,
+              "pdf": 224,
+              "sha256Png": "babc462ae4395cd58edfbab2e5f033aea2b51a90e350574db635f41dfacb6f74"
+            },
+            {
+              "printed": 211,
+              "pdf": 225,
+              "sha256Png": "908c1339ec5bf3260edb1f8e4d9f92b0e91df9dec4a58a6a5557f2af48a96928"
+            },
+            {
+              "printed": 212,
+              "pdf": 226,
+              "sha256Png": "5d6a06e9f5f5f43a4db30c89cb5aa0b88d9174ab2cd2d46100e5fa4860083cf2"
+            },
+            {
+              "printed": 258,
+              "pdf": 272,
+              "sha256Png": "0ab9001f37f4398588c492269a826e98c55df4f292d9988f02fc3a99fbd46a8b"
+            },
+            {
+              "printed": 259,
+              "pdf": 273,
+              "sha256Png": "8db6638da1e4fdffe3b4e32560d9abc90c19edbb4abc37c8074eb396fc464ecd"
+            },
+            {
+              "printed": 260,
+              "pdf": 274,
+              "sha256Png": "13316d519495dd23cc6b20521b62587b03966599a56775a02184b912311c19f8"
+            },
+            {
+              "printed": 261,
+              "pdf": 275,
+              "sha256Png": "10f85147abc6c8c25b9746b1aa9481abb2986eb3e17e45e11169d5304d8885a5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ware-five-purposes",
+        "url": "https://www.epm.org/static/uploads/downloads/Extent_of_the_Atonement_by_Bruce_Ware.pdf",
+        "edition": "Bruce A. Ware, Extent of the Atonement",
+        "locator": "II.C.2–3, с. 4–6, проверены изображения страниц",
+        "readScope": "Всеобщая уплата, пять целей, справедливость осуждения, космическая победа и необходимость веры. Конспект не тождествен устной лекции.",
+        "chapters": [
+          12,
+          13,
+          16,
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "alcorn-answer",
+        "url": "https://www.epm.org/resources/2016/Jul/20/what-your-position-covenantreformed-theology/",
+        "edition": "Randy Alcorn, What’s Your Position on Reformed Theology and Calvinism?",
+        "locator": "Основной ответ про Ин. 10:28 и ответ читателю после цитаты Оуэна",
+        "readScope": "Самоопределение, вес Ин. 10 против 1 Ин. 2:2 и 2 Пет. 2:1. Упомянутых им других авторов не классифицируем на основании его списка.",
+        "chapters": [
+          8
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "akin-evangelization",
+        "url": "https://www.danielakin.com/wp-content/uploads/2013/02/1-John-1.1-5-2.2Let-God-Be-True-and-Every-Man-a-Liar.-A-Mandate-for-Global-Evangelization-Manuscript-mjh1.pdf",
+        "edition": "Daniel Akin, Let God Be True and Every Man a Liar",
+        "locator": "Последний довод перед Conclusion, 1 Ин. 2:2 и Откр. 5:9",
+        "readScope": "Различены всеобщее основание и фактический состав искупленных. Только проповедь, без приписывания конфессионального ярлыка.",
+        "chapters": [
+          9
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "akin-god-is-love",
+        "url": "https://www.danielakin.com/wp-content/uploads/2013/09/1-John-4.7-12-God-is-Love-Manuscript-mjh.pdf",
+        "edition": "Daniel Akin, God Is Love, 1 John 4:7–12",
+        "locator": "Раздел о 4:10 от пояснения propitiation до цитаты Стотта",
+        "readScope": "Святость, любовь, замещение. Выводы об объёме из иной проповеди.",
+        "chapters": [
+          9
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "prok-father",
+        "url": "https://prokopenkobooks.ru/2023/05/05/отцовство-бога/",
+        "edition": "А. Прокопенко, Отцовство Бога",
+        "locator": "Благословения Отца, Мф. 5 и Деян. 14",
+        "readScope": "Общая благость. Сопоставление названия города с Деян. 14:8–18.",
+        "chapters": [
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "prok-holiness",
+        "url": "https://prokopenkobooks.ru/2023/07/26/святость-не-заразна/",
+        "edition": "А. Прокопенко, Святость не заразна",
+        "locator": "Абзац перед Евр. 10:14–17",
+        "readScope": "Вменение верующим. Объём заместительства здесь не определяется.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "prok-main",
+        "url": "https://prokopenkobooks.ru/2023/06/26/что-в-жизни-главное/",
+        "edition": "А. Прокопенко, Что в жизни главное?",
+        "locator": "Финальное обращение о кающемся человеке",
+        "readScope": "Обещание каждому приходящему. Само по себе не устанавливает тезис о личной уплате.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "prok-nt7-p17",
+        "url": "https://www.youtube.com/watch?v=bhSRAOZEhm8&t=657s",
+        "edition": "А. Прокопенко, Искупление в Новом Завете, часть 7, 02.04.2026",
+        "locator": "P17 §15.1, 10:57–12:40",
+        "readScope": "Пересказ по ранее проверенным субтитрам в P17. Новое аудиосвидетельство не заявляется. Иуда по имени не атрибутирован.",
+        "chapters": [
+          11
+        ],
+        "evidenceClass": "C",
+        "accessState": "METADATA_ONLY",
+        "locatorState": "LOCATOR_HOLD",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "2026_ORAL_RESPONSE_HOLD",
+          "LOCATOR_HOLD",
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "packer-intro",
+        "url": "https://www.monergism.com/thethreshold/articles/onsite/packer_intro.html",
+        "edition": "J. I. Packer, введение к The Death of Death, 1958, HTML",
+        "locator": "Заключительные рассуждения о призыве к вере, раздел после примечания 17",
+        "readScope": "Достаточность Христа и обещание Бога. Не отождествлять с записью конференции у Уэра.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "moore-1646-tcp",
+        "url": "https://github.com/textcreationpartnership/A89272/blob/master/A89272.xml",
+        "edition": "Thomas Moore, 1646, EEBO-TCP A89272, VID 113535",
+        "locator": "XX–XXII, с. 129–153. Особо строки 1861–1864 и 1999–2011",
+        "readScope": "Граница гл. XX, разные смыслы дать Сыну. Транскрипция, не фотокопия.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "transcriptionGitBlob": "3242ef104a057127bafaa622916c89ca7939e501"
+      },
+      {
+        "id": "owen-1650-tcp",
+        "url": "https://github.com/textcreationpartnership/A90278/blob/master/A90278.xml",
+        "edition": "John Owen, 1650, EEBO-TCP A90278, VID 117916",
+        "locator": "С. 32–35, 50–52, 92–96 и Errata, строки 4249–4264",
+        "readScope": "Ответ Бакстеру. Проверены границы реплик и поправка к с. 34. Только транскрипция.",
+        "chapters": [
+          13,
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "transcriptionGitBlob": "5f18e1e1a889636825f5c3cfb3583bf3597cf063"
+      },
+      {
+        "id": "prok-article-pdf",
+        "url": "https://www.teoblogia.ru/_service/363701/download/id/438188/name/Прокопенко_За+кого+умер+Христос.pdf",
+        "edition": "А. Прокопенко. За кого умер Христос? Файл Теоблогии, 40 страниц",
+        "locator": "С. 19, 22, 25–27, 31–32, 36. Прим. 73 и 84.",
+        "readScope": "Вменение и Авраам. Оценка достаточности. Исповедания. Цели жертвы и заключение. Восемь рендеров, отдельно от авторского HTML.",
+        "chapters": [
+          9,
+          13,
+          15,
+          16,
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "imageVerification": {
+          "method": "Изображения страниц, полученные при просмотре этой выдачи PDF. Контрольные суммы относятся только к сохранённым JPEG.",
+          "pages": [
+            {
+              "page": 19,
+              "renderSha256": "ffa09719a374211ef1f5ff0031007d05c53e33b80e13b7b4c524ac3c15833a3a"
+            },
+            {
+              "page": 22,
+              "renderSha256": "588dcdd4859b262178180774d256b163fa2bb9dad3069e765921f5972426dcc3"
+            },
+            {
+              "page": 25,
+              "renderSha256": "8905ec507d8b34e3cbea77f2247473ee2f25112d4d35f07a5a5d6337a55669ec"
+            },
+            {
+              "page": 26,
+              "renderSha256": "a74da238963137612f5104eadab56ae73564b23d0147a5daa8c68bc8de148d2e"
+            },
+            {
+              "page": 27,
+              "renderSha256": "d0eebb97d06c8a14842863de0c58819e7c48f90c5528fce2f2c7872e436216c4"
+            },
+            {
+              "page": 31,
+              "renderSha256": "e898c3ba9f04ee968844f6f4e03ce7da802980cea2f14ab0b0631a574b3651b5"
+            },
+            {
+              "page": 32,
+              "renderSha256": "b8e561996eefb19db21b79d71801f5b910d256dd522aafe216b862897b09cf6b"
+            },
+            {
+              "page": 36,
+              "renderSha256": "9fe2956e2db8dd9d1ba71b78debfe2bca77f7881fc6dcd511a2de6c1bade141e"
+            }
+          ]
+        },
+        "archiveCheck": {
+          "edition": "Частный экземпляр из ранее описанной в wave2.primaryArticle коллекции, проверен отдельно от веб-ссылки.",
+          "sha256": "d7c7519ddbe845110c50793450dccf980f38783ef757c337c83ea1c71f99bea8",
+          "bytes": 919808,
+          "pageControls": 14,
+          "pdfReplay": "PASS",
+          "reviewedAt": "2027-01-01",
+          "method": "Четыре физических страницы просмотрены как PNG, pdftoppm -scale-to 1050. Регистрация страниц и хэшей без копирования PDF и снимков в репозиторий.",
+          "pages": [
+            {
+              "page": 14,
+              "sha256Png": "6ac8c62ff7c31622af687852b04528cf89ee0f32b5b3a927dde5f77632ce79b5"
+            },
+            {
+              "page": 15,
+              "sha256Png": "ba53fb4a16329cc8332587ec74b55675261d3f7c387e6439ff26ec5bb10659e3"
+            },
+            {
+              "page": 16,
+              "sha256Png": "97d3f69fa5def6951b2bb986880bf345f7b6b67bafcf5041ef91b51cdf3c4fb6"
+            },
+            {
+              "page": 17,
+              "sha256Png": "010b65067871e1aa65b8d9df88c1fdf8ed8eae30f373fe910ce49546f2501b5d"
+            }
+          ],
+          "scope": "Первое послание Иоанна. С. 14–15 и прим. 59, с. 16–17. Проверка носителя не равнозначна полному прочтению или разрешению на воспроизведение."
+        }
+      },
+      {
+        "id": "lbc-1677-3-6",
+        "url": "https://baptistconfession.org/lbcf1677/3.6",
+        "edition": "Второе лондонское исповедание, 1677, электронная транскрипция",
+        "locator": "III.6",
+        "readScope": "Искупленные Христом и избранные.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "lbc-1677-8-6",
+        "url": "https://baptistconfession.org/lbcf1677/8.6",
+        "edition": "Второе лондонское исповедание, 1677, электронная транскрипция",
+        "locator": "VIII.6",
+        "readScope": "Цена искупления и сообщение его благ до воплощения.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "lbc-1677-8-8",
+        "url": "https://baptistconfession.org/lbcf1677/8.8",
+        "edition": "Второе лондонское исповедание, 1677, электронная транскрипция",
+        "locator": "VIII.8",
+        "readScope": "Приобретение вечного искупления, применение и единение со Христом.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "harmony8",
+        "url": "https://baptistconfession.org/harmony/8",
+        "edition": "Westminster 1646, Savoy 1658, London 1689, параллельная электронная публикация",
+        "locator": "VIII.5–8",
+        "readScope": "Отличия в лексике и единство связи между приобретённым и сообщаемым благом. Транскрипции, без фотопроверки этих наборов.",
+        "chapters": [
+          15,
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "wsc29",
+        "url": "https://opc.org/sc.html",
+        "edition": "Краткий Вестминстерский катехизис, текст OPC",
+        "locator": "Вопросы 29–30",
+        "readScope": "Искупление приобретено до его применения Духом через веру.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "wlc59",
+        "url": "https://opc.org/lc.html",
+        "edition": "Большой Вестминстерский катехизис, текст OPC",
+        "locator": "Вопросы 58–59",
+        "readScope": "Для кого искупление приобретено и кому сообщается.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "dort2-canrc",
+        "url": "https://canrc.org/canons-of-dort",
+        "edition": "Дортские каноны, CanRC, английское издание",
+        "locator": "II.3–4, 6 и 8",
+        "readScope": "Достоинство смерти, причина неверия и особое приобретение веры.",
+        "chapters": [
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "mac-qa43",
+        "url": "https://www.gty.org/sermons/70-15/bible-questions-and-answers-part-43",
+        "edition": "John MacArthur, Bible Questions and Answers, Part 43, Grace to You",
+        "locator": "70-15, ответ об общей благодати, абзац о дыхании грешника",
+        "readScope": "Стенограмма. Временная милость для неверующих и её связь с крестом. Аудио не сверялось.",
+        "chapters": [
+          9
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "mac-62-10",
+        "url": "https://www.gty.org/sermons/62-10/the-sacrifice-that-satisfied",
+        "edition": "John MacArthur, The Sacrifice That Satisfied, Grace to You",
+        "locator": "62-10, 1 Ин. 2:2, об Иуде",
+        "readScope": "Стенограмма. Отрицает уплату за грехи Иуды. Отдельная проповедь. Аудио не сверялось.",
+        "chapters": [
+          9
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "prok-rom1",
+        "url": "https://prokopenkobooks.ru/2023/06/26/как-не-бояться-благовествовать-римля/",
+        "edition": "А. Прокопенко. Как не бояться благовествовать",
+        "locator": "Рим. 1:14–16, о долге и силе проповеди",
+        "readScope": "Кому благовествовать и кого спасает Бог. Отдельно от обращения на Рим. 5.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "rom4-imputation",
+        "url": "https://bible.by/syn/52/4/",
+        "edition": "Римлянам, Синодальный перевод",
+        "locator": "4:3–12, 23–25",
+        "readScope": "Что Бог вменяет и какой вопрос о хронологии ставит Павел.",
+        "chapters": [
+          13
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "heb11-abraham",
+        "url": "https://bible.by/syn/65/11/",
+        "edition": "Евреям, Синодальный перевод",
+        "locator": "11:8–10",
+        "readScope": "Рассказ о вере при выходе. Сам по себе не датирует первое оправдание.",
+        "chapters": [
+          13
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "1jn2-tek",
+        "url": "https://biblehub.com/sbl/1_john/2.htm",
+        "edition": "1 Иоанна, SBLGNT, веб-представление",
+        "locator": "2:1, 2, 12",
+        "readScope": "Обращение τεκνία и сказанное о прощении.",
+        "chapters": [
+          9
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "jn15-witness",
+        "url": "https://biblehub.com/sbl/john/15.htm",
+        "edition": "Иоанн, SBLGNT, веб-представление",
+        "locator": "15:22–27",
+        "readScope": "Слова и дела Сына. Свидетельство Духа и свидетелей.",
+        "chapters": [
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "jn16-witness",
+        "url": "https://biblehub.com/sbl/john/16.htm",
+        "edition": "Иоанн, SBLGNT, веб-представление",
+        "locator": "16:7–11",
+        "readScope": "Обличение мира, грех неверия и суд над князем мира.",
+        "chapters": [
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "jude-common",
+        "url": "https://biblehub.com/sbl/jude/1.htm",
+        "edition": "Иуда, SBLGNT, веб-представление",
+        "locator": "Ст. 1–5",
+        "readScope": "Адресаты общего спасения и вкрадшиеся люди.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "tit-common",
+        "url": "https://biblehub.com/sbl/titus/1.htm",
+        "edition": "Титу, SBLGNT, веб-представление",
+        "locator": "1:1, 4",
+        "readScope": "Участники общей веры.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "moore-proof18",
+        "url": "https://github.com/textcreationpartnership/A89272/blob/master/A89272.xml#L1857-L1859",
+        "edition": "Thomas Moore, 1646, EEBO-TCP A89272",
+        "locator": "С. 137, Proof XVIII, XML 1857–1859",
+        "readScope": "would have wrought in them и предшествующее already wrought. Только транскрипция. Происхождение расхождения с Оуэном не установлено.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "transcriptionGitBlob": "3242ef104a057127bafaa622916c89ca7939e501"
+      },
+      {
+        "id": "owen-1648-proof18",
+        "url": "https://commons.wikimedia.org/w/index.php?page=325&title=File%3ASalus_electorum%2C_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf",
+        "edition": "John Owen, Salus Electorum, Sanguis Jesu, London 1648, скан IA на Wikimedia Commons",
+        "locator": "IV.V, §IV и далее, с. 250–253. IV.VI, с. 297–300. IV.VII, с. 304. Кадры 369–370, указатель и опечатки.",
+        "readScope": "Набор hath wrought in them на с. 299. Рубрика VII на с. 300. На с. 304 Христос достаточен для всякого прибегающего к Нему. Приобретение общих благ не отождествляется с выкупом за получателя. В списке исправлений нет поправки к с. 299.",
+        "chapters": [
+          11,
+          15,
+          16,
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "imageVerification": {
+          "method": "Визуальная проверка изображений из указанного издания. Хеш по байтам конкретного JPEG. Изображения не распространяются.",
+          "pages": [
+            {
+              "printed": "Титул",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page1-500px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "b0128f7d4f5a12468a6ae953a550376ebf2e11cdc49b7dbdd4994ae5fa2cd77e"
+            },
+            {
+              "printed": "297",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page323-960px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "891101bf1bdfba9f0f99364dbb66a1b928c9250fe05bfdc86899b6bfb13d74c6"
+            },
+            {
+              "printed": "298",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page324-960px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "48eab1022d759335df07ae329e4719004353c110170a7fa94cfa31b0d2861168"
+            },
+            {
+              "printed": "299",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page325-960px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "81006311b8fdca87f7edac67d74c37a858c7a9a0162155acc12eadc9e7b8aa0d"
+            },
+            {
+              "printed": "300",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page326-960px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "066b94245cb5e96e5dedaef7d5f04b3336295de8b431e0a869f6e0ed2b541d05"
+            },
+            {
+              "printed": "302",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page328-500px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "2a437d8cbc670058f6eeca09ceada0580c8509d764627fd75d21fae6deb9db76"
+            },
+            {
+              "printed": "304",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page330-500px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "c6e7067ecd5dbb0114de1b6704320f1f16099de0f0e05d3aa9b3deea5cbc1628"
+            },
+            {
+              "printed": "306",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page332-500px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "a649193040bc4324b7ef55cf0a7e27b9eedc934c1c4df806312129beb6ece819"
+            },
+            {
+              "printed": "308",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page334-500px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "b001ddaa72107a5506ac0292688e73b85fdd258731fbc56540e87ac7a511f513"
+            },
+            {
+              "printed": "310",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page336-500px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "6f6d4c3b06858fc9d7f4cb4f435ccd6cb3a1e36faf517eea07a2f06fb36bf2ae"
+            },
+            {
+              "printed": "250",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page276-500px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "2a7546f0cac3e47ff73b961fddbe029af1ed4af89eb7ec99a8f4ef5525f679fa"
+            },
+            {
+              "printed": "251",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page277-500px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "d990c9ea30d70cc44ae2e3e1f722fec143c91290e4db61eafa5463d970ad9cfc"
+            },
+            {
+              "printed": "252",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page278-500px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "4f8269f0ab7fdddddcfd7893cff5de15786a5be19a50f97a6cd430e1e0645b15"
+            },
+            {
+              "printed": "253",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page279-500px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "7b1c0c932956e1132378f9b1c3ddd447f4c0e8fe3ec990af63ebd9a1a2c6f4ee"
+            },
+            {
+              "printed": "Указатель",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page369-960px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "2de3bd9e76121bf8934edd77b89975012295406083c5bcaf7186c647af7a6baa"
+            },
+            {
+              "printed": "Errata",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page370-960px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "0c0ace7dab3a605cbdfa79808af1579914ff10f54897854aab0f055b4818cd7f"
+            }
+          ]
+        }
+      },
+      {
+        "id": "owen-1721-variants",
+        "url": "https://archive.org/details/bim_eighteenth-century_of-the-death-of-christ-_owen-john_1721",
+        "edition": "John Owen, Of the Death of Christ, London 1721, IA",
+        "locator": "Титул, с. 20–21 и 45–46",
+        "readScope": "Сопоставление с транскрипцией 1650, с. 34, 95 и ERRATA. Поздний набор сохраняет obligation. Греческая фраза 1721 года не восполняет пробел в наборе TCP 1650.",
+        "chapters": [
+          13,
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "imageVerification": {
+          "method": "Визуальная проверка изображений из указанного издания. Хеш по байтам конкретного JPEG. Изображения не распространяются.",
+          "pages": [
+            {
+              "printed": "Титул",
+              "url": "https://archive.org/download/bim_eighteenth-century_of-the-death-of-christ-_owen-john_1721/page/n0_w1200.jpg",
+              "sha256Jpeg": "c62466479a578a53729372c45b0164fca3f22602401fd9db0488715285d32677"
+            },
+            {
+              "printed": "20",
+              "url": "https://archive.org/download/bim_eighteenth-century_of-the-death-of-christ-_owen-john_1721/page/n19.jpg",
+              "sha256Jpeg": "20daafd1d1688122d4b1104703e4b0d531b4c2912f737dd94329593964e5f914"
+            },
+            {
+              "printed": "21",
+              "url": "https://archive.org/download/bim_eighteenth-century_of-the-death-of-christ-_owen-john_1721/page/n20_w1200.jpg",
+              "sha256Jpeg": "52ebea02cff461a34fd2e9f06d9c6324f6f87bfa319da6d5adcf66a2f3a11fb8"
+            },
+            {
+              "printed": "45",
+              "url": "https://archive.org/download/bim_eighteenth-century_of-the-death-of-christ-_owen-john_1721/page/n44_w1200.jpg",
+              "sha256Jpeg": "3ea4b200345a396302100589f2ba1ba498a3cfc8f118952bbf37c45d04327bfe"
+            },
+            {
+              "printed": "46",
+              "url": "https://archive.org/download/bim_eighteenth-century_of-the-death-of-christ-_owen-john_1721/page/n45_w1200.jpg",
+              "sha256Jpeg": "bb2656a0b34f87fd4d9ff061a93ff4873e6da8dafa0e8f9f300c0b7b1d9c89f4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "moore-rom8",
+        "url": "https://github.com/textcreationpartnership/A89272/blob/master/A89272.xml#L1550-L1608",
+        "edition": "Thomas Moore, 1646, EEBO-TCP A89272, гл. XVIII",
+        "locator": "Ответ о связи благ, с. 117–118, особенно п. 5",
+        "readScope": "Параллель между Рим. 8 и пищей для боящихся Бога (Пс. 111 и 136, в Синодальном 110 и 135). Вопрос о Рим. 8:32 в главе XV принадлежит редактору.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "transcriptionGitBlob": "3242ef104a057127bafaa622916c89ca7939e501"
+      },
+      {
+        "id": "1jn-kosmos",
+        "url": "https://biblehub.com/sbl/1_john/1.htm",
+        "edition": "1 Иоанна, SBLGNT, веб-представление",
+        "locator": "Первое послание Иоанна, 1:1–5:21. Стихи и словоформы в occurrenceIndex.",
+        "readScope": "Проверены все 105 номеров стихов в пяти главах и вхождения леммы κόσμος в основном тексте SBLGNT. Отдельно прочитаны 1:1–2:2, 2:15–17, 3:16–18, 4:1–6, 4:9–16 и 5:18–20. Составлена независимая от Nestle 1904 конкорданция. Сличение рукописных вариантов не проводилось.",
+        "chapters": [
+          9
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "occurrenceIndex": [
+          {
+            "chapter": 1,
+            "source": "https://biblehub.com/sbl/1_john/1.htm",
+            "verses": 10,
+            "hits": []
+          },
+          {
+            "chapter": 2,
+            "source": "https://biblehub.com/sbl/1_john/2.htm",
+            "verses": 29,
+            "hits": [
+              {
+                "verse": 2,
+                "forms": [
+                  "κόσμου"
+                ]
+              },
+              {
+                "verse": 15,
+                "forms": [
+                  "κόσμον",
+                  "κόσμῳ",
+                  "κόσμον"
+                ]
+              },
+              {
+                "verse": 16,
+                "forms": [
+                  "κόσμῳ",
+                  "κόσμου"
+                ]
+              },
+              {
+                "verse": 17,
+                "forms": [
+                  "κόσμος"
+                ]
+              }
+            ]
+          },
+          {
+            "chapter": 3,
+            "source": "https://biblehub.com/sbl/1_john/3.htm",
+            "verses": 24,
+            "hits": [
+              {
+                "verse": 1,
+                "forms": [
+                  "κόσμος"
+                ]
+              },
+              {
+                "verse": 13,
+                "forms": [
+                  "κόσμος"
+                ]
+              },
+              {
+                "verse": 17,
+                "forms": [
+                  "κόσμου"
+                ]
+              }
+            ]
+          },
+          {
+            "chapter": 4,
+            "source": "https://biblehub.com/sbl/1_john/4.htm",
+            "verses": 21,
+            "hits": [
+              {
+                "verse": 1,
+                "forms": [
+                  "κόσμον"
+                ]
+              },
+              {
+                "verse": 3,
+                "forms": [
+                  "κόσμῳ"
+                ]
+              },
+              {
+                "verse": 4,
+                "forms": [
+                  "κόσμῳ"
+                ]
+              },
+              {
+                "verse": 5,
+                "forms": [
+                  "κόσμου",
+                  "κόσμου",
+                  "κόσμος"
+                ]
+              },
+              {
+                "verse": 9,
+                "forms": [
+                  "κόσμον"
+                ]
+              },
+              {
+                "verse": 14,
+                "forms": [
+                  "κόσμου"
+                ]
+              },
+              {
+                "verse": 17,
+                "forms": [
+                  "κόσμῳ"
+                ]
+              }
+            ]
+          },
+          {
+            "chapter": 5,
+            "source": "https://biblehub.com/sbl/1_john/5.htm",
+            "verses": 21,
+            "hits": [
+              {
+                "verse": 4,
+                "forms": [
+                  "κόσμον",
+                  "κόσμον"
+                ]
+              },
+              {
+                "verse": 5,
+                "forms": [
+                  "κόσμον"
+                ]
+              },
+              {
+                "verse": 19,
+                "forms": [
+                  "κόσμος"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "moore-18-pairs",
+        "url": "https://github.com/textcreationpartnership/A89272/blob/master/A89272.xml#L1769-L1860",
+        "edition": "Thomas Moore, 1646, EEBO-TCP A89272",
+        "locator": "XX, Proof I–XVIII, дополнительно строки 918–919",
+        "readScope": "Сверка с цитатами у Оуэна. В VII стоит 17.9, 20. В XVIII различены дело для людей и действие в них. Проверить по изображениям с. 133–134 и 137.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "owen-18-pairs",
+        "url": "https://ccel.org/ccel/owen/deathofdeath/deathofdeath.i.x.vi.html",
+        "edition": "John Owen, CCEL",
+        "locator": "IV.VI, Proof 1–18",
+        "readScope": "Сопоставлены 18 цитат с главой Мура. Контроль по печати 1648 года ограничен отдельными страницами.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "owen-1648-proof7",
+        "url": "https://commons.wikimedia.org/w/index.php?page=309&title=File%3ASalus_electorum%2C_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf",
+        "edition": "John Owen, Salus Electorum, Sanguis Jesu, London 1648",
+        "locator": "IV, Proof 7, с. 283 и ответ на с. 284",
+        "readScope": "В цитате Ин. 17:19, 20. В ответе отдельно указано посвящение Себя в ст. 19. Новое сличение по двум JPEG раннего издания.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ],
+        "imageVerification": {
+          "method": "Визуальная проверка двух JPEG из издания 1648 года. Отпечатки относятся только к этим изображениям.",
+          "pages": [
+            {
+              "printed": "283",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page309-960px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "efcaa4475bf1b27a428090b520dffa2781ff93d45f84a01770c99b4fbb714c71"
+            },
+            {
+              "printed": "284",
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf/page310-960px-Salus_electorum,_sanguis_Jesu-_..._1648_%28IA_bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648%29.pdf.jpg",
+              "sha256Jpeg": "49d2e14ccff574749b10f76d5fc2a27d03c896252262388d0ce989bb14462f5b"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sp-566",
+        "url": "https://www.spurgeon.org/sermons/general-and-yet-particular",
+        "edition": "C. H. Spurgeon, General and Yet Particular",
+        "locator": "№566, Ин. 17:2",
+        "readScope": "Различены власть Посредника и общее благое влияние жертвы. Сопоставлено с Прокопенко, с. 11, прим. 45. Промежуточный текст не сверен.",
+        "chapters": [
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "sp-181",
+        "url": "https://www.spurgeon.org/sermons/particular-redemption",
+        "edition": "C. H. Spurgeon, Particular Redemption",
+        "locator": "№181, довод против повторного наказания",
+        "readScope": "Проверка по контрпримеру к расширительному чтению №566.",
+        "chapters": [
+          13,
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "hodge-extent",
+        "url": "https://ccel.org/ccel/hodge/theology2/theology2.iv.viii.i.html",
+        "edition": "Charles Hodge, Systematic Theology, II",
+        "locator": "VIII, §1, с. 546, далее §2",
+        "readScope": "Августинцы и Августин. Намерение даровать общие блага и особая цель. См. §17.3 реестра.",
+        "chapters": [
+          14,
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "aug-conf-v9",
+        "url": "https://www.newadvent.org/fathers/110105.htm",
+        "edition": "Augustine, Confessions, английский перевод",
+        "locator": "V.9.16",
+        "readScope": "Состояние до прощения. Проверены пределы аргумента, не латинская критическая редакция.",
+        "chapters": [
+          13,
+          14
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "berkhof-b5",
+        "url": "https://www.ccel.org/ccel/berkhof/systematictheology.v.iii.vi.html",
+        "edition": "Louis Berkhof, Systematic Theology",
+        "locator": "B.4–5",
+        "readScope": "Приглашение и общие плоды. Слова о некоторых авторах переданы в статье с оговоркой.",
+        "chapters": [
+          16,
+          17
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "sproul-design",
+        "url": "https://learn.ligonier.org/articles/tulip-and-reformed-theology-limited-atonement",
+        "edition": "R. C. Sproul, Ligonier",
+        "locator": "TULIP and Reformed Theology, Limited Atonement",
+        "readScope": "Авторское объяснение определённости. Не отождествлять с дословной формой прим. 91 у Прокопенко.",
+        "chapters": [
+          16
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      },
+      {
+        "id": "jn17-moor",
+        "url": "https://biblehub.com/sbl/john/17.htm",
+        "edition": "John 17, SBLGNT",
+        "locator": "9, 17–20",
+        "readScope": "Круг молитвы и цель посвящения Себя.",
+        "chapters": [
+          15
+        ],
+        "evidenceClass": "A1",
+        "accessState": "PARTIAL_OBJECT",
+        "locatorState": "EXACT_LOCATOR_VERIFIED",
+        "rightsState": "RIGHTS_UNKNOWN",
+        "publicationState": "BLOCKED",
+        "fullWorkRead": false,
+        "originalObjectBytesVerified": false,
+        "holds": [
+          "RIGHTS_HOLD",
+          "PUBLICATION_HOLD"
+        ]
+      }
+    ],
+    "prokopenkoCollation": {
+      "archivedSha256": "d7c7519ddbe845110c50793450dccf980f38783ef757c337c83ea1c71f99bea8",
+      "publicSha256": "9c42c595dfb080a6f46c768e3a16c7df08d2778cc75273f44d5331fc76d99cc8",
+      "method": "PyMuPDF 1.26.6 get_text().split() by PDF page, archive to public",
+      "pagePairs": 40,
+      "equalTextPairs": 36,
+      "differentTextPages": {
+        "17": "должно → должны",
+        "22": "добавлено тире",
+        "31": "опосредованно → опосредовано",
+        "38": "перестановка, инициалы Пипы и Клаубера"
+      },
+      "binaryEqual": false,
+      "publicationEligible": false
+    }
   }
 }
