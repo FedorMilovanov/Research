@@ -1,0 +1,6 @@
+e7e-1440 segs=3 h=2205 overflowX=0 errors=0 
+e7e-390 segs=7 h=5144 overflowX=16 errors=0 
+e7f-1440 segs=4 h=3164 overflowX=0 errors=0 
+e7f-390 segs=7 h=5298 overflowX=108 errors=0 
+e7e-click-empty detail=Кадр 05 · ПУСТОЙ · подписанный оригинал письма
+e7e-scrub62 state=Кадр 04 · Рекомендация, о которой сообщили errors=0

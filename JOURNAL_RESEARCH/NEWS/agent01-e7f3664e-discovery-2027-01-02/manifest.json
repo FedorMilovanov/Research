@@ -1,0 +1,387 @@
+{
+ "package": "NEWS discovery-01 (Agent 01)",
+ "arena_id": "e7f3664e",
+ "date": "2027-01-02",
+ "signed_by": "Agent 01 (Arena e7f3664e)",
+ "product": {
+  "repo": "FedorMilovanov/gb-is-my-strength",
+  "pr": 2657,
+  "head": "5a97267cd497d8ad218d8cdd35ccec6191c6e036",
+  "mode": "strict read-only; product unchanged"
+ },
+ "branch": "arena/e7f3664e-arena-local-bridge",
+ "research_target": "JOURNAL_RESEARCH/NEWS/agent01-e7f3664e-discovery-2027-01-02/",
+ "research_snapshot": "FedorMilovanov/Research main @ 2027-01-01T23:53:20Z (read-only recon this wave)",
+ "holds_unchanged": [
+  "LAW-55 signed original (HOLD_OWNER_CONFIRMATION)",
+  "Nov-12 Didache video (QUOTE_HOLD)",
+  "G3-C048 DISPUTED"
+ ],
+ "external_artifacts": [
+  {
+   "name": "news01-wave6.zip",
+   "bridge_issue": 1295,
+   "blob": "e6b1427aff70612435297673fae82176bb5aa5b7",
+   "sha256": "402b088bc10730031a9230b09052c3105d64b6eb7773628fa26f6f5450d305cd",
+   "bytes": 1496356,
+   "repo": "FedorMilovanov/arena-local-bridge"
+  },
+  {
+   "name": "news01-wave7.zip",
+   "bridge_issue": 1304,
+   "blob": "75f7c658b8f3aa53cb9b0f9865a3cd6ef1016628",
+   "sha256": "52b9580ccc788f164666919339304c7adcebf766e6ddbf4a4dbd4e485dbf875e",
+   "bytes": 1467708,
+   "repo": "FedorMilovanov/arena-local-bridge",
+   "note": "first submission #1298 skipped by runner; resubmitted as #1304"
+  }
+ ],
+ "files": [
+  {
+   "path": "news01-audit/discovery/00_README-PACKAGE.md",
+   "bytes": 6290,
+   "sha256": "700f4466d44fc8a9e386ca4926cfc1542a6a36de02e3b9e1bb4627d3f5fe2989",
+   "role": "package map + standards + Research target"
+  },
+  {
+   "path": "news01-audit/discovery/01_DISCOVERY-50.md",
+   "bytes": 52449,
+   "sha256": "2d441f6e42f01aefe425227b6cb1a822071e4e83e1a216b4e09f0303337c25ca",
+   "role": "52 opportunities A-K"
+  },
+  {
+   "path": "news01-audit/discovery/02_REVISION-LAWSON-G3.md",
+   "bytes": 19767,
+   "sha256": "f1f37ed4db2b634afafc89d6f5fa2308672b98aefffcfbb4d6ebf46a20252085",
+   "role": "revision LAWSON/G3 vs Research ledgers"
+  },
+  {
+   "path": "news01-audit/discovery/03_DRAMATURGY-MAP.md",
+   "bytes": 10022,
+   "sha256": "cbd59cd3ec350bf1bc97572e23273d52c987e6612da19d7345a4540e3cc000b3",
+   "role": "dramaturgy map by route/block"
+  },
+  {
+   "path": "news01-audit/discovery/04_HANDOFF-01.md",
+   "bytes": 19037,
+   "sha256": "e9d57b679db0bc2d0575fe3eaba87f6864ae9fbf14f6049aa0fbedcfebd95c2e",
+   "role": "final handoff 01"
+  },
+  {
+   "path": "news01-audit/discovery/prototypes/montage-bench.html",
+   "bytes": 27918,
+   "sha256": "e9a8f2a06078cfc9dc9459c9bec12a2e2f96fe14e1e04d51cf8cf8afdae528e2",
+   "role": "Concept E Montazhnaya (fixed after wave-6 defects)"
+  },
+  {
+   "path": "news01-audit/discovery/prototypes/hearing-room.html",
+   "bytes": 14952,
+   "sha256": "73ec3aec0b1f4440dc0f6468bb3fe42a6d2ee4ec494b67f807d07274b3937d7c",
+   "role": "Concept F Slushanie (fixed after wave-6 defects)"
+  }
+ ],
+ "screenshots_wave7": [
+  {
+   "path": "news01-audit/discovery/screenshots/e7e-1440-click-empty.png",
+   "bytes": 144779,
+   "sha256": "43c1f487136400bff548ba667a72bd85a246396d3c628c13d017d0f88323026f",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7e-1440-scrub62.png",
+   "bytes": 149001,
+   "sha256": "18eddc016a4923aae132dd09d9841f6bba2e1ce7b1ae0a8f68f02f17c7c564dd",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7e-1440-seg00.png",
+   "bytes": 140956,
+   "sha256": "2c0dce326ecb99fc652342614cfc274a16f5172fe0f18f36b9e35b745d7ba9ae",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7e-1440-seg01.png",
+   "bytes": 99929,
+   "sha256": "d4e51cac14a88c0719644b1f1d300a41a6853af2384a2f268963a4011a5c4db2",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7e-1440-seg02.png",
+   "bytes": 71629,
+   "sha256": "fa71b2f91f0015c75aad512ee5958583b3f083804a7ff77181d17c545b0530cf",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7e-390-seg00.png",
+   "bytes": 52936,
+   "sha256": "0e6168ace169dd6214589c6760f3da09c17d1855fd3c3cb1df1f5ecbd1fbc032",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7e-390-seg01.png",
+   "bytes": 49801,
+   "sha256": "d0d0d83412932836a7462f03102401120af3dfebda5ab064187d58fa646c97ab",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7e-390-seg02.png",
+   "bytes": 45267,
+   "sha256": "d4ab5fbef04afbb77a6e5cad8b5cf7d68e6ff5662291af2aa24f161435ee5bdc",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7e-390-seg03.png",
+   "bytes": 54827,
+   "sha256": "7a09d6b8141b1607466f1c9d7fc1876d99defdfbefd75aae35abfabd317abe11",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7e-390-seg04.png",
+   "bytes": 47075,
+   "sha256": "a1e821e1878a25617a5bce5124611d4d8414366917008de44a1d4fc86f4882b5",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7e-390-seg05.png",
+   "bytes": 28250,
+   "sha256": "9956ad4fc198dc6726b863ee197002e303074355766d206896157eeb27b8d02c",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7e-390-seg06.png",
+   "bytes": 29964,
+   "sha256": "56f6a9c40e811c8ebfa086e555a3ae62b09278564d79e8e40ce56a8b1e539429",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7f-1440-seg00.png",
+   "bytes": 102176,
+   "sha256": "d55eba39ac7618b81d729cdcb074f3426d63405d1af04421a6e7626495725f06",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7f-1440-seg01.png",
+   "bytes": 102048,
+   "sha256": "0506f64ff7b16554c42e8f70b061f46d7a546a4d8a52598bef3f7c5febd4fd11",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7f-1440-seg02.png",
+   "bytes": 83628,
+   "sha256": "6d089cad7a3f06e0d6a5d2ae189c03b22ef311fc3c40f12e42534ced710823d1",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7f-1440-seg03.png",
+   "bytes": 77840,
+   "sha256": "240fa581f1f48b7ed7936a42bb9e3d73a9614b503211e4a044c8038e8c2790bc",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7f-390-seg00.png",
+   "bytes": 43609,
+   "sha256": "ca3a95cc21f6068767f1811e87e14d2d1ddf553dd51d5c3be398868f7e10dcd1",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7f-390-seg01.png",
+   "bytes": 36542,
+   "sha256": "ee479416729177f132772d04926a128bd579c0cd2fe718d080f2ecbff0c6025e",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7f-390-seg02.png",
+   "bytes": 46798,
+   "sha256": "ea113d44907a45b9b843b9ccd2ae1be3472f92c1ca3ff1660c704556792a96db",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7f-390-seg03.png",
+   "bytes": 34517,
+   "sha256": "fc692826649506bd7d2164c449faa3d836bc3f8d582d7a578d77fc1a70eeb23f",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7f-390-seg04.png",
+   "bytes": 40728,
+   "sha256": "5bea1fcd6a25772d6dd666f14f08a9afe933796c62d7b5ee937f021c941b6422",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7f-390-seg05.png",
+   "bytes": 37289,
+   "sha256": "6764422514898f021dac91383dbf6babd0c7194fa7af48d738e5585178d2ee99",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/e7f-390-seg06.png",
+   "bytes": 36282,
+   "sha256": "e6ced800b4dfd6ed0664adf30a3920631b0f75c82c3d7220e8d82e77e6339aca",
+   "role": "wave-7 segment capture (fixed prototypes, personally viewed)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave7-probe.txt",
+   "bytes": 387,
+   "sha256": "31f6c7cf748637c2503bbb50687bb35c0b9062bfbbfcace0ee62c2308f5bcd00",
+   "role": "wave-7 probe log (overflowX=0 all sets)"
+  }
+ ],
+ "screenshots_wave6_prefix": [
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7e-1440-click-empty.png",
+   "bytes": 144779,
+   "sha256": "43c1f487136400bff548ba667a72bd85a246396d3c628c13d017d0f88323026f",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7e-1440-scrub62.png",
+   "bytes": 149001,
+   "sha256": "18eddc016a4923aae132dd09d9841f6bba2e1ce7b1ae0a8f68f02f17c7c564dd",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7e-1440-seg00.png",
+   "bytes": 140956,
+   "sha256": "2c0dce326ecb99fc652342614cfc274a16f5172fe0f18f36b9e35b745d7ba9ae",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7e-1440-seg01.png",
+   "bytes": 99929,
+   "sha256": "d4e51cac14a88c0719644b1f1d300a41a6853af2384a2f268963a4011a5c4db2",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7e-1440-seg02.png",
+   "bytes": 71629,
+   "sha256": "fa71b2f91f0015c75aad512ee5958583b3f083804a7ff77181d17c545b0530cf",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7e-390-seg00.png",
+   "bytes": 56148,
+   "sha256": "e0a94725b200342594414639a87779d42060badd2843635bcd4d75a11b770ed9",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7e-390-seg01.png",
+   "bytes": 53466,
+   "sha256": "1ecf2c4a6ec371d7fd7f7f15ab353825d4dd6d9d668ef40f53d153fbb96a652e",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7e-390-seg02.png",
+   "bytes": 46857,
+   "sha256": "75428f3069ee228917d882d97ac463bda4a9b1a7ed09ad4420c947c37298f0ec",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7e-390-seg03.png",
+   "bytes": 55917,
+   "sha256": "82a5589ff46ef3849abffcaf8b03689f645167148db3667e2b7ebbe00da4f634",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7e-390-seg04.png",
+   "bytes": 49441,
+   "sha256": "620171c33972300b70d1a382fa54ca6df15646eb7b093162c025d1d9c069ed13",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7e-390-seg05.png",
+   "bytes": 33571,
+   "sha256": "f11053780095077a17caa232d5a949e2ac64b917362cc8c61cc926d9628b8a79",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7e-390-seg06.png",
+   "bytes": 33995,
+   "sha256": "5bb96da73271a12a37e872c04db75e9d61038ac7f8c6e59adffa50843538787b",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7f-1440-seg00.png",
+   "bytes": 102176,
+   "sha256": "d55eba39ac7618b81d729cdcb074f3426d63405d1af04421a6e7626495725f06",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7f-1440-seg01.png",
+   "bytes": 102048,
+   "sha256": "0506f64ff7b16554c42e8f70b061f46d7a546a4d8a52598bef3f7c5febd4fd11",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7f-1440-seg02.png",
+   "bytes": 83628,
+   "sha256": "6d089cad7a3f06e0d6a5d2ae189c03b22ef311fc3c40f12e42534ced710823d1",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7f-1440-seg03.png",
+   "bytes": 77840,
+   "sha256": "240fa581f1f48b7ed7936a42bb9e3d73a9614b503211e4a044c8038e8c2790bc",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7f-390-seg00.png",
+   "bytes": 43609,
+   "sha256": "ca3a95cc21f6068767f1811e87e14d2d1ddf553dd51d5c3be398868f7e10dcd1",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7f-390-seg01.png",
+   "bytes": 36542,
+   "sha256": "ee479416729177f132772d04926a128bd579c0cd2fe718d080f2ecbff0c6025e",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7f-390-seg02.png",
+   "bytes": 46798,
+   "sha256": "ea113d44907a45b9b843b9ccd2ae1be3472f92c1ca3ff1660c704556792a96db",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7f-390-seg03.png",
+   "bytes": 34517,
+   "sha256": "fc692826649506bd7d2164c449faa3d836bc3f8d582d7a578d77fc1a70eeb23f",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7f-390-seg04.png",
+   "bytes": 40728,
+   "sha256": "5bea1fcd6a25772d6dd666f14f08a9afe933796c62d7b5ee937f021c941b6422",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7f-390-seg05.png",
+   "bytes": 41131,
+   "sha256": "17e3f533c361dda0c42bb463d4f0d8d3e00455ec5d9e54a54075799513ff0314",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/e7f-390-seg06.png",
+   "bytes": 38423,
+   "sha256": "d2b8dc41a55ea03de5a862cb8d7b2211e2d40bc08805bf4d8486145634f23a57",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  },
+  {
+   "path": "news01-audit/discovery/screenshots/wave6-prefix/probe6.txt",
+   "bytes": 390,
+   "sha256": "8ba77adc04bebc1ece8f5a6bf1c0b8c1f2aeb80be925e5b519dfca3a9740f74d",
+   "role": "wave-6 segment capture (pre-fix defect evidence)"
+  }
+ ],
+ "notes": [
+  "Wave-6 mobile defects found on personal viewing, fixed in prototype sources, re-verified visually in wave-7 (all frames viewed).",
+  "F-390 receipt table: internal horizontal scroll in .twrap by design (page overflow 0); card-stack variant recommended for product.",
+  "No product changes; no Research writes this wave (sandbox policy); package portable to research_target as-is."
+ ],
+ "pr_comment": {
+  "id": 8304659938,
+  "url": "https://github.com/FedorMilovanov/gb-is-my-strength/pull/2657#issuecomment-8304659938",
+  "published_at": "2027-01-02T10:22:25Z",
+  "bridge_issue": 1307,
+  "package_commit": "59eb7433c531cf70ef8a1d7ed805bd5b9ab00c05"
+ }
+}

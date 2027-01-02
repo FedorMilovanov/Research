@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Монтажная — прототип E (Agent 01 · e7f3664e)</title>
+<!--
+  NEWS PROTOTYPE LOOP · Concept E «Монтажная»
+  Agent 01 / Creative Director · Arena e7f3664e · 2027-01-02
+  Исследовательский прототип, НЕ продукт. Автономный файл: CSS/JS инлайн, сети нет.
+  Источники утверждений: PR #2657 @5a97267cd (MDX/astro) + Research CURRENT.md / 87_ / CLAIMS_LEDGER.
+  Кадры-схемы: фотографии не используются (rights); «кадр» = типографская единица доказательства.
+-->
+<style>
+:root{
+  --paper:#faf7f0; --paper2:#f2ece0; --ink:#142536; --navy:#0b2033;
+  --gold:#896020; --gold-soft:#c9a45c; --rule:#d8cfba; --muted:#6d6350;
+  --red:#8a2f23; --green:#2e5b4f; --blue:#24506e;
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:ui-monospace,'SF Mono',Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.55}
+a{color:var(--blue)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 22px 90px}
+.eyebrow{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.05;margin:8px 0 10px;font-weight:700}
+.lede{font-size:clamp(16px,2vw,19px);max-width:62ch;color:#33465a}
+.meta{font-family:var(--sans);font-size:12.5px;color:var(--muted);border-block:1px solid var(--ink);padding:8px 0;margin:18px 0 26px;display:flex;flex-wrap:wrap;gap:6px 22px}
+.meta b{color:var(--ink)}
+h2.sec{font-size:clamp(22px,3vw,30px);margin:44px 0 6px;border-top:2px solid var(--ink);padding-top:14px}
+.secnote{font-family:var(--sans);font-size:13px;color:var(--muted);max-width:70ch;margin:0 0 16px}
+/* ---- ruler ---- */
+.rulerbox{border:1px solid var(--ink);background:var(--paper2);padding:16px 18px 12px;margin:18px 0 8px}
+.rulertitle{font-family:var(--mono);font-size:12px;letter-spacing:.08em;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
+.ruler{position:relative;height:34px;margin:14px 2px 4px;border-bottom:2px solid var(--ink)}
+.ruler .win{position:absolute;top:0;height:22px;background:rgba(137,96,32,.25);border:1px solid var(--gold);border-bottom:none}
+.ruler .needles{position:absolute;top:0;width:2px;height:30px;background:var(--red)}
+.ruler .lab{position:absolute;top:-19px;font-family:var(--mono);font-size:10.5px;color:var(--muted);transform:translateX(-50%);white-space:nowrap}
+.ruler .lab.winlab{color:var(--gold);font-weight:700;left:97.5%}
+.wave{display:block;width:100%;height:44px;margin-top:2px}
+.scrub{width:100%;margin:10px 0 2px;accent-color:var(--gold)}
+.scrubrow{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--muted)}
+/* ---- filmstrip ---- */
+.strip{display:flex;gap:0;margin-top:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.frame{flex:0 0 340px;scroll-snap-align:start;background:#fffdf7;border:1px solid var(--ink);margin-right:14px;position:relative}
+.frame::before{content:"";display:block;height:16px;background:
+  repeating-linear-gradient(90deg,var(--ink) 0 10px,transparent 10px 26px);background-size:26px 10px;background-repeat:repeat-x;background-position:center;opacity:.85}
+.frame.active{box-shadow:0 0 0 3px var(--gold)}
+.fhead{padding:2px 16px 0;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.fnum{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.1em}
+.fkind{font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.fbody{padding:8px 16px 16px}
+.fbody h3{font-size:20px;line-height:1.2;margin:4px 0 8px}
+.fbody p{font-size:15px;margin:6px 0}
+.quote{font-size:16.5px;line-height:1.5;border-left:3px solid var(--gold);padding-left:12px;margin:10px 0}
+.tc{font-family:var(--mono);font-size:13px;background:var(--navy);color:#f4e7ce;display:inline-block;padding:2px 8px}
+.seg{font-family:var(--sans);font-size:12.5px;border-top:1px dashed var(--rule);padding:7px 0;display:flex;justify-content:space-between;gap:10px}
+.seg .t{font-family:var(--mono);font-size:11.5px;color:var(--gold);white-space:nowrap}
+.tokens{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tok{font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;border:1px solid var(--ink);padding:2px 8px;text-transform:uppercase}
+.tok.a3{background:var(--navy);color:#f4e7ce}
+.tok.b1{background:#e8eef4;border-color:var(--blue);color:var(--blue)}
+.tok.c{background:transparent;color:var(--muted);border-style:dashed}
+.tok.hold{background:var(--red);color:#fff;border-color:var(--red)}
+.tok.ok{background:var(--green);color:#fff;border-color:var(--green)}
+.loc{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:8px;word-break:break-word}
+.frame.empty{background:repeating-linear-gradient(-45deg,#fffdf7 0 12px,#f3ecdb 12px 24px)}
+.frame.empty .fbody h3{color:var(--red)}
+.emptybox{border:2px dashed var(--red);padding:10px 12px;font-family:var(--sans);font-size:13px;background:rgba(255,253,247,.85)}
+.splice{flex:0 0 210px;scroll-snap-align:start;display:flex;align-items:center;margin-right:14px}
+.splice .card{border:1px solid var(--gold);background:var(--paper2);padding:12px;width:100%}
+.splice .st{font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
+.splice p{font-size:13.5px;margin:6px 0 0;font-family:var(--serif)}
+/* ---- detail ---- */
+.detail{border:2px solid var(--ink);background:#fffdf7;margin-top:20px;padding:18px 20px}
+.detail h3{margin:0 0 4px;font-size:22px}
+.detail .dmeta{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-bottom:10px}
+.detail ul{margin:8px 0;padding-left:20px}
+.detail li{margin:4px 0;font-size:15px}
+/* ---- finance stairs ---- */
+.stairs{display:flex;align-items:flex-end;gap:14px;border:1px solid var(--ink);background:#fffdf7;padding:22px 18px 10px;overflow-x:auto}
+.stair{flex:1 0 130px;text-align:center}
+.stair .bar{margin:0 auto;width:64%;background:var(--navy)}
+.stair .bar.exp{background:var(--gold-soft)}
+.stair.neg .bar.net{background:var(--red)}
+.stair .yr{font-family:var(--mono);font-size:12px;font-weight:700;margin-top:8px}
+.stair .sum{font-family:var(--sans);font-size:11.5px;color:var(--muted)}
+.stair.resid .bar{background:transparent;border:2px dashed var(--red)}
+.legend{font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+footer{margin-top:54px;border-top:2px solid var(--ink);padding-top:14px;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+footer b{color:var(--ink)}
+@media (max-width:760px){
+  .strip{flex-direction:column;overflow:visible;gap:14px}
+  .frame{flex:none;margin-right:0;width:100%}
+  .splice{flex:none;width:100%;margin-right:0}
+  .splice .card{border-style:dashed}
+  .stairs{flex-wrap:wrap}
+  .stair{flex:1 1 42%}
+  .ruler .lab{font-size:9.5px}
+  .ruler .lab.winlab{transform:translateX(-100%);left:99%}
+  .scrubrow{flex-wrap:wrap;gap:2px 10px;font-size:10.5px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media print{
+  body{background:#fff}
+  .scrub,.scrubrow{display:none}
+  .strip{flex-direction:column;overflow:visible}
+  .frame,.splice{flex:none;width:100%;margin:0 0 14px;break-inside:avoid}
+  .frame.active{box-shadow:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<p class="eyebrow">Журнал · Лаборатория монтажа</p>
+<h1>Монтажная: дело по кадрам</h1>
+<p class="lede">Публикация как монтажный стол: реальные доказательства — кадры ленты,
+стыки между ними обоснованы вслух, отсутствующие объекты показаны пустыми кадрами.
+Лента собрана из утверждений PR&nbsp;#2657 и Research-леджеров; классы источников —
+по политике Research (A3/B1/C, HOLD).</p>
+<div class="meta">
+  <span>Прототип <b>E</b> · Agent 01 · Arena <b>e7f3664e</b></span>
+  <span>Объект: Lawson (записи 2017/2015) + G3 (финансы)</span>
+  <span>Статус: исследовательский, не продукт</span>
+  <span>Без JS: все кадры видны; JS добавляет рулер и панель</span>
+</div>
+
+<h2 class="sec">Рулер записи · Shepherds' Conference 2017</h2>
+<p class="secnote">Полный хронометраж проповеди «Иисус, Пастырь добрый» — 1:10:14.
+Красным — окно опубликованного отрывка 1:06:46–1:08:18 (кадр 02). Волна — схема
+(сгенерирована для прототипа, не измерения). Двигайте ползунок или нажимайте кадры.</p>
+
+<div class="rulerbox" aria-label="Рулер хронометража записи">
+  <div class="rulertitle"><span>0:00</span><span>полная запись · 1:10:14</span><span>1:10:14</span></div>
+  <div class="ruler">
+    <div class="win" id="win" style="left:96.4%;width:3.6%"></div>
+    <span class="lab winlab">отрывок 1:06:46–1:08:18</span>
+    <span class="lab" style="left:0;transform:none">старт</span>
+    <span class="lab" style="left:50%">0:35</span>
+    <div class="needles" id="needle" style="left:0%"></div>
+  </div>
+  <svg class="wave" viewBox="0 0 1000 44" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,22 L60,22 L70,10 L80,34 L95,18 L150,22 L210,22 L222,8 L235,36 L260,20 L340,22 L420,22 L432,12 L445,32 L470,22 L560,22 L600,22 L612,6 L628,38 L650,22 L760,22 L840,22 L852,14 L866,30 L900,22 L1000,22" fill="none" stroke="#896020" stroke-width="1.6"/>
+    <rect x="964" y="4" width="36" height="36" fill="rgba(138,47,35,.14)" stroke="#8a2f23"/>
+  </svg>
+  <input class="scrub" id="scrub" type="range" min="0" max="100" value="0" aria-label="Позиция на рулере: выбор кадра">
+  <div class="scrubrow"><span>← предыдущий кадр</span><span id="scrubstate">Кадр 01 · Заявление</span><span>следующий →</span></div>
+</div>
+
+<div class="strip" id="strip" role="list" aria-label="Монтажная лента дела Лоусона">
+
+  <article class="frame active" role="listitem" data-title="Кадр 01 · Заявление Trinity (LAW-02)"
+    data-meta="LAW-02 · класс A3 · локатор: текст заявления в PR (MDX:101) · права: цитирование с атрибуцией"
+    data-body="<ul><li>Ограничение вывода: заявление фиксирует отстранение и поддержку; добровольность раскаяния из него не следует (PR это различает, MDX:128).</li><li>Режим кадра: SCENE — объект-театр (C3): документ читается целиком, без соседей.</li></ul>">
+    <div class="fhead"><span class="fnum">КАДР 01</span><span class="fkind">Заявление · A3</span></div>
+    <div class="fbody">
+      <h3>«Бессрочно отстранён…»</h3>
+      <p class="quote">«Старейшины Trinity Bible Church в Далласе с сожалением сообщают, что с этого момента Стивен Дж. Лоусон бессрочно отстранён от всякой служебной деятельности в Trinity Bible Church в Далласе… Стив больше не будет получать вознаграждение от Trinity Bible Church в Далласе».</p>
+      <div class="tokens"><span class="tok a3">A3 · офиц. заявление</span><span class="tok ok">Quote-safe</span></div>
+      <p class="loc">LAW-02 · Trinity Bible Church · сент. 2024 · полный текст — в PR</p>
+    </div>
+  </article>
+
+  <div class="splice" aria-hidden="true"><div class="card"><p class="st">Стык · контекст</p><p>Заявление говорит <i>что</i> решила церковь. Следующий кадр — голос самого Лоусона <i>до</i> падения: что он учил о том же самом.</p></div></div>
+
+  <article class="frame" role="listitem" data-title="Кадр 02 · Запись 2017, отрывок 1:06:46–1:08:18"
+    data-meta="LAW запись 2017 · окно 1:06:46–1:08:18 из 1:10:14 · субтитры RU · монтажная единица D1 (сегменты)"
+    data-body="<ul><li>Сегменты индексируются по минуте (D1): тема сегмента видна до прослушивания.</li><li>В кадре — только подтверждённые метаданные; дословный burned-in текст («Истинный ли вы пастырь стада?») зафиксирован в capture волны 3 и подписан как наблюдение.</li><li>Escape закрывает кадр (проверено вживую, волна 5).</li></ul>">
+    <div class="fhead"><span class="fnum">КАДР 02</span><span class="fkind">Запись · отрывок</span></div>
+    <div class="fbody">
+      <h3>«Знаете ли вы Доброго Пастыря?»</h3>
+      <p><span class="tc">1:06:46–1:08:18</span> фрагмент 1:32 · полная запись 1:10:14</p>
+      <div class="seg"><span>Сегмент 01 · призыв к пастырям</span><span class="t">1:06:46</span></div>
+      <div class="seg"><span>Сегмент 02 · вопрос совести</span><span class="t">1:07:4x</span></div>
+      <div class="seg"><span>Сегмент 03 · заключительный призыв</span><span class="t">1:09:19*</span></div>
+      <p style="font-size:13px;color:var(--muted)">RU-субтитры · перевод отрывка доступен · *таймкод SermonAudio из PR</p>
+      <div class="tokens"><span class="tok a3">A2 · первичная запись</span><span class="tok b1">Сегменты · D1</span></div>
+      <p class="loc">Shepherds' Conference 2017 · LAW record 2017</p>
+    </div>
+  </article>
+
+  <div class="splice" aria-hidden="true"><div class="card"><p class="st">Стык · эхо</p><p>Тот же голос — в книге 2026. Монтаж не утверждает тождества: он ставит кадры рядом и подписывает шов.</p></div></div>
+
+  <article class="frame" role="listitem" data-title="Кадр 03 · Книга «Mercy in the Wilderness» по разборам"
+    data-meta="LAW-45 и др. · класс B1 (передача критика) · каждая цитата — quote-safe блок с границей"
+    data-body="<ul><li>Граница кадра: это пересказ рецензента, а не сверка с оригиналом книги (фиксация PR сохранена).</li><li>Спор об авторстве вынесен в «Слушание» (прототип F), здесь — только страницы.</li></ul>">
+    <div class="fhead"><span class="fnum">КАДР 03</span><span class="fkind">Книга · B1</span></div>
+    <div class="fbody">
+      <h3>Три страницы — три лестницы</h3>
+      <p class="quote">Стр. 1 · «Некоторые из нас знают мою историю кратко. Других — нет».</p>
+      <p class="quote">Стр. 12 · «Мои нравственные провалы причинили мне долговременные последствия… я обесчестил моего Господа».</p>
+      <p style="font-size:13.5px;color:var(--muted)">Стр. 56 · исповедание — цитата передаётся критиком; дословная сверка с изданием в PR не заявлена.</p>
+      <div class="tokens"><span class="tok b1">B1 · передача критика</span></div>
+      <p class="loc">LAW-45 · границы вывода — в тексте PR</p>
+    </div>
+  </article>
+
+  <div class="splice" aria-hidden="true"><div class="card"><p class="st">Стык · пропуск</p><p>Дальше лента должна показать подписанный оригинал. Его нет. Кадр остаётся в ленте пустым — это и есть монтажная честность.</p></div></div>
+
+  <article class="frame" role="listitem" data-title="Кадр 04 · Письмо старейшин SVC (сообщение о документе)"
+    data-meta="LAW-55 · класс C→B1 (публикация редакции о неподтверждённом документе) · REPORTED"
+    data-body="<ul><li>PR уже ограничил кадр: «сообщение о документе, а не подтверждённое решение» (MDX:363).</li><li>Следующий кадр — пустой: оригинал не получен (holder lane).</li></ul>">
+    <div class="fhead"><span class="fnum">КАДР 04</span><span class="fkind">Письмо · reported</span></div>
+    <div class="fbody">
+      <h3>Рекомендация, о которой сообщили</h3>
+      <p>Protestia опубликовала текст письма, датированного 25.11.2025: пятнадцать месяцев наблюдения, «member in good standing», пригодность к возможным формам служения.</p>
+      <p style="font-size:14px;color:var(--muted)">Церковь документ публично не подтвердила; назначений не было.</p>
+      <div class="tokens"><span class="tok c">C · не аутентифицировано</span><span class="tok hold">HOLD · оригинал</span></div>
+      <p class="loc">LAW-55 · 11.11.2026 публикация</p>
+    </div>
+  </article>
+
+  <article class="frame empty" role="listitem" data-title="Кадр 05 · ПУСТОЙ · подписанный оригинал письма"
+    data-meta="Отсутствует: подписанный оригинал SVC / институциональное решение / minutes · Research: 87_ §10–12, holder lane"
+    data-body="<ul><li>Кадр не удалён из ленты: отсутствие — часть состава дела.</li><li>Закроется, если появится: аутентифицированный церковью оригинал или официальное подтверждение/опровержение.</li></ul>">
+    <div class="fhead"><span class="fnum">КАДР 05</span><span class="fkind">Пустой · нет объекта</span></div>
+    <div class="fbody">
+      <h3>Здесь должен быть оригинал</h3>
+      <div class="emptybox">Объект отсутствует в сборке и в Research-кустодии.<br><b>Нужен:</b> подписанный оригинал письма старейшин Stephens Valley Church или институциональное подтверждение.<br><b>Статус:</b> holder-acquisition lane (Research `84_`/`86_`).</div>
+      <div class="tokens"><span class="tok hold">HOLD · authenticity</span></div>
+      <p class="loc">пустой кадр · B3</p>
+    </div>
+  </article>
+
+  <article class="frame" role="listitem" data-title="Кадр 06 · Бюллетени SVC — новый кадр из Research (87_ §10)"
+    data-meta="Класс A3 · получены и прочитаны Research 13.11.2026 · в PR отсутствуют (ревизия L-4)"
+    data-body="<ul><li>Что даёт кадру силу: это первичные институциональные публикации, охватывающие дату письма с обеих сторон.</li><li>Граница: бюллетень не доказывает отсутствие членства вообще — только не-упоминание в этой церемонии.</li></ul>">
+    <div class="fhead"><span class="fnum">КАДР 06</span><span class="fkind">Бюллетень · A3</span></div>
+    <div class="fbody">
+      <h3>Семь имён — и ни одного лишнего</h3>
+      <p>Бюллетень 23.11.2025 (16 стр.), с. 4: представлены <b>семь новых членов</b> поимённо — Стивена Лоусона среди них нет. Бюллетень 30.11.2025 — 12 стр.; письмо в обоих не воспроизведено.</p>
+      <p style="font-size:14px;color:var(--muted)">«Dr. Mark Lawson» в расписании классов — другой человек; не путать.</p>
+      <div class="tokens"><span class="tok a3">A3 · институц. публикация</span><span class="tok ok">Прочитано · 87_ §10</span></div>
+      <p class="loc">SVC bulletins 23/30 Nov 2025 · SHA — в 87_ §10</p>
+    </div>
+  </article>
+
+</div>
+
+<section class="detail" id="detail" aria-live="polite">
+  <h3 id="dtitle">Кадр 01 · Заявление Trinity (LAW-02)</h3>
+  <p class="dmeta" id="dmeta">LAW-02 · класс A3 · локатор: текст заявления в PR (MDX:101) · права: цитирование с атрибуцией</p>
+  <div id="dbody"><ul><li>Ограничение вывода: заявление фиксирует отстранение и поддержку; добровольность раскаяния из него не следует (PR это различает, MDX:128).</li><li>Режим кадра: SCENE — объект-театр (C3): документ читается целиком, без соседей.</li></ul></div>
+</section>
+
+<details style="margin-top:18px;border:1px solid var(--ink);padding:12px 16px;background:#fffdf7">
+  <summary style="font-family:var(--sans);font-size:13px;font-weight:700;cursor:pointer">На монтажном столе (rushes, B5) — не вошедшие объекты</summary>
+  <ul style="font-size:14px">
+    <li><b>Запись 2015</b> (LAW record 2015, 1:08:11 целиком, отрывок 1:40) — второй медиа-кадр; в ленту не взят из экономии, доступен в PR.</li>
+    <li><b>Письмо Маркли</b> (LAW-50) — цитата через посредника; статус B1, в ленте не нужен: спор об авторстве — в прототипе F.</li>
+    <li><b>Didaché Nov-12 (Peters)</b> — QUOTE_HOLD до проверки аудио; в ленту не взят (ревизия L-5).</li>
+  </ul>
+</details>
+
+<h2 class="sec">Лента G3 · финансы как монтаж года</h2>
+<p class="secnote">Лестница лет (F1): высота — расходы, золото — превышение. Пустой кадр остатка (F2)
+— необъяснённые −1 994 $ разложения Form 990: лента не прячет дыру в сумме.</p>
+<div class="stairs" role="img" aria-label="Лестница финансов G3: 2022 доход 1 735 978 расход 1 010 186 итог плюс 725 792; 2023 доход 1 705 689 расход 2 071 986 итог минус 366 297; остаток разложения минус 1 994 доллара; 2025 доход 399 645 расход 950 642 итог минус 550 997">
+  <div class="stair"><div class="bar" style="height:104px"></div><div class="yr">2022</div><div class="sum">расход 1 010 186<br>итог <b>+725 792</b></div></div>
+  <div class="stair"><div class="bar exp" style="height:150px"></div><div class="yr">2023</div><div class="sum">расход 2 071 986<br>итог <b>−366 297</b></div></div>
+  <div class="stair resid"><div class="bar" style="height:26px"></div><div class="yr">остаток</div><div class="sum">−1 994 $<br>пустой кадр</div></div>
+  <div class="stair"><div class="bar exp" style="height:96px"></div><div class="yr">2025</div><div class="sum">расход 950 642<br>итог <b>−550 997</b></div></div>
+</div>
+<p class="legend">Разложение прироста расходов 2023: конференции +817 283 · реклама +246 511 · остаток −1 994 (G3-S002; сверка — §02 ревизии, G-5).</p>
+
+<details style="margin-top:18px;border:1px solid var(--ink);padding:12px 16px;background:#fffdf7">
+  <summary style="font-family:var(--sans);font-size:13px;font-weight:700;cursor:pointer">Кадр из другой ленты: Piper 2019 — ПУСТО (B3)</summary>
+  <p style="font-size:14px">Локальный фрагмент <span class="tc">piper-2019-ru.mp4</span> в дереве PR отсутствует:
+  история G3 рендерит только текстовую врезку. В монтажной логике это пустой кадр с перечнем
+  отсутствующих файлов — решение владельца: включить файлы (и расширить контракт, CD-07)
+  или оставить врезку честно текстовой. Кадр не удаляется из ленты.</p>
+</details>
+
+<footer>
+  <p><b>Прототип E «Монтажная»</b> · Agent 01 · Arena <b>e7f3664e</b> · 2027-01-02 · head PR <span style="font-family:var(--mono)">5a97267cd</span></p>
+  <p>Исследовательский прототип в лаборатории арены; продукт не изменён. Цитаты — из PR и Research-леджеров с локаторами на кадрах; классы A3/B1/C и HOLD — по `repository-evidence-policy-v2.json` Research. Фотографии намеренно не используются (права и честный кадр B4).</p>
+</footer>
+
+</div>
+<script>
+(function(){
+  var frames=[].slice.call(document.querySelectorAll('.frame'));
+  var scrub=document.getElementById('scrub'), needle=document.getElementById('needle');
+  var state=document.getElementById('scrubstate');
+  var dt=document.getElementById('dtitle'), dm=document.getElementById('dmeta'), db=document.getElementById('dbody');
+  var cur=0;
+  function activate(i,scroll){
+    cur=Math.max(0,Math.min(frames.length-1,i));
+    frames.forEach(function(f,j){f.classList.toggle('active',j===cur)});
+    var f=frames[cur];
+    dt.textContent=f.getAttribute('data-title')||'';
+    dm.textContent=f.getAttribute('data-meta')||'';
+    db.innerHTML=f.getAttribute('data-body')||'';
+    state.textContent='Кадр '+String(cur+1).padStart(2,'0')+' · '+(f.querySelector('h3')?f.querySelector('h3').textContent:'');
+    scrub.value=Math.round(cur/(frames.length-1)*100);
+    needle.style.left=(cur/(frames.length-1)*100)+'%';
+    if(scroll) f.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});
+  }
+  frames.forEach(function(f,i){f.addEventListener('click',function(){activate(i,true)})});
+  scrub.addEventListener('input',function(){activate(Math.round(scrub.value/100*(frames.length-1)),true)});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight')activate(cur+1,true);
+    if(e.key==='ArrowLeft')activate(cur-1,true);
+  });
+  activate(0,false);
+})();
+</script>
+</body>
+</html>
