@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Слушание — прототип F (Agent 01 · e7f3664e)</title>
+<!--
+  NEWS PROTOTYPE LOOP · Concept F «Слушание»
+  Agent 01 / Creative Director · Arena e7f3664e · 2027-01-02
+  Исследовательский прототип, НЕ продукт. Автономный файл (CSS инлайн, JS не требуется).
+  Дела: G3-C048 (добровольность отставок) и Lawson elders letter (подлинность).
+  Статусы и границы — из Research: G3_HISTORY/CLAIMS_LEDGER.md, STEVE_LAWSON/CURRENT.md + 87_.
+-->
+<style>
+:root{
+  --paper:#faf7f0; --paper2:#f2ece0; --ink:#142536; --navy:#0b2033;
+  --gold:#896020; --rule:#d8cfba; --muted:#6d6350;
+  --red:#8a2f23; --green:#2e5b4f; --blue:#24506e; --amber:#7a5410;
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:ui-monospace,'SF Mono',Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.55}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 22px 90px}
+.eyebrow{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.05;margin:8px 0 10px}
+.lede{font-size:clamp(16px,2vw,19px);max-width:64ch;color:#33465a}
+.meta{font-family:var(--sans);font-size:12.5px;color:var(--muted);border-block:1px solid var(--ink);padding:8px 0;margin:18px 0 8px;display:flex;flex-wrap:wrap;gap:6px 22px}
+.meta b{color:var(--ink)}
+.case{border:2px solid var(--ink);background:#fffdf7;margin-top:34px;position:relative}
+.casehead{background:var(--navy);color:#f4e7ce;padding:16px 22px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.casehead h2{margin:0;font-size:clamp(20px,3vw,28px)}
+.caseno{font-family:var(--mono);font-size:12px;letter-spacing:.1em}
+.stage{padding:20px 22px 8px}
+.stage h3{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:22px 0 10px;border-bottom:1px solid var(--rule);padding-bottom:6px}
+.stage h3:first-child{margin-top:2px}
+.claim{font-size:clamp(19px,2.6vw,26px);line-height:1.3;border-left:4px solid var(--ink);padding-left:16px;margin:0}
+.witnesses{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.wit{border:1px solid var(--ink);padding:14px 16px;background:var(--paper)}
+.wit .who{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.wit .said{font-size:17px;margin:8px 0 10px}
+.toks{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tok{font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;border:1px solid var(--ink);padding:2px 8px;text-transform:uppercase}
+.tok.a{background:var(--navy);color:#f4e7ce}
+.tok.b{background:#e8eef4;border-color:var(--blue);color:var(--blue)}
+.tok.c{background:transparent;color:var(--muted);border-style:dashed}
+.tok.hold{background:var(--red);color:#fff;border-color:var(--red)}
+.tok.need{background:#fdf6e3;border-color:var(--amber);color:var(--amber)}
+.cross{border:1px dashed var(--amber);background:#fdf6e3;padding:14px 16px}
+.cross p{margin:4px 0;font-size:15.5px}
+.verdict{position:relative;margin:26px 22px 22px;border:3px double var(--ink);padding:20px;text-align:center;background:var(--paper2)}
+.stamp{display:inline-block;font-family:var(--mono);font-weight:700;font-size:clamp(20px,4vw,34px);letter-spacing:.14em;border:3px solid currentColor;padding:6px 22px;transform:rotate(-2deg);text-transform:uppercase}
+.stamp.disputed{color:var(--amber)}
+.stamp.reported{color:var(--blue)}
+.verdict p{max-width:56ch;margin:14px auto 0;font-size:15.5px}
+.needbox{margin:0 22px 24px;font-family:var(--sans);font-size:13.5px;border-top:1px solid var(--rule);padding-top:12px}
+.needbox b{color:var(--amber)}
+.receipt{border:1px solid var(--ink);background:#fffdf7;margin-top:34px;padding:18px 22px}
+.receipt h2{margin:0 0 6px;font-size:22px}
+.twrap{overflow-x:auto}
+.receipt table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:13px;margin-top:10px}
+.receipt th,.receipt td{border:1px solid var(--rule);padding:7px 10px;text-align:left;vertical-align:top}
+.receipt th{background:var(--paper2);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.st-ok{color:var(--green);font-weight:700}
+.st-wait{color:var(--amber);font-weight:700}
+.st-none{color:var(--red);font-weight:700}
+footer{margin-top:44px;border-top:2px solid var(--ink);padding-top:14px;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+footer b{color:var(--ink)}
+@media (max-width:760px){.witnesses{grid-template-columns:1fr}.receipt table{min-width:560px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{body{background:#fff}.stamp{transform:none}.case{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<p class="eyebrow">Журнал · Зал слушаний</p>
+<h1>Слушание: два дела</h1>
+<p class="lede">Спорное утверждение проходит процедуру: прошение, показания сторон,
+перекрёстный вопрос (чего не хватает) и решение-токен. Ни одно дело не выигрывает
+«красиво»: решение совпадает с состоянием Research-леджера буквально.</p>
+<div class="meta">
+  <span>Прототип <b>F</b> · Agent 01 · Arena <b>e7f3664e</b></span>
+  <span>Дела: G3-C048 · Lawson elders letter</span>
+  <span>Статус: исследовательский, не продукт</span>
+</div>
+
+<!-- ============ CASE 1 ============ -->
+<section class="case" aria-label="Дело G3-C048: добровольность отставок">
+  <div class="casehead"><h2>Добровольны ли были отставки четырёх пасторов?</h2><span class="caseno">ДЕЛО · G3-C048</span></div>
+  <div class="stage">
+    <h3>Прошение</h3>
+    <p class="claim">«Все четыре отставки были добровольными, без предварительного требования».</p>
+
+    <h3>Показания</h3>
+    <div class="witnesses">
+      <div class="wit">
+        <p class="who">Сторона заявителей · письмо четырёх пасторов</p>
+        <p class="said">Все четверо ушли добровольно; признаны три процедурные ошибки (вмешательство, оценка без всех данных, анонимная отправка).</p>
+        <div class="toks"><span class="tok a">A · участник</span><span class="tok c">Оригинал X недоступен</span></div>
+      </div>
+      <div class="wit">
+        <p class="who">Сторона проверки · сообщение Лесли</p>
+        <p class="said">Трое были обязаны уйти по требованию; добровольно ушёл один.</p>
+        <div class="toks"><span class="tok b">B1 · вторичная передача</span></div>
+      </div>
+    </div>
+
+    <h3>Перекрёстный вопрос</h3>
+    <div class="cross">
+      <p><b>Чего не хватает:</b> первичной записи PMBC о требовании/отсутствии требования.</p>
+      <p>Репродукции текста в X тождественны, но это один объект, а не несколько свидетелей; оригинал после удаления аккаунта недоступен (403), локатор `2092237885915201773` верифицирован.</p>
+    </div>
+  </div>
+  <div class="verdict">
+    <span class="stamp disputed">Disputed</span>
+    <p>Редакция не выбирает сторону. PR уже сформулировал границу верно: «Из доступных сведений невозможно уверенно заключить, все ли последующие отставки были добровольными» (`G3Dossier.astro`, G3-PUB-010/011/016).</p>
+  </div>
+  <p class="needbox"><b>Закроется, если появится:</b> первичная запись Pray's Mill BC о каноническом требовании отставок. До тех пор токен — DISPUTED (леджер `CLAIMS_LEDGER.md`, C048).</p>
+</section>
+
+<!-- ============ CASE 2 ============ -->
+<section class="case" aria-label="Дело Lawson: письмо старейшин Stephens Valley">
+  <div class="casehead"><h2>Подлинно ли письмо старейшин о Лоусоне?</h2><span class="caseno">ДЕЛО · LAW-55</span></div>
+  <div class="stage">
+    <h3>Прошение</h3>
+    <p class="claim">«Старейшины Stephens Valley Church в ноябре 2025 года препорядили Лоусона как члена в добром статусе, пригодного к возможным формам служения».</p>
+
+    <h3>Показания</h3>
+    <div class="witnesses">
+      <div class="wit">
+        <p class="who">Публикация · Protestia, 11.11.2026</p>
+        <p class="said">Транскрипция текста, датированного 25.11.2025: 15 месяцев наблюдения, покаяние названо подлинным.</p>
+        <div class="toks"><span class="tok c">C · без аутентификации</span><span class="tok hold">HOLD · оригинал</span></div>
+      </div>
+      <div class="wit">
+        <p class="who">Запросы · Roys Report / Christian Post / Trinity</p>
+        <p class="said">Комментариев не получено; церковь подлинность не подтвердила и не опровергла.</p>
+        <div class="toks"><span class="tok b">B1 · зафиксированные запросы</span></div>
+      </div>
+      <div class="wit">
+        <p class="who">Очевидец · Терри Уоррен через Хоука</p>
+        <p class="said">Встречи еженедельно по часу в течение шести месяцев; «говорю лично, не от имени церкви».</p>
+        <div class="toks"><span class="tok b">B1 · через посредника</span></div>
+      </div>
+      <div class="wit">
+        <p class="who">Первичные бюллетени · SVC, 23/30.11.2025</p>
+        <p class="said">Семь новых членов названы поимённо (23.11, с. 4) — Лоусона среди них нет; письмо не воспроизведено; «Dr. Mark Lawson» — другой человек.</p>
+        <div class="toks"><span class="tok a">A3 · получены и прочитаны</span></div>
+      </div>
+    </div>
+
+    <h3>Перекрёстный вопрос</h3>
+    <div class="cross">
+      <p><b>Чего не хватает:</b> подписанного оригинала или институционального подтверждения; списка подписантов; решения о членстве/юрисдикции.</p>
+      <p>Повторение сообщения ≠ независимая аутентификация. Бюллетени сужают окно молчания, но письмо не подтверждают и не опровергают.</p>
+    </div>
+  </div>
+  <div class="verdict">
+    <span class="stamp reported">Reported</span>
+    <p>Не «подлинно» и не «подделка»: сообщено редакцией, церковью не аутентифицировано. PR держит эту границу (MDX:363); прототип показывает, из каких показаний она собирается.</p>
+  </div>
+  <p class="needbox"><b>Закроется, если появится:</b> аутентифицированный церковью оригинал или официальное решение SVC (Research: holder-acquisition lane, `87_`/`86_`).</p>
+</section>
+
+<section class="receipt" aria-label="Квитанция поиска и трекер запросов">
+  <h2>Квитанция поиска</h2>
+  <p style="font-size:14.5px;margin:0">Отрицательный результат — тоже результат: маршруты, даты и исходы (D2/J1). Снимок на 2027-01-02.</p>
+  <div class="twrap">
+  <table>
+    <tr><th>Объект</th><th>Маршрут</th><th>Дата</th><th>Исход</th></tr>
+    <tr><td>Подписанный оригинал письма SVC</td><td>Holder-запросы (Research `84_`), ответы `86_`</td><td>сен–ноя 2026</td><td><span class="st-wait">Ожидание</span> · 4 институциональных ответа записано, оригинала нет</td></tr>
+    <tr><td>Бюллетени SVC 23/30.11.2025</td><td>Первичное приобретение + чтение</td><td>13.11.2026</td><td><span class="st-ok">Получено и прочитано</span> · SHA и страницы — `87_` §10</td></tr>
+    <tr><td>Аудио Didaché Nov-12</td><td>Авто-подписи прочитаны (1 175 сегментов)</td><td>13.11.2026</td><td><span class="st-none">QUOTE_HOLD</span> · аудио человеком не проверено</td></tr>
+    <tr><td>Запись PMBC по отставкам (G3-C048)</td><td>Публичные маршруты исчерпаны</td><td>—</td><td><span class="st-wait">Нужен первичный объект</span></td></tr>
+    <tr><td>STOP_DISCOVERY (Lawson)</td><td>Generic search остановлен; активны только 2 точных приобретения</td><td>30.09.2026</td><td><span class="st-ok">Зафиксировано</span> · `82_` negative-search receipt</td></tr>
+  </table>
+  </div>
+</section>
+
+<footer>
+  <p><b>Прототип F «Слушание»</b> · Agent 01 · Arena <b>e7f3664e</b> · 2027-01-02 · head PR <span style="font-family:var(--mono)">5a97267cd</span></p>
+  <p>Исследовательский прототип; продукт не изменён. Состояния дел повторяют Research-леджеры (`G3_HISTORY/CLAIMS_LEDGER.md` C048; `STEVE_LAWSON/CURRENT.md`, `87_`) и не пересматривают их. Штампы — типографика, не судебные документы.</p>
+</footer>
+
+</div>
+</body>
+</html>
