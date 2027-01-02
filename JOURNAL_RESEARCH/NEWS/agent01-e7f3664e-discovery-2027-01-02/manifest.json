@@ -63,8 +63,8 @@
   },
   {
    "path": "news01-audit/discovery/04_HANDOFF-01.md",
-   "bytes": 18836,
-   "sha256": "48e62bd83e2ccc1e763f8e65d581529f4f7fc59ed445e3f210d256bb8b4fa917",
+   "bytes": 19037,
+   "sha256": "e9d57b679db0bc2d0575fe3eaba87f6864ae9fbf14f6049aa0fbedcfebd95c2e",
    "role": "final handoff 01"
   },
   {
@@ -376,5 +376,12 @@
   "Wave-6 mobile defects found on personal viewing, fixed in prototype sources, re-verified visually in wave-7 (all frames viewed).",
   "F-390 receipt table: internal horizontal scroll in .twrap by design (page overflow 0); card-stack variant recommended for product.",
   "No product changes; no Research writes this wave (sandbox policy); package portable to research_target as-is."
- ]
+ ],
+ "pr_comment": {
+  "id": 8304659938,
+  "url": "https://github.com/FedorMilovanov/gb-is-my-strength/pull/2657#issuecomment-8304659938",
+  "published_at": "2027-01-02T10:22:25Z",
+  "bridge_issue": 1307,
+  "package_commit": "59eb7433c531cf70ef8a1d7ed805bd5b9ab00c05"
+ }
 }

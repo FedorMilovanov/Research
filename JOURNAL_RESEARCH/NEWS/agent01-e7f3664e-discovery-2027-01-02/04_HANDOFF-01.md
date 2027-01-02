@@ -122,6 +122,6 @@ node acceptance/windows/bridge-client.mjs run news01-audit/bridge/news01-wave7-t
 
 ## 9. Публикация и следующий шаг
 
-- Подписанный суммарный комментарий в PR #2657: тело готово (`news01-audit/bridge/news01-comment5-body-draft.txt`); публикация — Bridge-задачей `news01-audit/bridge/news01-comment5-task.ps1` (тот же механизм, что комментарии 8295503412/8296039310/8296632822/8297604218). Идентификатор опубликованного комментария вносится в этот раздел сразу после публикации.
+- Подписанный суммарный комментарий в PR #2657: тело готово (`news01-audit/bridge/news01-comment5-body-draft.txt`); публикация — Bridge-задачей `news01-audit/bridge/news01-comment5-task.ps1` (тот же механизм, что комментарии 8295503412/8296039310/8296632822/8297604218). Опубликован: **issuecomment-8304659938** (2027-01-02T10:22:25Z, Bridge #1307 COMPLETED VALID; API-перепроверка пройдена: подпись `e7f3664e`, blob волны 7 и коммит пакета на месте, плейсхолдеров нет) — https://github.com/FedorMilovanov/gb-is-my-strength/pull/2657#issuecomment-8304659938
 - **Research:** пакет переносится в `JOURNAL_RESEARCH/NEWS/agent01-e7f3664e-discovery-2027-01-02/` мастер-агентом по `00_README` (прямая запись этой сессии в Research заблокирована политикой песочницы; пакет самодостаточен и готов к переносу).
 - **Следующий агент:** открыть этот файл → `manifest.json` → `02_REVISION` (сначала вердикты L/G) → прототипы.
